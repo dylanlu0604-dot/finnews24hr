@@ -1,7 +1,739 @@
 # 24HR 財經快訊 - 第 5 部分（共 5 部分）
 
-_更新時間：2026-11-28 23:10:55_
-_本檔包含 1114 則快訊，約 196049 字_
+_更新時間：2026-11-29 06:50:40_
+_本檔包含 1034 則快訊，約 191992 字_
+
+---
+
+### 2026-11-23 11:36:45  #其他
+
+野村證券將網易 ADR 目標價從 155.00 美元下調至 140.00 美元。
+
+---
+
+### 2026-11-23 11:36:39  #MKT News #Market Themes #AI Revolution #SZSE Component #Impact bullish #SSE Composite #Impact bearish #CSI300 #Impact mixed
+
+【A-share midday: ChiNext up 1.22%, humanoid robot stocks hit limit-up wave】China’s major indexes recovered from opening losses in morning trade, with the ChiNext rising more than 1% intraday. At midday, the Shanghai Composite was down 0.96%, the Shenzhen Composite Index was up 0.24% and the ChiNext was up 1.22%. Humanoid robot stocks surged, with multiple shares including Amphenol (?), Hengong Precision and Weihong Technology rising 20% to their daily limits; more than 10 stocks, including Changhua Group, Yijiahe and Guangyang, hit their daily limits. Unitree Robotics-W gained more than 9%. Electronic components also rallied, with multiple stocks including Dongjing Electronics, Zhongjing Electronics and Shiyun Circuit hitting their daily limits. CPO, CRO, film and television, optical fiber, physical AI, gaming and MLCC stocks also outperformed. Oil and gas exploration, logistics, property, automakers, power and retail lagged. Turnover in Shanghai and Shenzhen was about 916.4 billion yuan, up about 60.6 billion yuan from the same period in the previous session. About 1,700 stocks rose and 3,800 fell across Shanghai, Shenzhen and Beijing.
+
+---
+
+### 2026-11-23 11:36:36  #MKT News #NTES.O #Impact bearish
+
+Nomura cuts NetEase PT to $140 from $155.
+
+---
+
+### 2026-11-23 11:35:57  #其他
+
+【新疆多地陸續公佈2026年雪（秋）假時間】連日來，新疆烏魯木齊市、阿勒泰地區、博爾塔拉蒙古自治州、哈密市、伊犁哈薩克自治州等地陸續公佈雪假、秋假時間。（央視新聞）
+
+---
+
+### 2026-11-23 11:35:08  #公司
+
+【三峰環境：海外市場是公司未來市場開發的重點方向】三峰環境在2026年第三季度業績說明會上表示，公司將持續推進國內國際雙輪驅動的市場開發戰略，海外市場是公司未來市場開發的重點方向。目前公司海外市場主要以裝置出口、海外工程和運營服務出海等輕資產業務為主，已經取得了較好的業績，並將進一步加強上述海外業務的拓展。未來公司會審慎考慮海外優質專案投資。公司財務狀況良好，資本開支壓力較低。
+
+---
+
+### 2026-11-23 11:34:42  #其他
+
+越南選定法韓聯合體承建高鐵專案。
+
+---
+
+### 2026-11-23 11:34:19  #公司
+
+【18只主動ETF火速完成建倉 重倉股曝光（附股）】首批18只主動ETF釋出上市提示性公告，於11月23日集中上市。公告顯示，18只主動ETF在上市前火速完成建倉，截至11月20日，除大盤成長主動ETF摩根未披露具體倉位外，其餘ETF倉位均在80%以上，平均倉位超90%。統計顯示，18只主動ETF披露的申購贖回清單（PCF）中，共涉及926只股票，寧德時代共出現在13只ETF披露的PCF清單中，美的集團、藥明康德、中國石油、江蘇銀行等均現身10只及以上ETF披露的PCF清單。從行業覆蓋度來看，主動ETF披露的PCF清單，除綜合行業外，其餘行業實現了全覆蓋，清單中電子行業共有135只股票，14只ETF持有，醫藥、電力裝置、機械裝置、有色金屬等均含超50只股票，也均有不低於15只ETF持有。根據最新披露的PCF，截至11月20日，按清單中持股數並結合最小申購贖回單位進行估算（僅供參考），主動ETF合計持股量超1000萬股的或有超50只股票，中國銀行、中國石化、京東方A、中國建築、工商銀行等持股量超3000萬股。按持股市值估算，18只主動ETF合計持股市值不低於1億元的近90只，估算持股市值最多的是貴州茅臺，主動ETF合計持有超7億元；美的集團估算持股市值超5億元。
+
+---
+
+### 2026-11-23 11:34:09  #市場
+
+【首批主動ETF在上交所上市】本次在上交所上市的首批9只主動ETF投資策略聚焦低換手、高分散、相對穩健的型別，覆蓋均衡、成長、紅利、質量、價值等方向，所有產品均在啟動發行後一週內達到募集上限並提前結束募集，總募集金額180億元，有效認購戶數超16萬戶，機構認購佔比超25%。
+
+---
+
+### 2026-11-23 11:33:19  #市場
+
+臺灣加權指數延續漲勢；最新上漲2.55%，報36950.52點。
+
+---
+
+### 2026-11-23 11:33:03  #國際
+
+【ETF兩市成交額報3089.16億元，較上一交易日此時放量273.23億元】截至目前，ETF兩市成交額報3089.16億元，較上一交易日此時放量273.23億元，分型別來看，股票型ETF成交額994.17億元，債券型ETF成交額1304.09億元，貨幣型ETF成交額175.03億元，商品型ETF成交額71.21億元，QDII型ETF成交額485.04億元。其中，成交額最高的非貨幣型ETF分別是中韓半導體ETF（513310）、創業板ETF（159915）、科創50ETF（588000），成交額分別為：109.53億元、75.17億元、61.76億元。
+
+---
+
+### 2026-11-23 11:32:46  #市場
+
+【深交所首批主動ETF平穩上市 引入180億元增量資金】2026年11月23日，深交所首批9只主動ETF成功上市交易，標誌著境內ETF創新發展理念完成新跨越，指數化投資生態建設實現新突破，資本市場投融資綜合改革取得新成效。首批9只產品均按照20億元滿額提前完成募集，合計引入增量資金180億元，為提振市場信心注入了源頭活水。首批產品投資策略多元，既有投向紅利價值板塊，也有佈局科技成長標的，適配不同型別投資者需求。上市首日，9只產品平穩有序交易，實現了穩起步目標。
+
+---
+
+### 2026-11-23 11:31:45  #市場 #國際
+
+印度10年期基準政府債券收益率<IN069436G=CC>報7.1797%；此前收盤報7.1868%。
+
+---
+
+### 2026-11-23 11:31:25  #公司
+
+【廣發證券陳福：多舉措協同發力 資本市場內在穩定性有望提升】11月22日，滬深北交易所釋出通知，將融資保證金比例下限從100%降低至80%，自2026年11月30日起實施；同日，深交所就《創業板股票做市交易業務細則》公開徵求意見，一攬子穩市場穩預期政策當天宣佈。廣發證券非銀首席分析師陳福認為，多項舉措從融資端、交易端、投資端協同發力，資本市場內在穩定性有望進一步提升。陳福表示，據測算，此次下調融資保證金比例預計可帶來近4000億元增量資金，若成交額回升、風險偏好改善，持倉標的價格或企穩回升，擔保比例有望隨之改善。對於創業板擬引入做市商制度，陳福認為，這是深化投資端改革、壯大穩市力量、增強市場韌性、提升執行質量的重要機制安排，有助於改善流動性、提升定價效率。對於中國結算延續暫免部分債券登記結算費用，陳福表示，定向暫免綠色、科技創新和民營企業公司債券發行人服務費，有助於降低企業發債支出、暢通再融資渠道等。
+
+---
+
+### 2026-11-23 11:31:15  #MKT News #CSI300 #Impact bullish #FTSE China A50 #CSI500 #Impact bearish
+
+【Equity index futures close morning session】The most-active CSI 300 futures contract rose 0.77%, the FTSE China A50 futures contract gained 0.71%, the CSI 500 futures contract fell 0.19% and the CSI 1000 futures contract slipped 0.03%.
+
+---
+
+### 2026-11-23 11:31:11  #MKT News #Market Regions #Greater China
+
+【China Bond Futures Morning Close】China's most-active 2-year Bond futures contract was unchanged, the 5-year rose 0.01%, the 10-year fell 0.02% and the 30-year fell 0.14%.
+
+---
+
+### 2026-11-23 11:31:04  #市場
+
+【ETF午評：黃金股ETF領漲3.66%，納指科技ETF領跌4.25%】ETF午間收盤漲跌不一，黃金股ETF（517520）領漲3.66%，黃金股ETF（159562）漲3.60%，黃金股ETF（517400）漲3.48%，納指科技ETF（159509）領跌4.25%，國企ETF（159719）跌4.03%，半導體裝置ETF（562590）跌3.72%。
+
+---
+
+### 2026-11-23 11:31:02  #MKT News
+
+The Indian rupee weakened past 92.50 per dollar for the first time in more than seven months.
+
+---
+
+### 2026-11-23 11:31:00  #公司 #市場
+
+【A股午評：創業板指震盪走高漲1.22%，貴金屬、影視院線、元件板塊漲幅居前】A股三大指數早盤漲跌不一，截至午盤，上證指數跌0.96%，深證成指漲0.24%，創業板指漲1.22%，北證50漲1.15%，科創50指數跌2.65%。全市場成交額9225億元，較上日放量608億元，全市場超3700只個股下跌。板塊題材上，影視院線、貴金屬、元件、人形機器人、減速器板塊漲幅居前；房地產、物流、油氣開採及服務、電力、汽車整車板塊跌幅居前。盤面上，影視院線板塊低開高走，上海電影、橫店影視漲停，幸福藍海、慈文傳媒、博納影業漲幅居前。元件板塊表現活躍，中京電子、崇達技術、世運電路、奧士康觸及漲停，逸豪新材一度20cm漲停，迅捷興、東晶電子、勝宏科技漲幅居前。人形機器人板塊表現強勢，安培龍、寧波東力、福萊新材、浙江榮泰、恆工精密等多股漲停，上緯新材、豪恩汽電、宇樹科技漲幅居前。房地產板塊表現低迷，金科股份盤中觸及跌停，榮盛發展、大悅城、大龍地產跌幅居前。電力板塊亦表現疲軟、華能蒙電、江蘇國信、中國廣核跌幅居前。
+
+---
+
+### 2026-11-23 11:30:56  #焦點 #國際
+
+印度盧比升值突破92.50，為七個多月來首次。
+
+---
+
+### 2026-11-23 11:30:53  #MKT News #Important #AAPL.O #Impact bullish
+
+Chinese commodity futures were mostly lower at the morning close. Synthetic rubber fell nearly 6%, industrial silicon nearly 4%, and Shanghai silver, LPG and TSR 20 rubber more than 3%. Polypropylene monthly average and natural rubber dropped nearly 3%, while styrene fell more than 2%. Apple rose more than 5%; live hogs and red dates gained more than 3%, rapeseed more than 2%, and European-route container shipping and Shanghai aluminum more than 1%. Soybean meal added nearly 1%.
+
+---
+
+### 2026-11-23 11:30:53  #市場 #國際
+
+印度盧比<INR=IN>開盤上漲0.2%，報1美元兌92.4650盧比；此前收盤價為92.67。
+
+---
+
+### 2026-11-23 11:30:39  #央行 #國際
+
+印度央行稱，11月20日銀行現金餘額為8.68萬億盧比。
+
+---
+
+### 2026-11-23 11:30:34  #其他
+
+【地球系統智慧科研平臺“ZHU·GE”推出】11月23日，在2026雄安氣象人工智慧國際研討會上，地球系統智慧科研平臺“ZHU·GE”正式推出。“ZHU·GE”由中國氣象局與上海人工智慧實驗室共同牽頭研發，以“氣象大資料雲平臺·天擎”、科研智慧體“端硯·靈臺”為基礎，重點推進海量氣象資料和大氣科學知識接入、研究框架改造及場景試驗。（央視新聞）
+
+---
+
+### 2026-11-23 11:30:15  #市場 #國際
+
+菲律賓股市指數上漲2%，報5415.32點。
+
+---
+
+### 2026-11-23 11:30:05  #市場
+
+【股指期貨早盤收盤】 中證1000指數期貨連續跌0.03%， 滬深300指數期貨連續漲0.77%， 中證500指數期貨連續跌0.19%， 上證50指數期貨連續漲0.71%。
+
+---
+
+### 2026-11-23 11:30:03  #市場
+
+【國債期貨早盤收盤】 30年期主力合約跌0.17%， 10年期主力合約跌0.02%， 5年期主力合約跌0.01%， 2年期主力合約基本持平。
+
+---
+
+### 2026-11-23 11:30:03  #市場
+
+【商品期貨早盤收盤】丁二烯橡膠連續跌5.87%，蘋果連續漲5.58%，工業矽連續跌3.95%，白銀連續跌3.51%，液化石油氣連續跌3.47%。
+
+---
+
+### 2026-11-23 11:29:43  #公司
+
+【瀋陽汽車集團成立私募基金管理公司 註冊資本1000萬】天眼查App顯示，近日，沈汽（瀋陽）私募基金管理有限公司成立，法定代表人為範凱，註冊資本1000萬元人民幣，經營範圍為私募股權投資基金管理、創業投資基金管理服務。股東資訊顯示，該公司由瀋陽汽車集團有限公司全資持股。
+
+---
+
+### 2026-11-23 11:29:17  #市場 #觀點 #央行 #國際
+
+【高盛策略師看好 5 年期美債，認為美債曲線中段具備超額收益機會】高盛表示，宏觀資料走強、美聯儲官員近期表態，以及收益率在金融條件收緊時的歷史規律，都利好 5 年期美國國債取得相對收益。包括威廉・馬歇爾在內的策略師在報告中寫道，各類收緊壓力支撐在美債曲線中段做多的邏輯。上週五美債行情帶有典型的避險買盤特徵，高盛策略師認為，在近期價格變動之後存在交易機會。其一，如果當前通脹預期兌現，市場隱含的美聯儲政策路徑定價大機率偏鷹；其二，雖然本輪反彈由曲線中段品種領漲，但利率市場尚未充分反映：在股市承壓背景下，短期政策收緊與中期增長風險之間的權衡。“往前看，我們認為曲線中段跑贏的邏輯很充分。由收益率上行推動的金融條件收緊階段（近幾個月正是如此），往往有利於後續 2 年期 / 5 年期利差收窄，在債市反彈行情中尤為明顯。”
+
+---
+
+### 2026-11-23 11:29:08  #公司
+
+【零的突破！3家渝企入選領航級智慧工廠培育名單 】從重慶市經濟資訊委獲悉，近日工業和資訊化部公佈2026年度領航級智慧工廠培育名單，賽力斯汽車有限公司、重慶宗申動力機械股份有限公司、華峰重慶氨綸有限公司3家渝企入選，實現重慶領航級智慧工廠“零的突破”。 （重慶日報）
+
+---
+
+### 2026-11-23 11:28:20  #公司
+
+【賽力斯目前已落地多款機器人】記者在賽力斯內部探訪時獲悉，目前其已自研多款機器人，包括四輪足機器人、雙足人形機器人、輪式人形機器人等。其中，工業人形機器人已進入整車製造流程，參與總裝下線整車外觀及車輛底盤輔助檢測等工作；四輪足機器人也已在賽力斯工廠落地，承擔常態化巡邏任務。而其雙足人形機器人則面向服務場景，承擔迎賓接待與導覽講解，目前已在問界汽博使用者中心完成部署驗證。談及未來發展，賽力斯方面稱，其正推進汽車向L4+具身智慧方向演進，聚焦車業務協同，覆蓋面向C端的零售、服務、陪伴，及面向B端的製造、物流佈局包括雙足、四足、輪式在內的具身智慧機器人。另據瞭解，賽力斯集團旗下專注具身智慧機器人研發的公司為重慶鳳凰技術有限公司，於去年3月成立。據天眼查顯示，今年2月，該公司出現投資人變更，重慶藍電汽車科技有限公司退出。鳳凰技術目前為賽力斯100%控股。（藍鯨汽車）
+
+---
+
+### 2026-11-23 11:28:08  #公司 #國際
+
+【美國ICE登機廊橋抓人遭批 州長：“已徹底失控”】美國移民與海關執法局（ICE）抓捕“非法移民”的行動再惹風波。21日早晨，幾名ICE便衣執法人員突然進入華盛頓州西雅圖-塔科馬國際機場一處廊橋，拘走兩名準備登機的旅客。涉事機場和航空公司方面質疑執法行動的正當性，華盛頓州州長鮑勃·弗格森和工會也對ICE做法表達強烈不滿。（新華社）
+
+---
+
+### 2026-11-23 11:27:34  #市場
+
+【科創晶片設計ETF國聯安跟蹤指數一度漲近1%】截至2026年11月23日09:58，科創晶片設計ETF國聯安跟蹤指數上證科創板晶片設計主題指數)逆勢翻紅上漲0.23%，早盤一度漲近1%。科創晶片設計ETF國聯安盤中換手7.36%，成交5264.78萬元。成分股炬芯科技上漲10.42%，恆玄科技上漲9.74%，樂鑫科技上漲6.69%，峰岹科技上漲4.38%，泰凌微上漲3.39%。
+
+---
+
+### 2026-11-23 11:26:53  #其他
+
+L&T科技服務推出SDVAULT.AI，用於軟體定義汽車V模型開發週期。
+
+---
+
+### 2026-11-23 11:26:43  #其他
+
+【螞蟻百靈開源醫療健康模型 LingSante-3.1-flash】11月23日，螞蟻宣佈開源百靈醫療健康模型 LingSante-3.1-flash，模型在多項推理、安全對齊和Agent評測中達到開源 SOTA。根據全球醫療AI評測平臺InclusionMed綜合指數，該模型位列全球開源模型首位。據悉，該模型面向專業醫療場景，支援最長1M Token上下文，能夠處理大量病歷、檢查報告和醫學文獻，開展複雜病例分析、醫學證據檢索與綜合，並透過工具呼叫輔助完成多步驟醫療任務。目前，該模型已在螞蟻阿福上使用。
+
+---
+
+### 2026-11-23 11:25:58  #公司
+
+【包鋼股份：暫無對鋼鐵資產進行剝離或分拆的計劃】包鋼股份在2026年第三季度業績說明會上介紹，稀土精礦定價已經市場化，每季度根據已公告的稀土精礦的定價公式和定價機制，並結合市場五網稀土氧化物均價等進行定價並公告。目前，暫無對鋼鐵資產進行剝離或分拆的計劃。公司下一步將重點聚焦稀土鋼核心賽道，擴大規模化應用。
+
+---
+
+### 2026-11-23 11:25:06  #MKT News #Market Regions #Greater China
+
+China's Ministry of Industry and Information Technology issued its seventh 2026 notice, and 60th overall, on apps and SDKs found to infringe users' rights.
+
+---
+
+### 2026-11-23 11:24:50  #市場
+
+【多隻機器人ETF漲超3%】機器人ETF易方達、機器人ETF鵬華、機器人ETF廣發、機器人ETF富國等多隻機器人ETF漲超3%。宇樹科技漲超10%，浙江榮泰觸及漲停。
+
+---
+
+### 2026-11-23 11:24:27  #市場
+
+臺交所加權股價指數上漲2%至36,757.01點。
+
+---
+
+### 2026-11-23 11:24:16  #市場
+
+【多隻創業板ETF漲超1%，早盤一度跌超1%】創業板ETF易方達、 創業板ETF廣發、 創業板ETF匯添富等多隻創業板綜指ET漲超1%，早盤一度跌超1%。
+
+---
+
+### 2026-11-23 11:23:55  #公司
+
+【海航科技集團經營異常】天眼查經營風險資訊顯示，近日，海航科技集團有限公司因透過登記的住所或者經營場所無法聯絡，被上海市浦東新區市場監督管理局列入經營異常名錄。該公司成立於2012年7月，法定代表人為葉江君，註冊資本345億人民幣，經營範圍包括從事計算機科技、資訊科技、電子科技專業領域內的技術開發、技術轉讓、技術諮詢、技術服務等，由海航實業集團有限公司全資持股。
+
+---
+
+### 2026-11-23 11:23:33  #MKT News #Important #Market Regions #Greater China #CSI300 #Impact bullish #SZSE Component
+
+【Several ChiNext ETFs rise more than 1%】Several ChiNext Index ETFs, including those managed by E Fund, GF Fund Management and China Universal, rose more than 1% after earlier falling more than 1%.
+
+---
+
+### 2026-11-23 11:23:18  #宏觀
+
+【四川為個體工商戶發政策 “紅包”  符合條件的個體工商戶可申領最高1.5萬元創業補貼】從四川省政府官網獲悉，近日四川省政府辦公廳印發《關於促進個體工商戶健康發展的實施意見》（下稱《實施意見》），圍繞最佳化准入準營、降低經營成本、助力發展壯大、保護合法權益、強化服務供給五大方面提出25條具體措施。其中明確，落實創業補貼政策，符合條件的個體工商戶可申領最高1.5萬元創業補貼。最佳化准入準營方面，鼓勵各地盤活閒置資產，打造夜市街區、特色市集、創業基地等；在確保對正常生產生活秩序不產生較大影響的情況下，規範、最佳化審批程式，支援臨街商鋪在門前劃定區域出店外擺經營，不收取外擺費用；落實創業補貼政策，符合條件的個體工商戶可申領最高1.5萬元創業補貼；實施創業擔保貸款及貼息政策，符合條件的個體工商戶可申請最高50萬元創業擔保貸款，財政部門按貸款實際利率50%予以貼息，政策實施期限至2027年12月31日。
+
+---
+
+### 2026-11-23 11:22:38  #公司 #國際
+
+【美媒：微軟總裁警告，未來數月或將出現更多技術宕機風險】據美國《新聞週刊》、哥倫比亞廣播公司(CBS)等多家美媒報道，美國微軟公司總裁布拉德·史密斯當地時間22日警告稱，隨著各機構加緊修補軟體漏洞、升級老舊基礎設施，未來數月出現大規模技術宕機風險或將持續處於高位。 “坦白說，我認為我們必須為接下來幾個月做好準備，因為這類工作不是短短几周就能完成的。”史密斯在接受美媒採訪時稱，“實際上，全球整個資訊基礎設施現在都在升級。” 史密斯提到，人工智慧加快了程式碼漏洞的發現速度。這一方面便於防禦方修補缺陷，但同時惡意攻擊者也可利用同類工具瞄準系統，迫使各機構火速部署更新，從而留給測試的時間更少。他還補充稱，由於各組織正“以前所未有的速度”修補漏洞，這種倉促本身就會造成不穩定，尤其是在老舊系統上。 此外，他還呼籲普通使用者及時安裝安全更新，同時敦促企業對老舊基礎設施進行現代化改造，並加強與政府部門的協同配合，“如果你的手機或膝上型電腦收到帶有補丁的更新，請務必安裝，因為我認為這將大大提高你裝置的安全性”。（環球網）
+
+---
+
+### 2026-11-23 11:22:07  #公司
+
+【永傑新材：鋁價波動短期對經營業績有一定影響 長期相對穩定】永傑新材在2026年第三季度業績說明會上介紹，公司採用“鋁價+加工費”的定價模式，能有效傳遞價格，堅持“以銷定產、以產定採”，採購、銷售以月均價結算為主，整體策略以控制風險為主，鋁價波動在短期對經營業績有一定影響，長期相對穩定。
+
+---
+
+### 2026-11-23 11:21:48  #MKT News
+
+【Yongjie New Materials: Aluminum price swings have some short-term impact on operating performance, which is relatively stable over the long term】Yongjie New Materials said at its third-quarter 2026 earnings briefing that its aluminum-price-plus-processing-fee pricing model allows it to pass through price changes. The company produces to orders and procures to production needs, with purchases and sales generally settled at monthly average prices. Its strategy focuses on risk control; aluminum price swings have some short-term impact on operating performance, but the long-term impact is relatively stable.
+
+---
+
+### 2026-11-23 11:21:28  #國際
+
+【我國牽頭的摩托車及輕便摩托車資訊與服務國際標準正式立項】今天瞭解到，國際標準化組織正式批准《摩托車和輕便摩托車資訊和服務術語》國際標準立項。該國際標準旨在填補全球範圍內的空白，為行業資訊與服務相關技術發展提供通用術語基礎。該標準系統構建了包含資訊與服務通用術語、車載終端和使用者裝置、通訊和網路、安全與報警系統、服務共5部分內容。中國、美國、義大利、迦納等多國專家將共同參與該國際標準研製，助力全球摩托車行業智慧化轉型。（央視新聞）
+
+---
+
+### 2026-11-23 11:20:57  #公司
+
+【工信部發布關於侵害使用者權益行為的APP（SDK）通報】根據中央網信辦、工業和資訊化部、公安部聯合釋出的《關於開展2026年個人資訊保護系列專項行動的公告》，依據《個人資訊保護法》《網路安全法》《電信條例》《電信和網際網路使用者個人資訊保護規定》等法律法規，我部對APP、SDK商業資訊彈窗問題開展專項治理。近期，經組織第三方檢測機構進行抽查，共發現23款APP及SDK存在資訊視窗亂跳轉、資訊視窗無法關閉等侵害使用者權益行為（詳見附件），現予以通報。上述APP及SDK應按有關規定進行整改，整改落實不到位的，我部將依法依規組織開展相關處置工作。
+
+---
+
+### 2026-11-23 11:20:06  #其他
+
+【螞蟻阿福釋出AI健康手環】11月23日，2026螞蟻阿福醫療健康生態大會上，螞蟻新推出阿福AI健康手環及阿福AI健康戒指，據瞭解，阿福健康手環和戒指可監測心率、睡眠、女性生理週期等多項健康資料，疊加阿福的健康AI分析和服務。（第一財經）
+
+---
+
+### 2026-11-23 11:19:58  #公司
+
+【商湯等在上海成立新商務諮詢合夥企業 出資額2000萬】天眼查App顯示，近日，上海為善誠譜商務諮詢合夥企業（有限合夥）成立，執行事務合夥人為上海商湯善萃醫療科技有限公司，出資額2000萬元人民幣，經營範圍為資訊諮詢服務。合夥人資訊顯示，該合夥企業由上海商湯善萃醫療科技有限公司、楊中勇共同出資。
+
+---
+
+### 2026-11-23 11:18:51  #MKT News #Important #Market Regions #Greater China #SZSE Component #Impact bullish
+
+China's ChiNext index rose more than 1%, led by humanoid robotics, electronic components and CRO stocks. More than 1,800 stocks gained across the Shanghai, Shenzhen and Beijing markets.
+
+---
+
+### 2026-11-23 11:18:35  #市場 #焦點
+
+創業板指漲1.05%，現報2235.255點；上證指數跌1.03%，現報3497.262點；深證成指漲0.18%，現報10274.780點。
+
+---
+
+### 2026-11-23 11:18:24  #公司 #市場
+
+【工業母機概念走高 恆工精密、維宏股份20%漲停】工業母機概念走高，恆工精密、維宏股份20%漲停，藍英裝備漲超10%，匯洲智慧漲停，雙林股份、力星股份跟漲。
+
+---
+
+### 2026-11-23 11:16:53  #市場
+
+【國內多家品牌金飾克價上漲】國內黃金飾品價格對比顯示，多家黃金珠寶品牌公佈的境內足金首飾價格有所上調，老鳳祥報價1090元/克，較上一交易日漲34元；周大福報價1091元/克，較上一交易日漲23元；周生生報價1087元/克，較上一交易日漲17元。
+
+---
+
+### 2026-11-23 11:16:36  #公司 #觀點 #國際
+
+【Anthropic 承諾投入 9000 億美元，華爾街預期其債務將為垃圾級】這家備受關注的 AI 企業上週募資超 1000 億美元，估值約 1.18 萬億美元，高於沃爾瑪和摩根大通。但它已經承諾，未來數年投入約 9000 億美元，為其旗艦 AI 模型採購海量算力。想要在公司債市場大規模舉債並不容易。Anthropic 尚未盈利，成立還不到六年，華爾街對它能否履行長期債務義務心存疑慮。債市普遍認為，評級機構會把它的債券定為垃圾級，也就是非投資級。多名大型債券基金經理預計，Anthropic 評級大機率落在 BB 區間，距離投資級還差一到兩檔。一旦落地，它將成為美國市值最高的高收益債主體。道瓊斯市場資料顯示，目前這一紀錄保持者是希爾頓全球，市值約 800 億美元。
+
+---
+
+### 2026-11-23 11:15:53  #其他
+
+【章魚動力再獲數億元融資，美的等產業資本入局】繼6月融資5000萬美元后，物理AI企業章魚動力（SynapX）近日又獲得數億元人民幣投資。據前述知情人士稱，本輪新增投資方包括知名財務投資機構和美的等產業資本，完整投資方名單尚未確定。（藍鯨新聞）
+
+---
+
+### 2026-11-23 11:15:32  #公司 #市場
+
+【PCB概念板塊異動走高，世運電路漲停】PCB概念板塊異動走高，世運電路漲停，崇達技術、中京電子、光洋股份此前封板, 榮億精密漲超10%，南亞新材、天承科技、四會富仕、廣合科技、華正新材等跟漲。
+
+---
+
+### 2026-11-23 11:14:33  #市場 #國際
+
+【交易員：亞洲信用違約互換擴大至少 1 個基點，觸及三週新高】交易員稱，儘管美股股指期貨有所反彈，但上週科技股拋售潮過後市場謹慎情緒仍在，週一亞洲投資級債券的違約保險成本升至三週高位。交易員表示，Markit iTraxx 亞洲除日本投資級指數擴大至少 1 個基點，創下 10 月 30 日以來最高水平。 上週五全球股市拋售加劇，該指數出現近一個月最大幅度走闊。
+
+---
+
+### 2026-11-23 11:13:44  #MKT News #Market Regions #Europe & UK
+
+【European Gas Prices Surge on Cold Weather Outlook, Tight Supply】European gas prices jumped as forecasts pointed to colder weather in the coming days, threatening to deepen pressure on inventories already depleted by export disruptions linked to the U.S.-Iran war. Benchmark futures rose as much as 8.6%, the biggest intraday gain in more than a week, and were set for a third straight session of gains. Storage remains well below seasonal norms as tensions in the Middle East escalate. Trump said Iran launched more drones and missiles last week than at any previous point, suggesting little prospect of near-term relief to supply disruptions. Gulf crude exports have partly recovered, but LNG shipments remain constrained, keeping global gas markets tight. Colder weather in Asia this week could intensify competition for LNG.
+
+---
+
+### 2026-11-23 11:13:39  #公司 #市場
+
+【3D列印概念震盪回升 海正生材20cm漲停】3D列印概念盤中震盪回升，海正生材20cm漲停，華曙高科漲超10%，家聯科技、秦川機床、鉑力特、聖泉集團等跟漲。
+
+---
+
+### 2026-11-23 11:13:35  #公司
+
+【螞蟻阿福官宣全新升級，已支援“影片看病”】2026螞蟻阿福醫療健康生態大會舉行。螞蟻集團副總裁、螞蟻健康事業群總裁張俊傑官宣，針對日常健康需求，螞蟻阿福APP基於螞蟻百靈醫療健康系列模型，迎來兩項重磅升級——實時影片看健康，AI也能“望聞問切”; 面向全家人的“AI健康管家”。（新浪科技）
+
+---
+
+### 2026-11-23 11:13:27  #MKT News #Important #Market Regions #Greater China #000300.SS #Impact bullish #000001.SS
+
+China’s A-share humanoid robotics sector rose in choppy trading. Ampron Technology, Hengong Precision and Weihong Technology were among several stocks to hit the 20% daily limit; Unitree Robotics gained more than 10%, while Swancor Advanced Materials, Howen Automotive and Henghui Safety also advanced.
+
+---
+
+### 2026-11-23 11:13:00  #市場
+
+英國零售銷售資料向好，英鎊升破1.3100關口。
+
+---
+
+### 2026-11-23 11:12:34  #市場 #焦點
+
+【宇樹科技盤中漲超10%】A股宇樹科技盤中漲超10%，現報648.95元。
+
+---
+
+### 2026-11-23 11:12:20  #國際
+
+【韓國一百貨商場遭炸彈威脅，韓警方正展開全國排查】韓聯社等多家韓媒23日援引警方訊息稱，韓國警方當天收到一份聲稱已在新世界百貨商場安裝爆炸物的威脅傳真，目前正展開安全排查。 據報道，當天上午9時10分左右，韓國警察廳收到一份傳真，內容稱“在新世界百貨安裝了爆炸物”。據悉，傳真中還附有銀行賬戶號碼，並威脅稱“如果不給5000萬韓元（約合人民幣24.8萬元）就炸燬。” 由於傳真中未明確指出爆炸物的具體安裝地點，警方正對韓國各地的新世界百貨商店分店進行排查，以確認是否存在安全隱患。與此同時，韓國警方正聯合各市、道警察廳採取應對措施，並加強對相關設施的巡邏。（環球網）
+
+---
+
+### 2026-11-23 11:11:36  #市場
+
+越南VN指數下跌1%至1671.89點。
+
+---
+
+### 2026-11-23 11:11:29  #公司
+
+舊金山市長布里德表示，自動駕駛技術公司Waymo將於週一暫停舊金山服務，原因是暴風雨天氣。
+
+---
+
+### 2026-11-23 11:10:33  #資料 #市場 #觀點 #央行 #國際
+
+【摩根大通押注12月加息後暫停】摩根大通資產管理首席全球策略師戴維·凱利（David Kelly）在受訪時表示，本輪科技板塊下跌屬於遲來的健康調整，美股後續存在反彈基礎。他提出基準情景：美聯儲12月完成一次加息後就按下暫停鍵，同時指出，主張12月加息50個基點的沃勒只是少數派聲音。該偏鴿的判斷，與當前市場較為鷹派的定價形成鮮明對比，若美聯儲12月會議釋放類似訊號，美債短端收益率與美元有望走弱，利好股票與黃金資產。在凱利看來，本輪科技股回撥導火索來自英偉達管理層風波以及 AI 產業鏈的擾動。凱利預計，僅汽油價格下行這一項，就將拉低美國11月CPI同比讀數約0.4個百分點，通脹壓力會迎來緩和。凱利認為，當前利率水平已經接近中性利率，並不需要繼續持續加碼緊縮。
+
+---
+
+### 2026-11-23 11:10:18  #其他
+
+中國地震臺網正式測定：11月23日10時40分在萬那杜群島地區（南緯13.50度，東經172.35度）發生6.5級地震，震源深度600千米。
+
+---
+
+### 2026-11-23 11:09:47  #焦點
+
+A股半導體板塊回升，炬芯科技漲超14%，恆玄科技漲超13%，瑞芯微、富瀚微、樂鑫科技、先導基電等個股跟漲。
+
+---
+
+### 2026-11-23 11:09:45  #MKT News #Important #Market Themes #Chip Wars #CSI300 #Impact bullish
+
+China’s A-share semiconductor sector rebounded, with Actions Technology up more than 14% and Bestechnic up more than 13%. Rockchip Electronics, Fullhan Microelectronics, Espressif Systems and Pioneer Jidian also gained.
+
+---
+
+### 2026-11-23 11:09:38  #公司
+
+【皖能集團等成立聚變未來股權投資合夥企業】企查查APP顯示，近日，安徽聚變未來股權投資合夥企業（有限合夥）成立，出資額28.72億元，經營範圍包含以自有資金從事投資活動。企查查股權穿透顯示，該企業由安徽省能源集團有限公司、安徽省皖能資本投資有限公司等共同出資。
+
+---
+
+### 2026-11-23 11:09:32  #其他
+
+【“固態鋰電池標準專案組”將成立 正式編制《固態鋰離子電池和電池組安全技術規範》】記者從工信部鋰離子電池及類似產品標準工作組獲悉，根據國家標準委關於下達2026年第八批推薦性國家標準計劃及相關標準外文版計劃的通知，推薦性國家標準《固態鋰離子電池和電池組安全技術規範》正式下達制定計劃，該標準由339-1（工業和資訊化部（電子））提出並歸口，委託中國電子技術標準化研究院組織起草。中國電子技術標準化研究院作為工信部鋰離子電池及類似產品標準工作組的秘書處單位，將聯合國內鋰離子電池領域產、學、研、用等單位共同開展該標準的編制工作。現擬在工作組下成立“固態鋰電池標準專案組”，面向社會徵集該標準專案組成員單位。
+
+---
+
+### 2026-11-23 11:09:03  #宏觀
+
+【市場監管總局釋出一批移動實驗室領域國家標準】近日，市場監管總局（國家標準委）修訂釋出《移動實驗室 裝置工況測試通用技術規範》等12項移動實驗室領域國家標準。本次釋出的12項標準覆蓋移動實驗室設計、效能、裝備、材料、安全、環保和應用各個環節，體系更加完整、內部銜接更加緊密。一是針對移動、振動、高低溫、鹽霧、高海拔等嚴苛工況提出了明確的量化指標和試驗方法，為移動實驗室在顛簸、極端環境下“移動之後仍測得準”提供技術依據。二是新增適配性、資訊化以及智慧化等要求，適應無人機吊艙等新型載具和智慧裝備的發展趨勢，並將模組化設計、智慧化管理、資料網路安全等要求納入標準，為智慧裝備預留介面。三是從氣瓶櫃防爆、接地防雷、裝飾材料阻燃與有害物質限量到安全管理體系建設，進一步築牢現場作業的安全底線。此外，此次修訂的《燃油加油機計量檢定移動實驗室通用技術規範》，為計量檢定一線提供更加精準的技術依據，推動移動實驗室在民生計量領域更好發揮作用。（市場監管總局）
+
+---
+
+### 2026-11-23 11:07:07  #市場 #央行 #國際
+
+【瑞銀：黃金關鍵技術支撐位在3500美元/盎司，但預計這輪跌勢不會延續至2027年底】瑞銀策略師在最近的一份報告中表示，由於美國勞動力市場資料走強和通脹高於預期，市場對美聯儲進一步加息的預期增強，黃金在2027年第一季度可能面臨不利因素。該行目前認為，黃金關鍵技術支撐位在3500美元/盎司，但預計這輪跌勢不會延續至2027年底。瑞銀提到，美聯儲理事沃勒近期釋放鷹派訊號，提及12月會議討論加息50個基點的可能性，進一步推動市場調整利率預期。美元隨之走強，黃金在美國中期選舉後錄得的漲幅迅速回吐。該行在解釋金價短期內可能進一步下探的原因時指出，高於潛在水平的美國經濟增長、持續的通脹以及美聯儲的鷹派立場可能會使實際收益率保持在高位，從而掩蓋美國財政赤字軌跡等對黃金的長期支撐因素。
+
+---
+
+### 2026-11-23 11:06:06  #其他
+
+【電機板塊異動走高，華陽智慧漲超10%】電機板塊異動走高，華陽智慧漲超10%，兆威機電、江蘇雷利、鳴志電器、奕帆傳動、科力爾等跟漲。
+
+---
+
+### 2026-11-23 11:05:37  #其他
+
+【陳健波任香港醫管局主席】香港特區政府今日（23日）公佈，行政長官根據《醫院管理局條例》，委任陳健波為醫院管理局主席，並同時委任一名新成員及再度委任六名現任成員，任期由2026年12月1日起生效，為期兩年。（大灣區之聲）
+
+---
+
+### 2026-11-23 11:05:23  #市場
+
+【物理AI概念持續走強 凡拓數創20cm2連板】物理AI概念盤中持續走強，凡拓數創走出20cm2連板，此前福萊新材回封漲停，漢威科技、豪恩汽電漲超10%，海天瑞聲、宇樹科技、華依科技等漲幅靠前。
+
+---
+
+### 2026-11-23 11:05:09  #國際
+
+【以情報部門警告：打擊伊朗或導致多戰線爆發衝突】據以色列第12頻道電視臺22日報道，以色列情報機構近日警告稱，以色列如果打擊伊朗或導致多條戰線上同時爆發衝突。據報道，以色列在等待美國總統特朗普就伊朗問題作出決定的同時也在密集地秘密討論各種方案。在上週一次小範圍討論中，以色列軍事情報部門曾發出警告稱，以色列若打擊伊朗，或導致在黎巴嫩、敘利亞和加沙地帶的多條戰線同時爆發衝突，而這與看守政府總理內塔尼亞胡所設想的對伊實施“僅持續數天的定點打擊”計劃不符。報道還說，以軍總參謀長扎米爾22日在視察以軍南部司令部時表示，以軍需要增加兵力，以應對顯著增大的作戰挑戰。（新華社）
+
+---
+
+### 2026-11-23 11:05:02  #其他
+
+【Bernstein：未來三年石油市場將轉為供應過剩】Bernstein稱，隨著供應增長超過需求，未來三年全球石油市場將再次出現供應過剩，布倫特原油均價2027年料降至每桶80美元，2028年降至75美元。Neil Beveridge等分析師在11月23日的一份報告中寫道，今年美伊戰爭期間出現了約130萬桶/日的供應缺口，主要透過經合組織和中國減少戰略石油儲備得以彌補。“我們預計這種情況將在2027年急劇逆轉，隨著供應增長超過需求，屆時將出現超過250萬桶/日的過剩供應，這種情況將持續到本十年末，”他們表示。“2027年的過剩供應可能接近10億桶，但其中很大一部分應該可以透過戰略石油儲備重建和海上石油庫存增加來吸收”。
+
+---
+
+### 2026-11-23 11:04:43  #MKT News #WTI #Brent
+
+South Korea’s finance minister expects inflation to ease in 2027 as oil prices stabilize. Facilities investment is forecast to grow about 8% in 2026, the fastest pace in five years.
+
+---
+
+### 2026-11-23 11:04:26  #宏觀 #國際
+
+韓國財政部長：2026年設施投資預計增長約8%，為五年來最高水平。
+
+---
+
+### 2026-11-23 11:03:55  #其他
+
+【賈躍亭被強制執行50元】企查查APP顯示，近日，賈躍亭新增一條被執行資訊，執行標的50元。
+
+---
+
+### 2026-11-23 11:03:32  #MKT News
+
+South Korea's finance minister: External risks remain elevated, and uncertainty persists over AI regulation.
+
+---
+
+### 2026-11-23 11:03:21  #公司
+
+【聯想創投入股全光時代 後者含AI及積體電路晶片業務】企查查APP顯示，近日，深圳全光時代科技有限公司發生工商變更，新增上海聯想未來創業投資合夥企業（有限合夥）等為股東，同時註冊資本增至111.67萬元。企查查資訊顯示，該公司成立於2026年4月，經營範圍包含積體電路晶片設計及服務；光電子器件銷售；積體電路晶片及產品銷售；人工智慧硬體銷售等。
+
+---
+
+### 2026-11-23 11:02:40  #市場
+
+隔夜SHIBOR報1.2620%，上漲0.08個基點。7天SHIBOR報1.3730%，上漲1.10個基點。3個月SHIBOR報1.4000%，上漲0.00個基點。
+
+---
+
+### 2026-11-23 11:02:34  #其他
+
+【啟元機器人戰略合作郵電器材消費電子事業部，新任COO趙剛亮相】近日，啟元機器人與郵電器材消費電子事業部簽署戰略合作備忘錄。雙方將發揮啟元機器人在具身智慧產品研發、生產製造方面的優勢，以及郵電器材在智慧終端領域的全國渠道網路、線上線下終端運營和交付服務能力，共建人形機器人線下體驗、零售銷售、履約交付一體化體系，進一步拓展啟元機器人商業化佈局。（新浪科技）
+
+---
+
+### 2026-11-23 11:02:34  #市場 #焦點
+
+丁二烯橡膠連續主力合約日內跌6%，現報14640.00元。
+
+---
+
+### 2026-11-23 11:01:54  #MKT News
+
+South Korea’s finance minister expects GDP growth to exceed 3% in 2026. Volatility in the semiconductor industry could amplify swings in the broader economy.
+
+---
+
+### 2026-11-23 11:01:52  #公司
+
+【中國石化在北海成立油氣作業公司 註冊資本8億】天眼查App顯示，近日，中石化（北海）油氣作業有限公司成立，法定代表人為朱晨，註冊資本8億元人民幣，經營範圍含海洋天然氣開採、海洋石油開採、礦產資源勘查等。股東資訊顯示，該公司由中國石油化工股份有限公司全資持股。
+
+---
+
+### 2026-11-23 11:01:29  #央行 #國際
+
+印尼央行：印尼 10 月份貨幣供應量（M2）同比增長 9.3%，9 月份為增長 8.5%。
+
+---
+
+### 2026-11-23 11:00:33  #國際
+
+印尼股市因MSCI與印尼總統普拉博沃會晤報道收復失地。
+
+---
+
+### 2026-11-23 11:00:12  #MKT News #Important #Market Regions #Emerging Markets
+
+【South Korea preparing to activate stock market stabilization fund, finance minister says】South Korea is preparing to activate its stock market stabilization fund and has other contingency measures ready, Deputy Prime Minister and Finance Minister Lee Hyung-il said, without specifying when the fund might be deployed. The announcement followed an emergency meeting of financial authorities to assess the risk of a sharp market selloff. The government will also conduct a three-month intensive monitoring drive against illegal short selling. Lee said the government favors stepped-up monitoring and enforcement over additional short-selling restrictions.
+
+---
+
+### 2026-11-23 11:00:08  #市場 #國際
+
+泰國SET指數開盤下跌0.6%，報1445.19點。
+
+---
+
+### 2026-11-23 11:00:00  #MKT News #Market Regions #Greater China #CSI300 #Impact bullish
+
+China’s A-share healthcare services stocks jumped, with Aoyang Health hitting the 10% daily limit. Porton Pharma Solutions, Wanbang Biopharmaceuticals, Novogene, GemPharmatech and Hongbo Pharma also rose.
+
+---
+
+### 2026-11-23 10:59:59  #公司 #市場
+
+【主力資金監控：長鑫科技淨賣出超6億】今日早盤主力資金淨流入銀行、鐵路公路、交通運輸等板塊，淨流出電子、半導體、計算機等板塊，其中電子板塊淨流出超54億元。個股方面，九陽股份主力資金淨買入超8億元位居首位，新易盛、中際旭創、貴州茅臺獲主力資金淨流入居前；長鑫科技遭淨賣出超6億元，冰山冷熱、浪潮資訊、比亞迪資金淨流出額居前。
+
+---
+
+### 2026-11-23 10:59:30  #MKT News #Market Regions #Emerging Markets
+
+【MSCI open to alternatives to avoid two-level downgrade of Indonesia’s stock market】MSCI CEO Henry Fernandez told Indonesian President Prabowo Subianto that the index provider is open to alternatives to downgrading Indonesia’s market classification by two levels, people familiar with the matter said. In a call on Nov. 10 arranged by former Bridgewater Associates founder Ray Dalio, Fernandez said MSCI would advise Indonesian officials on steps to meet its standards, including removing politically connected members from the Financial Services Authority board, addressing conflicts of interest, improving investor communications and setting clearer rules for highly concentrated share ownership. MSCI also wants greater transparency around LQ45 index constituent review criteria and timing.
+
+---
+
+### 2026-11-23 10:59:07  #公司 #市場
+
+【醫療服務板塊短線拉昇，澳洋健康漲停】醫療服務板塊短線拉昇，澳洋健康漲停，博騰股份、萬邦醫藥、諾禾致源、藥康生物、泓博醫藥等紛紛走高。
+
+---
+
+### 2026-11-23 10:58:22  #國際
+
+【中鎢線上：鎢粉價格暫穩，10月出口環比增736.8%】據中鎢線上整理海關總署資料，2026年10月份，中國鎢製品出口量（不含硬質合金刀具與滷鎢燈）為852.59噸，同比減少18.13%，環比減少17.23%；出口金額11.02億元，同比增長131.13%，環比減少14.18%。其中，出口鎢粉100.50噸（韓國100噸，泰國500千克），環比增長736.80%，同比減少36.36%；碳化鎢粉141.41噸（韓、德、日等），同比減少9.63%，環比增長39.04%。三氧化鎢、仲鎢酸銨、鎢酸鈉、鎢廢料及碎料本月均無出口記錄。
+
+---
+
+### 2026-11-23 10:57:52  #其他
+
+【昂拓生物完成5500萬美元B輪融資】11月23日，據弘暉基金訊息，昂拓生物（Sanrise Thera）宣佈已經完成5500萬美元的B輪融資。本輪融資由弘暉基金和龍磐投資聯合領投，多家業內知名機構和產業資本跟投。同時，現有股東杏澤資本及其他老股東繼續支援。行遠致同在A輪融資之後本輪繼續擔任了昂拓生物的牽頭財務顧問。
+
+---
+
+### 2026-11-23 10:57:25  #公司 #觀點
+
+【小摩：名創優品第三季業績出現正面轉折，H股目標價降至28港元】摩根大通發表研報指，名創優品第三季業績出現正面轉折：中國門店升級帶動同店銷售，利潤率惡化速度亦終於放緩。集團第三季收入同比增長14%至66億元，高於管理層低十位數指引。主要正面驚喜是經調整經營利潤率優於預期，中國銷售及同店銷售改善、門店升級為主要動力。經調整經營利潤率由2026年第二季的13.6%升至15.1%，同比跌幅收窄至2.6個百分點(第二季同比收窄2.9個百分點)。公司由門店數量增長轉向門店質素及營運的策略初見成效(第三季淨關閉9間店)，令人鼓舞。該行維持名創優品“增持”評級，但將2026至2028年經調整純利預測(撇除匯兌影響)下調8%至18%，分別至26億元、29億元及31億元，反映對海外增長及盈利能力更審慎。基於不變的2027年預測市盈率10倍，該行將名創優品H股目標價由32港元降至28港元，ADR目標價由16美元降至14美元。該行預期2027年起利潤率有望企穩，並預測2026至2028年收入及每股盈利錄中至高單位數增長。
+
+---
+
+### 2026-11-23 10:55:54  #MKT News #Important #Star Stocks #NVIDIA #Market Themes #Magnificent 7 #NVDA.O
+
+Trump: I hope NVIDIA's board will rehire Jensen Huang. It would be best for the company and for the United States.
+
+---
+
+### 2026-11-23 10:55:30  #公司 #焦點 #國際
+
+【美國總統特朗普：我希望英偉達董事會能重新聘用黃仁勳】美國總統特朗普在社交媒體上發文表示：我希望英偉達董事會能重新聘用黃仁勳。這對公司而言是最好的安排，對美國來說也是如此。
+
+---
+
+### 2026-11-23 10:55:08  #焦點 #國際
+
+美國總統特朗普：希望英偉達董事會重新聘請黃仁勳；這對公司和美國都最為有利。
+
+---
+
+### 2026-11-23 10:55:05  #市場 #焦點
+
+丁二烯橡膠連續主力合約日內跌5%，現報14805.00元。
+
+---
+
+### 2026-11-23 10:54:54  #MKT News #Market Themes #AI Revolution #Copper #Impact bearish #DXY #Impact bullish #S&P500
+
+【AI stock selloff clouds demand outlook, copper falls in Asian trade】Copper fell in Asian morning trade as an AI stock selloff raised concerns about future demand, ANZ Research analysts said. AI expansion requires large data centers and upgraded power grids, both of which are copper-intensive. A stronger dollar also weighed on sentiment by making the metal more expensive for buyers using other currencies. Three-month LME copper fell 1.74%, slipping below $12,000 a ton.
+
+---
+
+### 2026-11-23 10:54:49  #國際
+
+【民主黨獲得眾議院至少258個席位 創1992年以來多數黨最高】美國眾議院民主黨人贏得了自1992年以來最大的勝利，其在本屆中期選舉中已鎖定了至少258個席位，距離過半數的218席超出至少40個席位。目前還有四場眾議院選舉結果尚未確定，明尼蘇達州和田納西州還將決出一個席位，路易斯安那州預計在12月公佈剩下兩個席位的歸屬。眾議院共有435個席位，目前民主黨已獲得的258席，創下1992年以來多數黨取得席位的最高紀錄。與此同時，民主黨在參議院選舉中也獲得了多數席位，贏得了56席，較半數多出6席。這些席位優勢將在未來兩年成為民主黨制衡共和黨及其總統特朗普的有力籌碼。目前，民主黨人正著手製定一項為期100天的議程，旨在解決美國民眾的生活成本問題，同時該黨還計劃在未來兩年對特朗普提出一系列廣泛的監督調查。
+
+---
+
+### 2026-11-23 10:54:20  #MKT News #Important
+
+MSCI CEO Henry Fernandez told Indonesian President Prabowo in a recent direct exchange that MSCI was willing to consider alternatives to a two-step downgrade of Indonesia’s equity market classification, according to people familiar with the matter.
+
+---
+
+### 2026-11-23 10:53:59  #公司 #市場
+
+【抗流感板塊持續走弱，太龍藥業跌停】抗流感板塊持續走弱，太龍藥業跌停，新產業、金迪克、漢商集團、通化金馬、易瑞生物、達嘉維康等跟跌。
+
+---
+
+### 2026-11-23 10:53:48  #公司 #市場
+
+【LED板塊震盪走弱，木林森跌停】LED板塊震盪走弱，木林森跌停，聚石化學、三佳科技、三安光電、華天科技、愛克股份、ST長方等跟跌。
+
+---
+
+### 2026-11-23 10:53:11  #觀點 #國際
+
+【花旗：印尼保住新興市場地位機率約五成】花旗分析師認為，印尼能否保留新興市場身份的機率接近對半開，預計明晟（MSCI）或將在明年 1 至 2 月，就改革進展與印尼政府立場釋出最新訊息。分析師Ferry Wong在研報中寫道：我們接觸的客戶大多認為，若印尼被下調至前沿市場或是獨立市場，有失公允。首爾、東京的投資者認為印尼的治理水平已有改善。研報提到，客戶認為自 MSCI 在 10 月 15 日釋出宣告之後，印尼已經落實問責，對協同交易相關責任人處以處罰、發起訴訟。花旗認為，罰款、交易禁令以及刑事指控提高了市場操縱成本，做市商後續開展協同交易的難度會上升。投資方面，花旗在銀行板塊首選 BBCA，其次是 BBNI、BRIS；同時看好阿斯特拉國際（Astra International）的股東回報。
+
+---
+
+### 2026-11-23 10:51:11  #其他
+
+塔塔鋼鐵與阿波羅輪胎合資專案目標產能為1550萬噸。
+
+---
+
+### 2026-11-23 10:50:49  #MKT News #Important #Commodities #Industrial Metals #Copper #Impact bearish
+
+LME three-month copper fell 1.74%, below $12,000.
+
+---
+
+### 2026-11-23 10:50:46  #公司
+
+【18只主動ETF申贖清單釋出 茅臺、美的、寧德位居重倉股前三】在申贖清單所有778只股票中，重倉股方面，按清單持倉估算規模排序，貴州茅臺、美的集團、寧德時代位列前三，分別約為7.85億元、5.80億元和5.27億元。從配置ETF家數看，寧德時代獲12家ETF配置居首，中國石油、美的集團均獲11家ETF配置。按行業板塊市值持倉比例看，銀行板塊持倉比例達13.5%，硬體裝置為8.11%，食品飲料為6.93%。
+
+---
+
+### 2026-11-23 10:50:46  #MKT News #Market Regions #Japan & APAC
+
+【South Korea's finance minister to clarify Monday whether stock stabilization fund will be activated】South Korea's presidential office said Finance Minister Lee Hyung-il will hold a news conference Monday to clarify whether regulators will activate the so-called stock market stabilization fund after a recent plunge in shares.
+
+---
+
+### 2026-11-23 10:50:33  #其他 #焦點
+
+交易員稱，亞洲信用違約互換利差至少擴大1個基點，創三週新高。
+
+---
+
+### 2026-11-23 10:50:21  #公司
+
+【谷歌AI搜尋變現受阻 蘋果服務業務收入增長也隨之放緩】11 月 23 日訊息，據報道，蘋果與谷歌達成的搜尋合作協議，帶來的收益已不如從前。如今使用者的搜尋習慣已經改變，導致市場格局生變。
+
+---
+
+### 2026-11-23 10:50:07  #央行 #公司 #市場 #觀點 #國際
+
+【海通期貨：美股連續調整迫使機構減持流動性最好的資產騰挪倉位，黃金被動拋售】加息路徑上修之外，流動性成為當前更直接的定價變數。美股連續調整迫使機構減持流動性最好的資產騰挪倉位，黃金被動拋售，ETF贖回與期貨多頭減倉形成負反饋，價格進入“跌幅本身即利空”的階段，基本面利多暫時失效。央行購金與儲備多元化仍在，但在此類流動性驅動的下跌中難以形成支撐。8個交易日金價連失4000至3600五道整數關口，較年內高點回撤超36%。COMEX白銀需留心後續現貨需求的超預期變化帶來的交割潮可能對盤面產生的影響，關注紐約銀持倉變化。COMEX黃金和白銀的預期價格區間調整為3400—3600美元和40—44美元。流動性主導階段不宜以估值判斷底部，建議觀望為主，切忌逆勢抄底。近期需要密切關注美股流動性與中東局勢變化；中長線角度來看，央行購金與去美元化敘事未破，但中信證券等機構提示本輪上行啟動時點後移、幅度弱於此前，現貨端及遠月建議繼續觀望。(海通期貨)
+
+---
+
+### 2026-11-23 10:49:43  #MKT News #Hang Seng Index #Impact bearish
+
+The HSI fell below 22,000 intraday, with PCB, chip and EV stocks among the biggest decliners.
+
+---
+
+### 2026-11-23 10:49:36  #國際
+
+【韓國財長稱隨著推出措施穩定股市 投資者信心有望改善】韓國財政經濟部長官李炯日在記者會上表示，在市場波動加劇之際，政府已明確表明穩定股市的決心，預計投資者情緒將有所改善。政府將研究啟用股市穩定基金所需的程式。將在觀察市場狀況後決定更具體的措施。關於賣空規定，李炯日表示，韓國的監管規定比其他市場更嚴格。將重點監控任何非法賣空行為。無法對匯率水平發表評論，但如果經常專案盈餘持續，匯率走勢可能會更加貼近基本面。預計今年國內生產總值(GDP)增速將處於3%區間的較高水平；從技術上講，增速達到4%也並非沒有可能。2027年將延續穩健增長趨勢；預計全球油價保持穩定，通脹將有所緩解。包括人工智慧(AI)行業監管、地緣政治問題和全球利率高企在內的外部風險非常高；晶片行業的波動可能會蔓延至宏觀經濟。將於本週公佈加強電動汽車行業的措施。從明年起，將經濟增長預測的釋出頻率由每年兩次增至三次。
+
+---
+
+### 2026-11-23 10:48:37  #公司
+
+【阿里巴巴、傑華特等入股華科致芯創投企業】企查查APP顯示，近日，上海華科致芯創業投資合夥企業（有限合夥）發生工商變更，新增阿里巴巴關聯公司杭州灝月企業管理有限公司、傑華特、廣汽集團全資子公司廣汽資本有限公司等為合夥人，同時出資額增至11.14億元。企查查資訊顯示，該企業成立於2025年，經營範圍包含創業投資（限投資未上市企業）。
+
+---
+
+### 2026-11-23 10:48:22  #國際
+
+美國地質調查局：萬那杜地區發生6.5級地震。
 
 ---
 
@@ -5540,1218 +6272,5 @@ Rosatom CEO: Iran-Russia ties remain firm despite external pressure.
 ### 2026-11-22 06:50:47  #國際
 
 巴林外交部：保留採取一切必要措施維護國家主權、保障本國公民及在巴林居住者安全的權利。
-
----
-
-### 2026-11-22 06:50:32  #國際
-
-巴林外交部：拒絕伊朗革命衛隊為其行為所找的藉口，事實證明，其攻擊目標是純粹的民用工業設施。
-
----
-
-### 2026-11-22 06:36:43  #公司 #國際
-
-以色列未來黨表示，以色列反對派領導人艾森科特已下令明天開始與利庫德集團進行馬拉松式談判，以期在組建政府問題上取得突破。
-
----
-
-### 2026-11-22 06:28:06  #國際
-
-美國國家航空航天局：SpaceX龍飛船從國際空間站任務35返回。
-
----
-
-### 2026-11-22 06:25:10  #國際
-
-【斡旋之際互襲未停 美伊仍陷“不戰不和”僵局】21日，美國和伊朗相繼釋放和談訊號。特朗普稱尋求與伊朗達成永久性協議，伊朗副外長則證實調解方卡達代表團到訪德黑蘭，推動透過外交途徑解決與美國的爭端。與此同時，美伊在中東多地摩擦不斷。分析認為，短期內美伊大規模戰事重啟的可能性有所下降，但雙方能否透過談判打破當前“不戰不和”的僵局仍有待觀察。（央視新聞）
-
----
-
-### 2026-11-22 06:20:18  #國際
-
-英國首相伯納姆與荷蘭首相耶滕承諾繼續密切合作，為烏克蘭提供其所需的支援。
-
----
-
-### 2026-11-22 06:18:03  #其他
-
-【葉門政府軍稱繼續打擊胡塞武裝目標】當地時間21日晚間，葉門政府軍表示，政府軍在代號為“葉門黎明”的軍事行動中，繼續打擊胡塞武裝目標。過去24小時內，政府軍共實施816次軍事行動，造成149名胡塞武裝人員死傷。同一天，葉門胡塞武裝方面稱，沙特主導的多國聯軍對葉門荷臺達國際機場實施了三次空襲。（央視新聞）
-
----
-
-### 2026-11-22 06:17:48  #其他
-
-唐寧街發言人：首相伯納姆在阿姆斯特丹會見了荷蘭首相耶滕。
-
----
-
-### 2026-11-22 06:09:13  #MKT News
-
-Dragon has splashed down, completing SpaceX’s 35th commercial resupply mission to the International Space Station.
-
----
-
-### 2026-11-22 06:08:24  #公司 #國際
-
-墨西哥逮捕販毒集團頭目後，美國大使館釋出警報，敦促在墨西哥錫那羅亞州的美國公民保持警惕。
-
----
-
-### 2026-11-22 06:05:16  #其他
-
-SpaceX：龍飛船濺落海面已確認，SpaceX完成第35次國際空間站商業補給服務任務。
-
----
-
-### 2026-11-22 06:02:47  #MKT News
-
-SpaceX: All four main parachutes on the Dragon capsule deployed successfully.
-
----
-
-### 2026-11-22 06:02:11  #其他
-
-SpaceX：龍飛船的四個主降落傘已展開。
-
----
-
-### 2026-11-22 06:01:53  #國際
-
-伊朗總統佩澤希齊揚承認該國形勢艱難，稱“說實話，情況沒那麼好”，並敦促官員正視問題，而不是假裝一切正常。
-
----
-
-### 2026-11-22 05:50:04  #國際
-
-一架隸屬於美國空軍的第五代隱形戰鬥機F-35在阿聯酋上空發出緊急訊號。
-
----
-
-### 2026-11-22 05:43:45  #MKT News #Commodities #Energy #WTI #Impact bullish #Brent
-
-Houthi forces said the only threat to Mecca comes from the Saudi regime, accusing Saudi Arabia of spreading false claims that the region is under threat. They said their operations target Saudi oil facilities and military bases.
-
----
-
-### 2026-11-22 05:43:01  #其他
-
-胡塞武裝：除沙特外，麥加不存在任何威脅。沙特聲稱麥加地區存在威脅，是在散佈彌天大謊。我們的行動針對其石油設施和軍事基地。
-
----
-
-### 2026-11-22 05:34:54  #MKT News
-
-SpaceX said the Dragon cargo service module had been jettisoned and the nose cone closed. Splashdown is expected in about 32 minutes.
-
----
-
-### 2026-11-22 05:34:46  #MKT News
-
-A Saudi-led coalition said it intercepted and destroyed a missile launched by Yemen’s Houthis toward the western region.
-
----
-
-### 2026-11-22 05:33:43  #其他
-
-SpaceX：龍飛船的貨運服務艙已完成分離拋棄，鼻錐艙已經關閉。預計約32分鐘後濺落海面。
-
----
-
-### 2026-11-22 05:29:52  #其他
-
-沙特領導的聯軍：攔截並摧毀了葉門胡塞武裝向西部地區發射的導彈。
-
----
-
-### 2026-11-22 05:24:54  #國際
-
-特朗普釋出了與俄羅斯總統普京的合影，並評論：我的朋友。
-
----
-
-### 2026-11-22 05:23:58  #MKT News
-
-Bahrain’s Interior Ministry issued a notice lifting the danger alert.
-
----
-
-### 2026-11-22 05:14:09  #MKT News
-
-【Trump orders federal contractors to notify White House of congressional requests】U.S. President Donald Trump signed an executive order Friday requiring federal contractors to notify the White House when lawmakers seek their communications records and to coordinate with it on responses. The order comes as the White House prepares for investigations after Democrats take control of Congress early next year. Noncompliant contractors could have their contracts terminated or lose eligibility for future government work. The order invokes executive privilege, which allows presidents to withhold certain internal communications from Congress, courts and the public.
-
----
-
-### 2026-11-22 05:10:53  #央行 #焦點 #國際
-
-俄羅斯正式允許交易所在獲得央行批准後開展加密貨幣交易。
-
----
-
-### 2026-11-22 05:01:59  #MKT News #WTI #Impact bullish #Brent
-
-CENTCOM: Nov. 21 marks the 130th day of the U.S. blockade of Iran; U.S. forces have prevented Iran’s Islamic Revolutionary Guard Corps from exporting billions of dollars’ worth of crude oil.
-
----
-
-### 2026-11-22 05:00:52  #國際
-
-特朗普釋出頭戴“否決”字樣的帽子的個人照片。
-
----
-
-### 2026-11-22 05:00:05  #MKT News #XAUUSD #Impact mixed #WTI #S&P500
-
-【Zelenskiy hints next round of peace talks could take place during G20 summit】The U.S. has proposed holding the next round of trilateral peace talks before Christmas, the Washington Post reported, citing Ukrainian President Volodymyr Zelenskiy as saying he agreed and that an early deal would be preferable. Zelenskiy suggested talks could take place during the G20 summit in Miami in mid-December. U.S. President Donald Trump has invited Russian President Vladimir Putin but not Zelenskiy; Germany urged Trump to invite Zelenskiy, saying Ukraine’s future must not be decided without its participation. The Kremlin has not confirmed whether Putin will attend. Trump hopes to announce a peace deal at the summit, but the timeline appears unlikely given Russia’s hardline stance and an increase in Russian and Ukrainian airstrikes, the report said.
-
----
-
-### 2026-11-22 04:58:16  #國際
-
-美國中央司令部：11月21日星期六是美國對伊朗實施封鎖的第130天，行動阻止了伊朗革命衛隊出口價值數十億美元的原油。
-
----
-
-### 2026-11-22 04:51:32  #MKT News
-
-Saudi Civil Defense: The danger in the Mecca region has passed.
-
----
-
-### 2026-11-22 04:47:57  #其他
-
-巴林國防軍：防空擊落造成的彈片導致物資損壞，無人員傷亡。
-
----
-
-### 2026-11-22 04:47:08  #MKT News
-
-Bahrain Defence Force: Debris from an air defense interception caused property damage; no casualties were reported.
-
----
-
-### 2026-11-22 04:46:38  #MKT News #Important #WTI #Impact bullish #XAUUSD #DXY
-
-CBS: Iran launched another wave of attacks, but U.S. forces and military assets in the region suffered no casualties or damage, a U.S. official said.
-
----
-
-### 2026-11-22 04:45:25  #MKT News
-
-Saudi Civil Defense issued a danger alert for the Makkah region.
-
----
-
-### 2026-11-22 04:45:18  #國際
-
-巴林國防軍：防空系統攔截了多起伊朗空中襲擊。
-
----
-
-### 2026-11-22 04:43:44  #MKT News
-
-Sirens sound in Jeddah, Saudi Arabia.
-
----
-
-### 2026-11-22 04:43:39  #其他
-
-沙特民防部門就麥加地區潛在威脅釋出警告。
-
----
-
-### 2026-11-22 04:42:53  #焦點 #國際
-
-美國官員：伊朗發動新一輪襲擊，但我方在該地區的部隊和軍事資產未遭人員傷亡或損失。
-
----
-
-### 2026-11-22 04:42:40  #其他
-
-馬斯克：早該再次探測天王星了！我們確實需要質量高得多的影像。
-
----
-
-### 2026-11-22 04:41:53  #MKT News #Brent #Impact bullish #XAUUSD #DXY
-
-Jordan and the six Arab states of the Gulf Cooperation Council condemned Iran’s attack on a civilian industrial facility in Bahrain on Saturday, warning it threatens regional security and violates international law.
-
----
-
-### 2026-11-22 04:41:43  #MKT News
-
-Bahrain’s air defense systems successfully intercepted an Iranian attack, the Bahrain Defence Force says.
-
----
-
-### 2026-11-22 04:35:28  #國際
-
-約旦和海灣合作委員會六個阿拉伯國家週六譴責伊朗襲擊巴林一處民用工業設施，警告此次打擊威脅地區安全並違反國際法。
-
----
-
-### 2026-11-22 04:34:12  #MKT News
-
-Bahrain’s Interior Ministry has issued another alert over a potential threat.
-
----
-
-### 2026-11-22 04:31:37  #其他
-
-特斯拉車主釋出“FSD V15中全新的FSD視覺化介面”。
-馬斯克轉發並評論：就像GTA。
-
----
-
-### 2026-11-22 04:18:30  #MKT News
-
-Bahrain's Interior Ministry issues notice lifting the alert.
-
----
-
-### 2026-11-22 04:18:10  #焦點 #國際
-
-【伊朗方面稱美軍“愛國者”導彈擊中巴林平民區】當地時間21日晚，伊朗方面訊息稱，一枚從美國第五艦隊軍事基地發射、原定用於攔截任務的“愛國者”導彈，墜落在了巴林的一處居民區。（央視新聞）
-
----
-
-### 2026-11-22 04:16:27  #MKT News #WTI #Impact bullish #XAUUSD #DXY
-
-Iran's Islamic Revolutionary Guard Corps said its actions were in response to continued U.S. aggression and violations of Iranian airspace.
-
----
-
-### 2026-11-22 04:13:40  #MKT News #WTI #Impact bullish #Brent #XAUUSD
-
-Iran's Revolutionary Guard said it attacked two U.S. Patriot air-defense radars at a base in Bahrain.
-
----
-
-### 2026-11-22 04:13:13  #國際
-
-伊朗革命衛隊：襲擊了巴林基地的兩座美國愛國者防空雷達。
-
----
-
-### 2026-11-22 04:12:59  #MKT News #Market Regions #Europe & UK
-
-【Ukraine, UK sign deal for Britain to produce strike drones for Ukraine】Ukraine’s medium- and long-range strike drones will be produced in the UK under a joint production agreement signed by the two countries’ defense ministers. The UK will fund production of combat-proven drones for Ukraine’s armed forces, with British manufacturing capacity set to help scale output. The countries also agreed to accelerate delivery of Lightweight Multirole Missiles, which are critical for intercepting jet-powered Shahed drones.
-
----
-
-### 2026-11-22 04:06:47  #國際
-
-【巴林稱一處民用工業設施遭伊朗襲擊】巴林內政部21日晚在社交媒體上說，該國一處民用工業設施當天遭伊朗襲擊，引發火災。初步資訊顯示，襲擊造成財產損失，暫無人員傷亡報告。 巴林內政部說，當地民防部門正在採取措施控制火勢。（新華社）
-
----
-
-### 2026-11-22 04:04:14  #其他
-
-Kraken：已獲悉Cyber-Optimism充幣通道出現故障，相關充值可能延遲；其餘充值渠道執行正常。
-
----
-
-### 2026-11-22 03:45:21  #其他
-
-【沙特主導的多國聯軍稱攔截並摧毀一架來襲無人機】當地時間21日，沙特主導的多國聯軍發言人在社交平臺上發文表示，聯軍已攔截並摧毀一架由葉門胡塞武裝向沙特利雅得地區發射的無人機。胡塞武裝方面對此暫無回應。（央視新聞）
-
----
-
-### 2026-11-22 03:42:52  #MKT News #Important #WTI #Impact bullish #Brent #XAUUSD
-
-【Iran’s IRGC strikes two U.S. bases in Bahrain】Iranian reports said the IRGC struck two U.S. military bases in Bahrain on the evening of the 21st local time. Bahrain’s Interior Ministry said an Iranian attack also set fire to a civilian facility, with civil defense teams responding.
-
----
-
-### 2026-11-22 03:40:26  #焦點 #國際
-
-【伊朗襲擊美國在巴林的兩個軍事基地】伊朗革命衛隊週六襲擊了美國在巴林的兩個軍事基地，以報復德黑蘭所稱的美方敵對行動。襲擊目標是謝赫伊薩空軍基地和朱法爾的美國海軍設施。目前尚不清楚損失或傷亡情況。巴林內政部報告稱，伊朗的一次襲擊擊中了一處民用工業設施，引發火災並造成財產損失，但無人員受傷。目前尚不清楚這些事件是否有關聯。
-
----
-
-### 2026-11-22 03:38:43  #MKT News
-
-【U.S. senator says Pentagon restrictions on Canada mainly target think-tank events and social engagements】A Republican senator said Saturday that Pentagon restrictions on Canada mainly target U.S. military officials’ participation in think-tank events and social engagements, not military operations or intelligence sharing, AP reported. Canada’s defense minister said military cooperation remains “business as usual.” The Washington Post reported Friday that Defense Secretary Hegseth circulated a classified memo last week imposing new limits on U.S.-Canada military cooperation. Relations between the longtime allies are under strain from Trump’s trade war and repeated threats to make Canada the 51st U.S. state.
-
----
-
-### 2026-11-22 03:35:54  #MKT News #WTI #Impact bullish #XAUUSD #DXY
-
-Iran's Revolutionary Guard said an F-16 had squawked 7700, the international emergency code, contradicting a denial by the U.S. military.
-
----
-
-### 2026-11-22 03:34:55  #國際
-
-伊朗革命衛隊稱襲擊了巴林境內的兩處美軍基地。
-
----
-
-### 2026-11-22 03:34:35  #MKT News #Important #DXY #Impact bullish #XAUUSD #WTI
-
-Iran’s Revolutionary Guards said they attacked two U.S. bases in Bahrain, Fars News Agency reported.
-
----
-
-### 2026-11-22 03:33:02  #國際
-
-巴林：民用工業設施遭襲，引發火災。火災是伊朗攻擊引發。
-
----
-
-### 2026-11-22 03:21:05  #MKT News #Brent #Impact bullish #XAUUSD #DXY
-
-Bahrain’s Interior Ministry said a civilian industrial facility was attacked amid what it called Iran’s blatant aggression, sparking a fire. Civil Defence is working to contain the blaze. Initial reports indicate material damage, with no casualties reported.
-
----
-
-### 2026-11-22 03:16:34  #MKT News #XAUUSD #Impact bullish #DXY #EURUSD #Impact bearish
-
-【Russian cargo ship hit by drone in Baltic Sea; Finland tightens air and maritime controls】The Russian cargo ship Sparta II, bound for the Russian exclave of Kaliningrad, was hit by a drone and caught fire on Saturday in the Gulf of Finland before drifting into Finnish waters. Finland’s armed forces said the vessel was damaged in international waters west of Russia’s Gogland Island. A Finnish military spokesperson said Ukraine was likely behind the attack, but the motive was unclear. Finland imposed temporary air and maritime restrictions in the eastern Gulf of Finland to enable drone interception if necessary and protect public safety. The ship has anchored and its crew is being evacuated. Finland’s Border Guard said the cargo was unknown but could include military supplies. The U.S. Treasury said the vessel belongs to a company providing logistics services to the Russian Defence Ministry and is under U.S. sanctions.
-
----
-
-### 2026-11-22 03:12:18  #其他
-
-葉門無人機襲擊在利雅得引發了數聲爆炸。
-
----
-
-### 2026-11-22 03:11:13  #MKT News #Commodities #Energy
-
-Elon Musk said the broad view that solar power will be the energy source of the future is correct. Generating power and building intelligence in near-Earth space and deeper space around the Sun would be much easier and offer far greater scope to scale. Part of the Moon could eventually become a “compute substrate” made of silicon solar panels and aluminum radiators, with Mercury likely next.
-
----
-
-### 2026-11-22 03:03:13  #焦點 #國際
-
-美國軍隊在巴林的第五艦隊基地遭到襲擊。
-
----
-
-### 2026-11-22 02:57:57  #MKT News
-
-UAE President Sheikh Mohammed bin Zayed met U.S. Homeland Security Secretary Markwayne Mullin in Abu Dhabi to discuss regional developments and related efforts.
-
----
-
-### 2026-11-22 02:53:04  #MKT News
-
-Musk: Put simply, one important benefit of a proof of the Riemann hypothesis so far is that it removes the conditional caveats from other mathematical theorems that depend on it. It is also another remarkable achievement by superintelligence.
-
----
-
-### 2026-11-22 02:50:39  #其他
-
-馬斯克：對黎曼證明（迄今為止）實用性的簡單解釋是，它消除了其他依賴該證明的數學定理的條件性。當然，這也是超級智慧實現的又一件令人驚歎的事。
-
----
-
-### 2026-11-22 02:45:58  #MKT News #Market Regions #Japan & APAC #Nikkei 225 #Impact bearish
-
-Japan has told defense contractors that weapons procurement may be cut, Nikkei reports.
-
----
-
-### 2026-11-22 02:44:51  #國際
-
-日本已通知承包商武器採購可能被削減。
-
----
-
-### 2026-11-22 02:44:39  #MKT News #Important #Market Regions #Japan & APAC
-
-According to Nikkei, Japan is considering scaling back missile and warship procurement.
-
----
-
-### 2026-11-22 02:43:52  #其他
-
-芬蘭邊防警衛隊：涉事船隻仍在燃燒，可見明火。
-
----
-
-### 2026-11-22 02:43:37  #國際
-
-芬蘭邊防警衛隊：一艘俄羅斯救援船參與救援工作。
-
----
-
-### 2026-11-22 02:42:58  #國際
-
-日本考慮減少導彈和軍艦採購。
-
----
-
-### 2026-11-22 02:42:46  #MKT News
-
-The vessel is still burning, with flames visible. A Russian rescue vessel has arrived and is assisting with the rescue operation, Finland's Border Guard says.
-
----
-
-### 2026-11-22 02:39:04  #MKT News
-
-The crew of a distressed Russian cargo ship have been evacuated to another Russian vessel and are returning to Russia, the Finnish Border Guard said.
-
----
-
-### 2026-11-22 02:38:38  #國際
-
-【墨西哥軍方抓獲一名被美國聯邦調查局通緝的毒梟】當地時間11月21日，墨西哥國防部宣佈，該國特種部隊20日晚在錫那羅亞州成功抓獲綽號“矮子伊西德羅”的毒梟福斯托·伊西德羅·梅薩-弗洛雷斯。此人被列為美國聯邦調查局十大通緝要犯之一，美方曾懸賞500萬美元徵集線索。（央視新聞）
-
----
-
-### 2026-11-22 02:38:26  #MKT News
-
-【Mexican military captures FBI-wanted drug lord】Mexico’s Defense Ministry said special forces captured drug lord Fausto Isidro Meza-Flores, known as “El Chapo Isidro,” in Sinaloa state on the evening of Nov. 20. He was on the FBI’s Ten Most Wanted list, and the United States had offered a $5 million reward for information leading to his capture.
-
----
-
-### 2026-11-22 02:37:29  #國際
-
-美國五角大樓備忘錄限制美方與加拿大軍方開展“社交活動”。
-
----
-
-### 2026-11-22 02:35:44  #其他
-
-沙特領導的聯軍：攔截並擊落葉門胡塞武裝向利雅得地區發射的無人機。
-
----
-
-### 2026-11-22 02:35:44  #MKT News #WTI #Impact bullish #Brent #DXY
-
-The Saudi-led coalition said it intercepted and destroyed a drone launched by Yemen’s Houthi militants toward the Riyadh region.
-
----
-
-### 2026-11-22 02:35:25  #MKT News #Macro & Rates #US Economy #S&P500 #Impact bearish #Dow #Nasdaq100 #Impact mixed
-
-【Trump says he will work with incoming Democrats on 10% credit card rate cap】Trump told Fox News he is willing to work with the incoming Democratic Congress to cap credit card interest rates, fulfilling a 2024 campaign pledge. A 10% cap is the leading proposal, compared with a median U.S. credit card rate of about 22.2% in an August New York Fed survey. Banks and card issuers have strongly opposed a cap, warning it could restrict credit for lower-income and weaker-credit borrowers or reduce rewards. Lack of Republican support stalled action in the previous Congress, but the proposal could regain momentum as Democrats prepare to control both chambers.
-
----
-
-### 2026-11-22 02:30:25  #國際
-
-【伊朗霍爾木茲甘省錫裡克附近海面傳出爆炸聲】當地時間21日，伊朗方面訊息稱，位於霍爾木茲甘省東部的錫裡克居民報告，幾分鐘前聽到從海面方向傳來巨大的爆炸聲。爆炸的具體原因尚不明確，但可能與向未經授權的船隻發射警告性射擊或引爆水雷有關。據悉，在過去三天裡，霍爾木茲海峽內至少有12艘未經授權的船隻觸雷爆炸，並引發了火災。（央視新聞）
-
----
-
-### 2026-11-22 02:30:12  #MKT News #WTI #Impact bullish #Brent #XAUUSD
-
-【Explosions reported off Sirik in Iran’s Hormozgan province】Residents of Sirik in eastern Hormozgan province reported hearing a loud explosion from the sea on the 21st, Iranian sources said. The cause was unclear; it may have involved warning shots at unauthorized vessels or sea mines detonating. At least 12 unauthorized vessels have reportedly struck mines and caught fire in the Strait of Hormuz over the past three days.
-
----
-
-### 2026-11-22 02:27:44  #MKT News #WTI #Impact bearish #Brent
-
-Iraq’s Security Media Cell chief said police had taken control of three key positions in the Jurf area, with the operation proceeding smoothly. Oil pipelines, major roads and strategic sites in the area have been secured.
-
----
-
-### 2026-11-22 02:25:31  #MKT News #Market Themes #The Trump Trade
-
-WHITE HOUSE: Trump met more than 20 world leaders, reached two new trade agreements and attended four major international summits during a four-day Asia trip, reaffirming U.S. alliances in the region.
-
----
-
-### 2026-11-22 02:25:00  #其他
-
-伊拉克安全媒體中心主任：傑爾夫地區的輸油管道、主要道路及重要據點已得到全面保護。
-
----
-
-### 2026-11-22 02:24:54  #其他
-
-伊拉克安全媒體中心主任：警方已接管傑爾夫地區的3個主要據點，行動正順利推進。
-
----
-
-### 2026-11-22 02:24:11  #MKT News #XAUUSD #Impact bullish #Brent #DXY
-
-【Ukraine says Crimea Bridge is a legitimate military target】Ukraine’s Defense Ministry said the Crimea Bridge, built without Kyiv’s authorization, is a route for Russian military equipment and fuel and therefore a legitimate military target. It cited the right to self-defense under Article 51 of the U.N. Charter, saying Russia had never sought Ukraine’s permission and Kyiv did not need Moscow’s permission to act. The ministry said Russia launched 148 drones and three ballistic missiles at Ukraine on the night of Nov. 21, responding to President Vladimir Putin’s Nov. 19 description of the bridge as a purely civilian facility.
-
----
-
-### 2026-11-22 02:22:39  #其他
-
-巴林周六響起防空警報，該國內政部警告存在潛在安全威脅，並敦促居民尋求庇護。內政部呼籲居民前往最近的安全地點，但未說明威脅的性質。
-
----
-
-### 2026-11-22 02:18:41  #MKT News #XAUUSD #Impact bullish #Brent #DXY
-
-Al Jazeera reports Israeli airstrikes around the town of Baraachit in southern Lebanon.
-
----
-
-### 2026-11-22 02:18:17  #MKT News
-
-U.S. Northwest River Forecast Center: Runoff in the U.S. Northwest has fallen to 75%.
-
----
-
-### 2026-11-22 02:13:25  #MKT News #Important
-
-Danish Prime Minister Mette Frederiksen said Europe should close its borders and decide for itself who can enter. Africa’s population is expected to nearly double by 2050, keeping pressure on Europe high.
-
----
-
-### 2026-11-22 02:12:13  #焦點 #國際
-
-丹麥首相弗雷澤裡克森：我認為我們應該關閉邊境。我相信歐洲自身應當決定誰能來到這裡。到2050年非洲人口幾乎將翻倍，歐洲面臨的壓力將持續居高不下。
-
----
-
-### 2026-11-22 02:11:40  #MKT News
-
-Bahrain’s Interior Ministry issued an alert over a potential threat.
-
----
-
-### 2026-11-22 02:01:32  #MKT News #WTI #Impact bullish #Brent #XAUUSD
-
-【Iran says Strait of Hormuz will remain closed until U.S. accepts its “reasonable and legitimate” conditions】Iranian Foreign Minister Abbas Araqchi said the Strait of Hormuz would remain closed until the United States accepts Iran’s reasonable and legitimate demands. Reopening the strait would be straightforward if Washington accepts reasonable terms consistent with international law, he said. The situation cannot be resolved unless the United States acknowledges its mistakes and honors previous commitments. Iran is ready to continue negotiations but also prepared to defend itself.
-
----
-
-### 2026-11-22 01:56:33  #國際
-
-伊朗外長阿拉格齊：霍爾木茲海峽將持續關閉，直到美國接受伊朗提出的“合理、合法”條件。
-
----
-
-### 2026-11-22 01:53:38  #MKT News #Market Regions #Europe & UK
-
-Brussels Airport said most flights on Nov. 23 will be canceled as some staff join a nationwide protest.
-
----
-
-### 2026-11-22 01:53:04  #公司
-
-比利時布魯塞爾機場公告：受部分工作人員參與全國示威活動影響，11月23日大部分航班將被迫取消。
-
----
-
-### 2026-11-22 01:46:49  #MKT News
-
-Iran’s Fars News Agency reported explosions heard near Sirik on the country’s southern coast. The cause was unclear; they may have been warning shots or a vessel hitting a mine.
-
----
-
-### 2026-11-22 01:46:14  #國際
-
-伊朗南部海岸錫裡克傳出爆炸聲，原因不明，可能是警告射擊或船隻觸雷。
-
----
-
-### 2026-11-22 01:41:21  #MKT News #XAUUSD #Impact bullish #DXY #S&P500 #Impact bearish
-
-【NATO chief vows to defend every inch of Poland】NATO Secretary-General Mark Rutte said the alliance would defend every inch of Polish territory after a reported airspace incursion, calling it a dangerous incident. Poland said Russian objects entered its airspace during a large-scale overnight attack on Ukraine. Debris was found at three sites in southeastern Poland; two objects may have been missiles and the third a jet-powered drone. The incident is under investigation. Russia has not commented.
-
----
-
-### 2026-11-22 01:40:32  #國際
-
-【北約秘書長：將捍衛波蘭“每一寸領土”】北約秘書長呂特21日就波蘭方面通報的領空遭侵犯事件表示，北約將捍衛波蘭的“每一寸領土”。據波蘭通訊社報道，呂特當日訪問波蘭首都華沙，在接受記者採訪時說，波蘭領空遭侵犯是一起“危險事件”，目前事件具體情況仍在調查中。（新華社）
-
----
-
-### 2026-11-22 01:39:00  #MKT News #Market Themes #AI Revolution #Magnificent 7 #Star Stocks #Amazon #AMZN.O #Impact bullish
-
-【Amazon nears $7.5 bln acquisition of AI startup Decart, FT reports】Amazon is in advanced talks to acquire AI startup Decart for $7.5 bln, with a deal potentially closing as early as early next week, the Financial Times reported. Talks could still fall apart. Decart’s software improves AI model efficiency and chip utilization; the acquisition could help Amazon Web Services compete with NVIDIA.
-
----
-
-### 2026-11-22 01:33:43  #公司
-
-【亞馬遜接近以75億美元收購AI初創企業Decart】亞馬遜即將達成一項75億美元收購AI初創公司Decart的交易。雙方談判已進入後期階段，交易最早可能於下週初敲定，但談判仍存在破裂可能。Decart的核心軟體產品能夠提升AI模型執行效率、釋放晶片算力，這筆潛在收購將助力亞馬遜雲科技與英偉達展開競爭。
-
----
-
-### 2026-11-22 01:26:05  #MKT News
-
-House Democratic Leader Jeffries: We will discuss legislation related to the West Bank and halting U.S. arms exports to the region.
-
----
-
-### 2026-11-22 01:25:51  #MKT News #Important #Star Stocks #Amazon #Market Themes #Magnificent 7 #AMZN.O #Impact bullish
-
-The Financial Times reports that Amazon is close to acquiring AI startup Decart for $7.5 bln, with a deal potentially reached as early as the start of next week.
-
----
-
-### 2026-11-22 01:23:15  #公司 #焦點
-
-亞馬遜即將以75億美元收購人工智慧初創公司Decart。
-
----
-
-### 2026-11-22 01:22:51  #其他
-
-葉門荷臺達市傳出四次爆炸聲。
-
----
-
-### 2026-11-22 01:22:12  #MKT News #EURUSD #Impact bullish #DXY #Impact bearish
-
-【French protest turnout falls as weeks-long demonstrations ease】Saturday protests across France over the cost of living and student rights were largely peaceful, with turnout down from a week earlier, offering the government a temporary reprieve. The Interior Ministry counted about 82,500 protesters nationwide, including 21,500 in Paris; organizers put the totals at 150,000 and 45,000, respectively. On Nov. 14, official figures showed 106,000 protesters, while organizers estimated 200,000. France deployed about 70,000 security personnel on Saturday, with isolated violence reported in Marseille and elsewhere. The protest wave began in September with student demands for school renovations, more teachers and university reforms, then broadened over rising living costs. The Oct. 17 protests drew about 565,000 people, according to the Interior Ministry.
-
----
-
-### 2026-11-22 01:18:31  #MKT News
-
-【Deaths in current Ebola outbreak in Democratic Republic of Congo top 5,600】As of Nov. 21, the Democratic Republic of Congo had reported 11,613 confirmed cases in the current Ebola outbreak, with 5,678 deaths and a case fatality rate of 48.9%, according to the health ministry. A total of 3,148 patients had recovered and been discharged, while 1,743 remained in treatment or isolation. The contact-tracing rate was 82.6%.
-
----
-
-### 2026-11-22 01:17:44  #MKT News #Market Themes #Chip Wars #Magnificent 7 #Star Stocks #NVIDIA #NVDA.O #Impact bearish
-
-【California Nvidia probe examines potential criminal violations】California’s investigation into Nvidia’s chip sales and alleged misleading of investors is also examining potential criminal violations under state law, raising the stakes for the chipmaker. Attorney General Rob Bonta said Friday that Nvidia or former CEO Jensen Huang could have violated multiple California laws if they provided false information about chip sales. Bonta announced the probe Thursday; it remains preliminary, with no conclusions reached. The investigation is being conducted under state laws barring the misleading of investors and the public, including both civil and criminal provisions.
-
----
-
-### 2026-11-22 01:17:07  #其他
-
-【剛果（金）本輪埃博拉疫情死亡病例超5600例】當地時間11月21日，剛果（金）衛生部門最新資料顯示，截至目前，該國本輪埃博拉疫情已累計報告確診病例11613例，其中5678人死亡，總病死率為48.9%。目前已有3148名患者康復出院，1743人仍在接受治療或隔離，密切接觸者追蹤率為82.6%。（央視新聞）
-
----
-
-### 2026-11-22 01:16:50  #MKT News #Commodities #Energy #WTI #Impact bullish #Brent
-
-【UAE risks Strait of Hormuz crossings to ship oil, with ADNOC emerging as key wartime carrier】The UAE is expanding its tanker fleet and organizing nighttime convoys to keep oil exports moving through the Strait of Hormuz. Abu Dhabi National Oil Co. (ADNOC), operating under protection coordinated with U.S. and UAE forces, has become a key wartime carrier in the Gulf but remains exposed to Iranian missile and drone attacks. More than 20 ADNOC-operated vessels have been attacked since April, according to people familiar with the matter. A vessel was hit on Tuesday night, leaving 11 crew members injured and one missing. ADNOC typically loads UAE or Iraqi crude inside the Gulf, crosses the strait in nighttime convoys and transfers cargo to other tankers offshore. The arrangement has helped restore UAE crude shipments quickly: more than 70% of crude transported through Hormuz in August was later transferred near the UAE and Oman. UAE crude and condensate exports through the strait rose from 11,300 bpd in March to 2.1 million bpd three months later, making the UAE the strait’s largest oil shipper.
-
----
-
-### 2026-11-22 01:15:28  #公司 #國際
-
-【加州英偉達調查涉及潛在刑事違法】美國加州針對英偉達晶片銷售、並就此誤導投資者的調查，同時在核查是否存在州法下的刑事違規行為，令這家晶片企業面臨更高風險。該州總檢察長羅布·邦塔週五稱，倘若英偉達或前執行長黃仁勳就相關晶片銷售情況向公眾提供虛假資訊，有可能觸犯多項加州法律。邦塔前一日剛宣佈啟動這項調查，調查目前仍處於初步階段，尚未形成任何結論。邦塔在採訪中表示：“我們參考的基本法律框架，是加州法律中禁止誤導投資者與公眾的條款，民事、刑事條款都包含在內。這一領域有多條不同法律作出相關禁令。”
-
----
-
-### 2026-11-22 01:12:40  #MKT News #Important #Star Stocks #NVIDIA #Market Themes #Magnificent 7 #NVDA.O #Impact bearish
-
-California attorney general: Investigation into NVIDIA includes potential criminal violations.
-
----
-
-### 2026-11-22 01:11:46  #其他 #焦點
-
-加州總檢察長：對英偉達的調查涵蓋潛在刑法問題。
-
----
-
-### 2026-11-22 01:09:27  #MKT News
-
-U.S. House Democratic Leader Hakeem Jeffries: We will discuss West Bank-related legislation in the next Congress.
-
----
-
-### 2026-11-22 01:08:37  #MKT News #Market Regions #Europe & UK
-
-French police fired tear gas to disperse protesters in Paris.
-
----
-
-### 2026-11-22 01:08:36  #國際
-
-美國眾議院民主黨領袖傑弗里斯：將在下一屆國會討論涉及約旦河西岸的立法。
-
----
-
-### 2026-11-22 01:08:18  #MKT News
-
-【Explosions reported in Yemen's Hodeidah】A reporter in Hodeidah heard explosions. The area may have been hit by airstrikes from the Saudi-led coalition, but the exact location was unclear.
-
----
-
-### 2026-11-22 01:08:04  #國際
-
-美國眾議院民主黨領袖傑弗里斯：新一屆國會啟動後，透過一項禁止定居者在約旦河西岸實施暴力的法案將是最重要的舉措。
-
----
-
-### 2026-11-22 01:07:42  #MKT News #WTI #Impact bullish #Brent
-
-Libya’s National Oil Corporation says losses from the closure of the Hamada pipeline exceed $30.8 mln.
-
----
-
-### 2026-11-22 01:07:33  #其他
-
-【葉門荷臺達傳出爆炸聲】當地時間21日晚，總檯報道員在葉門荷臺達市聽到爆炸聲，該地區疑似遭沙特主導的多國聯軍空襲，但具體遭襲地點尚不明確。（央視新聞）
-
----
-
-### 2026-11-22 01:07:10  #MKT News #XAUUSD #Impact bullish #DXY
-
-【Trump says FBI database hack could have an “upside,” potentially uncovering election fraud information】U.S. President Donald Trump said Saturday that hackers breached an FBI computer system, adding the incident could have an “upside” if it helped uncover information about election fraud. The breach targeted the National Crime Information Center, a non-classified law enforcement database containing fingerprint records, wanted-person files and information on violent criminals and missing people, according to people familiar with the matter. It was unclear what data had been stolen. Trump said the breach might help establish whether voter fraud occurred and reveal the truth about the Russia investigation.
-
----
-
-### 2026-11-22 01:06:59  #其他
-
-法國警方在巴黎向示威者發射催淚瓦斯以驅散人群。
-
----
-
-### 2026-11-22 01:04:04  #公司
-
-利比亞國家石油公司：哈馬達輸油管道關閉造成的損失超過3080萬美元。
-
----
-
-### 2026-11-22 00:59:10  #其他
-
-巴西總統盧拉：我們的（選舉）勝利如此重要，以至於我的對手逃跑了。他逃跑了。他甚至還沒有受到審判。他在逃避什麼？這是家族基因裡的東西。一有問題，就去邁阿密。一有問題，就去邁阿密。
-
----
-
-### 2026-11-22 00:58:55  #MKT News
-
-Lebanon’s president said diplomacy is not surrender, negotiations do not mean giving up rights, and peace is not incompatible with dignity.
-
----
-
-### 2026-11-22 00:58:37  #MKT News
-
-Lebanon will not be a bargaining chip in anyone’s reconciliation. It is a country with the right to exist, sovereignty and peace.
-
----
-
-### 2026-11-22 00:55:36  #MKT News
-
-The IAEA says one line remains disconnected.
-
----
-
-### 2026-11-22 00:55:25  #MKT News #Commodities #Energy #XAUUSD #Impact bullish #DXY
-
-A nuclear power plant in Ukraine reduced output today after two 330-kV transmission lines were disconnected, reportedly due to military activity.
-
----
-
-### 2026-11-22 00:54:45  #MKT News #Market Regions #Europe & UK
-
-UK Defence Secretary John Healey said no European leader since Winston Churchill had done more than Volodymyr Zelensky to defend the dignity and freedom of his country and the wider continent, praising his leadership and the resilience and courage of the Ukrainian people.
-
----
-
-### 2026-11-22 00:54:29  #國際
-
-國際原子能機構：烏克蘭一座核電站今日在兩條330千伏輸電線斷開後降低了輸出功率，據報是由於軍事活動所致，仍有一條線路處於斷開狀態。
-
----
-
-### 2026-11-22 00:52:27  #其他
-
-黎巴嫩總統：外交不是屈服，談判不是放棄權利，和平也不是尊嚴的對立面。
-
----
-
-### 2026-11-22 00:51:57  #MKT News
-
-Lebanese president: Friendship with Iran does not give Tehran the right to interfere in Lebanon’s national decision-making.
-
----
-
-### 2026-11-22 00:43:26  #國際
-
-黎巴嫩總統：拒絕讓黎巴嫩成為以色列或伊朗任何一方的棋子。
-
----
-
-### 2026-11-22 00:43:13  #國際
-
-黎巴嫩總統：我們希望與伊朗國家間的友誼並不賦予任何一方干涉另一方決定的權利。
-
----
-
-### 2026-11-22 00:42:38  #國際
-
-英國國防大臣斯特里廷對澤連斯基表示：我認為自溫斯頓·丘吉爾以來，沒有哪位歐洲領導人像您這樣，不僅為本國人民和國家的尊嚴與自由，也為整個歐洲大陸的尊嚴與自由做出瞭如此巨大的貢獻。我們對您的領導力深感敬佩，也對烏克蘭人民的堅韌與勇氣深感敬佩。
-
----
-
-### 2026-11-22 00:42:08  #MKT News
-
-Lebanon cannot celebrate independence as if its sovereignty were complete while its land remains occupied, the president said.
-
----
-
-### 2026-11-22 00:41:49  #MKT News
-
-Lebanon’s independence has no alternative; the only guarantee is the Lebanese state itself, the president said.
-
----
-
-### 2026-11-22 00:41:24  #MKT News
-
-Lebanon’s president said Israeli occupation and Iranian interference are the two main obstacles to achieving full independence.
-
----
-
-### 2026-11-22 00:39:44  #其他
-
-黎巴嫩總統：在我們土地仍被佔領的情況下，我們不能像主權已完整那樣慶祝獨立。
-
----
-
-### 2026-11-22 00:39:00  #MKT News #Market Regions #Europe & UK #DXY #Impact bullish #XAUUSD #EURUSD #Impact bearish
-
-NATO Secretary-General Rutte pledged in Warsaw that the alliance would defend “every inch” of Polish territory after Russian missiles and drones entered Polish airspace, calling the incident “dangerous”.
-
----
-
-### 2026-11-22 00:38:35  #其他
-
-黎巴嫩總統：黎巴嫩的獨立沒有替代方案，唯一保障是黎巴嫩自己的國家。
-
----
-
-### 2026-11-22 00:37:48  #國際
-
-黎巴嫩總統：黎巴嫩正面臨攸關存亡的考驗，同時遭受以色列佔領以及來自部分伊朗勢力的外部干涉。
-
----
-
-### 2026-11-22 00:35:27  #國際
-
-北約秘書長呂特在華沙承諾，在俄羅斯導彈和無人機進入波蘭領空後，北約將保衛波蘭的“每一寸”領土，並稱這一事件“危險”。
-
----
-
-### 2026-11-22 00:28:56  #MKT News
-
-Qatar and Germany called on Iran to stop providing weapons and support to the Houthis, and reaffirmed their commitment to Yemen’s unity and sovereignty.
-
----
-
-### 2026-11-22 00:28:46  #MKT News #Brent #Impact bearish #WTI
-
-Qatar and Germany condemned Houthi attacks in Yemen and on Saudi Arabia, calling on the group to immediately cease all military operations.
-
----
-
-### 2026-11-22 00:28:17  #MKT News
-
-Qatar and Germany condemned Iran’s attacks and threats against merchant ships and opposed any actions that impede navigation through the Strait of Hormuz.
-
----
-
-### 2026-11-22 00:27:59  #MKT News
-
-Qatar and Germany called on Iran to meet its obligations under the Nuclear Non-Proliferation Treaty, saying Iran must not develop or acquire nuclear weapons under any circumstances.
-
----
-
-### 2026-11-22 00:27:19  #MKT News #WTI #Impact bullish #Brent #XAUUSD
-
-【Houthis say Saudi Arabia carried out 71 air and missile strikes in past 24 hours】The Houthis said Saudi warplanes carried out 71 air and missile strikes on civilian targets in al-Bayda, Amran, Hajjah, Saada, Lahij, Taiz, Al Jawf and Marib provinces over the past 24 hours, causing civilian deaths and injuries. F-15 and Typhoon jets took off from Khamis Mushait and Taif air bases, while the missile strikes came from JIZAN, the group said. The attacks brought the Saudi-led coalition’s total air and missile strikes since the conflict escalated to 5,500, it added.
-
----
-
-### 2026-11-22 00:27:01  #國際
-
-卡達-德國宣告：呼籲伊朗停止向胡塞武裝提供武器和支援，並重申對葉門的統一與主權的承諾。
-
----
-
-### 2026-11-22 00:26:44  #其他
-
-卡達-德國宣告：譴責胡塞武裝在葉門以及針對沙特的襲擊，並呼籲該組織立即停止一切軍事行動。
-
----
-
-### 2026-11-22 00:26:27  #其他
-
-卡達-德國聯合宣告：譴責針對商船的襲擊與威脅，並反對一切阻礙霍爾木茲海峽航運的行徑。
-
----
-
-### 2026-11-22 00:26:07  #國際
-
-卡達-德國宣告：一致認為，無論在任何情況下，伊朗都不得發展或獲取核武器。
-
----
-
-### 2026-11-22 00:25:53  #國際
-
-卡達—德國聯合宣告：呼籲伊朗履行其根據《不擴散核武器條約》所承擔的義務。
-
----
-
-### 2026-11-22 00:24:56  #其他
-
-胡塞武裝：過去24小時內，沙特戰機對貝達、阿姆蘭、哈傑、薩達、拉赫季、塔伊茲、焦夫和馬里布等省的民用目標實施了71次空襲和導彈打擊。這些襲擊由從哈米斯穆謝特和塔伊夫軍事基地起飛的F-15和颱風戰機實施，導彈襲擊則來自吉贊。這些襲擊造成平民傷亡，包括死傷。這使得自我國衝突升級以來，沙特領導的聯軍空襲和導彈打擊總數達到5500次。
-
----
-
-### 2026-11-22 00:22:00  #國際
-
-【特朗普稱尋求與伊朗達成一項永久性協議】美國總統特朗普在美國福克斯新聞頻道21日播出的採訪節目中說，將尋求與伊朗達成一項永久性協議。特朗普說：“我所做的是，我要確保即使四年、十五年或二十年後我們有一位不稱職的總統，我達成的協議也將是永久性的。我不會讓某人允許他們擁有核武器並對達成的協議出爾反爾。”特朗普還稱，沒有考慮伊朗政權更迭，“我從來不太在乎政權”。（新華社）
-
----
-
-### 2026-11-22 00:21:45  #MKT News #WTI #Impact bearish #Brent #S&P500 #Impact bullish
-
-【Trump says he is seeking a permanent deal with Iran】U.S. President Trump said in an interview aired on Fox News on the 21st that he would seek a permanent deal with Iran. He said the agreement should remain in force even under a future president, adding that he would not allow Iran to obtain nuclear weapons or renege on a deal. Trump said he was not considering regime change and had never cared much about the regime.
-
----
-
-### 2026-11-22 00:19:22  #其他
-
-Downdetector：使用者報告顯示DoorDash存在問題。
-
----
-
-### 2026-11-22 00:09:04  #MKT News
-
-SpaceX: The Dragon capsule will produce a brief sonic boom before splashing down in the Pacific.
-
----
-
-### 2026-11-22 00:08:56  #MKT News
-
-SpaceX: Dragon is expected to reenter Earth's atmosphere at around 2:05 p.m. Pacific time and splash down off the coast near Los Angeles in Southern California.
-
----
-
-### 2026-11-22 00:08:26  #MKT News #WTI #Impact bullish #Brent #XAUUSD
-
-The Finnish Border Guard said Ukraine was likely behind the attack on a Russian vessel.
-
----
-
-### 2026-11-22 00:08:21  #其他
-
-SpaceX：龍飛船還將在濺落太平洋之前以短暫的音爆宣告其抵達。
-
----
-
-### 2026-11-22 00:07:50  #國際
-
-美國眾議院民主黨領袖傑弗里斯：不會與白宮辦公廳主任米勒坐下來談。
-
----
-
-### 2026-11-22 00:07:31  #MKT News #WTI #Impact bearish #Brent #XAUUSD
-
-Iran’s foreign minister said reopening the Strait of Hormuz would not be difficult if the U.S. accepts Iran’s reasonable conditions, which he said are consistent with international law.
-
----
-
-### 2026-11-22 00:07:28  #其他
-
-SpaceX：龍飛船預計將於太平洋時間下午2時05分左右重返地球大氣層，並在加利福尼亞州南部洛杉磯附近海岸濺落。
-
----
-
-### 2026-11-22 00:06:46  #MKT News #Market Regions #Europe & UK
-
-UK government: New industrial arrangements with Ukraine.
-
----
-
-### 2026-11-22 00:06:41  #MKT News #Important
-
-The UK government said Ukraine will be able to establish production facilities in Britain.
-
----
-
-### 2026-11-22 00:06:02  #國際
-
-美國眾議院民主黨領袖傑弗里斯：國防部長赫格塞思應在新一屆國會中遭到彈劾。
-
----
-
-### 2026-11-22 00:03:45  #國際
-
-芬蘭邊防警衛隊：對俄羅斯船隻的襲擊很可能是烏克蘭所為。
-
----
-
-### 2026-11-22 00:00:24  #國際
-
-伊朗外交部長：除非美國承認錯誤並履行此前承諾，否則當前局勢無解。
-
----
-
-### 2026-11-22 00:00:13  #國際
-
-伊朗外交部長：霍爾木茲海峽問題並不困難，只要美國接受我們合理且符合國際法的條件即可。
-
----
-
-### 2026-11-21 23:56:39  #國際
-
-英國政府：與烏克蘭建立新的產業安排。
-
----
-
-### 2026-11-21 23:56:14  #焦點 #國際
-
-英國政府：烏克蘭將能夠在英國設立生產設施。
-
----
-
-### 2026-11-21 23:54:41  #國際
-
-英國政府：國防大臣斯特里廷會見了烏克蘭總統澤連斯基。
-
----
-
-### 2026-11-21 23:53:41  #國際
-
-美國財長貝森特：將伊朗針對本人的懸賞視為一種成功的標誌。
-
----
-
-### 2026-11-21 23:50:45  #國際
-
-美國財長貝森特：總統特朗普認為H200晶片可以出售。
-
----
-
-### 2026-11-21 23:48:40  #國際
-
-美國財長貝森特：英偉達自行調查之際，我們將查明其銷售情況。
-
----
-
-### 2026-11-21 23:47:29  #國際
-
-美國財長貝森特：將審視英偉達在晶片銷售方面哪些地方過於隨意。
-
----
-
-### 2026-11-21 23:41:18  #國際
-
-【特朗普稱2028大選候選人或現黑馬】美國總統特朗普被問及他認為誰應當參選2028年總統時表示，副總統萬斯、國務卿魯比奧顯然是頭號潛在競爭者，但“也有可能殺出黑馬”。他說：“我們有不少能力出眾的人選。”
-
----
-
-### 2026-11-21 23:34:22  #國際
-
-美國總統特朗普就伊朗問題：將達成一項永久性的協議，不會允許任何人讓他們擁有核武器。
-
----
-
-### 2026-11-21 23:31:40  #其他
-
-芬蘭邊防警衛隊：SPARTA II號貨船船員正撤離至救生筏和救援船。
-
----
-
-### 2026-11-21 23:31:09  #其他
-
-Meta計劃將其Muse Charm人工智慧裝置定價300美元，並提供最長一年的Verizon 5G免費服務以吸引買家。
-
----
-
-### 2026-11-21 23:29:30  #國際
-
-【澤連斯基提名烏克蘭下一任駐美大使人選】烏克蘭總統澤連斯基已提名多名潛在人選，角逐烏克蘭下一任駐美國大使一職，該職位自今年8月起空缺。澤連斯基週六在記者問答中，點名現任外交部長安德烈·瑟比加、其兩位前任德米特里·庫列巴與帕夫洛·克利姆金為候選人。他還提到了尤利婭·斯維裡登科，此人在今年夏天一場備受關注的內閣改組中被免去總理職務。其他人選包括澤連斯基辦公室副主任謝爾蓋·基斯利察，以及2021至2025年擔任駐美大使的奧克薩娜·馬爾卡羅娃。馬爾卡羅娃的繼任者奧爾加·斯特凡尼申娜已於三個多月前離任。澤連斯基還暗示，可能派遣一名英語流利、經驗豐富的軍人前往華盛頓，但並未具體指明軍方人選。
-
----
-
-### 2026-11-21 23:25:22  #公司 #國際
-
-新幾內亞航空公司的一架飛機在右發動機火警警告後，於菲律賓達沃機場緊急降落，並疏散了包括所有乘客和機組人員在內的146人，無人受傷 。
-
----
-
-### 2026-11-21 23:24:00  #國際
-
-美國總統特朗普：我們有機會取得比共和黨微弱多數執政時更好的成果。民主黨在醫療議題上有合理主張，也有不妥之處。我們有望推出優質醫療方案，並在其他諸多事項上取得進展。
-
----
-
-### 2026-11-21 23:23:16  #國際
-
-美國總統特朗普：白宮辦公廳主任米勒是一個非常優秀的人，我認為眾議院民主黨領袖傑弗里斯會看到這一點。我期待與眾議院民主黨領袖傑弗里斯合作。
-
----
-
-### 2026-11-21 23:22:47  #其他
-
-宣告顯示：法國呼籲聯合國安理會召開會議，討論國際法院關於緬甸的裁決的執行情況。
-
----
-
-### 2026-11-21 23:22:36  #國際
-
-美國總統特朗普：菲律賓現在必須從美國購買能源。
-
----
-
-### 2026-11-21 23:22:20  #國際
-
-【伊朗稱在波斯灣北部攔截一架敵方偵察無人機】當地時間21日，伊朗伊斯蘭革命衛隊宣佈，不久前，衛隊航空航天部隊的防空系統成功攔截並擊落了一架侵入伊朗領空的敵方偵察無人機。（央視新聞）
-
----
-
-### 2026-11-21 23:20:57  #國際
-
-美國總統特朗普：亞洲之行成果斐然，菲律賓將採購美國農產品。
-
----
-
-### 2026-11-21 23:19:55  #國際
-
-美國總統特朗普就新聞秘書一職表示：我有四到五名候選人。
-
----
-
-### 2026-11-21 23:19:29  #國際
-
-【伊朗正在探索外交是否仍有機會】“我們正與包括卡達方面在內的調解方保持接觸，既有面對面接觸，也有線上接觸，並正在進行必要的談判，以瞭解是否還能再給外交一個機會，”伊朗副外長加里布阿巴迪表示。伊朗和卡達官員週五晚間舉行了兩個小時的會談，卡達代表團隨後離開，重申“濃縮材料在任何情況下都不會運出境外”的立場。“我們認為經濟封鎖是一種戰爭行為，將採取一切必要措施打破封鎖”，加里布阿巴迪稱。
-
----
-
-### 2026-11-21 23:18:15  #國際
-
-美國總統特朗普：現任伊朗領導層或許更為理性，但很難達成協議，第二天就會反悔。
-
----
-
-### 2026-11-21 23:18:01  #國際
-
-美國總統特朗普：並不太在意推翻伊朗政權，我們先後與三位領導人打交道，這已是對（該國）體制的徹底變革。
-
----
-
-### 2026-11-21 23:17:19  #國際
-
-美國總統特朗普談2028年潛在競選人：我們有一些有能力的人。
-
----
-
-### 2026-11-21 23:17:01  #焦點 #國際
-
-美國總統特朗普談2028年潛在競選者：可能會有一些意外。
-
----
-
-### 2026-11-21 23:16:52  #國際
-
-美國總統特朗普：萬斯和魯比奧表現出色，兩人在2028年大選前都很受歡迎。
-
----
-
-### 2026-11-21 23:13:29  #市場
-
-比特幣最新上漲2.20%，報60,225.76美元。
-
----
-
-### 2026-11-21 23:13:02  #焦點 #國際
-
-美國總統特朗普：參議院共和黨領袖圖恩是個好人，但少數共和黨人表現不佳。
-
----
-
-### 2026-11-21 23:11:17  #國際
-
-美國總統特朗普：我與俄羅斯總統普京和烏克蘭總統澤連斯基的關係都很好。
 
 ---
