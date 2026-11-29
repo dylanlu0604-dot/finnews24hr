@@ -1,7 +1,16 @@
 {
-  "updated": "2026-11-29 10:57:22",
-  "count": 7223,
+  "updated": "2026-11-29 11:01:06",
+  "count": 7220,
   "items": [
+    {
+      "id": "5245498",
+      "time": "2026-11-29 10:59:51",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【前OpenAI研究員看好明年Anthropic市值登頂 預測大量“天外黃金”將衝擊金價】前OpenAI研究員阿申布倫納在長達167頁的投資人信中闡述了AI將重塑眾多核心行業的構想。他創立的基金Situational Awareness早期投資者斬獲極高收益。但該基金重倉AI股票在7月市場回撥時無力扛住衝擊。 最後時刻，肯·格里芬的城堡投資出手相救。阿申布倫納認為黃金不再是穩妥標的。 他預計21世紀30年代初小行星採礦將具備實用性，大量天外黃金湧入市場，金價將大幅下跌。 Situational Awareness基金長期重倉Anthropic，而阿申布倫納的妻子就在這家公司任職。 在信中，他持續看好這家Claude開發方，稱其匯聚頂尖AI人才，產品比OpenAI更具備可擴充套件性。 他預測Anthropic會持續最佳化模型，降低算力消耗、提升智慧能力。 “因此我們判斷，按部分指標來看，到2027年末，Anthropic有望成為全球盈利最高的企業。”"
+    },
     {
       "id": "5245495",
       "time": "2026-11-29 10:41:49",
@@ -63595,40 +63604,6 @@
         "MKT News"
       ],
       "text": "【South Korea's education minister resigns】Education Minister Choi Kyo-jin said on Nov. 22 he would resign, taking responsibility for inadequate measures to prevent high-tech cheating that disrupted the recent college entrance exam."
-    },
-    {
-      "id": "5230265",
-      "time": "2026-11-22 11:00:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "【韓國教育部長辭職】韓國教育部長崔教振今天宣佈（11月22日）辭去職務，為近期韓國高考期間防範高科技作弊措施不足引發混亂而承擔責任。（CCTV國際時訊）"
-    },
-    {
-      "id": "5230264",
-      "time": "2026-11-22 11:00:22",
-      "tags": [
-        "公司"
-      ],
-      "text": "【中國石油天然氣集團有限公司黨組成員、副總經理謝軍接受審查調查】中國石油天然氣集團有限公司黨組成員、副總經理謝軍涉嫌嚴重違紀違法，目前正接受中央紀委國家監委紀律審查和監察調查。（央視新聞）"
-    },
-    {
-      "id": "5230263",
-      "time": "2026-11-22 10:57:54",
-      "tags": [
-        "其他"
-      ],
-      "text": "市場訊息：蘇丹軍方訊息人士透露，軍方地面防空系統正在應對喀土穆州上空的不明敵對目標。"
-    },
-    {
-      "id": "mkt:01a20130-0d8a-7bbc-aca2-a5e7a4589339",
-      "time": "2026-11-22 10:57:36",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "Al Jazeera reports, citing Sudanese military sources, that ground-based air defenses are engaging unidentified hostile targets over Khartoum State."
     }
   ]
 }
