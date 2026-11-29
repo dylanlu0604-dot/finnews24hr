@@ -1,7 +1,15 @@
 {
-  "updated": "2026-11-30 03:12:41",
-  "count": 7081,
+  "updated": "2026-11-30 03:16:28",
+  "count": 7080,
   "items": [
+    {
+      "id": "5245926",
+      "time": "2026-11-30 03:11:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "胡塞武裝軍事發言人：對沙特境內的多個目標發動了5次襲擊，其中包括兩處天然氣設施和吉達港。"
+    },
     {
       "id": "5245925",
       "time": "2026-11-30 03:06:52",
@@ -62131,22 +62139,6 @@
         "國際"
       ],
       "text": "英國首相伯納姆計劃豁免歐盟學生的1000英鎊新稅。"
-    },
-    {
-      "id": "mkt:01a204af-b10a-7bbc-aca7-acbd567c6043",
-      "time": "2026-11-23 03:15:52",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Houthis say Saudi-led coalition launched 81 attacks on Yemen】Yemen’s Houthi movement said late on the 22nd that the Saudi-led coalition carried out 81 air and missile strikes over the previous 24 hours in the capital Sanaa and the provinces of Al Jawf, Taiz, Saada, Marib, Lahij, Al Bayda and Hodeidah."
-    },
-    {
-      "id": "5230700",
-      "time": "2026-11-23 03:13:54",
-      "tags": [
-        "其他"
-      ],
-      "text": "【胡塞武裝：沙特主導的聯軍對葉門發動81次襲擊】當地時間22日晚，葉門胡塞武裝發表宣告稱，過去24小時內，沙特主導的多國聯軍對葉門首都薩那以及焦夫省、塔伊茲省、薩達省、馬裡卜省、拉赫季省、拜達省和荷臺達省發動了81次空襲和導彈襲擊。（央視新聞）"
     }
   ]
 }
