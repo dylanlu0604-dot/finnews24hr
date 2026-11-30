@@ -1,7 +1,154 @@
 {
   "date": "2026-11-30",
-  "count": 915,
+  "count": 931,
   "items": [
+    {
+      "id": "mkt:01a22c0c-0156-7bbc-ad19-0242c75464a3",
+      "time": "2026-11-30 18:41:53",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "ANT.O",
+        "Impact bullish"
+      ],
+      "text": "Anthropic (ANT.O) rose 5.5% premarket."
+    },
+    {
+      "id": "5247992",
+      "time": "2026-11-30 18:41:32",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "Anthropic股價盤前上漲5.5%。"
+    },
+    {
+      "id": "5247991",
+      "time": "2026-11-30 18:41:18",
+      "tags": [
+        "公司"
+      ],
+      "text": "【奧普特：11月30日回購300.01萬股A股股份】奧普特公告稱，公司於2026年11月30日透過集中競價方式回購A股股份3,000,050股，回購價格區間為每股66.47元至70.10元，累計支付總金額約2.07億元。"
+    },
+    {
+      "id": "mkt:01a22c0b-520f-7bbc-ad18-f8df1bc39df6",
+      "time": "2026-11-30 18:41:08",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "The Hong Kong Monetary Authority provided HK$2.06 bln in liquidity to banks through its discount window."
+    },
+    {
+      "id": "5247990",
+      "time": "2026-11-30 18:40:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "香港金融管理局透過貼現視窗向銀行提供20.6億港元貸款。"
+    },
+    {
+      "id": "mkt:01a22c0a-e647-7bbc-ad18-f4bcdd56bb5e",
+      "time": "2026-11-30 18:40:41",
+      "tags": [
+        "MKT News",
+        "EURUSD",
+        "Impact bearish",
+        "DXY",
+        "Impact bullish"
+      ],
+      "text": "【Spanish Prime Minister Sanchez resigns as Socialist Party leader】Spanish Prime Minister Sanchez resigned as secretary-general of the Spanish Socialist Workers’ Party (PSOE) at a party leadership meeting on Nov. 30. An interim committee will lead the party until regional and municipal elections in May next year. The PSOE won 116 seats in the parliamentary election, five fewer than in 2023."
+    },
+    {
+      "id": "mkt:01a22c0a-dd53-7bbc-ad18-ee56ea605ab1",
+      "time": "2026-11-30 18:40:39",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US10Y",
+        "Impact bearish"
+      ],
+      "text": "【Schroders sees fixed income delivering steady income and cushioning risk in 2027】Schroders Global Head of Fixed Income Julien Houdain said fixed income is set to resume its traditional role in 2027, providing steady, attractive income and cushioning portfolios when growth weakens. Sovereign yields are at multi-year highs, and at decades-high levels in some countries, allowing investors to earn meaningful returns from global bonds without relying on substantial price gains. Inf remains unresolved, though the outlook is more favorable in some countries."
+    },
+    {
+      "id": "5247989",
+      "time": "2026-11-30 18:40:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【天康生物：董事長張傑因工作調整辭職】天康生物公告稱，公司董事會於2026年11月27日收到董事、董事長張傑的書面辭職報告，張傑因工作調整，申請辭去公司第九屆董事會董事、董事長職務，同時辭去董事會戰略與投資委員會、提名委員會及薪酬與考核委員會委員職務，辭職後不再擔任公司任何職務，其辭職報告自送達董事會之日起生效，同時視為辭去公司法定代表人。截至公告日，張傑未持有公司股份，不存在應履行未履行的承諾事項。公司將盡快完成新任董事、董事長選舉及相關調整工作。"
+    },
+    {
+      "id": "5247988",
+      "time": "2026-11-30 18:40:00",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【青島食品：股票交易異常波動 控制權變更事項存不確定性】青島食品公告稱，公司股票於2026年11月26日、11月27日、11月30日連續三個交易日收盤價格跌幅偏離值累計達20%以上，屬於股票交易異常波動情形。公司控股股東華通集團擬將所持公司29.24%股份以9.65億元協議轉讓給青啤集團，該事項已獲青島市國資委批覆，尚需透過深交所合規性確認及辦理股份過戶登記，能否最終完成存在不確定性。經核查，公司經營情況正常，不存在其他應披露未披露重大事項，異動期間控股股東未買賣公司股票，敬請投資者理性投資、注意風險。"
+    },
+    {
+      "id": "5247987",
+      "time": "2026-11-30 18:39:54",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中稀有色：擬公開掛牌轉讓森陽公司16.88%股權】中稀有色公告稱，公司擬在廣東聯合產權交易中心以公開掛牌方式轉讓所持江西森陽科技股份有限公司16.88%股權，掛牌底價不低於6152.78萬元，最終交易價格及交易對手以公開掛牌結果為準。本次交易完成後，公司將不再持有森陽公司股權。本次交易已經公司董事會審議透過，無需提交股東會審議，不構成重大資產重組，交易能否達成存在不確定性。"
+    },
+    {
+      "id": "5247986",
+      "time": "2026-11-30 18:39:14",
+      "tags": [
+        "公司"
+      ],
+      "text": "【京東方A：B股回購方案實施完畢 累計回購1.29億股】京東方A公告稱，公司B股回購方案已於2026年11月30日實施完畢。回購區間為2026年5月28日至11月30日，累計回購B股128,913,884股，佔公司B股比例約18.61%，佔總股本比例約0.35%；最高成交價4.81港元/股，最低成交價4.23港元/股，支付總金額6.02億港元（含交易費用）。本次回購股份將依法登出並減少註冊資本。2026年7月29日至10月13日，控股股東北京電子控股有限責任公司累計增持公司A股股份1.86億股。"
+    },
+    {
+      "id": "5247985",
+      "time": "2026-11-30 18:39:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "【京東方A：擬4000萬元參設首都會展科技創新產業基金】京東方A公告稱，公司擬作為有限合夥人認繳4000萬元，參與共同發起設立首都會展科技創新產業基金（有限合夥）。該基金總規模8億元，聚焦科技會展領域投資佈局，存續期限為八年，投資期四年。因北京國管為基金有限合夥人之一，其副總經理孫婧擔任公司董事，本次交易構成關聯交易，已經公司董事會審議透過，關聯董事已迴避表決，無需提交股東會審議。"
+    },
+    {
+      "id": "5247984",
+      "time": "2026-11-30 18:39:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "紫光國微：截至2026年11月30日，公司以集中競價交易方式累計回購股份564.54萬股，約佔總股本0.67%，最高成交價52.40元/股，最低成交價45.50元/股，成交總金額2.73億元（不含交易費用）。"
+    },
+    {
+      "id": "mkt:01a22c09-1355-7bbc-ad18-e78bf950275d",
+      "time": "2026-11-30 18:38:41",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets",
+        "DXY",
+        "Impact bearish"
+      ],
+      "text": "【Schroders sees dollar resuming decline in 2027, supporting EM local-currency bonds】Schroders expects the dollar to return to a cyclical downtrend in 2027, providing strong support for emerging-market local-currency bonds, said Abdallah Guezour, the firm’s head of emerging-market debt and commodities, in its 2027 investment outlook. After showing resilience to global shocks in 2026, the asset class is expected to deliver strong total returns in 2027. Schroders sees significant return potential in Latin America and in local-currency bonds from South Africa, Hungary, South Korea, Egypt, Turkey and Nigeria."
+    },
+    {
+      "id": "5247983",
+      "time": "2026-11-30 18:38:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "萬達酒店發展：韓旭辭去執行董事職務；趙昊獲委任為執行董事。"
+    },
+    {
+      "id": "5247982",
+      "time": "2026-11-30 18:38:17",
+      "tags": [
+        "公司"
+      ],
+      "text": "【厚普股份：獲政府補助133.5萬元，佔最近一期淨利潤17.02%】厚普股份公告，公司於2026年11月27日收到成都高新技術產業開發區科技創新局撥付的政府補助133.5萬元，佔公司最近一期經審計的歸屬於上市公司股東的淨利潤的17.02%。該補助為研發費用獎勵，屬於與收益相關的政府補助，與公司日常經營活動相關，計入其他收益，預計對公司2026年度稅前利潤產生的影響金額為133.5萬元。"
+    },
     {
       "id": "5247981",
       "time": "2026-11-30 18:37:53",
