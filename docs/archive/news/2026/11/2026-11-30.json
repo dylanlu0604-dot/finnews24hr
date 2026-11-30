@@ -1,7 +1,146 @@
 {
   "date": "2026-11-30",
-  "count": 884,
+  "count": 900,
   "items": [
+    {
+      "id": "mkt:01a22c04-d607-7bbc-ad18-c3d9c46fbd3e",
+      "time": "2026-11-30 18:34:04",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Hong Kong consults on proposals to increase beneficial ownership transparency for companies and express trusts】Hong Kong’s Financial Services and the Treasury Bureau published a consultation paper on Nov. 30 proposing measures to increase beneficial ownership transparency for companies and express trusts, with public consultation running through Jan. 29, 2027. Proposals would extend the requirement to maintain a register of significant controllers to registered non-Hong Kong companies and require them to file the information with the Companies Registry. Companies would also have to report nominee arrangements involving directors and shareholders. Hong Kong would retain its current system, which does not require trust registration, but require trustees of express trusts with a substantial connection to Hong Kong to keep basic trust and beneficial ownership information. The paper proposes three options for this requirement; information kept under any option would not be publicly accessible. It also proposes giving the Accounting and Financial Reporting Council inspection powers over accountants providing trust or company services."
+    },
+    {
+      "id": "mkt:01a22c04-7093-7bbc-ad18-bdc6fc8587b7",
+      "time": "2026-11-30 18:33:38",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Spanish Prime Minister Sanchez resigned as Socialist Party secretary-general after the party lost the general election, El País reported."
+    },
+    {
+      "id": "5247969",
+      "time": "2026-11-30 18:33:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "千問大模型：現在，Qwen4-Max API 輸出速度已提升至 100+ tokens/s ，但價格不變，結合目前快取命中輸入低至 0.5 元/百萬 Tokens 的優惠價格，我們相信 Qwen4-Max 能提供更高的價效比。"
+    },
+    {
+      "id": "5247968",
+      "time": "2026-11-30 18:33:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度政府資料顯示，第三季度農業部門同比增長2.1%。"
+    },
+    {
+      "id": "mkt:01a22c03-d322-7bbc-ad18-b7012bcf41f5",
+      "time": "2026-11-30 18:32:57",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "WTI"
+      ],
+      "text": "KazMunayGas produced 18.95 mln tonnes of oil in the first nine months, down 4.5% YoY."
+    },
+    {
+      "id": "5247967",
+      "time": "2026-11-30 18:32:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：西班牙首相桑切斯在輸掉大選後辭去社會黨總書記職務。"
+    },
+    {
+      "id": "5247966",
+      "time": "2026-11-30 18:32:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "塔塔之子董事會據稱批准上市流程，儘管存在法律爭議。"
+    },
+    {
+      "id": "mkt:01a22c03-0256-7bbc-ad18-aff866d881aa",
+      "time": "2026-11-30 18:32:04",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ugandan and Moroccan troops have joined the first contingent of an international force in Gaza, Israel said."
+    },
+    {
+      "id": "mkt:01a22c02-d831-7bbc-ad18-a5d2809e787d",
+      "time": "2026-11-30 18:31:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Tata Sons' board has approved starting the IPO process amid an ongoing legal dispute, sources said."
+    },
+    {
+      "id": "5247965",
+      "time": "2026-11-30 18:31:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列：烏干達和摩洛哥部隊加入加沙首支國際穩定部隊。"
+    },
+    {
+      "id": "5247964",
+      "time": "2026-11-30 18:31:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "【鼎陽科技：釋出SDS2000XP HD系列高解析度數字示波器新產品】鼎陽科技(688112.SH)公告稱，公司釋出SDS2000XPHD系列高解析度數字示波器，最高頻寬500MHz，12-bit垂直解析度，取樣率最高5GSa/s，具備4個模擬通道和16個數字通道，儲存深度可達1.25Gpts/通道。該產品可為電源設計、電源完整性、汽車電子及嵌入式系統等領域提供精準高效的解決方案。本次釋出將豐富公司產品矩陣，拓寬應用場景，有助於鞏固和提升綜合競爭力，但存在市場推廣與客戶開拓不及預期的風險。"
+    },
+    {
+      "id": "mkt:01a22c02-6929-7bbc-ad18-9ccf1d93c3ef",
+      "time": "2026-11-30 18:31:25",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "India's GDP grew 7.9% YoY in July-September, versus a 7.7% market forecast. Industrial output rose 13.2% YoY in October, against expectations of 12.5%."
+    },
+    {
+      "id": "5247963",
+      "time": "2026-11-30 18:31:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度7月至9月製造業產出同比增長9.3%，電力、燃氣產出增長10.8%。"
+    },
+    {
+      "id": "5247962",
+      "time": "2026-11-30 18:30:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【寧波方正：澤曜控股受讓興工控股100%股權及金玘木97.1875%財產份額，間接控制20.76%股份】寧波方正公告，2026年11月29日，控股股東、實際控制人方永傑、王亞萍簽署協議，將合計持有的興工控股100%股權轉讓給澤曜控股，轉讓價款4.72億元；方永傑、王亞萍、李恆青等42名自然人將合計持有的金玘木97.1875%財產份額轉讓給澤曜控股。本次權益變動前，方永傑、王亞萍透過興工控股間接持有公司20075200股，佔總股本14.64%，透過金玘木間接持有840萬股，佔總股本6.12%。變動後，澤曜控股透過興工控股和金玘木間接控制公司28475200股，佔總股本20.76%；方永傑、王亞萍不再透過上述主體持股，但仍直接合計持有公司28.65%股份和表決權，控股股東、實際控制人未發生變化。本次變動尚需履行工商變更登記等手續。"
+    },
+    {
+      "id": "mkt:01a22c01-e635-7bbc-ad18-940ef431636b",
+      "time": "2026-11-30 18:30:51",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "【Japan may buy up to 8 mln barrels of UAE crude to replenish strategic reserves】The UAE will help Japan replenish depleted crude inventories and expand its oil storage capacity in the country, following a similar deal with Saudi Arabia. Japan will buy up to 8 mln barrels of UAE crude for its strategic reserves if market conditions are favorable, METI and ADNOC said in a joint statement. ADNOC will temporarily gain access to an additional 16 mln barrels of storage capacity in Japan, tripling its capacity there to 24 mln barrels. The agreement followed a meeting in Tokyo on Monday between ADNOC CEO Sultan Al Jaber and Japanese Economy, Trade and Industry Minister Akazawa."
+    },
+    {
+      "id": "5247961",
+      "time": "2026-11-30 18:30:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度7月至9月總增加值同比增長7.8%。"
+    },
     {
       "id": "5247960",
       "time": "2026-11-30 18:30:37",
