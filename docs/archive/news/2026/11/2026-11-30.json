@@ -1,7 +1,508 @@
 {
   "date": "2026-11-30",
-  "count": 1031,
+  "count": 1082,
   "items": [
+    {
+      "id": "em:jjsj_mgsj:202611303943272163",
+      "time": "2026-11-30 23:37:08",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國上週戰略石油儲備中的原油庫存降至2.705億桶，為1982年以來的最低水平。"
+    },
+    {
+      "id": "mkt:01a22d15-cae5-7bbc-ad1e-ad95bf247aa6",
+      "time": "2026-11-30 23:32:12",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Dallas Fed Prices Paid for Raw Materials (Nov) | actual 41.7 | previous 55.3"
+    },
+    {
+      "id": "mkt:01a22d15-ac58-7bbc-ad1e-a5323f010e5e",
+      "time": "2026-11-30 23:32:04",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Dallas Fed Shipments Index (Nov) | actual 11.7 | previous 8.4"
+    },
+    {
+      "id": "mkt:01a22d15-933f-7bbc-ad1e-989dc8b08d2f",
+      "time": "2026-11-30 23:31:58",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Dallas Fed Employment Index (Nov) | actual 11.6 | previous 11.6"
+    },
+    {
+      "id": "mkt:01a22d15-7658-7bbc-ad1e-938ffd094d4b",
+      "time": "2026-11-30 23:31:50",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Dallas Fed Prices Received for Finished Goods (Nov) | actual 29.4 | previous 29.9"
+    },
+    {
+      "id": "mkt:01a22d15-4bc7-7bbc-ad1e-8e2378db3f26",
+      "time": "2026-11-30 23:31:39",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Dallas Fed New Orders Index (Nov) | actual -1 | previous 9.3"
+    },
+    {
+      "id": "em:jjsj_mgsj:202611303943268861",
+      "time": "2026-11-30 23:31:37",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "達拉斯聯儲得州製造業總體商業活動指數11月為6.8，10月為13.4。達拉斯聯儲得州製造業產出指數11月為4.4，10月為15.8。"
+    },
+    {
+      "id": "mkt:01a22d15-33f7-7bbc-ad1e-84a400e28dbb",
+      "time": "2026-11-30 23:31:33",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Dallas Fed Production Index (Nov) | actual 4.4 | previous 15.8"
+    },
+    {
+      "id": "mkt:01a22d14-8699-7bbc-ad1e-7bfd1db3eb8a",
+      "time": "2026-11-30 23:30:49",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Dallas Fed Business Activity Index (Nov) | actual 6.8 | previous 13.4"
+    },
+    {
+      "id": "em:jjsj_mgsj:202611303943233349",
+      "time": "2026-11-30 22:45:34",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國11月芝加哥採購經理人指數(PMI)為57.4，預估為55.1。"
+    },
+    {
+      "id": "mkt:01a22cea-92ff-7bbc-ad1e-765e42708222",
+      "time": "2026-11-30 22:45:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Chicago PMI (Nov) | actual 57.4 | consensus 55 | previous 55.3"
+    },
+    {
+      "id": "em:qqyh_ozyh:202611303943220623",
+      "time": "2026-11-30 22:35:15",
+      "tags": [
+        "央行",
+        "歐洲央行"
+      ],
+      "text": "歐洲央行行長拉加德表示，通脹風險上行，經濟增長風險下行。採取審慎的政策方針仍然是恰當的。"
+    },
+    {
+      "id": "em:jjsj_oyqsj:202611303943210718",
+      "time": "2026-11-30 22:21:04",
+      "tags": [
+        "經濟數據",
+        "歐元區"
+      ],
+      "text": "【德國通脹放緩 但仍遠高於歐洲央行2%目標】德國11月通脹放緩，但仍遠高於歐洲央行2%的目標，進一步支援收緊貨幣政策的理由。消費者價格同比上漲2.7%，低於10月的2.9%，為6月以來最小漲幅。"
+    },
+    {
+      "id": "mkt:01a22cc4-bcab-7bbc-ad1e-6acc9e4d8526",
+      "time": "2026-11-30 22:03:40",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Apple",
+        "Market Themes",
+        "Magnificent 7",
+        "AAPL.O"
+      ],
+      "text": "Apple: The partnership enables Siri AI to cite a broad range of up-to-date news sources."
+    },
+    {
+      "id": "mkt:01a22cc4-6518-7bbc-ad1e-6546ea9cf168",
+      "time": "2026-11-30 22:03:18",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "CSCO.O",
+        "Impact bullish",
+        "AMZN.O"
+      ],
+      "text": "Cisco and Amazon Web Services (AWS) launched a security operations solution for the agentic AI era."
+    },
+    {
+      "id": "mkt:01a22cc4-4173-7bbc-ad1e-59559255fb61",
+      "time": "2026-11-30 22:03:08",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Apple",
+        "Market Themes",
+        "Magnificent 7",
+        "AAPL.O"
+      ],
+      "text": "Apple is expanding partnerships to add more news content to AI-powered Siri responses."
+    },
+    {
+      "id": "mkt:01a22cc1-4c80-7bbc-ad1e-5410f14b119b",
+      "time": "2026-11-30 21:59:55",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Magnitude-6.8 earthquake strikes Mexico】A magnitude-6.8 earthquake struck Mexico at 7:36 a.m. local time on the 30th, with its epicenter 30 km southwest of Tonalá, Chiapas, at a depth of 80 km, the National Seismological Service said. No casualties or property damage have been reported."
+    },
+    {
+      "id": "mkt:01a22cc0-b28b-7bbc-ad1e-4f8d1f522a0a",
+      "time": "2026-11-30 21:59:15",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "U.S. natural gas futures fall as much as 3% intraday to $3.386 per million British thermal units."
+    },
+    {
+      "id": "mkt:01a22cbe-ea85-7bbc-ad1e-4225613c967b",
+      "time": "2026-11-30 21:57:18",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "German Chancellor Merz said Ukraine’s attacks on Russian ships in the Baltic Sea may be legal, but he did not want to see them happen."
+    },
+    {
+      "id": "mkt:01a22cbd-ef47-7bbc-ad1e-3ca4152302cb",
+      "time": "2026-11-30 21:56:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Germany's Federal Office for Information Security (BSI): Our cryptography experts are conducting a comprehensive review of the issue."
+    },
+    {
+      "id": "mkt:01a22cbd-bdb3-7bbc-ad1e-35ba5a3c5ee2",
+      "time": "2026-11-30 21:56:01",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Crypto Concepts"
+      ],
+      "text": "Germany's Federal Office for Information Security (BSI) said it had noted Musk's claim that RSA-2048 encryption can be cracked and is closely monitoring the discussion and further developments."
+    },
+    {
+      "id": "mkt:01a22cbd-8339-7bbc-ad1e-2a9ba1134807",
+      "time": "2026-11-30 21:55:46",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Italian Prime Minister Giorgia Meloni said she fears the Russia-Ukraine conflict could widen, adding that bringing it into the Mediterranean would be a mistake."
+    },
+    {
+      "id": "mkt:01a22cbc-bc1f-7bbc-ad1e-26059a0eed3e",
+      "time": "2026-11-30 21:54:55",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Mexican President Sheinbaum: No damage has been reported so far from the earthquake in Mexico."
+    },
+    {
+      "id": "mkt:01a22cbc-7426-7bbc-ad1e-18ba445a677f",
+      "time": "2026-11-30 21:54:37",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "TASS: Russia says it struck a cargo ship southwest of Odesa."
+    },
+    {
+      "id": "mkt:01a22cbc-5243-7bbc-ad1e-147e52c26409",
+      "time": "2026-11-30 21:54:28",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Anthropic CEO outlines five principles for AI legislation】Anthropic CEO Dario Amodei said effective AI safety legislation should strengthen risk assessments for commercial models and cover internal training and deployment; require rigorous testing of frontier models by government agencies or authorized third parties; allow the government to block commercial release or halt internal training and deployment if a model poses unacceptable public risk; give embedded evaluators employee-like access to independently assess safety practices and risk controls; and cap the pace of fully recursive self-improvement, potentially through an initial 60- to 90-day waiting period that qualified authorities could extend substantially. Legislation could also authorize qualified bodies to set capability thresholds and safety and security requirements, barring training or deployment of models that fail to meet them."
+    },
+    {
+      "id": "mkt:01a22cb7-a145-7bbc-ad1e-09bb7140d0e2",
+      "time": "2026-11-30 21:49:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "German Chancellor Merz said EU budget talks will be tough."
+    },
+    {
+      "id": "mkt:01a22cb6-5316-7bbc-ad1e-07c805d62d7f",
+      "time": "2026-11-30 21:47:55",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "German Chancellor Merz hopes to reach an EU budget deal by year-end."
+    },
+    {
+      "id": "mkt:01a22cb6-3947-7bbc-ad1d-fb640177737c",
+      "time": "2026-11-30 21:47:49",
+      "tags": [
+        "MKT News",
+        "GBPUSD",
+        "Impact bearish",
+        "DXY",
+        "Impact bullish",
+        "USDJPY"
+      ],
+      "text": "GBP/USD is down 0.50% on the day at 1.3031."
+    },
+    {
+      "id": "mkt:01a22cb5-a3a9-7bbc-ad1d-f2147521eeac",
+      "time": "2026-11-30 21:47:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "A Ukrainian negotiator said EU and NATO delegations are working in Kyiv on peace talks and a prosperity plan."
+    },
+    {
+      "id": "mkt:01a22cb5-7532-7bbc-ad1d-eb51f652fc08",
+      "time": "2026-11-30 21:46:59",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "German Chancellor Merz said EU leaders will discuss competitiveness on Feb. 4 next year."
+    },
+    {
+      "id": "mkt:01a22cb0-022d-7bbc-ad1d-e1beaee20f54",
+      "time": "2026-11-30 21:41:01",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "Anthropic shares rose 3.8% premarket, after earlier gaining more than 6%."
+    },
+    {
+      "id": "mkt:01a22caf-91f0-7bbc-ad1d-dd7d93d98e9b",
+      "time": "2026-11-30 21:40:33",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "A magnitude 6.6 earthquake struck Mexico's Chiapas state."
+    },
+    {
+      "id": "mkt:01a22cae-c79c-7bbc-ad1d-d010c675c26b",
+      "time": "2026-11-30 21:39:41",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "Anthropic CEO Dario Amodei said in a blog post that the company has delayed pretraining of its next-generation model by at least six weeks, from November to January, mainly to allow more time to strengthen safeguards for model weights and improve model alignment."
+    },
+    {
+      "id": "mkt:01a22cad-9bbc-7bbc-ad1d-cf3f7ce14af8",
+      "time": "2026-11-30 21:38:24",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "Anthropic CEO Dario Amodei outlined principles for AI legislation in a blog post."
+    },
+    {
+      "id": "mkt:01a22cac-b7ba-7bbc-ad1d-c7fd4c87c5d6",
+      "time": "2026-11-30 21:37:26",
+      "tags": [
+        "MKT News",
+        "DXY",
+        "Impact bearish"
+      ],
+      "text": "【Canada Q3 growth beats expectations, lifting December rate-hike bets】Canada’s real GDP growth slowed in Q3, but exceeded economists’ 1.5% forecast and the Bank of Canada’s 2% projection. Q2 growth was revised up to 4.1% annualized, Statistics Canada said Monday. A preliminary industry-based estimate showed the economy grew 0.2% in October, as gains in mining, quarrying and oil and gas extraction and manufacturing partly offset declines in wholesale and retail trade. The stronger-than-expected Q3 growth and Q2 revision are likely to reinforce expectations of another BOC rate hike in December. The BOC raised rates in October for the first time in three years, citing inflation risks from the Iran war and economic resilience. Governor Tiff Macklem warned last week that higher energy costs are likely to be passed on to consumers given the stronger-than-expected economy."
+    },
+    {
+      "id": "mkt:01a22cac-8904-7bbc-ad1d-b95df65fe602",
+      "time": "2026-11-30 21:37:14",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Unitree founder visits Sichuan Changhong to explore ecosystem cooperation】Unitree founder Wang Xingxing and co-founder Chen Li visited Sichuan Changhong Electronics Holding Group’s embodied intelligence lab on Nov. 30, viewing its latest work and discussing the business with the company’s team, including Chairman Liu Jiang. Both sides see home applications as a key arena for embodied intelligence and exchanged views on humanoid robot development, deployment challenges and the industry’s long-term evolution, exploring potential cross-company ecosystem cooperation."
+    },
+    {
+      "id": "mkt:01a22cab-009c-7bbc-ad1d-b1528ce129ce",
+      "time": "2026-11-30 21:35:33",
+      "tags": [
+        "MKT News",
+        "EURUSD",
+        "Impact bearish"
+      ],
+      "text": "Italian Prime Minister Meloni: An EU budget deal remains a long way off."
+    },
+    {
+      "id": "mkt:01a22ca9-cc3a-7bbc-ad1d-ac45744cbe5d",
+      "time": "2026-11-30 21:34:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Market sources: Brazilian President Lula's team is seeking to advance a new round of fiscal measures before a more hard-line Senate takes office."
+    },
+    {
+      "id": "mkt:01a22ca9-976f-7bbc-ad1d-a6bf2c99a2cc",
+      "time": "2026-11-30 21:34:01",
+      "tags": [
+        "MKT News",
+        "DAX",
+        "Impact bullish",
+        "EURUSD"
+      ],
+      "text": "Italian Prime Minister Meloni: Germany joining the Global Combat Air Programme (GCAP) fighter jet project could benefit all participants."
+    },
+    {
+      "id": "mkt:01a22ca8-35c7-7bbc-ad1d-9c251edaf2b0",
+      "time": "2026-11-30 21:32:30",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bearish",
+        "WTI"
+      ],
+      "text": "Reuters survey: Brent is forecast to average $92.23/bbl in 2026, down from October’s $92.88 forecast. U.S. crude is forecast to average $85.77/bbl, down from $86.60 in October."
+    },
+    {
+      "id": "em:jjsj_jndsj:202611303943151160",
+      "time": "2026-11-30 21:31:22",
+      "tags": [
+        "經濟數據",
+        "加拿大"
+      ],
+      "text": "加拿大第二季度國內生產總值從升3.3%修正至升4.1%。加拿大9月國內生產總值較8月降0.3%。"
+    },
+    {
+      "id": "mkt:01a22ca6-e2d5-7bbc-ad1d-9191efdd9dbf",
+      "time": "2026-11-30 21:31:04",
+      "tags": [
+        "MKT News",
+        "DXY",
+        "Impact bearish",
+        "USDJPY"
+      ],
+      "text": "USD/CAD slips 15 points to 1.4255."
+    },
+    {
+      "id": "mkt:01a22ca6-c44b-7bbc-ad1d-8d016dfc05bb",
+      "time": "2026-11-30 21:30:56",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Navigation warning issued for rocket debris falling in South China Sea】China’s Guangdong Maritime Safety Administration warned that rocket debris would fall in part of the South China Sea from 7 a.m. to 12:30 p.m. on Dec. 1 and advised vessels to stay clear."
+    },
+    {
+      "id": "mkt:01a22ca6-8279-7bbc-ad1d-822231a4e6bf",
+      "time": "2026-11-30 21:30:39",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Canada's annualized GDP growth rate was 1.3% in September, down from 1.5% previously."
+    },
+    {
+      "id": "mkt:01a22ca6-6f60-7bbc-ad1d-7e631e4c76ae",
+      "time": "2026-11-30 21:30:34",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Canada | GDP (YoY) (Sep) | actual 1.3% | previous 1.50%"
+    },
+    {
+      "id": "em:jjsj_jndsj:202611303943150731",
+      "time": "2026-11-30 21:30:31",
+      "tags": [
+        "經濟數據",
+        "加拿大"
+      ],
+      "text": "加拿大第三季度經濟摺合年率增長2.2%，預估為1.5%。"
+    },
+    {
+      "id": "mkt:01a22ca5-ff7a-7bbc-ad1d-748bd2bb0e71",
+      "time": "2026-11-30 21:30:05",
+      "tags": [
+        "MKT News",
+        "Important",
+        "DXY",
+        "Impact bullish"
+      ],
+      "text": "Canada’s September GDP fell 0.3% MoM, versus a 0.1% decline expected. The previous reading was revised from 0.00% to 0%."
+    },
+    {
+      "id": "mkt:01a22ca5-ecd0-7bbc-ad1d-6aade2e2f57f",
+      "time": "2026-11-30 21:30:01",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Canada | GDP (MoM) (Sep) | actual -0.3% | consensus -0.10% | previous 0.00%"
+    },
+    {
+      "id": "mkt:01a22c9f-4885-7bbc-ad1d-650f4f31e260",
+      "time": "2026-11-30 21:22:45",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "A Paris appeals court ruled that former French President Nicolas Sarkozy’s conduct did not constitute corruption and was protected by presidential immunity."
+    },
+    {
+      "id": "mkt:01a22c9c-c605-7bbc-ad1d-5b72c9ab3c77",
+      "time": "2026-11-30 21:20:01",
+      "tags": [
+        "MKT News",
+        "Important",
+        "USDCAD",
+        "Impact mixed"
+      ],
+      "text": "Canada’s September GDP MoM is due in 10 minutes."
+    },
+    {
+      "id": "em:jjsj_oyqsj:202611303943131057",
+      "time": "2026-11-30 21:01:06",
+      "tags": [
+        "經濟數據",
+        "歐元區"
+      ],
+      "text": "【德國11月歐盟調和CPI初值同比增長2.7%】德國11月歐盟調和CPI初值同比增長2.7%，符合市場預期。"
+    },
     {
       "id": "5248077",
       "time": "2026-11-30 19:21:30",
