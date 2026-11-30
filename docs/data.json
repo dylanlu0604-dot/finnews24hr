@@ -1,7 +1,163 @@
 {
-  "updated": "2026-11-30 18:50:10",
-  "count": 7409,
+  "updated": "2026-11-30 18:54:01",
+  "count": 7426,
   "items": [
+    {
+      "id": "mkt:01a22c16-4ca7-7bbc-ad19-3c44060e7326",
+      "time": "2026-11-30 18:53:08",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "The UK Maritime Trade Operations (UKMTO) received a delayed report of an incident 13 nautical miles northeast of Lima, Oman. A tanker was struck on its port side by an unknown projectile while transiting outbound through the Strait of Hormuz. No casualties or environmental impact have been reported."
+    },
+    {
+      "id": "5248018",
+      "time": "2026-11-30 18:52:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "西班牙首相桑切斯將不再擔任議員。"
+    },
+    {
+      "id": "mkt:01a22c15-f3d2-7bbc-ad19-35a7302c4bdb",
+      "time": "2026-11-30 18:52:45",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "France's 10-year bond yield fell to its lowest since Sept. 25, down 7 bps on the day to 4.64%."
+    },
+    {
+      "id": "5248017",
+      "time": "2026-11-30 18:52:32",
+      "tags": [
+        "公司"
+      ],
+      "text": "港交所檔案顯示，小米於11月30日斥資1000萬港元回購37.4萬股B類股份。"
+    },
+    {
+      "id": "mkt:01a22c15-a7a8-7bbc-ad19-2bb9348eb3ea",
+      "time": "2026-11-30 18:52:26",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "EURUSD",
+        "Impact bullish",
+        "DAX"
+      ],
+      "text": "The French-German 10-year Bond yield spread narrowed to 137 bps, its lowest since Oct. 16."
+    },
+    {
+      "id": "5248016",
+      "time": "2026-11-30 18:52:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動辦公室：收到一份延遲報告，阿曼利馬東北方向13海里處發生一起事件。一艘油輪在駛出霍爾木茲海峽途中，左舷遭到不明彈射物擊中。目前尚未收到人員傷亡或環境影響的報告。"
+    },
+    {
+      "id": "mkt:01a22c15-6858-7bbc-ad19-256d87e22f6c",
+      "time": "2026-11-30 18:52:10",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "DXY",
+        "WTI"
+      ],
+      "text": "Ukraine's military says it struck an airfield in Russia's Krasnodar region."
+    },
+    {
+      "id": "5248015",
+      "time": "2026-11-30 18:52:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "【巴基斯坦舉行專題活動 慶祝首位航天員圓滿完成太空任務】為慶祝巴基斯坦首位航天員穆罕默德·齊尚·阿里圓滿完成太空任務，巴基斯坦當地時間11月30日14時30分左右（北京時間17時30分左右），在巴基斯坦太空與高層大氣研究委員會總部舉行專題慶祝活動。根據議程，現場播放專題影片，回顧穆罕默德·齊尚·阿里從航天員選拔、赴中國接受訓練、搭乘神舟二十四號飛船進入中國空間站、開展在軌活動，到與巴基斯坦總理夏巴茲和巴基斯坦國防軍司令兼陸軍參謀長穆尼爾進行天地通話，以及搭乘神舟二十三號飛船安全返回地球的全過程。（央視新聞）"
+    },
+    {
+      "id": "5248014",
+      "time": "2026-11-30 18:51:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "【埃夫特：上交所同意恢復稽核公司重大資產重組申請】埃夫特公告稱，公司擬透過發行股份及支付現金的方式購買上海盛普流體裝置股份有限公司100%股份，本次交易構成重大資產重組，不構成關聯交易、重組上市，不會導致公司實際控制權變更。公司及各中介機構已完成財務資料及申請檔案更新補充工作，已向上交所提交恢復稽核申請，於2026年11月30日收到上交所同意恢復稽核的通知。本次交易尚需上交所稽核透過並獲證監會同意註冊後方可實施，能否透過批准和註冊及最終取得相關批覆的時間均存在不確定性。"
+    },
+    {
+      "id": "5248013",
+      "time": "2026-11-30 18:51:41",
+      "tags": [
+        "公司"
+      ],
+      "text": "【匯成股份：截至11月30日累計回購股份耗資4443.86萬元】匯成股份公告稱，公司擬使用5000萬元-8000萬元自有或自籌資金，以集中競價方式回購股份，用於員工持股計劃或股權激勵，回購價格不超過34.66元/股，回購期限為2026年10月23日至2027年10月22日。截至2026年11月30日收市，公司累計回購股份320.31萬股，佔總股本的0.32%，回購價格區間為12.01元/股-15.56元/股，累計支付資金4443.86萬元。"
+    },
+    {
+      "id": "5248012",
+      "time": "2026-11-30 18:51:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱有能力引爆美國經濟危機】當地時間11月30日凌晨，美國有線電視新聞網（CNN）釋出對伊朗最高國家安全委員會秘書雷扎伊的採訪影片。雷扎伊表示，如果美國再次對伊朗發起戰爭，伊朗將急劇擴大戰爭範圍，不再受地理邊界約束。雷扎伊還稱，伊朗已列出一份美國在本地區的“經濟目標清單”，包括通訊樞紐、資料中心和石油企業等——一旦開戰，伊朗無需主動攻擊美國本土，便能使美國經濟的核心崩塌。（CCTV國際時訊）"
+    },
+    {
+      "id": "mkt:01a22c14-7338-7bbc-ad19-1f4f8c54f621",
+      "time": "2026-11-30 18:51:07",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Spain's new budget may not pass until late next year】Spain's new budget may not pass until late next year, ING's Pablo Muylle said in a report. The People's Party and Vox are expected to reach an agreement, with Vox potentially staying out of the cabinet while supporting the government in parliament. That would allow Vox to avoid backing all government proposals and leave room for further budget negotiations, but could delay decisions on tax and spending priorities. The impact of policy on the economy is likely to remain limited in coming quarters given existing spending commitments and constrained fiscal headroom. It remains unclear whether stronger measures on pensions, the labor market and productivity will be introduced."
+    },
+    {
+      "id": "mkt:01a22c14-56d5-7bbc-ad19-146819523ab4",
+      "time": "2026-11-30 18:50:59",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bearish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Trump says Israel should not strike Iran again until it forms stable government】U.S. President Trump told Axios on Sunday that Israel should not launch another strike on Iran until it has a stable government with a clear mandate, potentially undermining Prime Minister Benjamin Netanyahu’s latest effort to stay in power. Israeli sources say Netanyahu, who leads a caretaker government, could step down within days. Trump said he had not approved a new Israeli strike and questioned whether Iran’s alleged efforts to develop chemical weapons posed an imminent threat."
+    },
+    {
+      "id": "5248011",
+      "time": "2026-11-30 18:50:42",
+      "tags": [
+        "公司"
+      ],
+      "text": "巴林國家銀行任命阿爾甘迪為沙特分行執行長。"
+    },
+    {
+      "id": "5248010",
+      "time": "2026-11-30 18:50:20",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【新巨豐：子公司紛美包裝將被取消港交所上市地位】新巨豐公告稱，公司下屬香港聯交所上市公司紛美包裝收到港交所通知，經上市複核委員會複核聆訊，決定維持取消紛美包裝上市地位的決定，紛美包裝股份最後上市日期為2026年12月8日，上市地位自2026年12月9日上午9時起取消。紛美包裝退市後仍為公司控股子公司，控制權不變，不會對公司及紛美包裝正常生產經營產生重大影響，還可降低境外上市費用及治理成本，提升經營決策效率。"
+    },
+    {
+      "id": "5248009",
+      "time": "2026-11-30 18:50:01",
+      "tags": [
+        "市場"
+      ],
+      "text": "法國10年期國債收益率跌至9月25日以來最低水平，當日下跌7個基點至4.64%。"
+    },
+    {
+      "id": "5248008",
+      "time": "2026-11-30 18:49:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【甬矽電子：控股股東擬受讓控股子公司20%股權 公司放棄優先購買權】甬矽電子公告稱，公司控股子公司甬矽半導體的股東寧波復華、甬欣基金擬將各自持有的甬矽半導體10%股權（合計20%）轉讓給公司控股股東寧波甬順芯，轉讓總價10.08億元，公司擬放棄標的股權的優先購買權。本次交易完成後，公司對甬矽半導體持股比例仍為60%，仍為其控股股東，合併報表範圍不變。本次交易構成關聯交易，不構成重大資產重組，相關協議尚未簽署，尚需提交公司股東會審議。"
+    },
     {
       "id": "5248007",
       "time": "2026-11-30 18:49:28",
