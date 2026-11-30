@@ -1,7 +1,81 @@
 {
-  "updated": "2026-11-30 09:49:26",
-  "count": 7186,
+  "updated": "2026-11-30 09:53:11",
+  "count": 7185,
   "items": [
+    {
+      "id": "5246831",
+      "time": "2026-11-30 09:52:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國股市救助基金委員會決定催繳資本。"
+    },
+    {
+      "id": "5246830",
+      "time": "2026-11-30 09:52:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國金融機構同意擴大股票穩定基金。"
+    },
+    {
+      "id": "5246829",
+      "time": "2026-11-30 09:51:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "三大指數集體翻紅。"
+    },
+    {
+      "id": "5246828",
+      "time": "2026-11-30 09:51:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "【阿拉丁等在上海成立材料科技公司】企查查APP顯示，近日，阿拉丁晶刻（上海）材料科技有限公司成立，經營範圍包含：新材料技術研發；電子專用材料研發；電子專用材料製造；電子專用材料銷售等。企查查股權穿透顯示，該公司由阿拉丁等共同持股。"
+    },
+    {
+      "id": "5246827",
+      "time": "2026-11-30 09:51:18",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "港股儲存概念股盤中異動拉昇，南方東英SK海力士(07709.HK)漲超12%，南方兩倍做多三星電子(07747.HK)漲超7%，瀾起科技(06809.HK)、兆易創新(03986.HK)均漲近5%。"
+    },
+    {
+      "id": "5246826",
+      "time": "2026-11-30 09:50:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗曾利用“星鏈”攻擊美軍？ 特朗普：有可能 但咱們訊息肯定是最靈通的】11月29日，美國總統特朗普被問到有關伊朗曾利用“星鏈”（攻擊美軍）一事，他回應稱：他們有可能那麼做，是的。而且別人能獲取的，我們都能拿到。（參考訊息）"
+    },
+    {
+      "id": "5246825",
+      "time": "2026-11-30 09:50:29",
+      "tags": [
+        "市場"
+      ],
+      "text": "【光刻機板塊短線拉昇，芯碁微裝漲超15%】光刻機板塊短線拉昇，芯碁微裝漲超15%，騰景科技漲超10%，永新光學、富創精密、超純應材、江豐電子、大族鐳射跟漲。"
+    },
+    {
+      "id": "5246824",
+      "time": "2026-11-30 09:49:55",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "農業種植概念震盪反彈，黑芝麻漲停，萬向德農、中糧糖業、金健米業、秋樂種業、萬辰集團、神農種業等跟漲。"
+    },
+    {
+      "id": "5246823",
+      "time": "2026-11-30 09:49:52",
+      "tags": [
+        "市場"
+      ],
+      "text": "【PCB概念延續反彈 華正新材、興森科技2連板】早盤PCB概念延續上週反彈，華正新材、興森科技2連板，此前駿亞科技走出7天4板，東材科技、宏和科技、深南電路、利和興等跟漲。"
+    },
     {
       "id": "5246822",
       "time": "2026-11-30 09:48:09",
@@ -54,6 +128,15 @@
         "國際"
       ],
       "text": "【SK海力士因回購規模翻倍、MSCI指數調整資金流入而股價大漲】這家儲存晶片廠商宣佈將單日股票回購量翻倍之後，SK海力士股價一度飆升8.2%，三日累計漲幅超16%。分析師同時指出，週一收盤後，該股在MSCI新興市場指數中的權重上調。SK海力士週五在韓國交易所提交的檔案中表示，將單日回購數量從35萬股提升至70萬股。三星證券稱，伴隨MSCI新興市場指數調整，超過10億美元的被動資金淨流入中，SK海力士預計將佔到64%。NH投資證券表示，受美國存託憑證發行影響，SK海力士在MSCI新興市場指數的權重提升0.48個百分點，預計將帶來約2萬億韓元的買盤。"
+    },
+    {
+      "id": "em:jjsj_zgsj:202611303942625927",
+      "time": "2026-11-30 09:45:00",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【國家統計局：11月服務業景氣水平有所回落】國家統計局服務業調查中心首席統計師霍麗慧解讀2026年11月中國採購經理指數表示，服務業景氣水平有所回落。服務業商務活動指數為49.7%，比上月下降0.3個百分點。"
     },
     {
       "id": "5246816",
@@ -62807,108 +62890,6 @@
         "其他"
       ],
       "text": "【四部門：鼓勵發展適合養老場景的人工智慧體、服務機器人、智慧穿戴裝置、外骨骼等新產品】四部門印發《“一老一小”服務體系建設實施方案》的通知。支援養老、托育機構應用智慧管理服務、智慧消防安防等系統，提升管理水平。推動養老機構配置智慧健康監測、輔助器具等裝置。鼓勵發展適合養老場景的人工智慧體、服務機器人、智慧穿戴裝置、外骨骼等新產品，支援在養老機構、社群等場景應用或設定體驗區。鼓勵有條件的地方利用電子政務服務平臺等彙總各類資訊，為家庭獲取上門服務提供便利渠道。"
-    },
-    {
-      "id": "5231277",
-      "time": "2026-11-23 09:53:02",
-      "tags": [
-        "其他"
-      ],
-      "text": "【四部門：重點推進建成時間較長、設施老舊的 2000 個公辦養老機構改造升級】四部門印發《“一老一小”服務體系建設實施方案》的通知。加強養老服務設施規劃佈局。根據常住人口規模、結構、分佈變化和流動趨勢，科學規劃、合理佈局養老服務網路，最佳化養老服務設施體系。因地制宜支援養老機構新建、改擴建、裝置更新。重點推進建成時間較長、設施老舊的 2000 個公辦養老機構改造升級，提升專業照護能力和安全管理水平。有序推進鄉鎮（街道）區域養老服務中心建設，統籌盤活使用率低、運營困難的鄉村小型互助養老服務設施。"
-    },
-    {
-      "id": "mkt:01a2061b-4b63-7bbc-acab-13cc6d2a2194",
-      "time": "2026-11-23 09:53:01",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "CSI300",
-        "Impact bullish",
-        "Hang Seng Index",
-        "SSE Composite"
-      ],
-      "text": "【China's four departments encourage AI agents, service robots, wearables and exoskeletons for eldercare】China's four departments issued an implementation plan to develop eldercare and childcare services. The plan supports smart management and fire and security systems at eldercare and childcare institutions, as well as smart health-monitoring and assistive devices at eldercare facilities. It encourages products suited to eldercare, including AI agents, service robots, smart wearables and exoskeletons, and their use or demonstration at care facilities and in communities. Local governments are encouraged to use e-government platforms to consolidate information and help households access home-based services."
-    },
-    {
-      "id": "5231274",
-      "time": "2026-11-23 09:52:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "【四部門：到2030年，3歲以下嬰幼兒入托率較2025年提高6個百分點】四部門印發《“一老一小”服務體系建設實施方案》的通知。到2030年，養老、托育服務設施佈局更加合理、條件明顯改善，醫養結合持續深化，“一老一小”服務體系進一步健全、供需適配度進一步提高，養老機構護理型床位佔比達到73%，社群養老服務機構和設施覆蓋率達到70%，3歲以下嬰幼兒入托率較2025年提高6個百分點，覆蓋城鄉、佈局合理、價格可接受、質量有保障的普惠養老、托育服務供給格局基本形成。"
-    },
-    {
-      "id": "mkt:01a2061a-9a3b-7bbc-acab-0d68e480556a",
-      "time": "2026-11-23 09:52:16",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【China targets 6-point rise in under-3 childcare enrollment by 2030 versus 2025】Four Chinese government departments issued an implementation plan to strengthen eldercare and childcare services. By 2030, nursing beds are to account for 73% of beds at eldercare institutions, community eldercare services are to cover 70% of communities, and enrollment of children under 3 in childcare is to rise 6 percentage points from 2025. The plan also calls for a better-balanced, more accessible supply of affordable, quality eldercare and childcare services."
-    },
-    {
-      "id": "5231258",
-      "time": "2026-11-23 09:51:41",
-      "tags": [
-        "市場"
-      ],
-      "text": "【物理AI概念震盪反彈，福萊新材漲停】物理AI概念震盪反彈，福萊新材漲停，凡拓數創、華依科技、豪恩汽電、絲路視覺、海天瑞聲、傑克科技等跟漲。"
-    },
-    {
-      "id": "5231257",
-      "time": "2026-11-23 09:51:06",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "智慧駕駛概念震盪拉昇，浙江世寶、索菱股份雙雙漲停，豪恩汽電漲超10%。"
-    },
-    {
-      "id": "5231256",
-      "time": "2026-11-23 09:50:54",
-      "tags": [
-        "公司"
-      ],
-      "text": "【微億智造重啟港股IPO：入場費1585港元，預期12月4日掛牌】此前宣佈延遲上市的工業具身智慧機器人公司微億智造再次招股集資，今日起至12月1日招股，發售3727.58萬股H股，每股招股價介乎12.07-15.69港元；香港公開發售佔10%，其餘為國際配售，集資最多5.85億港元。一手100股，入場費1584.82港元。該股預期12月4日掛牌。獨家保薦人為東方證券國際。公司擬將全球發售所得款項淨額中，約60.3%分配予核心技術研發，以提升工業具身智慧機器人(EIIR)產品的智慧水平及效能；約10.6%用於建立本地化的海外銷售及服務網路；約14.7%用於戰略投資及收購；約4.4%用於擴大生產能力，及約10%用作營運資金及其他一般企業用途。"
-    },
-    {
-      "id": "mkt:01a20618-bf88-7bbc-acab-01bf9d718c42",
-      "time": "2026-11-23 09:50:14",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "South Korea’s defense minister said a proposal to extend the Cheonghae Unit’s deployment in the Gulf of Aden does not mean South Korea will become involved in the U.S.-Iran conflict in the Strait of Hormuz."
-    },
-    {
-      "id": "5231248",
-      "time": "2026-11-23 09:50:08",
-      "tags": [
-        "市場"
-      ],
-      "text": "A股人形機器人板塊震盪走高，杭州柯林漲超15%，上緯新材漲超11%，豪恩汽電漲超9%，宇樹科技、浙江榮泰、日盈電子等個股跟漲。"
-    },
-    {
-      "id": "5231247",
-      "time": "2026-11-23 09:49:52",
-      "tags": [
-        "國際"
-      ],
-      "text": "韓國國防部長：延長清海部隊在亞丁灣的部署並不意味著參與美國和伊朗在霍爾木茲海峽的戰爭。"
-    },
-    {
-      "id": "mkt:01a20618-4bab-7bbc-acaa-fbca8a401f86",
-      "time": "2026-11-23 09:49:45",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "CSI300",
-        "Impact bullish",
-        "SSE Composite"
-      ],
-      "text": "China’s A-share humanoid robotics stocks rise unevenly. Hangzhou Kelin gains more than 15%, Swancor Advanced Materials more than 11% and Haoen Automotive Electronics more than 9%, while Unitree Robotics, Zhejiang Rongtai and Riying Electronics also advance."
     }
   ]
 }
