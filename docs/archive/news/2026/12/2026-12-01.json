@@ -1,7 +1,119 @@
 {
   "date": "2026-12-01",
-  "count": 974,
+  "count": 986,
   "items": [
+    {
+      "id": "mkt:01a231c5-cda4-7bbc-ad31-211b200a1416",
+      "time": "2026-12-01 21:22:56",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Singapore Airlines will invest up to about S$1.21 billion in Air India."
+    },
+    {
+      "id": "5251163",
+      "time": "2026-12-01 21:22:51",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "新加坡航空公司將向印度航空公司注資至多約12.1億新元（約合62.3億元人民幣）。"
+    },
+    {
+      "id": "mkt:01a231c4-6265-7bbc-ad31-1adf0f1cbfc0",
+      "time": "2026-12-01 21:21:23",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "U.S. Representative Meeks: More hearings will be held after January next year."
+    },
+    {
+      "id": "mkt:01a231c4-20c1-7bbc-ad31-11dd15a17817",
+      "time": "2026-12-01 21:21:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Representative Meeks said he was unsure when the transcript would be released, adding that the decision rests with Republican leadership."
+    },
+    {
+      "id": "mkt:01a231c3-ad12-7bbc-ad31-0f3818fc12c8",
+      "time": "2026-12-01 21:20:36",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "NIO.O",
+        "Impact bullish"
+      ],
+      "text": "【Nio CEO sees China NEV penetration topping 80% in Q4 next year】Nio founder, Chairman and CEO William Li said on the company’s third-quarter 2026 earnings call that China’s new energy vehicle penetration could exceed 80% in Q4 next year, with battery-electric vehicles accounting for more than 80% of NEV sales. That would put BEVs at nearly two-thirds of total passenger-car sales. In the quarter, BEV penetration in the market for cars priced above 300,000 yuan was 29%, up 10 percentage points year on year and below the overall rate of 44%. Li said rising adoption in the premium segment offers significant growth potential for Nio, which focuses on premium BEVs."
+    },
+    {
+      "id": "mkt:01a231c3-6ea3-7bbc-ad31-07e2395136d4",
+      "time": "2026-12-01 21:20:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Representative Meeks: The law prohibits anyone from lying to Congress."
+    },
+    {
+      "id": "5251162",
+      "time": "2026-12-01 21:20:21",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "低硫燃料油連續主力合約日內漲4%，現報4804.00元。"
+    },
+    {
+      "id": "mkt:01a231c3-4506-7bbc-ad30-f8b9b4df5437",
+      "time": "2026-12-01 21:20:10",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact mixed"
+      ],
+      "text": "U.S. Representative Meeks: Today’s hearing on Jensen Huang should be full and open. Lutnick and Rubio need to appear before us for questioning."
+    },
+    {
+      "id": "5251161",
+      "time": "2026-12-01 21:20:08",
+      "tags": [
+        "公司"
+      ],
+      "text": "3M執行長在瑞銀會議上表示，預計今年與石油相關的成本總額約為1.85億美元，高於公司此前預估的1.5億至1.75億美元。"
+    },
+    {
+      "id": "5251160",
+      "time": "2026-12-01 21:20:06",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "布倫特原油突破93美元/桶，日內漲2.85%。"
+    },
+    {
+      "id": "5251159",
+      "time": "2026-12-01 21:20:03",
+      "tags": [
+        "公司"
+      ],
+      "text": "【蔚來李斌預判：明年四季度新能源滲透率有望突破80%】12月1日，蔚來創始人、董事長、CEO李斌在2026年三季度財報電話會上預判，明年四季度新能源滲透率有望突破80%，其中純電在新能源裡的佔比也將超過80%，對應純電在乘用車整體滲透率有望接近三分之二。李斌強調，高階市場純電滲透率還有廣闊增長空間：今年三季度30萬元以上高階市場純電滲透率僅29%，雖然同比提升10個百分點，但遠低於同期整體44%的純電滲透率水平。他說，高階市場純電滲透率的加速上行，對專注高階純電賽道的蔚來而言，蘊藏巨大增長機會。"
+    },
+    {
+      "id": "5251158",
+      "time": "2026-12-01 21:19:22",
+      "tags": [
+        "公司"
+      ],
+      "text": "【蔚來李斌：2027年部分核心產品將全新升級 樂道品牌將推全新戰略性車型】12月1日，蔚來創始人、董事長、CEO李斌在2026年三季度財報電話會上表示，2027年蔚來品牌ET5T、ES6等核心產品將迎來全新升級，樂道品牌將推出全新戰略性車型。在此基礎上，將加強銷售服務網路和換電網路的覆蓋，推動三品牌繼續實現高質量增長，鞏固並擴大高階市場領先優勢；在技術與產品創新方面，將持續投入下一代智慧電動汽車核心技術研發，並加快開發面向國際市場的產品；在組織能力方面，將繼續推進體系能力建設與全員經營組織變革，持續提升運營效率和經營質量。李斌表示，汽車產業正進入品牌競爭與體系競爭的全新階段，過去兩年的市場表現證明了蔚來的品牌價值和體系創新能力，對接下來3—5年的持續增長充滿信心。"
+    },
     {
       "id": "5251157",
       "time": "2026-12-01 21:18:29",
