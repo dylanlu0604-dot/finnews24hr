@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-01 08:08:50",
-  "count": 7098,
+  "updated": "2026-12-01 08:12:36",
+  "count": 7097,
   "items": [
+    {
+      "id": "5248938",
+      "time": "2026-12-01 08:11:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "【日本八大車企產量銷量齊跌】曾經穩坐全球汽車市場頭把交椅的日本車企正經歷著一場前所未有的“寒冬”。據英國《金融時報》報道，近日接連出爐的產銷資料與行業調查顯示，受中國新能源車企強勢崛起以及國際油價高企的雙重擠壓，日系車企不僅在中國市場銷量大幅下挫，其在東南亞等傳統海外市場的份額也在快速流失。面對嚴峻的生存考驗，日系車企正不斷“向中企學習”。 在華銷量普遍下挫，全球產量連跌3個月。據《日本經濟新聞》報道，豐田汽車等8家日本主要乘用車廠商彙總資料顯示，10月全球產量合計約208萬輛，同比下降5%，連續3個月下滑；全球銷量也同比減少4.3%，為202萬輛。其中全球產量降幅最大的是日產，同比下降22%，約為21萬輛。日本共同社的分析認為，受中東局勢惡化導致汽油價格高漲，以及中國市場的燃油車表現不佳的雙重影響，日本車企正在集體承壓。（環球網）"
+    },
+    {
+      "id": "5248931",
+      "time": "2026-12-01 08:10:45",
+      "tags": [
+        "公司",
+        "觀點",
+        "國際"
+      ],
+      "text": "【摩根大通推進安全領域佈局 已向英國國防企業投入百億美元】摩根大通公司已向英國國防企業投入100億美元，這是該行計劃未來10年向安全領域投入1.5萬億美元的一部分。這家華爾街銀行表示，包括英國在內，其在歐洲投入的資金總額已達600億美元，使歐洲成為其安全與韌性倡議在美國以外的最大受益地區之一。該倡議推出第一年已在全球部署2,300億美元資金。負責歐洲、中東和非洲相關事務的Daniel Rudnicki-Schlumberger表示，安全與韌性倡議旨在“幫助包括美國和加拿大、北約成員國以及歐盟在內的國家和地區加強供應鏈”。他說，摩根大通已為該倡議及歐洲相關業務增聘25名銀行家，以擴大融資規模，尤其是向國防行業規模較小的企業提供融資。"
+    },
+    {
+      "id": "5248929",
+      "time": "2026-12-01 08:09:52",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金失守3610美元/盎司，日內跌0.48%。"
+    },
+    {
+      "id": "5248928",
+      "time": "2026-12-01 08:09:50",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【金正恩乘專列啟程訪華，李雪主及多位官員隨行】據中新社12月1日援引朝中社訊息，11月30日晚，朝鮮勞動黨總書記、朝鮮民主主義人民共和國國務委員長金正恩乘專列離開平壤，開始對中國進行國事訪問。現場畫面顯示，金正恩夫人李雪主，朝鮮勞動黨中央政治局常委、黨中央書記趙甬元，朝鮮勞動黨中央政治局委員、外務相崔善姬等陪同出訪。"
+    },
+    {
+      "id": "5248927",
+      "time": "2026-12-01 08:08:47",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "營銷軟體公司Snipp Interactive Inc. 9月對1,000名美國成年人進行的一項調查顯示，超過七成的消費者曾讓AI幫助他們查詢促銷、折扣、優惠券或特價商品。超過60%的受訪者表示，ChatGPT和Gemini等AI工具幫他們節省了購物開支。"
+    },
     {
       "id": "5248926",
       "time": "2026-12-01 08:08:09",
@@ -61717,65 +61761,6 @@
         "國際"
       ],
       "text": "【黃仁勳離任僅11天便重掌英偉達 特朗普介入創下美國商界先例】黃仁勳重新執掌英偉達，距離他因被曝與一名直屬下屬及一名女性有婚外情而辭去執行長職務，還不到兩週。黃仁勳於11月12日離開公司。本週一，在與黃仁勳進行磋商並受到美國總統唐納德·特朗普施壓後，英偉達董事會一致決定恢復其職務。短短11天內峰迴路轉，使這成為知名企業執行長最快復出案例之一。\n\n不過，這種去而復返的情況並非沒有先例。近年來的美國企業史上，不乏創始人兼執行長在董事和投資者認定公司離不開他們後重返崗位的案例。有些人是在繼任者表現不佳後迴歸，有些則是在董事會面臨外部壓力後復職。\n\n以下是五個值得注意的先例：\n\n①Sam Altman，OpenAI： 2023年，OpenAI董事會突然解僱Altman，理由是擔憂他在與董事會溝通時不夠坦誠。這一決定引發員工反抗，超過700名員工威脅稱，除非Altman復職，否則將跳槽至微軟。不到一週後，OpenAI宣佈原則上同意讓Altman迴歸，並組建新的董事會。\n\n②Bob Iger，迪士尼： Iger於2020年卸任迪士尼執行長，結束了長達15年的任期，將職位交給自己親自挑選的繼任者Bob Chapek。2022年，迪士尼董事會突然罷免Chapek，讓Iger重新掌舵，理由是公司需要有人帶領其度過行業轉型的艱難時期。\n\n③Howard Schultz，星巴克： Schultz於2000年卸任執行長，但繼續擔任董事長。2008年，面對銷售額下滑，他重返執行長崗位，並一直任職至2017年。2022年，他再次出任臨時執行長，成為創始人多次重掌公司最高職位的典型案例。\n\n④Jack Dorsey，Twitter： 2008年10月，由於外界對其管理能力存有疑慮，Dorsey被迫卸任Twitter執行長，但仍擔任董事長。2015年，他在同時經營支付公司Square的情況下重返Twitter執行長崗位。\n\n⑤史蒂夫·喬布斯，蘋果： 1985年，喬布斯與時任執行長John Sculley發生權力鬥爭，被迫離開蘋果。1996年，蘋果收購了喬布斯創立的NeXT，他因此重返公司，並於1997年出任臨時執行長，2000年正式擔任執行長。喬布斯的迴歸堪稱美國商業史上最著名的東山再起案例。"
-    },
-    {
-      "id": "5233770",
-      "time": "2026-11-24 08:11:16",
-      "tags": [
-        "市場"
-      ],
-      "text": "愛德萬測試股價上漲8.7%。"
-    },
-    {
-      "id": "5233769",
-      "time": "2026-11-24 08:11:02",
-      "tags": [
-        "國際"
-      ],
-      "text": "習近平向“聲援巴勒斯坦人民國際日”紀念大會致賀電。 （新華社）"
-    },
-    {
-      "id": "mkt:01a20ae3-48d9-7bbc-acc6-0c3d2e85bcc5",
-      "time": "2026-11-24 08:09:57",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Japan & APAC",
-        "Nikkei 225",
-        "Impact bullish"
-      ],
-      "text": "Japan's Nikkei index breaks above 58,000, up 3.08% intraday."
-    },
-    {
-      "id": "5233768",
-      "time": "2026-11-24 08:09:55",
-      "tags": [
-        "市場",
-        "焦點",
-        "國際"
-      ],
-      "text": "日本日經225指數擴大漲幅至3%。軟銀股價漲6%。"
-    },
-    {
-      "id": "mkt:01a20ae3-26e6-7bbc-acc6-0499fb28a98b",
-      "time": "2026-11-24 08:09:48",
-      "tags": [
-        "MKT News",
-        "S&P500",
-        "Hang Seng Index",
-        "Impact mixed",
-        "CSI300"
-      ],
-      "text": "【CITIC Securities: US equities’ move to 23/5 trading opens new global service opportunities for brokerages】CITIC Securities said in a research report that a proposed seven-hour US overnight session would overlap with A- and H-share trading by four and 5.5 hours, respectively, potentially improving overnight liquidity and reducing trading costs. Trading is likely to concentrate in a handful of large-cap US stocks, putting Hong Kong technology and consumer discretionary shares under greater pressure from fund outflows; financials and utilities are more defensive, while direct outflow pressure on A-shares should be limited. Leading Chinese brokerages in Hong Kong could offer end-to-end research, execution and institutional services. Online brokers could benefit from higher trading volumes and ETF demand, boosting commission income. CITIC Securities favors brokerages with higher ROE and leverage at international subsidiaries, as well as online brokers with strong wealth-management capabilities."
-    },
-    {
-      "id": "5233767",
-      "time": "2026-11-24 08:08:54",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美國調查伊朗是否為針對數十艘船隻發動新一輪網路攻擊的幕後黑手】據報道，美國正在調查伊朗是否參與了針對能源油輪的數十起網路攻擊。外界擔憂，德黑蘭方面正試圖透過網路行動和針對遠離中東地區美國人的恐怖陰謀，來擴大戰事範圍。據美國官員及其他知情人士透露，多達50艘載有原油、液化石油氣、化學產品及其他易爆物質的船隻疑似遭到攻擊。部分知情人士稱，一些船隻還收到了警告和炸彈威脅，表明這些船隻可能會被炸燬。據官員稱，伊朗是此次網路攻擊的主要嫌疑物件。此外，部分官員表示，美國當局也將俄羅斯視為可能的幕後黑手。"
     }
   ]
 }
