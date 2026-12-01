@@ -1,7 +1,123 @@
 {
-  "updated": "2026-12-01 21:07:56",
-  "count": 6871,
+  "updated": "2026-12-01 21:11:53",
+  "count": 6883,
   "items": [
+    {
+      "id": "5251132",
+      "time": "2026-12-01 21:10:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "歐萊雅首席財務官：我們在市場中的相對優勢在第四季度仍將顯現，我們正朝著2026年全年的“優質年份”邁進。"
+    },
+    {
+      "id": "5251131",
+      "time": "2026-12-01 21:10:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "歐萊雅首席財務官：歐萊雅的護髮和香水業務增長速度均為市場增速的兩倍。"
+    },
+    {
+      "id": "5251130",
+      "time": "2026-12-01 21:10:38",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "CrowdStrike宣佈擴大其在AWS雲的投資，同時AWS也加大對Falcon平臺的投資。"
+    },
+    {
+      "id": "5251129",
+      "time": "2026-12-01 21:10:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "CrowdStrike擴大與AWS的戰略合作，投入數十億美元在全球範圍內保障AI安全"
+    },
+    {
+      "id": "5251128",
+      "time": "2026-12-01 21:10:08",
+      "tags": [
+        "公司"
+      ],
+      "text": "【金龍魚：子公司刑事案件二審維持原判 預計淨利減少16.17億元】金龍魚公告稱，公司下屬全資子公司廣州益海收到安徽省高階人民法院刑事裁定書，二審裁定駁回上訴、維持原判。廣州益海與公司不認可該裁定，認為廣州益海依法不構成單位犯罪，將堅持申訴，公司會依法全力支援。經初步測算，本次二審裁定預計導致廣州益海第四季度淨利潤減少約16.17億元，公司第四季度歸屬於上市公司股東的淨利潤也預計減少約16.17億元，最終影響以經審計的財務報告為準。"
+    },
+    {
+      "id": "mkt:01a231b9-f133-7bbc-ad30-99c1c4f3bc30",
+      "time": "2026-12-01 21:09:59",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7"
+      ],
+      "text": "U.S. House Foreign Affairs Committee Chairman Brian Mast said he will conduct a damage assessment with Jensen Huang today."
+    },
+    {
+      "id": "5251127",
+      "time": "2026-12-01 21:09:28",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "3M公司盤前股價下跌1.9%；該公司將在瑞銀會議上發表演講。"
+    },
+    {
+      "id": "mkt:01a231b9-6add-7bbc-ad30-95a4ff5f6921",
+      "time": "2026-12-01 21:09:24",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Fortune reports that Meta-backed Scale AI has hired former Spotify CFO Paul Vogel."
+    },
+    {
+      "id": "5251126",
+      "time": "2026-12-01 21:09:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "Meta投資的Scale AI聘請前Spotify首席財務官保羅·沃格爾。"
+    },
+    {
+      "id": "mkt:01a231b8-2e8a-7bbc-ad30-88c7fc1e10c2",
+      "time": "2026-12-01 21:08:03",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "NVIDIA",
+        "NVDA.O",
+        "Impact bullish",
+        "Nasdaq100",
+        "S&P500"
+      ],
+      "text": "【Nvidia rally drives AI rebound, lifting U.S. stock futures】U.S. stock futures rose Tuesday as technology shares rebounded, with Nvidia gaining ahead of CEO Jensen Huang’s upcoming congressional hearing and AI-related stocks broadly higher. Nasdaq 100 futures rose 0.9%, while S&P 500 futures added 0.6%. The rebound has gathered pace in recent sessions as bullish sentiment toward technology stocks recovered. The S&P 500 had just posted its worst November since 2008 and entered correction territory, while the Nasdaq 100 was nearing a bear market, down 13% from its early-October high. Deutsche Bank strategist Jim Reid said sentiment had ample room to reverse because the selloff had not been accompanied by typical bearish catalysts such as weak economic data or poor corporate earnings. He added that rising optimism about AI was helping the assets most exposed to the technology recover ground."
+    },
+    {
+      "id": "mkt:01a231b8-152d-7bbc-ad30-826f051fbbe8",
+      "time": "2026-12-01 21:07:57",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "The outlook for high utilization across global refining assets will persist through 2028, the CEO of Nigeria’s Dangote refinery said."
+    },
+    {
+      "id": "5251125",
+      "time": "2026-12-01 21:07:54",
+      "tags": [
+        "公司"
+      ],
+      "text": "【金龍魚：2026年中期每10股派發現金紅利1.50元】金龍魚公告稱，公司2026年中期權益分派方案已獲股東會審議透過，以現有總股本54.22億股為基數，向全體股東每10股派發現金紅利1.50元（含稅），合計派發現金股利8.13億元（含稅），佔2026年前三季度歸母淨利潤的28.77%，不送紅股、不以公積金轉增股本。本次權益分派股權登記日為2026年12月7日，除權除息日為2026年12月8日。"
+    },
     {
       "id": "mkt:01a231b6-ee92-7bbc-ad30-7afbea542937",
       "time": "2026-12-01 21:06:41",
