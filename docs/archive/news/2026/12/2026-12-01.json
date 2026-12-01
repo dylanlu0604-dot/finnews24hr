@@ -1,7 +1,150 @@
 {
   "date": "2026-12-01",
-  "count": 939,
+  "count": 953,
   "items": [
+    {
+      "id": "mkt:01a231be-8f34-7bbc-ad30-c42c034117af",
+      "time": "2026-12-01 21:15:01",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "House Foreign Affairs Committee ranking Democrat Gregory Meeks said, “We want to know the facts about NVIDIA CEO Jensen Huang.”"
+    },
+    {
+      "id": "5251141",
+      "time": "2026-12-01 21:14:58",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "巴西前財政部長保羅·格德斯接受警方調查。"
+    },
+    {
+      "id": "mkt:01a231bd-e582-7bbc-ad30-bbf6c5584ef5",
+      "time": "2026-12-01 21:14:18",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "CRM.N",
+        "Impact bullish",
+        "NVDA.O"
+      ],
+      "text": "Salesforce (CRM.N) launched its Missionforce Foundry platform and will integrate NVIDIA’s Nemotron models with NVIDIA."
+    },
+    {
+      "id": "mkt:01a231bd-8903-7bbc-ad30-b2daa0f489ef",
+      "time": "2026-12-01 21:13:54",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bullish",
+        "CRM.O"
+      ],
+      "text": "Salesforce (CRM) announced an expanded partnership with NVIDIA (NVDA)."
+    },
+    {
+      "id": "5251140",
+      "time": "2026-12-01 21:13:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "Salesforce與英偉達將在Foundry中整合Nemotron模型。"
+    },
+    {
+      "id": "5251139",
+      "time": "2026-12-01 21:13:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "Salesforce推出MissionForce Foundry。"
+    },
+    {
+      "id": "mkt:01a231bc-fbb9-7bbc-ad30-aae709804f2c",
+      "time": "2026-12-01 21:13:18",
+      "tags": [
+        "MKT News",
+        "EURUSD",
+        "Impact bearish",
+        "DXY",
+        "Impact bullish"
+      ],
+      "text": "BlackRock Investment Institute cut euro zone government bonds to underweight, citing persistent fiscal concerns and continued political uncertainty."
+    },
+    {
+      "id": "5251138",
+      "time": "2026-12-01 21:13:15",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【Meta投資的Scale AI聘請前Spotify首席財務官保羅・沃格爾】人工智慧初創企業Scale AI將在2027年初迎來一位新任CFO。該公司已任命保羅・沃格爾為首席財務官，自2027年1月11日起生效。他將接替丹尼斯・奇內利，同時也是弗朗西斯・德索薩在8月10日就任CEO之後，首位敲定的高管團隊成員。 這家總部位於舊金山的AI資料與應用企業，最新確認估值為290億美元。該估值來自Meta出資143億美元收購其49%無投票權股份的交易。聯合創始人亞歷山大・王現任公司董事長、前CEO，同時擔任Meta首席AI官。Scale的客戶包括安永、梅奧診所、Meta以及美國國防部。"
+    },
+    {
+      "id": "5251137",
+      "time": "2026-12-01 21:13:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "貝萊德投資研究院在其2027年展望報告中，將美股的戰術性配置評級上調至超配，稱美國企業快速採用人工智慧的能力有望使盈利增長更加廣泛。"
+    },
+    {
+      "id": "mkt:01a231bc-d1c7-7bbc-ad30-a511942abdde",
+      "time": "2026-12-01 21:13:07",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100"
+      ],
+      "text": "BLACKROCK Investment Institute raised its tactical allocation to U.S. equities to overweight in its 2027 outlook, saying companies’ rapid adoption of AI could broaden earnings growth."
+    },
+    {
+      "id": "5251136",
+      "time": "2026-12-01 21:12:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "GoDaddy將ChatGPT外掛擴充套件至電子郵件和主機託管服務。"
+    },
+    {
+      "id": "5251135",
+      "time": "2026-12-01 21:12:39",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "貝萊德投資研究院因財政擔憂持續及政治前景不明朗，下調歐元區國債至低配。"
+    },
+    {
+      "id": "5251134",
+      "time": "2026-12-01 21:12:14",
+      "tags": [
+        "市場"
+      ],
+      "text": "標普500指數期貨漲幅收窄至0.5%。"
+    },
+    {
+      "id": "5251133",
+      "time": "2026-12-01 21:12:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "恩特格里斯宣佈大幅擴充其在美國和中國臺灣的CMP拋光墊製造產能。"
+    },
     {
       "id": "5251132",
       "time": "2026-12-01 21:10:50",
