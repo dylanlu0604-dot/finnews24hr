@@ -1,7 +1,84 @@
 {
   "date": "2026-12-01",
-  "count": 722,
+  "count": 731,
   "items": [
+    {
+      "id": "5250992",
+      "time": "2026-12-01 20:15:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列正直黨領導人埃森科特與關鍵合作伙伴納夫塔利·本內特和亞伊爾·拉皮德達成聯合協議，以組建新政府。"
+    },
+    {
+      "id": "5250989",
+      "time": "2026-12-01 20:13:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "塔塔鋼鐵批准與APL Apollo Tubes交易的重組方案。"
+    },
+    {
+      "id": "mkt:01a23186-3834-7bbc-ad2e-832a6d94dd82",
+      "time": "2026-12-01 20:13:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【South African central bank governor: Credit rating upgrades could further lower borrowing costs】South African Reserve Bank Governor Kganyago said a lower inflation target and tighter fiscal policy have helped reduce government borrowing costs. Government bond yields have fallen since South Africa lowered its inflation target to 3% last year, he said, adding that future credit rating upgrades could bring further benefits. Re-entry into the FTSE World Government Bond Index, which South Africa left in 2020, could further lower borrowing costs. Inclusion requires at least an A- rating from S&P and A3 from Moody's."
+    },
+    {
+      "id": "mkt:01a23185-f05b-7bbc-ad2e-7de7531d6ff9",
+      "time": "2026-12-01 20:13:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish"
+      ],
+      "text": "【New-home sales in China’s first-tier cities rise YoY for eighth straight month】New-home sales across 50 Chinese cities totaled 8.58 million square meters in November, down 7% MoM and 10% YoY, with the annual decline narrowing by 7 percentage points from October to its smallest since August, data from the Shanghai E-House China R&D Institute showed. Sales in first-tier cities rose YoY for an eighth consecutive month, while 24 of the 50 cities recorded YoY growth."
+    },
+    {
+      "id": "mkt:01a23185-dc93-7bbc-ad2e-71544e753c82",
+      "time": "2026-12-01 20:13:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli media outlet Yashar reports that Eisenkot, leader of the Yashar Party and tasked with forming a new government, and former Prime Minister Bennett have agreed to sign a coalition agreement."
+    },
+    {
+      "id": "5250988",
+      "time": "2026-12-01 20:12:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列正直黨領導人埃森科特宣佈：我已與貝內特和拉皮德就簽署聯合政府協議達成一致。"
+    },
+    {
+      "id": "5250987",
+      "time": "2026-12-01 20:11:54",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列正直黨：埃森科特與貝內特同意簽署聯合組閣協議。"
+    },
+    {
+      "id": "5250986",
+      "time": "2026-12-01 20:11:42",
+      "tags": [
+        "公司"
+      ],
+      "text": "【長城證券：擬發行不超10億元次級債券】長城證券公告稱，公司擬面向專業機構投資者公開發行2026年第二期次級債券，發行規模不超過10億元（含），無擔保，主體及債項信用等級均為AAA，評級展望穩定。募集資金將用於償還有息債務，最佳化負債結構。截至2026年9月末，公司合併總資產1416.97億元，較2025年末增長4.97%；2026年1-9月營收40.03億元，同比下降2.86%；歸母淨利潤18.84億元，同比下降2.40%。"
+    },
+    {
+      "id": "5250985",
+      "time": "2026-12-01 20:11:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "【上海易居房地產研究院：一線城市新房成交面積連續8個月同比正增長】12月1日，上海易居房地產研究院釋出的資料顯示，11月，全國50城新建商品住宅成交面積858萬平方米，環比下降7%，同比下降10%，同比降幅較10月收窄7個百分點，為8月以來最小降幅；一線城市成交面積連續8個月保持同比正增長，50城中24個城市成交面積同比轉正。"
+    },
     {
       "id": "mkt:01a23184-2106-7bbc-ad2e-6f5fbfe1a5b5",
       "time": "2026-12-01 20:11:12",
