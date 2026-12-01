@@ -1,7 +1,57 @@
 {
-  "updated": "2026-12-01 20:51:59",
-  "count": 6802,
+  "updated": "2026-12-01 20:55:58",
+  "count": 6808,
   "items": [
+    {
+      "id": "5251082",
+      "time": "2026-12-01 20:55:07",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司跟華為有合作關係嗎？慈文傳媒回應】有投資者向慈文傳媒（002343.SZ）提問，貴公司跟華為有合作關係嗎12月1日，公司在互動平臺回答表示，截至目前，公司尚未與華為開展合作。"
+    },
+    {
+      "id": "5251081",
+      "time": "2026-12-01 20:55:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "【高市早苗用政治資金支付化妝費引爭議】日本總務省釋出的一份報告顯示，日本首相高市早苗擔任代表的政治團體利用所籌政治資金，為其支付化妝費、髮型費等近600萬日元（1美元約合160日元），引發廣泛質疑。許多日本民眾批評高市公私不分，在執政黨自民黨連曝金錢醜聞的背景下還不收斂。（澎湃）"
+    },
+    {
+      "id": "5251080",
+      "time": "2026-12-01 20:53:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "【我國科學家實現二維量子材料異質結“AI造”】我國科學家研發了一套人工智慧驅動的二維量子材料堆疊機器人，成功製備出魔角石墨烯平帶超導樣品，推動二維量子材料製備向可程式設計製造邁進。相關成果於12月1日線上發表於國際學術期刊《自然-感測》。（新華社）"
+    },
+    {
+      "id": "5251079",
+      "time": "2026-12-01 20:52:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "【“京雄科創號”一箭十星任務釋出】從12月1日舉辦的“京雄科創號”一箭十星釋出會上獲悉，在首顆“雄安造”衛星鴻鵠03星（又名“雄安一號”）在軌驗證超過百日之際，鴻擎科技正式釋出“京雄科創號”一箭十星任務。鴻擎科技董事長萬軍介紹，“京雄科創號”一箭十星任務是京雄兩地產業協作的成果，其命名展示了京雄科創走廊在空天產業建設程序中的蓬勃活力。鴻擎科技北京團隊承擔衛星平臺設計與關鍵技術攻關，雄安團隊依託標準化產線及共享測試資源，組織多星總裝、整合與測試，實現“北京研發策源、雄安中試創新”的協同佈局。（新華社）"
+    },
+    {
+      "id": "mkt:01a231a9-ad50-7bbc-ad2f-dbeb74c213b3",
+      "time": "2026-12-01 20:52:13",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Beijing-Xiong'an Sci-Tech Innovation mission to deploy 10 satellites announced】Hongqing Technology announced a mission to launch 10 satellites on a single rocket, as the first satellite made in Xiong'an, Honghu-03 (also known as Xiong'an-1), passed 100 days of in-orbit validation. The mission reflects collaboration between Beijing and Xiong'an, with the Beijing team handling satellite platform design and key technologies and the Xiong'an team managing multi-satellite assembly, integration and testing."
+    },
+    {
+      "id": "mkt:01a231a9-532f-7bbc-ad2f-d35933c740fb",
+      "time": "2026-12-01 20:51:50",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Jiangsu Beiren: Revenue from embodied AI welding robots remains small】At its third-quarter 2026 earnings briefing, Jiangsu Beiren said its embodied AI welding robot business remains in the market-development and application-expansion phase. Revenue is small and accounts for a low share of total revenue, with limited impact on overall results. Automation integration for new-energy vehicle production lines is a core strength of its smart equipment business and one of its main revenue sources."
+    },
     {
       "id": "5251078",
       "time": "2026-12-01 20:51:22",
