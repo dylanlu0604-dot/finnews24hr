@@ -1,7 +1,195 @@
 {
   "date": "2026-12-01",
-  "count": 953,
+  "count": 974,
   "items": [
+    {
+      "id": "5251157",
+      "time": "2026-12-01 21:18:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "【外交部部長助理蔡偉會見多明尼加議員代表團】2026年12月1日，外交部部長助理蔡偉會見由多明尼加眾議院人權委員會主席馬丁內斯率領的多議員代表團。(外交部）"
+    },
+    {
+      "id": "5251156",
+      "time": "2026-12-01 21:18:14",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST荃銀：控股子公司擬重新簽署國有農用地轉包合同，轉包面積31211.84畝期限30年】ST荃銀公告，公司控股子公司新疆金豐源種業有限公司此前取得3.1萬畝國有農用地承包經營權，根據國家土地流轉有關政策及當地農用地管理和土地承包費收取檔案要求，金豐源擬與現發包方重新簽署土地承包合同，調整承包面積、期限並上調承包費用；鑑於上游土地承包事項調整，金豐源擬相應調整下游轉包主體、面積、期限及費用，與溫宿縣堤根良種繁育場簽署土地轉包合同。本次調整後，土地轉包面積為31211.84畝，期限30年，自2024年1月1日起至2053年12月31日止，30年期間轉包費總額為5.77億元。2026年金豐源預計收取租金約2266.02萬元，包含2024年至2025年補收租金。"
+    },
+    {
+      "id": "5251155",
+      "time": "2026-12-01 21:18:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度議會下院批准擴大議會及州立法機構規模的法案。"
+    },
+    {
+      "id": "mkt:01a231c1-142b-7bbc-ad30-f380d86f2c7e",
+      "time": "2026-12-01 21:17:46",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "NIO.O",
+        "Impact bullish",
+        "0175.HK"
+      ],
+      "text": "【Nio’s Li Bin: Geely Group to launch battery-swapping models compatible with Nio standards】Nio founder, Chairman and CEO Li Bin said on the company’s 3Q 2026 earnings call on Dec. 1 that Nio and Geely agreed in late September to comprehensive strategic cooperation on charging and battery swapping, spanning technology, operations and capital. Nio will lead battery-swapping operations, while the companies will jointly develop unified technology and standards. Geely Group will later launch compatible battery-swapping models. Nio plans to open its swapping network to more partners, expanding its long-term commercial potential."
+    },
+    {
+      "id": "mkt:01a231c0-eb1a-7bbc-ad30-ebe89d859e26",
+      "time": "2026-12-01 21:17:36",
+      "tags": [
+        "MKT News",
+        "Nasdaq100",
+        "Impact bullish",
+        "S&P500",
+        "Dow"
+      ],
+      "text": "Nasdaq futures trimmed gains to 0.5%, S&P 500 futures to 0.4%, while Dow futures were near flat."
+    },
+    {
+      "id": "5251154",
+      "time": "2026-12-01 21:17:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "新加坡航空注資是印度航空3000億盧比（約合216億元人民幣）股權融資計劃的一部分。"
+    },
+    {
+      "id": "5251153",
+      "time": "2026-12-01 21:17:19",
+      "tags": [
+        "公司"
+      ],
+      "text": "據稱亞馬遜將為可轉換債券提供高達0.75%的票息。"
+    },
+    {
+      "id": "mkt:01a231c0-7e54-7bbc-ad30-e1ef0ed9cf7b",
+      "time": "2026-12-01 21:17:08",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Meta-backed Scale AI hires former Spotify CFO】Scale AI named Paul Vogel CFO, effective Jan. 11, replacing Dennis Cinelli. He is the first executive team hire since CEO Francis deSouza took the role on Aug. 10. Scale AI’s latest confirmed valuation is $29 bln, based on Meta’s $14.3 bln investment for a 49% non-voting stake. Vogel said the company’s growth potential was the main reason he joined. Scale AI helps companies and government agencies train, improve and test AI models."
+    },
+    {
+      "id": "5251151",
+      "time": "2026-12-01 21:17:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "納指期貨漲幅收窄至0.5%，標普500指數期貨漲幅收窄至0.4%，道指期貨接近持平。"
+    },
+    {
+      "id": "5251150",
+      "time": "2026-12-01 21:16:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度議會下院批准擴大議會及州立法機構規模的法案。"
+    },
+    {
+      "id": "5251149",
+      "time": "2026-12-01 21:16:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "新加坡航空將透過認購新股維持對印度航空25.1%的持股。"
+    },
+    {
+      "id": "5251148",
+      "time": "2026-12-01 21:16:47",
+      "tags": [
+        "公司"
+      ],
+      "text": "【蔚來李斌：吉利體系後續將推出適配蔚來技術標準的換電車型】12月1日，蔚來創始人、董事長、CEO李斌在2026年三季度財報電話會上表示，9月底蔚來和吉利達成充換電領域全面戰略合作協議，雙方將在技術、運營、資本層面深度合作。蔚來將主導換電業務運營，雙方將共建統一的換電技術和標準，吉利體系後續將推出適配的換電車型。未來換電網路將進一步開啟對外合作空間，持續拓寬並釋放長期商業化價值。"
+    },
+    {
+      "id": "5251147",
+      "time": "2026-12-01 21:16:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "新加坡航空：對印度航空的注資預計不會對2026/27財年有形淨資產或每股收益產生重大影響。"
+    },
+    {
+      "id": "5251146",
+      "time": "2026-12-01 21:16:33",
+      "tags": [
+        "市場"
+      ],
+      "text": "LME倫鎳日內漲超3.00%，現報16245.000美元/噸。"
+    },
+    {
+      "id": "mkt:01a231bf-edce-7bbc-ad30-d990a496c2af",
+      "time": "2026-12-01 21:16:31",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars"
+      ],
+      "text": "U.S. Representative Meeks: Commerce Secretary Lutnick appears to have turned a blind eye to chip exports. The apparent conflict of interest requires further investigation."
+    },
+    {
+      "id": "5251145",
+      "time": "2026-12-01 21:16:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "新加坡航空計劃利用內部現金資源為資本注入提供資金。"
+    },
+    {
+      "id": "5251144",
+      "time": "2026-12-01 21:16:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "迪拜國際金融中心管理局與中非銀行委員會簽署諒解備忘錄，深化非洲銀行業監管合作。"
+    },
+    {
+      "id": "5251143",
+      "time": "2026-12-01 21:15:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "新加坡航空批准向印度航空注資至多870億盧比。"
+    },
+    {
+      "id": "5251142",
+      "time": "2026-12-01 21:15:51",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "新加坡航空有限公司參與印度航空有限公司股權融資。"
+    },
+    {
+      "id": "mkt:01a231bf-4a1c-7bbc-ad30-d73dfd2d5a52",
+      "time": "2026-12-01 21:15:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Brazilian media report that former Finance Minister Paulo Guedes is under police investigation."
+    },
+    {
+      "id": "mkt:01a231be-f59b-7bbc-ad30-cb8cd029f472",
+      "time": "2026-12-01 21:15:27",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7"
+      ],
+      "text": "U.S. House Foreign Affairs Committee Chairman Brian Mast on Jensen Huang: There may or may not have been illegal conduct."
+    },
     {
       "id": "mkt:01a231be-8f34-7bbc-ad30-c42c034117af",
       "time": "2026-12-01 21:15:01",
