@@ -1,7 +1,164 @@
 {
-  "updated": "2026-12-01 20:36:38",
-  "count": 6758,
+  "updated": "2026-12-01 20:40:35",
+  "count": 6776,
   "items": [
+    {
+      "id": "mkt:01a2319e-6832-7bbc-ad2f-9f6d9967067e",
+      "time": "2026-12-01 20:39:54",
+      "tags": [
+        "MKT News",
+        "NVO.O"
+      ],
+      "text": "NOVO NORDISK declined to comment on the number of jobs affected."
+    },
+    {
+      "id": "5251057",
+      "time": "2026-12-01 20:39:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "【安徽省委書記李樂成與螞蟻科技集團董事長井賢棟舉行工作會談】據安徽日報，12月1日下午，安徽省委書記李樂成在合肥與螞蟻科技集團股份有限公司董事長井賢棟舉行工作會談。李樂成說，希望螞蟻集團與我們在金融服務、提振消費和人工智慧賦能大健康、鄉村振興、就業創業等方面深化合作。井賢棟表示，螞蟻集團將主動對接安徽發展需求，加大投資佈局力度，推動落地更多新產品新場景新模式。"
+    },
+    {
+      "id": "5251056",
+      "time": "2026-12-01 20:39:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "諾和諾德拒絕就受影響職位數量置評。"
+    },
+    {
+      "id": "mkt:01a2319e-21dd-7bbc-ad2f-945ec986f151",
+      "time": "2026-12-01 20:39:36",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UBS CEO Ermotti says private credit needs to become more transparent."
+    },
+    {
+      "id": "5251055",
+      "time": "2026-12-01 20:39:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "瑞銀CEO埃爾莫蒂：私募信貸需要變得更加透明。"
+    },
+    {
+      "id": "mkt:01a2319d-d498-7bbc-ad2f-88a733860a58",
+      "time": "2026-12-01 20:39:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Putin said Russia will continue to pursue sustainable economic growth and macroeconomic stability, and plans to expand industrial and scientific cooperation with other countries."
+    },
+    {
+      "id": "mkt:01a2319d-6e4f-7bbc-ad2f-846eb8089063",
+      "time": "2026-12-01 20:38:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Tata Sons accelerates listing preparations】Tata Sons has begun talks with domestic and international banks as it prepares to submit a listing plan to the Reserve Bank of India by Dec. 11, people familiar with the matter said. The central bank set the deadline in a September letter, and an internal team is working to meet it. Discussions of a proposed valuation are at an early stage. Indian media estimated Tata Sons’ value at about 12.1 trillion rupees ($131 billion), citing a court filing by Tata Trusts last week. India’s markets regulator requires a minimum 2.5% equity dilution, equivalent to about 302 billion rupees at that valuation. The valuation and proposed dilution have not been finalized, and the listing plan could still change, the people said."
+    },
+    {
+      "id": "mkt:01a2319d-6d46-7bbc-ad2f-7b140038bc31",
+      "time": "2026-12-01 20:38:50",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "NVO.O"
+      ],
+      "text": "Novo Nordisk is making targeted adjustments to its product and portfolio strategy department in Denmark."
+    },
+    {
+      "id": "5251054",
+      "time": "2026-12-01 20:38:30",
+      "tags": [
+        "其他"
+      ],
+      "text": "諾和諾德表示正在對該部門進行有針對性的調整。"
+    },
+    {
+      "id": "mkt:01a2319d-09bb-7bbc-ad2f-7646037082ca",
+      "time": "2026-12-01 20:38:24",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Novo Nordisk reorganizes its product and portfolio strategy department in Denmark."
+    },
+    {
+      "id": "5251053",
+      "time": "2026-12-01 20:38:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國首相伯納姆告知內閣，英國必須在人工智慧領域保持領導地位。"
+    },
+    {
+      "id": "5251052",
+      "time": "2026-12-01 20:38:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "諾和諾德調整丹麥的產品與組合戰略部門。"
+    },
+    {
+      "id": "mkt:01a2319c-8f90-7bbc-ad2f-6e804c040de5",
+      "time": "2026-12-01 20:37:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UBS CEO Ermotti: Has not seen clients withdraw funds from the Middle East."
+    },
+    {
+      "id": "mkt:01a2319c-5b03-7bbc-ad2f-6010ba962a04",
+      "time": "2026-12-01 20:37:40",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "The UK prime minister's spokesperson said Prime Minister Burnham told the Cabinet that Britain must maintain its leadership in artificial intelligence."
+    },
+    {
+      "id": "mkt:01a2319b-e297-7bbc-ad2f-5943a1a4296a",
+      "time": "2026-12-01 20:37:09",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "British Prime Minister Burnham said the residence of the UK ambassador to Ukraine in Kyiv was hit by shrapnel this morning. All staff are safe and accounted for."
+    },
+    {
+      "id": "5251051",
+      "time": "2026-12-01 20:37:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "埃爾莫蒂：未發現客戶將資金撤出中東。"
+    },
+    {
+      "id": "5251050",
+      "time": "2026-12-01 20:36:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國首相伯納姆：今天上午，彈片擊中了英國駐烏克蘭大使在基輔的官邸，工作人員安全且已全部確認下落。"
+    },
+    {
+      "id": "mkt:01a2319b-04b5-7bbc-ad2f-522bfa48abbc",
+      "time": "2026-12-01 20:36:12",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Amazon",
+        "Market Themes",
+        "Magnificent 7",
+        "AMZN.O"
+      ],
+      "text": "Amazon (AMZN.O) convertible bonds carry coupons of up to 0.75%."
+    },
     {
       "id": "5251049",
       "time": "2026-12-01 20:35:44",
