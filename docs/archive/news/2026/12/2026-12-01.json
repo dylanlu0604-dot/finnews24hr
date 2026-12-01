@@ -1,7 +1,170 @@
 {
   "date": "2026-12-01",
-  "count": 704,
+  "count": 722,
   "items": [
+    {
+      "id": "mkt:01a23184-2106-7bbc-ad2e-6f5fbfe1a5b5",
+      "time": "2026-12-01 20:11:12",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Crypto Concepts"
+      ],
+      "text": "Putin: Russians hold 3.7 trillion rubles in digital currency."
+    },
+    {
+      "id": "5250984",
+      "time": "2026-12-01 20:11:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽確認阿斯頓·馬丁評級為“CCC+”。"
+    },
+    {
+      "id": "5250983",
+      "time": "2026-12-01 20:11:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯總統普京表示，俄羅斯人持有3.7萬億盧布的數字貨幣。"
+    },
+    {
+      "id": "mkt:01a23183-e148-7bbc-ad2e-667d5e4e44b4",
+      "time": "2026-12-01 20:10:56",
+      "tags": [
+        "MKT News",
+        "VOW3.DE",
+        "Impact bullish",
+        "F.N"
+      ],
+      "text": "Volkswagen and Ford seek further synergies."
+    },
+    {
+      "id": "5250982",
+      "time": "2026-12-01 20:10:51",
+      "tags": [
+        "市場"
+      ],
+      "text": "Bumech股價在第三季度業績公佈後延續跌勢，最新下跌17.9%，創2021年9月以來最低價。"
+    },
+    {
+      "id": "mkt:01a23183-1d83-7bbc-ad2e-5e882acb8199",
+      "time": "2026-12-01 20:10:05",
+      "tags": [
+        "MKT News",
+        "F.O",
+        "Impact bearish",
+        "VOW3.DE"
+      ],
+      "text": "Volkswagen said Ford had informed it that joint projects with the VW Group could be affected by Ford’s European business restructuring."
+    },
+    {
+      "id": "5250981",
+      "time": "2026-12-01 20:09:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "大眾汽車：未來幾天將透過聯合談判討論細節。"
+    },
+    {
+      "id": "5250980",
+      "time": "2026-12-01 20:09:42",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "大眾汽車：福特已通知我們，作為其歐洲業務調整的一部分，與大眾汽車集團的聯合專案可能會受到影響。"
+    },
+    {
+      "id": "mkt:01a23182-be3a-7bbc-ad2e-5590e9f6e209",
+      "time": "2026-12-01 20:09:41",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "Putin said global investment in artificial intelligence will reach $2.75 trillion this year and exceed $4 trillion by 2027. Russia is developing its strategy in line with global investment trends."
+    },
+    {
+      "id": "5250979",
+      "time": "2026-12-01 20:09:26",
+      "tags": [
+        "市場"
+      ],
+      "text": "【車釐子批發最低價兩週降三成】進入冬季，又是一年“頭茬”智利車釐子上市，但價格門檻較往年明顯降低，市場最低價較往年下跌40元/公斤。記者檢視廣州江南果菜批發市場行情表發現，智利進口車釐子11月16日初上市時，最高價為180元每公斤，最低價為140元每公斤，參考價160元每公斤。而在去年開售初期，2025年11月3日，該市場智利進口車釐子的最高價則為190元每公斤，最低價為180元每公斤，參考價185元每公斤。相較去年，“頭茬”車釐子最低價下跌40元每公斤。 過去兩週車釐子價格也經歷了一番“跳水”。11月30日，該市場進口車釐子最低價已下滑至98元每公斤，參考價為138元每公斤。兩週內，每公斤車釐子最低價下滑42元，跌去近三成，市場參考價也下跌了22元。 生鮮電商同樣快速調整了價格。盒馬app價格走勢表顯示，平臺2J 2.5kg車釐子的常賣價為299元，11月27日後已調至249元。叮咚買菜JJJ級 250g智利車釐子售價45.6元，頁面標註為“近14天低價”。（第一財經）"
+    },
+    {
+      "id": "5250978",
+      "time": "2026-12-01 20:08:53",
+      "tags": [
+        "公司"
+      ],
+      "text": "【魯信創投：全資子公司擬以1.87億元出售中創股份12.45%股份】魯信創投公告，全資子公司山東省高新技術創業投資有限公司擬以17.68元/股向控股股東魯信集團全資子公司山東省魯信新能源投資有限公司轉讓所持中創股份1058.82萬股、即12.45%股份，交易總金額1.87億元。該交易構成關聯交易，董事會已審議透過，尚需提交股東會審議、經上海證券交易所合規性確認並辦理過戶登記；交易能否最終順利完成尚存在不確定性。交易完成後，魯信創投將不再持有中創股份。"
+    },
+    {
+      "id": "mkt:01a23181-e168-7bbc-ad2e-482ab70ac71b",
+      "time": "2026-12-01 20:08:45",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Amazon",
+        "Market Themes",
+        "Magnificent 7",
+        "AMZN.O",
+        "Impact bearish"
+      ],
+      "text": "Amazon shares extend premarket losses to 1.3%."
+    },
+    {
+      "id": "5250977",
+      "time": "2026-12-01 20:08:38",
+      "tags": [
+        "公司"
+      ],
+      "text": "Truist Securities首次覆蓋穆迪公司，給予買入評級，目標價600美元。"
+    },
+    {
+      "id": "5250976",
+      "time": "2026-12-01 20:08:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "普京提出多項措施以改善俄羅斯股票交易所市場的狀況，包括提高股息支付的可預測性。"
+    },
+    {
+      "id": "mkt:01a23181-6900-7bbc-ad2e-45ff87880035",
+      "time": "2026-12-01 20:08:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Putin proposed measures to improve conditions in Russia’s stock market, including making dividend payouts more predictable."
+    },
+    {
+      "id": "5250975",
+      "time": "2026-12-01 20:08:14",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "亞馬遜宣佈擬發行130億美元可轉換優先票據後，其股價在盤前交易中下跌1.3%。"
+    },
+    {
+      "id": "5250974",
+      "time": "2026-12-01 20:08:06",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "世紀治療公司的CNTY-308新藥臨床試驗申請獲美國食品藥品監督管理局批准。"
+    },
+    {
+      "id": "5250973",
+      "time": "2026-12-01 20:07:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "【金利華電：選舉王澤洋為董事長，聘任王軍為總經理】金利華電公告，公司第七屆董事會第一次會議選舉王澤洋為董事長，任期三年；選舉成立發展戰略、審計、提名、薪酬與考核四個專門委員會。董事會聘任王軍為總經理，周豐婷、張紅崗、沈紅娟、儲艦為副總經理，儲艦為董事會秘書，魏楓為財務總監，李民為內部審計負責人，任期均為三年。"
+    },
     {
       "id": "mkt:01a23180-0a91-7bbc-ad2e-3d0cb279f04b",
       "time": "2026-12-01 20:06:44",
