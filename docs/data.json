@@ -1,7 +1,84 @@
 {
-  "updated": "2026-12-01 08:31:39",
-  "count": 7085,
+  "updated": "2026-12-01 08:35:24",
+  "count": 7083,
   "items": [
+    {
+      "id": "5249073",
+      "time": "2026-12-01 08:34:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "三井化學：分拆基礎材料和移動出行業務，預計2028年4月啟動。"
+    },
+    {
+      "id": "5249071",
+      "time": "2026-12-01 08:34:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "【OpenAI稱ChatGPT部分服務出現錯誤，故障目前已恢復】12月1日，OpenAI狀態頁面顯示，ChatGPT對話及ChatGPT Work等服務一度出現錯誤，部分語音對話可能無法儲存至聊天記錄。OpenAI於凌晨4時47分開始調查相關問題，隨後採取緩解措施，ChatGPT對話錯誤率下降。OpenAI於凌晨5時37分宣佈故障已解決，所有受影響服務恢復正常。"
+    },
+    {
+      "id": "5249064",
+      "time": "2026-12-01 08:32:49",
+      "tags": [
+        "公司",
+        "資料"
+      ],
+      "text": "【英國首相推動全球AI安全協議 Anthropic執行長表示支援】Anthropic PBC執行長Dario Amodei支援英國首相安迪·伯納姆推動建立全球人工智慧(AI)安全監管機制的倡議，稱“沒有任何一家公司或國家能夠獨自完成這項工作”。此前，伯納姆向英國議會一個高階委員會表示，他將利用英國明年擔任二十國集團(G20)輪值主席國的機會，爭取促成一項AI監管協議。不過，前沿技術發展如此迅速，相關工作必須立即啟動。Amodei的表態正是對此作出的回應。伯納姆表示，他對AI監管的立場趨於強硬，部分原因是此前與Amodei及Google DeepMind董事長Demis Hassabis的交流。他說，上週六，他向兩人詢問了他們對AI風險的擔憂，以及政府應該採取哪些措施，並計劃在未來幾天與OpenAI執行長奧爾特曼溝通。"
+    },
+    {
+      "id": "mkt:01a22f04-765f-7bbc-ad1f-64574e2e0cd9",
+      "time": "2026-12-01 08:32:31",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Australia | Private Sector Building Approvals SA (YoY) (Oct) | actual 5.5% | previous 9.6%"
+    },
+    {
+      "id": "5249058",
+      "time": "2026-12-01 08:32:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "【印度首席經濟顧問：即使下半財年增速放緩 全年經濟增速仍將達到7%】印度首席經濟顧問週一表示，即使在截至2027年3月的本財年下半年經濟增長放緩，整個財年國內生產總值(GDP)仍將實現7%的增長率。此前，印度政府週一公佈的資料顯示，第三季經濟同比增長7.9%。"
+    },
+    {
+      "id": "5249056",
+      "time": "2026-12-01 08:31:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "【銀河證券：人工智慧仍為2027年通訊行業投資主線】 銀河證券釋出通訊行業2027年度策略研報稱，展望2027年，人工智慧仍為行業投資主線，軟硬協同拓寬敘事邊界，衛星網際網路或將貢獻彈性。與市場不同的觀點在於，銀河證券不認為AI資本開支增速的邊際的可能性降低會大幅弱化AI行業趨勢的發展，銀河證券依舊看好人工智慧長期發展動能以及新技術的不斷應用，站在當下展望2027年，人工智慧商業模式從粗放型資本開支快速提升週期逐步轉向軟硬聯動的應用驅動新週期，AI算力驅動的產業主線將由投入驗證轉入兌現分化，板塊定價重心進一步向業績確定性與技術代際卡位收斂。"
+    },
+    {
+      "id": "5249055",
+      "time": "2026-12-01 08:31:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "【大型海纜敷設船交付啟航 重新整理全球同類船舶載纜量紀錄 】 昨天，大型海纜敷設船“弗萊明·詹金”號經南通海關監管，在江蘇正式交付啟航，將駛往歐洲開展深海敷纜作業。該船總長215米，電纜承載能力2.8萬噸，重新整理全球同類船舶載纜量紀錄，可在3000米超深水環境下同時敷設4根電纜，標誌著我國深遠海高階裝備建造取得新突破。"
+    },
+    {
+      "id": "mkt:01a22f03-6c52-7bbc-ad1f-59bc2b66d4e1",
+      "time": "2026-12-01 08:31:23",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Australia | Building Approvals SA (YoY) (Oct) | actual 5.1% | previous -0.8%"
+    },
+    {
+      "id": "5249053",
+      "time": "2026-12-01 08:31:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "【 交通運輸部召開部務會 】 11月27日，交通運輸部黨組書記、部長劉偉主持召開部務會，傳達學習習近平總書記重要指示精神，研究部署交通運輸促進服務業擴能提質工作，審議《交通運輸突發事件應急預案管理辦法》《鐵路專用裝置製造企業失信管理辦法》《鐵路建設工程質量檢測管理辦法》。 會議強調，要以交通運輸高質量發展促進服務業優質高效發展，完善全鏈條、一體化的貨物運輸服務系統，健全高品質、多層次的旅客出行服務體系，推動交通運輸數智化、綠色化、標準化、國際化發展，為加快建設現代化產業體系提供有力交通運輸保障。會議強調，要加強交通運輸突發事件應急預案體系建設，規範應急預案管理，增強應急預案的針對性、實用性和可操作性，切實發揮預案作用，提高應急管理工作效能。會議強調，要加強鐵路專用裝置質量安全監督管理，健全以信用為基礎的新型監管機制，促進鐵路專用裝置質量提升。要進一步規範鐵路建設工程質量檢測管理，保障鐵路建設工程質量，切實維護人民群眾生命財產安全。"
+    },
     {
       "id": "mkt:01a22f02-e299-7bbc-ad1f-54d150de4965",
       "time": "2026-12-01 08:30:47",
@@ -61515,117 +61592,6 @@
         "國際"
       ],
       "text": "路透調查：34位經濟學家中的32位表示，韓國央行將於11月26日將基準利率上調至3.25%。28位經濟學家中有18位預估，韓國央行到2027年第一季末將把利率進一步升至3.50%。"
-    },
-    {
-      "id": "5233804",
-      "time": "2026-11-24 08:34:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "新加坡貿易官員：預計全球人工智慧投資的強勁勢頭將在今年剩餘時間內持續；新加坡2026年剩餘時間的GDP增長前景依然穩健；預計2027年包括美國在內的大多數主要貿易伙伴的增長將放緩。"
-    },
-    {
-      "id": "mkt:01a20af9-3c3c-7bbc-acc6-c2a2c741813f",
-      "time": "2026-11-24 08:33:55",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "A Singapore trade official said growth among most major trading partners, including the U.S., is expected to slow in 2027."
-    },
-    {
-      "id": "5233803",
-      "time": "2026-11-24 08:33:35",
-      "tags": [
-        "其他"
-      ],
-      "text": "【前10月全社會用電量同比增長3.7% 製造業不斷向新而行】11月23日，國家能源局釋出1至10月全社會用電量資料。資料顯示，今年前10個月，全社會用電量同比增長3.7%，反映出我國經濟保持平穩執行，新動能持續壯大。其中，全國網際網路等資料服務業用電量保持旺盛增長，同比增速超過40%，數字經濟正成為用電增長的新引擎。最新資料顯示，前10個月，全國網際網路資料服務用電量達到892億千瓦時，同比增長40.8%，多地算力中心用電量持續快速增長。在國家“東數西算”工程核心承載地貴安新區，1至10月資料中心用電量達33.67億度，同比增長41.37%，增速位居全國前列。如今，貴安新區每新增10度電，就有超過六成流向算力產業。"
-    },
-    {
-      "id": "mkt:01a20af8-a00b-7bbc-acc6-badf20c54ec1",
-      "time": "2026-11-24 08:33:15",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "A Singapore trade official expects growth in new AI investment to slow from elevated levels in 2026."
-    },
-    {
-      "id": "5233802",
-      "time": "2026-11-24 08:32:09",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "現貨黃金突破3650美元/盎司，日內漲0.47%。"
-    },
-    {
-      "id": "5233801",
-      "time": "2026-11-24 08:32:07",
-      "tags": [
-        "其他"
-      ],
-      "text": "【比利時全國性罷工導致交通大範圍受阻】比利時主要工會23日舉行全國性罷工和示威活動，抗議聯邦政府財政緊縮政策及社會改革措施，導致全國交通大範圍受阻。受空中交通管制人員罷工影響，布魯塞爾機場當天進出港航班全部取消，預計約6萬名旅客受到影響，沙勒羅瓦機場的航班也受到嚴重衝擊。（央視）"
-    },
-    {
-      "id": "mkt:01a20af7-8f4a-7bbc-acc6-b32e72e58377",
-      "time": "2026-11-24 08:32:05",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Singapore's GDP growth outlook remains firm for the rest of 2026, a trade official said."
-    },
-    {
-      "id": "mkt:01a20af7-86c8-7bbc-acc6-addac0bc31d8",
-      "time": "2026-11-24 08:32:03",
-      "tags": [
-        "MKT News",
-        "Star Stocks",
-        "NVIDIA",
-        "Commodities",
-        "Precious Metals",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "Market Themes",
-        "Magnificent 7",
-        "XAUUSD",
-        "Impact mixed",
-        "DXY",
-        "Impact bullish",
-        "US10Y"
-      ],
-      "text": "【Jensen Huang’s return helps gold rebound, but Fed rate-hike risks linger】Gold steadied after a sharp Monday rally, as Jensen Huang’s surprise return to the helm of NVIDIA revived AI bets, helping US stocks post their best daily performance since April 2025 and supporting gold’s rebound two weeks after it broke below $4,000 an ounce. A tech selloff had prompted investors to sell gold to cover losses, while persistent inflation and hawkish Fed remarks added pressure. Investors expect monetary policy to remain tight in the coming months. New York Fed President John Williams said Monday the Fed still has work to do to curb stubborn inflation; markets are pricing in another rate hike at the December meeting. Higher borrowing costs typically weigh on non-yielding gold."
-    },
-    {
-      "id": "5233800",
-      "time": "2026-11-24 08:31:57",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "紐約期金突破3680美元/盎司，日內跌0.04%。"
-    },
-    {
-      "id": "mkt:01a20af7-48d6-7bbc-acc6-a409a8c96292",
-      "time": "2026-11-24 08:31:47",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "A Singapore trade official expects strong global AI investment momentum to continue through the rest of this year."
-    },
-    {
-      "id": "mkt:01a20af7-3ef5-7bbc-acc6-9ac1fedc9460",
-      "time": "2026-11-24 08:31:45",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Precious Metals",
-        "XAUUSD",
-        "Impact bullish"
-      ],
-      "text": "Spot gold touched $3,650/oz, up 0.42% on the day."
     }
   ]
 }
