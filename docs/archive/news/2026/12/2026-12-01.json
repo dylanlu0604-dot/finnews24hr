@@ -1,7 +1,145 @@
 {
   "date": "2026-12-01",
-  "count": 785,
+  "count": 799,
   "items": [
+    {
+      "id": "mkt:01a23196-a233-7bbc-ad2f-2d0838f0b5d6",
+      "time": "2026-12-01 20:31:25",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy",
+        "S&P500",
+        "Impact bullish"
+      ],
+      "text": "Adobe Analytics: Electronics, apparel and furniture accounted for more than half of U.S. online spending on Cyber Monday."
+    },
+    {
+      "id": "5251039",
+      "time": "2026-12-01 20:31:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "據俄羅斯媒體12月1日報道，俄外交部表示，丹麥駐俄羅斯大使館武官須在一週內離開俄領土。（新華國際）"
+    },
+    {
+      "id": "mkt:01a23196-3158-7bbc-ad2f-20df6feb9881",
+      "time": "2026-12-01 20:30:56",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China Tech Giants"
+      ],
+      "text": "【DeepSeek open-sources production-grade Ascend inference code, accelerating shift to domestic compute】DeepSeek has open-sourced production-grade DeepInfer inference code for Huawei’s Ascend platform, with systematic optimizations to core operators, communications and memory management, inference workflows and task scheduling. The optimizations deliver globally top-tier latency and cost efficiency on Ascend, and the system has handled large-scale production traffic for DeepSeek V4.1 Flash."
+    },
+    {
+      "id": "mkt:01a23195-fc83-7bbc-ad2f-1ba620a66dca",
+      "time": "2026-12-01 20:30:42",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100",
+        "Dow"
+      ],
+      "text": "Adobe Analytics: U.S. consumers spent $15.6 bln online on Cyber Monday, up 9.5% YoY."
+    },
+    {
+      "id": "5251038",
+      "time": "2026-12-01 20:30:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "強生公司：ICOTYDE（ICOTROKINRA）研究在首次克羅恩病資料讀出中達到主要終點，約70%的"
+    },
+    {
+      "id": "mkt:01a23195-5684-7bbc-ad2f-113e99805d6a",
+      "time": "2026-12-01 20:30:00",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "Chip Wars",
+        "AI Revolution",
+        "DXY",
+        "Impact bullish",
+        "S&P500",
+        "Impact bearish",
+        "Nasdaq100"
+      ],
+      "text": "【MOFCOM: U.S. measures diverge from leaders’ consensus and disrupt global supply chains】A MOFCOM spokesperson said the U.S. has introduced more than 20 China-related measures through the Federal Communications Commission since the leaders’ meeting in Busan, seeking to sever ties in telecommunications and communications. Washington has also restricted remote access to overseas computing power and advanced-node semiconductors to curb China’s AI development and interfere with its cooperation with other countries; sanctioned Chinese AI startups and investment entities over alleged trade-secret theft without factual basis; proposed rules that would expand China investment restrictions; tightened foreign investment security reviews; and continued to impose sanctions and extraterritorial measures on Chinese companies over alleged military, Xinjiang, Russia and Iran links. MOFCOM said the measures run counter to the leaders’ consensus, disrupt global supply chains and harm the legitimate interests of both Chinese and U.S. companies."
+    },
+    {
+      "id": "5251037",
+      "time": "2026-12-01 20:30:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "【商務部：中國政府始終堅定不移擴大高水平對外開放】商務部新聞發言人就美國發布中國商業風險提示答記者問。商務部新聞發言人表示，中國政府始終堅定不移擴大高水平對外開放，致力於為各國投資者營造市場化、法治化、國際化一流營商環境，成效有目共睹。美中貿易全國委員會2026年度《中國商業環境調查》顯示，高達95%的美資企業認為，在華業務對其保持全球競爭力具有重要意義。92%的企業在華實現了盈利，84%的受訪企業預計2026年收入趨穩或增長。中國歐盟商會《商業信心調查2025/2026》顯示，超七成歐洲企業在華持續盈利，超八成企業選擇維持或擴大在華業務。中方歡迎各方提出最佳化營商環境的建設性意見，願繼續與各國企業分享發展紅利，實現互利共贏。"
+    },
+    {
+      "id": "5251036",
+      "time": "2026-12-01 20:29:35",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【商務部：濫施單邊制裁的人，才會對他人維護正當權益的做法感到緊張】商務部新聞發言人就美國發布中國商業風險提示答記者問。商務部新聞發言人表示，濫施單邊制裁的人，才會對他人維護正當權益的做法感到緊張。美方在出口管制、市場準入、企業制裁等領域對華惡意打壓已持續多年。兩國元首釜山會晤以來，美國聯邦通訊委員會持續出臺20餘項涉華消極措施，企圖推動兩國在電信、通訊領域脫鉤斷鏈；美政府出臺限制遠端獲取海外算力和先進製程半導體規則，企圖打壓中國人工智慧發展，干涉中國與其他國家正常合作；美財政部在毫無事實依據的情況下，以所謂竊取商業秘密為由制裁中國人工智慧初創企業及投資實體；美方釋出《全面對外投資國家安全法》擬議實施規則，擴大對華投資限制範圍，同時不斷加嚴外資安全審查，加大雙向投資限制力度；美方還持續以涉軍、涉疆、涉俄、涉伊等多種理由對中國企業進行列單制裁和長臂管轄。美方措施背離兩國元首重要共識，擾亂全球供應鏈穩定，不僅損害中方企業正當權益，也損害美國企業的利益。美方對中國完善法律法規的正當做法橫加指責，完全是顛倒黑白，雙重標準，惡人先告狀。美方霸凌霸道的單邊措施才是企業商業風險的根源。"
+    },
+    {
+      "id": "mkt:01a23194-91b9-7bbc-ad2f-09991ed3f4bd",
+      "time": "2026-12-01 20:29:09",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【MOFCOM: Chinese laws and regulations are part of normal efforts to strengthen the rule-of-law system】China’s laws and regulations are not targeted at any country or region and are defensive measures to safeguard national sovereignty, security and development interests, MOFCOM said in response to a U.S. business risk advisory on China. Companies operating in China in compliance with the law have nothing to fear, it said, adding that the measures provide a clearer, more transparent legal environment and greater market certainty."
+    },
+    {
+      "id": "mkt:01a23194-3d32-7bbc-ad2f-07692e50eca7",
+      "time": "2026-12-01 20:28:48",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【MOFCOM: China willing to share growth opportunities with foreign businesses for mutual benefit】China remains committed to high-standard opening-up and to providing foreign investors with a market-oriented, rule-of-law-based and internationalized business environment, a MOFCOM spokesperson said in response to a U.S. advisory on business risks in China. The U.S.-China Business Council’s 2026 China Business Environment Survey found that 95% of U.S. companies said their China operations were important to maintaining global competitiveness, 92% were profitable in China and 84% expected revenue to stabilize or grow in 2026. More than 70% of European companies in China remained profitable, while over 80% planned to maintain or expand their China operations, according to the European Union Chamber of Commerce in China’s 2025/2026 Business Confidence Survey. China welcomes constructive suggestions on improving the business environment and is willing to share growth opportunities with foreign businesses for mutual benefit, the spokesperson said."
+    },
+    {
+      "id": "mkt:01a23194-02f3-7bbc-ad2e-ff4326a424f1",
+      "time": "2026-12-01 20:28:33",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UBS CEO Ermotti: Our focus is on UBS being able to operate from Switzerland."
+    },
+    {
+      "id": "5251035",
+      "time": "2026-12-01 20:28:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "【北路智控：截至11月30日累計回購股份111.17萬股】北路智控公告稱，公司擬使用自有資金以集中競價方式回購A股股份用於員工持股計劃或股權激勵，回購資金總額不低於2500萬元且不超過3000萬元，回購價格不超過38元/股，回購期限為董事會審議透過方案之日起12個月內。截至2026年11月30日，公司累計回購股份111.17萬股，佔公司總股本的0.84%，最高成交價27.78元/股，最低成交價23.03元/股，成交金額2822.83萬元（不含交易費用）。後續公司將根據市場情況在回購期限內繼續實施回購計劃。"
+    },
+    {
+      "id": "5251034",
+      "time": "2026-12-01 20:28:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "【影石釋出Ace Pro 3運動相機，售價3298元起】影石Insta360今日釋出新一代旗艦運動相機Ace Pro 3，標準套裝3298元、經典街拍套裝3798元、創作者套餐3798元、玩拍套裝4598元，已在官方商城和電商平臺開售。（新浪科技）"
+    },
+    {
+      "id": "5251033",
+      "time": "2026-12-01 20:28:25",
+      "tags": [
+        "公司"
+      ],
+      "text": "【申昊科技：擬8820萬元出售高效能伺服器資產】申昊科技公告稱，公司第五屆董事會第十次會議審議透過出售資產議案，擬向客戶C出售一批高效能伺服器，交易金額為8820萬元，授權經營管理層全權辦理相關事宜。本次交易不構成關聯交易及重大資產重組，無需提交股東會審議。截至公告披露日，公司已與對方簽署銷售合同，標的資產賬面淨值5530.97萬元，尚未交付，款項採用分期支付方式，交易能否最終完成尚存在不確定性。"
+    },
     {
       "id": "5251032",
       "time": "2026-12-01 20:27:53",
