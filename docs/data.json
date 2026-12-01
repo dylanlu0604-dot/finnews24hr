@@ -1,7 +1,110 @@
 {
-  "updated": "2026-12-01 08:27:52",
-  "count": 7092,
+  "updated": "2026-12-01 08:31:39",
+  "count": 7085,
   "items": [
+    {
+      "id": "mkt:01a22f02-e299-7bbc-ad1f-54d150de4965",
+      "time": "2026-12-01 08:30:47",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Australia | Current Account (Q3) | actual -37700000000B | consensus -25500000000B | previous -27200000000B"
+    },
+    {
+      "id": "5249045",
+      "time": "2026-12-01 08:30:15",
+      "tags": [
+        "資料",
+        "國際"
+      ],
+      "text": "日本11月製造業PMI終值 53.6，初值 53.7。\n越南11月製造業PMI 52.1，前值 52.3。\n越南11月製造業PMI 52.1，前值 52.3。"
+    },
+    {
+      "id": "mkt:01a22f02-2ea8-7bbc-ad1f-4a072668234b",
+      "time": "2026-12-01 08:30:01",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Australia | Private Sector Building Approvals SA (MoM) (Oct) | actual -2.5% | previous -5.3%"
+    },
+    {
+      "id": "mkt:01a22f02-2c39-7bbc-ad1f-409cefb9f634",
+      "time": "2026-12-01 08:30:01",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Australia | Building Approvals SA (MoM) (Oct) | actual -1.1% | consensus -3.6% | previous 5.10%"
+    },
+    {
+      "id": "mkt:01a22f02-287e-7bbc-ad1f-3cf124e68e1f",
+      "time": "2026-12-01 08:30:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "South Korea | Manufacturing PMI (Nov) | actual 52.4 | previous 51.3"
+    },
+    {
+      "id": "mkt:01a22f02-286a-7bbc-ad1f-37de3c80998d",
+      "time": "2026-12-01 08:30:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "Vietnam | S&P Global Vietnam Manufacturing PMI (Nov) | actual 52.1 | previous 52.3"
+    },
+    {
+      "id": "mkt:01a22f02-2857-7bbc-ad1f-2f90354efee2",
+      "time": "2026-12-01 08:30:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Japan | Manufacturing PMI Final (Nov) | actual 53.6 | previous 53.7"
+    },
+    {
+      "id": "mkt:01a22f02-283f-7bbc-ad1f-2492417045e8",
+      "time": "2026-12-01 08:30:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Taiwan | Nikkei Manufacturing PMI (Nov) | actual 55.7 | previous 54.9"
+    },
+    {
+      "id": "5249039",
+      "time": "2026-12-01 08:29:15",
+      "tags": [
+        "市場",
+        "觀點"
+      ],
+      "text": "【中信證券：調整後佈局“槓鈴中段”的行業龍頭】中信證券研報稱，12月亮馬組合優先佈局“槓鈴中段”的行業龍頭。前期交易資金偏好科技成長，配置資金集中於高股息，兩端之間，一批醫藥、消費和製造業龍頭盈利有支撐，長期現金流的價值卻未在估值中充分體現。機構重倉股快速調整後，融資盤收縮已較充分，市場具備反彈條件，但資金重新配置仍需時間。中信證券以家電、醫藥零售和核電打底，看好介入器械國產替代、藥物研發專案放量，以及造船和動力裝置訂單交付帶來的盈利增長。航空、油運和黃金則分別把握出行需求修復、油輪運價和金價帶來的收益機會。"
+    },
+    {
+      "id": "5249038",
+      "time": "2026-12-01 08:28:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "DoorDash：將暫時暫停在洛杉磯部分地區的運營，這些地區正處於疏散令或警告之下。"
+    },
+    {
+      "id": "5249037",
+      "time": "2026-12-01 08:27:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國南方司令部：對加勒比海一艘船隻發動襲擊 造成六人死亡】美國南方司令部：11月30日，在美國南方司令部的指揮下，西半球聯合特遣部隊在加勒比海既定販毒路線上，對一艘快艇實施了致命打擊。經證實的情報顯示，該船隻積極參與販毒活動。此次行動打死6名“毒品恐怖分子”。"
+    },
     {
       "id": "5249036",
       "time": "2026-12-01 08:26:27",
@@ -61523,179 +61626,6 @@
         "Impact bullish"
       ],
       "text": "Spot gold touched $3,650/oz, up 0.42% on the day."
-    },
-    {
-      "id": "5233799",
-      "time": "2026-11-24 08:31:38",
-      "tags": [
-        "市場"
-      ],
-      "text": "紐約期銀日內漲1%，現報44.16美元/盎司。"
-    },
-    {
-      "id": "5233798",
-      "time": "2026-11-24 08:30:58",
-      "tags": [
-        "其他"
-      ],
-      "text": "【中國駐辛巴威使館：兩名中國公民遭搶劫致傷案件被偵破】中國駐辛巴威大使館11月24日通報，10月22日晚，辛巴威某中資企業遭遇10名歹徒入室搶劫，期間兩名中國員工遭毆打受傷，其中一人傷勢較重。中國駐津使館接報後，第一時間派領事人員會同援津醫療隊趕赴現場，看望慰問傷者並開展應急處置。我館隨即請津方高度重視該案，儘快將犯罪分子抓捕歸案，並同津刑事調查局和地方警察保持密切聯絡，持續跟進案件調查進展。11月23日，津警方向我館通報，該案10名涉案嫌疑人中已有8人被抓獲歸案，剩餘2名已確認身份，正在積極推進追捕工作。"
-    },
-    {
-      "id": "em:jjsj_rbsj:202611243938016012",
-      "time": "2026-11-24 08:30:58",
-      "tags": [
-        "經濟數據",
-        "日本"
-      ],
-      "text": "日本11月製造業PMI初值為53.7，前值為53.3。"
-    },
-    {
-      "id": "mkt:01a20af6-566b-7bbc-acc6-9283a79a47d8",
-      "time": "2026-11-24 08:30:45",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Japan & APAC",
-        "Nikkei 225",
-        "Impact bullish"
-      ],
-      "text": "Japan’s Nikkei index rose 4%."
-    },
-    {
-      "id": "5233797",
-      "time": "2026-11-24 08:30:27",
-      "tags": [
-        "資料",
-        "國際"
-      ],
-      "text": "日本11月製造業PMI初值 53.7，前值 53.3。日本11月製造業PMI初值 53.7，前值 53.3。日本11月服務業PMI初值 50.5，前值 51.7。日本11月綜合PMI初值 51.5，前值 52.1。"
-    },
-    {
-      "id": "5233796",
-      "time": "2026-11-24 08:30:07",
-      "tags": [
-        "市場",
-        "焦點",
-        "國際"
-      ],
-      "text": "日經225指數上漲4%，報58696.92點。"
-    },
-    {
-      "id": "mkt:01a20af5-b411-7bbc-acc6-89474e6245d0",
-      "time": "2026-11-24 08:30:04",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bearish",
-        "DXY",
-        "Nikkei 225",
-        "Impact bullish"
-      ],
-      "text": "Japan's preliminary November manufacturing PMI rose to 53.7 from 53.3."
-    },
-    {
-      "id": "mkt:01a20af5-b3f5-7bbc-acc6-80d81154b3cd",
-      "time": "2026-11-24 08:30:04",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "Nikkei 225",
-        "Impact bearish"
-      ],
-      "text": "Japan’s November services PMI came in at a preliminary 50.5, down from 51.7 previously."
-    },
-    {
-      "id": "mkt:01a20af5-b390-7bbc-acc6-7eb8c2912b0c",
-      "time": "2026-11-24 08:30:03",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "Japan's November composite PMI stood at 51.5, down from 52.1 previously."
-    },
-    {
-      "id": "mkt:01a20af5-a504-7bbc-acc6-7492e2e03ac6",
-      "time": "2026-11-24 08:30:00",
-      "tags": [
-        "MKT News",
-        "Economic Calendar",
-        "Important"
-      ],
-      "text": "Japan | Manufacturing PMI Flash (Nov) | actual 53.7 | previous 53.3"
-    },
-    {
-      "id": "mkt:01a20af5-a415-7bbc-acc6-65657d0acc58",
-      "time": "2026-11-24 08:30:00",
-      "tags": [
-        "MKT News",
-        "Economic Calendar",
-        "Important"
-      ],
-      "text": "Japan | Services PMI, preliminary (Nov) | actual 50.5 | previous 51.7"
-    },
-    {
-      "id": "mkt:01a20af5-a42a-7bbc-acc6-6e7dbb1d9e3d",
-      "time": "2026-11-24 08:30:00",
-      "tags": [
-        "MKT News",
-        "Economic Calendar",
-        "Important"
-      ],
-      "text": "Japan | Composite PMI, preliminary (Nov) | actual 51.5 | previous 52.1"
-    },
-    {
-      "id": "5233795",
-      "time": "2026-11-24 08:29:37",
-      "tags": [
-        "市場"
-      ],
-      "text": "日經股票平均指數擴大漲幅，現漲3.7%，報58542.68點。"
-    },
-    {
-      "id": "5233794",
-      "time": "2026-11-24 08:29:11",
-      "tags": [
-        "市場"
-      ],
-      "text": "現貨白銀日內漲1%，現報43.59美元/盎司。"
-    },
-    {
-      "id": "mkt:01a20af4-9d01-7bbc-acc6-5f6e5eab2d2f",
-      "time": "2026-11-24 08:28:52",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Korea Exchange activates a sidecar mechanism for KOSDAQ."
-    },
-    {
-      "id": "5233793",
-      "time": "2026-11-24 08:28:47",
-      "tags": [
-        "國際"
-      ],
-      "text": "韓國交易所啟動SIDECAR機制，暫停KOSDAQ程式化買入。"
-    },
-    {
-      "id": "5233792",
-      "time": "2026-11-24 08:28:21",
-      "tags": [
-        "焦點",
-        "國際"
-      ],
-      "text": "韓國交易所對韓國創業板指（KOSDAQ） 啟動側車機制。"
-    },
-    {
-      "id": "5233791",
-      "time": "2026-11-24 08:27:57",
-      "tags": [
-        "公司"
-      ],
-      "text": "StarHub將以全股票交易收購新加坡電信運營商M1，這筆交易對M1的估值為13.6億新加坡元，摺合10.5億美元。M1由吉寶(Keppel Ltd.)控股。三家公司週二在聯合宣告中稱，M1股東將獲得約6.517億股StarHub新股，這些股份相當於擴大後公司約27.4%的股權。"
     }
   ]
 }
