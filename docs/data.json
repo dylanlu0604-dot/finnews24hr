@@ -1,7 +1,145 @@
 {
-  "updated": "2026-12-01 20:20:44",
-  "count": 6695,
+  "updated": "2026-12-01 20:24:51",
+  "count": 6709,
   "items": [
+    {
+      "id": "mkt:01a2318f-df3c-7bbc-ad2e-bac136c34da4",
+      "time": "2026-12-01 20:24:01",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bearish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "AP: Netanyahu abandoned plans to strike Iran after the U.S. rejected them."
+    },
+    {
+      "id": "5251018",
+      "time": "2026-12-01 20:23:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：報道稱內塔尼亞胡在遭美國拒絕後放棄對伊朗的打擊。"
+    },
+    {
+      "id": "5251017",
+      "time": "2026-12-01 20:23:07",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【美股盤前要聞速遞】\n①三大股指期貨齊漲，道指期貨漲0.12%，標普500指數期貨漲0.53%，納指期貨漲0.90%。\n②德國DAX指數漲0.73%，英國富時100指數漲0.27%，法國CAC40指數漲0.42%，歐洲斯托克50指數漲0.54%。\n③WTI原油漲1.65%、報83.76美元/桶，布倫特原油漲1.88%、報92.14美元/桶。\n④黃仁勳今日赴國會接受閉門問詢，週四公開聽證成關鍵。\n⑤美媒稱SpaceX被踢出“金穹”天基攔截器專案。\n⑥卡達外交部12月1日表示，卡方正努力推動美國與伊朗恢復談判。\n⑦英偉達美股盤前漲超4%，訊息面上，英偉達釋出多篇新聞稿和部落格公佈AI推理、開源模型、太空計算、機器人、能源、醫療、量子計算及美國本土製造等多個領域的合作新專案。宣佈與Cerebras達成多年戰略合作，聯合SpaceX推出面向太空資料中心的Vera Rubin NVL72計算平臺，宣佈將於2027年釋出Nemotron 4開源模型，與康寧、美光、臺積電等多家合作伙伴在美國新建工廠。\n⑧Cerebras美股盤前漲近20%。訊息面上，與英偉達達成多年戰略合作，聯合開發AI智慧體推理系統。\n⑨SpaceX盤前漲近2%。訊息面上，SpaceX聯合英偉達推出面向太空資料中心的Vera Rubin NVL72計算平臺。"
+    },
+    {
+      "id": "mkt:01a2318e-dff8-7bbc-ad2e-b480a2f1dd97",
+      "time": "2026-12-01 20:22:56",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "NIO.O",
+        "Impact bullish"
+      ],
+      "text": "【Nio’s Li Bin says auto industry will be AI’s largest application sector; AI-native CBU overhaul showing results】Nio founder, Chairman and CEO Li Bin said on the company’s third-quarter 2026 earnings call on Dec. 1 that smart electric vehicles are the largest and highest-value physical AI products, and the auto industry will be AI’s largest application sector. Nio’s AI-native CBU transformation has been rolled out across R&D, supply chain and customer service, with results emerging."
+    },
+    {
+      "id": "5251016",
+      "time": "2026-12-01 20:22:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯驅逐丹麥國防武官作為報復。"
+    },
+    {
+      "id": "mkt:01a2318e-3e9f-7bbc-ad2e-ad049c0b39cc",
+      "time": "2026-12-01 20:22:15",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Copper",
+        "Impact bearish",
+        "VALE.N"
+      ],
+      "text": "Vale expects copper production to reach about 1 mln mt by 2040."
+    },
+    {
+      "id": "5251014",
+      "time": "2026-12-01 20:21:38",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【劉國中在北京調研時強調 持續抓好艾滋病防治工作 不斷鞏固提升防治成效】今天是第39個世界艾滋病日，中共中央政治局委員、國務院副總理劉國中到北京市調研艾滋病防治工作，看望慰問一線工作人員和志願者。他強調，要深入學習貫徹習近平總書記重要指示批示和全國衛生與健康大會精神，認真落實黨中央、國務院部署，堅定實施健康優先發展戰略，層層壓實各方責任，持續抓好艾滋病防治工作，不斷鞏固提升防治成效，更好保障人民群眾身體健康。（新華社）"
+    },
+    {
+      "id": "mkt:01a2318d-98be-7bbc-ad2e-a492b95477b4",
+      "time": "2026-12-01 20:21:32",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【DeepSeek posts embodied AI roles on its official website】DeepSeek is hiring multimodal understanding researchers across data, algorithms and embodied AI. The role covers the full development pipeline for multimodal foundation models, including vision encoder optimization, pre- and post-training, embodied AI and evaluation. Candidates should understand embodied data, model training and robot control, and be able to use simulation or real-robot results to diagnose issues and improve model performance. An industry source said news of the hiring had circulated privately relatively early, with confirmation emerging around mid-October."
+    },
+    {
+      "id": "5251013",
+      "time": "2026-12-01 20:20:57",
+      "tags": [
+        "公司"
+      ],
+      "text": "【五礦資源：郭宇將獲委任為公司亞太區執行總經理】五礦資源公告，郭宇將獲委任為公司亞太區執行總經理，自12月7日起生效。該職位為新設崗位，旨在配合公司推行區域化行政領導構架，負責領導Dugald River及Rosebery礦山的運營。除負責澳大利亞業務營運外，郭宇將繼續負責投資者關係及中國關係方面的行政管理職責。"
+    },
+    {
+      "id": "mkt:01a2318c-df0b-7bbc-ad2e-9b913bd3999c",
+      "time": "2026-12-01 20:20:45",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "COMMERZBANK expects diesel prices to fall below $1,000/mt as early as next spring and to around $700/mt by the end of next year."
+    },
+    {
+      "id": "5251012",
+      "time": "2026-12-01 20:20:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "【Deepseek官網正式放出具身智慧方向人才崗位】12月1日，記者注意到，Deepseek官網“多模態理解研究員”崗位招聘包含資料、演算法、具身三大領域。資訊顯示，團隊使命是為AI注入“理解和改變世界”的靈魂，賦予模型眼睛與身體等；工作方向覆蓋多模態理解基座模型全鏈路，包含視覺編碼器最佳化、多模態預訓練、多模態後訓練、具身智慧、評測體系建設等。"
+    },
+    {
+      "id": "mkt:01a2318c-93f5-7bbc-ad2e-960c11842272",
+      "time": "2026-12-01 20:20:26",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "Commerzbank: Our base case assumes a gradual de-escalation, allowing oil supplies to normalize over time. An end to the Russia-Ukraine conflict would weigh on oil prices, as it would likely boost Russian oil supply."
+    },
+    {
+      "id": "5251011",
+      "time": "2026-12-01 20:20:25",
+      "tags": [
+        "公司"
+      ],
+      "text": "【長春一東：控股股東1443.05萬股股份解除司法凍結】長春一東公告稱，公司控股股東東北工業集團有限公司所持公司部分股份已解除司法凍結。本次解除凍結股份數量為14,430,473股，佔其所持股份比例42.49%，佔公司總股本比例10.20%，解除凍結時間為2026年12月1日。截至目前，東北工業集團持有公司股份33,963,948股，持股比例24%；剩餘被凍結股份19,533,475股，佔其所持股份比例57.51%，佔公司總股本比例13.80%。東北工業集團正協調解決剩餘凍結股份事項，公司將持續關注進展並履行資訊披露義務。"
+    },
+    {
+      "id": "5251010",
+      "time": "2026-12-01 20:20:05",
+      "tags": [
+        "市場"
+      ],
+      "text": "德國商業銀行預計，柴油價格最早將在春季跌破每噸 1000 美元，並在 2027 年底降至每噸 700 美元左右。"
+    },
     {
       "id": "5251009",
       "time": "2026-12-01 20:19:26",
