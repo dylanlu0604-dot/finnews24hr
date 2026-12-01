@@ -1,7 +1,455 @@
 {
   "date": "2026-12-01",
-  "count": 864,
+  "count": 914,
   "items": [
+    {
+      "id": "5251115",
+      "time": "2026-12-01 21:02:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "【華勤技術：擬定增募資不超50億元投向主業】華勤技術公告稱，公司擬向不超過35名特定物件發行A股股票，募集資金總額不超過50.00億元，扣除發行費用後將用於面向大規模AI叢集的高效能算力基礎設施研發及產業化專案、智慧網聯汽車電子研發及產業化專案、面向新一代智慧硬體與前沿技術的研發中心建設專案，以及10.00億元補充流動資金，補流佔比不超30%。本次發行股票數量不超過7579.02萬股，未超發行前總股本30%，定價基準日為發行期首日，發行價格不低於定價基準日前二十個交易日公司股票交易均價的80%。本次發行方案已經公司董事會審議透過，尚需經公司股東會批准、上交所稽核透過及中國證監會註冊。"
+    },
+    {
+      "id": "5251114",
+      "time": "2026-12-01 21:02:47",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【華勤技術：擬定增募資不超50億元】華勤技術公告稱，公司2026年度向特定物件發行A股股票預案已經公司第二屆董事會第三十九次會議審議透過。本次發行物件為不超過35名特定投資者，均以現金方式認購，發行價格不低於定價基準日前二十個交易日公司股票交易均價的80%，發行股票數量不超過7579.02萬股，不超過發行前總股本的5%。本次發行募集資金總額不超過50.00億元，擬投向高效能算力基礎設施研發及產業化、智慧網聯汽車電子研發及產業化等專案及補充流動資金。本次發行尚需公司股東會批准、上交所稽核透過及中國證監會同意註冊。"
+    },
+    {
+      "id": "mkt:01a231b3-2ad5-7bbc-ad30-580699680a59",
+      "time": "2026-12-01 21:02:35",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "GBPUSD",
+        "Impact bullish",
+        "FTSE100"
+      ],
+      "text": "Bank of England Deputy Governor Breeden: Economic activity and the labor market have performed better than I expected."
+    },
+    {
+      "id": "mkt:01a231b3-105d-7bbc-ad30-55439ebeb918",
+      "time": "2026-12-01 21:02:28",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Lithuania’s defense minister said Germany will deploy air defense capabilities in Lithuania in 1H 2027, during its rotating EU Council presidency."
+    },
+    {
+      "id": "5251113",
+      "time": "2026-12-01 21:02:15",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "英國央行佈雷登：目前尚無第二輪效應的跡象，間接影響弱於預期。"
+    },
+    {
+      "id": "mkt:01a231b2-bb2b-7bbc-ad30-4fd77988602f",
+      "time": "2026-12-01 21:02:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Bank of England Deputy Governor Breeden: Evidence so far is mixed. There are no signs of second-round effects, and indirect effects have been weaker than expected."
+    },
+    {
+      "id": "mkt:01a231b2-96eb-7bbc-ad30-43f567e090b4",
+      "time": "2026-12-01 21:01:57",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Europe & UK",
+        "GBPUSD",
+        "Impact bullish",
+        "DXY",
+        "Impact bearish"
+      ],
+      "text": "Bank of England Deputy Governor Breeden: The longer the energy shock lasts, the greater the inflationary pressures ahead."
+    },
+    {
+      "id": "mkt:01a231b2-80b9-7bbc-ad30-387edf2962a2",
+      "time": "2026-12-01 21:01:51",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "GBPUSD",
+        "Impact bullish"
+      ],
+      "text": "Bank of England Deputy Governor Breeden: I see no evidence that our policy response is behind the curve."
+    },
+    {
+      "id": "5251112",
+      "time": "2026-12-01 21:01:48",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "英國央行布里登：能源衝擊持續時間越長，潛在通脹壓力就越大。"
+    },
+    {
+      "id": "mkt:01a231b2-6b94-7bbc-ad30-32192128e3e3",
+      "time": "2026-12-01 21:01:46",
+      "tags": [
+        "MKT News",
+        "Important",
+        "GBPUSD",
+        "Impact bullish"
+      ],
+      "text": "Bank of England Deputy Governor Breeden: The case for further Bank Rate increases remains, but the decision to raise rates is not settled."
+    },
+    {
+      "id": "mkt:01a231b2-449b-7bbc-ad30-2eacd9872919",
+      "time": "2026-12-01 21:01:36",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "China's main crude-linked futures contracts rose across the board intraday. Shanghai crude oil (SC) gained 2.11% to 609.4 yuan/bbl; low-sulfur fuel oil (LU) rose 3.35% to 4,933 yuan/mt; fuel oil added 1.88% to 4,068 yuan/mt; and asphalt climbed 1.05% to 4,413 yuan/mt."
+    },
+    {
+      "id": "5251111",
+      "time": "2026-12-01 21:01:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【神宇股份：截至11月30日累計出售回購股份61700股】神宇股份公告，此前公司獲准以集中競價交易方式出售已回購股份不超過290.42萬股，實施期限為2026年11月2日至2027年3月24日。截至2026年11月30日，公司累計出售回購股份61700股，佔總股本的0.03%，所得資金總額為123.44萬元（未扣除交易費用），成交最高價20.04元/股、最低價20元/股、均價20.01元/股。公司稱本次出售符合既定計劃，出售時間、數量和價格存在不確定性。"
+    },
+    {
+      "id": "5251110",
+      "time": "2026-12-01 21:01:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "威德福報告與阿布扎比國家石油公司簽訂多年合同延期。"
+    },
+    {
+      "id": "mkt:01a231b2-1f5e-7bbc-ad30-25c0b5697166",
+      "time": "2026-12-01 21:01:26",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "The CEO of Nigeria’s Dangote refinery said electric vehicles would not be a panacea for fully replacing internal combustion engines."
+    },
+    {
+      "id": "5251109",
+      "time": "2026-12-01 21:01:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "【訊息稱三星電子2027年智慧手機產能目標為2.5億部】業內人士透露，三星電子近期已將2027年智慧手機年產量計劃暫定為約2.5億部，並已將此資訊告知供應商。業內預測，三星電子今年的智慧手機年出貨量約為2.3億部。根據已告知供應商的計劃，這意味著該公司明年的出貨量將增長約10%。但這一數字低於三星電子去年底設定的2026年2.6億部的生產目標。"
+    },
+    {
+      "id": "5251108",
+      "time": "2026-12-01 21:01:15",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "英國央行布里登表示，目前進一步上調銀行利率的理由存在，但並非確定。"
+    },
+    {
+      "id": "5251107",
+      "time": "2026-12-01 21:01:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國食品藥品監督管理局授予Lyell的Ronde-Cel突破性療法認定。"
+    },
+    {
+      "id": "5251106",
+      "time": "2026-12-01 21:00:56",
+      "tags": [
+        "市場"
+      ],
+      "text": "南非主要股指上漲1%，至109922.70點。"
+    },
+    {
+      "id": "5251105",
+      "time": "2026-12-01 21:00:45",
+      "tags": [
+        "公司"
+      ],
+      "text": "丹格特煉油廠執行長表示，電動汽車不會成為全面取代內燃機的萬能藥。"
+    },
+    {
+      "id": "mkt:01a231b1-3adb-7bbc-ad30-1fc141e94bdb",
+      "time": "2026-12-01 21:00:28",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli media reported significant progress in talks between Yisrael Beiteinu and Shas."
+    },
+    {
+      "id": "5251104",
+      "time": "2026-12-01 21:00:22",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國監管機構因反洗錢漏洞對美國進行審查。"
+    },
+    {
+      "id": "mkt:01a231b1-07e5-7bbc-ad30-1160f4a7932f",
+      "time": "2026-12-01 21:00:15",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Precious Metals",
+        "Industrial Metals",
+        "Energy",
+        "WTI",
+        "Impact bullish"
+      ],
+      "text": "China’s most-active futures contracts were broadly higher at the start of night trading. Propylene, Shanghai silver, low-sulfur fuel oil, polypropylene, Shanghai nickel and synthetic rubber rose more than 2%; methanol and Shanghai crude oil futures gained nearly 2%. No. 1 soybean and starch futures edged lower."
+    },
+    {
+      "id": "5251103",
+      "time": "2026-12-01 21:00:05",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "白銀連續主力合約日內漲2%，現報10490.00元。"
+    },
+    {
+      "id": "5251102",
+      "time": "2026-12-01 21:00:05",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "甲醇連續主力合約日內漲1%，現報3345.00元。"
+    },
+    {
+      "id": "5251101",
+      "time": "2026-12-01 21:00:04",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "聚丙烯連續主力合約日內漲2%，現報9301.00元。"
+    },
+    {
+      "id": "5251100",
+      "time": "2026-12-01 21:00:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "【國內期貨夜盤開盤】紅棗連續跌3.41%，集運指數歐線期貨連續漲3.00%，白銀連續漲2.54%，丙烯連續漲2.46%，氫氧化鋰連續漲2.37%。"
+    },
+    {
+      "id": "5251099",
+      "time": "2026-12-01 21:00:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "村田製作所與埃森哲簽署為期三年的人工智慧和製造合作協議。"
+    },
+    {
+      "id": "mkt:01a231b0-bc0d-7bbc-ad30-0876baf255e7",
+      "time": "2026-12-01 20:59:55",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Dangote refinery CEO: Hybrid vehicles are driving stronger gasoline demand, a trend worth watching."
+    },
+    {
+      "id": "5251098",
+      "time": "2026-12-01 20:59:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "丹格特煉油廠執行長表示，混合動力汽車對汽油的支撐是一個有趣的動態。"
+    },
+    {
+      "id": "5251097",
+      "time": "2026-12-01 20:59:45",
+      "tags": [
+        "公司"
+      ],
+      "text": "【*ST利源：簽訂1.25億元債權轉讓協議，尚待股東會審議生效】*ST利源公告，公司及控股子公司利源供應鏈與間接控股股東蘇州百勝簽訂《債權轉讓協議》。利源供應鏈先將其持有的對金寨春興精工有限公司的1.25億元應收賬款債權轉讓給公司，公司再將該債權轉讓給蘇州百勝；兩步轉讓均以等額抵銷債務作為對價，抵銷金額均為1.25億元。協議經各方加蓋公章且經公司股東會審議透過後生效。交易完成後，預計減少負債1.25億元、減少總資產1.19億元、增加淨資產577.9萬元，具體會計處理及影響金額以公司正式披露的經審計定期報告為準。"
+    },
+    {
+      "id": "5251096",
+      "time": "2026-12-01 20:59:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "波羅的海乾散貨運價指數跌0.97%，至3049點。"
+    },
+    {
+      "id": "5251095",
+      "time": "2026-12-01 20:59:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "村田製作所與埃森哲合作，利用人工智慧和資料重塑製造業。"
+    },
+    {
+      "id": "mkt:01a231b0-329b-7bbc-ad30-06f63f9be092",
+      "time": "2026-12-01 20:59:20",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Baltic Dry Index fell 0.97% to 3,049 points."
+    },
+    {
+      "id": "mkt:01a231b0-30f4-7bbc-ad2f-fc5ea2b455b1",
+      "time": "2026-12-01 20:59:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Germany's 10-year bond yield rose 6 bps to 3.32%, on track for its biggest one-day gain since Sept. 24."
+    },
+    {
+      "id": "5251094",
+      "time": "2026-12-01 20:59:10",
+      "tags": [
+        "市場"
+      ],
+      "text": "德國10年期國債收益率<DE10YT=RR>上升6個基點，至3.32%，有望創下9月24日以來最大單日漲幅。"
+    },
+    {
+      "id": "mkt:01a231af-eddb-7bbc-ad2f-f4fd635d4099",
+      "time": "2026-12-01 20:59:02",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "DXY"
+      ],
+      "text": "【Yemen military source: Strike on Saudi base kills 10 Yemeni soldiers】A Houthi missile strike on a military base in Saudi Arabia’s southwestern Asir region overnight on Nov. 30-Dec. 1 killed at least 10 Yemeni government soldiers and wounded more than 100, a Yemeni military source said on Dec. 1. The base, near the Saudi-Yemeni border, houses Yemeni government forces under Saudi command."
+    },
+    {
+      "id": "5251093",
+      "time": "2026-12-01 20:58:55",
+      "tags": [
+        "公司"
+      ],
+      "text": "【滙豐中國再擴財富管理旗艦網點佈局，未來三年網點數量有望翻倍】滙豐銀行（中國）有限公司宣佈，在上海開設第三家財富管理旗艦網點，並將繼續在全國主要城市拓展布局，未來三年財富管理旗艦網點總數有望實現翻倍。（介面）"
+    },
+    {
+      "id": "5251092",
+      "time": "2026-12-01 20:57:54",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中遠通：公司目前暫無光刻機配套產業鏈併購計劃】有投資者向中遠通（301516.SZ）提問，近期《廣東省算力發展“十五五規劃”》釋出，其中提到做強廣深構築算力創新策源地，鼓勵算力中心優先使用國產算力晶片。"
+    },
+    {
+      "id": "5251091",
+      "time": "2026-12-01 20:57:31",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST恆信：主要銀行賬戶被凍結事項尚未解凍，截至2026年12月1日18個賬戶仍處凍結狀態】ST恆信公告，公司此前因收到北京證監局《行政處罰事先告知書》觸及《股票上市規則》第9.4條第七項規定，股票於2026年4月8日起被實施其他風險警示；後因主要銀行賬戶被凍結，觸及第9.4條第二項規定，股票於2026年11月4日起增加其他風險警示。就銀行賬戶凍結事項，公司正積極溝通協調相關法院爭取儘快解凍，併成立專項回款工作小組追索款項。截至2026年12月1日，公司銀行賬戶總數為19個（含募集資金專項賬戶1個），包括募集資金專項賬戶在內已被凍結賬戶數量為18個。公司將在中國證監會作出行政處罰決定書之日起滿12個月後，及時向深圳證券交易所申請撤銷相關其他風險警示。"
+    },
+    {
+      "id": "5251090",
+      "time": "2026-12-01 20:57:26",
+      "tags": [
+        "公司"
+      ],
+      "text": "【承德露露：擬斥2.5億-5億元回購股份】承德露露公告稱，公司第九屆董事會第五次會議審議透過多項議案：一是擬修訂《公司章程》及董事會議事規則等多項公司治理制度，部分制度尚需股東會審議；二是原審計機構容誠會計師事務所辭任，擬聘任大華會計師事務所為2026年度財務及內控審計機構；三是擬以集中競價方式回購股份，回購資金總額為2.50億元-5.00億元，回購價格不超過11.53元/股，回購股份中不低於60%用於登出減資，不高於40%用於股權激勵或員工持股計劃，實施期限為股東會審議透過後12個月內。上述相關議案尚需提交公司2026年第二次臨時股東會審議，會議定於12月17日召開。"
+    },
+    {
+      "id": "5251089",
+      "time": "2026-12-01 20:57:13",
+      "tags": [
+        "公司"
+      ],
+      "text": "丹格特煉油廠執行長表示，柴油和汽油將留在該地區，航空燃料更多用於出口。"
+    },
+    {
+      "id": "mkt:01a231ae-2fda-7bbc-ad2f-eb14a50fee98",
+      "time": "2026-12-01 20:57:08",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact mixed"
+      ],
+      "text": "Dangote refinery CEO says the company is bullish on medium-term jet fuel demand. Diesel and gasoline are expected to remain in regional markets, while more jet fuel will be exported."
+    },
+    {
+      "id": "5251088",
+      "time": "2026-12-01 20:57:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "【江鈴汽車：2026年11月汽車銷量同比增長2.75%】江鈴汽車公告稱，2026年11月公司汽車產量38094輛，同比下降5.64%；銷量38128輛，同比增長2.75%。2026年1-11月，公司累計汽車產量358744輛，同比增長6.39%；累計銷量359101輛，同比增長8.39%。分產品來看，11月輕客、SUV銷量同比增長，卡車、皮卡銷量同比下滑。"
+    },
+    {
+      "id": "5251087",
+      "time": "2026-12-01 20:56:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "【葉門軍方人士：沙特一基地遭襲致10名葉門士兵死亡】葉門軍方人士12月1日說，葉門胡塞武裝11月30日晚間至次日凌晨對沙烏地阿拉伯西南部一處軍事基地發動導彈襲擊，造成至少10名葉門政府軍士兵死亡、100多人受傷。這名不願透露姓名的葉門軍方人士說，胡塞武裝發射的導彈擊中位於沙特西南部阿西爾地區圖韋拉村的一處軍事基地。據報道，該基地靠近沙特與葉門邊境，常駐有葉門政府軍部隊，由沙特軍官指揮。胡塞武裝尚未公開宣稱發動此次襲擊。該組織一名軍方人士12月1日向新華社記者表示，襲擊系胡塞武裝所為。（新華社）"
+    },
+    {
+      "id": "mkt:01a231ad-bbd8-7bbc-ad2f-e67b205c8074",
+      "time": "2026-12-01 20:56:38",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Trump's immigration restrictions could trigger first U.S. population decline on record】The U.S. population could fall for the first time on record in 2026 as a result of President Donald Trump's immigration policies, decades earlier than previously expected. Net immigration is projected to drop by 615,000 in 2026, according to a new analysis by the American Enterprise Institute and the Brookings Institution. Births are still expected to outnumber deaths, but the population could decline by year-end, marking the first annual drop since official U.S. population counts began in 1790. AEI senior fellow Stan Veuger said slower population growth would make it harder to service the national debt, fund Social Security and Medicare, and sustain entrepreneurial dynamism."
+    },
+    {
+      "id": "5251086",
+      "time": "2026-12-01 20:56:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列正直黨領導人埃森科特表示，將繼續努力擴大聯盟。"
+    },
+    {
+      "id": "5251085",
+      "time": "2026-12-01 20:56:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列正直黨領導人埃森科特：距離給以色列帶來變革從未如此之近。"
+    },
+    {
+      "id": "5251084",
+      "time": "2026-12-01 20:56:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列正直黨領導人埃森科特表示，計劃迅速採取行動，以組建政府並提交審批。"
+    },
+    {
+      "id": "5251083",
+      "time": "2026-12-01 20:55:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司的產品是否應用於機器人行業？奧尼電子回應】有投資者向奧尼電子（301189.SZ）提問，公司的產品有應用於機器人行業嘛？感覺公司在物理AI方面應該有一定的前景。12月1日，公司回答表示，公司現有產品暫未應用於人形機器人。物理 AI 依賴感知終端與邊緣算力實時推理，與公司音影片智慧終端 + AI 推理算力的業務方向契合，公司將持續跟蹤產業機會。"
+    },
     {
       "id": "5251082",
       "time": "2026-12-01 20:55:07",
@@ -25,6 +473,15 @@
         "其他"
       ],
       "text": "【我國科學家實現二維量子材料異質結“AI造”】我國科學家研發了一套人工智慧驅動的二維量子材料堆疊機器人，成功製備出魔角石墨烯平帶超導樣品，推動二維量子材料製備向可程式設計製造邁進。相關成果於12月1日線上發表於國際學術期刊《自然-感測》。（新華社）"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612013944309039",
+      "time": "2026-12-01 20:52:48",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【美國人口今年料出現歷史上首次下降 移民淨流出成主因】受特朗普移民政策影響，美國人口今年可能出現歷史上首次萎縮，比此前預期的時間提前數十年。"
     },
     {
       "id": "5251079",
