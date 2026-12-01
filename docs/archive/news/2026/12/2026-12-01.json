@@ -1,7 +1,134 @@
 {
   "date": "2026-12-01",
-  "count": 914,
+  "count": 927,
   "items": [
+    {
+      "id": "mkt:01a231b6-ee92-7bbc-ad30-7afbea542937",
+      "time": "2026-12-01 21:06:41",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "DXY"
+      ],
+      "text": "Kyiv Mayor: Attacks on the city have affected 50 people so far; 24 injured people are receiving inpatient treatment at municipal hospitals."
+    },
+    {
+      "id": "mkt:01a231b6-99cf-7bbc-ad30-7429f84042b7",
+      "time": "2026-12-01 21:06:20",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "DXY",
+        "Impact bullish",
+        "USDJPY",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "The U.S. 2-year Bond yield rose to its highest since Nov. 20, up 5.6 bps at 4.791%."
+    },
+    {
+      "id": "5251124",
+      "time": "2026-12-01 21:06:07",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國兩年期國債收益率升至11月20日以來最高水平，最新上漲5.6個基點至4.791%。"
+    },
+    {
+      "id": "5251123",
+      "time": "2026-12-01 21:06:01",
+      "tags": [
+        "市場",
+        "焦點",
+        "國際"
+      ],
+      "text": "美國國債收益率上行，10年期國債收益率自11月20日以來首次突破5%，最新上漲8.57個基點至5.012%。"
+    },
+    {
+      "id": "5251122",
+      "time": "2026-12-01 21:05:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "【英國駐基輔大使官邸在襲擊中受損】英國首相伯納姆12月1日表示，基輔當地時間1日清晨，英國駐基輔大使官邸遭彈片擊中受損，所有工作人員均報告安全。（央視新聞）"
+    },
+    {
+      "id": "5251121",
+      "time": "2026-12-01 21:05:17",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【先導基電：股票交易異常波動 SOFC業務無正式訂單】先導基電公告稱，公司股票連續3個交易日（2026年11月27日、11月30日、12月1日）收盤價格漲幅偏離值累計超過20%，屬於股票交易異常波動情形。經自查並徵詢控股股東、實控人，截至公告披露日，不存在應披露而未披露的重大事項。公司目前生產經營活動正常，市場環境、行業政策未發生重大調整。截至目前，公司SOFC相關業務未簽署正式採購訂單，市場傳聞與實際業務不符。2026年前三季度公司扣非淨利潤為-1.50億元，敬請投資者注意投資風險。"
+    },
+    {
+      "id": "5251120",
+      "time": "2026-12-01 21:04:57",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "丹格特煉油廠執行長表示，我們對煉油利潤率持樂觀態度，該利潤率更接近美國同行，而非歐洲或亞洲煉油商。"
+    },
+    {
+      "id": "5251119",
+      "time": "2026-12-01 21:04:40",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "亞馬遜股價抹去早盤漲幅，盤前下跌0.5%。"
+    },
+    {
+      "id": "5251118",
+      "time": "2026-12-01 21:04:33",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "英國央行的佈雷登：這是11月加息投票背後的一個因素。"
+    },
+    {
+      "id": "mkt:01a231b4-e5b1-7bbc-ad30-6be03203d119",
+      "time": "2026-12-01 21:04:28",
+      "tags": [
+        "MKT News",
+        "GBPUSD",
+        "Impact bullish",
+        "DXY",
+        "Impact bearish"
+      ],
+      "text": "Bank of England Deputy Governor Breeden: An early response is valuable when repeated inflation misses risk causing expectations to drift."
+    },
+    {
+      "id": "5251117",
+      "time": "2026-12-01 21:04:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "11月30日擔保隔夜融資利率為4.03%，而11月27日為3.98%。"
+    },
+    {
+      "id": "mkt:01a231b4-9556-7bbc-ad30-67df1aba5451",
+      "time": "2026-12-01 21:04:07",
+      "tags": [
+        "MKT News",
+        "GBPUSD",
+        "Impact bullish"
+      ],
+      "text": "Bank of England Deputy Governor Breeden: There is currently no evidence that the policy response is behind the curve."
+    },
+    {
+      "id": "5251116",
+      "time": "2026-12-01 21:03:47",
+      "tags": [
+        "公司"
+      ],
+      "text": "【勝宏科技：截至11月30日耗資1503萬元累計回購12萬股 成交價114.88元/股-122.30元/股】勝宏科技(300476.SZ)公告稱，截至2026年11月30日，公司透過集中競價交易方式累計回購股份12.39萬股，佔總股本的0.013%，最高成交價122.30元/股，最低成交價114.88元/股，成交總金額1502.83萬元。"
+    },
     {
       "id": "5251115",
       "time": "2026-12-01 21:02:58",
