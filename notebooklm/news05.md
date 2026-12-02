@@ -1,7 +1,589 @@
 # 24HR 財經快訊 - 第 5 部分（共 5 部分）
 
-_更新時間：2026-12-01 20:08:11_
-_本檔包含 1521 則快訊，約 167101 字_
+_更新時間：2026-12-01 21:23:28_
+_本檔包含 1616 則快訊，約 175756 字_
+
+---
+
+### 2026-11-26 04:48:45  #MKT News
+
+Turkish President Erdogan received Libyan National Army commander Khalifa Haftar and his delegation at the presidential palace.
+
+---
+
+### 2026-11-26 04:46:33  #MKT News #DXY #Impact bearish #EURUSD #Impact bullish #GBPUSD
+
+【Dollar index falls 0.14%】The dollar index, which tracks the U.S. currency against six major peers, fell 0.14% to 103.666 at the New York close. The euro rose to $1.0980 from $1.0966 and sterling to $1.3122 from $1.3118. The dollar was unchanged at 159.21 yen, and fell to 0.8309 Swiss francs from 0.8353 and C$1.4205 from C$1.4272. It eased to 10.2310 Swedish crowns from 10.2336.
+
+---
+
+### 2026-11-26 04:45:33  #市場
+
+【美元指數25日下跌】衡量美元對六種主要貨幣的美元指數當天下跌0.14%，在匯市尾市收於103.666。截至紐約匯市尾市，1歐元兌換1.0980美元，高於前一交易日的1.0966美元；1英鎊兌換1.3122美元，高於前一交易日的1.3118美元。1美元兌換159.21日元，高於前一交易日的159.21日元；1美元兌換0.8309瑞士法郎，低於前一交易日的0.8353瑞士法郎；1美元兌換1.4205加元，低於前一交易日的1.4272加元；1美元兌換10.2310瑞典克朗，低於前一交易日的10.2336瑞典克朗。
+
+---
+
+### 2026-11-26 04:41:03  #MKT News #Market Themes #The Trump Trade
+
+U.S. President Trump again called CNN fake news.
+
+---
+
+### 2026-11-26 04:36:55  #MKT News
+
+Trump adviser Jared Kushner said he has no business interests in Russia, Ukraine or Gaza, and is involved in Gaza solely to help its people.
+
+---
+
+### 2026-11-26 04:34:10  #國際
+
+市場訊息：俄羅斯駐摩爾多瓦大使館表示，已收到有關計劃進行反俄挑釁的情報。大使館呼籲基希訥烏避免採取魯莽的升級步驟。
+
+---
+
+### 2026-11-26 04:33:08  #MKT News
+
+The Russian Embassy in Moldova said it had received intelligence about a planned anti-Russian provocation and urged Moldovan authorities to avoid reckless actions that could escalate tensions.
+
+---
+
+### 2026-11-26 04:31:36  #其他
+
+【葉門胡塞武裝稱襲擊沙特吉達港和吉贊港】當地時間25日晚，葉門胡塞武裝發表宣告稱，該組織對沙特吉達港和吉贊港發動了兩次軍事行動，以作為對沙特主導的多國聯軍襲擊葉門荷臺達港的回應。宣告稱，第一輪行動針對吉達港；第二輪行動針對吉贊港。兩次行動均對目標地點造成損壞。宣告未提及行動的具體時間。宣告還稱，胡塞武裝將立即對任何針對荷臺達港的襲擊直接作出回應。（央視新聞）
+
+---
+
+### 2026-11-26 04:31:10  #MKT News
+
+【White House accuses South Korea of discriminating against U.S. tech firms; Coupang in focus of dispute】The White House accused South Korea of breaking a commitment to Trump to treat U.S. tech firms fairly, citing a roughly $688 mln in fines against e-commerce giant Coupang, including a $224 mln provisional fine announced this month against its food-delivery business. The Trump administration opposes what it calls discrimination against U.S. companies by South Korea's Lee and wants Seoul to honor its commitment, including on Coupang. South Korea's embassy in Washington said the country is complying with its agreement with the Trump administration and remains committed to a fair, nondiscriminatory business environment. The State Department said it is actively assessing policy options in response to the alleged discriminatory treatment.
+
+---
+
+### 2026-11-26 04:28:59  #市場 #焦點
+
+紐約期金突破3610美元/盎司，日內漲0.53%。
+
+---
+
+### 2026-11-26 04:28:46  #其他
+
+沙特領導的聯軍：攔截並摧毀了葉門胡塞武裝向西部地區發射的導彈。
+
+---
+
+### 2026-11-26 04:27:52  #MKT News #WTI #Impact bullish #Brent
+
+The Saudi-led coalition said air defenses intercepted and destroyed a Houthi-launched cruise missile headed toward western Saudi Arabia.
+
+---
+
+### 2026-11-26 04:27:24  #國際
+
+特朗普女婿庫什納談埃及： 如果我們能解決加沙問題，就讓我們一同在西奈半島建設資料中心與能源專案。 我們要探索如何構建惠及所有人、帶來經濟收益的穩固和平。
+
+---
+
+### 2026-11-26 04:27:13  #市場 #焦點
+
+現貨白銀突破41美元/盎司，日內漲0.27%。
+
+---
+
+### 2026-11-26 04:27:13  #市場 #焦點
+
+現貨黃金突破3580美元/盎司，日內漲0.69%。
+
+---
+
+### 2026-11-26 04:26:30  #國際
+
+特朗普女婿庫什納談以色列：我認為以色列真正應該關注的是，他們需要擺脫持續的戰時思維，我認為他們需要聚焦經濟外交。我們需要開始弄清楚與以色列成為夥伴能帶來什麼好處。
+
+---
+
+### 2026-11-26 04:24:19  #宏觀 #國際
+
+市場訊息：據美國國務院官員透露，特朗普政府考慮回應韓國對Coupang的態度。
+
+---
+
+### 2026-11-26 04:23:18  #其他
+
+Claude：建議使用者使用office.com上網頁版Excel、Word和PowerPoint，許多使用者仍可在網頁端正常使用Claude。
+
+---
+
+### 2026-11-26 04:22:40  #MKT News
+
+Senegal’s National Assembly passed a resolution condemning the president’s decision to implement the 2026 revised budget by decree.
+
+---
+
+### 2026-11-26 04:22:31  #其他
+
+Claude：部分使用者端缺少適用於微軟365的Claude載入項。
+
+---
+
+### 2026-11-26 04:21:55  #其他
+
+塞內加爾國民議會透過決議，譴責總統以法令方式實施2026年修訂預算的決定。
+
+---
+
+### 2026-11-26 04:20:06  #國際
+
+特朗普女婿庫什納談烏克蘭戰爭：如果沒有歐洲以及烏克蘭的同意，我們不會作出任何決定。
+
+---
+
+### 2026-11-26 04:19:53  #MKT News #Market Regions #Europe & UK #DXY #Impact bullish #EURUSD #Impact bearish #WTI
+
+Trump adviser Jared Kushner said Europe was excluded from the Abu Dhabi talks because President Vladimir Putin believes European officials have made numerous provocative statements and taken provocative actions, and are not ready for peace. Putin believes Europe wants Russia to suffer a strategic defeat.
+
+---
+
+### 2026-11-26 04:18:30  #MKT News #Commodities #Energy #WTI #Impact bullish
+
+WTI crude tops $85/bbl, up 2.79% on the day.
+
+---
+
+### 2026-11-26 04:18:17  #MKT News #Important #Commodities #Precious Metals #XAUUSD #Impact bullish
+
+Spot silver turns higher at $41/oz after falling more than 6% earlier. Spot gold extends gains to 0.5%, trading at $3,572/oz.
+
+---
+
+### 2026-11-26 04:17:16  #市場 #焦點
+
+WTI原油突破84美元/桶，日內漲2.40%。
+
+---
+
+### 2026-11-26 04:16:53  #MKT News
+
+Trump senior adviser Kushner said Putin had assured the U.S. he would not use nuclear weapons.
+
+---
+
+### 2026-11-26 04:13:55  #MKT News
+
+Trump senior adviser Kushner said Biden had invited Ukraine to join NATO, after which war broke out and events led to the current situation. The United States and Russia fought alongside each other in World War II, he said, adding that there may be a way to make a fresh start. A more neutral Russia willing to cooperate and make peace would bring significant benefits to U.S. interests, he said.
+
+---
+
+### 2026-11-26 04:13:30  #央行 #其他
+
+秘魯央行行長：秘魯11月通脹率可能高於5.25%。
+
+---
+
+### 2026-11-26 04:09:24  #公司 #國際
+
+【萬斯力挺黃仁勳：沒有受到調查 也不需要赦免】據報道，美國副總統萬斯表示，聯邦政府官員曾告知他，重新出任英偉達執行長的黃仁勳並未受到調查。萬斯此番表態淡化了外界對黃仁勳可能構成國家安全風險的擔憂。萬斯表示：“我們得到的訊息是，他沒有受到任何調查。我們得到的保證是，他並未受到任何重大調查。針對他的指控來自匿名報道，而非實際證據。”萬斯成為最新一位公開為黃仁勳辯護、否認黃仁勳及其公司涉嫌任何不當行為的特朗普政府官員。週二，當美國司法部長布蘭奇被問及黃仁勳是否受到過調查時，他反問道：“因為什麼事？”當被問及黃仁勳是否需要獲得赦免時，與特朗普一樣，萬斯同樣表示：“我認為他根本不需要赦免。”萬斯表示，恢復黃仁勳職務的決定最終由英偉達董事會作出，但他沒有詳細說明自己據稱在此事中發揮的作用。
+
+---
+
+### 2026-11-26 04:08:53  #MKT News #Star Stocks #NVIDIA #Market Themes #Magnificent 7 #NVDA.O #Impact bullish
+
+【Vance backs Huang, says he is not under investigation and needs no pardon】U.S. Vice President JD Vance said federal officials had told him Nvidia CEO Jensen Huang was not under investigation, pushing back against concerns that Huang could pose a national-security risk. Vance said allegations against Huang were based on anonymous reports, not evidence, and that Huang did not need a pardon. Nvidia’s board ultimately decided to restore Huang to the CEO role, Vance said, without detailing his reported involvement.
+
+---
+
+### 2026-11-26 03:58:48  #MKT News #WTI #Impact bearish #Brent #XAUUSD
+
+【Report: Kushner urges Netanyahu to honor commitment to Gaza peace plan】Trump adviser Jared Kushner urged Israeli Prime Minister Benjamin Netanyahu in a Tuesday call to honor commitments made to Trump and advance the Gaza peace plan, Axios reported, citing three people familiar with the matter. The White House and Trump-led Board of Peace are frustrated by the lack of progress and believe Netanyahu is prioritizing his political future over Gaza. The call was positive, and Netanyahu reiterated his willingness to move forward, but Israel has taken no concrete action. The plan calls for Hamas to disarm, Gaza to be demilitarized and governance to pass to a Palestinian technocratic government. Six measures still await Israeli approval.
+
+---
+
+### 2026-11-26 03:54:26  #市場
+
+【CoreWeave和英偉達信用風險指標創新高】CoreWeave Inc.和英偉達信用風險指標週三再創歷史新高，衡量市場擔憂程度的指標也再次升至3月份以來未見的水平，華爾街對科技行業為人工智慧(AI)融資而創紀錄舉債的擔憂日益加劇。根據ICE Data Services資料，為CoreWeave債務提供五年期違約保護的成本一度上升2.09個百分點，創下有史以來最大升幅，達到每年15.34個百分點。這些掉期合約顯示，未來五年內CoreWeave違約的可能性超過70%。英偉達、Alphabet Inc.、甲骨文和SpaceX的信用違約掉期(CDS)週三也均創下紀錄新高。
+
+---
+
+### 2026-11-26 03:45:51  #MKT News #Commodities #Energy #Brent #Impact bullish
+
+Brent crude futures settled at $94.61/bbl, up $3.21, or 3.51%.
+
+---
+
+### 2026-11-26 03:44:42  #市場
+
+布倫特原油期貨結算價為每桶94.61美元，上漲3.21美元，漲幅3.51%。
+
+---
+
+### 2026-11-26 03:42:17  #國際
+
+美國參議員沃倫、範霍倫要求美國證券交易委員會撤銷加密貨幣相關方案。
+
+---
+
+### 2026-11-26 03:39:03  #MKT News #Market Regions #Europe & UK
+
+NATO allies expect the United States to delay a decision on reducing troop deployments in Europe.
+
+---
+
+### 2026-11-26 03:36:42  #國際
+
+北約盟友預計美國將推遲作出削減駐歐美軍的決定。知情人士稱，相關方案預計 12 月下旬或明年出爐。
+
+---
+
+### 2026-11-26 03:33:45  #其他
+
+沙特領導的聯軍：在吉達港附近攔截胡塞武裝無人機後，碎片未造成平民傷亡。
+
+---
+
+### 2026-11-26 03:32:45  #其他
+
+沙特領導的聯軍稱在吉達港附近攔截並摧毀了葉門胡塞武裝發射的無人機。
+
+---
+
+### 2026-11-26 03:30:55  #市場 #國際
+
+WTI 1月原油期貨收漲1.63美元，漲幅1.99%，報83.68美元/桶。NYMEX 12月天然氣期貨收報3.2690美元/百萬英熱單位。NYMEX 12月汽油期貨收報2.4423美元/加侖，NYMEX 12月取暖油期貨收報3.7025美元/加侖。
+
+---
+
+### 2026-11-26 03:30:11  #國際
+
+市場訊息：特朗普在出生公民權問題上再次敗訴。
+
+---
+
+### 2026-11-26 03:28:05  #市場
+
+布倫特原油日內漲2%，現報90.58美元/桶。
+
+---
+
+### 2026-11-26 03:21:20  #其他
+
+加拿大衛生部：目前正在評估其餘所有 GLP‑1 受體激動劑類藥物引發非動脈炎性前部缺血性視神經病變（NAION）的風險。
+
+---
+
+### 2026-11-26 03:20:21  #其他
+
+加拿大衛生部：發現處方類司美格魯肽藥物與非動脈炎性前部缺血性視神經病變風險之間可能存在關聯。
+
+---
+
+### 2026-11-26 03:19:44  #國際
+
+美國副總統萬斯：黃仁勳將非常認真地對待出口管制。
+
+---
+
+### 2026-11-26 03:19:24  #其他
+
+加拿大衛生部：正與司美格魯肽藥品生產企業協作，更新加拿大版藥品專論，增加非動脈炎性前部缺血性視神經病變（NAION）相關警示。
+
+---
+
+### 2026-11-26 03:18:59  #其他
+
+加拿大衛生部警告司美格魯肽類藥物存在非常罕見但嚴重的視力喪失風險。
+
+---
+
+### 2026-11-26 03:18:37  #公司
+
+SpaceX：馬斯克將以個人名義，對 SpaceX 捐贈的股份數量進行等額匹配。總裁兼營運長格溫妮・肖特威爾宣佈將個人贈予超過 200 萬股 SpaceX 股份。
+
+---
+
+### 2026-11-26 03:18:17  #公司 #國際
+
+SpaceX：投資美國下一代，將為每個特朗普賬戶配發 1 股 A 類普通股。
+
+---
+
+### 2026-11-26 03:17:31  #其他
+
+【葉門胡塞武裝稱襲擊沙特吉達港和吉贊港】當地時間25日晚，葉門胡塞武裝發表宣告稱，該組織對沙特吉達港和吉贊港發動了兩次軍事行動， 以作為對沙特主導的多國聯軍襲擊葉門荷臺達港的回應。宣告稱，第一輪行動針對吉達港；第二輪行動針對吉贊港。兩次行動均對目標地點造成損壞。宣告未提及行動的具體時間。宣告還稱，胡塞武裝將立即對任何針對荷臺達港的襲擊直接作出回應。胡塞武裝當天早些時候表示，沙特主導的多國聯軍空襲了葉門荷臺達港。對於上述說法，沙特方面暫無回應。（央視）
+
+---
+
+### 2026-11-26 03:07:14  #其他
+
+巴基斯坦國際航空：諾斯大西洋航空暫停溼租服務後，自 11 月 26 日起，巴航將使用自有波音 777 客機執飛英國航線。
+
+---
+
+### 2026-11-26 03:03:42  #公司 #國際
+
+美國投資公司協會（ICI）資料：美國貨幣市場基金資產規模升至7.979萬億美元。
+
+---
+
+### 2026-11-26 03:03:21  #國際
+
+美國批准擬向烏克蘭出售F-16戰機維持保障配套服務。烏克蘭將使用盟友提供的資金支付 F-16 戰機維護保障相關費用。
+
+---
+
+### 2026-11-26 03:02:15  #央行 #國際
+
+美聯儲褐皮書：就業水平總體略有上升，許多企業報告員工人數保持穩定，招聘主要是為了填補離職空缺，僅少數企業表示有實質性增長。
+
+---
+
+### 2026-11-26 03:02:09  #央行 #焦點 #國際
+
+美聯儲褐皮書：12個聯邦儲備區中有8個報告輕微至溫和增長，另有4個報告持平。
+
+---
+
+### 2026-11-26 03:02:03  #央行 #國際
+
+美聯儲褐皮書：總體而言，多數地區預計將出現輕微至溫和增長。
+
+---
+
+### 2026-11-26 03:01:56  #市場 #央行 #國際
+
+美聯儲褐皮書：總體價格溫和上漲，與前一個報告期相同。
+
+---
+
+### 2026-11-26 03:00:58  #公司
+
+法庭檔案顯示，谷歌2022年向蘋果支付200億美元，以成為Safari瀏覽器的預設搜尋引擎。
+
+---
+
+### 2026-11-26 03:00:13  #央行 #其他
+
+墨西哥央行將官方比索匯率定為19.7040比索兌1美元。
+
+---
+
+### 2026-11-26 03:00:04  #市場
+
+恒指期貨夜盤收漲1.00%，報22141.24點，高水175.23點。
+
+---
+
+### 2026-11-26 02:59:48  #公司 #市場
+
+【城堡擬向客戶返還約35億美元 旗艦基金今年累計上漲15.3%】Ken Griffin旗下城堡投資將把今年獲得的部分利潤返還給客戶，延續透過返還資本限制資產管理規模的傳統。知情人士稱，這家對沖基金公司預計將返還約35億美元，也可能金額更高。其中一名知情人士表示，投資者將獲返還約一半的淨利潤。與多家同行虧損不同，城堡旗艦基金Wellington上月上漲1.7%，今年以來漲幅達到15.3%。根據其網站，截至11月初，該公司管理資產規模為780億美元。
+
+---
+
+### 2026-11-26 02:50:25  #其他
+
+納斯達克100指數跌幅收窄至不足1%。
+
+---
+
+### 2026-11-26 02:46:26  #其他
+
+加拿大考慮向斯特蘭蒂斯提供現金，以維持多倫多地區工廠的汽車生產。
+
+---
+
+### 2026-11-26 02:44:45  #其他
+
+標普：打算與英偉達董事會和管理層會面，討論他們解決潛在缺陷的計劃（如有）。
+
+---
+
+### 2026-11-26 02:44:31  #市場
+
+標普500指數跌幅收窄至不到0.5%。
+
+---
+
+### 2026-11-26 02:43:32  #公司 #焦點
+
+標普：預計英偉達的潛在評級下調幅度僅限於一檔，除非調查或資訊披露損害公司聲譽或未來業務前景。
+
+---
+
+### 2026-11-26 02:41:42  #公司 #焦點
+
+【標普可能下調英偉達評級】標普將英偉達評級由穩定展望調整為負面信用觀察。標普表示，近期事件動搖了對英偉達管理與治理框架的判斷。有關執行長的訊息，以及潛在出口管制違規相關疑問，暴露出英偉達管理與治理體系存在薄弱環節，尤其是董事會架構、組成與履職有效性方面。
+
+---
+
+### 2026-11-26 02:41:16  #公司
+
+標普：英偉達CEO的離職與復職，未能充分解答我們對董事會監督高管行為準則的疑問。
+
+---
+
+### 2026-11-26 02:41:11  #其他
+
+標普：英偉達的管理和治理框架暴露出脆弱性，尤其是在董事會結構、構成和效能方面。
+
+---
+
+### 2026-11-26 02:40:51  #其他
+
+葉門胡塞武裝稱他們襲擊了吉達和賈贊港口。
+
+---
+
+### 2026-11-26 02:40:17  #其他 #焦點
+
+標普可能下調英偉達信用評級。
+
+---
+
+### 2026-11-26 02:39:53  #其他
+
+標普將英偉達“AA”評級列入負面信用觀察名單。
+
+---
+
+### 2026-11-26 02:39:41  #國際
+
+美國副總統萬斯：（關於艾奧瓦州爆炸事件）政府做出了正確的決定。
+
+---
+
+### 2026-11-26 02:38:51  #國際
+
+埃及衛生部：開羅環城公路事故死亡人數升至至少30人。
+
+---
+
+### 2026-11-26 02:38:17  #國際
+
+美國副總統萬斯就艾奧瓦州爆炸事件表示：這是一個持續存在的問題。
+
+---
+
+### 2026-11-26 02:36:53  #國際
+
+美國副總統萬斯：如果黃仁勳正在接受調查，我們會告知公眾。
+
+---
+
+### 2026-11-26 02:35:20  #國際
+
+美國副總統萬斯：針對黃仁勳的指控基於匿名報道。
+
+---
+
+### 2026-11-26 02:35:06  #公司
+
+Anthropic執行長阿莫代伊：人類應繼續作為政治和治理決策的制定者。
+
+---
+
+### 2026-11-26 02:34:46  #國際
+
+美國副總統萬斯：讓黃仁勳迴歸是英偉達董事會的決定。
+
+---
+
+### 2026-11-26 02:34:12  #國際
+
+美國副總統萬斯：我認為黃仁勳不需要赦免。
+
+---
+
+### 2026-11-26 02:33:57  #國際
+
+美國副總統萬斯：黃仁勳將非常認真地對待出口管制。
+
+---
+
+### 2026-11-26 02:33:40  #公司 #國際
+
+美國副總統萬斯談英偉達：這是該公司遵守出口管制的一個機會。
+
+---
+
+### 2026-11-26 02:32:49  #國際
+
+美國副總統萬斯：我們被告知黃仁勳沒有受到調查。
+
+---
+
+### 2026-11-26 02:31:31  #國際
+
+美國參議員布克要求提供與英偉達及官員溝通的詳細資訊。
+
+---
+
+### 2026-11-26 02:30:03  #市場
+
+上期所原油期貨夜盤收漲2.01%，報589.50元人民幣/桶。滬金夜盤收跌1.02%，滬銀收跌2.62%。
+
+---
+
+### 2026-11-26 02:29:50  #國際
+
+美國參議員布克致信英偉達董事會主席瓊斯，就美國總統特朗普的干預一事向英偉達提出詢問。
+
+---
+
+### 2026-11-26 02:25:22  #公司
+
+Anthropic執行長阿莫代伊：人工智慧完成完整且更大規模的任務具有經濟價值。
+
+---
+
+### 2026-11-26 02:25:07  #公司
+
+Anthropic執行長阿莫代伊：認為將治理權交給人工智慧是個糟糕的主意。
+
+---
+
+### 2026-11-26 02:24:41  #公司
+
+Anthropic執行長阿莫代伊：不認為我們應當將人類自由意志“拱手讓給”人工智慧。
+
+---
+
+### 2026-11-26 02:23:37  #其他
+
+城堡投資今年將向客戶返還35億美元收益。
+
+---
+
+### 2026-11-26 02:22:04  #其他
+
+惠譽評級：6x1工作制的結束將對巴西醫療保健和製藥行業產生溫和影響。
+
+---
+
+### 2026-11-26 02:21:05  #其他
+
+納斯達克100指數跌幅從最高4.7%降至1.5%。
+
+---
+
+### 2026-11-26 02:20:51  #央行 #焦點 #國際
+
+美聯儲下次FOMC會議加息25個基點的機率為93%。
+
+---
+
+### 2026-11-26 02:18:08  #公司 #市場
+
+道指上漲近150點，受IBM和宣偉公司股價上漲提振。標普500指數和納斯達克指數收窄跌幅，最新分別下跌0.65%和1.4%。
+
+---
+
+### 2026-11-26 02:17:01  #市場 #焦點
+
+比特幣升破60000美元，日內漲0.29%。
+
+---
+
+### 2026-11-26 02:16:33  #央行 #國際
+
+週三（11月25日），美聯儲隔夜逆回購協議（RRP）使用規模為3億美元（交易對手1家），上個交易日報3.01億美元。
 
 ---
 
@@ -9126,17 +9708,5 @@ LME 干預市場後，倫鋁現貨對 12 月合約價差大幅回落。
 ### 2026-11-24 22:00:18  #經濟數據 #美國
 
 美國9月S&P/CS20座大城市未季調房價指數年率為2.6%，預期2.7%，前值由2.65%修正為2.6%。
-
----
-
-### 2026-11-24 21:16:01  #經濟數據 #美國
-
-美國至11月7日當週ADP就業人數週度變動為2.1萬人，前值由2.375萬人修正為2.3萬人。
-
----
-
-### 2026-11-24 20:46:06  #央行 #英國央行
-
-【英國央行貨幣政策委員格林：適宜進一步收緊政策】英國央行貨幣政策委員格林稱，適宜進一步收緊政策。需以不同方式思考連續衝擊，貨幣政策在錨定通脹預期方面發揮作用，獲得更細緻的價格資料變得更加重要，迄今二輪效應證據仍不多。
 
 ---
