@@ -1,7 +1,210 @@
 {
   "date": "2026-12-02",
-  "count": 544,
+  "count": 567,
   "items": [
+    {
+      "id": "5253848",
+      "time": "2026-12-02 20:04:06",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中際旭創：12月2日回購10.11萬股A股股份】中際旭創公告稱，公司於2026年12月2日透過深圳證券交易所回購A股股份101,100股，佔事件前已發行股份（不含庫存股）的0.009%，回購價格區間為每股491.85元-496元，回購總金額為4999.37萬元，所購股份擬持作庫存股。截至2026年12月2日，公司已發行股份（不含庫存股）為1,109,281,816股，庫存股為5,952,825股，已發行股份總數為1,115,234,641股。"
+    },
+    {
+      "id": "mkt:01a236a3-f565-7bbc-ad51-8f697d335f85",
+      "time": "2026-12-02 20:04:04",
+      "tags": [
+        "MKT News",
+        "IDS.L",
+        "Impact bearish"
+      ],
+      "text": "UK Prime Minister Burnham said Royal Mail’s performance was not good enough and must improve."
+    },
+    {
+      "id": "5253847",
+      "time": "2026-12-02 20:03:54",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【中信建投：演出經濟需求旺盛，商業模式不斷豐富】中信建投研報指出，演出經濟需求旺盛，商業模式不斷豐富。供給擴張與區域下沉共振，模式以票房為主。 行業繼續保持高景氣度，2026年上半年，國內5000人以上大型演唱會、音樂節1300場，同比增長13.06%，票房收入171.11億元，同比增長17.70%，伴隨政策鼓勵，三線及以下城市成為演出新陣地。目前創收仍以票房收入為主，但持續旺盛的消費需求為贊助、衍生與文旅聯動的商業收入及“票根經濟”外溢消費提供機遇。頭部供給議價力強，創收模式將走向多元化。頭部藝人巡演普遍採用“保底+60%以上票房分成”結構，議價權較高，產業鏈收益主要集中在內容端，我們預計場館方的單場保本上座率約88%，而存在大量未商業開發利用的空間。參考國外演出經紀公司核心利潤來自於會員與周邊收訂閱費，國內會員體系、周邊開發與內容資產化尚處早期，由“單場演出”向“IP運營”轉型將會推動非門票收入的潛力挖掘。需求長期旺盛，供給相對稀缺。我們預計大型演唱會相關的票房收入仍將保持10%以上增長，未來兩年達到400-500億元的量級。現階段演出經濟的線下體驗感具有稀缺性，頭部藝人和場館的馬太效應顯著，也更可能孵化出非票增長。"
+    },
+    {
+      "id": "5253846",
+      "time": "2026-12-02 20:03:38",
+      "tags": [
+        "公司"
+      ],
+      "text": "【通富微電：擬3000萬元參投合夥企業聚焦GPU及AI算力】通富微電公告，公司近日與國盛資本、天數啟宸及其他合夥人簽署合夥協議，共同投資上海盛啟智算創業投資合夥企業（有限合夥），合夥企業總認繳出資額為5.32億元，公司作為有限合夥人以自有資金認繳出資3000萬元，佔認繳出資總額的5.64%。基金投資方向聚焦通用GPU及AI算力產業，重點圍繞國產算力進行產業鏈及生態投資。本次投資不構成關聯交易，亦不構成重大資產重組，投資金額未達董事會審批許可權。"
+    },
+    {
+      "id": "5253845",
+      "time": "2026-12-02 20:03:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國首相伯納姆：皇家郵政表現不夠好，必須改進。"
+    },
+    {
+      "id": "mkt:01a236a3-737e-7bbc-ad51-849ca0e36041",
+      "time": "2026-12-02 20:03:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "A Dutch leader said the U.S. is considering unilateral and extraterritorial measures, including the MATCH Act, calling the approach highly unwise."
+    },
+    {
+      "id": "5253844",
+      "time": "2026-12-02 20:03:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "荷蘭首相：美國考慮採取單邊和域外措施，例如《MATCH法案》，是極其不明智的。"
+    },
+    {
+      "id": "mkt:01a236a3-249a-7bbc-ad51-7e98d4cfc530",
+      "time": "2026-12-02 20:03:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "RMG.L",
+        "Impact bearish"
+      ],
+      "text": "UK Prime Minister Burnham said he would ensure Ofcom holds Royal Mail accountable."
+    },
+    {
+      "id": "5253843",
+      "time": "2026-12-02 20:03:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "【百邦科技：向特定物件發行股票申請獲深交所上市稽核中心稽核透過】百邦科技公告，公司於2026年12月2日收到深交所上市稽核中心出具的《關於北京百華悅邦科技股份有限公司申請向特定物件發行股票的稽核中心意見告知函》，深交所上市稽核中心對公司向特定物件發行股票的申請檔案進行了稽核，認為公司符合發行條件、上市條件和資訊披露要求，後續深交所將按規定報中國證監會履行相關注冊程式。本次向特定物件發行股票事項尚需獲得中國證監會同意註冊的批覆後方可實施。"
+    },
+    {
+      "id": "5253842",
+      "time": "2026-12-02 20:03:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國首相伯納姆：將確保通訊管理局（Ofcom）追究皇家郵政的責任。"
+    },
+    {
+      "id": "mkt:01a236a2-e97d-7bbc-ad51-70013f2169d5",
+      "time": "2026-12-02 20:02:55",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Goldman’s Kaplan: Wider Credit Spreads Are a Healthy Signal】Goldman Sachs Vice Chairman Rob Kaplan said wider credit spreads, particularly in high-yield debt, are “a good thing” as investors assess the risk of AI-driven industry disruption and rising leverage. Markets are functioning normally, with investors weighing business models and leverage under economic downside scenarios, he said Wednesday. Spreads can widen when they have tightened too far, and that is now happening. Kaplan said wider spreads largely reflect broader corporate adoption of AI, which is likely to drive more industry disruption and M&A as companies seek greater scale and market share."
+    },
+    {
+      "id": "5253841",
+      "time": "2026-12-02 20:02:48",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "孟買證券交易所 ：印度證券交易委員會 (SEBI) 批准推出 MSCI 孟買證券交易所印度指數衍生品合約。"
+    },
+    {
+      "id": "5253840",
+      "time": "2026-12-02 20:02:36",
+      "tags": [
+        "公司"
+      ],
+      "text": "上交所：成都萊普科技股份有限公司終止上市。"
+    },
+    {
+      "id": "5253839",
+      "time": "2026-12-02 20:02:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST新華錦：收到業績補償糾紛一審判決書，王荔揚、柯毅各需支付業績補償款798.99萬元】ST新華錦公告，公司此前披露因王荔揚、柯毅未支付上海荔之2023年度業績補償款及利息，向嶗山區法院提起訴訟。2026年12月2日，公司收到嶗山區法院出具的一審《民事判決書》，判決王荔揚、柯毅各向公司支付業績補償款798.99萬元及違約金，並互負連帶責任，同時支付律師費30萬元；案件受理費及保全費合計14.57萬元，由公司承擔26011元，王荔揚、柯毅負擔11.97萬元。鑑於判決尚在上訴期內，最終結果仍存在不確定性。"
+    },
+    {
+      "id": "5253838",
+      "time": "2026-12-02 20:02:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "GOVAI融資1800萬美元，將AI代理引入北美各地地方政府。"
+    },
+    {
+      "id": "5253837",
+      "time": "2026-12-02 20:01:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "墨西哥11月國內汽車銷量145,573輛。"
+    },
+    {
+      "id": "mkt:01a236a1-7b85-7bbc-ad51-6f7b6b93eda9",
+      "time": "2026-12-02 20:01:22",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD"
+      ],
+      "text": "Shanghai Gold Exchange gold T+D fell 0.27% to 773.49 yuan per gram in early evening trade on Wednesday, Dec. 2, while silver T+D rose 2.19% to 10,350 yuan per kg."
+    },
+    {
+      "id": "5253836",
+      "time": "2026-12-02 20:01:05",
+      "tags": [
+        "兩會"
+      ],
+      "text": "【十四屆全國人大社會建設委員會副主任委員沈曉明被查】十四屆全國人大社會建設委員會副主任委員沈曉明涉嫌嚴重違紀違法，目前正接受中央紀委國家監委紀律審查和監察調查。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a236a1-2a85-7bbc-ad51-6304fb2dc7fa",
+      "time": "2026-12-02 20:01:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "An Indian stock exchange received SEBI approval to launch derivatives on the MSCI BSE India Index."
+    },
+    {
+      "id": "mkt:01a236a1-0075-7bbc-ad51-5eea737f3d09",
+      "time": "2026-12-02 20:00:50",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "Billionaire Premji injects $1.5 bln into a venture capital firm to support AI and hardware development."
+    },
+    {
+      "id": "5253835",
+      "time": "2026-12-02 20:00:36",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【寧德時代：已回購2615.93萬股，使用資金總額68.1億元】寧德時代12月2日公告，截至2026年11月30日，公司透過深圳證券交易所股票交易系統以集中競價交易方式累計回購公司A股股份22,861,516股，佔公司同日A股總股本的0.5185%，最高成交價為331.61元/股，最低成交價為202.39元/股，成交總金額為人民幣6,110,514,729.71元（不含交易費用）。截至本公告披露日，公司透過深圳證券交易所股票交易系統以集中競價交易方式累計回購公司A股股份26,159,295股，佔公司同日A股總股本的0.5933%，最高成交價為331.61元/股，最低成交價為202.39元/股，成交總金額為人民幣6,810,485,854.09元（不含交易費用）。"
+    },
+    {
+      "id": "mkt:01a236a0-b513-7bbc-ad51-508754d7b7fa",
+      "time": "2026-12-02 20:00:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Mexico sold 145,573 vehicles domestically in November."
+    },
+    {
+      "id": "5253834",
+      "time": "2026-12-02 20:00:29",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國抵押貸款市場指數在截至11月27日的一週內下跌3.6%，至204.4。"
+    },
     {
       "id": "5253833",
       "time": "2026-12-02 20:00:20",
