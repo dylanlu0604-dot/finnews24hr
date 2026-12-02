@@ -1,7 +1,101 @@
 {
   "date": "2026-12-02",
-  "count": 480,
+  "count": 491,
   "items": [
+    {
+      "id": "5253796",
+      "time": "2026-12-02 19:44:26",
+      "tags": [
+        "觀點"
+      ],
+      "text": "高盛將Phillips 66的評級從中性上調至買入。"
+    },
+    {
+      "id": "mkt:01a23691-e504-7bbc-ad50-9b995852a049",
+      "time": "2026-12-02 19:44:20",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Russian Foreign Ministry said the journalist’s activities are under investigation."
+    },
+    {
+      "id": "5253795",
+      "time": "2026-12-02 19:44:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯外交部表示，針對其活動的調查正在進行中。"
+    },
+    {
+      "id": "mkt:01a23691-0da1-7bbc-ad50-93ceeb92e4f7",
+      "time": "2026-12-02 19:43:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Russian Foreign Ministry said the detained Japanese journalist engaged in activities inconsistent with his claimed journalistic duties."
+    },
+    {
+      "id": "5253794",
+      "time": "2026-12-02 19:43:21",
+      "tags": [
+        "公司"
+      ],
+      "text": "【深科達：全資子公司獲得政府補助290.08萬元】深科達公告稱，公司全資子公司深圳市深科達半導體科技有限公司近日收到政府補助290.08萬元，該補助為與收益相關的政府補助，佔公司最近一個會計年度經審計歸屬於上市公司股東淨利潤的11.88%，預計對公司2026年度的利潤產生一定的積極影響。"
+    },
+    {
+      "id": "5253793",
+      "time": "2026-12-02 19:43:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯外交部就一名被拘留的日本記者發表宣告稱，該記者從事了與其所聲稱的記者職責不符的活動。"
+    },
+    {
+      "id": "mkt:01a23690-b606-7bbc-ad50-8c470781dbc5",
+      "time": "2026-12-02 19:43:03",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "Monzo CEO: Banks have an important role to play in developing AI agents for financial services."
+    },
+    {
+      "id": "5253792",
+      "time": "2026-12-02 19:42:44",
+      "tags": [
+        "公司"
+      ],
+      "text": "Monzo執行長：銀行在打造金融AI智慧體方面扮演重要角色。"
+    },
+    {
+      "id": "5253791",
+      "time": "2026-12-02 19:42:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯外交部稱，在基輔襲擊克里米亞大橋後，烏克蘭提出的黑海停火設想將無法實現。"
+    },
+    {
+      "id": "mkt:01a23690-1d57-7bbc-ad50-83d91126e162",
+      "time": "2026-12-02 19:42:23",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "DXY"
+      ],
+      "text": "Russia’s Foreign Ministry said Ukraine’s proposed Black Sea ceasefire would not happen following the attack on the Crimean Bridge."
+    },
+    {
+      "id": "5253790",
+      "time": "2026-12-02 19:42:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國就業與養老金部表示，在遭受網路攻擊後，統一福利金系統已恢復上線。"
+    },
     {
       "id": "mkt:01a2368c-df09-7bbc-ad50-78039d5f85db",
       "time": "2026-12-02 19:38:51",
