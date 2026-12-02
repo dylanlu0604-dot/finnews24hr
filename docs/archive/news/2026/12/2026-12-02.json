@@ -1,7 +1,161 @@
 {
   "date": "2026-12-02",
-  "count": 395,
+  "count": 409,
   "items": [
+    {
+      "id": "mkt:01a23678-d3a2-7bbc-ad4f-a924abc94214",
+      "time": "2026-12-02 19:16:57",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "The U.S. Treasury said Iranian oil trade has funded the country’s military and weapons programs for decades. The War Department’s blockade, together with Operation Economic Outcast, has sharply curtailed the Iranian regime’s ability to transport oil."
+    },
+    {
+      "id": "5253740",
+      "time": "2026-12-02 19:16:40",
+      "tags": [
+        "資料",
+        "央行",
+        "國際"
+      ],
+      "text": "歐洲央行管理委員會成員科赫爾：歐洲央行或將上調消費者價格指數（CPI）展望。"
+    },
+    {
+      "id": "mkt:01a23678-81c5-7bbc-ad4f-a1492f670593",
+      "time": "2026-12-02 19:16:36",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish",
+        "DXY",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "【Legislative talks stall, ECB drops 2029 digital euro readiness target】The ECB removed its target of being ready to issue a digital euro by 2029 from its latest annual progress report as legislative approval stalled. The European Parliament and EU governments failed to reach a deal in November and are expected to resume talks this month. ECB Governing Council member Piero Cipollone said the central bank would be ready to launch the digital euro by 2029 if legislation is completed by year-end; otherwise, it would have to adjust the timeline."
+    },
+    {
+      "id": "5253739",
+      "time": "2026-12-02 19:15:59",
+      "tags": [
+        "公司"
+      ],
+      "text": "【豪江智慧：已累計回購12.03萬股，耗資199.81萬元】豪江智慧公告，截至2026年11月30日，公司透過集中競價交易方式累計回購股份12.03萬股，約佔總股本的0.07%，成交總金額199.81萬元（不含交易費用）。截至同日，第三次回購股份方案尚未實施。"
+    },
+    {
+      "id": "5253738",
+      "time": "2026-12-02 19:15:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "比亞迪：12月10日，仰望U9X將正式入駐Gran Turismo 7（跑車浪漫旅 7）。"
+    },
+    {
+      "id": "mkt:01a23677-d294-7bbc-ad4f-9b504b9b275b",
+      "time": "2026-12-02 19:15:51",
+      "tags": [
+        "MKT News",
+        "EURUSD",
+        "Impact bullish",
+        "DXY",
+        "Impact bearish",
+        "US10Y"
+      ],
+      "text": "ECB Governing Council member Kocher expects significant second-round effects in the coming months."
+    },
+    {
+      "id": "5253737",
+      "time": "2026-12-02 19:15:47",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "美國財政部：100天前，在特朗普總統領導下，美國財政部啟動了“經濟棄兒行動”。這是一項前所未有的行動，旨在切斷伊朗政權剩餘的金融生命線。如今，行動成果已不容德黑蘭忽視：伊朗經濟遭受重創，政權陷入孤立，相關後果仍在不斷加劇。"
+    },
+    {
+      "id": "5253736",
+      "time": "2026-12-02 19:15:43",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "歐洲央行管理委員會成員科赫爾：預計未來數月將產生顯著的二次效應。"
+    },
+    {
+      "id": "mkt:01a23677-a35b-7bbc-ad4f-942b5ae44ff7",
+      "time": "2026-12-02 19:15:39",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "The U.S. Treasury said it launched Operation Economic Outcast 100 days ago under President Trump to cut off the Iranian regime’s remaining financial lifelines. It said the campaign has battered Iran’s economy and isolated the regime, with the impact continuing to deepen."
+    },
+    {
+      "id": "5253735",
+      "time": "2026-12-02 19:15:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "【全球儲能電池組價格上漲23%】彭博新能源財經（BNEF）12月1日釋出的《2026年電池價格調研》顯示，按不變價美元計算，今年全球電池組容量加權均價同比上漲5%，至117美元/kWh（千瓦時），為該機構自2010年開始追蹤電池價格以來第二次出現年度上漲。其中，固定式儲能電池組均價上漲23%，至89美元/kWh，漲幅居各應用領域之首。今年儲能需求超出預期，尤其是中國市場需求旺盛，部分磷酸鐵鋰電芯供應趨緊。與此同時，原材料成本上漲，進一步推高了電池價格。（第一財經）"
+    },
+    {
+      "id": "mkt:01a23676-4033-7bbc-ad4f-8ce3562fb7b4",
+      "time": "2026-12-02 19:14:08",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "DXY",
+        "Impact bullish",
+        "EURUSD",
+        "Impact bearish",
+        "US10Y"
+      ],
+      "text": "【Economist: Multiple factors keep inflation elevated】Corporate profit growth, accelerating wage gains and large-scale capital investment are sustaining inflation pressures, rather than isolated external shocks, said Raphael Gallardo, chief economist at Carmignac. Markets broadly view the Federal Reserve and Bank of Japan as behind the curve, with rates too low to curb overheating, he said. The Fed can no longer argue that the labor market is not inflationary, and food-price inflation may rise further. The European Central Bank has been more effective in tightening policy, with resilient German manufacturing providing support despite France’s economic difficulties."
+    },
+    {
+      "id": "5253734",
+      "time": "2026-12-02 19:13:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "西班牙IBEX35指數日內漲幅達1.00%。"
+    },
+    {
+      "id": "mkt:01a23675-b455-7bbc-ad4f-821a9e17c532",
+      "time": "2026-12-02 19:13:33",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Spain's IBEX 35 rises 1.00% intraday."
+    },
+    {
+      "id": "mkt:01a23675-6f3f-7bbc-ad4f-7956f34b9156",
+      "time": "2026-12-02 19:13:15",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish",
+        "Nasdaq100",
+        "S&P500"
+      ],
+      "text": "【Analyst: Huang’s congressional hearings may weigh on U.S. stocks】XTB research director Kathleen Brooks said NVIDIA CEO Jensen Huang’s two appearances before Congress this week could pressure U.S. equities. “We do not expect a recovery in chip stocks until this week’s political risks have passed. That could weigh on U.S. equity indexes in the coming days.” The hearings may revive concerns about tighter U.S. regulation of the chip industry, including further export restrictions. NVIDIA fell 2.5% in premarket trading, while Nasdaq futures dropped 0.8%."
+    },
     {
       "id": "5253733",
       "time": "2026-12-02 19:12:02",
