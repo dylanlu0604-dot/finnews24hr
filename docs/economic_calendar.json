@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-01 21:23:34",
+  "updated": "2026-12-02 18:53:57",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
-  "count": 492,
+  "count": 502,
   "history_summary": {
     "cached": 492,
-    "fetched": 0,
+    "fetched": 10,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -6249,7 +6249,7 @@
               "importance": 1,
               "previous": "0 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "-3.6 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195259",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -6307,7 +6307,7 @@
               "importance": 1,
               "previous": "11.3 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "13 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190836",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -6365,8 +6365,8 @@
               "importance": 1,
               "previous": "49.6",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "50.1",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179327",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -6423,8 +6423,8 @@
               "importance": 2,
               "previous": "54.5",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "53.8",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179328",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -6480,9 +6480,9 @@
               "title": "美國10月JOLTs職位空缺(萬人)",
               "importance": 2,
               "previous": "752.3",
-              "forecast": "750",
-              "actual": "--",
-              "actual_released": false,
+              "forecast": "745",
+              "actual": "773.9",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179334",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -6538,8 +6538,8 @@
               "title": "美國10月營建支出月率",
               "importance": 2,
               "previous": "-1.9 %",
-              "forecast": "0.4 %",
-              "actual": "-- %",
+              "forecast": "0.7 %",
+              "actual": "1.7 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179333",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -6596,9 +6596,9 @@
               "title": "美國11月ISM就業指數",
               "importance": 1,
               "previous": "52.4",
-              "forecast": "52.2",
-              "actual": "--",
-              "actual_released": false,
+              "forecast": "52.5",
+              "actual": "54.2",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179332",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -6655,8 +6655,8 @@
               "importance": 1,
               "previous": "51.4",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "51",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190708",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -6713,8 +6713,8 @@
               "importance": 1,
               "previous": "55.5",
               "forecast": "55",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "56.9",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179331",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -6771,8 +6771,8 @@
               "importance": 1,
               "previous": "59",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "54.8",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190709",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -6829,8 +6829,8 @@
               "importance": 3,
               "previous": "55.5",
               "forecast": "55",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "55.4",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179329",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -6886,9 +6886,9 @@
               "title": "美國11月ISM製造業物價支付指數",
               "importance": 1,
               "previous": "75.2",
-              "forecast": "71",
-              "actual": "--",
-              "actual_released": false,
+              "forecast": "72",
+              "actual": "70.2",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179330",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -6951,7 +6951,7 @@
               "importance": 1,
               "previous": "4.09 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "4.14 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1189802",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -7009,7 +7009,7 @@
               "importance": 1,
               "previous": "28.72 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "1.65 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195268",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -7067,8 +7067,8 @@
               "importance": 1,
               "previous": "2.88",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "2.79",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1189803",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -7124,9 +7124,9 @@
               "title": "美國至11月27日當週API原油庫存(萬桶)",
               "importance": 2,
               "previous": "12.6",
-              "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "forecast": "-41",
+              "actual": "-119.1",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195260",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -7183,8 +7183,8 @@
               "importance": 1,
               "previous": "10.1",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "-84.2",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195265",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -7241,8 +7241,8 @@
               "importance": 1,
               "previous": "-9",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "10.9",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195264",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -7299,8 +7299,8 @@
               "importance": 1,
               "previous": "-66.6",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "-77.5",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195263",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -7357,8 +7357,8 @@
               "importance": 1,
               "previous": "-5.5",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "6.2",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195266",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -7415,8 +7415,8 @@
               "importance": 1,
               "previous": "43.6",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "-12.9",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195267",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -7472,9 +7472,9 @@
               "title": "美國至11月27日當週API汽油庫存(萬桶)",
               "importance": 1,
               "previous": "-4.7",
-              "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "forecast": "227",
+              "actual": "290.8",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195261",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -7530,9 +7530,9 @@
               "title": "美國至11月27日當週API精煉油庫存(萬桶)",
               "importance": 1,
               "previous": "164.7",
-              "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "forecast": "185",
+              "actual": "160",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195262",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -7589,7 +7589,7 @@
               "importance": 1,
               "previous": "-4.7 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "-10.3 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190710",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -7647,7 +7647,7 @@
               "importance": 1,
               "previous": "-7.9 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "-1.1 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179335",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -7705,8 +7705,8 @@
               "importance": 1,
               "previous": "-20.1",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "-14.4",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195269",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -7763,8 +7763,8 @@
               "importance": 1,
               "previous": "-26.9",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "-18.8",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195270",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -7821,7 +7821,7 @@
               "importance": 1,
               "previous": "2.8 %",
               "forecast": "2.85 %",
-              "actual": "-- %",
+              "actual": "2.7 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179337",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -7879,7 +7879,7 @@
               "importance": 1,
               "previous": "0.2 %",
               "forecast": "-0.15 %",
-              "actual": "-- %",
+              "actual": "-0.3 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179336",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -7937,7 +7937,7 @@
               "importance": 1,
               "previous": "-13.6 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "-13.4 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179338",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -7995,7 +7995,7 @@
               "importance": 1,
               "previous": "0.4 %",
               "forecast": "0.5 %",
-              "actual": "-- %",
+              "actual": "0.3 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179339",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -8053,7 +8053,7 @@
               "importance": 2,
               "previous": "2.1 %",
               "forecast": "2.1 %",
-              "actual": "-- %",
+              "actual": "1.9 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179340",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -8111,8 +8111,8 @@
               "importance": 1,
               "previous": "35",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "34.5",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1189804",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -8168,8 +8168,8 @@
               "title": "瑞士11月CPI年率",
               "importance": 1,
               "previous": "1.5 %",
-              "forecast": "1.5 %",
-              "actual": "-- %",
+              "forecast": "1.4 %",
+              "actual": "1.4 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179341",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -8227,7 +8227,7 @@
               "importance": 2,
               "previous": "0.2 %",
               "forecast": "-0.2 %",
-              "actual": "-- %",
+              "actual": "-0.3 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179342",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -8285,8 +8285,8 @@
               "importance": 1,
               "previous": "-1592",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "-1341.72",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1189805",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -8343,7 +8343,7 @@
               "importance": 1,
               "previous": "1.81 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "-0.17 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190711",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -8401,8 +8401,8 @@
               "importance": 1,
               "previous": "4.31",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "-0.42",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179343",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -8459,7 +8459,7 @@
               "importance": 1,
               "previous": "6.3 %",
               "forecast": "6.3 %",
-              "actual": "-- %",
+              "actual": "6.5 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179344",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -8517,7 +8517,7 @@
               "importance": 2,
               "previous": "6.5 %",
               "forecast": "6.5 %",
-              "actual": "-- %",
+              "actual": "6.6 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179345",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -8922,7 +8922,7 @@
               "title": "美國至11月27日當週EIA原油庫存(萬桶)",
               "importance": 3,
               "previous": "110.9",
-              "forecast": "150.6",
+              "forecast": "36.3",
               "actual": "--",
               "actual_released": false,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179347",
@@ -9386,7 +9386,7 @@
               "title": "美國至11月27日當週EIA汽油庫存(萬桶)",
               "importance": 1,
               "previous": "173.3",
-              "forecast": "--",
+              "forecast": "222.3",
               "actual": "--",
               "actual_released": false,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179349",
@@ -9502,7 +9502,7 @@
               "title": "美國至11月27日當週EIA精煉廠設備利用率",
               "importance": 1,
               "previous": "97.5 %",
-              "forecast": "-- %",
+              "forecast": "97.3 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195169",
@@ -9560,7 +9560,7 @@
               "title": "美國至11月27日當週EIA精煉油庫存(萬桶)",
               "importance": 1,
               "previous": "71.5",
-              "forecast": "--",
+              "forecast": "163.3",
               "actual": "--",
               "actual_released": false,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179350",
@@ -16476,7 +16476,7 @@
       "interval": "next_week",
       "label": "下週",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-      "count": 209,
+      "count": 219,
       "dates": [
         {
           "date": "2026-12-07",
@@ -17711,7 +17711,7 @@
               "country": "加拿大",
               "title": "加拿大至12月4日全國經濟信心指數",
               "importance": 1,
-              "previous": "--",
+              "previous": "51.2",
               "forecast": "--",
               "actual": "--",
               "actual_released": false,
@@ -17762,7 +17762,7 @@
         },
         {
           "date": "2026-12-08",
-          "count": 61,
+          "count": 62,
           "events": [
             {
               "id": "capital:1179481",
@@ -18239,7 +18239,7 @@
               "country": "美國",
               "title": "美國至12月7日3個月國債競拍-得標利率",
               "importance": 1,
-              "previous": "-- %",
+              "previous": "4.22 %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -18297,7 +18297,7 @@
               "country": "美國",
               "title": "美國至12月7日3個月國債競拍-得標利率配置百分比",
               "importance": 1,
-              "previous": "20.69 %",
+              "previous": "13.5 %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -18355,7 +18355,7 @@
               "country": "美國",
               "title": "美國至12月7日3個月國債競拍-投標倍數",
               "importance": 1,
-              "previous": "--",
+              "previous": "2.7",
               "forecast": "--",
               "actual": "--",
               "actual_released": false,
@@ -18413,7 +18413,7 @@
               "country": "美國",
               "title": "美國至12月7日6個月國債競拍-得標利率",
               "importance": 1,
-              "previous": "-- %",
+              "previous": "4.37 %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -18471,7 +18471,7 @@
               "country": "美國",
               "title": "美國至12月7日6個月國債競拍-得標利率配置百分比",
               "importance": 1,
-              "previous": "53.42 %",
+              "previous": "67.43 %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -18529,7 +18529,7 @@
               "country": "美國",
               "title": "美國至12月7日6個月國債競拍-投標倍數",
               "importance": 1,
-              "previous": "--",
+              "previous": "2.97",
               "forecast": "--",
               "actual": "--",
               "actual_released": false,
@@ -21301,12 +21301,70 @@
               ],
               "history_status": "cached",
               "history_checked_at": "2026-11-29 05:37:19"
+            },
+            {
+              "id": "capital:1195328",
+              "fid": "1195328",
+              "interval": "next_week",
+              "date": "2026-12-08",
+              "time": "21:55",
+              "datetime": "2026-12-08 21:55:00",
+              "display_time": "12/08 21:55",
+              "country": "美國",
+              "title": "美國至12月5日當週紅皮書商業零售銷售年率",
+              "importance": 1,
+              "previous": "13 %",
+              "forecast": "-- %",
+              "actual": "-- %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195328",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/01",
+                  "actual": "13",
+                  "forecast": "-",
+                  "previous": "11.3"
+                },
+                {
+                  "date": "11/24",
+                  "actual": "11.3",
+                  "forecast": "-",
+                  "previous": "9.5"
+                },
+                {
+                  "date": "11/17",
+                  "actual": "9.5",
+                  "forecast": "-",
+                  "previous": "10.1"
+                },
+                {
+                  "date": "11/10",
+                  "actual": "10.1",
+                  "forecast": "-",
+                  "previous": "10.4"
+                },
+                {
+                  "date": "11/03",
+                  "actual": "10.4",
+                  "forecast": "-",
+                  "previous": "9.3"
+                },
+                {
+                  "date": "10/27",
+                  "actual": "9.3",
+                  "forecast": "-",
+                  "previous": "9"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-02 18:53:52"
             }
           ]
         },
         {
           "date": "2026-12-09",
-          "count": 51,
+          "count": 60,
           "events": [
             {
               "id": "capital:1190616",
@@ -21319,7 +21377,7 @@
               "country": "美國",
               "title": "美國至12月8日6周國債競拍-得標利率",
               "importance": 1,
-              "previous": "-- %",
+              "previous": "4.14 %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -21367,6 +21425,64 @@
               "history_checked_at": "2026-11-29 05:37:19"
             },
             {
+              "id": "capital:1195327",
+              "fid": "1195327",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "00:30",
+              "datetime": "2026-12-09 00:30:00",
+              "display_time": "12/09 00:30",
+              "country": "美國",
+              "title": "美國至12月8日6周國債競拍-得標利率配置百分比",
+              "importance": 1,
+              "previous": "1.65 %",
+              "forecast": "-- %",
+              "actual": "-- %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195327",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/02",
+                  "actual": "1.65",
+                  "forecast": "-",
+                  "previous": "28.72"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "28.72",
+                  "forecast": "-",
+                  "previous": "97.98"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "97.98",
+                  "forecast": "-",
+                  "previous": "21.32"
+                },
+                {
+                  "date": "11/10",
+                  "actual": "21.32",
+                  "forecast": "-",
+                  "previous": "28.03"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "28.03",
+                  "forecast": "-",
+                  "previous": "83.1"
+                },
+                {
+                  "date": "10/20",
+                  "actual": "78.53",
+                  "forecast": "-",
+                  "previous": "81.33"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-02 18:53:52"
+            },
+            {
               "id": "capital:1190617",
               "fid": "1190617",
               "interval": "next_week",
@@ -21377,7 +21493,7 @@
               "country": "美國",
               "title": "美國至12月8日6周國債競拍-投標倍數",
               "importance": 1,
-              "previous": "--",
+              "previous": "2.79",
               "forecast": "--",
               "actual": "--",
               "actual_released": false,
@@ -21987,6 +22103,470 @@
               ],
               "history_status": "cached",
               "history_checked_at": "2026-11-29 05:37:19"
+            },
+            {
+              "id": "capital:1195339",
+              "fid": "1195339",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "05:30",
+              "datetime": "2026-12-09 05:30:00",
+              "display_time": "12/09 05:30",
+              "country": "美國",
+              "title": "美國至12月4日當週API原油庫存(萬桶)",
+              "importance": 2,
+              "previous": "-119.1",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195339",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/02",
+                  "actual": "-119.1",
+                  "forecast": "-41",
+                  "previous": "12.6"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "12.6",
+                  "forecast": "90",
+                  "previous": "527.8"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "527.8",
+                  "forecast": "-50",
+                  "previous": "896.8"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "896.8",
+                  "forecast": "-32.7",
+                  "previous": "-526.7"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "-526.7",
+                  "forecast": "198.7",
+                  "previous": "-203.1"
+                },
+                {
+                  "date": "10/28",
+                  "actual": "-203.1",
+                  "forecast": "52.2",
+                  "previous": "-493.1"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-02 18:53:52"
+            },
+            {
+              "id": "capital:1195344",
+              "fid": "1195344",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "05:30",
+              "datetime": "2026-12-09 05:30:00",
+              "display_time": "12/09 05:30",
+              "country": "美國",
+              "title": "美國至12月4日當週API原油進口(萬桶)",
+              "importance": 1,
+              "previous": "-84.2",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195344",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/02",
+                  "actual": "-84.2",
+                  "forecast": "-",
+                  "previous": "10.1"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "10.1",
+                  "forecast": "-",
+                  "previous": "-17.8"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "-17.8",
+                  "forecast": "-",
+                  "previous": "24.1"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "24.1",
+                  "forecast": "-",
+                  "previous": "46.3"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "46.3",
+                  "forecast": "-",
+                  "previous": "-13.7"
+                },
+                {
+                  "date": "10/28",
+                  "actual": "-13.7",
+                  "forecast": "-",
+                  "previous": "6.9"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-02 18:53:52"
+            },
+            {
+              "id": "capital:1195343",
+              "fid": "1195343",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "05:30",
+              "datetime": "2026-12-09 05:30:00",
+              "display_time": "12/09 05:30",
+              "country": "美國",
+              "title": "美國至12月4日當週API取暖油庫存(萬桶)",
+              "importance": 1,
+              "previous": "10.9",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195343",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/02",
+                  "actual": "10.9",
+                  "forecast": "-",
+                  "previous": "-9"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "-9",
+                  "forecast": "-",
+                  "previous": "-27.3"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "-27.3",
+                  "forecast": "-",
+                  "previous": "43.3"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "43.3",
+                  "forecast": "-",
+                  "previous": "-27"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "-27",
+                  "forecast": "-",
+                  "previous": "38"
+                },
+                {
+                  "date": "10/28",
+                  "actual": "38",
+                  "forecast": "-",
+                  "previous": "-16.9"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-02 18:53:52"
+            },
+            {
+              "id": "capital:1195342",
+              "fid": "1195342",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "05:30",
+              "datetime": "2026-12-09 05:30:00",
+              "display_time": "12/09 05:30",
+              "country": "美國",
+              "title": "美國至12月4日當週API庫欣原油庫存(萬桶)",
+              "importance": 1,
+              "previous": "-77.5",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195342",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/02",
+                  "actual": "-77.5",
+                  "forecast": "-",
+                  "previous": "-66.6"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "-66.6",
+                  "forecast": "-",
+                  "previous": "-169.1"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "-169.1",
+                  "forecast": "-",
+                  "previous": "18.2"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "18.2",
+                  "forecast": "-",
+                  "previous": "51.1"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "51.1",
+                  "forecast": "-",
+                  "previous": "-45.3"
+                },
+                {
+                  "date": "10/28",
+                  "actual": "-45.3",
+                  "forecast": "-",
+                  "previous": "93.6"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-02 18:53:52"
+            },
+            {
+              "id": "capital:1195345",
+              "fid": "1195345",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "05:30",
+              "datetime": "2026-12-09 05:30:00",
+              "display_time": "12/09 05:30",
+              "country": "美國",
+              "title": "美國至12月4日當週API成品油進口(萬桶/日)",
+              "importance": 1,
+              "previous": "6.2",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195345",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/02",
+                  "actual": "6.2",
+                  "forecast": "-",
+                  "previous": "-5.5"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "-5.5",
+                  "forecast": "-",
+                  "previous": "14.7"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "14.7",
+                  "forecast": "-",
+                  "previous": "5"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "5",
+                  "forecast": "-",
+                  "previous": "5.2"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "5.2",
+                  "forecast": "-",
+                  "previous": "-37.9"
+                },
+                {
+                  "date": "10/28",
+                  "actual": "-37.9",
+                  "forecast": "-",
+                  "previous": "32.9"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-02 18:53:52"
+            },
+            {
+              "id": "capital:1195346",
+              "fid": "1195346",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "05:30",
+              "datetime": "2026-12-09 05:30:00",
+              "display_time": "12/09 05:30",
+              "country": "美國",
+              "title": "美國至12月4日當週API投產原油量(萬桶/日)",
+              "importance": 1,
+              "previous": "-12.9",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195346",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/02",
+                  "actual": "-12.9",
+                  "forecast": "-",
+                  "previous": "43.6"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "43.6",
+                  "forecast": "-",
+                  "previous": "5.1"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "5.1",
+                  "forecast": "-",
+                  "previous": "24.9"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "24.9",
+                  "forecast": "-",
+                  "previous": "19.5"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "19.5",
+                  "forecast": "-",
+                  "previous": "4.7"
+                },
+                {
+                  "date": "10/28",
+                  "actual": "4.7",
+                  "forecast": "-",
+                  "previous": "-40.8"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-02 18:53:52"
+            },
+            {
+              "id": "capital:1195340",
+              "fid": "1195340",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "05:30",
+              "datetime": "2026-12-09 05:30:00",
+              "display_time": "12/09 05:30",
+              "country": "美國",
+              "title": "美國至12月4日當週API汽油庫存(萬桶)",
+              "importance": 1,
+              "previous": "290.8",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195340",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/02",
+                  "actual": "290.8",
+                  "forecast": "227",
+                  "previous": "-4.7"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "-4.7",
+                  "forecast": "183.3",
+                  "previous": "512.2"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "512.2",
+                  "forecast": "160",
+                  "previous": "0.4"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "0.4",
+                  "forecast": "-14.1",
+                  "previous": "142.7"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "142.7",
+                  "forecast": "4",
+                  "previous": "239"
+                },
+                {
+                  "date": "10/28",
+                  "actual": "239",
+                  "forecast": "-128.8",
+                  "previous": "-195.4"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-02 18:53:52"
+            },
+            {
+              "id": "capital:1195341",
+              "fid": "1195341",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "05:30",
+              "datetime": "2026-12-09 05:30:00",
+              "display_time": "12/09 05:30",
+              "country": "美國",
+              "title": "美國至12月4日當週API精煉油庫存(萬桶)",
+              "importance": 1,
+              "previous": "160",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195341",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/02",
+                  "actual": "160",
+                  "forecast": "185",
+                  "previous": "164.7"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "164.7",
+                  "forecast": "135.7",
+                  "previous": "35.1"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "35.1",
+                  "forecast": "107",
+                  "previous": "151.5"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "151.5",
+                  "forecast": "-78",
+                  "previous": "-119.2"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "-119.2",
+                  "forecast": "40",
+                  "previous": "42.6"
+                },
+                {
+                  "date": "10/28",
+                  "actual": "42.6",
+                  "forecast": "-88.8",
+                  "previous": "-257.7"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-02 18:53:52"
             },
             {
               "id": "capital:1179489",
@@ -34785,7 +35365,7 @@
       "importance": 1,
       "previous": "0 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "-3.6 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195259",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -34843,7 +35423,7 @@
       "importance": 1,
       "previous": "11.3 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "13 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190836",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -34901,8 +35481,8 @@
       "importance": 1,
       "previous": "49.6",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "50.1",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179327",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -34959,8 +35539,8 @@
       "importance": 2,
       "previous": "54.5",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "53.8",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179328",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35016,9 +35596,9 @@
       "title": "美國10月JOLTs職位空缺(萬人)",
       "importance": 2,
       "previous": "752.3",
-      "forecast": "750",
-      "actual": "--",
-      "actual_released": false,
+      "forecast": "745",
+      "actual": "773.9",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179334",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35074,8 +35654,8 @@
       "title": "美國10月營建支出月率",
       "importance": 2,
       "previous": "-1.9 %",
-      "forecast": "0.4 %",
-      "actual": "-- %",
+      "forecast": "0.7 %",
+      "actual": "1.7 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179333",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -35132,9 +35712,9 @@
       "title": "美國11月ISM就業指數",
       "importance": 1,
       "previous": "52.4",
-      "forecast": "52.2",
-      "actual": "--",
-      "actual_released": false,
+      "forecast": "52.5",
+      "actual": "54.2",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179332",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35191,8 +35771,8 @@
       "importance": 1,
       "previous": "51.4",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "51",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190708",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35249,8 +35829,8 @@
       "importance": 1,
       "previous": "55.5",
       "forecast": "55",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "56.9",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179331",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35307,8 +35887,8 @@
       "importance": 1,
       "previous": "59",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "54.8",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190709",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35365,8 +35945,8 @@
       "importance": 3,
       "previous": "55.5",
       "forecast": "55",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "55.4",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179329",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35422,9 +36002,9 @@
       "title": "美國11月ISM製造業物價支付指數",
       "importance": 1,
       "previous": "75.2",
-      "forecast": "71",
-      "actual": "--",
-      "actual_released": false,
+      "forecast": "72",
+      "actual": "70.2",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179330",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35481,7 +36061,7 @@
       "importance": 1,
       "previous": "4.09 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "4.14 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1189802",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -35539,7 +36119,7 @@
       "importance": 1,
       "previous": "28.72 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "1.65 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195268",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -35597,8 +36177,8 @@
       "importance": 1,
       "previous": "2.88",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "2.79",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1189803",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35654,9 +36234,9 @@
       "title": "美國至11月27日當週API原油庫存(萬桶)",
       "importance": 2,
       "previous": "12.6",
-      "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "forecast": "-41",
+      "actual": "-119.1",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195260",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35713,8 +36293,8 @@
       "importance": 1,
       "previous": "10.1",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "-84.2",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195265",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35771,8 +36351,8 @@
       "importance": 1,
       "previous": "-9",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "10.9",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195264",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35829,8 +36409,8 @@
       "importance": 1,
       "previous": "-66.6",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "-77.5",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195263",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35887,8 +36467,8 @@
       "importance": 1,
       "previous": "-5.5",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "6.2",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195266",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -35945,8 +36525,8 @@
       "importance": 1,
       "previous": "43.6",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "-12.9",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195267",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -36002,9 +36582,9 @@
       "title": "美國至11月27日當週API汽油庫存(萬桶)",
       "importance": 1,
       "previous": "-4.7",
-      "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "forecast": "227",
+      "actual": "290.8",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195261",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -36060,9 +36640,9 @@
       "title": "美國至11月27日當週API精煉油庫存(萬桶)",
       "importance": 1,
       "previous": "164.7",
-      "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "forecast": "185",
+      "actual": "160",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195262",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -36119,7 +36699,7 @@
       "importance": 1,
       "previous": "-4.7 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "-10.3 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190710",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -36177,7 +36757,7 @@
       "importance": 1,
       "previous": "-7.9 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "-1.1 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179335",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -36235,8 +36815,8 @@
       "importance": 1,
       "previous": "-20.1",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "-14.4",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195269",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -36293,8 +36873,8 @@
       "importance": 1,
       "previous": "-26.9",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "-18.8",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195270",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -36351,7 +36931,7 @@
       "importance": 1,
       "previous": "2.8 %",
       "forecast": "2.85 %",
-      "actual": "-- %",
+      "actual": "2.7 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179337",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -36409,7 +36989,7 @@
       "importance": 1,
       "previous": "0.2 %",
       "forecast": "-0.15 %",
-      "actual": "-- %",
+      "actual": "-0.3 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179336",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -36467,7 +37047,7 @@
       "importance": 1,
       "previous": "-13.6 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "-13.4 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179338",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -36525,7 +37105,7 @@
       "importance": 1,
       "previous": "0.4 %",
       "forecast": "0.5 %",
-      "actual": "-- %",
+      "actual": "0.3 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179339",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -36583,7 +37163,7 @@
       "importance": 2,
       "previous": "2.1 %",
       "forecast": "2.1 %",
-      "actual": "-- %",
+      "actual": "1.9 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179340",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -36641,8 +37221,8 @@
       "importance": 1,
       "previous": "35",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "34.5",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1189804",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -36698,8 +37278,8 @@
       "title": "瑞士11月CPI年率",
       "importance": 1,
       "previous": "1.5 %",
-      "forecast": "1.5 %",
-      "actual": "-- %",
+      "forecast": "1.4 %",
+      "actual": "1.4 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179341",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -36757,7 +37337,7 @@
       "importance": 2,
       "previous": "0.2 %",
       "forecast": "-0.2 %",
-      "actual": "-- %",
+      "actual": "-0.3 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179342",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -36815,8 +37395,8 @@
       "importance": 1,
       "previous": "-1592",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "-1341.72",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1189805",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -36873,7 +37453,7 @@
       "importance": 1,
       "previous": "1.81 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "-0.17 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190711",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -36931,8 +37511,8 @@
       "importance": 1,
       "previous": "4.31",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "-0.42",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179343",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -36989,7 +37569,7 @@
       "importance": 1,
       "previous": "6.3 %",
       "forecast": "6.3 %",
-      "actual": "-- %",
+      "actual": "6.5 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179344",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -37047,7 +37627,7 @@
       "importance": 2,
       "previous": "6.5 %",
       "forecast": "6.5 %",
-      "actual": "-- %",
+      "actual": "6.6 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179345",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -37452,7 +38032,7 @@
       "title": "美國至11月27日當週EIA原油庫存(萬桶)",
       "importance": 3,
       "previous": "110.9",
-      "forecast": "150.6",
+      "forecast": "36.3",
       "actual": "--",
       "actual_released": false,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179347",
@@ -37916,7 +38496,7 @@
       "title": "美國至11月27日當週EIA汽油庫存(萬桶)",
       "importance": 1,
       "previous": "173.3",
-      "forecast": "--",
+      "forecast": "222.3",
       "actual": "--",
       "actual_released": false,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179349",
@@ -38032,7 +38612,7 @@
       "title": "美國至11月27日當週EIA精煉廠設備利用率",
       "importance": 1,
       "previous": "97.5 %",
-      "forecast": "-- %",
+      "forecast": "97.3 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195169",
@@ -38090,7 +38670,7 @@
       "title": "美國至11月27日當週EIA精煉油庫存(萬桶)",
       "importance": 1,
       "previous": "71.5",
-      "forecast": "--",
+      "forecast": "163.3",
       "actual": "--",
       "actual_released": false,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179350",
@@ -46209,7 +46789,7 @@
       "country": "加拿大",
       "title": "加拿大至12月4日全國經濟信心指數",
       "importance": 1,
-      "previous": "--",
+      "previous": "51.2",
       "forecast": "--",
       "actual": "--",
       "actual_released": false,
@@ -46731,7 +47311,7 @@
       "country": "美國",
       "title": "美國至12月7日3個月國債競拍-得標利率",
       "importance": 1,
-      "previous": "-- %",
+      "previous": "4.22 %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -46789,7 +47369,7 @@
       "country": "美國",
       "title": "美國至12月7日3個月國債競拍-得標利率配置百分比",
       "importance": 1,
-      "previous": "20.69 %",
+      "previous": "13.5 %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -46847,7 +47427,7 @@
       "country": "美國",
       "title": "美國至12月7日3個月國債競拍-投標倍數",
       "importance": 1,
-      "previous": "--",
+      "previous": "2.7",
       "forecast": "--",
       "actual": "--",
       "actual_released": false,
@@ -46905,7 +47485,7 @@
       "country": "美國",
       "title": "美國至12月7日6個月國債競拍-得標利率",
       "importance": 1,
-      "previous": "-- %",
+      "previous": "4.37 %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -46963,7 +47543,7 @@
       "country": "美國",
       "title": "美國至12月7日6個月國債競拍-得標利率配置百分比",
       "importance": 1,
-      "previous": "53.42 %",
+      "previous": "67.43 %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -47021,7 +47601,7 @@
       "country": "美國",
       "title": "美國至12月7日6個月國債競拍-投標倍數",
       "importance": 1,
-      "previous": "--",
+      "previous": "2.97",
       "forecast": "--",
       "actual": "--",
       "actual_released": false,
@@ -49795,6 +50375,64 @@
       "history_checked_at": "2026-11-29 05:37:19"
     },
     {
+      "id": "capital:1195328",
+      "fid": "1195328",
+      "interval": "next_week",
+      "date": "2026-12-08",
+      "time": "21:55",
+      "datetime": "2026-12-08 21:55:00",
+      "display_time": "12/08 21:55",
+      "country": "美國",
+      "title": "美國至12月5日當週紅皮書商業零售銷售年率",
+      "importance": 1,
+      "previous": "13 %",
+      "forecast": "-- %",
+      "actual": "-- %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195328",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/01",
+          "actual": "13",
+          "forecast": "-",
+          "previous": "11.3"
+        },
+        {
+          "date": "11/24",
+          "actual": "11.3",
+          "forecast": "-",
+          "previous": "9.5"
+        },
+        {
+          "date": "11/17",
+          "actual": "9.5",
+          "forecast": "-",
+          "previous": "10.1"
+        },
+        {
+          "date": "11/10",
+          "actual": "10.1",
+          "forecast": "-",
+          "previous": "10.4"
+        },
+        {
+          "date": "11/03",
+          "actual": "10.4",
+          "forecast": "-",
+          "previous": "9.3"
+        },
+        {
+          "date": "10/27",
+          "actual": "9.3",
+          "forecast": "-",
+          "previous": "9"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-02 18:53:52"
+    },
+    {
       "id": "capital:1190616",
       "fid": "1190616",
       "interval": "next_week",
@@ -49805,7 +50443,7 @@
       "country": "美國",
       "title": "美國至12月8日6周國債競拍-得標利率",
       "importance": 1,
-      "previous": "-- %",
+      "previous": "4.14 %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -49853,6 +50491,64 @@
       "history_checked_at": "2026-11-29 05:37:19"
     },
     {
+      "id": "capital:1195327",
+      "fid": "1195327",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "00:30",
+      "datetime": "2026-12-09 00:30:00",
+      "display_time": "12/09 00:30",
+      "country": "美國",
+      "title": "美國至12月8日6周國債競拍-得標利率配置百分比",
+      "importance": 1,
+      "previous": "1.65 %",
+      "forecast": "-- %",
+      "actual": "-- %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195327",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/02",
+          "actual": "1.65",
+          "forecast": "-",
+          "previous": "28.72"
+        },
+        {
+          "date": "11/25",
+          "actual": "28.72",
+          "forecast": "-",
+          "previous": "97.98"
+        },
+        {
+          "date": "11/18",
+          "actual": "97.98",
+          "forecast": "-",
+          "previous": "21.32"
+        },
+        {
+          "date": "11/10",
+          "actual": "21.32",
+          "forecast": "-",
+          "previous": "28.03"
+        },
+        {
+          "date": "11/04",
+          "actual": "28.03",
+          "forecast": "-",
+          "previous": "83.1"
+        },
+        {
+          "date": "10/20",
+          "actual": "78.53",
+          "forecast": "-",
+          "previous": "81.33"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-02 18:53:52"
+    },
+    {
       "id": "capital:1190617",
       "fid": "1190617",
       "interval": "next_week",
@@ -49863,7 +50559,7 @@
       "country": "美國",
       "title": "美國至12月8日6周國債競拍-投標倍數",
       "importance": 1,
-      "previous": "--",
+      "previous": "2.79",
       "forecast": "--",
       "actual": "--",
       "actual_released": false,
@@ -50473,6 +51169,470 @@
       ],
       "history_status": "cached",
       "history_checked_at": "2026-11-29 05:37:19"
+    },
+    {
+      "id": "capital:1195339",
+      "fid": "1195339",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "05:30",
+      "datetime": "2026-12-09 05:30:00",
+      "display_time": "12/09 05:30",
+      "country": "美國",
+      "title": "美國至12月4日當週API原油庫存(萬桶)",
+      "importance": 2,
+      "previous": "-119.1",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195339",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/02",
+          "actual": "-119.1",
+          "forecast": "-41",
+          "previous": "12.6"
+        },
+        {
+          "date": "11/25",
+          "actual": "12.6",
+          "forecast": "90",
+          "previous": "527.8"
+        },
+        {
+          "date": "11/18",
+          "actual": "527.8",
+          "forecast": "-50",
+          "previous": "896.8"
+        },
+        {
+          "date": "11/11",
+          "actual": "896.8",
+          "forecast": "-32.7",
+          "previous": "-526.7"
+        },
+        {
+          "date": "11/04",
+          "actual": "-526.7",
+          "forecast": "198.7",
+          "previous": "-203.1"
+        },
+        {
+          "date": "10/28",
+          "actual": "-203.1",
+          "forecast": "52.2",
+          "previous": "-493.1"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-02 18:53:52"
+    },
+    {
+      "id": "capital:1195344",
+      "fid": "1195344",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "05:30",
+      "datetime": "2026-12-09 05:30:00",
+      "display_time": "12/09 05:30",
+      "country": "美國",
+      "title": "美國至12月4日當週API原油進口(萬桶)",
+      "importance": 1,
+      "previous": "-84.2",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195344",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/02",
+          "actual": "-84.2",
+          "forecast": "-",
+          "previous": "10.1"
+        },
+        {
+          "date": "11/25",
+          "actual": "10.1",
+          "forecast": "-",
+          "previous": "-17.8"
+        },
+        {
+          "date": "11/18",
+          "actual": "-17.8",
+          "forecast": "-",
+          "previous": "24.1"
+        },
+        {
+          "date": "11/11",
+          "actual": "24.1",
+          "forecast": "-",
+          "previous": "46.3"
+        },
+        {
+          "date": "11/04",
+          "actual": "46.3",
+          "forecast": "-",
+          "previous": "-13.7"
+        },
+        {
+          "date": "10/28",
+          "actual": "-13.7",
+          "forecast": "-",
+          "previous": "6.9"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-02 18:53:52"
+    },
+    {
+      "id": "capital:1195343",
+      "fid": "1195343",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "05:30",
+      "datetime": "2026-12-09 05:30:00",
+      "display_time": "12/09 05:30",
+      "country": "美國",
+      "title": "美國至12月4日當週API取暖油庫存(萬桶)",
+      "importance": 1,
+      "previous": "10.9",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195343",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/02",
+          "actual": "10.9",
+          "forecast": "-",
+          "previous": "-9"
+        },
+        {
+          "date": "11/25",
+          "actual": "-9",
+          "forecast": "-",
+          "previous": "-27.3"
+        },
+        {
+          "date": "11/18",
+          "actual": "-27.3",
+          "forecast": "-",
+          "previous": "43.3"
+        },
+        {
+          "date": "11/11",
+          "actual": "43.3",
+          "forecast": "-",
+          "previous": "-27"
+        },
+        {
+          "date": "11/04",
+          "actual": "-27",
+          "forecast": "-",
+          "previous": "38"
+        },
+        {
+          "date": "10/28",
+          "actual": "38",
+          "forecast": "-",
+          "previous": "-16.9"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-02 18:53:52"
+    },
+    {
+      "id": "capital:1195342",
+      "fid": "1195342",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "05:30",
+      "datetime": "2026-12-09 05:30:00",
+      "display_time": "12/09 05:30",
+      "country": "美國",
+      "title": "美國至12月4日當週API庫欣原油庫存(萬桶)",
+      "importance": 1,
+      "previous": "-77.5",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195342",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/02",
+          "actual": "-77.5",
+          "forecast": "-",
+          "previous": "-66.6"
+        },
+        {
+          "date": "11/25",
+          "actual": "-66.6",
+          "forecast": "-",
+          "previous": "-169.1"
+        },
+        {
+          "date": "11/18",
+          "actual": "-169.1",
+          "forecast": "-",
+          "previous": "18.2"
+        },
+        {
+          "date": "11/11",
+          "actual": "18.2",
+          "forecast": "-",
+          "previous": "51.1"
+        },
+        {
+          "date": "11/04",
+          "actual": "51.1",
+          "forecast": "-",
+          "previous": "-45.3"
+        },
+        {
+          "date": "10/28",
+          "actual": "-45.3",
+          "forecast": "-",
+          "previous": "93.6"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-02 18:53:52"
+    },
+    {
+      "id": "capital:1195345",
+      "fid": "1195345",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "05:30",
+      "datetime": "2026-12-09 05:30:00",
+      "display_time": "12/09 05:30",
+      "country": "美國",
+      "title": "美國至12月4日當週API成品油進口(萬桶/日)",
+      "importance": 1,
+      "previous": "6.2",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195345",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/02",
+          "actual": "6.2",
+          "forecast": "-",
+          "previous": "-5.5"
+        },
+        {
+          "date": "11/25",
+          "actual": "-5.5",
+          "forecast": "-",
+          "previous": "14.7"
+        },
+        {
+          "date": "11/18",
+          "actual": "14.7",
+          "forecast": "-",
+          "previous": "5"
+        },
+        {
+          "date": "11/11",
+          "actual": "5",
+          "forecast": "-",
+          "previous": "5.2"
+        },
+        {
+          "date": "11/04",
+          "actual": "5.2",
+          "forecast": "-",
+          "previous": "-37.9"
+        },
+        {
+          "date": "10/28",
+          "actual": "-37.9",
+          "forecast": "-",
+          "previous": "32.9"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-02 18:53:52"
+    },
+    {
+      "id": "capital:1195346",
+      "fid": "1195346",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "05:30",
+      "datetime": "2026-12-09 05:30:00",
+      "display_time": "12/09 05:30",
+      "country": "美國",
+      "title": "美國至12月4日當週API投產原油量(萬桶/日)",
+      "importance": 1,
+      "previous": "-12.9",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195346",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/02",
+          "actual": "-12.9",
+          "forecast": "-",
+          "previous": "43.6"
+        },
+        {
+          "date": "11/25",
+          "actual": "43.6",
+          "forecast": "-",
+          "previous": "5.1"
+        },
+        {
+          "date": "11/18",
+          "actual": "5.1",
+          "forecast": "-",
+          "previous": "24.9"
+        },
+        {
+          "date": "11/11",
+          "actual": "24.9",
+          "forecast": "-",
+          "previous": "19.5"
+        },
+        {
+          "date": "11/04",
+          "actual": "19.5",
+          "forecast": "-",
+          "previous": "4.7"
+        },
+        {
+          "date": "10/28",
+          "actual": "4.7",
+          "forecast": "-",
+          "previous": "-40.8"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-02 18:53:52"
+    },
+    {
+      "id": "capital:1195340",
+      "fid": "1195340",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "05:30",
+      "datetime": "2026-12-09 05:30:00",
+      "display_time": "12/09 05:30",
+      "country": "美國",
+      "title": "美國至12月4日當週API汽油庫存(萬桶)",
+      "importance": 1,
+      "previous": "290.8",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195340",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/02",
+          "actual": "290.8",
+          "forecast": "227",
+          "previous": "-4.7"
+        },
+        {
+          "date": "11/25",
+          "actual": "-4.7",
+          "forecast": "183.3",
+          "previous": "512.2"
+        },
+        {
+          "date": "11/18",
+          "actual": "512.2",
+          "forecast": "160",
+          "previous": "0.4"
+        },
+        {
+          "date": "11/11",
+          "actual": "0.4",
+          "forecast": "-14.1",
+          "previous": "142.7"
+        },
+        {
+          "date": "11/04",
+          "actual": "142.7",
+          "forecast": "4",
+          "previous": "239"
+        },
+        {
+          "date": "10/28",
+          "actual": "239",
+          "forecast": "-128.8",
+          "previous": "-195.4"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-02 18:53:52"
+    },
+    {
+      "id": "capital:1195341",
+      "fid": "1195341",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "05:30",
+      "datetime": "2026-12-09 05:30:00",
+      "display_time": "12/09 05:30",
+      "country": "美國",
+      "title": "美國至12月4日當週API精煉油庫存(萬桶)",
+      "importance": 1,
+      "previous": "160",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195341",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/02",
+          "actual": "160",
+          "forecast": "185",
+          "previous": "164.7"
+        },
+        {
+          "date": "11/25",
+          "actual": "164.7",
+          "forecast": "135.7",
+          "previous": "35.1"
+        },
+        {
+          "date": "11/18",
+          "actual": "35.1",
+          "forecast": "107",
+          "previous": "151.5"
+        },
+        {
+          "date": "11/11",
+          "actual": "151.5",
+          "forecast": "-78",
+          "previous": "-119.2"
+        },
+        {
+          "date": "11/04",
+          "actual": "-119.2",
+          "forecast": "40",
+          "previous": "42.6"
+        },
+        {
+          "date": "10/28",
+          "actual": "42.6",
+          "forecast": "-88.8",
+          "previous": "-257.7"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-02 18:53:52"
     },
     {
       "id": "capital:1179489",
