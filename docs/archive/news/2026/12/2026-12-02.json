@@ -1,7 +1,49 @@
 {
   "date": "2026-12-02",
-  "count": 475,
+  "count": 480,
   "items": [
+    {
+      "id": "mkt:01a2368c-df09-7bbc-ad50-78039d5f85db",
+      "time": "2026-12-02 19:38:51",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Russia’s Foreign Ministry called reports of problems in Russia-North Korea relations a further Ukrainian provocation, most likely orchestrated by Ukrainian intelligence."
+    },
+    {
+      "id": "mkt:01a2368b-fbe2-7bbc-ad50-72ff8b9192aa",
+      "time": "2026-12-02 19:37:53",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Beijing to advance R&D and demonstration of solid-state and other advanced battery technologies】Beijing issued a 2026-2030 plan for green and low-carbon industries, calling for R&D on solid-state, sodium-ion and flow batteries, and validation and demonstration of technologies including supercapacitors and flywheel storage. The plan calls for a high-end energy storage manufacturing base focused on system integration, key materials and core equipment, and for production capacity for key components used in sodium-ion and solid-state batteries, flywheel storage and compressed-air energy storage. It also supports a Beijing-Tianjin-Hebei hydrogen pilot city cluster and wider hydrogen use in transport, industry, power generation and heating."
+    },
+    {
+      "id": "5253789",
+      "time": "2026-12-02 19:37:43",
+      "tags": [
+        "市場"
+      ],
+      "text": "美元兌日元延續漲勢，上漲0.2%至161.15，創四個月新高。"
+    },
+    {
+      "id": "5253788",
+      "time": "2026-12-02 19:37:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "【北京：推動固態電池等新型電池技術研發 推進示範應用】《北京市綠色低碳產業發展實施方案（2026—2030年）》印發。其中提到，推動固態電池、鈉離子電池、液流電池等新型電池技術研發，開展超級電容、飛輪儲能等多元技術路線的技術驗證和示範應用。建設儲能高階製造基地，重點發展儲能系統整合、關鍵材料及核心裝備，加快推進鈉離子電池、固態電池、飛輪儲能、壓縮空氣儲能關鍵零部件製造能力落地。推動京津冀氫能綜合應用試點城市群建設，拓展氫能在交通、工業、發電、供熱等多領域的應用。推動固態電池、液流電池、壓縮空氣儲能、飛輪儲能等多元化技術路線的技術探索及示範應用。"
+    },
+    {
+      "id": "5253787",
+      "time": "2026-12-02 19:37:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "【薛其坤、陳卓昱領銜！銅基超導再獲新突破】2日，記者從南方科技大學獲悉，由薛其坤院士、南方科技大學副教授陳卓昱共同領銜的聯合研究團隊，在結構最簡潔的無限層銅基氧化物材料中實現了電子摻雜與空穴摻雜的超導電性，繪製出雙向摻雜的超導相圖，並直接觀測到銅氧面的關鍵電子結構。相關研究成果於1日發表在國際期刊《自然》上。"
+    },
     {
       "id": "5253786",
       "time": "2026-12-02 19:35:44",
