@@ -1,7 +1,130 @@
 {
   "date": "2026-12-02",
-  "count": 409,
+  "count": 422,
   "items": [
+    {
+      "id": "mkt:01a2367c-19fd-7bbc-ad4f-dc75666d51ea",
+      "time": "2026-12-02 19:20:32",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "Romania's foreign exchange reserves rose to €60.98 bln in November, the central bank said."
+    },
+    {
+      "id": "5253747",
+      "time": "2026-12-02 19:20:14",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "羅馬尼亞央行：11月外匯儲備增至609.8億歐元。"
+    },
+    {
+      "id": "mkt:01a2367b-0cd5-7bbc-ad4f-d7ca3e645a82",
+      "time": "2026-12-02 19:19:23",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. Treasury said it had sanctioned more than 280 targets under Operation Economic Outcasts, including more than 250 individuals and 30 vessels. U.S. foreign partners have also taken decisive action publicly and privately."
+    },
+    {
+      "id": "5253746",
+      "time": "2026-12-02 19:18:49",
+      "tags": [
+        "公司"
+      ],
+      "text": "【智信精密：已累計回購公司股份24.32萬股，支付637.79萬元】智信精密公告，公司於2026年11月9日審議透過回購方案，擬以不低於人民幣1000萬元且不超過人民幣1500萬元回購公司股份，回購價格不超過人民幣43.5元/股，回購股份用於股權激勵或員工持股計劃。截至2026年11月30日，公司透過回購專用證券賬戶以集中競價交易方式累計回購公司股份24.32萬股，佔公司目前總股本的0.33%，最高成交價為人民幣28.11元/股，最低成交價為人民幣24.37元/股，成交總金額為人民幣637.79萬元（不含交易費用）。"
+    },
+    {
+      "id": "mkt:01a2367a-1ebd-7bbc-ad4f-cde226f5270a",
+      "time": "2026-12-02 19:18:22",
+      "tags": [
+        "MKT News",
+        "Important",
+        "EURUSD",
+        "Impact bullish",
+        "DXY",
+        "Impact bearish"
+      ],
+      "text": "ECB Governing Council member Kocher: The ECB may raise its inflation forecasts."
+    },
+    {
+      "id": "5253745",
+      "time": "2026-12-02 19:18:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "維斯塔斯在羅馬尼亞和德國獲得141兆瓦風電訂單。"
+    },
+    {
+      "id": "5253744",
+      "time": "2026-12-02 19:18:13",
+      "tags": [
+        "市場"
+      ],
+      "text": "【閃迪美股盤前跌超7%】閃迪美股盤前跌超7%，現報87.2美元。"
+    },
+    {
+      "id": "5253743",
+      "time": "2026-12-02 19:18:11",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "美國財政部：自8月25日（財長貝森特宣佈啟動“經濟棄兒行動”的次日）以來，伊朗沒有再向任何船隻裝載石油。數十年來，伊朗石油貿易一直為其軍事和武器專案提供資金。美國戰爭部成功實施的封鎖行動，加上“經濟棄兒行動”，已嚴重限制伊朗政權運輸石油的能力。目前，封鎖線外的水域已沒有任何伊朗石油。將繼續利用一切可用手段切斷伊朗政權的經濟命脈。"
+    },
+    {
+      "id": "mkt:01a23679-dfdc-7bbc-ad4f-c527125c7dcb",
+      "time": "2026-12-02 19:18:06",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "The U.S. Treasury will continue using all available tools to cut off the Iranian regime’s economic lifelines."
+    },
+    {
+      "id": "mkt:01a23679-96a0-7bbc-ad4f-bc437187aa4c",
+      "time": "2026-12-02 19:17:47",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Brent"
+      ],
+      "text": "U.S. Treasury: No Iranian oil is currently in waters outside the blockade line."
+    },
+    {
+      "id": "mkt:01a23679-6a47-7bbc-ad4f-b6d4359a5440",
+      "time": "2026-12-02 19:17:36",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "The U.S. Treasury said Iran has not loaded oil onto any vessels since Aug. 25, the day after Treasury Secretary Scott Bessent announced the launch of the “Economic Outcast” campaign."
+    },
+    {
+      "id": "5253742",
+      "time": "2026-12-02 19:17:21",
+      "tags": [
+        "公司"
+      ],
+      "text": "【西安飲食：擬轉讓兩家全資子公司100%股權】西安飲食公告稱，公司擬透過協議轉讓，將全資子公司西安家和置業有限公司100%股權、西安泰晤士酒店管理有限公司100%股權轉讓給控股股東西安旅遊集團有限責任公司全資子公司西旅實投，交易價格分別為2842.10萬元、2805.79萬元，合計5647.89萬元。本次交易構成關聯交易，已經公司董事會審議透過，尚需獲得股東會批准。交易完成後，公司將不再持有上述兩家子公司股權，其不再納入合併報表範圍。"
+    },
+    {
+      "id": "5253741",
+      "time": "2026-12-02 19:17:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國記協第十一屆理事會會議閉幕 選舉產生新一屆中國記協領導機構】中華全國新聞工作者協會第十一屆理事會會議圓滿完成各項議程於2日閉幕。何平當選新一屆中國記協主席。（新華社）"
+    },
     {
       "id": "mkt:01a23678-d3a2-7bbc-ad4f-a924abc94214",
       "time": "2026-12-02 19:16:57",
