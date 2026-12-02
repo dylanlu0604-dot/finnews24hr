@@ -1,7 +1,125 @@
 {
-  "updated": "2026-12-02 19:29:28",
-  "count": 6572,
+  "updated": "2026-12-02 19:33:40",
+  "count": 6585,
   "items": [
+    {
+      "id": "mkt:01a23687-3ac6-7bbc-ad50-420a69a983b6",
+      "time": "2026-12-02 19:32:41",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "The Saudi-led coalition said it intercepted and destroyed a drone launched by Yemen’s Houthis toward the Riyadh region."
+    },
+    {
+      "id": "5253777",
+      "time": "2026-12-02 19:32:36",
+      "tags": [
+        "公司"
+      ],
+      "text": "【安陽鋼鐵：向特定物件發行A股股票申請獲中國證監會同意註冊批覆】安陽鋼鐵公告，公司近日收到中國證監會出具的《關於同意安陽鋼鐵股份有限公司向特定物件發行股票註冊的批覆》，同意公司向特定物件發行股票的註冊申請。批覆自同意註冊之日起12個月內有效。公司董事會將按照相關法律法規和批覆檔案要求及股東會授權，在規定期限內辦理本次向特定物件發行股票相關事宜。"
+    },
+    {
+      "id": "mkt:01a23687-16fc-7bbc-ad50-385ad8080422",
+      "time": "2026-12-02 19:32:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "The UK government says the Universal Credit platform is back online following a cyberattack on the pensions sector."
+    },
+    {
+      "id": "5253776",
+      "time": "2026-12-02 19:32:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍稱，攔截並摧毀了葉門胡塞武裝向利雅得地區發射的一架無人機。"
+    },
+    {
+      "id": "5253775",
+      "time": "2026-12-02 19:32:21",
+      "tags": [
+        "公司"
+      ],
+      "text": "【安陽鋼鐵：擬質押龍都公司34%股權為受讓方提供擔保】安陽鋼鐵公告稱，公司擬將持有河南安鋼龍都電磁新材料科技有限公司34%的股權質押至交通銀行包頭分行，為受讓方包頭威豐公司6400萬元併購貸款提供擔保，用於償付剩餘股權轉讓款，貸款將直接支付至公司賬戶。本次擔保無反擔保，尚需提交公司股東會審議。截至公告披露日，公司及控股子公司擔保總額為54.90億元，佔最近一期經審計淨資產的257.14%，無逾期對外擔保。"
+    },
+    {
+      "id": "mkt:01a23686-db13-7bbc-ad50-339669befbae",
+      "time": "2026-12-02 19:32:17",
+      "tags": [
+        "MKT News",
+        "DXY",
+        "Impact bullish",
+        "XAUUSD",
+        "Brent"
+      ],
+      "text": "Russia’s Foreign Ministry said Switzerland’s easing of weapons export rules had opened a Pandora’s box, warning Swiss-made arms could reach conflict zones, including Ukraine and the Middle East."
+    },
+    {
+      "id": "5253773",
+      "time": "2026-12-02 19:32:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國政府就養老金部門網路攻擊事件回應：通用信貸平臺已恢復上線。"
+    },
+    {
+      "id": "5253772",
+      "time": "2026-12-02 19:32:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯外交部就瑞士放寬武器出口規定發表宣告：潘多拉魔盒現已被開啟，瑞士製造的武器最終可能會流入包括烏克蘭和中東在內的衝突地區。"
+    },
+    {
+      "id": "mkt:01a23686-95d4-7bbc-ad50-2a6442a33cea",
+      "time": "2026-12-02 19:31:59",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Pakistani authorities said an explosion killed three children and injured 10 others, most of them children."
+    },
+    {
+      "id": "5253771",
+      "time": "2026-12-02 19:31:18",
+      "tags": [
+        "公司"
+      ],
+      "text": "【科新機電：為重型燃氣輪機主機配套核心輔機應用於多個專案】據科新機電訊息，近期，科新機電為重型燃氣輪機主機配套的核心輔機裝置正應用於多個專案。重型燃氣輪機被譽為裝備製造“皇冠上的明珠”，是保障能源安全、支撐新型電力系統調峰保供的核心裝備。公司在燃機產業鏈中主要提供換熱器核心輔機裝置，產品覆蓋F/J型重型燃機。"
+    },
+    {
+      "id": "5253770",
+      "time": "2026-12-02 19:30:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "歐盟委員會就121億歐元“安全”防務貸款獲得利息。"
+    },
+    {
+      "id": "mkt:01a23685-0fdd-7bbc-ad50-254895c68026",
+      "time": "2026-12-02 19:30:19",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【EU to scrap mandatory gas storage targets, return to market-led system】The EU will let mandatory gas storage targets expire after next year, ending requirements to fill storage sites to 90% before winter and returning to a market-led approach to supply security. The move is part of broader reforms announced by the European Commission on Wednesday to reduce risks to gas, power and fuel supplies. Introduced in response to the 2022 Russia-Ukraine conflict, the targets drew criticism for signaling possible government intervention to meet them and encouraging speculation. Under proposed rules, suppliers must ensure adequate supplies for protected customers, including households, through storage, import contracts or demand curbs. Member states may set their own storage requirements if they do not distort markets or harm neighboring countries."
+    },
+    {
+      "id": "5253769",
+      "time": "2026-12-02 19:29:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國內市場煉焦煤弱穩執行 線上競拍成交率延續高位】國內市場煉焦煤弱穩執行，主產地調價分化。供應端，月初部分礦井陸續復產，主產區煤礦生產整體平穩，供應量有所恢復，線上競拍成交率延續高位，成交價格漲跌互現，高價資源繼續補跌。價格方面，呂梁高硫主焦煤線上競拍成交1881元/噸，漲61元/噸。需求端，下游鋼廠虧損面仍大，鐵水產量下行，焦企採購維持剛需節奏，部分焦化廠已著手小幅提升煉焦煤庫存天數，但大規模冬儲補庫尚未啟動。短期看，供應隨復產小幅回升，需求端彈性不足，煤價弱穩，競拍回暖能否延續要看終端補庫節奏。後期跟蹤三條：鐵水產量變化、煤礦復產實際增量、冬儲補庫啟動情況。 (我的鋼鐵網)"
+    },
     {
       "id": "5253768",
       "time": "2026-12-02 19:28:28",
