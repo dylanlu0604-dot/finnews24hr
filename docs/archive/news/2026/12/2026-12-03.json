@@ -1,7 +1,147 @@
 {
   "date": "2026-12-03",
-  "count": 397,
+  "count": 412,
   "items": [
+    {
+      "id": "mkt:01a23c1e-0646-7bbc-ad73-3bb2f520e3fc",
+      "time": "2026-12-03 21:35:30",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US10Y",
+        "Impact bearish"
+      ],
+      "text": "U.S. Treasury yields extended declines after the data release, with the 10-year yield down 5.22 bps at 5.024% and the 2-year yield down 5.59 bps at 4.81%."
+    },
+    {
+      "id": "5257426",
+      "time": "2026-12-03 21:35:25",
+      "tags": [],
+      "text": "兩年期美國國債收益率最新下跌5.59個基點，至4.81%。"
+    },
+    {
+      "id": "5257425",
+      "time": "2026-12-03 21:35:21",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國國債收益率在資料公佈後保持跌勢；10年期美國國債收益率最新下跌5.22個基點，至5.024%。"
+    },
+    {
+      "id": "5257424",
+      "time": "2026-12-03 21:35:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "IMF代表團抵達衣索比亞，對該國專案進行第六次審查。"
+    },
+    {
+      "id": "5257423",
+      "time": "2026-12-03 21:34:53",
+      "tags": [
+        "公司"
+      ],
+      "text": "加拿大皇家銀行執行長：在地緣政治風險加劇和資產類別波動加劇的背景下，機構客戶活動增加，為全球市場業務創造了機遇。"
+    },
+    {
+      "id": "mkt:01a23c1c-4c04-7bbc-ad73-30dcf61815da",
+      "time": "2026-12-03 21:33:36",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Market news: Russia’s ambassador to Germany arrived at the German Foreign Ministry."
+    },
+    {
+      "id": "5257422",
+      "time": "2026-12-03 21:33:21",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "Anthropic(ANT.O)盤前上漲4.3%，報116.57美元，突破IPO上市後的最高水平。"
+    },
+    {
+      "id": "mkt:01a23c1b-d123-7bbc-ad73-2faab7c18f0c",
+      "time": "2026-12-03 21:33:05",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution",
+        "ANT.O",
+        "Impact bullish"
+      ],
+      "text": "Anthropic (ANT.O) shares rose 4.3% premarket to $116.57, breaking above their post-IPO high."
+    },
+    {
+      "id": "5257421",
+      "time": "2026-12-03 21:33:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：俄羅斯駐德國大使抵達柏林外交部。"
+    },
+    {
+      "id": "mkt:01a23c1b-35c4-7bbc-ad73-205a27c72c22",
+      "time": "2026-12-03 21:32:25",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "US Economy",
+        "S&P500",
+        "Impact bullish",
+        "DXY",
+        "US10Y"
+      ],
+      "text": "U.S. initial jobless claims fell to 181,000 in the week ended Nov. 28, the lowest level since 1969."
+    },
+    {
+      "id": "5257420",
+      "time": "2026-12-03 21:31:52",
+      "tags": [
+        "市場"
+      ],
+      "text": "【思科美股盤前漲超5%】思科美股盤前漲超5%，現報106.6美元。"
+    },
+    {
+      "id": "5257419",
+      "time": "2026-12-03 21:31:44",
+      "tags": [
+        "市場"
+      ],
+      "text": "洲際交易所11月日均合約成交量同比增長12%。"
+    },
+    {
+      "id": "mkt:01a23c1a-582c-7bbc-ad73-19529b656a7e",
+      "time": "2026-12-03 21:31:29",
+      "tags": [
+        "MKT News",
+        "CRM.O",
+        "Impact bearish"
+      ],
+      "text": "Oppenheimer cuts Salesforce PT to $225 from $275."
+    },
+    {
+      "id": "mkt:01a23c1a-2331-7bbc-ad73-143079c2bdfa",
+      "time": "2026-12-03 21:31:15",
+      "tags": [
+        "MKT News",
+        "ICE.O",
+        "Impact bullish"
+      ],
+      "text": "Intercontinental Exchange's average daily contract volume rose 12% YoY in November."
+    },
+    {
+      "id": "5257418",
+      "time": "2026-12-03 21:31:07",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "紐約聯儲在隔夜回購操作中接納了10億美元的投標。"
+    },
     {
       "id": "mkt:01a23c19-e063-7bbc-ad73-0e31e7a11ebc",
       "time": "2026-12-03 21:30:58",
