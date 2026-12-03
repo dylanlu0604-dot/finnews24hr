@@ -1,7 +1,77 @@
 {
   "date": "2026-12-03",
-  "count": 464,
+  "count": 471,
   "items": [
+    {
+      "id": "5257467",
+      "time": "2026-12-03 21:59:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "穆迪：預計哥倫比亞經濟在2027年增長約1.5%。"
+    },
+    {
+      "id": "5257466",
+      "time": "2026-12-03 21:59:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "12月2日聯邦基金有效利率為3.89%，與12月1日持平。"
+    },
+    {
+      "id": "mkt:01a23c32-9594-7bbc-ad73-c42e95363352",
+      "time": "2026-12-03 21:57:57",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "U.S. Senator Elizabeth Warren: On NVIDIA, perhaps we’d like to see the company broken up."
+    },
+    {
+      "id": "5257465",
+      "time": "2026-12-03 21:57:07",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "民主黨參議員沃倫談英偉達：或許我們希望看到這些公司分崩離析。"
+    },
+    {
+      "id": "5257464",
+      "time": "2026-12-03 21:56:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "民主黨參議員沃倫：今日僅是針對英偉達“嚴肅”調查的第一步。"
+    },
+    {
+      "id": "mkt:01a23c31-5123-7bbc-ad73-bced597e3223",
+      "time": "2026-12-03 21:56:34",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "U.S. Senator Elizabeth Warren: Today is only the first step toward a “serious” investigation into NVIDIA."
+    },
+    {
+      "id": "5257463",
+      "time": "2026-12-03 21:56:12",
+      "tags": [
+        "市場"
+      ],
+      "text": "雅培股價盤前下跌3.1%。"
+    },
     {
       "id": "5257462",
       "time": "2026-12-03 21:55:23",
