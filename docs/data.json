@@ -1,7 +1,71 @@
 {
-  "updated": "2026-12-03 21:40:33",
-  "count": 5432,
+  "updated": "2026-12-03 21:44:44",
+  "count": 5422,
   "items": [
+    {
+      "id": "5257437",
+      "time": "2026-12-03 21:43:42",
+      "tags": [
+        "公司"
+      ],
+      "text": "維多利亞的秘密執行長：Pink系列銷售額實現低兩位數增長。"
+    },
+    {
+      "id": "mkt:01a23c25-7997-7bbc-ad73-7748903cd4fb",
+      "time": "2026-12-03 21:43:38",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "U.S. labor market data firm Revelio Labs said nonfarm employment rose by 37,600 in November from a month earlier."
+    },
+    {
+      "id": "5257436",
+      "time": "2026-12-03 21:43:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "沃倫：黃仁勳在會議上試圖“模仿小鹿斑比”。"
+    },
+    {
+      "id": "5257435",
+      "time": "2026-12-03 21:42:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "沃倫就黃仁勳聽證會表態：聚焦腐敗問題。"
+    },
+    {
+      "id": "mkt:01a23c24-8051-7bbc-ad73-6af8e86594b4",
+      "time": "2026-12-03 21:42:34",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "U.S. Senator Elizabeth Warren: The hearing involving Jensen Huang should focus on national security and corruption."
+    },
+    {
+      "id": "5257434",
+      "time": "2026-12-03 21:42:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "【AMD：算力需求近乎無限】AMD技術長Mark Papermaster表示，智慧體AI（agentic AI）正在重塑客戶採購邏輯，早期落地客戶已經拿到紮實可量化的投資回報；2028年算力需求未見衰減，形容算力需求“永無饜足”。"
+    },
+    {
+      "id": "5257433",
+      "time": "2026-12-03 21:41:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "【海關總署公告2026年第169號（關於最佳化澳門居民攜帶寵物進入橫琴粵澳深度合作區檢疫監管措施的公告）】為貫徹落實《橫琴粵澳深度合作區建設總體方案》要求，進一步便利澳門特別行政區與橫琴粵澳深度合作區（以下簡稱合作區）之間人員往來，經商澳門市政署，海關總署決定最佳化澳門居民攜帶寵物犬或者貓（以下簡稱寵物）從澳門經橫琴口岸進入合作區的檢疫監管措施。"
+    },
     {
       "id": "mkt:01a23c21-fe90-7bbc-ad73-65cb24bb562e",
       "time": "2026-12-03 21:39:50",
@@ -13,6 +77,14 @@
         "WTI"
       ],
       "text": "【Russia says it would retaliate if Poland shoots down Russian missiles over Ukraine】Kremlin spokesman Dmitry Peskov said on the 3rd that Russia would be forced to retaliate if Poland shot down Russian missiles in Ukrainian airspace. He said Russia urgently needed additional measures to protect its airspace as technology advances and European deliveries of drones to Ukraine increase. Russian forces would continue using all available technical means to monitor Ukrainian drones flying through European airspace."
+    },
+    {
+      "id": "5257432",
+      "time": "2026-12-03 21:39:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "【俄方稱若波蘭在烏領空擊落俄導彈將採取回應措施】針對此前波蘭提出的有關阻止俄羅斯發射的飛行物進入北約領空的建議，俄總統新聞秘書佩斯科夫3日表示，如果波蘭在烏克蘭領空擊落俄羅斯導彈，將迫使俄方採取回應措施。佩斯科夫當天在新聞釋出會上表示，隨著技術迅速發展以及歐洲向烏克蘭供應的無人機數量持續增加，採取更多措施保障俄羅斯領空安全已日益迫切。俄軍將繼續利用一切技術手段，密切監控烏克蘭無人機利用歐洲國家領空飛行的情況。（新華社）"
     },
     {
       "id": "5257431",
@@ -46436,177 +46508,6 @@
         "Impact mixed"
       ],
       "text": "HSBC: It is too early to say gold’s decline has ended, but selling pressure may be limited."
-    },
-    {
-      "id": "5241039",
-      "time": "2026-11-26 21:44:42",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "巴西航空工業公司執行長：我們將聯絡我們在美國各個領域的聯絡人，以強化這一經濟論點。"
-    },
-    {
-      "id": "mkt:01a21819-e655-7bbc-ad0d-336f7d7f2502",
-      "time": "2026-11-26 21:44:40",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Precious Metals",
-        "XAUUSD",
-        "Impact bullish"
-      ],
-      "text": "HSBC: Trade distortions have traditionally supported gold, but proposed tariffs could affect industries that rely heavily on silver and platinum-group metals."
-    },
-    {
-      "id": "5241038",
-      "time": "2026-11-26 21:44:35",
-      "tags": [
-        "市場"
-      ],
-      "text": "滙豐銀行：貿易扭曲傳統上對黃金有利，但擬議的關稅可能會影響白銀和鉑族金屬密集型產業"
-    },
-    {
-      "id": "mkt:01a21819-b8aa-7bbc-ad0d-2aeaba455004",
-      "time": "2026-11-26 21:44:28",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "Two Italian workers injured in an Iranian attack in Kuwait have died, ANSA reports."
-    },
-    {
-      "id": "5241037",
-      "time": "2026-11-26 21:44:21",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "滙豐銀行：現在說黃金跌勢停止還為時過早，但拋售可能有限。"
-    },
-    {
-      "id": "5241036",
-      "time": "2026-11-26 21:44:09",
-      "tags": [
-        "國際"
-      ],
-      "text": "迪拜航空將於12月3日恢復飛往以色列的航班。"
-    },
-    {
-      "id": "mkt:01a21819-5254-7bbc-ad0d-27d7d50a772b",
-      "time": "2026-11-26 21:44:02",
-      "tags": [
-        "MKT News",
-        "EURUSD",
-        "Impact bullish"
-      ],
-      "text": "The Netherlands said it would support a candidate for ECB president chosen by consensus."
-    },
-    {
-      "id": "5241034",
-      "time": "2026-11-26 21:43:57",
-      "tags": [
-        "國際",
-        "兩會"
-      ],
-      "text": "以色列反對派領導人艾森科特領導的亞沙爾黨與民主黨達成聯合執政協議。"
-    },
-    {
-      "id": "5241033",
-      "time": "2026-11-26 21:43:51",
-      "tags": [
-        "其他"
-      ],
-      "text": "【浙江餘杭國際體育中心專業足球場屋面合龍】11月26日，浙江杭州餘杭國際體育中心專業足球場屋面在高空完整合龍，“玉璧”建築造型初步呈現。餘杭國際體育中心專案由中建三局承建，規劃建設體育館、游泳館和足球場，是浙江省“千項萬億”重大專案之一。（新華社）"
-    },
-    {
-      "id": "5241031",
-      "time": "2026-11-26 21:43:22",
-      "tags": [
-        "公司"
-      ],
-      "text": "巴西航空工業公司執行長表示：徵收關稅會對航空公司造成不利影響，最終將導致航空公司購買飛機的成本增加，而這一成本甚至可能進一步加劇通貨膨脹。"
-    },
-    {
-      "id": "5241030",
-      "time": "2026-11-26 21:43:17",
-      "tags": [
-        "市場"
-      ],
-      "text": "滙豐銀行：股市持續疲軟，黃金面臨跌破下一主要支撐位（每盎司3400美元）的風險。"
-    },
-    {
-      "id": "5241029",
-      "time": "2026-11-26 21:43:06",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "巴西航空工業公司執行長：美國關稅目前仍只是一項提案；我們是美國的優質合作伙伴，我們將繼續強調我們的經濟論點。"
-    },
-    {
-      "id": "5241028",
-      "time": "2026-11-26 21:42:05",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "巴西財政部長杜裡甘：將利用國會的良好時機推動審批"
-    },
-    {
-      "id": "mkt:01a21817-5727-7bbc-ad0d-1f011b91cd9c",
-      "time": "2026-11-26 21:41:52",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "Treasury Yields",
-        "GBPUSD",
-        "Impact bullish",
-        "FTSE100",
-        "Impact bearish",
-        "DXY"
-      ],
-      "text": "UK gilts extend losses; 2-year gilt yield rises 8 bps to 4.86%."
-    },
-    {
-      "id": "5241027",
-      "time": "2026-11-26 21:41:48",
-      "tags": [
-        "市場"
-      ],
-      "text": "英債擴大跌幅；兩年期收益率上漲8個基點至4.86%。"
-    },
-    {
-      "id": "mkt:01a21816-e3d8-7bbc-ad0d-15c7e25053fe",
-      "time": "2026-11-26 21:41:22",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bullish",
-        "Brent"
-      ],
-      "text": "Two sources said OPEC+ is likely to extend oil production targets through at least the first quarter of 2027 at its meeting on Sunday."
-    },
-    {
-      "id": "5241025",
-      "time": "2026-11-26 21:40:39",
-      "tags": [
-        "其他",
-        "焦點"
-      ],
-      "text": "兩名訊息人士稱，歐佩克 + 或將在週日會議上維持石油產量目標不變，至少延續至 2027 年一季度。"
-    },
-    {
-      "id": "5241024",
-      "time": "2026-11-26 21:40:33",
-      "tags": [
-        "其他"
-      ],
-      "text": "AMUNDI投資將收購Emergence的少數股權。"
     }
   ]
 }

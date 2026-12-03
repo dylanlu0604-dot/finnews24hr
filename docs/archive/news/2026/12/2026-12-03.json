@@ -1,7 +1,71 @@
 {
   "date": "2026-12-03",
-  "count": 422,
+  "count": 430,
   "items": [
+    {
+      "id": "5257437",
+      "time": "2026-12-03 21:43:42",
+      "tags": [
+        "公司"
+      ],
+      "text": "維多利亞的秘密執行長：Pink系列銷售額實現低兩位數增長。"
+    },
+    {
+      "id": "mkt:01a23c25-7997-7bbc-ad73-7748903cd4fb",
+      "time": "2026-12-03 21:43:38",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "U.S. labor market data firm Revelio Labs said nonfarm employment rose by 37,600 in November from a month earlier."
+    },
+    {
+      "id": "5257436",
+      "time": "2026-12-03 21:43:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "沃倫：黃仁勳在會議上試圖“模仿小鹿斑比”。"
+    },
+    {
+      "id": "5257435",
+      "time": "2026-12-03 21:42:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "沃倫就黃仁勳聽證會表態：聚焦腐敗問題。"
+    },
+    {
+      "id": "mkt:01a23c24-8051-7bbc-ad73-6af8e86594b4",
+      "time": "2026-12-03 21:42:34",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "U.S. Senator Elizabeth Warren: The hearing involving Jensen Huang should focus on national security and corruption."
+    },
+    {
+      "id": "5257434",
+      "time": "2026-12-03 21:42:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "【AMD：算力需求近乎無限】AMD技術長Mark Papermaster表示，智慧體AI（agentic AI）正在重塑客戶採購邏輯，早期落地客戶已經拿到紮實可量化的投資回報；2028年算力需求未見衰減，形容算力需求“永無饜足”。"
+    },
+    {
+      "id": "5257433",
+      "time": "2026-12-03 21:41:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "【海關總署公告2026年第169號（關於最佳化澳門居民攜帶寵物進入橫琴粵澳深度合作區檢疫監管措施的公告）】為貫徹落實《橫琴粵澳深度合作區建設總體方案》要求，進一步便利澳門特別行政區與橫琴粵澳深度合作區（以下簡稱合作區）之間人員往來，經商澳門市政署，海關總署決定最佳化澳門居民攜帶寵物犬或者貓（以下簡稱寵物）從澳門經橫琴口岸進入合作區的檢疫監管措施。"
+    },
     {
       "id": "mkt:01a23c21-fe90-7bbc-ad73-65cb24bb562e",
       "time": "2026-12-03 21:39:50",
@@ -13,6 +77,14 @@
         "WTI"
       ],
       "text": "【Russia says it would retaliate if Poland shoots down Russian missiles over Ukraine】Kremlin spokesman Dmitry Peskov said on the 3rd that Russia would be forced to retaliate if Poland shot down Russian missiles in Ukrainian airspace. He said Russia urgently needed additional measures to protect its airspace as technology advances and European deliveries of drones to Ukraine increase. Russian forces would continue using all available technical means to monitor Ukrainian drones flying through European airspace."
+    },
+    {
+      "id": "5257432",
+      "time": "2026-12-03 21:39:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "【俄方稱若波蘭在烏領空擊落俄導彈將採取回應措施】針對此前波蘭提出的有關阻止俄羅斯發射的飛行物進入北約領空的建議，俄總統新聞秘書佩斯科夫3日表示，如果波蘭在烏克蘭領空擊落俄羅斯導彈，將迫使俄方採取回應措施。佩斯科夫當天在新聞釋出會上表示，隨著技術迅速發展以及歐洲向烏克蘭供應的無人機數量持續增加，採取更多措施保障俄羅斯領空安全已日益迫切。俄軍將繼續利用一切技術手段，密切監控烏克蘭無人機利用歐洲國家領空飛行的情況。（新華社）"
     },
     {
       "id": "5257431",
