@@ -1,7 +1,102 @@
 {
-  "updated": "2026-12-03 22:09:15",
-  "count": 5439,
+  "updated": "2026-12-03 22:13:27",
+  "count": 5445,
   "items": [
+    {
+      "id": "5257489",
+      "time": "2026-12-03 22:12:09",
+      "tags": [
+        "行業"
+      ],
+      "text": "乘聯分會： 11月1-30日，全國乘用車市場新能源零售滲透率70.2%；11月1-30日，全國乘用車廠商新能源批發滲透率70.2%。"
+    },
+    {
+      "id": "5257488",
+      "time": "2026-12-03 22:11:56",
+      "tags": [
+        "行業"
+      ],
+      "text": "乘聯分會初步統計顯示：11月1-30日，全國乘用車市場新能源車零售118.9萬輛，同比去年11月同期下降10%，較上月同期增長7%，今年累計零售1,005.7萬輛，同比下降13%；11月1-30日，全國乘用車廠商新能源批發185.1萬輛，同比去年11月同期增長8%，較上月同期增長4%，今年累計批發1,507.5萬輛，同比增長9%。"
+    },
+    {
+      "id": "5257487",
+      "time": "2026-12-03 22:11:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "穆迪：哥倫比亞需在財政救助法之外推進支出改革，以穩定債務。"
+    },
+    {
+      "id": "5257486",
+      "time": "2026-12-03 22:11:38",
+      "tags": [
+        "行業"
+      ],
+      "text": "乘聯分會： 11月1-30日，全國乘用車市場零售169.3萬輛，同比去年11月同期下降24%，較上月同期增長3%，今年累計零售1667.1萬輛，同比下降22%；11月1-30日，全國乘用車廠商批發263.9萬輛，同比去年11月同期下降12%，較上月同期增長0%，今年累計批發2,500.9萬輛，同比下降7%。"
+    },
+    {
+      "id": "mkt:01a23c3e-9ce5-7bbc-ad74-1ceac2c90f94",
+      "time": "2026-12-03 22:11:05",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "【Jensen Huang’s congressional testimony drops export-control compliance claims】Senate Democrats are circulating a list of changes between Nvidia CEO Jensen Huang’s written testimony to the House and Senate ahead of Thursday’s oversight hearing, Politico reported. The Senate version omits his statements that Nvidia complied with all applicable U.S. export-control and national security laws and had an unconditional obligation to do so. The reason for the changes is unclear."
+    },
+    {
+      "id": "mkt:01a23c3d-e214-7bbc-ad74-15393991406d",
+      "time": "2026-12-03 22:10:18",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Polish central bank governor: Polish consumption is also slowing."
+    },
+    {
+      "id": "5257485",
+      "time": "2026-12-03 22:10:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國電信啟動低空新型基礎設施建設工程】2026數智科技生態大會期間，中國電信低空新型基礎設施建設工程正式啟動，中國電信全國飛行服務運營團隊正式成立。記者獲悉，中國電信以城市為重點加快低空基礎設施規模化部署，推動網路、感知、算力與服務平臺協同建設。截至目前，中國電信已常態化運營天津、蘇州等6座城市低空飛行服務中心，累計保障飛行近600萬次，服務運營企業超600家。"
+    },
+    {
+      "id": "mkt:01a23c3d-bd70-7bbc-ad74-0a30f9be1b26",
+      "time": "2026-12-03 22:10:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Polish central bank governor: Poland’s economy has slowed slightly, while the energy shock has not spilled over into the broader economy."
+    },
+    {
+      "id": "5257484",
+      "time": "2026-12-03 22:09:49",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "波蘭央行行長格拉平斯基：波蘭經濟略有放緩。"
+    },
+    {
+      "id": "5257483",
+      "time": "2026-12-03 22:09:19",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "波蘭央行行長格拉平斯基：能源衝擊未蔓延至更廣泛經濟領域。"
+    },
+    {
+      "id": "5257482",
+      "time": "2026-12-03 22:08:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "【普華永道：中國消費市場正步入全新階段】12月3日，普華永道釋出的最新報告《消費市場+：中國成為雙向價值創造與零售創新的全球新樞紐》，認為中國消費市場正步入全新階段，技術創新、消費需求升級以及中外企業深化合作，將日益引領未來的增長格局。報告顯示，中國已從“世界工廠”躍升為推動全球增長的“雙引擎”，既是極具韌性的消費市場，也是零售創新、資本及新商業模式的全球樞紐。報告認為，企業應放眼長遠，超越短期不確定性，融合互補優勢，創造可持續價值。"
+    },
     {
       "id": "5257481",
       "time": "2026-12-03 22:08:20",
@@ -46633,59 +46728,6 @@
         "其他"
       ],
       "text": "科威特軍方證實兩名義大利公民在襲擊中身亡。"
-    },
-    {
-      "id": "mkt:01a21834-3d17-7bbc-ad0d-9cbdb129f49d",
-      "time": "2026-11-26 22:13:26",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bullish",
-        "Brent"
-      ],
-      "text": "【OPEC+ may keep oil output targets unchanged through Q1 2027】OPEC+ may decide at Sunday's meeting to keep current oil output targets unchanged at least through Q1 2027, as the Iran war continues to disrupt exports from its Middle Eastern members, two sources familiar with the matter said. No final decision has been made, and consultations are ongoing."
-    },
-    {
-      "id": "5241087",
-      "time": "2026-11-26 22:12:02",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "歐盟啟動書面程式，以批准國際清算銀行總經理德科斯出任歐洲央行行長。"
-    },
-    {
-      "id": "5241086",
-      "time": "2026-11-26 22:10:50",
-      "tags": [
-        "公司"
-      ],
-      "text": "【王莉與貴州愛茅臺數字科技有限公司技術人員交流座談】 11月25日，茅臺集團黨委副書記、總經理王莉與貴州愛茅臺數字科技有限公司（以下簡稱“數科公司”）技術人員交流座談，傾聽一線心聲、彙集發展良策。王莉圍繞黨建引領、茅臺企業文化、數科公司戰略定位、i茅臺平臺定位、“小茅”IP品牌管理等內容，謀劃發展路徑、明晰工作方向。（貴州茅臺）"
-    },
-    {
-      "id": "mkt:01a21831-0ddb-7bbc-ad0d-95579f7f982c",
-      "time": "2026-11-26 22:09:57",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "【UK diesel demand slumps】Surging oil prices linked to conflicts in the Middle East and Ukraine have driven diesel sales lower in another major European market. UK diesel consumption in October fell 4% YoY to its lowest level for the month since 2009, according to data submitted to JODI. Demand also dropped sharply in Italy, France and Germany. European diesel purchases this year could fall below 2020 levels, the year the COVID-19 pandemic began."
-    },
-    {
-      "id": "5241084",
-      "time": "2026-11-26 22:09:32",
-      "tags": [
-        "其他"
-      ],
-      "text": "Subsea7獲挪威近海合同延期。"
     }
   ]
 }
