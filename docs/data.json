@@ -1,7 +1,187 @@
 {
-  "updated": "2026-12-03 21:27:42",
-  "count": 5409,
+  "updated": "2026-12-03 21:32:04",
+  "count": 5420,
   "items": [
+    {
+      "id": "mkt:01a23c19-e063-7bbc-ad73-0e31e7a11ebc",
+      "time": "2026-12-03 21:30:58",
+      "tags": [
+        "MKT News",
+        "DXY",
+        "Impact bullish"
+      ],
+      "text": "Canada Q3 labor productivity fell 0.6% QoQ, versus a 1.0% increase previously."
+    },
+    {
+      "id": "mkt:01a23c19-d2b5-7bbc-ad73-02a64811798b",
+      "time": "2026-12-03 21:30:54",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Canada | Labor Productivity SA (QoQ) (Q3) | actual -0.6% | previous 1.00%"
+    },
+    {
+      "id": "5257417",
+      "time": "2026-12-03 21:30:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "加拿大太平洋堪薩斯城鐵路公司（CPKC）2026年11月在加拿大境內運輸了304萬噸穀物，共計31058車皮。"
+    },
+    {
+      "id": "5257416",
+      "time": "2026-12-03 21:30:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "FaradayFuture：FFR今日宣佈，公司已向加州某頂尖學區（以下簡稱“該學區”）交付了首批機器人、課程及配套教材，並正式啟動戰略合作，共同推進K-12 Physical AI教育。"
+    },
+    {
+      "id": "5257415",
+      "time": "2026-12-03 21:30:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "加拿大三季度勞動生產率季度環比 -0.6%，前值 1%。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612033946804171",
+      "time": "2026-12-03 21:30:30",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國上週首次申領失業救濟人數為18.1萬人，預估為19.2萬人，前值為18.9萬人。"
+    },
+    {
+      "id": "5257414",
+      "time": "2026-12-03 21:30:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "genuine parts重申2026年調整後每股收益展望。"
+    },
+    {
+      "id": "5257413",
+      "time": "2026-12-03 21:30:09",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國至11月28日當週初請失業金人數 18.1萬人，預期19.5萬人，前值由18.9萬人修正為19.1萬人。"
+    },
+    {
+      "id": "mkt:01a23c19-1769-7bbc-ad72-fcd818908710",
+      "time": "2026-12-03 21:30:06",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy",
+        "DXY",
+        "Impact bullish",
+        "US10Y",
+        "Impact bearish",
+        "EURUSD"
+      ],
+      "text": "The four-week average of U.S. initial jobless claims was 194,000 in the week ended Nov. 28, versus a prior reading revised to 196,500 from 196,000."
+    },
+    {
+      "id": "mkt:01a23c19-16b9-7bbc-ad72-f0016100eb7c",
+      "time": "2026-12-03 21:30:06",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy",
+        "DXY",
+        "Impact bearish",
+        "S&P500",
+        "Impact bullish",
+        "US10Y"
+      ],
+      "text": "U.S. continuing jobless claims rose to 1.73 mln in the week ended Nov. 21, versus 1.72 mln expected. The prior reading was revised to 1.686 mln from 1.697 mln."
+    },
+    {
+      "id": "mkt:01a23c19-15d6-7bbc-ad72-ebdb8fed2fbb",
+      "time": "2026-12-03 21:30:06",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "US Economy",
+        "DXY",
+        "Impact bullish",
+        "US10Y",
+        "Impact bearish",
+        "S&P500",
+        "Impact mixed"
+      ],
+      "text": "U.S. initial jobless claims fell to 181,000 in the week ended Nov. 28, below the 195,000 forecast. The prior week's figure was revised up to 191,000 from 189,000."
+    },
+    {
+      "id": "mkt:01a23c19-08d3-7bbc-ad72-e6ff7b677daa",
+      "time": "2026-12-03 21:30:03",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Continued Jobless Claims (Nov.21) | actual 1730000K | consensus 1720000K | previous 1697000K"
+    },
+    {
+      "id": "mkt:01a23c19-0819-7bbc-ad72-db9bbe002982",
+      "time": "2026-12-03 21:30:02",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Initial Jobless Claims 4-Week Average (Nov.28) | actual 194000K | previous 196000K"
+    },
+    {
+      "id": "mkt:01a23c19-0607-7bbc-ad72-d33e53f73798",
+      "time": "2026-12-03 21:30:02",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Initial Jobless Claims (Nov.28) | actual 181000K | consensus 195000K | previous 189000K"
+    },
+    {
+      "id": "5257412",
+      "time": "2026-12-03 21:29:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "義大利聯合信貸銀行表示，尚未決定是否投票贊成對德國商業銀行管理委員會全體成員的不信任案。"
+    },
+    {
+      "id": "5257411",
+      "time": "2026-12-03 21:28:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "裕信銀行收購德國商業銀行後，將持有後者46.29%的股本和47.64%的投票權。"
+    },
+    {
+      "id": "5257410",
+      "time": "2026-12-03 21:28:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "裕信銀行補充提出召開特別股東大會的請求，議程包括對德國商業銀行全部七名董事會成員進行不信任投票。"
+    },
+    {
+      "id": "5257409",
+      "time": "2026-12-03 21:27:42",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【多國國債攜避險貨幣齊漲 比特幣暴跌引發避險需求】多國國債擴大漲幅，市場對AI或影響加密貨幣的安全性感到擔憂，促使比特幣和銀行股遭遇嚴重拋售，並提升了避險資產的需求。美國10年期國債收益率週四下跌5個基點至5.01%，與此同時，比特幣一度暴跌13.8%，觸及兩年多來最低水平。歐洲債券也跟隨漲勢，德國10年期國債收益率下跌5個基點至3.26%。美元走高，日元和瑞士法郎等其他避險貨幣一併上漲。瑞穗多資產策略師Evelyne Gomez Liechti表示：“市場擔心，先進AI系統可能很快對加密貨幣安全構成威脅，這正在引發避險反應，並支撐債券上漲。”她補充稱，活躍於加密貨幣領域的散戶投資者也參與了“AI交易”。"
+    },
     {
       "id": "mkt:01a23c15-e993-7bbc-ad72-cc6741fcb74d",
       "time": "2026-12-03 21:26:38",
@@ -46303,74 +46483,6 @@
         "宏觀"
       ],
       "text": "巴西財政部長杜裡甘：我們已安排在2027年對稅收優惠進行另一輪審查。"
-    },
-    {
-      "id": "5241012",
-      "time": "2026-11-26 21:31:54",
-      "tags": [
-        "公司",
-        "央行",
-        "焦點",
-        "國際"
-      ],
-      "text": "【知情人士：國際清算銀行總經理德科斯將出任下任歐洲央行行長】據知情人士透露，歐元區多數國家已表態支援巴勃羅·埃爾南德斯·德科斯，他將於明年2月接替克里斯蒂娜·拉加德，出任歐洲央行下一任行長。 兩名知悉磋商情況的人士稱，在週四布魯塞爾峰會上，荷蘭政府表示將支援這位西班牙經濟學家，不再推舉本國候選人克拉斯·諾特。諾特是荷蘭央行前行長，也是此次歐洲央行行長席位僅剩的另一競爭者。 該人選安排還需在週四下午的歐元區各國大使會議上獲得正式認可，之後再由歐盟領導人背書。 其中一位訊息人士表示，荷蘭首相羅布·耶滕已告知其他國家領導人，他“將支援”推舉德科斯的共識方案。"
-    },
-    {
-      "id": "5241011",
-      "time": "2026-11-26 21:31:22",
-      "tags": [
-        "國際"
-      ],
-      "text": "【韓國投資者拋售金融資產 10萬億韓元變現湧入樓市】大量韓國投資者拋售股票、債券、加密資產，套現資金用於購房，該資金規模首次突破10萬億韓元。這股資金流向和韓國政府引導資金進入股市的“資金轉移”政策背道而馳；而留在場內的散戶遭遇股市暴跌。 資料顯示，今年1–10月，韓國申報用於購房的股票、債券、虛擬資產變賣所得資金合計10.0715萬億韓元。 這是該統計口徑開始統計以來，年度累計規模首次突破10萬億韓元。是去年全年（5.8199萬億韓元）的約1.7倍；對比房地產低迷的2022年（1.1199萬億韓元），更是達到近9倍。"
-    },
-    {
-      "id": "mkt:01a2180d-4cb2-7bbc-ad0c-ffbca1ee9d6c",
-      "time": "2026-11-26 21:30:54",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Europe & UK",
-        "EURUSD",
-        "Impact bullish",
-        "DXY",
-        "Impact bearish"
-      ],
-      "text": "The Financial Times reports that Pablo Hernández de Cos will become the next European Central Bank president."
-    },
-    {
-      "id": "5241010",
-      "time": "2026-11-26 21:30:48",
-      "tags": [
-        "公司"
-      ],
-      "text": "【岱勒新材：目前公司應用於人形機器人領域的主要產品為機器人腱繩】有投資者在互動平臺向岱勒新材（300700.SZ）提問，公司有哪些產品和技術能應用於人形機器人領域？目前進展如何。11月26日，公司回答表示，目前公司應用於人形機器人領域的主要產品為機器人腱繩，目前正在國內幾家相關廠商驗證中。"
-    },
-    {
-      "id": "5241009",
-      "time": "2026-11-26 21:30:30",
-      "tags": [
-        "公司"
-      ],
-      "text": "【天馬科技：回覆上交所半年報監管問詢函】天馬科技公告稱，公司就上交所出具的2026年半年度報告資訊披露監管問詢函相關事項進行回覆。2026年上半年公司實現營收31.32億元，同比增長5.34%；歸母淨利潤1232.79萬元，同比下降79.53%。增收不增利主要系收入結構變化，飼料、原料業務收入佔比上升，高毛利的養殖、食品業務收入佔比下降，飼料毛利增量不足以覆蓋養殖及食品業務毛利下滑。其中養殖業務收入1.26億元，同比降69.80%；食品業務收入2.96億元，同比降26.18%；飼料業務收入24.20億元，同比增21.96%；原料銷售業務收入2.75億元，同比增75.64%。"
-    },
-    {
-      "id": "5241008",
-      "time": "2026-11-26 21:30:12",
-      "tags": [
-        "國際"
-      ],
-      "text": "加拿大9月非農就業人數環比增加9700人。"
-    },
-    {
-      "id": "5241007",
-      "time": "2026-11-26 21:28:45",
-      "tags": [
-        "央行",
-        "焦點",
-        "國際"
-      ],
-      "text": "據報道，國際清算銀行總經理德科斯將出任下一任歐洲央行行長。"
     }
   ]
 }

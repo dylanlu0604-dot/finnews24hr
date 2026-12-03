@@ -1,7 +1,187 @@
 {
   "date": "2026-12-03",
-  "count": 379,
+  "count": 397,
   "items": [
+    {
+      "id": "mkt:01a23c19-e063-7bbc-ad73-0e31e7a11ebc",
+      "time": "2026-12-03 21:30:58",
+      "tags": [
+        "MKT News",
+        "DXY",
+        "Impact bullish"
+      ],
+      "text": "Canada Q3 labor productivity fell 0.6% QoQ, versus a 1.0% increase previously."
+    },
+    {
+      "id": "mkt:01a23c19-d2b5-7bbc-ad73-02a64811798b",
+      "time": "2026-12-03 21:30:54",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Canada | Labor Productivity SA (QoQ) (Q3) | actual -0.6% | previous 1.00%"
+    },
+    {
+      "id": "5257417",
+      "time": "2026-12-03 21:30:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "加拿大太平洋堪薩斯城鐵路公司（CPKC）2026年11月在加拿大境內運輸了304萬噸穀物，共計31058車皮。"
+    },
+    {
+      "id": "5257416",
+      "time": "2026-12-03 21:30:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "FaradayFuture：FFR今日宣佈，公司已向加州某頂尖學區（以下簡稱“該學區”）交付了首批機器人、課程及配套教材，並正式啟動戰略合作，共同推進K-12 Physical AI教育。"
+    },
+    {
+      "id": "5257415",
+      "time": "2026-12-03 21:30:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "加拿大三季度勞動生產率季度環比 -0.6%，前值 1%。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612033946804171",
+      "time": "2026-12-03 21:30:30",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國上週首次申領失業救濟人數為18.1萬人，預估為19.2萬人，前值為18.9萬人。"
+    },
+    {
+      "id": "5257414",
+      "time": "2026-12-03 21:30:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "genuine parts重申2026年調整後每股收益展望。"
+    },
+    {
+      "id": "5257413",
+      "time": "2026-12-03 21:30:09",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國至11月28日當週初請失業金人數 18.1萬人，預期19.5萬人，前值由18.9萬人修正為19.1萬人。"
+    },
+    {
+      "id": "mkt:01a23c19-1769-7bbc-ad72-fcd818908710",
+      "time": "2026-12-03 21:30:06",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy",
+        "DXY",
+        "Impact bullish",
+        "US10Y",
+        "Impact bearish",
+        "EURUSD"
+      ],
+      "text": "The four-week average of U.S. initial jobless claims was 194,000 in the week ended Nov. 28, versus a prior reading revised to 196,500 from 196,000."
+    },
+    {
+      "id": "mkt:01a23c19-16b9-7bbc-ad72-f0016100eb7c",
+      "time": "2026-12-03 21:30:06",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy",
+        "DXY",
+        "Impact bearish",
+        "S&P500",
+        "Impact bullish",
+        "US10Y"
+      ],
+      "text": "U.S. continuing jobless claims rose to 1.73 mln in the week ended Nov. 21, versus 1.72 mln expected. The prior reading was revised to 1.686 mln from 1.697 mln."
+    },
+    {
+      "id": "mkt:01a23c19-15d6-7bbc-ad72-ebdb8fed2fbb",
+      "time": "2026-12-03 21:30:06",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "US Economy",
+        "DXY",
+        "Impact bullish",
+        "US10Y",
+        "Impact bearish",
+        "S&P500",
+        "Impact mixed"
+      ],
+      "text": "U.S. initial jobless claims fell to 181,000 in the week ended Nov. 28, below the 195,000 forecast. The prior week's figure was revised up to 191,000 from 189,000."
+    },
+    {
+      "id": "mkt:01a23c19-08d3-7bbc-ad72-e6ff7b677daa",
+      "time": "2026-12-03 21:30:03",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Continued Jobless Claims (Nov.21) | actual 1730000K | consensus 1720000K | previous 1697000K"
+    },
+    {
+      "id": "mkt:01a23c19-0819-7bbc-ad72-db9bbe002982",
+      "time": "2026-12-03 21:30:02",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Initial Jobless Claims 4-Week Average (Nov.28) | actual 194000K | previous 196000K"
+    },
+    {
+      "id": "mkt:01a23c19-0607-7bbc-ad72-d33e53f73798",
+      "time": "2026-12-03 21:30:02",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Initial Jobless Claims (Nov.28) | actual 181000K | consensus 195000K | previous 189000K"
+    },
+    {
+      "id": "5257412",
+      "time": "2026-12-03 21:29:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "義大利聯合信貸銀行表示，尚未決定是否投票贊成對德國商業銀行管理委員會全體成員的不信任案。"
+    },
+    {
+      "id": "5257411",
+      "time": "2026-12-03 21:28:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "裕信銀行收購德國商業銀行後，將持有後者46.29%的股本和47.64%的投票權。"
+    },
+    {
+      "id": "5257410",
+      "time": "2026-12-03 21:28:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "裕信銀行補充提出召開特別股東大會的請求，議程包括對德國商業銀行全部七名董事會成員進行不信任投票。"
+    },
+    {
+      "id": "5257409",
+      "time": "2026-12-03 21:27:42",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【多國國債攜避險貨幣齊漲 比特幣暴跌引發避險需求】多國國債擴大漲幅，市場對AI或影響加密貨幣的安全性感到擔憂，促使比特幣和銀行股遭遇嚴重拋售，並提升了避險資產的需求。美國10年期國債收益率週四下跌5個基點至5.01%，與此同時，比特幣一度暴跌13.8%，觸及兩年多來最低水平。歐洲債券也跟隨漲勢，德國10年期國債收益率下跌5個基點至3.26%。美元走高，日元和瑞士法郎等其他避險貨幣一併上漲。瑞穗多資產策略師Evelyne Gomez Liechti表示：“市場擔心，先進AI系統可能很快對加密貨幣安全構成威脅，這正在引發避險反應，並支撐債券上漲。”她補充稱，活躍於加密貨幣領域的散戶投資者也參與了“AI交易”。"
+    },
     {
       "id": "mkt:01a23c15-e993-7bbc-ad72-cc6741fcb74d",
       "time": "2026-12-03 21:26:38",
