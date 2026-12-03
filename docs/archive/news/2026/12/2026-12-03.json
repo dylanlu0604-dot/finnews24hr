@@ -1,7 +1,112 @@
 {
   "date": "2026-12-03",
-  "count": 348,
+  "count": 359,
   "items": [
+    {
+      "id": "5257396",
+      "time": "2026-12-03 21:13:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：俄羅斯媒體稱被美方拘留的俄羅斯記者並無過錯，這是針對俄媒施壓鏈條中的又一環節。"
+    },
+    {
+      "id": "mkt:01a23c08-c577-7bbc-ad72-8e90b226c623",
+      "time": "2026-12-03 21:12:17",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "【Trump denies plans to replace Hegseth】Trump called a Washington Post report that he was seeking to replace Defense Secretary Pete Hegseth false and baseless, saying the paper had not asked him for comment. He praised Hegseth as smart, tough and strongly patriotic, saying he was well suited to the job. Trump said the U.S. had won the war in Venezuela in one day, was hitting Iran hard and enforcing what he called the best blockade in naval history without using major force. He said the conflict could end quickly and that he was very pleased with Hegseth’s performance."
+    },
+    {
+      "id": "mkt:01a23c08-bb03-7bbc-ad72-819e96091eef",
+      "time": "2026-12-03 21:12:14",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bearish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "U.S. President Trump reiterated that he could end the Iran war quickly."
+    },
+    {
+      "id": "mkt:01a23c08-7e7b-7bbc-ad72-7f0a7b432fb7",
+      "time": "2026-12-03 21:11:59",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish"
+      ],
+      "text": "WTI crude fell below $85/bbl, down 2.77% on the day."
+    },
+    {
+      "id": "mkt:01a23c07-fe9b-7bbc-ad72-750eda25db36",
+      "time": "2026-12-03 21:11:26",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "【Spot gold extends intraday gains to 3%】Spot gold is up 3.00% on the day at $3,770.62 an ounce."
+    },
+    {
+      "id": "5257395",
+      "time": "2026-12-03 21:11:25",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期金突破3800美元/盎司，日內漲3.32%。"
+    },
+    {
+      "id": "5257394",
+      "time": "2026-12-03 21:11:06",
+      "tags": [
+        "市場"
+      ],
+      "text": "現貨黃金日內漲3%，現報3770.42美元/盎司。"
+    },
+    {
+      "id": "5257393",
+      "time": "2026-12-03 21:11:06",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金突破3770美元/盎司，日內漲3.00%。"
+    },
+    {
+      "id": "5257392",
+      "time": "2026-12-03 21:10:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "加拿大帝國商業銀行高管表示，該行正在投資先進的人工智慧安全能力；相關投入已納入該行中個位數的費用指引中。"
+    },
+    {
+      "id": "5257391",
+      "time": "2026-12-03 21:10:52",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "WTI原油失守85美元/桶，日內跌2.31%。"
+    },
+    {
+      "id": "mkt:01a23c07-33db-7bbc-ad72-6a4703cfe3fb",
+      "time": "2026-12-03 21:10:34",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: I am very satisfied with Hegseth's performance."
+    },
     {
       "id": "mkt:01a23c06-ed4d-7bbc-ad72-67d5a7467bcd",
       "time": "2026-12-03 21:10:16",

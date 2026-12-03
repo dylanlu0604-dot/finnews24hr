@@ -1,7 +1,112 @@
 {
-  "updated": "2026-12-03 21:11:09",
-  "count": 5404,
+  "updated": "2026-12-03 21:15:15",
+  "count": 5410,
   "items": [
+    {
+      "id": "5257396",
+      "time": "2026-12-03 21:13:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：俄羅斯媒體稱被美方拘留的俄羅斯記者並無過錯，這是針對俄媒施壓鏈條中的又一環節。"
+    },
+    {
+      "id": "mkt:01a23c08-c577-7bbc-ad72-8e90b226c623",
+      "time": "2026-12-03 21:12:17",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "【Trump denies plans to replace Hegseth】Trump called a Washington Post report that he was seeking to replace Defense Secretary Pete Hegseth false and baseless, saying the paper had not asked him for comment. He praised Hegseth as smart, tough and strongly patriotic, saying he was well suited to the job. Trump said the U.S. had won the war in Venezuela in one day, was hitting Iran hard and enforcing what he called the best blockade in naval history without using major force. He said the conflict could end quickly and that he was very pleased with Hegseth’s performance."
+    },
+    {
+      "id": "mkt:01a23c08-bb03-7bbc-ad72-819e96091eef",
+      "time": "2026-12-03 21:12:14",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bearish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "U.S. President Trump reiterated that he could end the Iran war quickly."
+    },
+    {
+      "id": "mkt:01a23c08-7e7b-7bbc-ad72-7f0a7b432fb7",
+      "time": "2026-12-03 21:11:59",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish"
+      ],
+      "text": "WTI crude fell below $85/bbl, down 2.77% on the day."
+    },
+    {
+      "id": "mkt:01a23c07-fe9b-7bbc-ad72-750eda25db36",
+      "time": "2026-12-03 21:11:26",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "【Spot gold extends intraday gains to 3%】Spot gold is up 3.00% on the day at $3,770.62 an ounce."
+    },
+    {
+      "id": "5257395",
+      "time": "2026-12-03 21:11:25",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期金突破3800美元/盎司，日內漲3.32%。"
+    },
+    {
+      "id": "5257394",
+      "time": "2026-12-03 21:11:06",
+      "tags": [
+        "市場"
+      ],
+      "text": "現貨黃金日內漲3%，現報3770.42美元/盎司。"
+    },
+    {
+      "id": "5257393",
+      "time": "2026-12-03 21:11:06",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金突破3770美元/盎司，日內漲3.00%。"
+    },
+    {
+      "id": "5257392",
+      "time": "2026-12-03 21:10:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "加拿大帝國商業銀行高管表示，該行正在投資先進的人工智慧安全能力；相關投入已納入該行中個位數的費用指引中。"
+    },
+    {
+      "id": "5257391",
+      "time": "2026-12-03 21:10:52",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "WTI原油失守85美元/桶，日內跌2.31%。"
+    },
+    {
+      "id": "mkt:01a23c07-33db-7bbc-ad72-6a4703cfe3fb",
+      "time": "2026-12-03 21:10:34",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: I am very satisfied with Hegseth's performance."
+    },
     {
       "id": "mkt:01a23c06-ed4d-7bbc-ad72-67d5a7467bcd",
       "time": "2026-12-03 21:10:16",
@@ -46261,48 +46366,6 @@
         "公司"
       ],
       "text": "【長園集團：證券虛假陳述責任糾紛案被髮回重審】長園集團公告稱，山東至博訴公司證券虛假陳述責任糾紛二審獲廣東省高院裁定：撤銷深圳中院一審判決，本案發回深圳中院重審。該案一審曾判令公司向山東至博支付賠償款3.45億元，公司已按一審判決支付該款項，目前將與山東至博協商處理已付賠償款。本案處於發回重審階段，公司暫無法準確判斷對當期損益的影響金額。"
-    },
-    {
-      "id": "5240986",
-      "time": "2026-11-26 21:15:01",
-      "tags": [
-        "國際"
-      ],
-      "text": "官方表示，英國和歐盟尚未就退出新協議的違約金達成一致。"
-    },
-    {
-      "id": "mkt:01a217fe-037e-7bbc-ad0c-c6e06604af7e",
-      "time": "2026-11-26 21:14:12",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "【Hoax bomb threat at UK naval headquarters】Police responded to a bomb threat made by phone at the Royal Navy’s HMS Excellent training base on Whale Island in Portsmouth, Sky News reported. The alert is believed to have been lifted, with no dangerous items apparently found. Military personnel and local police attended, and an investigation is ongoing."
-    },
-    {
-      "id": "5240985",
-      "time": "2026-11-26 21:13:49",
-      "tags": [
-        "公司"
-      ],
-      "text": "帝國品牌股價漲幅擴大至18%，奧馳亞集團考慮發出收購要約。"
-    },
-    {
-      "id": "5240984",
-      "time": "2026-11-26 21:12:38",
-      "tags": [
-        "其他"
-      ],
-      "text": "【我國發布全球首個高效靈活燃煤發電技術】今天，我國自主研發的全球首個新型高效靈活燃煤發電技術成功釋出，多項核心指標達到國際領先水平。專案是我國重大技術裝備示範專案。應用這一新技術後，相較傳統機組，新機組最低可降至額定負荷15%穩定執行，全程無需燒油助燃；可精準跟隨電網峰谷波動，適配大規模新能源併網消納需求。（央視新聞）"
-    },
-    {
-      "id": "5240982",
-      "time": "2026-11-26 21:11:15",
-      "tags": [
-        "其他"
-      ],
-      "text": "宏安集團上半年收入為6900萬港元。"
     }
   ]
 }
