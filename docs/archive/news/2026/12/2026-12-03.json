@@ -1,7 +1,167 @@
 {
   "date": "2026-12-03",
-  "count": 330,
+  "count": 348,
   "items": [
+    {
+      "id": "mkt:01a23c06-ed4d-7bbc-ad72-67d5a7467bcd",
+      "time": "2026-12-03 21:10:16",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "U.S. President Trump said a Washington Post report that he was considering replacing Defense Secretary Hegseth was false and completely unfounded."
+    },
+    {
+      "id": "5257390",
+      "time": "2026-12-03 21:09:56",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "特朗普重申，他可以很快結束伊朗戰爭。"
+    },
+    {
+      "id": "mkt:01a23c06-491d-7bbc-ad72-5bc3626da1a0",
+      "time": "2026-12-03 21:09:34",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "U.S. President Trump denied plans to oust Defense Secretary Hegseth."
+    },
+    {
+      "id": "5257389",
+      "time": "2026-12-03 21:09:32",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "特朗普：《華盛頓郵報》關於我打算替換皮特·赫格塞思的宣告是虛假的，完全沒有根據。"
+    },
+    {
+      "id": "5257388",
+      "time": "2026-12-03 21:09:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：《華盛頓郵報》報道不實。"
+    },
+    {
+      "id": "5257387",
+      "time": "2026-12-03 21:09:03",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "特朗普：我對皮特·赫格塞斯的工作非常滿意。"
+    },
+    {
+      "id": "5257386",
+      "time": "2026-12-03 21:08:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：烏克蘭對盧甘斯克地區俄方控制區發動襲擊，造成兩人死亡。"
+    },
+    {
+      "id": "mkt:01a23c05-a0de-7bbc-ad72-518e32a15a6d",
+      "time": "2026-12-03 21:08:51",
+      "tags": [
+        "MKT News",
+        "Important",
+        "EURUSD"
+      ],
+      "text": "【Ukraine to switch hryvnia exchange-rate reference currency from dollar to euro】Ukraine has begun implementing a plan to switch the reference currency for the hryvnia’s official exchange rate from the U.S. dollar to the euro, the central bank said Thursday, citing closer economic ties with the EU. The change could take effect no earlier than H2 2027, once operational and technical preparations are complete. The central bank will announce the date in advance, saying the euro better reflects Ukraine’s economic structure and could improve the effectiveness of its foreign-exchange policy."
+    },
+    {
+      "id": "5257385",
+      "time": "2026-12-03 21:08:26",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "GE Vernova執行長在高盛會議上表示，到2027年底，該公司預計至少有150吉瓦的燃氣發電產能處於合同鎖定狀態。"
+    },
+    {
+      "id": "5257384",
+      "time": "2026-12-03 21:08:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "GE Vernova執行長預計，公司總訂單積壓金額明年將至少增至2500億美元。"
+    },
+    {
+      "id": "mkt:01a23c04-9e2f-7bbc-ad72-4d3ee8d83224",
+      "time": "2026-12-03 21:07:45",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "New York gold futures jumped 3.00% intraday to $3,789.90/oz."
+    },
+    {
+      "id": "5257383",
+      "time": "2026-12-03 21:07:29",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "黃金連續主力合約日內漲3%，現報809.16元。"
+    },
+    {
+      "id": "5257382",
+      "time": "2026-12-03 21:07:28",
+      "tags": [
+        "市場"
+      ],
+      "text": "紐約期金日內漲3%，現報3790.14美元/盎司。"
+    },
+    {
+      "id": "5257381",
+      "time": "2026-12-03 21:07:28",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期金突破3790美元/盎司，日內漲3.01%。"
+    },
+    {
+      "id": "5257380",
+      "time": "2026-12-03 21:07:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【破世界紀錄！張展碩問鼎短池世錦賽男子400米自由泳】在剛剛結束的2026年世界短池游泳錦標賽男子400米自由泳決賽中，中國選手張展碩以3分31秒81破世界紀錄並奪得冠軍。這是中國隊本屆賽事第二枚金牌。"
+    },
+    {
+      "id": "mkt:01a23c03-e411-7bbc-ad72-44fe83208f14",
+      "time": "2026-12-03 21:06:57",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Shanghai Stock Exchange questions Cambridge Technology on 1.52 bln yuan acquisition of 20% stake in Suzhou Dingxin】The Shanghai Stock Exchange issued an inquiry letter on Cambridge Technology’s planned 1.52 bln yuan purchase of a 20% stake in Suzhou Dingxin from Yongding. Its stake would rise to 20.5525% after the deal. The exchange requested further disclosure on the deal’s necessity and funding, the target’s business and financials, valuation, performance conditions and other terms."
+    },
+    {
+      "id": "5257379",
+      "time": "2026-12-03 21:06:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "【雄安國貿·凱德中心首批品牌簽約，預計明年三季度開業】據凱德投資訊息，12月3日，雄安國貿·凱德中心首批入駐品牌集中籤約。雄安國貿·凱德中心位於雄安新區總部區TOD綜合體內，總建築面積約15.8萬平方米，包括地上7層商業及地下1層城市通廊商業。中國雄安集團雄商置業公司負責專案投資、開發與建設，新加坡凱德投資負責資產規劃、開業籌備、商業運營及資產管理。目前裝修及招商工作同步推進，預計2027年第三季度正式開業，首店佔比50%。"
+    },
+    {
+      "id": "5257378",
+      "time": "2026-12-03 21:06:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【劍橋科技：收上交所問詢函 涉15.2億元收購永鼎股份所持蘇州鼎芯20%股權事項】劍橋科技(603083.SH)公告稱，公司收到上交所關於購買股權資產事項的問詢函。公司擬以15.2億元受讓永鼎股份所持蘇州鼎芯20%股權，交易完成後持股20.5525%。上交所要求公司就交易必要性及資金安排、標的公司業務財務情況、估值合理性、業績條件及其他交易安排等四方面事項進一步補充披露。"
+    },
     {
       "id": "5257377",
       "time": "2026-12-03 21:05:50",
