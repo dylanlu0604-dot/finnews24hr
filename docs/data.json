@@ -1,7 +1,253 @@
 {
-  "updated": "2026-12-03 21:02:52",
-  "count": 5372,
+  "updated": "2026-12-03 21:07:06",
+  "count": 5393,
   "items": [
+    {
+      "id": "5257377",
+      "time": "2026-12-03 21:05:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "【印尼總統稱發現價值逾2000億美元稀土資源】印度尼西亞總統普拉博沃12月3日說，印尼近期發現價值超過2000億美元的稀土資源。印尼希望藉助新亞洲論壇吸引國際資本，推動關鍵礦產開發和產業鏈升級。（新華財經）"
+    },
+    {
+      "id": "5257376",
+      "time": "2026-12-03 21:04:59",
+      "tags": [
+        "公司"
+      ],
+      "text": "英國石油公司：剩餘深水地平線漏油事件相關義務的支付款項將繼續透過營運資金體現在經營現金流中。"
+    },
+    {
+      "id": "5257375",
+      "time": "2026-12-03 21:04:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST洲際：董事會審議透過續聘會計師事務所議案，7票全票同意】ST洲際公告，公司第十四屆董事會第十六次會議於2026年12月3日召開，應到董事7名，實到董事7名，會議審議透過《關於續聘會計師事務所的議案》，表決結果為7票同意、0票反對、0票棄權，該議案尚需提交公司2026年第四次臨時股東會審議。會議同時審議透過《關於召開2026年第四次臨時股東會的議案》，定於2026年12月28日下午15:00召開2026年第四次臨時股東會。"
+    },
+    {
+      "id": "5257374",
+      "time": "2026-12-03 21:03:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "英國石油公司：2026年第四季度用於州政府和解的10億美元信託基金將用於短期投資。"
+    },
+    {
+      "id": "mkt:01a23c01-1fc3-7bbc-ad72-3a3d5fcc21f7",
+      "time": "2026-12-03 21:03:56",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "CPX.TO",
+        "Impact bullish"
+      ],
+      "text": "Apollo Global Management and CPP Investments will acquire Canadian power producer Capital Power for C$85 per share."
+    },
+    {
+      "id": "mkt:01a23c00-e8ac-7bbc-ad72-3695296a1083",
+      "time": "2026-12-03 21:03:42",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Mexico’s security minister: Five sitting mayors arrested in extortion probe."
+    },
+    {
+      "id": "5257373",
+      "time": "2026-12-03 21:03:38",
+      "tags": [
+        "市場"
+      ],
+      "text": "德國10年期國債收益率延續跌勢，最新下跌6個基點至3.25%。"
+    },
+    {
+      "id": "5257372",
+      "time": "2026-12-03 21:03:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "伯克希爾·哈撒韋合作伙伴將向Digital Realty出售股份。"
+    },
+    {
+      "id": "mkt:01a23c00-96e2-7bbc-ad72-2adf8d70ac06",
+      "time": "2026-12-03 21:03:21",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Changhong unveils 32 partnership opportunities at Mianyang SOE event】A China industry-research matchmaking event for central and provincial SOEs was held in Mianyang on Dec. 3, 2026, alongside a dedicated session for Changhong Group. Changhong presented 32 partnership opportunities to SOEs and private investors, including 12 innovation projects targeting joint development of an advanced computing center and an AI agent factory, as well as work on bottleneck technologies such as FLASH radiotherapy equipment and quantum precision measurement."
+    },
+    {
+      "id": "mkt:01a23c00-3169-7bbc-ad72-23d6a78cdc63",
+      "time": "2026-12-03 21:02:55",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Several visiting Syrian officers killed in accident at Saudi naval camp】Syria’s transitional government Defense Ministry said several visiting Syrian officers were killed and others injured in an accident at a Saudi naval camp during military exercises on the morning of the 3rd. A Syrian delegation was at the camp to observe training under a bilateral military cooperation agreement."
+    },
+    {
+      "id": "mkt:01a23bff-7b2e-7bbc-ad72-1e61a9deace8",
+      "time": "2026-12-03 21:02:08",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "【Spot gold's intraday gain reaches $100】Spot gold is up $100 on the day at $3,760.62/oz, a gain of 2.73%."
+    },
+    {
+      "id": "mkt:01a23bff-4b37-7bbc-ad72-127828501508",
+      "time": "2026-12-03 21:01:56",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Europe & UK",
+        "Brent",
+        "Impact bullish",
+        "DAX",
+        "Impact bearish"
+      ],
+      "text": "【European power prices top €800/MWh as weak wind accelerates gas stock depletion】Low wind has pushed European countries to rely more heavily on costly fossil-fuel power, with German gas-fired generation at a 10-month high. As Europe enters colder months, gas inventories are at historic lows and being depleted at the fastest pace in a decade. Mild weather and strong winds are needed to sustain supply through winter and into spring. Hourly power prices have topped €800/MWh in parts of Germany, the Netherlands and Poland. Danish utility Norlys said near-calm conditions across Europe had forced generators to burn gas and keep costly coal plants running."
+    },
+    {
+      "id": "5257371",
+      "time": "2026-12-03 21:01:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿波羅基金與加拿大養老金計劃投資委員會將以每股85加元的價格收購Capital Power。"
+    },
+    {
+      "id": "5257370",
+      "time": "2026-12-03 21:01:24",
+      "tags": [
+        "市場"
+      ],
+      "text": "波羅的海乾散貨運價指數上漲2.83%，至3229點。"
+    },
+    {
+      "id": "mkt:01a23bfe-b759-7bbc-ad72-0a5d479c3d2c",
+      "time": "2026-12-03 21:01:18",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukraine’s central bank said changing the reference currency would not alter the current exchange-rate regime or the basic principles of foreign-exchange policy."
+    },
+    {
+      "id": "mkt:01a23bfe-9636-7bbc-ad72-013c7a15b380",
+      "time": "2026-12-03 21:01:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukraine's central bank: The adjustment could take effect as early as H2 2027."
+    },
+    {
+      "id": "5257369",
+      "time": "2026-12-03 21:01:06",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "烏克蘭央行：已開始實施從美元轉向歐元作為主要參考貨幣的計劃。"
+    },
+    {
+      "id": "mkt:01a23bfe-7b8b-7bbc-ad71-fe7453a1a8ca",
+      "time": "2026-12-03 21:01:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukraine's central bank: The decision will support Ukraine's European integration process."
+    },
+    {
+      "id": "5257368",
+      "time": "2026-12-03 21:00:50",
+      "tags": [
+        "宏觀",
+        "市場",
+        "焦點"
+      ],
+      "text": "【12月3日《新聞聯播》主要內容】今天《新聞聯播》主要內容有：1、【勇毅前行開新局——2026年中國經濟回望】加快建設先進製造業叢集 拓展中國製造新優勢；2、攜手推動構建人類命運共同體——習近平主席覆信“讀懂中國之友”引發與會嘉賓熱烈反響；3、《二十大以來重要文獻選編》中冊出版發行；4、王滬寧陪同朝鮮勞動黨總書記、國務委員長金正恩訪問天津；5、中央軍委印發《關於加強和改進選人用人工作的若干措施》；6、我國機械工業持續向新向優 量質齊升；7、中老鐵路開通五年 “黃金大通道”效應持續顯現；8、我國國際安全執法合作取得紮實成效；9、國務院新聞辦舉行“新徵程上的奮鬥者”中外記者見面會；10、今年1—10月我國軟體業務收入同比增長8.1%；11、今年1—11月全國二手房交易同比增長11.7%； 12、國務院國資委成立第四批中央企業創新聯合體；13、民政部部署做好歲末年初困難群眾兜底保障工作；14、《2026年黃巖島海域生態環境狀況調查評估報告》釋出； 15、“應急使命·2026”大灣區超高層建築火災撲救演習舉行；16、第四屆中國僑智發展大會在福州開幕；17、電影文化嘉年華在山東青島舉辦；18、俄稱擊落超1600架無人機 烏稱德駐烏大使館遭襲擊；19、塞普勒斯稱希望英國主權軍事基地撤出；20、最強厄爾尼諾將至少持續至明年3月； 21、美交通部長承認監管失職致全美停飛。"
+    },
+    {
+      "id": "mkt:01a23bfe-1215-7bbc-ad71-f742c4431cb0",
+      "time": "2026-12-03 21:00:36",
+      "tags": [
+        "MKT News",
+        "Important",
+        "EURUSD",
+        "Impact bullish",
+        "DXY",
+        "Impact bearish"
+      ],
+      "text": "Ukraine's central bank has begun implementing a plan to shift its primary reference currency from the U.S. dollar to the euro."
+    },
+    {
+      "id": "5257367",
+      "time": "2026-12-03 21:00:31",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金突破3760美元/盎司，日內漲2.75%。"
+    },
+    {
+      "id": "mkt:01a23bfd-a6ef-7bbc-ad71-ee1cd534f15f",
+      "time": "2026-12-03 21:00:08",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Precious Metals",
+        "Energy",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "Impact bearish"
+      ],
+      "text": "China’s domestic futures were mostly lower at the start of the night session. Fuel oil fell more than 3%, low-sulfur fuel oil (LU) nearly 3%, and SC crude oil and asphalt more than 2%. No. 20 rubber, styrene (EB), palm oil and pulp fell more than 1%. Shanghai silver rose more than 4% and gold more than 2%."
+    },
+    {
+      "id": "5257366",
+      "time": "2026-12-03 21:00:05",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "白銀連續主力合約日內漲4%，現報11068.00元。"
+    },
+    {
+      "id": "mkt:01a23bfd-9a19-7bbc-ad71-e3fe4241db2f",
+      "time": "2026-12-03 21:00:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Russia's central bank gold and foreign exchange reserves fell to $678.1 bln in the week ended Nov. 27, from $699.4 bln."
+    },
+    {
+      "id": "5257365",
+      "time": "2026-12-03 21:00:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "【國內期貨夜盤開盤】鈀連續漲11.03%，鉑連續漲6.59%，白銀連續漲4.22%，燃料油連續跌3.17%，低硫燃料油連續跌2.65%。"
+    },
+    {
+      "id": "mkt:01a23bfd-8bff-7bbc-ad71-dcf5097a105f",
+      "time": "2026-12-03 21:00:01",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "Russia | International Reserves (Nov.27) | actual 678100000000B | previous 699400000000B"
+    },
     {
       "id": "5257364",
       "time": "2026-12-03 20:59:39",
@@ -45956,52 +46202,6 @@
         "國際"
       ],
       "text": "以色列警方稱，以軍特種部隊夜間在約旦河西岸城市納布盧斯突襲行動中逮捕了一名巴勒斯坦民族權力機構警察。"
-    },
-    {
-      "id": "5240972",
-      "time": "2026-11-26 21:06:48",
-      "tags": [
-        "其他"
-      ],
-      "text": "【呂武欽已任公安部副部長】11月26日從公安部網站“機構設定”欄目獲悉：呂武欽已任公安部副部長。呂武欽，男，漢族，1967年9月生，大學學歷，中共黨員，現任公安部黨委委員、副部長，副總警監警銜。"
-    },
-    {
-      "id": "mkt:01a217f5-7d27-7bbc-ad0c-ad89c70a378f",
-      "time": "2026-11-26 21:04:53",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "FIFA confirmed it was hit by a cyberattack."
-    },
-    {
-      "id": "5240970",
-      "time": "2026-11-26 21:04:32",
-      "tags": [
-        "焦點",
-        "國際"
-      ],
-      "text": "【科威特軍方：重要設施遭伊朗襲擊 4人受傷】科威特國防部官方發言人阿爾阿特萬表示，科威特武裝部隊當天在科威特領空內發現多架敵對無人機，並已採取應對措施。宣告稱，此次來自伊朗的行為針對了某重要設施，導致彈片墜落，造成4人受傷，其中包括1名科威特公民、2名義大利公民和1名巴基斯坦公民。傷者已被送往醫院接受必要治療，襲擊還造成了財產損失。"
-    },
-    {
-      "id": "mkt:01a217f4-b398-7bbc-ad0c-a30b89b5ed2d",
-      "time": "2026-11-26 21:04:02",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Brent",
-        "Impact bullish",
-        "XAUUSD",
-        "DXY"
-      ],
-      "text": "【Kuwait military says Iranian attack on key facility injures four】Kuwait’s armed forces detected multiple hostile drones in its airspace and took countermeasures, a Defense Ministry spokesman said. An Iranian attack on a key facility caused falling shrapnel to injure four people — one Kuwaiti, two Italians and one Pakistani — and damage property. The injured were taken to hospital."
-    },
-    {
-      "id": "5240969",
-      "time": "2026-11-26 21:03:28",
-      "tags": [
-        "市場"
-      ],
-      "text": "波羅的海海岬型運價指數上漲1.85%，至每日42747美元。"
     }
   ]
 }
