@@ -1,7 +1,104 @@
 {
-  "updated": "2026-12-03 21:23:11",
-  "count": 5402,
+  "updated": "2026-12-03 21:27:42",
+  "count": 5409,
   "items": [
+    {
+      "id": "mkt:01a23c15-e993-7bbc-ad72-cc6741fcb74d",
+      "time": "2026-12-03 21:26:38",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "A Russian Foreign Ministry spokesperson said U.S. consular offices had denied visas to six TASS employees over the past two years and asked them “provocative questions” during visa interviews."
+    },
+    {
+      "id": "5257408",
+      "time": "2026-12-03 21:26:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "Stellantis削減固定成本的舉措是在現有成本計劃之外的額外行動。"
+    },
+    {
+      "id": "mkt:01a23c15-3f37-7bbc-ad72-c2d156c79409",
+      "time": "2026-12-03 21:25:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Russian journalists in the United States have faced systematic harassment, and intelligence agencies are also pressuring them, a Russian Foreign Ministry spokeswoman said."
+    },
+    {
+      "id": "5257407",
+      "time": "2026-12-03 21:25:29",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【俄總統新聞秘書批評英法領導人有意延長俄烏衝突】俄羅斯總統新聞秘書佩斯科夫3日批評說，有通話記錄顯示，法國總統馬克龍和英國首相伯納姆意圖延長烏克蘭衝突，同時“營造出對和平談判感興趣的假象”。佩斯科夫在當天舉行的新聞釋出會上說，根據社交媒體曝光的一份通話記錄，馬克龍和伯納姆談到“想要從俄羅斯手中奪取克里米亞和加里寧格勒，並剝奪俄羅斯進入地中海的通道”。佩斯科夫認為，從通話記錄中可以看出，馬克龍和伯納姆都不希望在2029年之前實現和平。據塔斯社當天報道，一份據稱是法國總統馬克龍與英國首相伯納姆的通話記錄在社交媒體上流傳，兩人討論了對俄實施封鎖、切斷俄通往歐洲的海上通道等內容。英國廣播公司3日報道，英國首相府發言人表示，在俄羅斯傳播的伯納姆和馬克龍的通話記錄是偽造的。這位發言人說，英國首相與世界其他國家領導人所有會談的訊息都會發布在英國政府網站上。法國政府尚未對這份通話記錄的真實性作出表態。（新華社）"
+    },
+    {
+      "id": "5257406",
+      "time": "2026-12-03 21:25:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2025年上海體育產業統計資料釋出】12月3日，2026上海國際賽事文化及體育用品博覽會在上海世博展覽館開幕。開幕式上，2025年上海體育產業統計資料釋出。2025年上海市體育產業總規模（總產出）為3361.98億元，增加值為1108.42億元，佔當年全市GDP比重2.0%。（新華社）"
+    },
+    {
+      "id": "5257405",
+      "time": "2026-12-03 21:24:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍：擊斃2名10月7日潛入以色列的哈馬斯指揮官。"
+    },
+    {
+      "id": "mkt:01a23c13-d620-7bbc-ad72-bccc7144e27b",
+      "time": "2026-12-03 21:24:22",
+      "tags": [
+        "MKT News",
+        "DXY",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "Russian Foreign Ministry spokeswoman: Russia will be forced to apply the principle of reciprocity if Washington does not immediately release a reporter from Russia’s Channel One."
+    },
+    {
+      "id": "mkt:01a23c13-7bda-7bbc-ad72-b260645f875e",
+      "time": "2026-12-03 21:23:59",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish"
+      ],
+      "text": "WTI crude falls 3% intraday to $84.78 a barrel."
+    },
+    {
+      "id": "5257404",
+      "time": "2026-12-03 21:23:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯外交部發言人表示，如果華盛頓不立即釋放俄羅斯第一頻道記者，俄羅斯將被迫遵循對等原則。"
+    },
+    {
+      "id": "5257403",
+      "time": "2026-12-03 21:23:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "Stellantis執行長表示，公司將專注於降低固定成本。"
+    },
+    {
+      "id": "5257402",
+      "time": "2026-12-03 21:22:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "【河南購車補貼最新通知來了】12月3日，記者從省商務廳瞭解到，2026“樂享河南”汽車購新補貼申請即將截止。據瞭解，申請材料的補正截止時間為2026年12月9日，逾期未提交補貼申請補正材料或提交補正材料仍不齊全、不符合要求的，將無法享受補貼。（大河財立方）"
+    },
     {
       "id": "5257401",
       "time": "2026-12-03 21:20:16",
@@ -46274,44 +46371,6 @@
         "國際"
       ],
       "text": "據報道，國際清算銀行總經理德科斯將出任下一任歐洲央行行長。"
-    },
-    {
-      "id": "5241004",
-      "time": "2026-11-26 21:27:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "【我國科研團隊研製出新型智慧纖維 識別準確率100%】據中國科學技術大學訊息，該校教授傅堯團隊面向具身智慧與綠色可持續發展的雙重需求，創制出兼具高強韌性、穩定離子傳導和低洩漏特徵的生物基智慧纖維，並融合深度學習實現複雜人體動作的精準識別，為發展綠色、高效能智慧感知材料提供了新思路。相關成果近日線上發表於學術期刊《先進材料》。由該纖維構建的柔性感測織物在連續效能測試中表現出穩定的訊號響應。在體感互動場景中，感測織物可實時採集人體運動訊號並實現無線傳輸，結合深度學習演算法對訊號進行分析與識別，在所測試的動作類別中實現了100%的識別準確率，展現出從纖維材料到智慧感知系統的應用潛力。"
-    },
-    {
-      "id": "5241003",
-      "time": "2026-11-26 21:26:19",
-      "tags": [
-        "公司"
-      ],
-      "text": "【中恆集團與修正集團達成戰略合作】據中恆集團訊息，近日，中恆集團與修正藥業集團股份有限公司（簡稱“修正集團”）正式達成產品合作，雙方圍繞多款優質中成藥品種展開深度協同。"
-    },
-    {
-      "id": "mkt:01a21808-1942-7bbc-ad0c-f338251f90b9",
-      "time": "2026-11-26 21:25:13",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK",
-        "EURUSD",
-        "Impact bullish",
-        "DXY",
-        "Impact bearish"
-      ],
-      "text": "【ECB minutes show broad support for October rate hike】ECB policymakers leaned toward a rate hike at their last meeting but held rates steady to gather more evidence on inflation risks. They warned inflation could exceed previous expectations, potentially warranting further tightening. Several members said data since September had confirmed the need for tighter policy and that they could have supported a hike at the meeting. Policymakers agreed that although second-round inflation effects had yet to emerge, preemptive action was needed."
-    },
-    {
-      "id": "5241001",
-      "time": "2026-11-26 21:25:01",
-      "tags": [
-        "公司"
-      ],
-      "text": "【小米人事調整：王曉雁分管生態鏈部與大家電部】小米集團釋出最新人事任命，集團高階副總裁王曉雁分管生態鏈部、大家電部，向集團總裁盧偉冰彙報，同時繼續兼任中國區總裁。任命張雷擔任生態鏈部總經理，向王曉雁彙報；張雷同時兼任武漢區域總部總經理，向集團副總裁劉偉彙報。任命陳波擔任可穿戴部總經理，向集團總裁、手機部總裁盧偉冰彙報。"
     }
   ]
 }
