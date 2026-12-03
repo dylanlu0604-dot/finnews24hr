@@ -1,7 +1,132 @@
 {
   "date": "2026-12-03",
-  "count": 521,
+  "count": 534,
   "items": [
+    {
+      "id": "5257509",
+      "time": "2026-12-03 22:20:44",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "波蘭央行行長格拉平斯基：決策取決於資料。如果有需要，我們仍準備採取行動。"
+    },
+    {
+      "id": "mkt:01a23c47-6d6d-7bbc-ad74-69105b6cdd7e",
+      "time": "2026-12-03 22:20:43",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "Mexican President Sheinbaum: We are seeking lower tariffs on automobiles, aluminum and steel."
+    },
+    {
+      "id": "mkt:01a23c47-18ba-7bbc-ad74-6114ee33907d",
+      "time": "2026-12-03 22:20:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Mexico's economy minister is optimistic about reaching a trade agreement with the U.S. following talks, President Claudia Sheinbaum said."
+    },
+    {
+      "id": "5257508",
+      "time": "2026-12-03 22:20:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "墨西哥總統辛鮑姆：墨西哥經濟部長表示，在舉行會談後，對能夠與美國達成貿易協議持樂觀態度。"
+    },
+    {
+      "id": "mkt:01a23c46-d16c-7bbc-ad74-5ee252d53437",
+      "time": "2026-12-03 22:20:03",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "S&P500",
+        "Impact bullish"
+      ],
+      "text": "【Corporate buybacks hit record despite massive AI investment】S&P 500 companies repurchased a record $825.4 bln of stock in the first nine months of 2026, up 15% from the prior-year record, according to Birinyi Associates President Jeffrey Yale Rubin. Announced buyback plans totaled a record $1.59 tln through Nov. 30, up 22% from the same period in 2025. While Alphabet and Meta Platforms have scaled back buybacks as they ramp up AI investment, companies overall continue to repurchase shares, with banks and energy firms stepping up buybacks."
+    },
+    {
+      "id": "5257507",
+      "time": "2026-12-03 22:19:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【太保產險劉增波：產險公司現金流穩定 權益配置可以更多考慮股息價值策略】在中國太保2026年資本市場開放日上，太保產險副總經理劉增波表示，當產險公司發展到一定規模後，其現金流可以保持相對穩定，這樣在權益資產配置上可以更多考慮股息價值策略，公司配置了有穩定回報的長期產品，以更好地應對低利率環境。"
+    },
+    {
+      "id": "mkt:01a23c44-f73f-7bbc-ad74-56a1c5fbf925",
+      "time": "2026-12-03 22:18:02",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Crypto Concepts",
+        "CRWD.O",
+        "Impact bullish",
+        "PANW.O",
+        "ZS.O"
+      ],
+      "text": "The Netherlands’ National Cyber Security Centre urged organizations to prepare for quantum computers capable of breaking current encryption."
+    },
+    {
+      "id": "5257506",
+      "time": "2026-12-03 22:17:39",
+      "tags": [
+        "公司"
+      ],
+      "text": "德國商業銀行股份有限公司：裕信銀行要求在臨時股東大會上對德國商業銀行董事會全體七名成員的信任撤銷案進行單獨表決。"
+    },
+    {
+      "id": "mkt:01a23c44-902e-7bbc-ad74-4e2b34d5bd7c",
+      "time": "2026-12-03 22:17:35",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Four Syrian officials said a Houthi attack killed several senior Syrian military officers traveling to Saudi Arabia on a mission."
+    },
+    {
+      "id": "5257505",
+      "time": "2026-12-03 22:17:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "FDA新規針對受非菸草物質汙染的產品。"
+    },
+    {
+      "id": "5257504",
+      "time": "2026-12-03 22:17:23",
+      "tags": [
+        "央行",
+        "資料",
+        "國際"
+      ],
+      "text": "波蘭央行行長格拉平斯基：這一CPI情景還假設能源衝擊持續存在。"
+    },
+    {
+      "id": "5257503",
+      "time": "2026-12-03 22:17:05",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "荷蘭國家網路安全中心呼籲為量子計算機的到來做好準備，量子計算機能夠破解當前的密碼學。"
+    },
+    {
+      "id": "5257502",
+      "time": "2026-12-03 22:16:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "四名敘利亞官員表示，胡塞武裝發動的襲擊導致正在前往沙烏地阿拉伯執行任務的多名敘利亞高階軍官死亡。"
+    },
     {
       "id": "mkt:01a23c43-7dd5-7bbc-ad74-40800a46fcdf",
       "time": "2026-12-03 22:16:25",
