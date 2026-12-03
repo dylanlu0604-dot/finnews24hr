@@ -1,7 +1,48 @@
 {
   "date": "2026-12-03",
-  "count": 359,
+  "count": 364,
   "items": [
+    {
+      "id": "mkt:01a23c0d-b792-7bbc-ad72-9b21aa08d85c",
+      "time": "2026-12-03 21:17:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Boying Special Welding: Eight HRSG production lines operational at Vietnam base; prices for later orders rise】Boying Special Welding said in an investor relations record that eight HRSG production lines at its Vietnam base are operational and the facility has completed full-product deliveries. Prices for later orders have risen from earlier levels. The company cited a significant HRSG capacity shortfall and tight supply, adding that pricing at its Vietnam base is below that of overseas competitors, leaving room for further increases."
+    },
+    {
+      "id": "mkt:01a23c0d-0d42-7bbc-ad72-920482f365a7",
+      "time": "2026-12-03 21:16:57",
+      "tags": [
+        "MKT News",
+        "GE.N"
+      ],
+      "text": "GE Vernova has collected cash equal to more than 50% of the value of its power contract with SoftBank before equipment shipments, its CEO said. The contract represents just under 8 GW of demand, with equipment deliveries expected to ramp up gradually in 2028-29."
+    },
+    {
+      "id": "5257399",
+      "time": "2026-12-03 21:15:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "加拿大帝國商業銀行分析師：已對美國業務進行結構性調整。"
+    },
+    {
+      "id": "5257398",
+      "time": "2026-12-03 21:15:41",
+      "tags": [
+        "公司"
+      ],
+      "text": "GE Vernova執行長：公司已在裝置發貨前收取了軟銀電力合同金額中超過50%的現金。軟銀電力合同對應的需求規模略低於8吉瓦。軟銀專案的裝置交付預計將在2028年至2029年逐步提速。"
+    },
+    {
+      "id": "5257397",
+      "time": "2026-12-03 21:15:24",
+      "tags": [
+        "市場"
+      ],
+      "text": "德康醫療（Dexcom）股價在盤前交易中迅速下跌11%。"
+    },
     {
       "id": "5257396",
       "time": "2026-12-03 21:13:38",

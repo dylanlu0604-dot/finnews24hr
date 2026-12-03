@@ -1,7 +1,48 @@
 {
-  "updated": "2026-12-03 21:15:15",
+  "updated": "2026-12-03 21:19:13",
   "count": 5410,
   "items": [
+    {
+      "id": "mkt:01a23c0d-b792-7bbc-ad72-9b21aa08d85c",
+      "time": "2026-12-03 21:17:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Boying Special Welding: Eight HRSG production lines operational at Vietnam base; prices for later orders rise】Boying Special Welding said in an investor relations record that eight HRSG production lines at its Vietnam base are operational and the facility has completed full-product deliveries. Prices for later orders have risen from earlier levels. The company cited a significant HRSG capacity shortfall and tight supply, adding that pricing at its Vietnam base is below that of overseas competitors, leaving room for further increases."
+    },
+    {
+      "id": "mkt:01a23c0d-0d42-7bbc-ad72-920482f365a7",
+      "time": "2026-12-03 21:16:57",
+      "tags": [
+        "MKT News",
+        "GE.N"
+      ],
+      "text": "GE Vernova has collected cash equal to more than 50% of the value of its power contract with SoftBank before equipment shipments, its CEO said. The contract represents just under 8 GW of demand, with equipment deliveries expected to ramp up gradually in 2028-29."
+    },
+    {
+      "id": "5257399",
+      "time": "2026-12-03 21:15:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "加拿大帝國商業銀行分析師：已對美國業務進行結構性調整。"
+    },
+    {
+      "id": "5257398",
+      "time": "2026-12-03 21:15:41",
+      "tags": [
+        "公司"
+      ],
+      "text": "GE Vernova執行長：公司已在裝置發貨前收取了軟銀電力合同金額中超過50%的現金。軟銀電力合同對應的需求規模略低於8吉瓦。軟銀專案的裝置交付預計將在2028年至2029年逐步提速。"
+    },
+    {
+      "id": "5257397",
+      "time": "2026-12-03 21:15:24",
+      "tags": [
+        "市場"
+      ],
+      "text": "德康醫療（Dexcom）股價在盤前交易中迅速下跌11%。"
+    },
     {
       "id": "5257396",
       "time": "2026-12-03 21:13:38",
@@ -46325,47 +46366,6 @@
         "公司"
       ],
       "text": "【MiniMax創始人：加快採用華為和阿里AI晶片，減少對英偉達依賴】據美科技媒體The Information 11月25日報道，一名參加MiniMax全員會的員工透露，11月20日，MiniMax創始人兼CEO閆俊傑在會上表示，公司將加快採用華為和阿里巴巴的AI晶片，以減少對英偉達的依賴。 這名員工說，閆俊傑當時正在回答有關美國限制遠端使用先進晶片新規的提問。該新規於全員會前一天正式生效。 按照規定，此前已向總部或最終母公司總部位於中國等受限地區的企業提供達到規定規模算力的境外資料中心，若要繼續提供相關服務，須在新規生效之日起90天內取得許可。 另據The Information援引兩名知情人士的說法，MiniMax現有的英偉達晶片叢集大多位於國內，公司也透過雲端計算方式遠端使用數千顆英偉達Blackwell晶片。（觀察者網）"
-    },
-    {
-      "id": "5240990",
-      "time": "2026-11-26 21:19:02",
-      "tags": [
-        "公司",
-        "其他"
-      ],
-      "text": "【寧家服務12城直營體驗中心開業】11月25日，寧德時代後市場服務品牌寧家服務的直營體驗中心在保定、無錫、西安、淄博、鄭州等12座城市同步開業。至此，寧家服務直營體驗中心已累計開業39家，全球服務網點已達1441個，服務版圖正加速擴張。"
-    },
-    {
-      "id": "5240989",
-      "time": "2026-11-26 21:18:33",
-      "tags": [
-        "市場"
-      ],
-      "text": "巴西雷亞爾在現貨交易中兌美元走強1.2%。"
-    },
-    {
-      "id": "mkt:01a21801-ae00-7bbc-ad0c-cff76c8c587f",
-      "time": "2026-11-26 21:18:12",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Officials say the UK and EU have yet to agree on penalties for exiting the new agreement."
-    },
-    {
-      "id": "5240988",
-      "time": "2026-11-26 21:17:03",
-      "tags": [
-        "市場"
-      ],
-      "text": "巴西基準股票指數聖保羅證交所指數上漲約3%。"
-    },
-    {
-      "id": "5240987",
-      "time": "2026-11-26 21:16:30",
-      "tags": [
-        "公司"
-      ],
-      "text": "【長園集團：證券虛假陳述責任糾紛案被髮回重審】長園集團公告稱，山東至博訴公司證券虛假陳述責任糾紛二審獲廣東省高院裁定：撤銷深圳中院一審判決，本案發回深圳中院重審。該案一審曾判令公司向山東至博支付賠償款3.45億元，公司已按一審判決支付該款項，目前將與山東至博協商處理已付賠償款。本案處於發回重審階段，公司暫無法準確判斷對當期損益的影響金額。"
     }
   ]
 }
