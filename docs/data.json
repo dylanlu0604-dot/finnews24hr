@@ -1,7 +1,158 @@
 {
-  "updated": "2026-12-03 22:13:27",
-  "count": 5445,
+  "updated": "2026-12-03 22:17:31",
+  "count": 5458,
   "items": [
+    {
+      "id": "mkt:01a23c43-7dd5-7bbc-ad74-40800a46fcdf",
+      "time": "2026-12-03 22:16:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Polish central bank governor: The near-term CPI outlook is affected by the government's fuel price plan."
+    },
+    {
+      "id": "5257501",
+      "time": "2026-12-03 22:16:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "納斯達克：合作擴大日本企業使用納斯達克投資者關係情報套件的渠道。"
+    },
+    {
+      "id": "5257500",
+      "time": "2026-12-03 22:15:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "瑞穗信託與納斯達克簽署投資者關係協議，服務日本企業。"
+    },
+    {
+      "id": "5257499",
+      "time": "2026-12-03 22:15:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "德國商業銀行決定應裕信銀行要求召開臨時股東大會。"
+    },
+    {
+      "id": "5257498",
+      "time": "2026-12-03 22:15:41",
+      "tags": [
+        "央行",
+        "資料",
+        "國際"
+      ],
+      "text": "波蘭央行行長格拉平斯基：短期CPI前景取決於監管措施。"
+    },
+    {
+      "id": "5257497",
+      "time": "2026-12-03 22:15:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "穆迪：缺乏財政調整、高利率加大哥倫比亞信貸評級壓力。"
+    },
+    {
+      "id": "5257496",
+      "time": "2026-12-03 22:15:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "【速賣通和比亞迪達成出海合作，將聯手在英國銷售汽車】12月2日上海法蘭克福汽配展，速賣通宣佈與比亞迪達成出海合作，比亞迪官方旗艦店已上線，上架2款熱賣車型並加入Brand+，首站落地英國。未來，速賣通將為更多中國新能源汽車品牌提供出海全鏈路品牌營銷解決方案。（新浪科技）"
+    },
+    {
+      "id": "mkt:01a23c41-e94e-7bbc-ad74-3f8565064a18",
+      "time": "2026-12-03 22:14:42",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Polish central bank governor: MPC sees upside risks to CPI over the coming quarters."
+    },
+    {
+      "id": "5257495",
+      "time": "2026-12-03 22:13:40",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "波蘭央行行長格拉平斯基：工資增長相對較低。"
+    },
+    {
+      "id": "5257494",
+      "time": "2026-12-03 22:13:25",
+      "tags": [
+        "公司"
+      ],
+      "text": "【巴克萊將106名員工晉升為董事總經理職位】巴克萊在一份宣告中表示，該行將106名員工晉升為董事總經理。巴克萊週四在宣告中稱，此次晉升將於1月1日起生效。名單涵蓋多個業務部門的員工，包括投資銀行、消費者銀行、財富管理以及職能部門。這家總部位於倫敦的集團去年晉升了118名員工進入董事總經理層級，2024年則有116人。在華爾街，董事總經理這一頭銜通常意味著更高的地位，長期來看薪酬水平也更高。"
+    },
+    {
+      "id": "mkt:01a23c40-a404-7bbc-ad74-33e837fb0df2",
+      "time": "2026-12-03 22:13:18",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bearish",
+        "CNH",
+        "Copper"
+      ],
+      "text": "【China passenger-car retail sales fall 24% YoY in Nov. 1-30】CPCA data showed passenger-car retail sales totaled 1.693 mln units nationwide in Nov. 1-30, down 24% YoY but up 3% from the same period in October. Year-to-date retail sales fell 22% to 16.671 mln units. Wholesale sales totaled 2.639 mln units, down 12% YoY and flat from the same period in October; year-to-date wholesale sales fell 7% to 25.009 mln units."
+    },
+    {
+      "id": "5257493",
+      "time": "2026-12-03 22:13:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "加拿大皇家銀行將於2027財年推出“代理式”個人顧問。"
+    },
+    {
+      "id": "5257492",
+      "time": "2026-12-03 22:12:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "加拿大皇家銀行預計，2027財年淨資產收益率至少為18.5%。"
+    },
+    {
+      "id": "5257491",
+      "time": "2026-12-03 22:12:53",
+      "tags": [
+        "行業"
+      ],
+      "text": "【乘聯分會：11月國內零售呈現“政策託底、弱修復、結構極致分化”的特徵 】乘聯分會發文稱， 11月國內零售呈現“政策託底、弱修復、結構極致分化”的特徵。11月零售同比依然顯著負增長。11月增量支撐主要來自“雙11”金融與置換權益集中釋放，但前兩週零售表現疲軟。後續看廣州車展新品上市集客效應，以及以舊換新補貼政策在年內截止帶來的“末班車”置換剛需。減量約束明顯，居民收入預期偏弱導致消費觀望情緒濃厚，置換週期拉長；油價雖短期下調但中樞仍處高位，壓制燃油車消費，燃油車份額進一步萎縮。"
+    },
+    {
+      "id": "mkt:01a23c40-363d-7bbc-ad74-2bcd5ceff064",
+      "time": "2026-12-03 22:12:50",
+      "tags": [
+        "MKT News",
+        "DXY",
+        "Impact bullish",
+        "Copper",
+        "Impact bearish"
+      ],
+      "text": "FITCH: Colombia faces a downgrade risk if fiscal consolidation fails."
+    },
+    {
+      "id": "mkt:01a23c40-2295-7bbc-ad74-20c125b171ea",
+      "time": "2026-12-03 22:12:45",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Polish central bank governor: GDP growth will be lower next year than this year."
+    },
+    {
+      "id": "5257490",
+      "time": "2026-12-03 22:12:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽：若財政整頓失敗，哥倫比亞面臨評級下調風險。"
+    },
     {
       "id": "5257489",
       "time": "2026-12-03 22:12:09",
@@ -46692,42 +46843,6 @@
         "其他"
       ],
       "text": "英國首相伯納姆：脫歐削弱了英國對移民的控制"
-    },
-    {
-      "id": "5241091",
-      "time": "2026-11-26 22:16:48",
-      "tags": [
-        "其他"
-      ],
-      "text": "義大利總理梅洛尼：我認為，這場戰爭不應也不能蔓延至地中海。"
-    },
-    {
-      "id": "mkt:01a21836-dae0-7bbc-ad0d-ae98e3484334",
-      "time": "2026-11-26 22:16:17",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Italian Prime Minister Meloni: This war should not and cannot spread to the Mediterranean."
-    },
-    {
-      "id": "mkt:01a21835-28ba-7bbc-ad0d-a1c114077e67",
-      "time": "2026-11-26 22:14:26",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bullish",
-        "Brent",
-        "XAUUSD"
-      ],
-      "text": "Kuwait’s military confirmed that two Italians injured in an Iranian attack have died."
-    },
-    {
-      "id": "5241090",
-      "time": "2026-11-26 22:14:02",
-      "tags": [
-        "其他"
-      ],
-      "text": "科威特軍方證實兩名義大利公民在襲擊中身亡。"
     }
   ]
 }
