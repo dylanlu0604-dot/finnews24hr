@@ -1,7 +1,120 @@
 {
-  "updated": "2026-12-03 22:00:57",
-  "count": 5428,
+  "updated": "2026-12-03 22:05:09",
+  "count": 5435,
   "items": [
+    {
+      "id": "5257475",
+      "time": "2026-12-03 22:03:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "加拿大航空購買35臺WiseLift AnySeat轉運裝置。"
+    },
+    {
+      "id": "5257474",
+      "time": "2026-12-03 22:03:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普女婿庫什納對馬修·科爾和西蒙與舒斯特出版社提起訴訟。"
+    },
+    {
+      "id": "5257473",
+      "time": "2026-12-03 22:03:11",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【華普微IPO申請12月10日上會】深圳證券交易所上市稽核委員會定於2026年12月10日召開2026年第65次上市稽核委員會審議會議。審議深圳市華普微電子股份有限公司的首發事項。"
+    },
+    {
+      "id": "mkt:01a23c36-d2d6-7bbc-ad73-eaa2471f96dc",
+      "time": "2026-12-03 22:02:35",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Abu Dhabi is advancing digital infrastructure for private capital markets as WLTH establishes an entity in Abu Dhabi Global Market (ADGM), the Abu Dhabi Media Office said."
+    },
+    {
+      "id": "5257472",
+      "time": "2026-12-03 22:02:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "沃拉里斯航空11月客運量264萬人次，同比下降1.3%。"
+    },
+    {
+      "id": "5257471",
+      "time": "2026-12-03 22:01:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "Meta旗下Muse Charm包含12個月Verizon 5G無線服務。"
+    },
+    {
+      "id": "mkt:01a23c35-bf3e-7bbc-ad73-e1e8707a8db2",
+      "time": "2026-12-03 22:01:24",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Meta Platforms",
+        "Market Themes",
+        "Magnificent 7",
+        "META.O"
+      ],
+      "text": "Meta Platforms: Muse Charm device now available at Meta Lab stores for $299."
+    },
+    {
+      "id": "5257470",
+      "time": "2026-12-03 22:01:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "Meta的Muse Charm裝置已在Meta Lab門店上架，售價299美元。"
+    },
+    {
+      "id": "mkt:01a23c35-73f1-7bbc-ad73-d909a91d11ef",
+      "time": "2026-12-03 22:01:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Wall Street Journal reports that wave-power startup Panthalassa raised $250 million at a valuation of nearly $2 billion."
+    },
+    {
+      "id": "5257469",
+      "time": "2026-12-03 22:01:03",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【宋其超出席大湄公河次區域經濟合作機制第28次部長級會議】2026年12月3日，大湄公河次區域經濟合作（GMS）機制第28次部長級會議在越南首都河內舉行。財政部副部長宋其超表示，GMS機制成立30多年來，在交通能源、貿易投資、生態環保等領域開展了卓有成效的合作，有力推動了成員國的經濟社會發展，為區域一體化建設作出了積極貢獻。中方願同各方繼續加強交流合作，以超大規模市場、完整產業體系和持續推進的制度型開放，在貿易投資、技術創新、產業升級等方面為GMS各成員國提供更多合作機會，攜手推動區域發展繁榮，加快建設亞太共同體。（財政部）"
+    },
+    {
+      "id": "mkt:01a23c35-6341-7bbc-ad73-d4c9830f5f54",
+      "time": "2026-12-03 22:01:01",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Song Qichao attends 28th Greater Mekong Subregion ministerial conference】China is willing to deepen cooperation with Greater Mekong Subregion members in trade, investment, technological innovation and industrial upgrading, Vice Finance Minister Song Qichao said at the group’s 28th ministerial conference in Hanoi on Dec. 3, 2026."
+    },
+    {
+      "id": "mkt:01a23c35-0c58-7bbc-ad73-c94625619959",
+      "time": "2026-12-03 22:00:39",
+      "tags": [
+        "MKT News",
+        "NET.N",
+        "Impact bullish"
+      ],
+      "text": "Cloudflare (NET.N) co-founder and CEO: The company began investing early in the transition to post-quantum encryption, but work remains. Cloudflare has moved its completion target forward from 2029 to 2027 and aims to migrate most critical systems by the end of Q1 2027."
+    },
+    {
+      "id": "5257468",
+      "time": "2026-12-03 22:00:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "景順發布2027年投資展望報告，預計經濟將持續擴張，市場分化將更加明顯。"
+    },
     {
       "id": "5257467",
       "time": "2026-12-03 21:59:41",
@@ -46523,55 +46636,6 @@
         "市場"
       ],
       "text": "貝里斯10月消費者價格指數同比上漲5.0%。"
-    },
-    {
-      "id": "5241072",
-      "time": "2026-11-26 22:05:04",
-      "tags": [
-        "國際"
-      ],
-      "text": "印度將召開議會會議，時間為11月30日至12月3日。"
-    },
-    {
-      "id": "5241071",
-      "time": "2026-11-26 22:04:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "義大利外交部長證實兩名義大利公民在科威特遇難。"
-    },
-    {
-      "id": "5241070",
-      "time": "2026-11-26 22:03:30",
-      "tags": [
-        "國際"
-      ],
-      "text": "【以防長：若哈馬斯不解除武裝將驅離100萬加沙居民】以色列國防部長卡茨26日在社交媒體發表宣告稱，如果哈馬斯不解除武裝，以色列國防軍將繼續發動軍事行動，並驅離100萬加沙地帶居民。卡茨稱，加沙地帶70%的區域“已被摧毀”並由以軍控制。對於哈馬斯控制的剩餘30%地區，要麼哈馬斯“自願解除武裝”，加沙地帶實現非軍事化；要麼以軍將繼續軍事行動，徹底瓦解哈馬斯，包括“再次將100萬加沙地帶居民向南驅離”並“清理”該地區。卡茨還稱，以方將對任何希望有序離開加沙地帶的人作出“必要安排”。他還表示要“結束哈馬斯在加沙地帶的控制”。(新華社)"
-    },
-    {
-      "id": "5241069",
-      "time": "2026-11-26 22:03:07",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "【通脹前景惡化 歐洲央行官員認為需進一步收緊政策】歐洲央行官員在上月會議上認為，隨著通脹前景惡化，未來可能需要進一步收緊貨幣政策。歐洲央行公佈的10月利率決策會議紀要顯示，部分官員甚至擔心，消費者價格漲幅要到2028年之後才能回到2%的目標水平。當時決策者暫緩加息。歐洲央行週四表示，“委員們普遍認為，通脹前景已經惡化。”他們“支援繼續採取審慎有度的政策應對，同時指出可能有必要進一步收緊政策。”此後，官員們已經明確釋放訊號，將在12月第三次加息25個基點，一些官員甚至開始暗示2027年可能繼續加息，市場也預計進一步收緊政策。"
-    },
-    {
-      "id": "5241068",
-      "time": "2026-11-26 22:02:29",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "巴西財政部長杜裡甘：不存在未能履行法院裁定的付款義務的問題。"
-    },
-    {
-      "id": "5241066",
-      "time": "2026-11-26 22:01:11",
-      "tags": [
-        "公司"
-      ],
-      "text": "【報道：寶馬計劃在德國提供更多離職補償方案 聚焦擬裁撤崗位】報道稱，寶馬計劃未來幾個月在德國向更多員工提供離職補償協議，這一次將針對具體擬裁撤崗位。寶馬確認，其員工重組計劃已於11月完成，並提前實現目標。公司表示，今後將更多依靠現有的人力資源工具，包括與員工單獨簽訂離職補償協議。新一輪安排仍僅適用於非生產崗位員工，但受影響員工將由公司直接聯絡；離職仍須經勞資雙方同意。"
     }
   ]
 }
