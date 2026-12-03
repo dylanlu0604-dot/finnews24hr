@@ -1,7 +1,97 @@
 {
   "date": "2026-12-03",
-  "count": 484,
+  "count": 493,
   "items": [
+    {
+      "id": "5257481",
+      "time": "2026-12-03 22:08:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "GIX網際網路：Quantum X實驗室響應美國政府推進抗量子網路安全的號召，利用IBM和IonQ技術展示加密技術突破。"
+    },
+    {
+      "id": "5257480",
+      "time": "2026-12-03 22:07:15",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "巴基斯坦央行外匯儲備增加1100萬美元，至216億美元。"
+    },
+    {
+      "id": "mkt:01a23c3b-079a-7bbc-ad74-04a60554ae55",
+      "time": "2026-12-03 22:07:11",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "U.S. Senator Kevin Cramer said Nvidia CEO Jensen Huang should not “play dumb,” adding that evasive answers would not satisfy lawmakers."
+    },
+    {
+      "id": "5257479",
+      "time": "2026-12-03 22:06:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "【Meta推出Muse Charm AI硬體裝置】Meta將釋出Muse Charm，一款專為其個人AI智慧體打造的專用硬體，現已在美國Meta Lab門店開售。Muse Charm配備2英寸OLED屏、指紋感測器，續航最長24小時；內含12個月Verizon 5G套餐，同時支援Wi‑Fi與藍芽。 前置5MP、後置9MP攝像頭，可按需識別使用者眼前畫面。保護殼與掛繩配件套裝將於明年初上市。"
+    },
+    {
+      "id": "5257478",
+      "time": "2026-12-03 22:06:00",
+      "tags": [
+        "公司"
+      ],
+      "text": "寶馬高管表示，公司將在2029年前向巴西投資16億雷亞爾。"
+    },
+    {
+      "id": "mkt:01a23c39-9a68-7bbc-ad73-fde7302cbd73",
+      "time": "2026-12-03 22:05:37",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "Polish central bank governor: Gold reserves increased to 700 tonnes."
+    },
+    {
+      "id": "5257477",
+      "time": "2026-12-03 22:05:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "加拿大皇家銀行執行長：在政府戰略投資領域，如國防和公共部門，看到了強勁的發展勢頭；其增長速度是整體投資組合的三倍。"
+    },
+    {
+      "id": "5257476",
+      "time": "2026-12-03 22:05:26",
+      "tags": [
+        "央行",
+        "市場",
+        "焦點",
+        "國際"
+      ],
+      "text": "波蘭央行行長格拉平斯基：央行黃金儲備增至700噸。"
+    },
+    {
+      "id": "mkt:01a23c39-4060-7bbc-ad73-f083bfa6414c",
+      "time": "2026-12-03 22:05:14",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "U.S. congressional Democrats say Jensen Huang’s remarks to the Senate and House have shifted, Politico reports."
+    },
     {
       "id": "5257475",
       "time": "2026-12-03 22:03:36",
