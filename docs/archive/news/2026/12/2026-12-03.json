@@ -1,7 +1,51 @@
 {
   "date": "2026-12-03",
-  "count": 364,
+  "count": 368,
   "items": [
+    {
+      "id": "5257401",
+      "time": "2026-12-03 21:20:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴克萊晉升106名員工為董事總經理。"
+    },
+    {
+      "id": "mkt:01a23c0f-d968-7bbc-ad72-ae2b45d6870a",
+      "time": "2026-12-03 21:20:01",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "US Economy",
+        "DXY",
+        "Impact mixed",
+        "US10Y",
+        "S&P500"
+      ],
+      "text": "U.S. initial jobless claims for the week ended Nov. 28 are due in 10 minutes."
+    },
+    {
+      "id": "5257400",
+      "time": "2026-12-03 21:19:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【京東物流：12月3日回購155.07萬股股份】京東物流公告稱，公司於2026年12月3日在香港聯交所回購普通股1,550,700股，每股回購價區間為8.65港元-8.73港元，回購總金額為1346.57萬港元。本次回購股份擬用於登出，截至2026年12月3日，公司已發行股份總數為6,630,921,572股，庫存股份數量為0。"
+    },
+    {
+      "id": "mkt:01a23c0f-61b0-7bbc-ad72-a6692492d712",
+      "time": "2026-12-03 21:19:30",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "【RBC: Eni may raise production guidance】RBC Capital Markets analyst Biraj Borkhataria said Eni’s recent major exploration discovery and launch of several projects could prompt it to raise production guidance. RBC expects annual output growth of about 8% in 2026-30, versus its previous forecast of up to 4%. Eni’s eventual guidance may be more conservative, but its growth outlook still far exceeds peers. Eni recently announced a major discovery in Indonesia, said it would advance its Argentina LNG project and began drilling the first well at Junin-5 in Venezuela’s Orinoco heavy oil belt."
+    },
     {
       "id": "mkt:01a23c0d-b792-7bbc-ad72-9b21aa08d85c",
       "time": "2026-12-03 21:17:41",

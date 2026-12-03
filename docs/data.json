@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-03 21:19:13",
-  "count": 5410,
+  "updated": "2026-12-03 21:23:11",
+  "count": 5402,
   "items": [
+    {
+      "id": "5257401",
+      "time": "2026-12-03 21:20:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴克萊晉升106名員工為董事總經理。"
+    },
+    {
+      "id": "mkt:01a23c0f-d968-7bbc-ad72-ae2b45d6870a",
+      "time": "2026-12-03 21:20:01",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "US Economy",
+        "DXY",
+        "Impact mixed",
+        "US10Y",
+        "S&P500"
+      ],
+      "text": "U.S. initial jobless claims for the week ended Nov. 28 are due in 10 minutes."
+    },
+    {
+      "id": "5257400",
+      "time": "2026-12-03 21:19:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【京東物流：12月3日回購155.07萬股股份】京東物流公告稱，公司於2026年12月3日在香港聯交所回購普通股1,550,700股，每股回購價區間為8.65港元-8.73港元，回購總金額為1346.57萬港元。本次回購股份擬用於登出，截至2026年12月3日，公司已發行股份總數為6,630,921,572股，庫存股份數量為0。"
+    },
+    {
+      "id": "mkt:01a23c0f-61b0-7bbc-ad72-a6692492d712",
+      "time": "2026-12-03 21:19:30",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "【RBC: Eni may raise production guidance】RBC Capital Markets analyst Biraj Borkhataria said Eni’s recent major exploration discovery and launch of several projects could prompt it to raise production guidance. RBC expects annual output growth of about 8% in 2026-30, versus its previous forecast of up to 4%. Eni’s eventual guidance may be more conservative, but its growth outlook still far exceeds peers. Eni recently announced a major discovery in Indonesia, said it would advance its Argentina LNG project and began drilling the first well at Junin-5 in Venezuela’s Orinoco heavy oil belt."
+    },
     {
       "id": "mkt:01a23c0d-b792-7bbc-ad72-9b21aa08d85c",
       "time": "2026-12-03 21:17:41",
@@ -46268,104 +46312,6 @@
         "公司"
       ],
       "text": "【小米人事調整：王曉雁分管生態鏈部與大家電部】小米集團釋出最新人事任命，集團高階副總裁王曉雁分管生態鏈部、大家電部，向集團總裁盧偉冰彙報，同時繼續兼任中國區總裁。任命張雷擔任生態鏈部總經理，向王曉雁彙報；張雷同時兼任武漢區域總部總經理，向集團副總裁劉偉彙報。任命陳波擔任可穿戴部總經理，向集團總裁、手機部總裁盧偉冰彙報。"
-    },
-    {
-      "id": "5240999",
-      "time": "2026-11-26 21:23:06",
-      "tags": [
-        "其他"
-      ],
-      "text": "【王曉暉、施小琳會見中國華電集團董事長葉向東總經理徐樹彪】11月26日，四川省委書記、省人大常委會主任王曉暉，省委副書記、省長施小琳，在成都會見中國華電集團董事長葉向東、總經理徐樹彪一行。會見中，雙方圍繞貫徹落實習近平總書記對四川工作系列重要指示精神和黨中央決策部署，就搶抓“十五五”發展新機遇，進一步加大在川投資佈局力度，持續深化拓展清潔能源綜合開發、能源基礎設施建設、培育發展能源新質生產力等領域合作，做好定點幫扶和託底性幫扶工作，更好保障國家能源安全、助力四川現代化建設等交換了意見。（四川釋出）"
-    },
-    {
-      "id": "mkt:01a21805-7681-7bbc-ad0c-e8613ac4f6b7",
-      "time": "2026-11-26 21:22:20",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Qatar’s emir and Egypt’s president discussed coordinating diplomatic efforts to ease tensions and strengthen regional security."
-    },
-    {
-      "id": "5240997",
-      "time": "2026-11-26 21:21:18",
-      "tags": [
-        "宏觀",
-        "市場"
-      ],
-      "text": "巴西股市上漲3.4%，創10月5日以來最大單日漲幅，因財政部長樂觀情緒提振。"
-    },
-    {
-      "id": "5240996",
-      "time": "2026-11-26 21:21:11",
-      "tags": [
-        "其他"
-      ],
-      "text": "寶馬計劃推出更多自願離職買斷方案，針對特定崗位。"
-    },
-    {
-      "id": "5240995",
-      "time": "2026-11-26 21:20:58",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列國防軍：約旦河西岸北部數十人實施暴力犯罪。"
-    },
-    {
-      "id": "mkt:01a21803-c9b0-7bbc-ad0c-e161ecfff10e",
-      "time": "2026-11-26 21:20:31",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Saudi Civil Defense says the danger alert in Jizan province has ended."
-    },
-    {
-      "id": "5240994",
-      "time": "2026-11-26 21:20:24",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "貿易商稱，泰國進口商集團在本週招標中購買了約 60,000 公噸飼料小麥。"
-    },
-    {
-      "id": "5240993",
-      "time": "2026-11-26 21:20:12",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙烏地阿拉伯表示吉贊地區危險已解除。"
-    },
-    {
-      "id": "mkt:01a21803-5994-7bbc-ad0c-da51f55d3e68",
-      "time": "2026-11-26 21:20:02",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Brazilian Vice President Alckmin: The proposed U.S. tariffs are completely unreasonable, and we will work to reverse them."
-    },
-    {
-      "id": "mkt:01a21803-445b-7bbc-ad0c-d45834a6693d",
-      "time": "2026-11-26 21:19:56",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Brazilian Vice President Alckmin said it is traditional not to impose tariffs on strategically important sectors such as the aerospace industry, commenting on proposed U.S. tariffs."
-    },
-    {
-      "id": "5240992",
-      "time": "2026-11-26 21:19:54",
-      "tags": [
-        "其他"
-      ],
-      "text": "【北京釋出大風藍色預警訊號】北京市氣象臺11月26日14時40分發布大風藍色預警訊號：預計27日2時至20時，北京市大部分地區有3級至4級偏北風，陣風7級左右，山區局地陣風可達9級以上，請注意防範。（新華社）"
-    },
-    {
-      "id": "5240991",
-      "time": "2026-11-26 21:19:27",
-      "tags": [
-        "公司"
-      ],
-      "text": "【MiniMax創始人：加快採用華為和阿里AI晶片，減少對英偉達依賴】據美科技媒體The Information 11月25日報道，一名參加MiniMax全員會的員工透露，11月20日，MiniMax創始人兼CEO閆俊傑在會上表示，公司將加快採用華為和阿里巴巴的AI晶片，以減少對英偉達的依賴。 這名員工說，閆俊傑當時正在回答有關美國限制遠端使用先進晶片新規的提問。該新規於全員會前一天正式生效。 按照規定，此前已向總部或最終母公司總部位於中國等受限地區的企業提供達到規定規模算力的境外資料中心，若要繼續提供相關服務，須在新規生效之日起90天內取得許可。 另據The Information援引兩名知情人士的說法，MiniMax現有的英偉達晶片叢集大多位於國內，公司也透過雲端計算方式遠端使用數千顆英偉達Blackwell晶片。（觀察者網）"
     }
   ]
 }
