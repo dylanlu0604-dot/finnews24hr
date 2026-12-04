@@ -1,7 +1,74 @@
 {
-  "updated": "2026-12-05 02:13:24",
-  "count": 5055,
+  "updated": "2026-12-05 02:17:11",
+  "count": 5061,
   "items": [
+    {
+      "id": "mkt:01a24245-601c-7bbc-ad9a-b57a8237b3d6",
+      "time": "2026-12-05 02:16:12",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)"
+      ],
+      "text": "The Fed accepted $504 million from six counterparties in its fixed-rate reverse repo operation."
+    },
+    {
+      "id": "5260014",
+      "time": "2026-12-05 02:16:11",
+      "tags": [
+        "市場"
+      ],
+      "text": "標普500指數跌幅擴大至1.5%。"
+    },
+    {
+      "id": "5260013",
+      "time": "2026-12-05 02:15:59",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "週五（12月4日），美聯儲隔夜逆回購協議（RRP）使用規模為5.04億美元（交易對手6家），上個交易日報9.4億美元。"
+    },
+    {
+      "id": "mkt:01a24245-0e27-7bbc-ad9a-adddc0aa83e7",
+      "time": "2026-12-05 02:15:51",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "FITCH says the global aerospace and defense outlook is positive for 2027 as backlogs are gradually converted."
+    },
+    {
+      "id": "mkt:01a24243-76de-7bbc-ad9a-a4fdfaa42e3e",
+      "time": "2026-12-05 02:14:07",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Kyiv Mayor Klitschko: A Russian drone crashed in an open area in central Kyiv, injuring people."
+    },
+    {
+      "id": "5260012",
+      "time": "2026-12-05 02:13:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽：全球航空航天與國防行業收入增速將放緩至中個位數。"
+    },
+    {
+      "id": "5260011",
+      "time": "2026-12-05 02:13:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "基輔市長：一架俄羅斯無人機墜落在烏克蘭首都基輔市中心的空曠區域，造成人員受傷。"
+    },
+    {
+      "id": "mkt:01a24242-8ebb-7bbc-ad9a-9af777fcac28",
+      "time": "2026-12-05 02:13:07",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iranian Foreign Minister Araghchi to attend Doha Forum in Qatar】Iranian Foreign Minister Abbas Araghchi will attend the Doha Forum in Qatar on Dec. 5-6 and outline Tehran’s position on regional and international issues, Foreign Ministry spokesman Baghaei said. He will also hold bilateral meetings with senior officials."
+    },
     {
       "id": "5260010",
       "time": "2026-12-05 02:12:40",
@@ -43689,24 +43756,6 @@
         "國際"
       ],
       "text": "烏克蘭總統澤連斯基：今天與義大利總理梅洛尼進行了交談。我們討論了當前正在處理的問題，重要的是我們彼此理解。我確認，最近在利比亞的行動是在未與我們的歐洲夥伴事先協調的情況下進行的。我還強調了我們的承諾，即確保我們各自的當局共享所有必要資訊，並保持直接、定期和有效的溝通。"
-    },
-    {
-      "id": "5243764",
-      "time": "2026-11-28 02:15:51",
-      "tags": [
-        "其他"
-      ],
-      "text": "紐約聯邦儲備銀行11月27日從逆回購工具中接受了3.5億美元的資金，而提交的資金總額為3.5億美元。"
-    },
-    {
-      "id": "5243763",
-      "time": "2026-11-28 02:14:19",
-      "tags": [
-        "公司",
-        "市場",
-        "國際"
-      ],
-      "text": "【倫敦股市27日上漲】英國倫敦股市《金融時報》100種股票平均價格指數27日報收於10698.81點，較前一交易日上漲89.51點，漲幅為0.84%。歐洲三大股指當天全線上漲。當天倫敦股市成分股中位於漲幅前五位的個股分別為：貴金屬生產商弗雷斯尼洛股價上漲4.79%，礦業公司安託法加斯塔股價上漲4.40%，嘉能可股價上漲4.28%，英美資源集團股價上漲3.83%，渣打銀行股價上漲3.50%。當天倫敦股市成分股中位於跌幅前五位的個股分別為：家居用品供應商翠豐集團股價下跌1.80%，瑪莎百貨股價下跌1.71%，英國聯合食品集團股價下跌1.51%，可口可樂希臘瓶裝公司股價下跌1.42%，約翰-戴維運動時裝公司股價下跌1.32%。歐洲其他兩大主要股指方面，法國巴黎股市CAC40指數報收於8156.09點，較前一交易日上漲47.35點，漲幅為0.58%；德國法蘭克福股市DAX指數報收於25441.24點，較前一交易日上漲225.72點，漲幅為0.90%。（新華社）"
     }
   ]
 }

@@ -1,7 +1,74 @@
 {
   "date": "2026-12-05",
-  "count": 124,
+  "count": 132,
   "items": [
+    {
+      "id": "mkt:01a24245-601c-7bbc-ad9a-b57a8237b3d6",
+      "time": "2026-12-05 02:16:12",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)"
+      ],
+      "text": "The Fed accepted $504 million from six counterparties in its fixed-rate reverse repo operation."
+    },
+    {
+      "id": "5260014",
+      "time": "2026-12-05 02:16:11",
+      "tags": [
+        "市場"
+      ],
+      "text": "標普500指數跌幅擴大至1.5%。"
+    },
+    {
+      "id": "5260013",
+      "time": "2026-12-05 02:15:59",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "週五（12月4日），美聯儲隔夜逆回購協議（RRP）使用規模為5.04億美元（交易對手6家），上個交易日報9.4億美元。"
+    },
+    {
+      "id": "mkt:01a24245-0e27-7bbc-ad9a-adddc0aa83e7",
+      "time": "2026-12-05 02:15:51",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "FITCH says the global aerospace and defense outlook is positive for 2027 as backlogs are gradually converted."
+    },
+    {
+      "id": "mkt:01a24243-76de-7bbc-ad9a-a4fdfaa42e3e",
+      "time": "2026-12-05 02:14:07",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Kyiv Mayor Klitschko: A Russian drone crashed in an open area in central Kyiv, injuring people."
+    },
+    {
+      "id": "5260012",
+      "time": "2026-12-05 02:13:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽：全球航空航天與國防行業收入增速將放緩至中個位數。"
+    },
+    {
+      "id": "5260011",
+      "time": "2026-12-05 02:13:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "基輔市長：一架俄羅斯無人機墜落在烏克蘭首都基輔市中心的空曠區域，造成人員受傷。"
+    },
+    {
+      "id": "mkt:01a24242-8ebb-7bbc-ad9a-9af777fcac28",
+      "time": "2026-12-05 02:13:07",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iranian Foreign Minister Araghchi to attend Doha Forum in Qatar】Iranian Foreign Minister Abbas Araghchi will attend the Doha Forum in Qatar on Dec. 5-6 and outline Tehran’s position on regional and international issues, Foreign Ministry spokesman Baghaei said. He will also hold bilateral meetings with senior officials."
+    },
     {
       "id": "5260010",
       "time": "2026-12-05 02:12:40",
