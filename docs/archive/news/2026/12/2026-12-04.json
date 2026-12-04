@@ -1,7 +1,144 @@
 {
   "date": "2026-12-04",
-  "count": 309,
+  "count": 325,
   "items": [
+    {
+      "id": "mkt:01a2402f-1722-7bbc-ad8a-a0bc888ab514",
+      "time": "2026-12-04 16:32:37",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Swedish Prime Minister appoints Ebba Busch as foreign minister."
+    },
+    {
+      "id": "5258946",
+      "time": "2026-12-04 16:32:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "金山軟體終止雷軍與Kau之間的投票同意協議。"
+    },
+    {
+      "id": "5258945",
+      "time": "2026-12-04 16:32:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "【李在明：將堅持務實外交維護韓企利益】韓國總統李在明4日在韓國第63個貿易日紀念儀式上致辭時表示，政府將降低貿易壁壘，堅定不移地推進國家利益至上的務實外交，維護韓國企業的正當利益。李在明還表示，政府還將為企業在全球舞臺上公平競爭提供後盾，尤其是將凝聚政策和外交力量，推動中小、風險企業進軍海外市場。政府還將大力支援在人工智慧、高新產業、韓國美妝和韓餐等領域挖掘未來新增長動力。"
+    },
+    {
+      "id": "mkt:01a2402e-c21f-7bbc-ad8a-98bb3ba8d54d",
+      "time": "2026-12-04 16:32:15",
+      "tags": [
+        "MKT News",
+        "CNH",
+        "Impact bullish"
+      ],
+      "text": "The onshore yuan closed at 6.6710 per dollar at 4:30 p.m. on Dec. 4, down 117 points from the previous session."
+    },
+    {
+      "id": "5258944",
+      "time": "2026-12-04 16:32:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "瑞典首相再次任命斯特羅默為司法部長。"
+    },
+    {
+      "id": "5258943",
+      "time": "2026-12-04 16:31:41",
+      "tags": [
+        "公司"
+      ],
+      "text": "【今飛凱達：2025年主營業務收入46.46億元】今飛凱達公告稱，中匯會計師事務所對公司2025年度財務報表出具標準無保留意見的審計報告。2025年度公司主營業務收入為46.46億元，收入主要來源於向境內外汽車、摩托車及電動車整車配套廠和售後市場提供鋁合金輪轂以及銷售鋁合金型材。截至2025年12月31日，公司存貨餘額17.22億元，存貨跌價準備1406.22萬元。"
+    },
+    {
+      "id": "5258942",
+      "time": "2026-12-04 16:31:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "小米汽車：近日，中國汽車工程學會組織專題科技成果評價，幹勇院士領銜的11位院士及行業專家一致認為：“2200MPa/2400MPa小米超強鋼與高韌性超強鋼，專案技術成果具有原創性，達到國際領先水平。”"
+    },
+    {
+      "id": "mkt:01a2402d-bb72-7bbc-ad8a-96809901892f",
+      "time": "2026-12-04 16:31:08",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【H3C, Xiechuang Data and Guangwei Technology sign strategic cooperation agreement】H3C, Xiechuang Data Technology and Guangwei Technology (Guangzhou) have signed a strategic cooperation agreement covering computing infrastructure and optical modules. H3C will participate in Xiechuang Data’s global ICT infrastructure and computing and data center projects, with cooperation also planned on supernode development, token factory business, model and cluster optimization, and computing center planning and design. Guangwei’s ultra-low-power optical modules will undergo H3C’s product qualification and certification process, paving the way for long-term supply cooperation. The companies will also coordinate supply chains, secure deliveries and jointly pursue overseas markets."
+    },
+    {
+      "id": "5258941",
+      "time": "2026-12-04 16:30:51",
+      "tags": [
+        "市場"
+      ],
+      "text": "在岸人民幣兌美元收盤報6.6710，較上一交易日下降117點。"
+    },
+    {
+      "id": "5258940",
+      "time": "2026-12-04 16:30:44",
+      "tags": [
+        "公司"
+      ],
+      "text": "【上海亞虹：飛科投資要約收購公司10.21%股份】上海亞虹公告稱，飛科投資此前透過協議轉讓受讓公司4198.60萬股股份，佔總股本29.99%，該事項已完成過戶登記。飛科投資現向除自身外的公司全體股東發起部分要約收購，擬收購1429.40萬股股份，佔總股本10.21%，要約收購價格為21.43元/股，本次要約收購不以終止公司上市地位為目的。華泰聯合證券受公司董事會委託，擔任本次要約收購的獨立財務顧問並出具相關報告。"
+    },
+    {
+      "id": "5258939",
+      "time": "2026-12-04 16:30:36",
+      "tags": [
+        "公司"
+      ],
+      "text": "【新華三與協創資料、光為科技就算力基礎設施等簽署三方戰略合作協議】新紫光集團官微顯示，新華三與協創資料技術股份有限公司、光為科技（廣州）有限公司日前簽署戰略合作協議，三方將在算力基礎設施、光模組等領域建立戰略合作關係。根據協議，新華三將參與協創資料全球ICT基礎設施建設及算力中心、資料中心建設專案，並協同開展超節點共研、Token工廠業務探索、模型與叢集調優及算力中心規劃設計等合作。光為科技的超低功耗光模組產品將按新華三產品准入與認證流程完成入庫，形成長期穩定的配套合作。三方還將建立供貨保障與供應鏈協同機制，聯合拓展海外市場，並圍繞重點合作專案開展專項協作。"
+    },
+    {
+      "id": "5258938",
+      "time": "2026-12-04 16:30:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【聯泰環保：申請延期5個交易日回覆上交所問詢函】聯泰環保公告稱，公司收到上海證券交易所上市公司管理二部下發的重大資產出售報告書（草案）問詢函，原需在收函後10個交易日內回覆並修改報告書草案。因部分事項尚需與相關方進一步溝通和補充完善，公司暫無法在規定時間內完成回覆，已向上交所申請延期5個交易日回覆，即在2026年12月11日前完成回覆並履行資訊披露義務。"
+    },
+    {
+      "id": "mkt:01a2402c-bcc3-7bbc-ad8a-8f7bf831ffff",
+      "time": "2026-12-04 16:30:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Germany’s construction PMI rose to 42.6 in November from 41.6."
+    },
+    {
+      "id": "mkt:01a2402c-b1f8-7bbc-ad8a-86d2991d9861",
+      "time": "2026-12-04 16:30:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Germany | Construction PMI (Nov) | actual 42.6 | previous 41.6"
+    },
+    {
+      "id": "5258937",
+      "time": "2026-12-04 16:29:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "【日本大阪府藤井寺市多棟建築起火】當地時間4日16時15分左右，日本大阪南消防部門接到報警稱，大阪府藤井寺市有建築物起火。據當地消防部門及警方訊息，有包括住宅在內的多棟建築物起火。目前暫無人員傷亡報告。（央視新聞）"
+    },
+    {
+      "id": "5258936",
+      "time": "2026-12-04 16:29:19",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "WTI原油失守83美元/桶，日內跌1.61%。"
+    },
     {
       "id": "5258935",
       "time": "2026-12-04 16:28:22",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 16:29:23",
+  "updated": "2026-12-04 16:33:11",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
@@ -14619,8 +14619,8 @@
               "importance": 1,
               "previous": "41.6",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "42.6",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179408",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -43949,8 +43949,8 @@
       "importance": 1,
       "previous": "41.6",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "42.6",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179408",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
