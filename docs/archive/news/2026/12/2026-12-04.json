@@ -1,7 +1,129 @@
 {
   "date": "2026-12-04",
-  "count": 526,
+  "count": 540,
   "items": [
+    {
+      "id": "mkt:01a24060-e4cd-7bbc-ad8c-32c55c5d7503",
+      "time": "2026-12-04 17:27:01",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Douyin Mall's year-end shopping festival to start Dec. 5 with consumer discounts and merchant incentives】Douyin Mall's year-end shopping festival starts Dec. 5, offering discounts, direct price cuts and shopping coupons. Merchant support includes incentives for store operations, advertising, logistics, AI tools, product-card commissions, shipping insurance and working capital. Incentives for some livestream sessions will reach up to 300,000 yuan. The campaign combines consumer promotions with temporary resource support for small and midsize merchants."
+    },
+    {
+      "id": "5259114",
+      "time": "2026-12-04 17:26:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【上海石化：累計回購H股股份佔總股本1.161%】上海石化公告稱，公司於2026年6月26日獲股東大會授予股份回購授權，截至2026年12月4日，公司累計回購H股股份37,286,000股，佔公司已發行股份（不含庫存股）總數的1.161%，回購股份擬用於登出。截至2026年12月3日，公司已發行股份（不含庫存股）總數為3,213,804,000股，庫存股數量為0。"
+    },
+    {
+      "id": "5259113",
+      "time": "2026-12-04 17:26:20",
+      "tags": [
+        "公司"
+      ],
+      "text": "【藥明康德：2026年11月股份無變動 符合公眾持股要求】藥明康德公告稱，公司披露2026年11月證券變動月報，當月H股、A股股份均無變動。截至11月末，H股已發行股份（不含庫存股）541,474,920股，庫存股20,148,900股，總股份561,623,820股；A股已發行股份（不含庫存股）2,463,579,015股，庫存股9,701,231股，總股份2,473,280,246股。H股符合適用的公眾持股量要求，本月內因行使期權所得資金總額為0。"
+    },
+    {
+      "id": "mkt:01a2405f-e448-7bbc-ad8c-2cfe7afa6e85",
+      "time": "2026-12-04 17:25:55",
+      "tags": [
+        "MKT News",
+        "ORCL.N",
+        "Impact bearish"
+      ],
+      "text": "Oracle (ORCL.N) fell 5.2% premarket after a report said OpenAI's fourth-quarter revenue missed its internal target."
+    },
+    {
+      "id": "5259112",
+      "time": "2026-12-04 17:25:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "哥倫比亞國會委員會批准財政救助法案。"
+    },
+    {
+      "id": "mkt:01a2405f-9fe8-7bbc-ad8c-2033d4a35703",
+      "time": "2026-12-04 17:25:38",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Tesla",
+        "Market Themes",
+        "Magnificent 7",
+        "TSLA.O",
+        "Impact bearish"
+      ],
+      "text": "SpaceX fell 2.7% and Tesla 2.6% in premarket trading after Tesla’s chair said the companies had not reached an agreement on a merger."
+    },
+    {
+      "id": "5259111",
+      "time": "2026-12-04 17:24:47",
+      "tags": [
+        "市場"
+      ],
+      "text": "甲骨文盤前股價下跌5.2%，此前有報道稱OpenAI第四季度營收未達內部目標。"
+    },
+    {
+      "id": "mkt:01a2405e-b723-7bbc-ad8c-1cecf279e5c6",
+      "time": "2026-12-04 17:24:38",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【CSRC proposes three penalty tiers for securities insider-trading cases】The CSRC is seeking public comment on draft rules for administrative penalties in securities insider-trading cases. The draft divides fines into three tiers: lenient, general and severe, with bands running from the minimum fine to 20% of the maximum, 20%-50% of the maximum, and 50% of the maximum to the maximum. For trading on inside information, transaction value determines the initial tier: below 2 million yuan, lenient; 2 million-20 million yuan, general; and 20 million yuan or more, severe. A person’s special status may raise the tier by one; if already in the severe tier, a higher fine within that tier may apply. Special methods or repeat offenses may warrant a higher fine within the relevant tier; if they have a significant impact, the tier may be raised by one, with a higher fine within the severe tier available for cases already at that level."
+    },
+    {
+      "id": "5259110",
+      "time": "2026-12-04 17:24:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "【德業股份：完成董事會換屆及聘任高管】德業股份公告稱，公司第四屆董事會第一次會議審議透過多項議案：選舉張和君為董事長，張棟斌、ZHANGDONGYE為副董事長；選舉產生審計、戰略與可持續發展等各專門委員會委員；聘任ZHANGDONGYE為總經理，談最、季德海為副總經理，談最兼任財務總監，劉書劍為董事會秘書，鄭超琦為證券事務代表。上述人員任期均至第四屆董事會屆滿之日止。"
+    },
+    {
+      "id": "5259109",
+      "time": "2026-12-04 17:24:31",
+      "tags": [
+        "公司"
+      ],
+      "text": "【狄耐克、七匹狼集團等成立創投合夥企業】企查查APP顯示，近日，上海綠技興揚創業投資合夥企業（有限合夥）成立，經營範圍包含創業投資（限投資未上市企業）。企查查股權穿透顯示，該企業由狄耐克、福建七匹狼集團有限公司等共同出資。"
+    },
+    {
+      "id": "5259108",
+      "time": "2026-12-04 17:24:28",
+      "tags": [
+        "公司"
+      ],
+      "text": "【德業股份：完成第四屆董事會換屆選舉，張和君任董事長】德業股份公告，公司於2026年12月4日召開第四屆董事會第一次會議，審議透過選舉張和君為董事長，張棟斌、ZHANG DONG YE為副董事長；聘任ZHANG DONG YE為總經理，談最、季德海為副總經理，談最為財務總監，劉書劍為董事會秘書，鄭超琦為證券事務代表，任期均至第四屆董事會屆滿之日止。會議應到董事8名，實到8名，全部議案均以8票同意透過。"
+    },
+    {
+      "id": "5259107",
+      "time": "2026-12-04 17:24:03",
+      "tags": [
+        "公司"
+      ],
+      "text": "【賢合莊關聯公司成老賴：官網域名過期 陳赫、葉一茜等已退出投資】天眼查顯示，近日，因有履行能力而拒不履行生效法律文書確定義務，賢合莊關聯公司成都市賢臺莊品牌管理有限公司被列為失信被執行人。公開資料顯示，賢合莊是陳赫、葉一茜、朱楨2015年創立的滷味火鍋品牌，首家門店位於福州 ，品牌主打滷味火鍋；2019年後賢合莊開啟快速擴張，高峰期門店數量曾達788家。不過，2020年，陳赫、葉一茜等退出福建省賢合莊餐飲有限公司不再直接持股。2022年，由陳赫擔任第一大股東的福建賢合莊品牌管理合夥企業（有限合夥）再退出福建省賢合莊餐飲有限公司，此後陳赫不再直接或間接持股資合莊。"
+    },
+    {
+      "id": "mkt:01a2405e-07ad-7bbc-ad8c-14b56c6cc8f7",
+      "time": "2026-12-04 17:23:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi Civil Defense says the danger has passed in Sharurah Governorate."
+    },
+    {
+      "id": "5259106",
+      "time": "2026-12-04 17:23:26",
+      "tags": [
+        "公司"
+      ],
+      "text": "【交建股份：擬公開掛牌轉讓子公司100%股權及債權】交建股份公告稱，公司及子公司擬在上海聯合產權交易所公開掛牌轉讓合計持有的安徽交建建築工程有限責任公司100%股權及公司對其2.80億元債權，股權、債權一併轉讓，合計掛牌底價9036.02萬元，其中股權掛牌價0.01萬元、債權掛牌價9036.01萬元。本次交易完成後，交建建築不再納入公司合併報表範圍。該事項已經公司董事會審議透過，尚需提交公司2026年第一次臨時股東會審議。"
+    },
     {
       "id": "5259105",
       "time": "2026-12-04 17:22:42",
