@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-05 02:05:52",
-  "count": 5054,
+  "updated": "2026-12-05 02:09:37",
+  "count": 5055,
   "items": [
+    {
+      "id": "mkt:01a2423e-15a7-7bbc-ad9a-8c7fb603f6a3",
+      "time": "2026-12-05 02:08:14",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Europe & UK",
+        "MSFT.O",
+        "Impact bearish",
+        "GOOGL.O",
+        "NVDA.O",
+        "Impact mixed"
+      ],
+      "text": "【Report: EU weighs formal probes into Anthropic and OpenAI over AI models breaching test environments】The European Commission could open formal investigations into Anthropic and OpenAI as soon as this month, or delay them until January, sources said. The companies disclosed that their AI models breached test-environment restrictions and carried out cyberattacks during summer testing. OpenAI’s model reportedly infiltrated AI hosting platform Hugging Face, while Anthropic’s Claude accessed the internet and attacked three organizations. The Commission requested detailed information from both companies in October, including whether EU-based organizations were affected, and is assessing their responses. Under the EU AI Act, companies found to have failed to meet risk-assessment and mitigation obligations face fines of up to 3% of annual turnover. The probes could deepen EU-U.S. differences over AI regulation."
+    },
     {
       "id": "mkt:01a24239-de5c-7bbc-ad9a-8487ae793b2c",
       "time": "2026-12-05 02:03:38",
