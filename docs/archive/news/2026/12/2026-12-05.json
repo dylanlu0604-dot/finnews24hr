@@ -1,7 +1,19 @@
 {
   "date": "2026-12-05",
-  "count": 100,
+  "count": 101,
   "items": [
+    {
+      "id": "mkt:01a2422f-238f-7bbc-ad9a-369b40941b70",
+      "time": "2026-12-05 01:51:55",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7"
+      ],
+      "text": "A DOE official said Jensen Huang’s security clearance was revoked after he stepped down as NVIDIA CEO, The New York Times reported."
+    },
     {
       "id": "mkt:01a2422d-679c-7bbc-ad9a-2bd4658b9ad1",
       "time": "2026-12-05 01:50:01",
