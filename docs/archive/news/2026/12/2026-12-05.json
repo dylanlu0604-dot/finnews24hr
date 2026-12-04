@@ -1,7 +1,82 @@
 {
   "date": "2026-12-05",
-  "count": 84,
+  "count": 93,
   "items": [
+    {
+      "id": "5259994",
+      "time": "2026-12-05 01:26:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "世界經濟論壇：聯席主席拉里・芬克與安德烈・霍夫曼將在過渡期間繼續任職。"
+    },
+    {
+      "id": "mkt:01a24217-b387-7bbc-ad9a-15e734d842bb",
+      "time": "2026-12-05 01:26:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "World Economic Forum co-chairs Fink, BlackRock CEO, and André Hoffmann will remain in their roles during the transition."
+    },
+    {
+      "id": "mkt:01a24216-9fab-7bbc-ad9a-09cb5b9044e4",
+      "time": "2026-12-05 01:25:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The World Economic Forum expects the appointment to begin in the second half of March, subject to review by the ECB’s Ethics Committee."
+    },
+    {
+      "id": "5259993",
+      "time": "2026-12-05 01:24:52",
+      "tags": [
+        "市場"
+      ],
+      "text": "現貨白銀日內漲1%，現報46.36美元/盎司。"
+    },
+    {
+      "id": "mkt:01a24215-f0d3-7bbc-ad9a-07b74aecab08",
+      "time": "2026-12-05 01:24:23",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals"
+      ],
+      "text": "Spot silver is up 1.00% on the day at $46.39 an ounce."
+    },
+    {
+      "id": "5259992",
+      "time": "2026-12-05 01:24:16",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "世界經濟論壇：預計啟動日期在3月下旬，並需經歐洲央行道德委員會評估。"
+    },
+    {
+      "id": "mkt:01a24215-8a08-7bbc-ad99-ff6a165e6c84",
+      "time": "2026-12-05 01:23:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The World Economic Forum voted to offer European Central Bank President Christine Lagarde the position of chair."
+    },
+    {
+      "id": "5259991",
+      "time": "2026-12-05 01:23:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "世界經濟論壇：經投票決定，邀請克里斯蒂娜・拉加德擔任主席一職。"
+    },
+    {
+      "id": "5259990",
+      "time": "2026-12-05 01:23:16",
+      "tags": [
+        "市場"
+      ],
+      "text": "現貨黃金日內漲1%，現報3772.31美元/盎司。"
+    },
     {
       "id": "5259989",
       "time": "2026-12-05 01:22:54",
