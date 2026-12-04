@@ -1,7 +1,41 @@
 {
   "date": "2026-12-05",
-  "count": 97,
+  "count": 100,
   "items": [
+    {
+      "id": "mkt:01a2422d-679c-7bbc-ad9a-2bd4658b9ad1",
+      "time": "2026-12-05 01:50:01",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "U.S. oil rig count for the week ended Dec. 4 due in 10 minutes."
+    },
+    {
+      "id": "5259998",
+      "time": "2026-12-05 01:48:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：黃仁勳辭職後被撤銷了安全許可。"
+    },
+    {
+      "id": "mkt:01a2422b-1a48-7bbc-ad9a-24aee0cbdc32",
+      "time": "2026-12-05 01:47:30",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD",
+        "Impact bullish",
+        "DXY",
+        "Impact bearish",
+        "US10Y"
+      ],
+      "text": "【Weak U.S. jobs data eases rate-hike pressure, putting gold on track for weekly gain】Gold rebounded as the dollar weakened and Treasury prices rose after unexpectedly soft U.S. jobs data. Spot gold swung from a 2.8% intraday loss to a gain of more than $100, trading at $3,768 an ounce and turning higher for the week. Persistent labor-market weakness could reduce the likelihood of further Fed rate hikes, though traders still expect a 25-bp hike next week and at least two more next year. Spot silver rose 0.6% to $46.17 an ounce after falling more than 6% intraday; platinum and palladium also advanced."
+    },
     {
       "id": "5259997",
       "time": "2026-12-05 01:44:46",
