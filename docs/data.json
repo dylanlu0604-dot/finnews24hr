@@ -1,7 +1,118 @@
 {
-  "updated": "2026-12-04 16:56:06",
-  "count": 4919,
+  "updated": "2026-12-04 17:00:22",
+  "count": 4931,
   "items": [
+    {
+      "id": "mkt:01a24047-26bc-7bbc-ad8b-1e5bc08c7d3e",
+      "time": "2026-12-04 16:58:54",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Iran says three tankers hit sea mines in Strait of Hormuz, catch fire; two others turn back】Iran's Islamic Revolutionary Guard Corps Navy said three tankers struck sea mines in the Strait of Hormuz since last night, caught fire and were unable to continue sailing. Two were hit north of the strait near Khasab, and a third east of the strait in waters off Musandam. Two other tankers traveling with them turned back to the Persian Gulf. The IRGC Navy said it has full surveillance and operational control of the strait and warned that vessels ignoring its instructions risked damage and major losses."
+    },
+    {
+      "id": "5259017",
+      "time": "2026-12-04 16:58:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗伊斯蘭革命衛隊稱，自昨晚以來已有3艘油輪觸雷。"
+    },
+    {
+      "id": "5259016",
+      "time": "2026-12-04 16:58:11",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【北京推行家政服務合同新示範文字 機構主體責任更清晰】近日，北京市商務局、北京市市場監管局聯合釋出的《北京市家政服務合同（員工制管理模式）》（BF-2026-2708）示範文字正式推行。這份示範文字明確了家政服務機構的主體責任，為消費者提供了合同依據。（央視新聞）"
+    },
+    {
+      "id": "5259015",
+      "time": "2026-12-04 16:57:11",
+      "tags": [
+        "公司"
+      ],
+      "text": "【阿里雲劉偉光談2027：AI Coding規模化 Agent收入有望追上MaaS】從數字世界到物理世界，從模型能力到產業價值，2026年的AI行業風雲變幻。臨近年底，阿里雲智慧集團資深副總裁、公共雲事業部總裁劉偉光在接受採訪時給出新一年的判斷：2027年將進入企業大規模AI Coding的時代，最先被徹底重寫的正是軟體生產本身。未來Agent（智慧體）的收入很有可能追上MaaS（模型即服務）的收入。"
+    },
+    {
+      "id": "mkt:01a24045-5f67-7bbc-ad8b-14b736b5bc1f",
+      "time": "2026-12-04 16:56:57",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "UK foreign secretary: These tactics will not stop allies from supporting Ukraine."
+    },
+    {
+      "id": "5259014",
+      "time": "2026-12-04 16:56:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國外交大臣：這些手段不會動搖盟友對烏克蘭的支援。"
+    },
+    {
+      "id": "5259013",
+      "time": "2026-12-04 16:56:44",
+      "tags": [
+        "公司"
+      ],
+      "text": "【四方精創：終止發行H股股票並在香港聯交所上市】四方精創(300468.SZ)公告稱，公司董事會審議透過議案，基於市場環境與公司自身發展情況及戰略規劃的綜合考量，決定終止發行H股股票並於香港聯交所主機板上市的相關事項。"
+    },
+    {
+      "id": "5259012",
+      "time": "2026-12-04 16:56:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "【比爾·蓋茨敦促美國國會將AI列為頭等優先事項】根據比爾·蓋茨在個人網站上發表的一封公開信，他表示，美國國會應在明年1月開始的新一屆會期中，優先處理人工智慧(AI)相關議題。蓋茨表示，國會應設立行政部門協調機構，統一負責指導和協調AI政策。呼籲強制要求前沿AI模型開發商向政府提交安全評估結果。"
+    },
+    {
+      "id": "mkt:01a24044-cec5-7bbc-ad8b-0a2eb0152b92",
+      "time": "2026-12-04 16:56:20",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Russian Defence Ministry says Russian forces have “liberated” Petrovskoye in the Donetsk People’s Republic."
+    },
+    {
+      "id": "5259011",
+      "time": "2026-12-04 16:56:06",
+      "tags": [
+        "市場"
+      ],
+      "text": "香港交易所：2026年前11個月，期貨及期權衍生品市場日均成交量為170萬張合約。"
+    },
+    {
+      "id": "mkt:01a24044-74e5-7bbc-ad8b-04fb545916fb",
+      "time": "2026-12-04 16:55:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UK foreign secretary: Russia's strategy is a desperate act by a losing side and is doomed to fail."
+    },
+    {
+      "id": "5259010",
+      "time": "2026-12-04 16:55:53",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "香港交易所：2026年11月證券市場平均每日成交額2262億港元。"
+    },
+    {
+      "id": "5259009",
+      "time": "2026-12-04 16:55:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "港交所：11月底證券市場市值為41.5萬億港元。"
+    },
     {
       "id": "5259008",
       "time": "2026-12-04 16:55:32",
@@ -42270,15 +42381,6 @@
         "Economic Calendar"
       ],
       "text": "United Kingdom | LME lead inventory change (Nov.27) | actual -1600 | previous -2850"
-    },
-    {
-      "id": "mkt:01a21c3b-f618-7bbc-ad11-7d7f91a3f75d",
-      "time": "2026-11-27 17:00:21",
-      "tags": [
-        "MKT News",
-        "Economic Calendar"
-      ],
-      "text": "United Kingdom | LME aluminum alloy inventory change (Nov.27) | actual 0 | previous 0"
     }
   ]
 }
