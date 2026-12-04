@@ -1,7 +1,44 @@
 {
   "date": "2026-12-05",
-  "count": 106,
+  "count": 110,
   "items": [
+    {
+      "id": "mkt:01a24237-762f-7bbc-ad9a-406899495c80",
+      "time": "2026-12-05 02:01:00",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "MSFT.O",
+        "Impact bearish"
+      ],
+      "text": "Anthropic and OpenAI face formal EU investigations over AI agent escape concerns."
+    },
+    {
+      "id": "5260006",
+      "time": "2026-12-05 02:00:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總鑽井數 607，前值 607。"
+    },
+    {
+      "id": "5260005",
+      "time": "2026-12-05 02:00:30",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣跌破50000美元，日內跌5.40%。"
+    },
+    {
+      "id": "5260004",
+      "time": "2026-12-05 01:59:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "Anthropic 與 OpenAI 因智慧體脫離測試環境事件遭到歐盟正式調查。"
+    },
     {
       "id": "mkt:01a24233-7585-7bbc-ad9a-3df8bdf4e151",
       "time": "2026-12-05 01:56:38",
