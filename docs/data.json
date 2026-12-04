@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-05 02:02:01",
-  "count": 5048,
+  "updated": "2026-12-05 02:05:52",
+  "count": 5054,
   "items": [
+    {
+      "id": "mkt:01a24239-de5c-7bbc-ad9a-8487ae793b2c",
+      "time": "2026-12-05 02:03:38",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "Baker Hughes: U.S. energy firms held the oil rig count steady for a second straight week."
+    },
+    {
+      "id": "mkt:01a24239-ac58-7bbc-ad9a-7ef882ea0e25",
+      "time": "2026-12-05 02:03:25",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "CENTCOM said it struck another Iranian maritime drone attempting to lay sea mines in the Strait of Hormuz on Dec. 3."
+    },
+    {
+      "id": "5260007",
+      "time": "2026-12-05 02:03:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國中央司令部：12月3日，美軍中央司令部部隊在霍爾木茲海峽擊毀了另一艘試圖佈設水雷的伊朗海上無人機。這艘無人艇由伊朗伊斯蘭革命衛隊從伊朗中部沿海地區發射，隨後被一架美軍飛機摧毀。這是本週美軍第二次挫敗伊朗的佈雷威脅。"
+    },
+    {
+      "id": "mkt:01a24239-59ce-7bbc-ad9a-763951da9c43",
+      "time": "2026-12-05 02:03:04",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. natural gas rig count was 127 in the week ended Dec. 4, unchanged from the previous week."
+    },
+    {
+      "id": "mkt:01a24239-4abb-7bbc-ad9a-6e20e258a5cd",
+      "time": "2026-12-05 02:03:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Weekly Total Natural Gas Rig Count (Dec.4) | actual 127 | previous 127"
+    },
+    {
+      "id": "mkt:01a24239-4851-7bbc-ad9a-65c270ac4e54",
+      "time": "2026-12-05 02:02:59",
+      "tags": [
+        "MKT News",
+        "WTI"
+      ],
+      "text": "U.S. total rig count for the week ended Dec. 4 was 607, unchanged from the previous week."
+    },
+    {
+      "id": "mkt:01a24239-3ab4-7bbc-ad9a-5a51bbe0626f",
+      "time": "2026-12-05 02:02:56",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Weekly Total Rig Count (Dec.4) | actual 607 | previous 607"
+    },
+    {
+      "id": "mkt:01a24239-32c0-7bbc-ad9a-554358a4b2c4",
+      "time": "2026-12-05 02:02:54",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "U.S. oil rigs totaled 470 in the week ended Dec. 4, unchanged from the previous week."
+    },
+    {
+      "id": "mkt:01a24239-2563-7bbc-ad9a-4a60031507b4",
+      "time": "2026-12-05 02:02:50",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Weekly Total Oil Rig Count (Dec.4) | actual 470 | previous 470"
+    },
     {
       "id": "mkt:01a24237-762f-7bbc-ad9a-406899495c80",
       "time": "2026-12-05 02:01:00",
@@ -43599,33 +43687,6 @@
         "其他"
       ],
       "text": "委內瑞拉代總統羅德里格斯：委內瑞拉將取消對巴拿馬的簽證要求。"
-    },
-    {
-      "id": "5243758",
-      "time": "2026-11-28 02:05:02",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "閃迪股價收漲16%，為7月以來最大漲幅。"
-    },
-    {
-      "id": "5243757",
-      "time": "2026-11-28 02:04:51",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "標普500指數創下2025年4月以來最大單週漲幅。納斯達克指數創下自2026年4月以來最大單週漲幅。"
-    },
-    {
-      "id": "5243756",
-      "time": "2026-11-28 02:02:12",
-      "tags": [
-        "其他",
-        "焦點"
-      ],
-      "text": "Anthropic股價收漲11%，創11月19日上市以來最佳單日表現。"
     }
   ]
 }
