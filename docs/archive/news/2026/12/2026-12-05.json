@@ -1,7 +1,15 @@
 {
   "date": "2026-12-05",
-  "count": 93,
+  "count": 94,
   "items": [
+    {
+      "id": "mkt:01a24219-a5f1-7bbc-ad9a-1dd6bb5befc3",
+      "time": "2026-12-05 01:28:26",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Senator Maria Cantwell requested a joint committee hearing with Commerce Secretary Howard Lutnick on Dec. 17."
+    },
     {
       "id": "5259994",
       "time": "2026-12-05 01:26:27",
