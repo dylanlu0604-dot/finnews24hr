@@ -1,7 +1,43 @@
 {
   "date": "2026-12-05",
-  "count": 120,
+  "count": 124,
   "items": [
+    {
+      "id": "5260010",
+      "time": "2026-12-05 02:12:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽：全球航空航天與防務企業自由現金流增速將落後於盈利增長，因企業需為產能擴張提供資金；隨著資本開支放緩，2028年自由現金流將回升。"
+    },
+    {
+      "id": "5260009",
+      "time": "2026-12-05 02:11:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽評級：全球航空航天與國防行業2027年前景改善，積壓訂單正逐步轉化。"
+    },
+    {
+      "id": "5260008",
+      "time": "2026-12-05 02:10:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：伊朗外長阿拉格齊將於今晚（週五）前往卡達，參加第24屆多哈論壇。"
+    },
+    {
+      "id": "mkt:01a2423f-3819-7bbc-ad9a-93c6cb55e2a4",
+      "time": "2026-12-05 02:09:28",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Yemen’s Houthi movement said Saudi aircraft carried out 52 air and missile strikes on civilian targets across eight provinces over the past 24 hours, causing civilian casualties. It said F-15s and Typhoons flew from bases in KHAMIS MUSHAIT and Taif, while missiles came from NAJRAN and JIZAN. The group put the cumulative number of strikes at 6,650 since the Saudi-U.S. military escalation began."
+    },
     {
       "id": "mkt:01a2423e-15a7-7bbc-ad9a-8c7fb603f6a3",
       "time": "2026-12-05 02:08:14",
