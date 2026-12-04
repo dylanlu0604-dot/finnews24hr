@@ -1,7 +1,70 @@
 {
-  "updated": "2026-12-05 02:20:59",
-  "count": 5058,
+  "updated": "2026-12-05 02:24:42",
+  "count": 5059,
   "items": [
+    {
+      "id": "5260018",
+      "time": "2026-12-05 02:24:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國眾議院Meeks：還希望傳喚美國商務部長盧特尼克、美國商務部官員傑弗裡·凱斯勒或國務卿魯比奧出席作證。"
+    },
+    {
+      "id": "mkt:01a2424c-7fbb-7bbc-ad9a-ca63e6e3afad",
+      "time": "2026-12-05 02:23:59",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "U.S. Representative Meeks said he would again seek to have NVIDIA CEO Jensen Huang and General Counsel Tim Teter appear at a 2027 hearing. He also wants to subpoena Commerce Secretary Lutnick, Commerce Department official Jeffrey Kessler or Secretary of State Rubio."
+    },
+    {
+      "id": "5260017",
+      "time": "2026-12-05 02:23:50",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【俄外長將率代表團出席在美舉行的二十國集團峰會】塔斯社4日援引俄羅斯總統新聞秘書佩斯科夫的話報道說，受俄總統普京委託，俄外長拉夫羅夫將率領代表團出席本月14日至15日在美國邁阿密舉行的二十國集團峰會。美國總統特朗普2日表示，俄方將派代表出席二十國集團邁阿密峰會，但普京是否出席仍不確定。（新華社）"
+    },
+    {
+      "id": "mkt:01a2424a-671b-7bbc-ad9a-c45c02fe2b2b",
+      "time": "2026-12-05 02:21:41",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "PBR.O"
+      ],
+      "text": "Petrobras’ head of exploration and production said the company initially planned to drill three wells in the Amazon River mouth region but will drill only one."
+    },
+    {
+      "id": "mkt:01a2424a-0691-7bbc-ad9a-bffdc68802bd",
+      "time": "2026-12-05 02:21:17",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Apple",
+        "Market Themes",
+        "The Trump Trade",
+        "Magnificent 7"
+      ],
+      "text": "Apple Executive Chairman Tim Cook, Broadcom CEO Hock Tan, Qualcomm CEO Cristiano Amon and AMD CEO Lisa Su will attend a Trump event at TSMC’s Arizona plant."
+    },
+    {
+      "id": "5260016",
+      "time": "2026-12-05 02:20:33",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "美國眾議院Meeks：2027年還將要求英偉達CEO黃仁勳和總法務Teter出席聽證會。"
+    },
     {
       "id": "5260015",
       "time": "2026-12-05 02:19:59",
@@ -43691,46 +43754,6 @@
         "宏觀"
       ],
       "text": "【墨西哥下令加油站與收費站取消現金支付】墨西哥財政部週五在官方公報釋出法令，要求加油站、收費站取消現金交易。財政部表示，作為從現金向數字支付逐步過渡舉措的一部分，主管部門將在 15 日內出臺細則。法令稱，政府此舉旨在打擊非法燃油交易。"
-    },
-    {
-      "id": "5243773",
-      "time": "2026-11-28 02:24:12",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總理：烏克蘭內閣提議為2027年軍人薪資額外撥款204億格里夫納（約合30.1億元人民幣）。"
-    },
-    {
-      "id": "5243772",
-      "time": "2026-11-28 02:23:36",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭內閣批准2027年預算草案二讀。"
-    },
-    {
-      "id": "5243771",
-      "time": "2026-11-28 02:23:11",
-      "tags": [
-        "其他"
-      ],
-      "text": "OpenAI起訴蘋果竊取商業秘密。"
-    },
-    {
-      "id": "5243770",
-      "time": "2026-11-28 02:21:57",
-      "tags": [
-        "其他"
-      ],
-      "text": "委內瑞拉代總統羅德里格斯：委內瑞拉預計邁克蒂亞機場跑道將於2027年第一季度修復完成。"
-    },
-    {
-      "id": "5243769",
-      "time": "2026-11-28 02:21:44",
-      "tags": [
-        "其他"
-      ],
-      "text": "委內瑞拉代總統羅德里格斯：美洲開發銀行信貸現已向委內瑞拉私營部門開放。"
     }
   ]
 }
