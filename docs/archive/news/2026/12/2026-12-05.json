@@ -1,7 +1,56 @@
 {
   "date": "2026-12-05",
-  "count": 139,
+  "count": 145,
   "items": [
+    {
+      "id": "5260022",
+      "time": "2026-12-05 02:27:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：即將抵達亞利桑那州參加臺積電活動。"
+    },
+    {
+      "id": "5260021",
+      "time": "2026-12-05 02:27:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：臺積電將在美國投資2650億美元。"
+    },
+    {
+      "id": "5260020",
+      "time": "2026-12-05 02:25:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "蘋果執行董事長庫克在臺積電亞利桑那州活動上發表講話。"
+    },
+    {
+      "id": "mkt:01a2424d-b434-7bbc-ad9a-daf29d59c67c",
+      "time": "2026-12-05 02:25:18",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Lavrov to lead Russian delegation to G20 summit in U.S.】Russian Foreign Minister Sergei Lavrov will lead a delegation to the G20 summit in Miami on Dec. 14-15 at President Vladimir Putin’s direction, TASS reported on the 4th, citing Kremlin spokesman Dmitry Peskov. President Donald Trump said on Dec. 2 that Russia would send representatives, but it remained unclear whether Putin would attend."
+    },
+    {
+      "id": "5260019",
+      "time": "2026-12-05 02:25:07",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【拉加德將出任世界經濟論壇主席】當地時間12月4日，現任歐洲央行行長拉加德被任命為下一任世界經濟論壇主席。她將在明年2月7日提前卸任歐洲央行行長一職後接掌這一全球重要經濟交流平臺。（央視）"
+    },
+    {
+      "id": "mkt:01a2424d-5687-7bbc-ad9a-d1e02ea6cb91",
+      "time": "2026-12-05 02:24:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Lagarde to become World Economic Forum chair】Lagarde was appointed the next chair of the World Economic Forum on Dec. 4 local time. She will take over after stepping down early as European Central Bank president on Feb. 7 next year."
+    },
     {
       "id": "5260018",
       "time": "2026-12-05 02:24:08",

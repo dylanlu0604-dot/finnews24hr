@@ -1,7 +1,56 @@
 {
-  "updated": "2026-12-05 02:24:42",
-  "count": 5059,
+  "updated": "2026-12-05 02:28:28",
+  "count": 5062,
   "items": [
+    {
+      "id": "5260022",
+      "time": "2026-12-05 02:27:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：即將抵達亞利桑那州參加臺積電活動。"
+    },
+    {
+      "id": "5260021",
+      "time": "2026-12-05 02:27:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：臺積電將在美國投資2650億美元。"
+    },
+    {
+      "id": "5260020",
+      "time": "2026-12-05 02:25:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "蘋果執行董事長庫克在臺積電亞利桑那州活動上發表講話。"
+    },
+    {
+      "id": "mkt:01a2424d-b434-7bbc-ad9a-daf29d59c67c",
+      "time": "2026-12-05 02:25:18",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Lavrov to lead Russian delegation to G20 summit in U.S.】Russian Foreign Minister Sergei Lavrov will lead a delegation to the G20 summit in Miami on Dec. 14-15 at President Vladimir Putin’s direction, TASS reported on the 4th, citing Kremlin spokesman Dmitry Peskov. President Donald Trump said on Dec. 2 that Russia would send representatives, but it remained unclear whether Putin would attend."
+    },
+    {
+      "id": "5260019",
+      "time": "2026-12-05 02:25:07",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【拉加德將出任世界經濟論壇主席】當地時間12月4日，現任歐洲央行行長拉加德被任命為下一任世界經濟論壇主席。她將在明年2月7日提前卸任歐洲央行行長一職後接掌這一全球重要經濟交流平臺。（央視）"
+    },
+    {
+      "id": "mkt:01a2424d-5687-7bbc-ad9a-d1e02ea6cb91",
+      "time": "2026-12-05 02:24:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Lagarde to become World Economic Forum chair】Lagarde was appointed the next chair of the World Economic Forum on Dec. 4 local time. She will take over after stepping down early as European Central Bank president on Feb. 7 next year."
+    },
     {
       "id": "5260018",
       "time": "2026-12-05 02:24:08",
@@ -43729,31 +43778,6 @@
         "市場"
       ],
       "text": "上期所原油期貨夜盤收跌2.22%，報584.60元人民幣/桶。滬金夜盤收漲0.80%，滬銀收漲3.74%。"
-    },
-    {
-      "id": "5243776",
-      "time": "2026-11-28 02:27:22",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "【新興市場ETF收漲3%，與納指ETF、黃金ETF領跑美股大類資產類ETF】週五（11月27日），新興市場ETF收漲3.01%，納斯達克100 ETF漲2.69%，黃金ETF漲2.12%，大豆基金漲2.08%，羅素2000指數ETF漲1.83%，標普500 ETF漲1.62%，農產品基金漲1.56%，道指ETF漲1.26%，巴克萊美國可轉債ETF、美國房地產ETF、做多美元指數至多漲0.74%；日元做多收跌0.19%，歐元做多跌0.39%，美國布倫特油價基金跌0.79%，美國國債20+年ETF跌1.18%，恐慌指數做多跌7.93%。2026年迄今，布油基金累漲108.09%，大豆基金漲21.32%，羅素2000指數ETRF、地產ETF分別漲11.98%、11.85%，歐元做多則累跌6.18%，恐慌指數ETF跌15.38%，黃金ETF跌15.62%。"
-    },
-    {
-      "id": "5243775",
-      "time": "2026-11-28 02:27:18",
-      "tags": [
-        "公司"
-      ],
-      "text": "【報道：OpenAI起訴蘋果竊取商業秘密】OpenAI對蘋果公司提起新的法律訴訟，指控這家科技巨頭竊取其商業機密並阻止其與硬體供應商的對接，企圖“不擇手段地進行不公平競爭”。OpenAI週五在加州法院提起訴訟，反擊蘋果公司今年夏天指控其竊取絕密資訊的指控。不斷升級的法律糾紛將進一步惡化這兩家公司之間的關係，而就在兩年前，這兩家公司還達成了一項合作協議，將ChatGPT嵌入到iPhone中。OpenAI 聲稱蘋果公司利用其“規模和財富來阻止競爭”，包括威脅可能為其新裝置工作的供應商，並指控其存在“各種非法、不公平和侵權行為”。蘋果公司尚未對此事作出回應。"
-    },
-    {
-      "id": "5243774",
-      "time": "2026-11-28 02:24:55",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "【墨西哥下令加油站與收費站取消現金支付】墨西哥財政部週五在官方公報釋出法令，要求加油站、收費站取消現金交易。財政部表示，作為從現金向數字支付逐步過渡舉措的一部分，主管部門將在 15 日內出臺細則。法令稱，政府此舉旨在打擊非法燃油交易。"
     }
   ]
 }
