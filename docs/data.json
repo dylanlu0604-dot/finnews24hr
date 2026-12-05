@@ -1,7 +1,161 @@
 {
-  "updated": "2026-12-05 08:42:18",
-  "count": 5266,
+  "updated": "2026-12-05 08:46:03",
+  "count": 5282,
   "items": [
+    {
+      "id": "5260307",
+      "time": "2026-12-05 08:45:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普談伊朗：我們可以再等等，我們隨時都可以解決他們。"
+    },
+    {
+      "id": "mkt:01a243a9-a364-7bbc-ad9d-d96337d7b515",
+      "time": "2026-12-05 08:45:20",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "WTI",
+        "Impact bearish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bullish"
+      ],
+      "text": "Trump: We have defeated Iran economically and militarily."
+    },
+    {
+      "id": "mkt:01a243a9-8292-7bbc-ad9d-d3d477696a89",
+      "time": "2026-12-05 08:45:12",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Iran has been at war with the United States since 1979."
+    },
+    {
+      "id": "5260306",
+      "time": "2026-12-05 08:45:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普談伊朗：伊朗總統表示，他們沒有暖氣、沒有錢、也沒有未來。他說得明確而響亮。這是他第一次這樣表態。"
+    },
+    {
+      "id": "mkt:01a243a9-4f6a-7bbc-ad9d-cf1833b4b638",
+      "time": "2026-12-05 08:44:58",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "Trump: We will impose the strongest and most effective naval blockade in history on Iran."
+    },
+    {
+      "id": "mkt:01a243a9-2768-7bbc-ad9d-c3502eb7ee95",
+      "time": "2026-12-05 08:44:48",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "U.S. President Trump: We have destroyed Iran’s air force and navy; the economic blockade is very effective."
+    },
+    {
+      "id": "mkt:01a243a9-0d86-7bbc-ad9d-bda1ab464079",
+      "time": "2026-12-05 08:44:42",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "Trump: Iran will need a long time to rebuild the military capabilities we destroyed."
+    },
+    {
+      "id": "mkt:01a243a8-ccd0-7bbc-ad9d-b462e0c3759f",
+      "time": "2026-12-05 08:44:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "President Trump: Iran’s currency has depreciated 80% over the past 10 months."
+    },
+    {
+      "id": "mkt:01a243a8-5b76-7bbc-ad9d-af077f33e553",
+      "time": "2026-12-05 08:43:56",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump: Defense Secretary Hegseth is doing an excellent job."
+    },
+    {
+      "id": "mkt:01a243a8-15b1-7bbc-ad9d-a2be7d10f028",
+      "time": "2026-12-05 08:43:38",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Iran’s regime rejected every opportunity for peace. They wish they hadn’t done that."
+    },
+    {
+      "id": "5260305",
+      "time": "2026-12-05 08:43:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普重申美國不得不對伊朗採取“行動”。"
+    },
+    {
+      "id": "mkt:01a243a7-d08f-7bbc-ad9d-98220ce0b9c7",
+      "time": "2026-12-05 08:43:20",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "U.S. President Trump: We have destroyed more than 13,000 military targets in Iran."
+    },
+    {
+      "id": "5260304",
+      "time": "2026-12-05 08:43:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普談伊朗：上週開戰前我們已運走更多石油。"
+    },
+    {
+      "id": "5260303",
+      "time": "2026-12-05 08:42:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普就伊朗問題表示：其他人不想打擊伊朗，但我決定這麼做，事實證明我是對的。我很高興自己作出了這一決定，你們中的大多數人也是如此。"
+    },
+    {
+      "id": "5260302",
+      "time": "2026-12-05 08:42:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普就伊朗問題表示：史詩之怒行動與任何智庫或理論無關，目的是阻止伊朗獲得核武器。"
+    },
+    {
+      "id": "mkt:01a243a7-03f0-7bbc-ad9d-96872dec93e0",
+      "time": "2026-12-05 08:42:28",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "U.S. President Trump: Iran is trying to hold the world hostage."
+    },
     {
       "id": "mkt:01a243a6-24fd-7bbc-ad9d-8a8a31ca8a5f",
       "time": "2026-12-05 08:41:31",
