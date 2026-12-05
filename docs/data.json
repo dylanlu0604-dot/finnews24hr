@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-05 08:38:35",
-  "count": 5260,
+  "updated": "2026-12-05 08:42:18",
+  "count": 5266,
   "items": [
+    {
+      "id": "mkt:01a243a6-24fd-7bbc-ad9d-8a8a31ca8a5f",
+      "time": "2026-12-05 08:41:31",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "DXY"
+      ],
+      "text": "U.S. President Trump: Iran continues to develop drones and missiles, and its threat now extends to Europe."
+    },
+    {
+      "id": "mkt:01a243a6-098f-7bbc-ad9d-85ad5d998cb9",
+      "time": "2026-12-05 08:41:24",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Early in my presidency, I proposed negotiations with Iran, but was rejected. Now they want to negotiate."
+    },
+    {
+      "id": "5260301",
+      "time": "2026-12-05 08:39:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普在里根圖書館表示：我來到這個享有盛譽的論壇，是為了談論一場類似的、但甚至更加劇烈和全面的國家復興，這場復興此刻正發生在我們眼前——“特朗普革命”。"
+    },
+    {
+      "id": "mkt:01a243a4-1fa0-7bbc-ad9d-787f5f5b1ec0",
+      "time": "2026-12-05 08:39:19",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "Trump said the U.S. strategy must defend American culture and civilization, calling it “America First.”"
+    },
+    {
+      "id": "mkt:01a243a3-f5fc-7bbc-ad9d-732e0356387f",
+      "time": "2026-12-05 08:39:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Iran will not obtain a nuclear weapon."
+    },
+    {
+      "id": "5260300",
+      "time": "2026-12-05 08:38:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：美國的戰略必須保障美國的文化與文明。我們稱之為“美國優先”。"
+    },
     {
       "id": "mkt:01a243a2-6244-7bbc-ad9d-6ccef3ac22e3",
       "time": "2026-12-05 08:37:25",
