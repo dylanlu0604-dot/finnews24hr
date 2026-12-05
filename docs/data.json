@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-06 00:17:58",
+  "updated": "2026-12-06 00:21:47",
   "count": 5595,
   "items": [
+    {
+      "id": "mkt:01a24702-5aec-7bbc-ada4-3b8401a23f23",
+      "time": "2026-12-06 00:21:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Russia launches nuclear-powered icebreaker Leningrad】Russia launched the nuclear-powered icebreaker Leningrad at the Baltic Shipyard in St. Petersburg on Dec. 5. Putin said domestic technology would support large-scale development projects in the Arctic. The 173.3-meter vessel has a displacement of about 33,500 tonnes, can break ice up to 3 meters thick and has a 40-year design life."
+    },
+    {
+      "id": "5260976",
+      "time": "2026-12-06 00:19:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "【印尼卡蘭格唐火山噴發 火山灰柱高約800米】據印尼火山地質減災中心訊息，當地時間12月5日22時16分，位於印尼北蘇拉威西省的卡蘭格唐火山發生噴發，火山灰柱高約800米。印尼火山地質減災中心建議當地居民及遊客不要進入火山口周邊1.5公里範圍，以及附近危險區域，並警惕熔岩崩塌、火山碎屑流以及降雨可能引發的火山泥石流等風險。（央視新聞）"
+    },
     {
       "id": "5260971",
       "time": "2026-12-06 00:14:47",
@@ -48618,22 +48634,6 @@
         "其他"
       ],
       "text": "英國就業與養老金部確認其遭受了網路攻擊。"
-    },
-    {
-      "id": "5245223",
-      "time": "2026-11-29 00:21:32",
-      "tags": [
-        "其他"
-      ],
-      "text": "內塔尼亞胡：我們有責任應對生存威脅，而實現這一目標的途徑是團結所有政黨。"
-    },
-    {
-      "id": "5245222",
-      "time": "2026-11-29 00:21:18",
-      "tags": [
-        "其他"
-      ],
-      "text": "內塔尼亞胡：預計立即啟動嚴肅談判，對方也應以同等的和解意願相呼應，以組建民族團結政府。"
     }
   ]
 }
