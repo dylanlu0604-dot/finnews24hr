@@ -1,7 +1,40 @@
 {
   "date": "2026-12-05",
-  "count": 748,
+  "count": 751,
   "items": [
+    {
+      "id": "mkt:01a244e1-52fc-7bbc-ada0-2a14fa1c5744",
+      "time": "2026-12-05 14:25:47",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "Iranian media reported on the 5th that Iran’s military said it had shot down a U.S. F-16 fighter jet."
+    },
+    {
+      "id": "5260496",
+      "time": "2026-12-05 14:25:38",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "據伊朗媒體5日報道，伊朗軍方稱擊落一架美軍F-16戰機。 （新華社）"
+    },
+    {
+      "id": "mkt:01a244df-bada-7bbc-ada0-20d19121392b",
+      "time": "2026-12-05 14:24:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Copper",
+        "Impact bearish",
+        "XAUUSD",
+        "Impact bullish",
+        "Hang Seng Index"
+      ],
+      "text": "【China orders nationwide safety crackdown】China’s State Council Work Safety Committee Office on Dec. 5 called for tighter fire-risk controls and safety inspections across mining, chemicals, fireworks, manufacturing, construction, shipbuilding and gas sectors, alongside stronger disaster preparedness and emergency response."
+    },
     {
       "id": "5260495",
       "time": "2026-12-05 14:18:42",
