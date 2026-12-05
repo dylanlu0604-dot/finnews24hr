@@ -1,7 +1,44 @@
 {
-  "updated": "2026-12-05 14:03:56",
-  "count": 5433,
+  "updated": "2026-12-05 14:08:00",
+  "count": 5436,
   "items": [
+    {
+      "id": "5260489",
+      "time": "2026-12-05 14:07:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "【SK海力士將在日本新設AI研發中心】韓國半導體巨頭SK海力士宣佈將在日本新設人工智慧（AI）相關研發中心。具體時間、規模等細節尚未公佈。SK海力士表示，此舉旨在“加強與日本半導體供應鏈的合作”。作為2027年組織架構調整的一部分，SK海力士將在日本、美國新設研發中心。"
+    },
+    {
+      "id": "5260488",
+      "time": "2026-12-05 14:06:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "【古茗前方800萬人排隊】12月5日，古茗推出買一送一活動，大量使用者湧入小程式下單，根據頁面顯示，前方排隊人數超800萬。截止發稿，已降至500萬以內。"
+    },
+    {
+      "id": "mkt:01a244cd-f2a5-7bbc-ada0-13bc200139bf",
+      "time": "2026-12-05 14:04:37",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "【Jensen Huang says export compliance issues rarely reach him】NVIDIA CEO Jensen Huang told CNBC he rarely discusses export controls with Tim Teter or the company’s legal and finance teams. He said he would speak with Teter if chips were diverted in violation of controls. “We have experts handling these areas; as long as they know what they’re doing, these issues rarely reach me,” Huang said. He added that such violations were not a daily discussion."
+    },
+    {
+      "id": "5260487",
+      "time": "2026-12-05 14:03:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "【英國將設立專項基金幫扶化工與陶瓷企業】英國正設立專項基金，幫扶受高成本壓力困擾的化工與陶瓷企業。首相安迪·伯納姆希望讓製造業與工程產業在新版產業政策中佔據更核心位置。商務大臣喬納森·雷諾茲將於週日宣佈，推出規模3.5億英鎊（摺合4.55億美元）的關鍵化學品基金，並確認另一項1.2億英鎊的專項資金將於明年啟動，用於扶持陶瓷行業。該舉措是政府大範圍行動的一環，意在表明當局重視英國產業萎縮問題，而持續高企的能源成本進一步加劇了這一困境。"
+    },
     {
       "id": "5260486",
       "time": "2026-12-05 14:02:00",
@@ -47167,14 +47204,6 @@
         "公司"
       ],
       "text": "【AES100發動機完成採用國產SAF的首次飛行試驗】據中國航空發動機集團訊息，11月26日，AES100發動機雙發配裝鑭影R6000傾轉旋翼機，在四川什邡圓滿完成採用國產可持續航空燃料（SAF）的首次飛行試驗。AES100發動機是我國第一型自主創新研製的1000千瓦級先進民用渦軸發動機，已獲頒中國民航局型號合格證和生產許可證。"
-    },
-    {
-      "id": "5244933",
-      "time": "2026-11-28 14:04:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "【國內首次！青海發現南方猛獁象完整頭骨化石】近日，記者從青海省地質礦產勘查開發局獲悉，今年8月，青海省地質調查院古生物化石研究團隊在青海省海南藏族自治州共和縣發現一具儲存完好的南方猛獁象頭骨化石。（央視新聞）"
     }
   ]
 }

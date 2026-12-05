@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-05 14:04:13",
+  "updated": "2026-12-05 14:08:04",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
   "count": 526,
   "history_summary": {
-    "cached": 506,
-    "fetched": 20,
+    "cached": 526,
+    "fetched": 0,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -16595,7 +16595,7 @@
                   "previous": "13747"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -16769,7 +16769,7 @@
                   "previous": "-0.6"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -16827,7 +16827,7 @@
                   "previous": "-3.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -17349,7 +17349,7 @@
                   "previous": "0.8"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -17407,7 +17407,7 @@
                   "previous": "-0.5"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -18103,7 +18103,7 @@
                   "previous": "105.72"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             }
           ]
@@ -18225,7 +18225,7 @@
                   "previous": "848.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -21501,7 +21501,7 @@
                   "previous": "-1349"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -23057,7 +23057,7 @@
                   "previous": "7"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -23115,7 +23115,7 @@
                   "previous": "31"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -24159,7 +24159,7 @@
                   "previous": "7.41"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -24217,7 +24217,7 @@
                   "previous": "503.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -24275,7 +24275,7 @@
                   "previous": "188.6"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -24333,7 +24333,7 @@
                   "previous": "129.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -25673,7 +25673,7 @@
                   "previous": "12.5"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -25731,7 +25731,7 @@
                   "previous": "5.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -25789,7 +25789,7 @@
                   "previous": "8.5"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -25847,7 +25847,7 @@
                   "previous": "86000"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -25905,7 +25905,7 @@
                   "previous": "148300"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -28695,7 +28695,7 @@
                   "previous": "-1640"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-05 14:04:02"
             },
             {
@@ -47035,7 +47035,7 @@
           "previous": "13747"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -47209,7 +47209,7 @@
           "previous": "-0.6"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -47267,7 +47267,7 @@
           "previous": "-3.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -47789,7 +47789,7 @@
           "previous": "0.8"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -47847,7 +47847,7 @@
           "previous": "-0.5"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -48543,7 +48543,7 @@
           "previous": "105.72"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -48659,7 +48659,7 @@
           "previous": "848.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -51935,7 +51935,7 @@
           "previous": "-1349"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -53485,7 +53485,7 @@
           "previous": "7"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -53543,7 +53543,7 @@
           "previous": "31"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -54587,7 +54587,7 @@
           "previous": "7.41"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -54645,7 +54645,7 @@
           "previous": "503.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -54703,7 +54703,7 @@
           "previous": "188.6"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -54761,7 +54761,7 @@
           "previous": "129.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -56095,7 +56095,7 @@
           "previous": "12.5"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -56153,7 +56153,7 @@
           "previous": "5.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -56211,7 +56211,7 @@
           "previous": "8.5"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -56269,7 +56269,7 @@
           "previous": "86000"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -56327,7 +56327,7 @@
           "previous": "148300"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
@@ -59111,7 +59111,7 @@
           "previous": "-1640"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-05 14:04:02"
     },
     {
