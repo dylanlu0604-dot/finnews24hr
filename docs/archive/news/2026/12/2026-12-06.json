@@ -1,7 +1,23 @@
 {
   "date": "2026-12-06",
-  "count": 5,
+  "count": 7,
   "items": [
+    {
+      "id": "5260959",
+      "time": "2026-12-06 00:11:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：地區國家是否譴責了對伊朗的襲擊？美國利用我們周邊國家的軍事基地對我們發動了攻擊，而這些國家沒有一個譴責這些襲擊。"
+    },
+    {
+      "id": "mkt:01a246f7-e321-7bbc-ada4-34bc692e5ff1",
+      "time": "2026-12-06 00:09:40",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Elon Musk: SpaceX has found that rental prices for large GPU clusters with high-quality network connectivity have risen significantly."
+    },
     {
       "id": "mkt:01a246f5-c6ba-7bbc-ada4-2a9327957161",
       "time": "2026-12-06 00:07:21",
