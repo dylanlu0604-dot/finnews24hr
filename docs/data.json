@@ -1,7 +1,41 @@
 {
-  "updated": "2026-12-05 14:08:00",
-  "count": 5436,
+  "updated": "2026-12-05 14:11:41",
+  "count": 5440,
   "items": [
+    {
+      "id": "5260492",
+      "time": "2026-12-05 14:10:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國地質調查局訊息，南東太平洋海隆發生6.1級地震。"
+    },
+    {
+      "id": "5260491",
+      "time": "2026-12-05 14:09:49",
+      "tags": [
+        "市場"
+      ],
+      "text": "【“易中天”本週失血近200億元】本週（11月30日至12月4日），主力資金呈現出明顯的高低切換特徵。前期熱度較高、資金較為擁擠的AI硬體產業鏈（以部分光模組、PCB為代表）本週出現較大規模資金流出與股價調整；與此同時，以華為昇騰、信創為代表的國產算力方向，以及部分具備獨立邏輯的個股則獲得主力資金淨流入。華為算力與信創成為本週吸金主陣地。信創IT服務商華勝天成獲主力資金淨流入13.30億元，高居全市場榜首，本週大漲31.58%；國產計算機龍頭中國長城獲淨流入11.30億元，周漲21.53%；華為核心戰略合作伙伴——常山北明獲淨流入8.67億元，周內大漲58.42%。另一方面，光模組龍頭成為主力出逃“重災區”。其中，中際旭創本週股價回撥14.75%，主力資金淨流出88.24億元，居全市場首位；新易盛回撥13.38%，主力資金淨流出82.44億元；天孚通訊回撥12.66%，淨流出28.94億元。“易中天”（新易盛、中際旭創、天孚通訊）三大龍頭合計淨流出199.62億元。（中新經緯）"
+    },
+    {
+      "id": "mkt:01a244d1-e980-7bbc-ada0-1cd21628d7ce",
+      "time": "2026-12-05 14:08:57",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China’s State Council Work Safety Committee to oversee investigation into vehicle fire in Jikeng Tunnel, Fuding, Fujian】China’s State Council Work Safety Committee will oversee the investigation into a vehicle fire in Jikeng Tunnel in Fuding, Ningde, Fujian. Authorities were told to treat the injured, handle follow-up matters, determine the cause promptly and hold those responsible accountable."
+    },
+    {
+      "id": "5260490",
+      "time": "2026-12-05 14:08:46",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【國務院安委會決定對福建寧德福鼎段吉坑隧道車輛著火事故查處掛牌督辦】12月5日上午，國務院安委會辦公室召開全國安全防範工作視訊會議。會議通報了福建寧德福鼎段吉坑隧道車輛著火事故，要求全力救治傷員，做好善後處置工作，儘快查明事故原因，嚴肅追究事故責任。國務院安委會決定對該起事故查處掛牌督辦。（央視新聞）"
+    },
     {
       "id": "5260489",
       "time": "2026-12-05 14:07:08",
