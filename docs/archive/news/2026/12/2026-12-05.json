@@ -1,7 +1,15 @@
 {
   "date": "2026-12-05",
-  "count": 770,
+  "count": 771,
   "items": [
+    {
+      "id": "mkt:01a244fa-0468-7bbc-ada0-48754d27f9ae",
+      "time": "2026-12-05 14:52:45",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Zhang Xue Motorcycles breaks ground on Chongqing factory with 500,000-unit annual capacity】Zhang Xue Motorcycles has started construction of a factory in Chongqing’s Liangjiang New Area, with planned annual capacity of 500,000 units and investment of about 900 million yuan. The 186.5-mu site will include about 195,000 square meters of production and support facilities. The main plant is due for completion by the end of August 2027, with equipment installation and trial production scheduled by year-end and full operations expected in early 2028."
+    },
     {
       "id": "mkt:01a244f6-20f0-7bbc-ada0-4472373c4900",
       "time": "2026-12-05 14:48:30",

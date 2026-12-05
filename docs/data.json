@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-05 14:53:08",
-  "count": 5456,
+  "updated": "2026-12-05 14:56:54",
+  "count": 5455,
   "items": [
+    {
+      "id": "mkt:01a244fa-0468-7bbc-ada0-48754d27f9ae",
+      "time": "2026-12-05 14:52:45",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Zhang Xue Motorcycles breaks ground on Chongqing factory with 500,000-unit annual capacity】Zhang Xue Motorcycles has started construction of a factory in Chongqing’s Liangjiang New Area, with planned annual capacity of 500,000 units and investment of about 900 million yuan. The 186.5-mu site will include about 195,000 square meters of production and support facilities. The main plant is due for completion by the end of August 2027, with equipment installation and trial production scheduled by year-end and full operations expected in early 2028."
+    },
     {
       "id": "mkt:01a244f6-20f0-7bbc-ada0-4472373c4900",
       "time": "2026-12-05 14:48:30",
@@ -47376,22 +47384,6 @@
         "焦點"
       ],
       "text": "【馬斯克：谷歌已表示有興趣從SpaceX租用更多算力】馬斯克：谷歌已表示有興趣從SpaceX租用更多算力。用於高頻寬訓練、大規模連續算力叢集的租賃價格正在上漲，部分時段漲幅十分明顯；而小規模算力（約 5000 塊 GPU 以內）的價格則在走低。整體來看，SpaceX 算力業務的單 GPU 平均租賃價格呈上行趨勢。”此前，馬斯克近已在SpaceX內部向員工攤牌：公司自家的AI模型開發落後於競爭對手，與其拿GPU訓練Grok，不如直接把算力租給對手，賺得更多。這意味著馬斯克已經將AI業務的重心轉向打造超算中心出租算力，而不是在大模型戰線上與OpenAI和Anthropic正面競爭。"
-    },
-    {
-      "id": "5244945",
-      "time": "2026-11-28 14:55:42",
-      "tags": [
-        "其他"
-      ],
-      "text": "【殲-35A真機進駐航展一號館】第16屆中國航展12月7日至13日舉辦，殲-35A真機剛剛從機場停機坪轉運至本屆航展1號館內。航展期間，觀眾可以在這裡近距離一睹殲-35A風采。（央視軍事）"
-    },
-    {
-      "id": "5244943",
-      "time": "2026-11-28 14:55:08",
-      "tags": [
-        "其他"
-      ],
-      "text": "阿富汗庫納爾省警察局發言人28日確認，當地一所學校當天發生爆炸，有人員傷亡。（新華社）"
     }
   ]
 }
