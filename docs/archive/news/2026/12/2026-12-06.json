@@ -1,7 +1,38 @@
 {
   "date": "2026-12-06",
-  "count": 2,
+  "count": 5,
   "items": [
+    {
+      "id": "mkt:01a246f5-c6ba-7bbc-ada4-2a9327957161",
+      "time": "2026-12-06 00:07:21",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "DXY",
+        "XAUUSD"
+      ],
+      "text": "Houthi-run media reported that Saudi Arabia attacked an oil company in Sanaa, Yemen."
+    },
+    {
+      "id": "5260949",
+      "time": "2026-12-06 00:06:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "英國公司SLR Consulting正在評估多種選擇，包括以20億英鎊（約合173億元人民幣）出售。"
+    },
+    {
+      "id": "5260947",
+      "time": "2026-12-06 00:02:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門政府軍：在塔伊茲西部賈巴勒哈布希路口附近對胡塞武裝的一次集結實施了空襲。"
+    },
     {
       "id": "5260946",
       "time": "2026-12-06 00:02:08",
