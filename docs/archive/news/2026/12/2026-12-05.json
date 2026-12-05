@@ -1,7 +1,23 @@
 {
   "date": "2026-12-05",
-  "count": 782,
+  "count": 784,
   "items": [
+    {
+      "id": "5260521",
+      "time": "2026-12-05 15:11:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙烏地阿拉伯稱法拉桑潛在危險已解除。"
+    },
+    {
+      "id": "mkt:01a24509-6977-7bbc-ada0-6c549f8dbb83",
+      "time": "2026-12-05 15:09:34",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Gates calls Musk’s USAID claim a lie; Musk says Gates is “not a good person”】On Dec. 3, Microsoft co-founder Bill Gates told The Economist that Elon Musk’s claim that USAID’s dissolution caused no deaths was a “terrible lie” and said it had led to hundreds of thousands of preventable deaths. Gates said Musk’s team mistakenly took Mozambique’s Gaza province for the Gaza Strip, cutting off HIV drugs used to prevent mother-to-child transmission. Musk responded on social media that Gates was “not a good person” in any way."
+    },
     {
       "id": "5260520",
       "time": "2026-12-05 15:06:30",
