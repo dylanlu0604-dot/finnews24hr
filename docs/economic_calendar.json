@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-05 09:12:45",
+  "updated": "2026-12-05 14:04:13",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
-  "count": 506,
+  "count": 526,
   "history_summary": {
     "cached": 506,
-    "fetched": 0,
+    "fetched": 20,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -16476,11 +16476,11 @@
       "interval": "next_week",
       "label": "下週",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-      "count": 223,
+      "count": 243,
       "dates": [
         {
           "date": "2026-12-07",
-          "count": 22,
+          "count": 28,
           "events": [
             {
               "id": "capital:1179453",
@@ -16494,7 +16494,7 @@
               "title": "中國11月外匯儲備(億美元)",
               "importance": 2,
               "previous": "34051.8",
-              "forecast": "--",
+              "forecast": "33900",
               "actual": "--",
               "actual_released": false,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179453",
@@ -16541,6 +16541,64 @@
               "history_checked_at": "2026-11-29 05:37:19"
             },
             {
+              "id": "capital:1195396",
+              "fid": "1195396",
+              "interval": "next_week",
+              "date": "2026-12-07",
+              "time": "07:50",
+              "datetime": "2026-12-07 07:50:00",
+              "display_time": "12/07 07:50",
+              "country": "日本",
+              "title": "日本11月外匯儲備(億美元)",
+              "importance": 1,
+              "previous": "11791",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195396",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/09",
+                  "actual": "11791",
+                  "forecast": "-",
+                  "previous": "11784"
+                },
+                {
+                  "date": "09/07",
+                  "actual": "12075",
+                  "forecast": "-",
+                  "previous": "12871"
+                },
+                {
+                  "date": "08/07",
+                  "actual": "12871",
+                  "forecast": "-",
+                  "previous": "12875"
+                },
+                {
+                  "date": "07/07",
+                  "actual": "12875",
+                  "forecast": "-",
+                  "previous": "13059"
+                },
+                {
+                  "date": "06/05",
+                  "actual": "13059",
+                  "forecast": "-",
+                  "previous": "13830"
+                },
+                {
+                  "date": "05/12",
+                  "actual": "13829.81",
+                  "forecast": "-",
+                  "previous": "13747"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
               "id": "capital:1190714",
               "fid": "1190714",
               "interval": "next_week",
@@ -16549,7 +16607,7 @@
               "datetime": "2026-12-07 08:30:00",
               "display_time": "12/07 08:30",
               "country": "澳大利亞",
-              "title": "澳大利亞11月季調後ANZ總招聘廣告年率",
+              "title": "澳大利亞10月季調後ANZ總招聘廣告年率",
               "importance": 1,
               "previous": "12.9 %",
               "forecast": "-- %",
@@ -16607,9 +16665,9 @@
               "datetime": "2026-12-07 08:30:00",
               "display_time": "12/07 08:30",
               "country": "澳大利亞",
-              "title": "澳大利亞11月季調後ANZ總招聘廣告月率",
+              "title": "澳大利亞10月季調後ANZ總招聘廣告月率",
               "importance": 1,
-              "previous": "-- %",
+              "previous": "2.2 %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -16655,6 +16713,122 @@
               ],
               "history_status": "cached",
               "history_checked_at": "2026-11-29 05:37:19"
+            },
+            {
+              "id": "capital:1195394",
+              "fid": "1195394",
+              "interval": "next_week",
+              "date": "2026-12-07",
+              "time": "08:30",
+              "datetime": "2026-12-07 08:30:00",
+              "display_time": "12/07 08:30",
+              "country": "澳大利亞",
+              "title": "澳大利亞11月季調後ANZ總招聘廣告年率",
+              "importance": 1,
+              "previous": "-- %",
+              "forecast": "-- %",
+              "actual": "-- %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195394",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "10/06",
+                  "actual": "12.9",
+                  "forecast": "-",
+                  "previous": "7.8"
+                },
+                {
+                  "date": "09/07",
+                  "actual": "7.8",
+                  "forecast": "-",
+                  "previous": "2.1"
+                },
+                {
+                  "date": "08/04",
+                  "actual": "2.1",
+                  "forecast": "-",
+                  "previous": "0.5"
+                },
+                {
+                  "date": "07/06",
+                  "actual": "0.5",
+                  "forecast": "-",
+                  "previous": "2"
+                },
+                {
+                  "date": "06/01",
+                  "actual": "2",
+                  "forecast": "-",
+                  "previous": "-1.4"
+                },
+                {
+                  "date": "05/04",
+                  "actual": "-1.4",
+                  "forecast": "-",
+                  "previous": "-0.6"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
+              "id": "capital:1195395",
+              "fid": "1195395",
+              "interval": "next_week",
+              "date": "2026-12-07",
+              "time": "08:30",
+              "datetime": "2026-12-07 08:30:00",
+              "display_time": "12/07 08:30",
+              "country": "澳大利亞",
+              "title": "澳大利亞11月季調後ANZ總招聘廣告月率",
+              "importance": 1,
+              "previous": "-- %",
+              "forecast": "-- %",
+              "actual": "-- %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195395",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "10/06",
+                  "actual": "2.2",
+                  "forecast": "-",
+                  "previous": "2.5"
+                },
+                {
+                  "date": "09/07",
+                  "actual": "2.5",
+                  "forecast": "-",
+                  "previous": "0.8"
+                },
+                {
+                  "date": "08/04",
+                  "actual": "0.8",
+                  "forecast": "-",
+                  "previous": "-0.2"
+                },
+                {
+                  "date": "07/06",
+                  "actual": "-0.2",
+                  "forecast": "-",
+                  "previous": "1.8"
+                },
+                {
+                  "date": "06/01",
+                  "actual": "1.8",
+                  "forecast": "-",
+                  "previous": "-0.8"
+                },
+                {
+                  "date": "05/04",
+                  "actual": "-0.8",
+                  "forecast": "-",
+                  "previous": "-3.1"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
             },
             {
               "id": "capital:1179439",
@@ -16957,7 +17131,7 @@
               "country": "日本",
               "title": "日本10月領先指標月率初值",
               "importance": 1,
-              "previous": "-1.6 %",
+              "previous": "-1.5 %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -17016,7 +17190,7 @@
               "title": "德國10月季調後製造業訂單月率",
               "importance": 1,
               "previous": "4.4 %",
-              "forecast": "-- %",
+              "forecast": "1 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179440",
@@ -17119,6 +17293,122 @@
               ],
               "history_status": "cached",
               "history_checked_at": "2026-11-29 05:37:19"
+            },
+            {
+              "id": "capital:1195398",
+              "fid": "1195398",
+              "interval": "next_week",
+              "date": "2026-12-07",
+              "time": "15:00",
+              "datetime": "2026-12-07 15:00:00",
+              "display_time": "12/07 15:00",
+              "country": "英國",
+              "title": "英國11月Halifax季調後房價指數年率",
+              "importance": 1,
+              "previous": "-1.2 %",
+              "forecast": "-- %",
+              "actual": "-- %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195398",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/06",
+                  "actual": "-1.2",
+                  "forecast": "-0.3",
+                  "previous": "0"
+                },
+                {
+                  "date": "09/07",
+                  "actual": "-0.4",
+                  "forecast": "0.2",
+                  "previous": "0.1"
+                },
+                {
+                  "date": "08/07",
+                  "actual": "0.1",
+                  "forecast": "0.4",
+                  "previous": "0.6"
+                },
+                {
+                  "date": "07/07",
+                  "actual": "0.6",
+                  "forecast": "0.8",
+                  "previous": "0.5"
+                },
+                {
+                  "date": "06/05",
+                  "actual": "0.5",
+                  "forecast": "1",
+                  "previous": "0.4"
+                },
+                {
+                  "date": "05/08",
+                  "actual": "0.4",
+                  "forecast": "0.6",
+                  "previous": "0.8"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
+              "id": "capital:1195397",
+              "fid": "1195397",
+              "interval": "next_week",
+              "date": "2026-12-07",
+              "time": "15:00",
+              "datetime": "2026-12-07 15:00:00",
+              "display_time": "12/07 15:00",
+              "country": "英國",
+              "title": "英國11月Halifax季調後房價指數月率",
+              "importance": 2,
+              "previous": "-0.6 %",
+              "forecast": "-- %",
+              "actual": "-- %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195397",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/06",
+                  "actual": "-0.6",
+                  "forecast": "0.1",
+                  "previous": "0"
+                },
+                {
+                  "date": "09/07",
+                  "actual": "-0.2",
+                  "forecast": "0.1",
+                  "previous": "0"
+                },
+                {
+                  "date": "08/07",
+                  "actual": "0",
+                  "forecast": "0.1",
+                  "previous": "0.2"
+                },
+                {
+                  "date": "07/07",
+                  "actual": "0.2",
+                  "forecast": "0.1",
+                  "previous": "-0.1"
+                },
+                {
+                  "date": "06/05",
+                  "actual": "-0.1",
+                  "forecast": "0.1",
+                  "previous": "-0.1"
+                },
+                {
+                  "date": "05/08",
+                  "actual": "-0.1",
+                  "forecast": "-0.1",
+                  "previous": "-0.5"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
             },
             {
               "id": "capital:1179442",
@@ -17480,7 +17770,7 @@
               "title": "歐元區第三季度GDP季率修正值",
               "importance": 1,
               "previous": "0.4 %",
-              "forecast": "-- %",
+              "forecast": "0.4 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179448",
@@ -17757,12 +18047,70 @@
               ],
               "history_status": "cached",
               "history_checked_at": "2026-11-29 05:37:19"
+            },
+            {
+              "id": "capital:1195399",
+              "fid": "1195399",
+              "interval": "next_week",
+              "date": "2026-12-07",
+              "time": "23:00",
+              "datetime": "2026-12-07 23:00:00",
+              "display_time": "12/07 23:00",
+              "country": "美國",
+              "title": "美國11月諮商會就業趨勢指數",
+              "importance": 1,
+              "previous": "108.36",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195399",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/09",
+                  "actual": "108.36",
+                  "forecast": "-",
+                  "previous": "107.56"
+                },
+                {
+                  "date": "09/08",
+                  "actual": "108.53",
+                  "forecast": "-",
+                  "previous": "107.71"
+                },
+                {
+                  "date": "08/10",
+                  "actual": "107.71",
+                  "forecast": "-",
+                  "previous": "106.69"
+                },
+                {
+                  "date": "07/06",
+                  "actual": "106.69",
+                  "forecast": "-",
+                  "previous": "107.01"
+                },
+                {
+                  "date": "06/08",
+                  "actual": "107.01",
+                  "forecast": "-",
+                  "previous": "105.77"
+                },
+                {
+                  "date": "05/11",
+                  "actual": "105.77",
+                  "forecast": "-",
+                  "previous": "105.72"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
             }
           ]
         },
         {
           "date": "2026-12-08",
-          "count": 62,
+          "count": 64,
           "events": [
             {
               "id": "capital:1179481",
@@ -17776,7 +18124,7 @@
               "title": "中國11月以美元計算出口年率",
               "importance": 1,
               "previous": "35.2 %",
-              "forecast": "31 %",
+              "forecast": "30 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179481",
@@ -17823,6 +18171,64 @@
               "history_checked_at": "2026-11-29 05:37:19"
             },
             {
+              "id": "capital:1195400",
+              "fid": "1195400",
+              "interval": "next_week",
+              "date": "2026-12-08",
+              "time": "00:00",
+              "datetime": "2026-12-08 00:00:00",
+              "display_time": "12/08 00:00",
+              "country": "中國",
+              "title": "中國11月以美元計算貿易帳(億美元)",
+              "importance": 2,
+              "previous": "1052.8",
+              "forecast": "1219",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195400",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/10",
+                  "actual": "1052.8",
+                  "forecast": "1258",
+                  "previous": "1335.3"
+                },
+                {
+                  "date": "10/14",
+                  "actual": "1335.3",
+                  "forecast": "1181",
+                  "previous": "1190.9"
+                },
+                {
+                  "date": "09/08",
+                  "actual": "1190.9",
+                  "forecast": "1200",
+                  "previous": "1125"
+                },
+                {
+                  "date": "08/07",
+                  "actual": "1125",
+                  "forecast": "1070",
+                  "previous": "1256.2"
+                },
+                {
+                  "date": "07/14",
+                  "actual": "1256.2",
+                  "forecast": "1206",
+                  "previous": "1054.3"
+                },
+                {
+                  "date": "06/09",
+                  "actual": "1054.3",
+                  "forecast": "921",
+                  "previous": "848.2"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
               "id": "capital:1179482",
               "fid": "1179482",
               "interval": "next_week",
@@ -17834,7 +18240,7 @@
               "title": "中國11月以美元計算進口年率",
               "importance": 1,
               "previous": "41.6 %",
-              "forecast": "40.8 %",
+              "forecast": "40 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179482",
@@ -19168,7 +19574,7 @@
               "title": "日本10月所有家庭支出月率",
               "importance": 1,
               "previous": "-2.8 %",
-              "forecast": "-- %",
+              "forecast": "0.5 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190719",
@@ -19284,7 +19690,7 @@
               "title": "日本10月未季調經常帳(億日元)",
               "importance": 1,
               "previous": "23723",
-              "forecast": "27627",
+              "forecast": "27691",
               "actual": "--",
               "actual_released": false,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190609",
@@ -19516,7 +19922,7 @@
               "title": "日本第三季度GDP企業支出季率終值",
               "importance": 1,
               "previous": "1.6 %",
-              "forecast": "1.8 %",
+              "forecast": "1.7 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179465",
@@ -19745,7 +20151,7 @@
               "datetime": "2026-12-08 07:50:00",
               "display_time": "12/08 07:50",
               "country": "日本",
-              "title": "日本第三季度實際GDP季率初值",
+              "title": "日本第三季度實際GDP季率終值",
               "importance": 1,
               "previous": "0 %",
               "forecast": "0 %",
@@ -19806,7 +20212,7 @@
               "title": "日本第三季度實際GDP年化季率終值",
               "importance": 1,
               "previous": "-0.1 %",
-              "forecast": "-0.1 %",
+              "forecast": "0 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179460",
@@ -21071,6 +21477,34 @@
               "history_checked_at": "2026-11-29 05:37:19"
             },
             {
+              "id": "capital:1195403",
+              "fid": "1195403",
+              "interval": "next_week",
+              "date": "2026-12-08",
+              "time": "21:30",
+              "datetime": "2026-12-08 21:30:00",
+              "display_time": "12/08 21:30",
+              "country": "美國",
+              "title": "美國10月商品貿易帳(億美元)",
+              "importance": 1,
+              "previous": "-1495",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195403",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/04",
+                  "actual": "-1350.8",
+                  "forecast": "-",
+                  "previous": "-1349"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
               "id": "capital:1179477",
               "fid": "1179477",
               "interval": "next_week",
@@ -21364,7 +21798,7 @@
         },
         {
           "date": "2026-12-09",
-          "count": 61,
+          "count": 67,
           "events": [
             {
               "id": "capital:1190616",
@@ -22569,6 +23003,122 @@
               "history_checked_at": "2026-12-02 18:53:52"
             },
             {
+              "id": "capital:1195404",
+              "fid": "1195404",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "07:00",
+              "datetime": "2026-12-09 07:00:00",
+              "display_time": "12/09 07:00",
+              "country": "日本",
+              "title": "日本12月路透短觀製造業景氣判斷指數",
+              "importance": 1,
+              "previous": "27",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195404",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/11",
+                  "actual": "27",
+                  "forecast": "-",
+                  "previous": "22"
+                },
+                {
+                  "date": "09/09",
+                  "actual": "21",
+                  "forecast": "-",
+                  "previous": "18"
+                },
+                {
+                  "date": "08/12",
+                  "actual": "18",
+                  "forecast": "-",
+                  "previous": "13"
+                },
+                {
+                  "date": "07/15",
+                  "actual": "13",
+                  "forecast": "-",
+                  "previous": "13"
+                },
+                {
+                  "date": "06/17",
+                  "actual": "13",
+                  "forecast": "-",
+                  "previous": "8"
+                },
+                {
+                  "date": "05/20",
+                  "actual": "8",
+                  "forecast": "-",
+                  "previous": "7"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
+              "id": "capital:1195405",
+              "fid": "1195405",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "07:00",
+              "datetime": "2026-12-09 07:00:00",
+              "display_time": "12/09 07:00",
+              "country": "日本",
+              "title": "日本12月路透短觀非製造業景氣判斷指數",
+              "importance": 1,
+              "previous": "35",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195405",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/11",
+                  "actual": "35",
+                  "forecast": "-",
+                  "previous": "23"
+                },
+                {
+                  "date": "09/09",
+                  "actual": "29",
+                  "forecast": "-",
+                  "previous": "28"
+                },
+                {
+                  "date": "08/12",
+                  "actual": "28",
+                  "forecast": "-",
+                  "previous": "25"
+                },
+                {
+                  "date": "07/15",
+                  "actual": "25",
+                  "forecast": "-",
+                  "previous": "32"
+                },
+                {
+                  "date": "06/17",
+                  "actual": "32",
+                  "forecast": "-",
+                  "previous": "29"
+                },
+                {
+                  "date": "05/20",
+                  "actual": "29",
+                  "forecast": "-",
+                  "previous": "31"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
               "id": "capital:1179489",
               "fid": "1179489",
               "interval": "next_week",
@@ -22637,8 +23187,8 @@
               "country": "韓國",
               "title": "韓國第三季度GDP季率終值",
               "importance": 1,
-              "previous": "0.6 %",
-              "forecast": "-- %",
+              "previous": "1 %",
+              "forecast": "1 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179932",
@@ -23044,7 +23594,7 @@
               "title": "中國11月CPI月率",
               "importance": 1,
               "previous": "0 %",
-              "forecast": "-- %",
+              "forecast": "-0.2 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190738",
@@ -23553,6 +24103,238 @@
               ],
               "history_status": "cached",
               "history_checked_at": "2026-11-29 05:37:19"
+            },
+            {
+              "id": "capital:1195406",
+              "fid": "1195406",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "20:00",
+              "datetime": "2026-12-09 20:00:00",
+              "display_time": "12/09 20:00",
+              "country": "美國",
+              "title": "美國至12月4日當週MBA30年期固定抵押貸款利率",
+              "importance": 1,
+              "previous": "7.28 %",
+              "forecast": "-- %",
+              "actual": "-- %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195406",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/02",
+                  "actual": "7.28",
+                  "forecast": "-",
+                  "previous": "7.38"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "7.38",
+                  "forecast": "-",
+                  "previous": "7.35"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "7.35",
+                  "forecast": "-",
+                  "previous": "7.21"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "7.21",
+                  "forecast": "-",
+                  "previous": "7.3"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "7.3",
+                  "forecast": "-",
+                  "previous": "7.37"
+                },
+                {
+                  "date": "10/28",
+                  "actual": "7.37",
+                  "forecast": "-",
+                  "previous": "7.41"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
+              "id": "capital:1195409",
+              "fid": "1195409",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "20:00",
+              "datetime": "2026-12-09 20:00:00",
+              "display_time": "12/09 20:00",
+              "country": "美國",
+              "title": "美國至12月4日當週MBA抵押貸款再融資活動指數",
+              "importance": 1,
+              "previous": "468.5",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195409",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/02",
+                  "actual": "468.5",
+                  "forecast": "-",
+                  "previous": "535.5"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "535.5",
+                  "forecast": "-",
+                  "previous": "532.8"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "532.8",
+                  "forecast": "-",
+                  "previous": "540.7"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "540.7",
+                  "forecast": "-",
+                  "previous": "517.5"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "517.5",
+                  "forecast": "-",
+                  "previous": "516.8"
+                },
+                {
+                  "date": "10/28",
+                  "actual": "516.8",
+                  "forecast": "-",
+                  "previous": "503.1"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
+              "id": "capital:1195407",
+              "fid": "1195407",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "20:00",
+              "datetime": "2026-12-09 20:00:00",
+              "display_time": "12/09 20:00",
+              "country": "美國",
+              "title": "美國至12月4日當週MBA抵押貸款申請活動指數",
+              "importance": 1,
+              "previous": "204.4",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195407",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/02",
+                  "actual": "204.4",
+                  "forecast": "-",
+                  "previous": "212"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "212",
+                  "forecast": "-",
+                  "previous": "199.8"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "199.8",
+                  "forecast": "-",
+                  "previous": "204.6"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "204.6",
+                  "forecast": "-",
+                  "previous": "192.6"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "192.6",
+                  "forecast": "-",
+                  "previous": "195"
+                },
+                {
+                  "date": "10/28",
+                  "actual": "195",
+                  "forecast": "-",
+                  "previous": "188.6"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
+              "id": "capital:1195408",
+              "fid": "1195408",
+              "interval": "next_week",
+              "date": "2026-12-09",
+              "time": "20:00",
+              "datetime": "2026-12-09 20:00:00",
+              "display_time": "12/09 20:00",
+              "country": "美國",
+              "title": "美國至12月4日當週MBA抵押貸款購買指數",
+              "importance": 1,
+              "previous": "155",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195408",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "12/02",
+                  "actual": "155",
+                  "forecast": "-",
+                  "previous": "151.6"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "151.6",
+                  "forecast": "-",
+                  "previous": "137.6"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "137.6",
+                  "forecast": "-",
+                  "previous": "141.2"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "141.2",
+                  "forecast": "-",
+                  "previous": "131.4"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "131.4",
+                  "forecast": "-",
+                  "previous": "134.1"
+                },
+                {
+                  "date": "10/28",
+                  "actual": "134.1",
+                  "forecast": "-",
+                  "previous": "129.2"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
             },
             {
               "id": "capital:1179502",
@@ -24834,8 +25616,298 @@
         },
         {
           "date": "2026-12-10",
-          "count": 38,
+          "count": 43,
           "events": [
+            {
+              "id": "capital:1195428",
+              "fid": "1195428",
+              "interval": "next_week",
+              "date": "2026-12-10",
+              "time": "00:00",
+              "datetime": "2026-12-10 00:00:00",
+              "display_time": "12/10 00:00",
+              "country": "中國",
+              "title": "中國11月M0貨幣供應年率",
+              "importance": 1,
+              "previous": "10.7 %",
+              "forecast": "-- %",
+              "actual": "-- %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195428",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/13",
+                  "actual": "10.7",
+                  "forecast": "-",
+                  "previous": "10.6"
+                },
+                {
+                  "date": "09/14",
+                  "actual": "11.2",
+                  "forecast": "-",
+                  "previous": "11.6"
+                },
+                {
+                  "date": "08/14",
+                  "actual": "11.6",
+                  "forecast": "-",
+                  "previous": "11.8"
+                },
+                {
+                  "date": "07/15",
+                  "actual": "11.8",
+                  "forecast": "-",
+                  "previous": "11.9"
+                },
+                {
+                  "date": "06/12",
+                  "actual": "11.9",
+                  "forecast": "-",
+                  "previous": "12.2"
+                },
+                {
+                  "date": "05/14",
+                  "actual": "12.2",
+                  "forecast": "-",
+                  "previous": "12.5"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
+              "id": "capital:1195427",
+              "fid": "1195427",
+              "interval": "next_week",
+              "date": "2026-12-10",
+              "time": "00:00",
+              "datetime": "2026-12-10 00:00:00",
+              "display_time": "12/10 00:00",
+              "country": "中國",
+              "title": "中國11月M1貨幣供應年率",
+              "importance": 1,
+              "previous": "4.4 %",
+              "forecast": "-- %",
+              "actual": "-- %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195427",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/13",
+                  "actual": "4.4",
+                  "forecast": "3.5",
+                  "previous": "3.2"
+                },
+                {
+                  "date": "09/14",
+                  "actual": "4.1",
+                  "forecast": "4.1",
+                  "previous": "4"
+                },
+                {
+                  "date": "08/14",
+                  "actual": "4",
+                  "forecast": "3.9",
+                  "previous": "4"
+                },
+                {
+                  "date": "07/15",
+                  "actual": "4",
+                  "forecast": "4.9",
+                  "previous": "5.5"
+                },
+                {
+                  "date": "06/12",
+                  "actual": "5.5",
+                  "forecast": "5",
+                  "previous": "5"
+                },
+                {
+                  "date": "05/14",
+                  "actual": "5",
+                  "forecast": "5.2",
+                  "previous": "5.1"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
+              "id": "capital:1195426",
+              "fid": "1195426",
+              "interval": "next_week",
+              "date": "2026-12-10",
+              "time": "00:00",
+              "datetime": "2026-12-10 00:00:00",
+              "display_time": "12/10 00:00",
+              "country": "中國",
+              "title": "中國11月M2貨幣供應年率",
+              "importance": 2,
+              "previous": "7.1 %",
+              "forecast": "7.1 %",
+              "actual": "-- %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195426",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/13",
+                  "actual": "7.1",
+                  "forecast": "7.2",
+                  "previous": "7.2"
+                },
+                {
+                  "date": "09/14",
+                  "actual": "7.5",
+                  "forecast": "7.6",
+                  "previous": "7.7"
+                },
+                {
+                  "date": "08/14",
+                  "actual": "7.7",
+                  "forecast": "7.9",
+                  "previous": "8"
+                },
+                {
+                  "date": "07/15",
+                  "actual": "8",
+                  "forecast": "8.5",
+                  "previous": "8.6"
+                },
+                {
+                  "date": "06/12",
+                  "actual": "8.6",
+                  "forecast": "8.6",
+                  "previous": "8.6"
+                },
+                {
+                  "date": "05/14",
+                  "actual": "8.6",
+                  "forecast": "8.5",
+                  "previous": "8.5"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
+              "id": "capital:1195432",
+              "fid": "1195432",
+              "interval": "next_week",
+              "date": "2026-12-10",
+              "time": "00:00",
+              "datetime": "2026-12-10 00:00:00",
+              "display_time": "12/10 00:00",
+              "country": "中國",
+              "title": "中國11月今年迄今新增人民幣貸款(億元)",
+              "importance": 1,
+              "previous": "114200",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195432",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/13",
+                  "actual": "114200",
+                  "forecast": "116000",
+                  "previous": "115200"
+                },
+                {
+                  "date": "09/14",
+                  "actual": "104400",
+                  "forecast": "107835",
+                  "previous": "103800"
+                },
+                {
+                  "date": "08/14",
+                  "actual": "103800",
+                  "forecast": "106200",
+                  "previous": "107200"
+                },
+                {
+                  "date": "07/15",
+                  "actual": "107200",
+                  "forecast": "110600",
+                  "previous": "91100"
+                },
+                {
+                  "date": "06/12",
+                  "actual": "91100",
+                  "forecast": "90400",
+                  "previous": "85900"
+                },
+                {
+                  "date": "05/14",
+                  "actual": "85900",
+                  "forecast": "89500",
+                  "previous": "86000"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
+              "id": "capital:1195431",
+              "fid": "1195431",
+              "interval": "next_week",
+              "date": "2026-12-10",
+              "time": "00:00",
+              "datetime": "2026-12-10 00:00:00",
+              "display_time": "12/10 00:00",
+              "country": "中國",
+              "title": "中國11月今年迄今社會融資規模增量(億元)",
+              "importance": 1,
+              "previous": "286100",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195431",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/13",
+                  "actual": "286100",
+                  "forecast": "289080",
+                  "previous": "274600"
+                },
+                {
+                  "date": "09/14",
+                  "actual": "239100",
+                  "forecast": "243720",
+                  "previous": "222500"
+                },
+                {
+                  "date": "08/14",
+                  "actual": "222500",
+                  "forecast": "219250",
+                  "previous": "208400"
+                },
+                {
+                  "date": "07/15",
+                  "actual": "208400",
+                  "forecast": "211900",
+                  "previous": "174800"
+                },
+                {
+                  "date": "06/12",
+                  "actual": "174800",
+                  "forecast": "171500",
+                  "previous": "154500"
+                },
+                {
+                  "date": "05/14",
+                  "actual": "154500",
+                  "forecast": "161420",
+                  "previous": "148300"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
             {
               "id": "capital:1190620",
               "fid": "1190620",
@@ -26471,7 +27543,7 @@
               "country": "美國",
               "title": "美國11月未季調二手車和卡車通脹年率",
               "importance": 1,
-              "previous": "-1.5 %",
+              "previous": "-3.3 %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -26529,7 +27601,7 @@
               "country": "美國",
               "title": "美國11月未季調住房通脹年率",
               "importance": 1,
-              "previous": "3.2 %",
+              "previous": "-- %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -26587,7 +27659,7 @@
               "country": "美國",
               "title": "美國11月未季調新車通脹年率",
               "importance": 1,
-              "previous": "0.6 %",
+              "previous": "0.7 %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -26703,7 +27775,7 @@
               "country": "美國",
               "title": "美國11月未季調能源通脹年率",
               "importance": 1,
-              "previous": "20.4 %",
+              "previous": "-- %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -26761,7 +27833,7 @@
               "country": "美國",
               "title": "美國11月未季調食品通脹年率",
               "importance": 1,
-              "previous": "2.5 %",
+              "previous": "-- %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -27044,66 +28116,8 @@
         },
         {
           "date": "2026-12-11",
-          "count": 37,
+          "count": 38,
           "events": [
-            {
-              "id": "capital:1179556",
-              "fid": "1179556",
-              "interval": "next_week",
-              "date": "2026-12-11",
-              "time": "00:00",
-              "datetime": "2026-12-11 00:00:00",
-              "display_time": "12/11 00:00",
-              "country": "德國",
-              "title": "德國10月未季調經常帳(億歐元)",
-              "importance": 1,
-              "previous": "187",
-              "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
-              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179556",
-              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-              "history": [
-                {
-                  "date": "11/12",
-                  "actual": "187",
-                  "forecast": "-",
-                  "previous": "103"
-                },
-                {
-                  "date": "10/13",
-                  "actual": "103.2",
-                  "forecast": "-",
-                  "previous": "212"
-                },
-                {
-                  "date": "09/11",
-                  "actual": "211.54",
-                  "forecast": "-",
-                  "previous": "190"
-                },
-                {
-                  "date": "08/12",
-                  "actual": "190",
-                  "forecast": "-",
-                  "previous": "104"
-                },
-                {
-                  "date": "07/13",
-                  "actual": "103.68",
-                  "forecast": "-",
-                  "previous": "138"
-                },
-                {
-                  "date": "06/11",
-                  "actual": "138",
-                  "forecast": "-",
-                  "previous": "236"
-                }
-              ],
-              "history_status": "cached",
-              "history_checked_at": "2026-11-29 05:42:08"
-            },
             {
               "id": "capital:1190626",
               "fid": "1190626",
@@ -27115,7 +28129,7 @@
               "country": "美國",
               "title": "美國至12月10日4周國債競拍-得標利率",
               "importance": 1,
-              "previous": "-- %",
+              "previous": "4.1 %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -27231,7 +28245,7 @@
               "country": "美國",
               "title": "美國至12月10日4周國債競拍-投標倍數",
               "importance": 1,
-              "previous": "--",
+              "previous": "2.96",
               "forecast": "--",
               "actual": "--",
               "actual_released": false,
@@ -27289,7 +28303,7 @@
               "country": "美國",
               "title": "美國至12月10日8周國債競拍-得標利率",
               "importance": 1,
-              "previous": "-- %",
+              "previous": "4.16 %",
               "forecast": "-- %",
               "actual": "-- %",
               "actual_released": true,
@@ -27405,7 +28419,7 @@
               "country": "美國",
               "title": "美國至12月10日8周國債競拍-投標倍數",
               "importance": 1,
-              "previous": "--",
+              "previous": "2.79",
               "forecast": "--",
               "actual": "--",
               "actual_released": false,
@@ -27627,6 +28641,64 @@
               "history_checked_at": "2026-11-29 05:42:08"
             },
             {
+              "id": "capital:1195433",
+              "fid": "1195433",
+              "interval": "next_week",
+              "date": "2026-12-11",
+              "time": "03:00",
+              "datetime": "2026-12-11 03:00:00",
+              "display_time": "12/11 03:00",
+              "country": "美國",
+              "title": "美國11月政府預算(億美元)",
+              "importance": 1,
+              "previous": "-4040",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195433",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/13",
+                  "actual": "-4040",
+                  "forecast": "-",
+                  "previous": "-270"
+                },
+                {
+                  "date": "09/12",
+                  "actual": "-1670",
+                  "forecast": "-4040",
+                  "previous": "-4320"
+                },
+                {
+                  "date": "08/13",
+                  "actual": "-4320",
+                  "forecast": "-3460",
+                  "previous": "-1200"
+                },
+                {
+                  "date": "07/14",
+                  "actual": "-1200",
+                  "forecast": "-1283",
+                  "previous": "-2926.48"
+                },
+                {
+                  "date": "06/11",
+                  "actual": "-2926.48",
+                  "forecast": "-2750",
+                  "previous": "2150"
+                },
+                {
+                  "date": "05/13",
+                  "actual": "2150",
+                  "forecast": "2200",
+                  "previous": "-1640"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-05 14:04:02"
+            },
+            {
               "id": "capital:1179538",
               "fid": "1179538",
               "interval": "next_week",
@@ -27754,7 +28826,7 @@
               "title": "英國10月GDP年率",
               "importance": 1,
               "previous": "2.1 %",
-              "forecast": "-- %",
+              "forecast": "2.4 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190747",
@@ -27812,7 +28884,7 @@
               "title": "英國10月GDP月率",
               "importance": 1,
               "previous": "0.2 %",
-              "forecast": "-- %",
+              "forecast": "0.1 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179539",
@@ -27870,7 +28942,7 @@
               "title": "英國10月三個月GDP月率",
               "importance": 2,
               "previous": "0.7 %",
-              "forecast": "-- %",
+              "forecast": "0.6 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179540",
@@ -28160,7 +29232,7 @@
               "title": "英國10月工業產出年率",
               "importance": 1,
               "previous": "3.1 %",
-              "forecast": "-- %",
+              "forecast": "1.5 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179542",
@@ -28218,7 +29290,7 @@
               "title": "英國10月工業產出月率",
               "importance": 2,
               "previous": "0.3 %",
-              "forecast": "-- %",
+              "forecast": "0.1 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179541",
@@ -28392,7 +29464,7 @@
               "title": "英國10月服務業指數年率",
               "importance": 1,
               "previous": "2.2 %",
-              "forecast": "-- %",
+              "forecast": "2.7 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190748",
@@ -28450,7 +29522,7 @@
               "title": "英國10月服務業指數月率",
               "importance": 1,
               "previous": "0.2 %",
-              "forecast": "-- %",
+              "forecast": "0.1 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179547",
@@ -28508,7 +29580,7 @@
               "title": "英國10月製造業產出年率",
               "importance": 1,
               "previous": "4.4 %",
-              "forecast": "-- %",
+              "forecast": "4.1 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179544",
@@ -28566,7 +29638,7 @@
               "title": "英國10月製造業產出月率",
               "importance": 2,
               "previous": "0.7 %",
-              "forecast": "-- %",
+              "forecast": "0.1 %",
               "actual": "-- %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179543",
@@ -29077,6 +30149,64 @@
               "history_checked_at": "2026-11-29 05:42:08"
             },
             {
+              "id": "capital:1179556",
+              "fid": "1179556",
+              "interval": "next_week",
+              "date": "2026-12-11",
+              "time": "19:00",
+              "datetime": "2026-12-11 19:00:00",
+              "display_time": "12/11 19:00",
+              "country": "德國",
+              "title": "德國10月未季調經常帳(億歐元)",
+              "importance": 1,
+              "previous": "187",
+              "forecast": "--",
+              "actual": "--",
+              "actual_released": false,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179556",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+              "history": [
+                {
+                  "date": "11/12",
+                  "actual": "187",
+                  "forecast": "-",
+                  "previous": "103"
+                },
+                {
+                  "date": "10/13",
+                  "actual": "103.2",
+                  "forecast": "-",
+                  "previous": "212"
+                },
+                {
+                  "date": "09/11",
+                  "actual": "211.54",
+                  "forecast": "-",
+                  "previous": "190"
+                },
+                {
+                  "date": "08/12",
+                  "actual": "190",
+                  "forecast": "-",
+                  "previous": "104"
+                },
+                {
+                  "date": "07/13",
+                  "actual": "103.68",
+                  "forecast": "-",
+                  "previous": "138"
+                },
+                {
+                  "date": "06/11",
+                  "actual": "138",
+                  "forecast": "-",
+                  "previous": "236"
+                }
+              ],
+              "history_status": "cached",
+              "history_checked_at": "2026-11-29 05:42:08"
+            },
+            {
               "id": "capital:1179554",
               "fid": "1179554",
               "interval": "next_week",
@@ -29209,7 +30339,7 @@
               "country": "美國",
               "title": "美國至12月11日當週天然氣鑽井總數(口)",
               "importance": 1,
-              "previous": "--",
+              "previous": "127",
               "forecast": "--",
               "actual": "--",
               "actual_released": false,
@@ -29267,7 +30397,7 @@
               "country": "美國",
               "title": "美國至12月11日當週石油鑽井總數(口)",
               "importance": 2,
-              "previous": "--",
+              "previous": "470",
               "forecast": "--",
               "actual": "--",
               "actual_released": false,
@@ -29325,7 +30455,7 @@
               "country": "美國",
               "title": "美國至12月11日當週總鑽井總數(口)",
               "importance": 1,
-              "previous": "--",
+              "previous": "607",
               "forecast": "--",
               "actual": "--",
               "actual_released": false,
@@ -45804,7 +46934,7 @@
       "title": "中國11月外匯儲備(億美元)",
       "importance": 2,
       "previous": "34051.8",
-      "forecast": "--",
+      "forecast": "33900",
       "actual": "--",
       "actual_released": false,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179453",
@@ -45851,6 +46981,64 @@
       "history_checked_at": "2026-11-29 05:37:19"
     },
     {
+      "id": "capital:1195396",
+      "fid": "1195396",
+      "interval": "next_week",
+      "date": "2026-12-07",
+      "time": "07:50",
+      "datetime": "2026-12-07 07:50:00",
+      "display_time": "12/07 07:50",
+      "country": "日本",
+      "title": "日本11月外匯儲備(億美元)",
+      "importance": 1,
+      "previous": "11791",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195396",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/09",
+          "actual": "11791",
+          "forecast": "-",
+          "previous": "11784"
+        },
+        {
+          "date": "09/07",
+          "actual": "12075",
+          "forecast": "-",
+          "previous": "12871"
+        },
+        {
+          "date": "08/07",
+          "actual": "12871",
+          "forecast": "-",
+          "previous": "12875"
+        },
+        {
+          "date": "07/07",
+          "actual": "12875",
+          "forecast": "-",
+          "previous": "13059"
+        },
+        {
+          "date": "06/05",
+          "actual": "13059",
+          "forecast": "-",
+          "previous": "13830"
+        },
+        {
+          "date": "05/12",
+          "actual": "13829.81",
+          "forecast": "-",
+          "previous": "13747"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
       "id": "capital:1190714",
       "fid": "1190714",
       "interval": "next_week",
@@ -45859,7 +47047,7 @@
       "datetime": "2026-12-07 08:30:00",
       "display_time": "12/07 08:30",
       "country": "澳大利亞",
-      "title": "澳大利亞11月季調後ANZ總招聘廣告年率",
+      "title": "澳大利亞10月季調後ANZ總招聘廣告年率",
       "importance": 1,
       "previous": "12.9 %",
       "forecast": "-- %",
@@ -45917,9 +47105,9 @@
       "datetime": "2026-12-07 08:30:00",
       "display_time": "12/07 08:30",
       "country": "澳大利亞",
-      "title": "澳大利亞11月季調後ANZ總招聘廣告月率",
+      "title": "澳大利亞10月季調後ANZ總招聘廣告月率",
       "importance": 1,
-      "previous": "-- %",
+      "previous": "2.2 %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -45965,6 +47153,122 @@
       ],
       "history_status": "cached",
       "history_checked_at": "2026-11-29 05:37:19"
+    },
+    {
+      "id": "capital:1195394",
+      "fid": "1195394",
+      "interval": "next_week",
+      "date": "2026-12-07",
+      "time": "08:30",
+      "datetime": "2026-12-07 08:30:00",
+      "display_time": "12/07 08:30",
+      "country": "澳大利亞",
+      "title": "澳大利亞11月季調後ANZ總招聘廣告年率",
+      "importance": 1,
+      "previous": "-- %",
+      "forecast": "-- %",
+      "actual": "-- %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195394",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "10/06",
+          "actual": "12.9",
+          "forecast": "-",
+          "previous": "7.8"
+        },
+        {
+          "date": "09/07",
+          "actual": "7.8",
+          "forecast": "-",
+          "previous": "2.1"
+        },
+        {
+          "date": "08/04",
+          "actual": "2.1",
+          "forecast": "-",
+          "previous": "0.5"
+        },
+        {
+          "date": "07/06",
+          "actual": "0.5",
+          "forecast": "-",
+          "previous": "2"
+        },
+        {
+          "date": "06/01",
+          "actual": "2",
+          "forecast": "-",
+          "previous": "-1.4"
+        },
+        {
+          "date": "05/04",
+          "actual": "-1.4",
+          "forecast": "-",
+          "previous": "-0.6"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
+      "id": "capital:1195395",
+      "fid": "1195395",
+      "interval": "next_week",
+      "date": "2026-12-07",
+      "time": "08:30",
+      "datetime": "2026-12-07 08:30:00",
+      "display_time": "12/07 08:30",
+      "country": "澳大利亞",
+      "title": "澳大利亞11月季調後ANZ總招聘廣告月率",
+      "importance": 1,
+      "previous": "-- %",
+      "forecast": "-- %",
+      "actual": "-- %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195395",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "10/06",
+          "actual": "2.2",
+          "forecast": "-",
+          "previous": "2.5"
+        },
+        {
+          "date": "09/07",
+          "actual": "2.5",
+          "forecast": "-",
+          "previous": "0.8"
+        },
+        {
+          "date": "08/04",
+          "actual": "0.8",
+          "forecast": "-",
+          "previous": "-0.2"
+        },
+        {
+          "date": "07/06",
+          "actual": "-0.2",
+          "forecast": "-",
+          "previous": "1.8"
+        },
+        {
+          "date": "06/01",
+          "actual": "1.8",
+          "forecast": "-",
+          "previous": "-0.8"
+        },
+        {
+          "date": "05/04",
+          "actual": "-0.8",
+          "forecast": "-",
+          "previous": "-3.1"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
     },
     {
       "id": "capital:1179439",
@@ -46267,7 +47571,7 @@
       "country": "日本",
       "title": "日本10月領先指標月率初值",
       "importance": 1,
-      "previous": "-1.6 %",
+      "previous": "-1.5 %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -46326,7 +47630,7 @@
       "title": "德國10月季調後製造業訂單月率",
       "importance": 1,
       "previous": "4.4 %",
-      "forecast": "-- %",
+      "forecast": "1 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179440",
@@ -46429,6 +47733,122 @@
       ],
       "history_status": "cached",
       "history_checked_at": "2026-11-29 05:37:19"
+    },
+    {
+      "id": "capital:1195398",
+      "fid": "1195398",
+      "interval": "next_week",
+      "date": "2026-12-07",
+      "time": "15:00",
+      "datetime": "2026-12-07 15:00:00",
+      "display_time": "12/07 15:00",
+      "country": "英國",
+      "title": "英國11月Halifax季調後房價指數年率",
+      "importance": 1,
+      "previous": "-1.2 %",
+      "forecast": "-- %",
+      "actual": "-- %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195398",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/06",
+          "actual": "-1.2",
+          "forecast": "-0.3",
+          "previous": "0"
+        },
+        {
+          "date": "09/07",
+          "actual": "-0.4",
+          "forecast": "0.2",
+          "previous": "0.1"
+        },
+        {
+          "date": "08/07",
+          "actual": "0.1",
+          "forecast": "0.4",
+          "previous": "0.6"
+        },
+        {
+          "date": "07/07",
+          "actual": "0.6",
+          "forecast": "0.8",
+          "previous": "0.5"
+        },
+        {
+          "date": "06/05",
+          "actual": "0.5",
+          "forecast": "1",
+          "previous": "0.4"
+        },
+        {
+          "date": "05/08",
+          "actual": "0.4",
+          "forecast": "0.6",
+          "previous": "0.8"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
+      "id": "capital:1195397",
+      "fid": "1195397",
+      "interval": "next_week",
+      "date": "2026-12-07",
+      "time": "15:00",
+      "datetime": "2026-12-07 15:00:00",
+      "display_time": "12/07 15:00",
+      "country": "英國",
+      "title": "英國11月Halifax季調後房價指數月率",
+      "importance": 2,
+      "previous": "-0.6 %",
+      "forecast": "-- %",
+      "actual": "-- %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195397",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/06",
+          "actual": "-0.6",
+          "forecast": "0.1",
+          "previous": "0"
+        },
+        {
+          "date": "09/07",
+          "actual": "-0.2",
+          "forecast": "0.1",
+          "previous": "0"
+        },
+        {
+          "date": "08/07",
+          "actual": "0",
+          "forecast": "0.1",
+          "previous": "0.2"
+        },
+        {
+          "date": "07/07",
+          "actual": "0.2",
+          "forecast": "0.1",
+          "previous": "-0.1"
+        },
+        {
+          "date": "06/05",
+          "actual": "-0.1",
+          "forecast": "0.1",
+          "previous": "-0.1"
+        },
+        {
+          "date": "05/08",
+          "actual": "-0.1",
+          "forecast": "-0.1",
+          "previous": "-0.5"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
     },
     {
       "id": "capital:1179442",
@@ -46790,7 +48210,7 @@
       "title": "歐元區第三季度GDP季率修正值",
       "importance": 1,
       "previous": "0.4 %",
-      "forecast": "-- %",
+      "forecast": "0.4 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179448",
@@ -47069,6 +48489,64 @@
       "history_checked_at": "2026-11-29 05:37:19"
     },
     {
+      "id": "capital:1195399",
+      "fid": "1195399",
+      "interval": "next_week",
+      "date": "2026-12-07",
+      "time": "23:00",
+      "datetime": "2026-12-07 23:00:00",
+      "display_time": "12/07 23:00",
+      "country": "美國",
+      "title": "美國11月諮商會就業趨勢指數",
+      "importance": 1,
+      "previous": "108.36",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195399",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/09",
+          "actual": "108.36",
+          "forecast": "-",
+          "previous": "107.56"
+        },
+        {
+          "date": "09/08",
+          "actual": "108.53",
+          "forecast": "-",
+          "previous": "107.71"
+        },
+        {
+          "date": "08/10",
+          "actual": "107.71",
+          "forecast": "-",
+          "previous": "106.69"
+        },
+        {
+          "date": "07/06",
+          "actual": "106.69",
+          "forecast": "-",
+          "previous": "107.01"
+        },
+        {
+          "date": "06/08",
+          "actual": "107.01",
+          "forecast": "-",
+          "previous": "105.77"
+        },
+        {
+          "date": "05/11",
+          "actual": "105.77",
+          "forecast": "-",
+          "previous": "105.72"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
       "id": "capital:1179481",
       "fid": "1179481",
       "interval": "next_week",
@@ -47080,7 +48558,7 @@
       "title": "中國11月以美元計算出口年率",
       "importance": 1,
       "previous": "35.2 %",
-      "forecast": "31 %",
+      "forecast": "30 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179481",
@@ -47127,6 +48605,64 @@
       "history_checked_at": "2026-11-29 05:37:19"
     },
     {
+      "id": "capital:1195400",
+      "fid": "1195400",
+      "interval": "next_week",
+      "date": "2026-12-08",
+      "time": "00:00",
+      "datetime": "2026-12-08 00:00:00",
+      "display_time": "12/08 00:00",
+      "country": "中國",
+      "title": "中國11月以美元計算貿易帳(億美元)",
+      "importance": 2,
+      "previous": "1052.8",
+      "forecast": "1219",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195400",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/10",
+          "actual": "1052.8",
+          "forecast": "1258",
+          "previous": "1335.3"
+        },
+        {
+          "date": "10/14",
+          "actual": "1335.3",
+          "forecast": "1181",
+          "previous": "1190.9"
+        },
+        {
+          "date": "09/08",
+          "actual": "1190.9",
+          "forecast": "1200",
+          "previous": "1125"
+        },
+        {
+          "date": "08/07",
+          "actual": "1125",
+          "forecast": "1070",
+          "previous": "1256.2"
+        },
+        {
+          "date": "07/14",
+          "actual": "1256.2",
+          "forecast": "1206",
+          "previous": "1054.3"
+        },
+        {
+          "date": "06/09",
+          "actual": "1054.3",
+          "forecast": "921",
+          "previous": "848.2"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
       "id": "capital:1179482",
       "fid": "1179482",
       "interval": "next_week",
@@ -47138,7 +48674,7 @@
       "title": "中國11月以美元計算進口年率",
       "importance": 1,
       "previous": "41.6 %",
-      "forecast": "40.8 %",
+      "forecast": "40 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179482",
@@ -48472,7 +50008,7 @@
       "title": "日本10月所有家庭支出月率",
       "importance": 1,
       "previous": "-2.8 %",
-      "forecast": "-- %",
+      "forecast": "0.5 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190719",
@@ -48588,7 +50124,7 @@
       "title": "日本10月未季調經常帳(億日元)",
       "importance": 1,
       "previous": "23723",
-      "forecast": "27627",
+      "forecast": "27691",
       "actual": "--",
       "actual_released": false,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190609",
@@ -48820,7 +50356,7 @@
       "title": "日本第三季度GDP企業支出季率終值",
       "importance": 1,
       "previous": "1.6 %",
-      "forecast": "1.8 %",
+      "forecast": "1.7 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179465",
@@ -49049,7 +50585,7 @@
       "datetime": "2026-12-08 07:50:00",
       "display_time": "12/08 07:50",
       "country": "日本",
-      "title": "日本第三季度實際GDP季率初值",
+      "title": "日本第三季度實際GDP季率終值",
       "importance": 1,
       "previous": "0 %",
       "forecast": "0 %",
@@ -49110,7 +50646,7 @@
       "title": "日本第三季度實際GDP年化季率終值",
       "importance": 1,
       "previous": "-0.1 %",
-      "forecast": "-0.1 %",
+      "forecast": "0 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179460",
@@ -50373,6 +51909,34 @@
       ],
       "history_status": "cached",
       "history_checked_at": "2026-11-29 05:37:19"
+    },
+    {
+      "id": "capital:1195403",
+      "fid": "1195403",
+      "interval": "next_week",
+      "date": "2026-12-08",
+      "time": "21:30",
+      "datetime": "2026-12-08 21:30:00",
+      "display_time": "12/08 21:30",
+      "country": "美國",
+      "title": "美國10月商品貿易帳(億美元)",
+      "importance": 1,
+      "previous": "-1495",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195403",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/04",
+          "actual": "-1350.8",
+          "forecast": "-",
+          "previous": "-1349"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
     },
     {
       "id": "capital:1179477",
@@ -51867,6 +53431,122 @@
       "history_checked_at": "2026-12-02 18:53:52"
     },
     {
+      "id": "capital:1195404",
+      "fid": "1195404",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "07:00",
+      "datetime": "2026-12-09 07:00:00",
+      "display_time": "12/09 07:00",
+      "country": "日本",
+      "title": "日本12月路透短觀製造業景氣判斷指數",
+      "importance": 1,
+      "previous": "27",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195404",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/11",
+          "actual": "27",
+          "forecast": "-",
+          "previous": "22"
+        },
+        {
+          "date": "09/09",
+          "actual": "21",
+          "forecast": "-",
+          "previous": "18"
+        },
+        {
+          "date": "08/12",
+          "actual": "18",
+          "forecast": "-",
+          "previous": "13"
+        },
+        {
+          "date": "07/15",
+          "actual": "13",
+          "forecast": "-",
+          "previous": "13"
+        },
+        {
+          "date": "06/17",
+          "actual": "13",
+          "forecast": "-",
+          "previous": "8"
+        },
+        {
+          "date": "05/20",
+          "actual": "8",
+          "forecast": "-",
+          "previous": "7"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
+      "id": "capital:1195405",
+      "fid": "1195405",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "07:00",
+      "datetime": "2026-12-09 07:00:00",
+      "display_time": "12/09 07:00",
+      "country": "日本",
+      "title": "日本12月路透短觀非製造業景氣判斷指數",
+      "importance": 1,
+      "previous": "35",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195405",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/11",
+          "actual": "35",
+          "forecast": "-",
+          "previous": "23"
+        },
+        {
+          "date": "09/09",
+          "actual": "29",
+          "forecast": "-",
+          "previous": "28"
+        },
+        {
+          "date": "08/12",
+          "actual": "28",
+          "forecast": "-",
+          "previous": "25"
+        },
+        {
+          "date": "07/15",
+          "actual": "25",
+          "forecast": "-",
+          "previous": "32"
+        },
+        {
+          "date": "06/17",
+          "actual": "32",
+          "forecast": "-",
+          "previous": "29"
+        },
+        {
+          "date": "05/20",
+          "actual": "29",
+          "forecast": "-",
+          "previous": "31"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
       "id": "capital:1179489",
       "fid": "1179489",
       "interval": "next_week",
@@ -51935,8 +53615,8 @@
       "country": "韓國",
       "title": "韓國第三季度GDP季率終值",
       "importance": 1,
-      "previous": "0.6 %",
-      "forecast": "-- %",
+      "previous": "1 %",
+      "forecast": "1 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179932",
@@ -52342,7 +54022,7 @@
       "title": "中國11月CPI月率",
       "importance": 1,
       "previous": "0 %",
-      "forecast": "-- %",
+      "forecast": "-0.2 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190738",
@@ -52851,6 +54531,238 @@
       ],
       "history_status": "cached",
       "history_checked_at": "2026-11-29 05:37:19"
+    },
+    {
+      "id": "capital:1195406",
+      "fid": "1195406",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "datetime": "2026-12-09 20:00:00",
+      "display_time": "12/09 20:00",
+      "country": "美國",
+      "title": "美國至12月4日當週MBA30年期固定抵押貸款利率",
+      "importance": 1,
+      "previous": "7.28 %",
+      "forecast": "-- %",
+      "actual": "-- %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195406",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/02",
+          "actual": "7.28",
+          "forecast": "-",
+          "previous": "7.38"
+        },
+        {
+          "date": "11/25",
+          "actual": "7.38",
+          "forecast": "-",
+          "previous": "7.35"
+        },
+        {
+          "date": "11/18",
+          "actual": "7.35",
+          "forecast": "-",
+          "previous": "7.21"
+        },
+        {
+          "date": "11/11",
+          "actual": "7.21",
+          "forecast": "-",
+          "previous": "7.3"
+        },
+        {
+          "date": "11/04",
+          "actual": "7.3",
+          "forecast": "-",
+          "previous": "7.37"
+        },
+        {
+          "date": "10/28",
+          "actual": "7.37",
+          "forecast": "-",
+          "previous": "7.41"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
+      "id": "capital:1195409",
+      "fid": "1195409",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "datetime": "2026-12-09 20:00:00",
+      "display_time": "12/09 20:00",
+      "country": "美國",
+      "title": "美國至12月4日當週MBA抵押貸款再融資活動指數",
+      "importance": 1,
+      "previous": "468.5",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195409",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/02",
+          "actual": "468.5",
+          "forecast": "-",
+          "previous": "535.5"
+        },
+        {
+          "date": "11/25",
+          "actual": "535.5",
+          "forecast": "-",
+          "previous": "532.8"
+        },
+        {
+          "date": "11/18",
+          "actual": "532.8",
+          "forecast": "-",
+          "previous": "540.7"
+        },
+        {
+          "date": "11/11",
+          "actual": "540.7",
+          "forecast": "-",
+          "previous": "517.5"
+        },
+        {
+          "date": "11/04",
+          "actual": "517.5",
+          "forecast": "-",
+          "previous": "516.8"
+        },
+        {
+          "date": "10/28",
+          "actual": "516.8",
+          "forecast": "-",
+          "previous": "503.1"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
+      "id": "capital:1195407",
+      "fid": "1195407",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "datetime": "2026-12-09 20:00:00",
+      "display_time": "12/09 20:00",
+      "country": "美國",
+      "title": "美國至12月4日當週MBA抵押貸款申請活動指數",
+      "importance": 1,
+      "previous": "204.4",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195407",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/02",
+          "actual": "204.4",
+          "forecast": "-",
+          "previous": "212"
+        },
+        {
+          "date": "11/25",
+          "actual": "212",
+          "forecast": "-",
+          "previous": "199.8"
+        },
+        {
+          "date": "11/18",
+          "actual": "199.8",
+          "forecast": "-",
+          "previous": "204.6"
+        },
+        {
+          "date": "11/11",
+          "actual": "204.6",
+          "forecast": "-",
+          "previous": "192.6"
+        },
+        {
+          "date": "11/04",
+          "actual": "192.6",
+          "forecast": "-",
+          "previous": "195"
+        },
+        {
+          "date": "10/28",
+          "actual": "195",
+          "forecast": "-",
+          "previous": "188.6"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
+      "id": "capital:1195408",
+      "fid": "1195408",
+      "interval": "next_week",
+      "date": "2026-12-09",
+      "time": "20:00",
+      "datetime": "2026-12-09 20:00:00",
+      "display_time": "12/09 20:00",
+      "country": "美國",
+      "title": "美國至12月4日當週MBA抵押貸款購買指數",
+      "importance": 1,
+      "previous": "155",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195408",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "12/02",
+          "actual": "155",
+          "forecast": "-",
+          "previous": "151.6"
+        },
+        {
+          "date": "11/25",
+          "actual": "151.6",
+          "forecast": "-",
+          "previous": "137.6"
+        },
+        {
+          "date": "11/18",
+          "actual": "137.6",
+          "forecast": "-",
+          "previous": "141.2"
+        },
+        {
+          "date": "11/11",
+          "actual": "141.2",
+          "forecast": "-",
+          "previous": "131.4"
+        },
+        {
+          "date": "11/04",
+          "actual": "131.4",
+          "forecast": "-",
+          "previous": "134.1"
+        },
+        {
+          "date": "10/28",
+          "actual": "134.1",
+          "forecast": "-",
+          "previous": "129.2"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
     },
     {
       "id": "capital:1179502",
@@ -54127,6 +56039,296 @@
       ],
       "history_status": "cached",
       "history_checked_at": "2026-11-29 05:42:08"
+    },
+    {
+      "id": "capital:1195428",
+      "fid": "1195428",
+      "interval": "next_week",
+      "date": "2026-12-10",
+      "time": "00:00",
+      "datetime": "2026-12-10 00:00:00",
+      "display_time": "12/10 00:00",
+      "country": "中國",
+      "title": "中國11月M0貨幣供應年率",
+      "importance": 1,
+      "previous": "10.7 %",
+      "forecast": "-- %",
+      "actual": "-- %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195428",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/13",
+          "actual": "10.7",
+          "forecast": "-",
+          "previous": "10.6"
+        },
+        {
+          "date": "09/14",
+          "actual": "11.2",
+          "forecast": "-",
+          "previous": "11.6"
+        },
+        {
+          "date": "08/14",
+          "actual": "11.6",
+          "forecast": "-",
+          "previous": "11.8"
+        },
+        {
+          "date": "07/15",
+          "actual": "11.8",
+          "forecast": "-",
+          "previous": "11.9"
+        },
+        {
+          "date": "06/12",
+          "actual": "11.9",
+          "forecast": "-",
+          "previous": "12.2"
+        },
+        {
+          "date": "05/14",
+          "actual": "12.2",
+          "forecast": "-",
+          "previous": "12.5"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
+      "id": "capital:1195427",
+      "fid": "1195427",
+      "interval": "next_week",
+      "date": "2026-12-10",
+      "time": "00:00",
+      "datetime": "2026-12-10 00:00:00",
+      "display_time": "12/10 00:00",
+      "country": "中國",
+      "title": "中國11月M1貨幣供應年率",
+      "importance": 1,
+      "previous": "4.4 %",
+      "forecast": "-- %",
+      "actual": "-- %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195427",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/13",
+          "actual": "4.4",
+          "forecast": "3.5",
+          "previous": "3.2"
+        },
+        {
+          "date": "09/14",
+          "actual": "4.1",
+          "forecast": "4.1",
+          "previous": "4"
+        },
+        {
+          "date": "08/14",
+          "actual": "4",
+          "forecast": "3.9",
+          "previous": "4"
+        },
+        {
+          "date": "07/15",
+          "actual": "4",
+          "forecast": "4.9",
+          "previous": "5.5"
+        },
+        {
+          "date": "06/12",
+          "actual": "5.5",
+          "forecast": "5",
+          "previous": "5"
+        },
+        {
+          "date": "05/14",
+          "actual": "5",
+          "forecast": "5.2",
+          "previous": "5.1"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
+      "id": "capital:1195426",
+      "fid": "1195426",
+      "interval": "next_week",
+      "date": "2026-12-10",
+      "time": "00:00",
+      "datetime": "2026-12-10 00:00:00",
+      "display_time": "12/10 00:00",
+      "country": "中國",
+      "title": "中國11月M2貨幣供應年率",
+      "importance": 2,
+      "previous": "7.1 %",
+      "forecast": "7.1 %",
+      "actual": "-- %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195426",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/13",
+          "actual": "7.1",
+          "forecast": "7.2",
+          "previous": "7.2"
+        },
+        {
+          "date": "09/14",
+          "actual": "7.5",
+          "forecast": "7.6",
+          "previous": "7.7"
+        },
+        {
+          "date": "08/14",
+          "actual": "7.7",
+          "forecast": "7.9",
+          "previous": "8"
+        },
+        {
+          "date": "07/15",
+          "actual": "8",
+          "forecast": "8.5",
+          "previous": "8.6"
+        },
+        {
+          "date": "06/12",
+          "actual": "8.6",
+          "forecast": "8.6",
+          "previous": "8.6"
+        },
+        {
+          "date": "05/14",
+          "actual": "8.6",
+          "forecast": "8.5",
+          "previous": "8.5"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
+      "id": "capital:1195432",
+      "fid": "1195432",
+      "interval": "next_week",
+      "date": "2026-12-10",
+      "time": "00:00",
+      "datetime": "2026-12-10 00:00:00",
+      "display_time": "12/10 00:00",
+      "country": "中國",
+      "title": "中國11月今年迄今新增人民幣貸款(億元)",
+      "importance": 1,
+      "previous": "114200",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195432",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/13",
+          "actual": "114200",
+          "forecast": "116000",
+          "previous": "115200"
+        },
+        {
+          "date": "09/14",
+          "actual": "104400",
+          "forecast": "107835",
+          "previous": "103800"
+        },
+        {
+          "date": "08/14",
+          "actual": "103800",
+          "forecast": "106200",
+          "previous": "107200"
+        },
+        {
+          "date": "07/15",
+          "actual": "107200",
+          "forecast": "110600",
+          "previous": "91100"
+        },
+        {
+          "date": "06/12",
+          "actual": "91100",
+          "forecast": "90400",
+          "previous": "85900"
+        },
+        {
+          "date": "05/14",
+          "actual": "85900",
+          "forecast": "89500",
+          "previous": "86000"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
+      "id": "capital:1195431",
+      "fid": "1195431",
+      "interval": "next_week",
+      "date": "2026-12-10",
+      "time": "00:00",
+      "datetime": "2026-12-10 00:00:00",
+      "display_time": "12/10 00:00",
+      "country": "中國",
+      "title": "中國11月今年迄今社會融資規模增量(億元)",
+      "importance": 1,
+      "previous": "286100",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195431",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/13",
+          "actual": "286100",
+          "forecast": "289080",
+          "previous": "274600"
+        },
+        {
+          "date": "09/14",
+          "actual": "239100",
+          "forecast": "243720",
+          "previous": "222500"
+        },
+        {
+          "date": "08/14",
+          "actual": "222500",
+          "forecast": "219250",
+          "previous": "208400"
+        },
+        {
+          "date": "07/15",
+          "actual": "208400",
+          "forecast": "211900",
+          "previous": "174800"
+        },
+        {
+          "date": "06/12",
+          "actual": "174800",
+          "forecast": "171500",
+          "previous": "154500"
+        },
+        {
+          "date": "05/14",
+          "actual": "154500",
+          "forecast": "161420",
+          "previous": "148300"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
     },
     {
       "id": "capital:1190620",
@@ -55763,7 +57965,7 @@
       "country": "美國",
       "title": "美國11月未季調二手車和卡車通脹年率",
       "importance": 1,
-      "previous": "-1.5 %",
+      "previous": "-3.3 %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -55821,7 +58023,7 @@
       "country": "美國",
       "title": "美國11月未季調住房通脹年率",
       "importance": 1,
-      "previous": "3.2 %",
+      "previous": "-- %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -55879,7 +58081,7 @@
       "country": "美國",
       "title": "美國11月未季調新車通脹年率",
       "importance": 1,
-      "previous": "0.6 %",
+      "previous": "0.7 %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -55995,7 +58197,7 @@
       "country": "美國",
       "title": "美國11月未季調能源通脹年率",
       "importance": 1,
-      "previous": "20.4 %",
+      "previous": "-- %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -56053,7 +58255,7 @@
       "country": "美國",
       "title": "美國11月未季調食品通脹年率",
       "importance": 1,
-      "previous": "2.5 %",
+      "previous": "-- %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -56333,64 +58535,6 @@
       "history_checked_at": "2026-11-29 05:42:08"
     },
     {
-      "id": "capital:1179556",
-      "fid": "1179556",
-      "interval": "next_week",
-      "date": "2026-12-11",
-      "time": "00:00",
-      "datetime": "2026-12-11 00:00:00",
-      "display_time": "12/11 00:00",
-      "country": "德國",
-      "title": "德國10月未季調經常帳(億歐元)",
-      "importance": 1,
-      "previous": "187",
-      "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
-      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179556",
-      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-      "history": [
-        {
-          "date": "11/12",
-          "actual": "187",
-          "forecast": "-",
-          "previous": "103"
-        },
-        {
-          "date": "10/13",
-          "actual": "103.2",
-          "forecast": "-",
-          "previous": "212"
-        },
-        {
-          "date": "09/11",
-          "actual": "211.54",
-          "forecast": "-",
-          "previous": "190"
-        },
-        {
-          "date": "08/12",
-          "actual": "190",
-          "forecast": "-",
-          "previous": "104"
-        },
-        {
-          "date": "07/13",
-          "actual": "103.68",
-          "forecast": "-",
-          "previous": "138"
-        },
-        {
-          "date": "06/11",
-          "actual": "138",
-          "forecast": "-",
-          "previous": "236"
-        }
-      ],
-      "history_status": "cached",
-      "history_checked_at": "2026-11-29 05:42:08"
-    },
-    {
       "id": "capital:1190626",
       "fid": "1190626",
       "interval": "next_week",
@@ -56401,7 +58545,7 @@
       "country": "美國",
       "title": "美國至12月10日4周國債競拍-得標利率",
       "importance": 1,
-      "previous": "-- %",
+      "previous": "4.1 %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -56517,7 +58661,7 @@
       "country": "美國",
       "title": "美國至12月10日4周國債競拍-投標倍數",
       "importance": 1,
-      "previous": "--",
+      "previous": "2.96",
       "forecast": "--",
       "actual": "--",
       "actual_released": false,
@@ -56575,7 +58719,7 @@
       "country": "美國",
       "title": "美國至12月10日8周國債競拍-得標利率",
       "importance": 1,
-      "previous": "-- %",
+      "previous": "4.16 %",
       "forecast": "-- %",
       "actual": "-- %",
       "actual_released": true,
@@ -56691,7 +58835,7 @@
       "country": "美國",
       "title": "美國至12月10日8周國債競拍-投標倍數",
       "importance": 1,
-      "previous": "--",
+      "previous": "2.79",
       "forecast": "--",
       "actual": "--",
       "actual_released": false,
@@ -56913,6 +59057,64 @@
       "history_checked_at": "2026-11-29 05:42:08"
     },
     {
+      "id": "capital:1195433",
+      "fid": "1195433",
+      "interval": "next_week",
+      "date": "2026-12-11",
+      "time": "03:00",
+      "datetime": "2026-12-11 03:00:00",
+      "display_time": "12/11 03:00",
+      "country": "美國",
+      "title": "美國11月政府預算(億美元)",
+      "importance": 1,
+      "previous": "-4040",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195433",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/13",
+          "actual": "-4040",
+          "forecast": "-",
+          "previous": "-270"
+        },
+        {
+          "date": "09/12",
+          "actual": "-1670",
+          "forecast": "-4040",
+          "previous": "-4320"
+        },
+        {
+          "date": "08/13",
+          "actual": "-4320",
+          "forecast": "-3460",
+          "previous": "-1200"
+        },
+        {
+          "date": "07/14",
+          "actual": "-1200",
+          "forecast": "-1283",
+          "previous": "-2926.48"
+        },
+        {
+          "date": "06/11",
+          "actual": "-2926.48",
+          "forecast": "-2750",
+          "previous": "2150"
+        },
+        {
+          "date": "05/13",
+          "actual": "2150",
+          "forecast": "2200",
+          "previous": "-1640"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-05 14:04:02"
+    },
+    {
       "id": "capital:1179538",
       "fid": "1179538",
       "interval": "next_week",
@@ -57040,7 +59242,7 @@
       "title": "英國10月GDP年率",
       "importance": 1,
       "previous": "2.1 %",
-      "forecast": "-- %",
+      "forecast": "2.4 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190747",
@@ -57098,7 +59300,7 @@
       "title": "英國10月GDP月率",
       "importance": 1,
       "previous": "0.2 %",
-      "forecast": "-- %",
+      "forecast": "0.1 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179539",
@@ -57156,7 +59358,7 @@
       "title": "英國10月三個月GDP月率",
       "importance": 2,
       "previous": "0.7 %",
-      "forecast": "-- %",
+      "forecast": "0.6 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179540",
@@ -57446,7 +59648,7 @@
       "title": "英國10月工業產出年率",
       "importance": 1,
       "previous": "3.1 %",
-      "forecast": "-- %",
+      "forecast": "1.5 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179542",
@@ -57504,7 +59706,7 @@
       "title": "英國10月工業產出月率",
       "importance": 2,
       "previous": "0.3 %",
-      "forecast": "-- %",
+      "forecast": "0.1 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179541",
@@ -57678,7 +59880,7 @@
       "title": "英國10月服務業指數年率",
       "importance": 1,
       "previous": "2.2 %",
-      "forecast": "-- %",
+      "forecast": "2.7 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190748",
@@ -57736,7 +59938,7 @@
       "title": "英國10月服務業指數月率",
       "importance": 1,
       "previous": "0.2 %",
-      "forecast": "-- %",
+      "forecast": "0.1 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179547",
@@ -57794,7 +59996,7 @@
       "title": "英國10月製造業產出年率",
       "importance": 1,
       "previous": "4.4 %",
-      "forecast": "-- %",
+      "forecast": "4.1 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179544",
@@ -57852,7 +60054,7 @@
       "title": "英國10月製造業產出月率",
       "importance": 2,
       "previous": "0.7 %",
-      "forecast": "-- %",
+      "forecast": "0.1 %",
       "actual": "-- %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179543",
@@ -58363,6 +60565,64 @@
       "history_checked_at": "2026-11-29 05:42:08"
     },
     {
+      "id": "capital:1179556",
+      "fid": "1179556",
+      "interval": "next_week",
+      "date": "2026-12-11",
+      "time": "19:00",
+      "datetime": "2026-12-11 19:00:00",
+      "display_time": "12/11 19:00",
+      "country": "德國",
+      "title": "德國10月未季調經常帳(億歐元)",
+      "importance": 1,
+      "previous": "187",
+      "forecast": "--",
+      "actual": "--",
+      "actual_released": false,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179556",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
+      "history": [
+        {
+          "date": "11/12",
+          "actual": "187",
+          "forecast": "-",
+          "previous": "103"
+        },
+        {
+          "date": "10/13",
+          "actual": "103.2",
+          "forecast": "-",
+          "previous": "212"
+        },
+        {
+          "date": "09/11",
+          "actual": "211.54",
+          "forecast": "-",
+          "previous": "190"
+        },
+        {
+          "date": "08/12",
+          "actual": "190",
+          "forecast": "-",
+          "previous": "104"
+        },
+        {
+          "date": "07/13",
+          "actual": "103.68",
+          "forecast": "-",
+          "previous": "138"
+        },
+        {
+          "date": "06/11",
+          "actual": "138",
+          "forecast": "-",
+          "previous": "236"
+        }
+      ],
+      "history_status": "cached",
+      "history_checked_at": "2026-11-29 05:42:08"
+    },
+    {
       "id": "capital:1179554",
       "fid": "1179554",
       "interval": "next_week",
@@ -58489,7 +60749,7 @@
       "country": "美國",
       "title": "美國至12月11日當週天然氣鑽井總數(口)",
       "importance": 1,
-      "previous": "--",
+      "previous": "127",
       "forecast": "--",
       "actual": "--",
       "actual_released": false,
@@ -58547,7 +60807,7 @@
       "country": "美國",
       "title": "美國至12月11日當週石油鑽井總數(口)",
       "importance": 2,
-      "previous": "--",
+      "previous": "470",
       "forecast": "--",
       "actual": "--",
       "actual_released": false,
@@ -58605,7 +60865,7 @@
       "country": "美國",
       "title": "美國至12月11日當週總鑽井總數(口)",
       "importance": 1,
-      "previous": "--",
+      "previous": "607",
       "forecast": "--",
       "actual": "--",
       "actual_released": false,
