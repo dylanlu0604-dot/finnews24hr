@@ -1,7 +1,52 @@
 {
   "date": "2026-12-05",
-  "count": 514,
+  "count": 519,
   "items": [
+    {
+      "id": "mkt:01a243b7-4692-7bbc-ad9e-3dc026f06790",
+      "time": "2026-12-05 09:00:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【CR450 train completes design finalization】China’s CR450 train has completed design finalization after a comprehensive review, marking a decisive step in the national technology program. Experts said its overall performance and key technologies are internationally advanced, and China is the first to establish a technology system for high-speed trains operating at 400 km/h."
+    },
+    {
+      "id": "5260322",
+      "time": "2026-12-05 08:59:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普談烏克蘭：我去了烏克蘭。我說，“聽著，拜登給了你們價值3500億美元的武器和現金，這太瘋狂了。”我說，“我們想從中得到點什麼。”他們說，“不，不。”我說，“不，我們可以拿到。”我們達成了一項協議，我們將獲得數十億美元、數十億又數十億美元的稀土。"
+    },
+    {
+      "id": "5260321",
+      "time": "2026-12-05 08:59:24",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣跌破44000美元，日內跌3.36%。"
+    },
+    {
+      "id": "mkt:01a243b5-64be-7bbc-ad9e-3515e8eaff02",
+      "time": "2026-12-05 08:58:10",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "U.S. President Trump: We don't need Canada's lumber, oil or cars."
+    },
+    {
+      "id": "5260320",
+      "time": "2026-12-05 08:57:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：我們曾遭到嘲笑。他們現在不再嘲笑我們了。"
+    },
     {
       "id": "5260319",
       "time": "2026-12-05 08:56:39",
