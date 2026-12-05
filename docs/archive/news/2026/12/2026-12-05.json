@@ -1,7 +1,2455 @@
 {
   "date": "2026-12-05",
-  "count": 789,
+  "count": 1075,
   "items": [
+    {
+      "id": "5260897",
+      "time": "2026-12-05 23:20:52",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "葉門胡塞武裝：沙烏地阿拉伯空襲薩那石油公司。"
+    },
+    {
+      "id": "5260887",
+      "time": "2026-12-05 23:15:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門首都薩那西部發生爆炸。"
+    },
+    {
+      "id": "5260885",
+      "time": "2026-12-05 23:13:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "黎巴嫩：在扎伊特里耶社群的賈拉拉路口，抗議者用燃燒的輪胎封鎖了雙向道路。"
+    },
+    {
+      "id": "5260882",
+      "time": "2026-12-05 23:13:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "黎巴嫩：貝魯特聖米迦勒教堂附近通往薩馬安畫廊的道路被封鎖。"
+    },
+    {
+      "id": "5260880",
+      "time": "2026-12-05 23:11:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "黎巴嫩：抗議者封鎖了黎巴嫩東部扎赫勒區的兩條道路。"
+    },
+    {
+      "id": "5260878",
+      "time": "2026-12-05 23:11:22",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【葉門胡塞武裝警告各航司：沙特領空“不安全”】葉門胡塞武裝軍事發言人葉海亞·薩雷亞5日在社交媒體向各航空公司發表警告宣告稱，由於計劃中的軍事行動，沙烏地阿拉伯領空將變得“不安全”，麥加和麥地那兩市空域除外。（新華社）"
+    },
+    {
+      "id": "5260870",
+      "time": "2026-12-05 23:04:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "沙特外交大臣費薩爾·本·法爾漢親王與伊朗外長阿拉格齊在卡達多哈論壇期間舉行會晤。"
+    },
+    {
+      "id": "5260860",
+      "time": "2026-12-05 22:58:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：如果華盛頓同意德黑蘭方面提出的措施，伊朗準備重返與美國的對話，即伊朗為重啟談判並重新開放霍爾木茲海峽提出的七項要求。"
+    },
+    {
+      "id": "5260857",
+      "time": "2026-12-05 22:56:03",
+      "tags": [
+        "公司"
+      ],
+      "text": "【沙特主導聯軍宣佈對胡塞武裝展開“堅決的軍事行動”】沙烏地阿拉伯主導的多國聯軍發言人圖爾基·馬利基5日在社交媒體上說，聯軍已開始對葉門胡塞武裝“採取堅決的軍事反擊行動”。馬利基說，此次軍事行動旨在回應胡塞武裝對沙特境內平民和民用設施發動的襲擊。他隨後又發文說，多國聯軍要求平民撤離葉門石油公司位於首都薩那的一處關鍵設施所在區域。帖文同時公佈地圖示點。（新華社）"
+    },
+    {
+      "id": "5260847",
+      "time": "2026-12-05 22:51:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "【胡塞武裝：若沙特襲擊葉門薩那 將打擊利雅得】當地時間5日傍晚，葉門胡塞武裝宣佈，如果沙特方面如同其威脅的那樣對葉門首都薩那實施打擊，胡塞武裝將對沙特首都利雅得的費薩利亞塔和沙特阿美石油公司辦公地點實施打擊。胡塞武裝同時呼籲上述目標內的工作人員立即撤離，並要求周邊人員遠離相關區域。（央視新聞）"
+    },
+    {
+      "id": "5260840",
+      "time": "2026-12-05 22:47:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦宣佈再解救301人，俾路支省一處礦場遭襲後獲釋人質總數升至1251人。"
+    },
+    {
+      "id": "5260838",
+      "time": "2026-12-05 22:47:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "黎巴嫩：軍方已封鎖所有通往巴卜達總統府的道路。"
+    },
+    {
+      "id": "5260837",
+      "time": "2026-12-05 22:46:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "黎巴嫩內政部長：和平抗議和表達的權利必須在法律範圍內行使。"
+    },
+    {
+      "id": "5260836",
+      "time": "2026-12-05 22:46:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特宣告：我們很快將向平民發出警告，要求其在一個軍事回應行動前撤離薩那的一處地點。"
+    },
+    {
+      "id": "5260835",
+      "time": "2026-12-05 22:46:29",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "沙烏地阿拉伯宣佈開始對胡塞武裝採取果斷軍事回應。"
+    },
+    {
+      "id": "5260834",
+      "time": "2026-12-05 22:46:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "真主黨秘書長：黎巴嫩政府將武器收歸國家壟斷的決定是“背後捅刀”。"
+    },
+    {
+      "id": "5260833",
+      "time": "2026-12-05 22:45:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "黎巴嫩內政部長：安全部隊正依法堅決打擊任何破壞公共秩序的行為。"
+    },
+    {
+      "id": "5260831",
+      "time": "2026-12-05 22:45:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "真主黨秘書長：真主黨與阿邁勒運動之間的 “戰略同盟” 仍在延續。"
+    },
+    {
+      "id": "5260826",
+      "time": "2026-12-05 22:44:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "真主黨秘書長：黎巴嫩政府應撤銷將超過半數民眾定為犯罪的決定，並取消將其移交軍事法庭的處理。"
+    },
+    {
+      "id": "mkt:01a246aa-269b-7bbc-ada4-21c8ff1b9dcc",
+      "time": "2026-12-05 22:44:45",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "【Houthis warn Saudi Arabia is unsafe】Yemen’s Houthi movement said on Dec. 5 that it would strike Riyadh’s Faisaliah Tower and ARAMCO headquarters if Saudi Arabia attacks Sanaa as threatened. It urged staff at the sites to evacuate and warned airlines that Saudi airspace would be unsafe for Houthi military operations in the coming hours, except over Mecca and Medina. The group also urged investors and capital holders to leave Saudi Arabia for safer countries."
+    },
+    {
+      "id": "5260825",
+      "time": "2026-12-05 22:44:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "真主黨秘書長：我們並不軟弱，在這個國家擁有權利，我們要的是完整無缺的權利。"
+    },
+    {
+      "id": "mkt:01a246a8-bc02-7bbc-ada4-1af2896a936a",
+      "time": "2026-12-05 22:43:12",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Yemen's Houthis say they attacked Riyadh and Farasan Island】Yemen's Houthi movement said on the 5th it had carried out two military operations targeting a financial center in Riyadh and several facilities on Farasan Island in the southern Red Sea, claiming they caused “serious damage.” The group threatened further attacks on Riyadh's Al Faisaliah Tower and ARAMCO offices, urging staff to evacuate and people nearby to stay away."
+    },
+    {
+      "id": "5260822",
+      "time": "2026-12-05 22:42:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：伊朗已做好應對戰爭與和平的兩手準備。"
+    },
+    {
+      "id": "5260821",
+      "time": "2026-12-05 22:42:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "【胡塞警告沙特不安全】當地時間12月5日，葉門胡塞武裝宣佈，如果沙特方面如他們威脅的那樣對葉門首都薩那實施打擊，胡塞武裝將對沙特首都利雅得的費薩利亞塔和沙特阿美公司總部實施打擊。胡塞武裝同時呼籲上述目標內的工作人員立即撤離，並要求周邊人員遠離相關區域。 胡塞武裝還警告各航空公司，沙烏地阿拉伯領空不安全，未來數小時將成為胡塞武裝軍事行動的區域，但麥加和麥地那上空除外。胡塞武裝還同時呼籲所有投資者和資本持有人立即離開沙烏地阿拉伯，稱沙特不安全，並呼籲他們轉移至安全國家。（CCTV國際時訊）"
+    },
+    {
+      "id": "5260820",
+      "time": "2026-12-05 22:42:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動局：接到報告，富查伊拉以東10海里處發生一起海上事故。"
+    },
+    {
+      "id": "5260819",
+      "time": "2026-12-05 22:42:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門政府軍：在朱夫、庫爾什和托爾巴哈地區打擊了胡塞武裝前線指揮官和集結部隊，並摧毀了其倉庫和指揮中心。"
+    },
+    {
+      "id": "5260818",
+      "time": "2026-12-05 22:41:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門政府軍：在馬裡卜與胡塞武裝激戰，擊落了其多架自殺式無人機。"
+    },
+    {
+      "id": "5260812",
+      "time": "2026-12-05 22:38:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：我們正尋求在沙烏地阿拉伯與葉門之間進行調解。我們不干涉黎巴嫩內政。"
+    },
+    {
+      "id": "5260809",
+      "time": "2026-12-05 22:37:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "問：以色列出現新政府、內塔尼亞胡不再執政，對伊朗會有什麼改變嗎？\n\n伊朗外長阿拉格齊：我認為不會，我們不在乎誰在管理以色列。"
+    },
+    {
+      "id": "5260805",
+      "time": "2026-12-05 22:36:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：伊朗是弱國的形象已被徹底改變。伊朗是強大的，是地區主要參與者，將繼續為地區的和平與穩定發揮自身作用。"
+    },
+    {
+      "id": "5260800",
+      "time": "2026-12-05 22:34:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：他們想透過更多封鎖和制裁把民眾逼上街頭。是的，民眾確實走上了街頭，但是為了支援政府、支援伊朗。"
+    },
+    {
+      "id": "mkt:01a2469c-be4a-7bbc-ada4-15f910ad57a4",
+      "time": "2026-12-05 22:30:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iran says all channels for talks with U.S. remain open】Iranian Foreign Minister Abbas Araghchi said on the sidelines of the Doha Forum on June 5 that a state of neither war nor peace was unacceptable and could not last. Iran prefers a diplomatic solution while maintaining defensive readiness, but whether talks continue is up to the United States. All negotiating channels remain open if Washington is serious, he said, adding that Iran has put forward a proposal consistent with the U.S.-Iran memorandum of understanding. The proposal is available for the United States to accept, though Iran can live with its rejection. Araghchi said Gulf security should be ensured through regional cooperation, arguing that the U.S.-led framework had failed. Iran is ready to work with neighboring countries on a new security architecture."
+    },
+    {
+      "id": "mkt:01a2469a-a0b8-7bbc-ada4-086950cfaca0",
+      "time": "2026-12-05 22:27:48",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Witnesses told foreign media that a convoy carrying Venezuelan opposition leader Machado was attacked with rocks and sticks."
+    },
+    {
+      "id": "mkt:01a2469a-5214-7bbc-ada4-055dc2484c52",
+      "time": "2026-12-05 22:27:28",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "A Houthi spokesperson warned airlines that Saudi airspace was unsafe because of planned military operations."
+    },
+    {
+      "id": "5260788",
+      "time": "2026-12-05 22:26:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "委內瑞拉反對派領導人瑪麗亞·科里納·馬查多的車隊遭石塊和棍棒襲擊。"
+    },
+    {
+      "id": "5260787",
+      "time": "2026-12-05 22:25:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "葉門胡塞武裝軍事發言人警告航空公司，由於計劃中的軍事行動，沙特領空不安全。"
+    },
+    {
+      "id": "5260782",
+      "time": "2026-12-05 22:23:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗外長說非戰非和局面不可接受】12月5日，伊朗外長阿拉格齊在多哈論壇表示，對伊朗而言，“非戰非和”的局面是不可接受的，當前局勢無法長期持續。他強調，在保持防禦準備的同時，伊朗更傾向於透過外交途徑解決問題，至於是否繼續這一程序，則取決於美國。 他表示，波斯灣地區的安全必須透過區域內各國的合作來保障，由美國主導的地區安全框架已經失敗。他表示，波斯灣沿岸國家必須攜手建立一套新的安全架構，伊朗已準備好與鄰國開展對話與合作，共同實現這一目標。 阿拉格齊強調，美國在該地區的軍事基地在針對伊朗的襲擊中扮演了角色。伊朗尋求徹底結束戰爭，並防止此類襲擊在未來再次發生。 針對核問題，阿拉格齊表示，作為《不擴散核武器條約》成員國，伊朗一直認真履行相關義務，並與國際原子能機構保持合作。儘管伊朗接受了全面核查並履行了各項義務，伊朗的核設施仍未能免受襲擊。儘管如此，伊朗目前尚未改變其核政策。 阿拉格齊表示，如果美方是認真的，那麼所有談判渠道都敞開。伊朗已提出方案，其訴求與伊斯蘭堡諒解備忘錄所闡述的一致。如果他們（美國）不認可這份協議，那對伊朗而言也無妨，但它確實是目前現成可用的基礎，“方案就擺在桌面上，他們隨時可以採納。”（CCTV國際時訊）"
+    },
+    {
+      "id": "5260781",
+      "time": "2026-12-05 22:23:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門胡塞武裝威脅要襲擊利雅得地標性建築費薩利亞塔。"
+    },
+    {
+      "id": "5260780",
+      "time": "2026-12-05 22:22:07",
+      "tags": [
+        "資料",
+        "市場"
+      ],
+      "text": "突尼西亞11月消費者價格指數（CPI）同比上漲5.6%。"
+    },
+    {
+      "id": "mkt:01a24695-660e-7bbc-ada3-fc9d66a22ca0",
+      "time": "2026-12-05 22:22:05",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "A Houthi spokesman said the group would target ARAMCO’s Riyadh headquarters if Saudi Arabia carries out its threatened airstrikes on Sanaa."
+    },
+    {
+      "id": "5260779",
+      "time": "2026-12-05 22:21:16",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "葉門胡塞武裝軍事發言人表示，如果沙特對薩那發動威脅性打擊，胡塞武裝將把沙特阿美公司在利雅得的總部作為打擊目標。"
+    },
+    {
+      "id": "5260774",
+      "time": "2026-12-05 22:15:56",
+      "tags": [
+        "市場"
+      ],
+      "text": "ARINI對沖基金11月下跌後，今年累計損失擴大至35%。"
+    },
+    {
+      "id": "5260773",
+      "time": "2026-12-05 22:13:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊表示，內塔尼亞胡可能下臺對伊朗而言不會帶來任何改變。"
+    },
+    {
+      "id": "mkt:01a2468d-59c0-7bbc-ada3-f747ec2fb11b",
+      "time": "2026-12-05 22:13:18",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【IMO talks reach preliminary consensus on shipping emissions rules】The International Maritime Organization’s Marine Environment Protection Committee agreed on a preliminary outline of mid-term measures to cut shipping emissions, but did not finalize rules. The outline will serve as the basis for new legal text. IMO Secretary-General Arsenio Dominguez said talks next April will focus on that text, not reopen the previously approved net-zero framework. The framework targets net-zero emissions from international shipping around 2050; the sector accounts for about 3% of global greenhouse gas emissions."
+    },
+    {
+      "id": "5260771",
+      "time": "2026-12-05 22:13:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊回憶稱，他在預計可能發生無人機襲擊期間曾與多國外長通話，並表示儘管伊朗官員和軍事人物遭暗殺，伊朗“仍繼續抵抗，而且我們將再次這樣做”。"
+    },
+    {
+      "id": "5260769",
+      "time": "2026-12-05 22:12:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊否認干涉黎巴嫩內政，稱黎巴嫩的內部事務“應由黎巴嫩人自己決定”。"
+    },
+    {
+      "id": "5260766",
+      "time": "2026-12-05 22:11:47",
+      "tags": [
+        "市場"
+      ],
+      "text": "【長春首批雪假開啟 美團：11月“長春玩雪”搜尋量環比上漲超6倍】12月5日，長春首批雪假正式開啟，部分割槽域率先放假。美團資料顯示，今年11月，長春滑雪類景區訂單量同比增長60%，“長春玩雪”相關搜尋量環比上漲超6倍。滑雪場開板早是今年長春雪季的一大特點，各雪場門票和周邊酒店的預訂在11月已先行起量。"
+    },
+    {
+      "id": "5260764",
+      "time": "2026-12-05 22:11:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "【全球航運減排談判達成初步共識】國際海事組織海上環境保護委員會第85屆會議4日在倫敦閉幕。此次會議雖未能最終敲定國際航運業溫室氣體減排規則，但各方初步形成了一攬子中期減排措施的方案概要。全球航運業溫室氣體排放量約佔全球總量的3%。國際海事組織2023年提出到2050年前後實現國際航運業溫室氣體淨零排放的目標，2025年4月批准淨零框架草案。該框架草案原計劃於2025年10月正式透過、2027年生效，但由於各方存在分歧，審議透過該框架的特別會議於去年10月決定休會一年。記者在此次會議現場瞭解到，圍繞是否實施強制性碳定價機制，各方仍存在較大分歧，原擬審議透過淨零框架的特別會議此次未恢復舉行。按照目前討論的方案，各方將繼續磋商制定新的減排規則，爭取於明年正式透過、2029年生效。(新華社)"
+    },
+    {
+      "id": "mkt:01a2468a-9a12-7bbc-ada3-ea6a7913bd3b",
+      "time": "2026-12-05 22:10:18",
+      "tags": [
+        "MKT News",
+        "Important",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "DXY"
+      ],
+      "text": "The Saudi-led coalition’s Joint Forces Command urged civilians to evacuate the Yemen Petroleum Company/Sabah Central Station area in Sanaa to ensure their safety."
+    },
+    {
+      "id": "5260761",
+      "time": "2026-12-05 22:09:59",
+      "tags": [
+        "公司"
+      ],
+      "text": "沙特領導的聯軍發表宣告，呼籲平民為了自身安全撤離位於薩那的葉門石油公司Al-Sabaha中央站。"
+    },
+    {
+      "id": "mkt:01a24689-e788-7bbc-ada3-e5c101b576e1",
+      "time": "2026-12-05 22:09:32",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iran says ECO summit shows it can withstand sanctions】Iranian Defense Ministry spokesman Reza Talaei-Nik said the successful 18th Economic Cooperation Organization summit in Tehran showed the country could withstand sanctions and economic pressure, adding that the U.S. and Israel had suffered setbacks."
+    },
+    {
+      "id": "5260759",
+      "time": "2026-12-05 22:05:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊承認制裁“有害”且“代價高昂”，但稱這是“為我們的主權和獨立付出的代價”。"
+    },
+    {
+      "id": "mkt:01a24685-565f-7bbc-ada3-d8679929e9bd",
+      "time": "2026-12-05 22:04:33",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "A Houthi spokesman said the group’s forces struck Riyadh’s financial center, causing significant damage and losses."
+    },
+    {
+      "id": "5260756",
+      "time": "2026-12-05 22:04:27",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "葉門胡塞武裝稱襲擊了沙特首都的金融區。"
+    },
+    {
+      "id": "mkt:01a24684-48b5-7bbc-ada3-d2c52e446b08",
+      "time": "2026-12-05 22:03:24",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bearish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "Iranian Foreign Minister Araghchi said Tehran is in contact with Saudi officials and the Houthis and is working to promote peace between the parties."
+    },
+    {
+      "id": "5260755",
+      "time": "2026-12-05 22:02:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：我們正與沙特官員及胡塞武裝保持接觸，並努力推動雙方實現和平。"
+    },
+    {
+      "id": "mkt:01a24683-49fd-7bbc-ada3-cba514ef299b",
+      "time": "2026-12-05 22:02:18",
+      "tags": [
+        "MKT News",
+        "S&P500",
+        "Impact bullish",
+        "DXY",
+        "Impact bearish",
+        "WTI"
+      ],
+      "text": "Iranian Foreign Minister Araghchi said Tehran wants an end to the war in Lebanon included in an interim agreement with the United States."
+    },
+    {
+      "id": "5260754",
+      "time": "2026-12-05 22:01:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿拉格齊：伊朗希望作為與美國臨時協議的一部分，結束黎巴嫩戰爭。"
+    },
+    {
+      "id": "5260753",
+      "time": "2026-12-05 22:00:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊稱，以色列和美國的政策是向伊朗派遣武裝恐怖分子，已有200名警察遇害。"
+    },
+    {
+      "id": "mkt:01a24681-a73a-7bbc-ada3-c79269769de1",
+      "time": "2026-12-05 22:00:31",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Iranian Foreign Minister Abbas Araghchi said Israel and the United States were pursuing a policy of sending armed terrorists into Iran, adding that 200 police officers had been killed."
+    },
+    {
+      "id": "mkt:01a24681-0901-7bbc-ada3-be9cc768a39a",
+      "time": "2026-12-05 21:59:51",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "The Saudi-led coalition will issue evacuation warnings to civilians in Sanaa, Yemen, ahead of a military response."
+    },
+    {
+      "id": "mkt:01a24680-627f-7bbc-ada3-b799fa1884bb",
+      "time": "2026-12-05 21:59:08",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Houthi spokesman: The group attacked multiple targets on Saudi Arabia’s Farasan Island in response to Saudi strikes on Yemeni islands in the Red Sea."
+    },
+    {
+      "id": "mkt:01a2467f-c08a-7bbc-ada3-addccb79e0ec",
+      "time": "2026-12-05 21:58:27",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Iran says Strait of Hormuz insecurity is direct result of military aggression】Iranian Foreign Ministry spokesman Baghaei said the Strait of Hormuz’s current insecurity was caused directly by military aggression against Iran. The waterway was fully open until Feb. 28, he said, blaming disruption on what he called illegal U.S.-Israeli aggression, including attacks on Iran launched from the strait and nearby areas. Iran had never attacked an Arab country as an independent state and was exercising its right to self-defense against unlawful armed attacks originating from U.S. bases in some regional countries, he said."
+    },
+    {
+      "id": "5260752",
+      "time": "2026-12-05 21:57:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門胡塞武裝發言人表示，該武裝襲擊了沙烏地阿拉伯法拉桑島上的多個目標。"
+    },
+    {
+      "id": "5260751",
+      "time": "2026-12-05 21:57:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍表示，將向葉門薩那的平民釋出疏散警告，“為軍事回應行動做準備”。"
+    },
+    {
+      "id": "mkt:01a2467c-1693-7bbc-ada3-a126d6c5a27d",
+      "time": "2026-12-05 21:54:26",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian Foreign Minister Araghchi said debate in Iran over the Nuclear Non-Proliferation Treaty stems from attacks on the country’s nuclear facilities."
+    },
+    {
+      "id": "5260750",
+      "time": "2026-12-05 21:53:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿拉格希表示，圍繞《不擴散核武器條約》的國內辯論，是伊朗核設施遭襲所引發的結果。"
+    },
+    {
+      "id": "5260749",
+      "time": "2026-12-05 21:52:26",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【伊朗稱在霍爾木茲海峽截獲一艘美軍“海盜”無人艇】當地時間5日，伊朗伊斯蘭革命衛隊海軍表示，前一晚，一艘美國“海盜”（Corsair）型無人水面艇被截獲。該艇由薩羅尼克（Saronic）公司製造，價值超過150萬美元。這艘無人艇由美國海軍在美以針對伊朗發動戰事期間投入使用。衛隊稱，捕獲該艦艇時，美國正將其部署在霍爾木茲海峽，並聲稱其目的是搜救一架墜毀的美軍F-16戰鬥機上的飛行員。衛隊稱，在衛隊士兵的操作下，該艇被帶往伊朗海岸。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a24679-58b1-7bbc-ada3-9d69d87c208b",
+      "time": "2026-12-05 21:51:27",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian Foreign Minister Abbas Araghchi: The Nuclear Non-Proliferation Treaty failed to protect Iran."
+    },
+    {
+      "id": "5260748",
+      "time": "2026-12-05 21:51:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：我尚未見到最高領袖穆傑塔巴·哈梅內伊。"
+    },
+    {
+      "id": "5260747",
+      "time": "2026-12-05 21:50:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿拉格齊稱《不擴散核武器條約》未能保護伊朗。"
+    },
+    {
+      "id": "5260746",
+      "time": "2026-12-05 21:50:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿拉格齊表示，德黑蘭已為新的戰爭或外交做好準備，美國可以做出決定。"
+    },
+    {
+      "id": "mkt:01a24678-178b-7bbc-ada3-9307bc4b561a",
+      "time": "2026-12-05 21:50:04",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bearish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "Iranian Foreign Minister Araghchi said the path to a deal with the U.S. remains open and Tehran could return to diplomacy if Washington agrees to Iran’s requested measures. Tehran is prepared for either a new war or diplomacy, and the choice is up to the U.S."
+    },
+    {
+      "id": "5260745",
+      "time": "2026-12-05 21:49:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格奇表示，如果美國同意伊朗提出的相關措施，我們就可以回到外交途徑。"
+    },
+    {
+      "id": "5260744",
+      "time": "2026-12-05 21:48:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：我們的核原則沒有改變。"
+    },
+    {
+      "id": "5260742",
+      "time": "2026-12-05 21:45:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：透過談判達成解決方案是可以實現的。"
+    },
+    {
+      "id": "mkt:01a24673-ecc4-7bbc-ada3-8c9e8be6990d",
+      "time": "2026-12-05 21:45:31",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Iranian Foreign Minister Araghchi said the United States had achieved none of its war objectives and that Iran had emerged victorious."
+    },
+    {
+      "id": "mkt:01a24673-da5b-7bbc-ada3-80b620cc2173",
+      "time": "2026-12-05 21:45:27",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian Foreign Minister Araghchi called for a “new collective security agreement” in the region."
+    },
+    {
+      "id": "5260741",
+      "time": "2026-12-05 21:45:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍發表宣告稱，已對葉門胡塞武裝發起“果斷軍事回應”。"
+    },
+    {
+      "id": "mkt:01a24673-44f5-7bbc-ada3-78fd721cfb84",
+      "time": "2026-12-05 21:44:48",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Pakistan's interior minister said the government was in contact with foreign governments whose citizens were being held hostage and was providing regular updates."
+    },
+    {
+      "id": "5260738",
+      "time": "2026-12-05 21:44:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿拉格希警告稱，局勢隨時可能“失控”；他指出，伊朗周邊正出現“大規模軍事集結”，且經濟壓力也在不斷加劇。"
+    },
+    {
+      "id": "mkt:01a24672-71df-7bbc-ada3-7533f4974daf",
+      "time": "2026-12-05 21:43:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Saudi-led coalition said it had launched a decisive military response against Yemen’s Houthi forces."
+    },
+    {
+      "id": "5260737",
+      "time": "2026-12-05 21:43:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：“局勢十分危險，這一點毋庸置疑。昨晚發生了一起涉及F-16戰機的事件——我是在這裡看到相關新聞的。或許，這是‘上帝之手’在起作用。”"
+    },
+    {
+      "id": "5260736",
+      "time": "2026-12-05 21:42:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿拉格齊：伊朗只打擊該地區的美軍基地。伊朗有權自衛。"
+    },
+    {
+      "id": "mkt:01a24671-6881-7bbc-ada3-6cf8fab14dea",
+      "time": "2026-12-05 21:42:46",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "DXY"
+      ],
+      "text": "Iranian Foreign Minister Araghchi said only negotiations can end the war with the United States. Iran is targeting only U.S. bases in the region and has the right to defend itself."
+    },
+    {
+      "id": "mkt:01a24670-f845-7bbc-ada3-66bbe7defaff",
+      "time": "2026-12-05 21:42:18",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Pakistan's interior minister: Our top priority is ensuring the hostages' safety and security."
+    },
+    {
+      "id": "5260735",
+      "time": "2026-12-05 21:41:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：地區需要新的集體安全安排。"
+    },
+    {
+      "id": "5260734",
+      "time": "2026-12-05 21:41:04",
+      "tags": [
+        "行業",
+        "公司",
+        "國際"
+      ],
+      "text": "【BitMine以太坊持倉浮虧達124億美元 虧損幅度達61.58%】Tom Lee旗下的以太坊財庫公司BitMine在ETH持倉上錄得124億美元的未實現虧損，虧損幅度達61.58%。過去24小時內，其ETH持倉價值縮水18.5億美元，降至77.5億美元。此外，ETH今日跌破1,250美元，為2023年1月以來的最低水平。"
+    },
+    {
+      "id": "5260733",
+      "time": "2026-12-05 21:40:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "【北京將發放2萬張冰雪消費券 票根聯動啟用冬日消費】近期，隨著氣溫持續走低，北京各大雪場陸續開板迎客。截至目前，北京15家主要室外滑雪場已有半數開啟試營業，其餘也在加緊造雪，進入最後籌備衝刺階段。據介紹，北京市相關部門將發放2萬張冰雪消費券，以票根聯動雪場周邊區域，進一步激發冬日消費活力。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2466e-6b16-7bbc-ada3-5ebbee84ad6c",
+      "time": "2026-12-05 21:39:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian Foreign Minister Abbas Araghchi said there is no military or sanctions-based solution to the crisis."
+    },
+    {
+      "id": "mkt:01a2466e-4bb2-7bbc-ada3-545ba4085329",
+      "time": "2026-12-05 21:39:23",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian Foreign Minister Araghchi: The main issue is a lack of trust."
+    },
+    {
+      "id": "5260731",
+      "time": "2026-12-05 21:39:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：我們與華盛頓方面進行了三次溝通，每次溝通都以戰爭告終。主要問題是缺乏信任。"
+    },
+    {
+      "id": "mkt:01a2466e-3543-7bbc-ada3-4ad3e8b9a879",
+      "time": "2026-12-05 21:39:17",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "Iranian Foreign Minister Araghchi: We have communicated with Washington three times, and each time it has ended in war."
+    },
+    {
+      "id": "5260729",
+      "time": "2026-12-05 21:38:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "聯合國秘書長古特雷斯：巴勒斯坦問題不解決，中東就不會有和平，必須落實兩國方案。"
+    },
+    {
+      "id": "mkt:01a2466d-0768-7bbc-ada3-403237338be9",
+      "time": "2026-12-05 21:38:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UN Secretary-General Guterres: There will be no peace in the Middle East without a resolution of the Palestinian issue; the two-state solution must be implemented."
+    },
+    {
+      "id": "5260727",
+      "time": "2026-12-05 21:37:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "聯合國秘書長古特雷斯：國際社會必須向以色列施壓，以落實加沙計劃。"
+    },
+    {
+      "id": "mkt:01a2466c-ecc9-7bbc-ada3-39949f925d37",
+      "time": "2026-12-05 21:37:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UN Secretary-General Guterres: Many countries refuse to publicly condemn Israel for violating international law."
+    },
+    {
+      "id": "mkt:01a2466c-d6a5-7bbc-ada3-337897b008bd",
+      "time": "2026-12-05 21:37:47",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UN Secretary-General Guterres said the United States has a major responsibility to pressure Israel to implement the agreements reached under the Gaza plan."
+    },
+    {
+      "id": "5260724",
+      "time": "2026-12-05 21:37:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "聯合國秘書長古特雷斯：美國負有重大責任，應施壓以色列落實加沙計劃中已達成的共識。"
+    },
+    {
+      "id": "5260723",
+      "time": "2026-12-05 21:36:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：不存在軍事解決方案，也不存在制裁解決方案。"
+    },
+    {
+      "id": "5260722",
+      "time": "2026-12-05 21:36:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：只有透過談判達成的解決方案才能結束戰爭。"
+    },
+    {
+      "id": "5260717",
+      "time": "2026-12-05 21:30:39",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國家電投集團：聚焦甘肅所需、發揮自身所能，持續加大投資力度】據國家電投集團訊息，12月4日，國家電投集團董事長、黨組書記劉明勝，董事、總經理、黨組副書記閆國春在蘭州拜會甘肅省委書記、省人大常委會主任吳曉軍，省委副書記、省長孔紹遜，就深化央地合作深入交流。劉明勝、閆國春表示，國家電投集團始終把甘肅作為戰略重地、發展要地，雙方合作持續深入、成效顯著，投資強度、裝機規模均躍上新臺階。國家電投集團將扛牢央企職責使命，聚焦甘肅所需、發揮自身所能，持續加大投資力度，積極發展戰略性新興產業，最佳化產業佈局，加快推進合作專案建設。"
+    },
+    {
+      "id": "mkt:01a24665-7020-7bbc-ada3-2f71c4f60538",
+      "time": "2026-12-05 21:29:42",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Fitch raises Hungary sovereign outlook to stable】Fitch raised Hungary’s sovereign rating outlook to stable from negative on the 4th, affirming its long-term issuer default rating at BBB. It is the third major rating agency to improve Hungary’s outlook recently, after Moody’s and S&P. Fitch cited the new government’s reform agenda, improved economic policy credibility and renewed access to EU funds. It expects GDP growth to accelerate from 1.7% in 2026 to 2.6% in 2028, supported by EU funding, expanded auto production capacity and a recovery in private consumption."
+    },
+    {
+      "id": "5260711",
+      "time": "2026-12-05 21:25:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "【埃及外長：應停止外部勢力干預中東地區事務】當地時間12月5日，埃及外長阿卜杜勒阿提在卡達出席多哈論壇期間接受總檯記者獨家採訪時表示，外部勢力對中東地區局勢產生了極其消極的影響，停止外部干預對於解決地區危機至關重要。埃及外長阿卜杜勒阿提表示，一些外部勢力正在發揮極其消極的作用，必須對此加以應對。他說，必須停止一切外部干預，這樣才能找到解決地區危機的辦法。外部干預給中東地區帶來了非常惡劣的影響。"
+    },
+    {
+      "id": "mkt:01a24661-6ae9-7bbc-ada3-242f6cda61c5",
+      "time": "2026-12-05 21:25:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Egyptian FM calls for end to outside interference in Middle East】Egyptian Foreign Minister Badr Abdelatty said on Dec. 5 that outside intervention had severely harmed the Middle East and must end to help resolve regional crises. He urged respect for regional countries’ sovereignty, security and territorial integrity, diplomacy to ease tensions, a resumption of U.S.-Iran talks and steps to prevent further escalation. Abdelatty met with the Iranian foreign minister and Qatar’s prime minister and foreign minister on the sidelines of the Doha Forum."
+    },
+    {
+      "id": "5260710",
+      "time": "2026-12-05 21:25:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯外長拉夫羅夫：我認為美國的問題之一在於選舉過於頻繁，每兩年就有一次。許多全球性問題淪為國內政治的犧牲品，候選人競相壓過對方。"
+    },
+    {
+      "id": "5260709",
+      "time": "2026-12-05 21:24:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "【惠譽上調匈牙利主權信用評級展望至“穩定”】國際信用評級機構惠譽4日將匈牙利主權信用評級展望由“負面”上調至“穩定”，維持其長期發行人違約評級為“BBB”。惠譽在報告中說，此次調整主要基於匈牙利新政府的改革議程、經濟政策可信度改善，以及匈牙利重新獲得歐盟資金。惠譽預計，在歐盟資金支援、汽車產業產能擴大和私人消費回升帶動下，匈牙利國內生產總值（GDP）增速將由2026年的1.7%升至2028年的2.6%。"
+    },
+    {
+      "id": "5260706",
+      "time": "2026-12-05 21:22:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄外長拉夫羅夫在多哈論壇上表示：烏克蘭永遠不會加入北約。俄羅斯永遠不會接受這一點。"
+    },
+    {
+      "id": "5260703",
+      "time": "2026-12-05 21:19:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "真主黨領導人：黎巴嫩抗議活動將持續，沒有結束日期。"
+    },
+    {
+      "id": "mkt:01a2465a-f3c7-7bbc-ada3-1da8fe5e2a6f",
+      "time": "2026-12-05 21:18:15",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "DXY"
+      ],
+      "text": "Hezbollah leader Naim Qassem said the group would act to “defend its existence” and challenge “guardianship authority” through protests."
+    },
+    {
+      "id": "5260701",
+      "time": "2026-12-05 21:17:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "真主黨領導人納伊姆·卡西姆宣佈將採取行動“捍衛存在”，並表示將透過抗議對抗“監護權威”。"
+    },
+    {
+      "id": "5260700",
+      "time": "2026-12-05 21:17:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "【民調：美國人對美軍信心跌至新低】最新民意調查結果顯示，美國民眾對美軍的信心跌至新低，越來越多人懷疑美軍是否有能力打贏戰爭。美國《軍事時報》網站4日報道，美國羅納德·里根研究所11月4日至12日對逾2500人所做調查顯示，僅41%的人對美軍“很有信心”，與2018年該調查開始時的70%相比減少近30個百分點。美國人對美軍的信心從調查開始後持續減少，且最新調查顯示，今年降幅尤其顯著，從2025年的49%降至41%，減少8個百分點。最新調查中，僅39%的人對美軍能打贏一場海外戰爭很有信心，比去年減少10個百分點。報道說，這一結果可能進一步證明今年2月爆發的伊朗戰事影響了美國民眾對美軍的看法。（新華社）"
+    },
+    {
+      "id": "mkt:01a2465a-88f7-7bbc-ada3-15db11593826",
+      "time": "2026-12-05 21:17:47",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "DXY",
+        "WTI"
+      ],
+      "text": "【U.S. confidence in military hits record low】Just 41% of Americans are very confident in the U.S. military, down from 70% when the Ronald Reagan Institute began polling in 2018, a survey of more than 2,500 people conducted Nov. 4-12 showed. Confidence fell 8 percentage points from 49% in 2025. Only 39% were very confident the military could win an overseas war, down 10 points from last year. The decline may reflect the impact of the Iran war, which began in February, Military Times reported."
+    },
+    {
+      "id": "5260696",
+      "time": "2026-12-05 21:12:13",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "印度石油公司批准18億美元綠氨及石化專案。"
+    },
+    {
+      "id": "mkt:01a24652-f7ba-7bbc-ada3-0c5ea4617955",
+      "time": "2026-12-05 21:09:32",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "The UK Maritime Trade Operations agency reclassified an incident 10 nautical miles off Fujairah, UAE, as an attack."
+    },
+    {
+      "id": "5260695",
+      "time": "2026-12-05 21:09:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動辦公室：在阿聯酋附近遭襲油輪上有3名船員被送往醫院。"
+    },
+    {
+      "id": "5260694",
+      "time": "2026-12-05 21:09:12",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣跌破41000美元，日內跌10.06%。"
+    },
+    {
+      "id": "mkt:01a24652-935b-7bbc-ada3-0431c320b54f",
+      "time": "2026-12-05 21:09:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Avengers 5 presales top 100 mln yuan】Presales for Avengers 5 have exceeded 100 mln yuan as of Dec. 5, according to Beacon Pro data."
+    },
+    {
+      "id": "5260693",
+      "time": "2026-12-05 21:08:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動辦公室將阿聯酋富查伊拉附近10海里處發生的事件重新定性為襲擊。"
+    },
+    {
+      "id": "5260690",
+      "time": "2026-12-05 21:07:54",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "比特幣最新下跌13.8%，報41,399.77美元；以太坊最新下跌15.07%，報1275.44美元"
+    },
+    {
+      "id": "mkt:01a24650-16f7-7bbc-ada2-f80856f71eb4",
+      "time": "2026-12-05 21:06:23",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Zelenskiy says Ukraine had no role in explosion at Russian nuclear research center】Ukrainian President Zelenskiy said Ukraine was not involved in an explosion at a conventional ammunition plant at Russia’s Federal Nuclear Center in Sarov. The center said propellant exploded and caused a fire on the night of March 3, with no link to a drone attack. Five employees died, and radiation levels were normal, regional authorities said."
+    },
+    {
+      "id": "mkt:01a2464d-cee0-7bbc-ada2-f051b253e6d0",
+      "time": "2026-12-05 21:03:53",
+      "tags": [
+        "MKT News",
+        "1211.HK",
+        "Impact bullish"
+      ],
+      "text": "【BYD Brazil workforce tops 10,000 as factory output reaches 160,000 new energy vehicles】BYD’s Brazil factory has surpassed 10,000 employees and produced a cumulative 160,000 new energy vehicles, the company said on Dec. 2. Since opening in 2025, the plant has continued to expand capacity and localize operations."
+    },
+    {
+      "id": "5260686",
+      "time": "2026-12-05 21:03:40",
+      "tags": [
+        "資料"
+      ],
+      "text": "【11月中國倉儲指數重回擴張區間 行業執行企穩向好】中國物流與採購聯合會5日釋出的資料顯示，11月份，中國倉儲指數為51.4%，較上月回升1.6個百分點，時隔三個月重回擴張區間，行業執行企穩向好。"
+    },
+    {
+      "id": "5260685",
+      "time": "2026-12-05 21:02:55",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【比亞迪巴西工廠員工規模突破1萬人，累計下線新能源車16萬輛】當地時間12月2日，比亞迪巴西工廠迎來兩項紀錄：工廠員工規模突破1萬人，累計下線新能源汽車16萬輛。自2025年巴西工廠正式落成以來，比亞迪持續推進產能建設與本土化運營。"
+    },
+    {
+      "id": "5260683",
+      "time": "2026-12-05 20:55:12",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "以太坊跌破1300美元，日內跌9.05%。"
+    },
+    {
+      "id": "mkt:01a24645-38cc-7bbc-ada2-eb53f122f21a",
+      "time": "2026-12-05 20:54:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Guangfa Securities Sees Low Odds of Broad Beverage Price Hikes in 2027】Weak demand and intense channel competition leave limited room for further retail price increases after multiple rounds of premiumization, Guangfa Securities said. Companies are more likely to offset costs through product mix upgrades, selective factory-gate price adjustments, procurement and supply-chain optimization, and reduced promotions. Cost pass-through will depend on demand and competitive dynamics; the brokerage favors leaders with clearer growth prospects and cost-absorption capacity, alongside defensive companies with low expectations and high dividend yields."
+    },
+    {
+      "id": "5260679",
+      "time": "2026-12-05 20:53:48",
+      "tags": [
+        "行業",
+        "公司",
+        "觀點"
+      ],
+      "text": "【廣發證券：預計2027年飲料行業全面提價機率較低】廣發證券研報認為，當前飲料行業需求偏弱、渠道競爭激烈，主流大單品經過此前多輪價格帶升級，進一步提高終端零售價的空間有限。預計2027年行業全面提價機率較低，企業或更多透過產品結構升級、區域性出廠價調整、採購及供應鏈最佳化、減促等方式對沖。成本傳導取決於需求與競爭格局，優選成長確定性較強、具備成本消化能力的龍頭，兼顧低預期及高股息防禦價值公司。"
+    },
+    {
+      "id": "5260678",
+      "time": "2026-12-05 20:49:25",
+      "tags": [
+        "央行",
+        "國際",
+        "原創"
+      ],
+      "text": "【突尼西亞外匯儲備降至僅夠覆蓋86天進口額】突尼西亞央行週六釋出的資料顯示，該國外匯儲備已降至僅能支付86天進口額的水平，創下多年來的新低；與此同時，該國貿易逆差也創下了歷史紀錄。突尼西亞目前淨外匯資產為228億第納爾（約合74.8億美元）；而一年前為246億第納爾（約合80.7億美元），當時可覆蓋104天的進口額。分析人士指出，外匯儲備降至不足以支付90天進口額的水平，對突尼西亞償還債務以及為基本食品和能源進口提供資金的能力構成了威脅。2026年前10個月，突尼西亞貿易逆差達到創紀錄的235億第納爾，高於去年同期的184億第納爾，這進一步加劇了外匯儲備的壓力。僅這10個月的貿易逆差，就已經超過了2025年全年的逆差總額（21.8億第納爾）。其中，能源貿易逆差佔到了總逆差的一半以上，今年已達120.3億第納爾，這反映出突尼西亞依然高度依賴能源進口。"
+    },
+    {
+      "id": "5260677",
+      "time": "2026-12-05 20:35:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "【共享充電寶將可在粵港澳三地通借通還】據廣州市消費者委員會5日介紹，當日，由深圳、廣東、香港、澳門、廣州、珠海、汕頭、佛山、汕尾、東莞、中山、江門、湛江、茂名、肇慶15家消費者組織共同支援的《共享充電寶服務規範》正式納入“灣區標準”清單。 目前，標準覆蓋香港、澳門及廣東省內12市，10家頭部企業啟動對標工作，超108萬臺存量櫃機開展標準化升級；已有5個品牌試點實現粵港澳三地通借通還，互通裝置超1萬臺。（中新網）"
+    },
+    {
+      "id": "5260676",
+      "time": "2026-12-05 20:32:52",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【美國駁回因加速問題要求召回220萬輛特斯拉汽車的請願】美國汽車安全監管機構已駁回一項要求召回約220萬輛特斯拉汽車的請願書，該請願書聲稱這些車輛可能發生意外加速，監管機構表示，所提及的事件很可能是由駕駛員操作失誤造成的。該請願書於2023年6月提交，要求召回特斯拉2013年至2023年間生產的Model S、Model 3、Model X和Model Y車型，指控其存在電子系統缺陷，可能導致車輛突然意外加速。美國國家公路交通安全管理局（NHTSA）週六表示，未發現任何證據支援請願方的理論，並認定所列舉的事件很可能是由駕駛員操作失誤造成的。"
+    },
+    {
+      "id": "5260675",
+      "time": "2026-12-05 20:31:42",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣跌破42000美元，日內跌7.89%。"
+    },
+    {
+      "id": "5260673",
+      "time": "2026-12-05 20:27:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "【澤連斯基：俄核科研機構彈藥生產設施爆炸與烏無關】對於俄羅斯一核科研機構彈藥生產設施日前發生的爆炸，烏克蘭總統澤連斯基4日晚表示，烏克蘭與這一事件無關。據《基輔郵報》報道，澤連斯基稱，俄羅斯下諾夫哥羅德州薩羅夫市的“異常情況”與烏克蘭無關，爆炸是俄方“自己造成”的。俄羅斯聯邦核中心-全俄實驗物理科學研究所說，該機構位於薩羅夫市的一處常規彈藥生產設施3日晚發生發射藥爆炸並引發火災，造成員工死亡，此次事故與無人機襲擊無關。"
+    },
+    {
+      "id": "5260672",
+      "time": "2026-12-05 20:26:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "突尼西亞官方資料顯示其外匯儲備降至僅夠滿足86天進口所需，創多年來最低水平。"
+    },
+    {
+      "id": "mkt:01a24629-e731-7bbc-ada2-e6db4451aba4",
+      "time": "2026-12-05 20:24:40",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Tunisia’s foreign-exchange reserves fell to a level covering 86 days of imports, the lowest in years, official data showed."
+    },
+    {
+      "id": "5260671",
+      "time": "2026-12-05 20:24:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度財長西塔拉曼：外國組合投資（FPI）的流入週期已經開始。"
+    },
+    {
+      "id": "5260670",
+      "time": "2026-12-05 20:21:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊在卡達多哈論壇期間會見了沙特外交大臣費薩爾。"
+    },
+    {
+      "id": "5260669",
+      "time": "2026-12-05 20:19:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿曼外交大臣：與伊朗外長阿拉格齊舉行了會晤。我們坦誠地討論了若干問題，其中首要的是地區局勢，以及有必要擺脫緊張與不確定性，轉向務實的政治與外交接觸。只有建立一個以尊重主權和正當利益為基礎的穩定周邊環境，我們各國才能克服當前的困難，我們的人民才能將精力投入發展與繁榮。"
+    },
+    {
+      "id": "5260668",
+      "time": "2026-12-05 20:16:31",
+      "tags": [
+        "行業",
+        "焦點"
+      ],
+      "text": "【國家級腦機介面資料中心在滬啟動籌建】國家級腦機介面資料中心5日在浦江創新論壇·2026腦機介面大會上啟動籌建。 該資料中心是臨港實驗室牽頭建設的腦機資料核心基礎設施，計劃依託高效能算力底座、自主可控的資料治理體系和行業級可信資料空間，匯聚多模態、全型別的腦機介面臨床與科研資料，為全行業提供從資料全生命週期管理、隱私計算協同分析，到腦機介面基座模型訓練等的一站式服務，賦能中國腦機介面科技創新與產業高質量發展。（中新網）"
+    },
+    {
+      "id": "mkt:01a2461f-e835-7bbc-ada2-dd86056bbec2",
+      "time": "2026-12-05 20:13:45",
+      "tags": [
+        "MKT News",
+        "Macro & Rates"
+      ],
+      "text": "India's finance minister said she believes interest rate hikes will not affect economic growth."
+    },
+    {
+      "id": "5260667",
+      "time": "2026-12-05 20:13:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度財長西塔拉曼：敦促行業提高工資。"
+    },
+    {
+      "id": "mkt:01a2461f-60fa-7bbc-ada2-d6a22937a6f1",
+      "time": "2026-12-05 20:13:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian and Saudi foreign ministers met in Doha, Iranian media reported."
+    },
+    {
+      "id": "5260666",
+      "time": "2026-12-05 20:13:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度財長西塔拉曼：認為加息不會影響經濟增長。"
+    },
+    {
+      "id": "5260665",
+      "time": "2026-12-05 20:12:45",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "印度財政部長：將於12月10日再次會見英國財政大臣。"
+    },
+    {
+      "id": "5260664",
+      "time": "2026-12-05 20:12:39",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "印度財政部長：希望解決英國散裝蘇格蘭威士忌進口問題。"
+    },
+    {
+      "id": "mkt:01a2461e-8f0c-7bbc-ada2-ca4e5d519794",
+      "time": "2026-12-05 20:12:17",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "India's finance minister says the government will address imports of bulk Scotch whisky from the UK appropriately."
+    },
+    {
+      "id": "5260663",
+      "time": "2026-12-05 20:12:11",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "印度財政部長：週五與英國財政大臣討論了英國散裝蘇格蘭威士忌進口問題。"
+    },
+    {
+      "id": "mkt:01a2461e-0f6a-7bbc-ada2-c3610c946ed6",
+      "time": "2026-12-05 20:11:44",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The UK Maritime Trade Operations agency said a tanker was involved in a maritime security incident while anchored 10 nautical miles east of Fujairah, UAE. The vessel and crew's status is unknown; no environmental impact was reported."
+    },
+    {
+      "id": "5260662",
+      "time": "2026-12-05 20:11:41",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "印度財政部長：將妥善處理英國散裝蘇格蘭威士忌進口問題。"
+    },
+    {
+      "id": "mkt:01a2461c-9688-7bbc-ada2-bc35fc11ef76",
+      "time": "2026-12-05 20:10:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "India's finance minister: Feedback on tax changes for foreign investors is under review."
+    },
+    {
+      "id": "5260661",
+      "time": "2026-12-05 20:10:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動辦公室（UKMTO）收到報告稱，阿聯酋富查伊拉以東10海里處一艘油輪 發生安全事件。油輪及船員狀況不明，未報告環境影響。"
+    },
+    {
+      "id": "5260660",
+      "time": "2026-12-05 20:09:41",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "印度財政部長：正在研究針對外國投資者稅收調整的意見。"
+    },
+    {
+      "id": "mkt:01a2461b-a356-7bbc-ada2-b39b465de772",
+      "time": "2026-12-05 20:09:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "India's finance minister said the government is implementing supply-side measures."
+    },
+    {
+      "id": "mkt:01a2461b-8c19-7bbc-ada2-acd4dda47c92",
+      "time": "2026-12-05 20:09:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "India's finance minister: Inf needs attention."
+    },
+    {
+      "id": "mkt:01a2461b-6170-7bbc-ada2-a1d28b4c57b7",
+      "time": "2026-12-05 20:08:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "India's finance minister is confident the government will meet its FY27 fiscal deficit target and aims to achieve the revenue target set in the FY27 budget."
+    },
+    {
+      "id": "5260659",
+      "time": "2026-12-05 20:08:21",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "印度財政部長：政府正在採取供給側措施。"
+    },
+    {
+      "id": "5260658",
+      "time": "2026-12-05 20:08:14",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "印度財政部長：需要解決通脹問題。"
+    },
+    {
+      "id": "mkt:01a2461a-a5cf-7bbc-ada2-9b61c6ca1d82",
+      "time": "2026-12-05 20:08:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【First turbine in second phase of world's largest single-site onshore wind farm connected to grid】The first turbine in the 1.2-GW local-consumption tranche of State Power Investment Corp.'s 6-GW Ulanqab wind base in China connected to the grid on Dec. 5, 2026. The tranche comprises 131 large turbines with domestically produced core equipment. The project is due to reach full capacity by year-end and generate about 3 bln kWh of green power annually, replacing around 900,000 tonnes of standard coal and cutting CO2 emissions by about 2.46 mln tonnes."
+    },
+    {
+      "id": "5260657",
+      "time": "2026-12-05 20:07:29",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "印度財政部長：將實現2027財年預算中預計的收入目標。"
+    },
+    {
+      "id": "5260656",
+      "time": "2026-12-05 20:07:10",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "印度財政部長：有信心實現2027財年財政赤字目標。"
+    },
+    {
+      "id": "5260655",
+      "time": "2026-12-05 20:07:02",
+      "tags": [
+        "公司"
+      ],
+      "text": "【特斯拉輔助駕駛國內開推，實測像“外國老司機剛來中國”】12月4日，特斯拉中國發布OTA軟體更新公告，宣佈特斯拉輔助駕駛在國內開始分批推送，首批覆蓋Model 3、Model Y、Model S、Model X四個系列共10個版本的車型。這10款車型的硬體都是HW4.0。有特斯拉銷售人員稱，該套件目前僅支援搭載HW4.0的車型。本次推送軟體版本為2026.26.300.12及2026.14.300.5，業內普遍認為其對應海外的FSD V14。目前，特斯拉中國官網已無法購買EAP（增強版自動輔助駕駛），僅保留6.4萬元“特斯拉輔助駕駛套件”。特斯拉強調，該功能目前仍屬於L2級組合駕駛輔助。多位博主連夜實測，評價稱“類似外國老司機來中國開車，還不熟悉本地的規則”，“仍然有很多細節要修正”。對於FSD入華許可的進展、哪些車型支援“特斯拉輔助駕駛套件”，特斯拉中國方面表示，沒有相關資訊。（紅星資本局）"
+    },
+    {
+      "id": "5260654",
+      "time": "2026-12-05 20:03:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "【全球陸上單體最大風電第二批首臺風機併網】12月5日，國家電投烏蘭察布風電基地一期600萬千瓦示範專案第二批120萬千瓦本地消納工程首臺風機成功併網發電。當前正值冬季用電高峰期，專案併網將為迎峰度冬能源保供注入新的綠色動力。烏蘭察布風電基地總裝機600萬千瓦，是全球陸上單體最大風電專案，也是國內首個大規模可再生能源平價上網示範專案。本次併網的第二批120萬千瓦共131臺大功率風機，實現核心裝置國產化。專案計劃年底全容量併網，年供綠電約30億千瓦時，相當於替代標準煤約90萬噸，減排二氧化碳約246萬噸。"
+    },
+    {
+      "id": "5260653",
+      "time": "2026-12-05 20:01:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "世界銀行高管表示，下一輪融資至少為貧困國家籌集1000億美元。"
+    },
+    {
+      "id": "5260652",
+      "time": "2026-12-05 20:00:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "本週大盤主力資金累計淨流入-1034.04億元，IT服務Ⅱ、白酒Ⅱ板塊淨流入居前，個股華勝天成淨流入最多。"
+    },
+    {
+      "id": "5260651",
+      "time": "2026-12-05 19:58:10",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國航空工業集團將攜370餘項航空裝備及技術產品亮相中國航展】)第十六屆中國國際航空航天博覽會即將在廣東珠海啟幕。記者5日從中國航空工業集團獲悉，本屆航展，中國航空工業集團將攜370餘項航空裝備及技術產品參展，其中近四成約150項展品為首次展出。（中新社）"
+    },
+    {
+      "id": "5260650",
+      "time": "2026-12-05 19:55:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "【瀋海高速事故車輛拖離現場】記者5日晚間6點30分許在瀋海高速福鼎段看到，涉事車輛粵BFR903牽引車、魯BC3986客車正在被拖離現場。12月5日0時許，瀋海高速福鼎段吉坑隧道A道1874K+400路段，一輛車號為粵BFR903的重型半掛牽引車牽引粵BXA35掛號車起火併產生大量濃煙，導致途經隧道內的魯BC3986客車等58部車輛被困，並造成人員傷亡。截至下午2時，事故造成魯BC3986車內的26人死亡、10人受傷。（新華社）"
+    },
+    {
+      "id": "5260649",
+      "time": "2026-12-05 19:54:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "【瀋海高速福鼎段事故隧道已恢復左側車道單向通行】12月5日0時許，瀋海高速寧德福鼎段吉坑隧道內發生重型半掛貨車起火事故，已造成26人遇難。事故發生後，多個部門的救援人員趕到現場展開救援和傷員救治工作。總檯記者在現場看到，因火災事故封閉的瀋海高速A道福建福鼎往霞浦方向吉坑隧道已恢復左側車道單向通行。（央視新聞）"
+    },
+    {
+      "id": "5260648",
+      "time": "2026-12-05 19:48:43",
+      "tags": [
+        "宏觀",
+        "焦點"
+      ],
+      "text": "【12月5日《新聞聯播》主要內容】今天《新聞聯播》主要內容有：1.【勇毅前行開新局——2026年中國經濟回望】全國統一大市場建設向縱深推進； 2.丁薛祥出席2026年鄭州—盧森堡“空中絲綢之路”國際合作論壇並會見與會外國領導人； 3.夯實糧食豐產基礎 高標準農田加緊建設； 4.【學習貫徹五中全會精神在基層】江西南昌：把民生實事辦到群眾心坎上 內蒙古包頭：把服務新就業群體的工作做細做實； 5.天問二號探測器首次成功開展小行星取樣； 6.CR450動車組完成設計定型 主要技術指標國際領先； 7.各地開展志願服務活動 弘揚志願精神； 8.國務院安委會對福建寧德福鼎段吉坑隧道車輛著火事故查處掛牌督辦； 9.北方多地積極應對雨雪降溫天氣； 10.國內聯播快訊： （1）成渝地區雙城經濟圈建設六年進出口近12萬億元； （2）2026騰衝科學家論壇開幕； （3）《2026年雄安新區人才需求目錄》釋出； （4）我國4500米級深海遙控潛水器“海馬”號完成1000潛次作業任務； （5）第十四屆全球影片媒體論壇在長沙舉行； 11.俄稱對烏克蘭多地發動大規模打擊 烏稱基輔市遭襲 俄對英法領導人通話內容表達嚴重關切 英法發表宣告否認通話真實性； 12.美媒稱美軍F-16戰機在霍爾木茲海峽附近墜毀 伊朗稱美軍戰機“誤擊”導致墜毀； 13.國際聯播快訊： （1）南共市首腦會議聚焦區域一體化等議題； （2）古巴國家主席譴責飛機公然侵犯古領空； （3）糧農組織發募資倡議應對厄爾尼諾等衝擊； （4）世界經濟論壇稱邀請拉加德出任主席。"
+    },
+    {
+      "id": "5260647",
+      "time": "2026-12-05 19:46:31",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "烏克蘭國家石油天然氣公司：俄羅斯襲擊了三個地區的天然氣和石油設施。"
+    },
+    {
+      "id": "5260646",
+      "time": "2026-12-05 19:44:48",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【NHTSA結案約220萬輛特斯拉汽車意外加速缺陷申訴】美國國家公路交通安全管理局（NHTSA）表示，已結案一起針對約220萬輛特斯拉汽車的缺陷申訴，該申訴源於可能導致車輛突然意外加速的缺陷。"
+    },
+    {
+      "id": "5260645",
+      "time": "2026-12-05 19:44:04",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "南非國有港口和鐵路運營商Transnet：旗下的港務部門 Transnet Port Terminals (TPT) 發現惡意網路活動並已將其遏制，初步評估顯示無資料受損，德班門戶碼頭未受影響。"
+    },
+    {
+      "id": "5260644",
+      "time": "2026-12-05 19:36:35",
+      "tags": [
+        "行業",
+        "焦點",
+        "國際"
+      ],
+      "text": "【今日已有71個沉寂16至17年的比特幣地址被啟用 合計3550枚BTC】據Whale Alert監測，北京時間12月5日0時至18:17，共有71個沉寂約16至17年的地址被啟用，每個地址內含50枚BTC，合計3550枚BTC，按目前比特幣44896.8美元計算，合計約1.59億美元。"
+    },
+    {
+      "id": "5260643",
+      "time": "2026-12-05 19:34:57",
+      "tags": [
+        "市場"
+      ],
+      "text": "【消費板塊築底訊號已現！公募基金最新研判】下半年以來，消費板塊逆勢走強，7月至今中證消費指數漲近13%，與紅利板塊共同成為指數的穩定器。當前，消費板塊迎來多重利好疊加：板塊估值回落至歷史底部區間，公募重倉比例結束連續九個季度的下滑，疊加四季度消費主題ETF迎來資金淨申購，多家公募機構認為，板塊已處於右側拐點的早期階段。其中，伴隨原奶週期反轉與原材料成本鬆動，乳業、家電等細分賽道以及高股息板塊有望率先迎來拐點機會。（證券時報）"
+    },
+    {
+      "id": "5260642",
+      "time": "2026-12-05 19:30:59",
+      "tags": [
+        "行業",
+        "公司",
+        "國際"
+      ],
+      "text": "【Arkham：50枚BTC交易可能系一早期巨鯨所為 而非中本聰】鏈上分析機構Arkham監測，今日一個表現出與“Patoshi”模式一致特徵的早期比特幣地址廣播了一筆轉移50枚BTC的交易。自12月3日以來，另有130筆可追溯至2009至2010年的50 BTC區塊獎勵被轉移，其中124筆表現出相同的交易行為，Arkham認為這些轉移很可能歸屬於該實體，而非中本聰。"
+    },
+    {
+      "id": "5260641",
+      "time": "2026-12-05 19:22:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "比利時首相呼籲週一舉行聯合政府預算談判。"
+    },
+    {
+      "id": "5260640",
+      "time": "2026-12-05 19:14:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "【鹽+煤熱量接力，我國首個“零功率”上網專案投產】中國大唐集團訊息，我國首個“零功率”上網專案，今天（5日）在唐山大唐王灘發電公司正式投產。“零功率”上網，是指火電機組發電先不送上電網，轉換成熱暫時儲存起來，為風電光伏等新能源騰出空間，在無風或夜間等新能源發電能力不足的時段快速頂上，保障電網安全穩定執行。"
+    },
+    {
+      "id": "5260639",
+      "time": "2026-12-05 19:13:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "【安利股份：應用於半導體領域的複合新材料已實現少量量產】安利股份在機構調研時表示，公司開發的應用於半導體領域的複合新材料已實現少量量產，但訂單金額較小，目前在公司整體營收中佔比較小。"
+    },
+    {
+      "id": "5260638",
+      "time": "2026-12-05 19:06:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "克里姆林宮：俄羅斯向歐洲方面發出的赴莫斯科邀請仍然有效。"
+    },
+    {
+      "id": "5260637",
+      "time": "2026-12-05 19:05:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "克里姆林宮：在改變談判形式之前，有必要先明確歐洲人在烏克蘭問題上的立場。"
+    },
+    {
+      "id": "5260636",
+      "time": "2026-12-05 19:05:21",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【中國海警局新聞發言人就菲蓄意干擾我海洋調查作業發表談話】中國海警局新聞發言人姜略表示，12月5日，中國“探索二號”科考船位南海東沙以東海域開展海洋調查作業。其間，菲海警9701號船不顧中方多次警告，蓄意抵近中方科考船，嚴重威脅我作業安全。中國海警中建艦依據《中華人民共和國海警法》，對菲船採取喊話提醒、航路管制、水炮噴射等必要措施，相關操作正當合法、專業規範。我們正告菲方，立即停止挑釁滋擾活動和虛假敘事。中國對南海諸島及其附近海域擁有無可爭辯的主權，對相關海域擁有主權權利和管轄權。中國海警依法在中國管轄海域持續開展維權執法活動，堅決保護我作業船隻安全，堅決維護國家領土主權和海洋權益。"
+    },
+    {
+      "id": "5260635",
+      "time": "2026-12-05 18:59:52",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "Arkham回應“中本聰錢包異動”：系統被黑導致部分地址被新增了虛假的“中本聰”標籤。"
+    },
+    {
+      "id": "5260634",
+      "time": "2026-12-05 18:53:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廈金“小三通”客運航線年度客流量突破200萬人次 創航線通航以來歷史新高】12月5日11時，隨著搭載282名旅客的“迅安”輪緩緩抵達廈門五通客運碼頭，廈金“小三通”客運航線2026年度客流量正式突破200萬人次，旅客量同比增長超25%，創通航以來年度客流量歷史新高。（看臺海）"
+    },
+    {
+      "id": "5260633",
+      "time": "2026-12-05 18:47:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "【德國歸還希臘8000餘件考古實物】希臘文化部4日宣佈，德國已將8000餘件考古實物歸還希臘。二戰時期，德國在希臘中部發掘出土這批考古實物，後將其運往德國。這批考古實物包括8086件石器、677塊骨骼碎片、29片陶器碎片和3件骨器，由德國薩克森-安哈爾特州歸還。移交儀式4日在希臘駐德國大使館舉行。據希臘文化部介紹，這批實物出土於希臘中部維奧蒂亞地區的塞迪洞穴遺址。考古研究認為，約4.2萬年至2.4萬年前，這一區域有人類活動。1941年，德國考古隊在該遺址發掘出土這批實物。數十年來，這批考古實物一度被認為已經遺失。近期，德國薩克森-安哈爾特州文物保護與考古管理局在進行藏品清點與重新評估時，發現了這批實物。"
+    },
+    {
+      "id": "5260632",
+      "time": "2026-12-05 18:40:03",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【何立峰同法國經濟、財政和工業、能源與數字主權部部長萊斯屈爾舉行視訊通話】中法高階別經濟財金對話中方牽頭人、國務院副總理何立峰5日應約同對話法方牽頭人，法國經濟、財政和工業、能源與數字主權部部長萊斯屈爾舉行視訊通話，就近期中法經濟財金合作和雙方共同關心的問題深入交換意見。何立峰表示，在兩國元首戰略引領下，中法關係保持穩定發展勢頭。中方願與法方一道，加強經濟財金領域交流合作，為中法中歐經貿關係發展和全球經濟增長持續注入穩定性和正能量。萊斯屈爾表示，法方願與中方加強經濟財金領域對話交流，推動兩國經貿合作取得更大進展。（新華社）"
+    },
+    {
+      "id": "5260631",
+      "time": "2026-12-05 18:38:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國際首次 全無線腦機介面隨“小鼠航天員”奔赴太空】12月2日，酒泉衛星發射中心快舟十一號遙十運載火箭，將迪邇六號、迪邇十一號空間試驗器組合體送入預定軌道。4只經地面訓練和科學選拔的小鼠搭乘AiTEM-2S太空小鼠無人智慧實驗艙升空，執行在軌腦科學實驗任務。其中，“航思”“航靈”兩隻小鼠體內植入了西工大團隊研製的“霄遙”腦機1號全無線皮下植入微創腦機介面微系統，“航初”“航元”兩隻小鼠為無植入對照組。據介紹，此次實驗為國際首次空間微重力環境下齧齒類哺乳動物全無線植入式腦電採集實驗。實驗將探索太空微重力環境對齧齒類哺乳動物的睡眠和情緒帶來的影響，從而為人類未來長期駐留過程中的腦健康研究探路。（央視新聞）"
+    },
+    {
+      "id": "5260630",
+      "time": "2026-12-05 18:37:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "【位元組Seed：沒有分散資源去投資任何一家通用大模型公司】位元組跳動大模型研發團隊Seed管理層朱文佳對外系統分享大模型技術思考和路線。算力和資料不斷Scaling，是開啟智慧上限的必要條件。整個過程需要大量資源投入，只有把有限的資源集中，才有可能看到最大規模的Scaling帶來的智慧湧現。所以位元組沒有分散資源去投資任何一家通用大模型公司。Seed下一代模型引數規模要顯著做到更大，讓模型有更強的學習能力，捕獲訓練資料中稀疏的高價值訊號，算力、資料規模、穩定性、訓練效率都要跨上一個臺階。"
+    },
+    {
+      "id": "5260629",
+      "time": "2026-12-05 18:37:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "【路易吉請求美法官就槍殺醫保公司高管案對其判處不超過25年監禁】2024年槍殺聯合健康保險公司高管的路易吉·曼吉奧內週六在法庭檔案中敦促美國法官對其判處不超過25年的監禁。美國地區法官瑪格麗特·加內特定於12月18日對曼吉奧內宣判，可能判處其終身監禁。此前，她以法律技術性理由駁回了針對他的謀殺和武器指控，從而排除了他面臨死刑的可能性。曼哈頓聯邦檢察官辦公室的檢察官將於12月11日前提交量刑建議。"
+    },
+    {
+      "id": "5260628",
+      "time": "2026-12-05 18:33:16",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【位元組Seed：國產卡未來會為大規模訓練提供關鍵支撐，後面會用國產卡訓練更大的模型】位元組跳動大模型研發團隊Seed管理層朱文佳對外系統分享大模型技術思考和路線。國產卡未來會為大規模訓練提供關鍵支撐。位元組很早就在國產卡上完整跑通了預訓練。2025年開源的Seed-OSS，預訓練工作就是在國產卡上完成的，這個過程積累了大量經驗，後面也會用國產卡訓練更大的模型。"
+    },
+    {
+      "id": "5260627",
+      "time": "2026-12-05 18:32:21",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣跌破43000美元，日內跌6.10%。"
+    },
+    {
+      "id": "5260626",
+      "time": "2026-12-05 18:31:23",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【丁薛祥出席2026年鄭州－盧森堡“空中絲綢之路”國際合作論壇並會見與會外國領導人】2026年鄭州－盧森堡“空中絲綢之路”國際合作論壇5日在河南鄭州開幕，中共中央政治局常委、國務院副總理丁薛祥出席並致辭。丁薛祥表示，建設鄭州－盧森堡“空中絲綢之路”，是中盧兩國深化共建“一帶一路”合作的重大戰略舉措。在習近平主席和盧森堡領導人戰略指引下，鄭盧“空中絲路”建設不斷走深走實，航線網路持續拓展，臨空經濟動能持續釋放，人文交流持續深化，為維護中歐產業鏈穩定暢通發揮了重要作用，成為各方共享機遇、共謀發展、共築友誼的標杆。丁薛祥指出，當前國際形勢變亂交織，全球產業鏈穩定暢通面臨嚴峻挑戰。中方願同各方繼續堅持共商共建共享，打造更高質量、更加安全、更加開放、更可持續的空中經濟走廊，為維護全球產業鏈穩定暢通提供有力支撐。他提出3點建議。一是深入推進民航基礎設施“硬聯通”和規則標準“軟聯通”，積極拓展航線網路，提升通關便利化水平，以空中通道韌性高效促進全球產業鏈銜接更加順暢。二是切實加強運輸、貿易、產業聯動，推動航空物流與高階製造、金融服務、綠色低碳等產業深度融合，以“空中絲路+”合作帶動各國產業協同發展。三是共同維護產業鏈的全球公共產品屬性，弘揚絲路精神，加強對話溝通，以開放包容破除影響產業鏈合作的壁壘障礙。（新華社）"
+    },
+    {
+      "id": "5260625",
+      "time": "2026-12-05 18:26:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中柬“金龍-2026”聯演海空方向實兵綜合演練順利完成】當地時間12月5日，中柬“金龍-2026”聯合演習海空方向實兵綜合演練在雲壤港附近海空域打響。演練以海盜團伙劫持商船為背景，設定載入多類特情，牽引偵察監視、臨檢拿捕、警戒防護、集火驅殲、航行補給等課目實施展開，有效錘鍊聯合應對海上非傳統安全威脅的能力。 演練開始後，根據聯合指揮部命令，海上聯合任務編隊迅速響應前出，空中偵察平臺先期抵近偵察，持續跟蹤被劫持商船動向。海上兵力抵達預定海域後，混編特戰分隊搭乘直升機索降登船，迅速控制艙面、拿捕可疑人員。完成人質解救後，海空力量聯合搜救落水人員，並由直升機快速空運後送。演練結束後，中柬雙方位雲壤港碼頭參演軍艦上舉行海空方向聯演閉幕式。此次演練進一步深化兩軍協同水平，彰顯了共同維護地區海上安全穩定的堅定決心。（南部戰區）"
+    },
+    {
+      "id": "5260624",
+      "time": "2026-12-05 18:23:39",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "印度財政部長：我們完全不希望塔塔品牌受到影響。塔塔集團的問題應友好解決，在內部解決。"
+    },
+    {
+      "id": "5260623",
+      "time": "2026-12-05 18:23:35",
+      "tags": [
+        "宏觀",
+        "市場",
+        "國際"
+      ],
+      "text": "印度財政部長：金價下跌無需擔憂。"
+    },
+    {
+      "id": "5260622",
+      "time": "2026-12-05 18:20:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國內航線燃油附加費今起上調】從多家航空公司瞭解到，從12月5日（含）起銷售的國內航線客票，燃油附加費將上調。調整後的標準為：800公里（含）以下航線燃油附加每航段為人民幣80元。800公里以上航線燃油附加每航段為人民幣150元。嬰兒旅客免收燃油附加費。兒童、革命傷殘軍人、因公致殘人民警察、殘疾消防救援人員按實際收取標準減半收取。（央視新聞）"
+    },
+    {
+      "id": "5260621",
+      "time": "2026-12-05 18:17:22",
+      "tags": [
+        "焦點"
+      ],
+      "text": "【瀋海高速隧道事故5人被公安機關控制】12月5日，寧德市“12·5”瀋海高速吉坑隧道路段突發事件應急處置指揮部發布關於瀋海高速公路吉坑隧道火情處置情況的通報。 12月5日0時許，瀋海高速寧鼎段吉坑隧道A道1874K+400路段，一輛車號為粵BFR903的重型半掛牽引車牽引粵BXA35掛號車起火併產生大量濃煙，導致途經隧道內的魯BC3986客車等58部車輛被困，並造成人員傷亡。 截至下午14時，事故造成魯BC3986車內的26人死亡、10人受傷。受傷人員目前正在醫院救治，生命體徵平穩。 事故原因調查取證和責任認定工作正在迅速展開，客車及貨車駕駛員等5人已被公安機關控制。 （央視新聞）"
+    },
+    {
+      "id": "5260620",
+      "time": "2026-12-05 18:09:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "【葉門胡塞武裝稱多地遭沙特空襲 多人死傷】葉門胡塞武裝5日說，葉門首都薩那和西南部塔伊茲省遭沙烏地阿拉伯空襲，已致多人死傷。據胡塞武裝控制的馬西拉電視臺當天報道，薩那拜尼哈里斯區一家肥皂和洗滌劑生產廠遭襲，造成多人死傷。薩那阿扎勒地區的兩處居民區也遭到空襲，造成多人受傷、多棟房屋受損。"
+    },
+    {
+      "id": "5260619",
+      "time": "2026-12-05 18:09:21",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "印度財政部長：總體而言，2026-27財年將是一個增長向好的年份。"
+    },
+    {
+      "id": "5260618",
+      "time": "2026-12-05 18:08:34",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "印度財政部長：增長勢頭將持續。"
+    },
+    {
+      "id": "5260617",
+      "time": "2026-12-05 18:07:46",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "印度財政部長：私營部門投資正在回升。"
+    },
+    {
+      "id": "5260615",
+      "time": "2026-12-05 18:00:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "RIGETTI贏得英國政府合同，將交付全棧量子計算測試平臺，以加速路線圖並推動英國量子生態系統發展。"
+    },
+    {
+      "id": "5260614",
+      "time": "2026-12-05 17:52:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國海上貿易行動辦公室收到一份遲報，稱阿聯酋迪巴以東15海里處發生事件。一艘油輪在拋錨期間被不明發射物擊中。目前該船及船員狀況不明，尚未有環境影響報告，建議船隻航行時保持謹慎。"
+    },
+    {
+      "id": "5260613",
+      "time": "2026-12-05 17:50:40",
+      "tags": [
+        "央行",
+        "國際",
+        "原創"
+      ],
+      "text": "【菲律賓央行稱12月仍有可能加息】菲律賓央行行長埃利·雷莫洛納週六表示，儘管目前的通脹預期已趨於穩定，但年內仍有可能再次加息。雷莫洛納表示：“如果通脹水平高於預期，那麼加息的可能性就會增加。”他指出，貨幣當局在制定貨幣政策時，正愈發重視核心通脹指標。自4月以來，菲律賓央行已累計加息125個基點，其中包括10月份超出預期的50個基點加息，旨在遏制通脹。該行將於12月17日召開會議，進行年內最後一次基準利率評估。"
+    },
+    {
+      "id": "5260612",
+      "time": "2026-12-05 17:46:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中瓷電子：在電子陶瓷新材料、半導體外殼模擬設計等方面具備技術優勢】中瓷電子(003031)在互動平臺表示，公司持續關注多元技術路線，強化前瞻佈局與技術儲備，電子陶瓷業務在電子陶瓷新材料、半導體外殼模擬設計、生產工藝等方面都形成了一定的技術優勢。公司產品的定價原則均為市場化定價，會時刻關注行業狀態、市場需求、原材料價格等情況，綜合確定產品售價。"
+    },
+    {
+      "id": "5260611",
+      "time": "2026-12-05 17:45:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "【有11個省區市262個氣象站打破打平12月最熱紀錄】截至5日中午12時，已經有11個省區市262個氣象站打破打平12月最熱紀錄，主要城市中武漢、合肥、南京、長沙、南昌、上海全部重新整理12月最熱紀錄，安徽、湖北兩省還是首次在12月出現30℃。值得一提的是，長沙國家站最高29.6℃，已經把今年之前的12月最熱紀錄拔高了5.4℃，武漢、合肥、南京破紀錄幅度也都達到驚人的4℃。"
+    },
+    {
+      "id": "5260610",
+      "time": "2026-12-05 17:45:42",
+      "tags": [
+        "公司"
+      ],
+      "text": "【我國首次完成海拔3000米以上交流特高壓帶電作業】記者從國網四川省電力公司獲悉，12月3日，電力作業人員在四川省甘孜藏族自治州康定市海拔3048米的山樑上，完成川渝1000千伏特高壓交流工程甘天Ⅰ線帶電消缺作業。這是我國首次在海拔3000米以上完成1000千伏交流特高壓等電位帶電作業。高海拔地區空氣稀薄、空氣絕緣強度下降，疊加山區氣象條件多變，對帶電作業人員的體能和作業安全提出更高要求。為此，國網四川電力提前開展安全距離、組合間隙校核與論證，並利用無人機鐳射掃描、三維點雲分析等技術，精準確定作業安全距離。（新華社）"
+    },
+    {
+      "id": "5260609",
+      "time": "2026-12-05 17:39:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "【長三角多地創下12月最高氣溫紀錄】長三角地區氣溫繼續衝高。據江浙滬皖氣象部門訊息，當日三省一市有多地重新整理12月上旬乃至12月的最高氣溫紀錄。 長三角南部的浙江近期天氣持續升溫。過去兩天，該省累計有金華、溫州、安吉等10個國家級氣象站打破本站12月最高氣溫紀錄。5日，截至15時30分，浙江安吉最高氣溫達30℃，打破浙江省12月最高氣溫紀錄。據杭州市氣象臺訊息，5日，該市最高氣溫27℃，創下當地12月上旬最高氣溫紀錄。此前的紀錄為1968年12月2日的26.5℃。5日，上海市氣象局釋出訊息，徐家彙氣象站最高氣溫達25.2℃，為該站有氣象記錄以來12月單日最高氣溫。江蘇蘇州也重新整理12月上旬最高氣溫紀錄，蘇州氣象站15時氣溫達到27.2℃。"
+    },
+    {
+      "id": "5260608",
+      "time": "2026-12-05 17:35:08",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【幣安推出1000萬美元計劃，助力加密行業應對人工智慧驅動的加密威脅】幣安週六表示，已推出一項1000萬美元的計劃，旨在幫助加密行業應對人工智慧發展對加密技術構成的潛在威脅。此前，美國科技公司發起了一項不同尋常的呼籲，要求加強加密技術，此舉引發了業界擔憂。這家全球最大的加密貨幣交易所在一篇部落格文章中表示：“該計劃將資助惠及整個行業的研究和工具開發，並將與現有的後量子加密研究專案展開合作。”"
+    },
+    {
+      "id": "5260607",
+      "time": "2026-12-05 17:34:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "【首個資訊通訊行業反詐自律公約釋出】由資訊通訊行業反詐中心聯合中國通訊學會共同編制的《防範治理電信網路詐騙自律公約》今天（12月5日）在廣州釋出，來自基礎電信、移動智慧終端、網際網路領域的24家企業共同簽署公約，這是資訊通訊行業首個專門針對反詐工作的自律性公約。《公約》圍繞風險管控、技防升級、行業共治三個方面提出自律倡議。引導企業持續強化自有產品與業務全流程風險管控，防止被不法分子利用實施詐騙活動；《公約》倡導企業主動向使用者推送涉詐風險預警，做好使用者資訊保護；運用人工智慧、大資料技術賦能反詐技防體系，提升對新型詐騙手法的識別處置能力；同時推動企業間加強涉詐資訊共享與聯動處置，破解單一主體防控侷限，合力提升行業反詐能力。據瞭解，工業和資訊化部組織資訊通訊行業開展了多個反詐專項行動。截至目前，累計攔截詐騙電話、簡訊29.31億次，處置涉詐域名網址836.15萬個，核查處置網際網路賬號、高風險手機號關聯網際網路賬號822.86萬個。"
+    },
+    {
+      "id": "5260606",
+      "time": "2026-12-05 17:33:56",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "幣安聯席執行長理查德·滕表示：您的資產是安全的；沒有證據表明量子計算機能夠破解比特幣、以太坊或其他主要網路背後的加密技術。"
+    },
+    {
+      "id": "5260605",
+      "time": "2026-12-05 17:31:01",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【馬斯克要報廢約1000顆星鏈衛星】馬斯克旗下美國太空探索技術公司（SpaceX），計劃引導約1000顆“星鏈”網際網路衛星脫離原有軌道，這些衛星按計劃將在重返大氣層時完全燒燬。據悉，此舉將在近地軌道上為新款衛星騰出位置。“星鏈”目前在軌衛星約1.1萬顆，此次計劃報廢的衛星數量約佔9%。 SpaceX旗下衛星通訊系統“星鏈”日前在社交媒體平臺發文稱，“星鏈”團隊提高了自身安全標準，要求每顆在役衛星必須與地面站始終保持通訊。為符合這一要求，團隊計劃透過指令引導約1000顆衛星進行受控墜落。不過，研究人員對衛星燃燒時在大氣中留下的汙染物表示擔憂。有研究稱，一顆重250公斤的老款“星鏈”衛星在再入大氣層時預計會產生約30公斤氧化鋁奈米顆粒。這些顆粒可能在大氣中滯留數十年。（央視財經）"
+    },
+    {
+      "id": "5260604",
+      "time": "2026-12-05 17:29:09",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【臺積電魏哲家：晶圓產能已無額外分配空間，裝置交付不足制約擴產】當地時間12月4日，臺積電董事長兼CEO魏哲家在美國亞利桑那州晶圓廠擴建活動上表示，目前公司已沒有額外晶圓產能可供分配。隨著客戶需求持續增長，半導體制造裝置供應商交付不足，正成為制約臺積電進一步擴產的因素。魏哲家在講話中點名ASML、應用材料（Applied Materials）和泛林集團（Lam Research）三家半導體裝置商。他表示由於未能獲得足夠的製造裝置，臺積電難以進一步提升晶圓產出。他還建議客戶向裝置供應商施壓，而不是一味要求臺積電增加供貨。"
+    },
+    {
+      "id": "5260603",
+      "time": "2026-12-05 17:24:35",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "印度航運部長表示，一艘懸掛印度國旗的原油油輪在阿聯酋富查伊拉錨地遭到不明拋射物襲擊。油輪上所有33名印度籍船員均安全無恙，無人受傷。印度當局正在密切關注事態發展，並與船舶管理公司保持聯絡。"
+    },
+    {
+      "id": "5260602",
+      "time": "2026-12-05 17:22:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭總統澤連斯基：遺憾的是，彈道導彈依然難以應對。我們需要為“愛國者”防空系統提供更多的攔截彈，以保護民眾免受這種彈道導彈威脅。我們的合作伙伴繼續提供援助至關重要。基輔和卡尼夫在昨晚及整個上午都遭到了襲擊。不幸的是，此次襲擊造成了四人死亡。"
+    },
+    {
+      "id": "5260601",
+      "time": "2026-12-05 17:22:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭總統澤連斯基：昨晚，俄羅斯對烏克蘭境內的多個目標發動了大規模襲擊。俄方動用了123架攻擊型無人機、25枚巡航導彈以及彈道導彈。烏方成功攔截了所有的巡航導彈和絕大多數無人機。"
+    },
+    {
+      "id": "5260599",
+      "time": "2026-12-05 17:18:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "【歐洲稱已做好準備與俄羅斯舉行和談】英國首相辦公室4日表示，英國、法國、德國、義大利和波蘭的國家安全顧問，烏克蘭談判代表以及歐盟和北約的高階官員，與美國總統特使威特科夫、總統女婿庫什納等舉行了會談。與會方持一致立場，並已做好充分準備與俄羅斯舉行和談，以結束俄烏衝突。談判應儘快在烏克蘭、俄羅斯、美國和歐洲的特使層面展開。對此，俄羅斯方面暫無回應。不過，據俄羅斯方面訊息，俄羅斯總統普京此前表示，俄羅斯已透過外交渠道邀請歐洲國家相關人員訪俄，闡述各自在地區安全問題上的立場。（央視新聞）"
+    },
+    {
+      "id": "5260598",
+      "time": "2026-12-05 17:13:33",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【中信建投：量子科技企業投融資爆發，建議關注核心零部件環節】中信建投證券研報指出，量子科技企業投融資爆發，重點關注窄線寬鐳射器、稀釋製冷機、低溫同軸線纜等環節。當前一級的量子計算公司融資活躍，據不完全統計，2025年中國量子科技領域融資約30億元，2026年上半年融資額已經超過140億元，很多公司在A輪就能融到數億元，整機廠融到錢後加大向上遊採購，因此建議優先關注窄線寬鐳射器、稀釋製冷機、低溫同軸線纜等核心零部件環節。"
+    },
+    {
+      "id": "5260597",
+      "time": "2026-12-05 17:10:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達能源大臣阿爾卡比表示，將把與液化天然氣生產裝置相關的不可抗力延長三年，其他不可抗力情況將定期延長。"
+    },
+    {
+      "id": "5260596",
+      "time": "2026-12-05 17:09:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "【印度東部疑似假酒中毒事件已致32人死亡】據印度媒體5日報道，印度東部奧迪沙邦巴拉索爾地區日前發生的疑似假酒中毒事件已造成32人死亡，死亡人數可能進一步上升。"
+    },
+    {
+      "id": "5260595",
+      "time": "2026-12-05 17:09:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：與埃及外長討論結束地區戰爭的努力。"
+    },
+    {
+      "id": "5260594",
+      "time": "2026-12-05 17:07:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "【重慶市公安局成立低空安全保衛總隊，統籌低空安全管理工作】首屆中國（重慶）低空安全與無人機防控論壇12月4日在重慶悅來國際會議中心舉辦。重慶市政府釋出了“渝空安管”低空安全聯勤指揮平臺及低空安全和無人機防控需求清單，這是全國首個警企聯合開發的低空安全聯勤指揮平臺。同時，重慶市公安局近期還成立了低空安全保衛總隊，統籌低空安全管理工作。（澎湃新聞）"
+    },
+    {
+      "id": "5260593",
+      "time": "2026-12-05 17:06:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗總統稱伊從未離開過談判桌】當地時間12月4日，伊朗總統佩澤希齊揚出席第18屆中西亞經濟合作組織峰會並發表講話。他說伊朗在強調自身合法自衛權的同時，仍堅持和平解決爭端，前提是美方須遵守法律框架。伊朗已做好對話準備，從未離開過談判桌。伊朗目前面臨的問題是，每當進行談判時，對方總是違背承諾。他指出，中東地區及整個伊斯蘭世界所有問題的根源在於以色列的擴張主義政策，以及歐美國家對以色列的支援，特別是在加沙和巴勒斯坦受壓迫人民的問題上。"
+    },
+    {
+      "id": "5260592",
+      "time": "2026-12-05 17:01:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿爾卡比：卡達已成為美國液化天然氣最大買家。"
+    },
+    {
+      "id": "5260591",
+      "time": "2026-12-05 17:01:14",
+      "tags": [
+        "公司"
+      ],
+      "text": "卡達能源事務國務大臣：卡達能源公司的目標是擁有一個由2500萬至3000萬噸/年的非卡達生產液化天然氣組成的投資組合，用於在全球市場進行交易。"
+    },
+    {
+      "id": "5260590",
+      "time": "2026-12-05 16:58:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "【“海馬”號水下機器人完成1000潛次作業任務】從自然資源部瞭解到，今天（12月5日），我國首臺自主研發的4500米級深海遙控潛水器“海馬”號，圓滿完成第1000潛次作業任務。目前，“海馬”號已譜系化發展至3臺，核心部件國產化率達100%，作業能力提升至6000米級，可覆蓋全球98%海域面積。"
+    },
+    {
+      "id": "5260589",
+      "time": "2026-12-05 16:57:28",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "菲律賓央行行長雷莫洛納：有可能在12月上調關鍵利率。"
+    },
+    {
+      "id": "5260588",
+      "time": "2026-12-05 16:55:30",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿爾卡比：霍爾木茲海峽關閉已使卡達損失數十億美元，所有收入均遭受“不利損失”。"
+    },
+    {
+      "id": "5260587",
+      "time": "2026-12-05 16:54:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達能源大臣表示，希望隨著和平協議的達成，液化天然氣產量能夠增加。"
+    },
+    {
+      "id": "5260586",
+      "time": "2026-12-05 16:54:16",
+      "tags": [
+        "公司"
+      ],
+      "text": "卡達能源事務國務大臣：卡達能源公司的不可抗力將根據霍爾木茲海峽的通航情況定期延長。"
+    },
+    {
+      "id": "5260585",
+      "time": "2026-12-05 16:53:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達能源大臣阿爾卡比：預計明年將有4至5條液化天然氣生產線投產。"
+    },
+    {
+      "id": "5260584",
+      "time": "2026-12-05 16:52:45",
+      "tags": [
+        "公司"
+      ],
+      "text": "卡達能源大臣：由於霍爾木茲海峽通行受阻導致裝置無法運入卡達，卡達能源公司北田西專案的建設將推遲。"
+    },
+    {
+      "id": "5260582",
+      "time": "2026-12-05 16:51:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達能源大臣阿爾卡比：作為卡達能源北方油田擴建專案的一部分，三列新的天然氣生產線將於2027年投產。"
+    },
+    {
+      "id": "5260581",
+      "time": "2026-12-05 16:51:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達能源大臣阿爾卡比：預計兩套液化天然氣生產線將在2029年年中恢復生產。"
+    },
+    {
+      "id": "5260580",
+      "time": "2026-12-05 16:51:11",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "菲律賓央行行長：我們日益關注影響貨幣政策的核心通脹。"
+    },
+    {
+      "id": "5260579",
+      "time": "2026-12-05 16:50:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "卡達能源大臣：卡達的珍珠天然氣制油工廠在遭伊朗襲擊後已完成維修，將在幾周內投入運營。"
+    },
+    {
+      "id": "5260578",
+      "time": "2026-12-05 16:50:28",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "菲律賓央行行長雷莫洛納：將評估2%至4%的通脹目標是否需要調整。"
+    },
+    {
+      "id": "5260577",
+      "time": "2026-12-05 16:50:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達能源大臣阿爾卡比：2條液化天然氣（LNG）生產線恢復生產需耗時3年。"
+    },
+    {
+      "id": "5260576",
+      "time": "2026-12-05 16:49:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達能源大臣表示，從軍事角度看局勢已趨於平靜。"
+    },
+    {
+      "id": "5260575",
+      "time": "2026-12-05 16:48:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達能源事務國務大臣：我希望最糟糕的時期已經過去。"
+    },
+    {
+      "id": "5260574",
+      "time": "2026-12-05 16:46:38",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "菲律賓央行行長雷莫洛納：12月17日的貨幣政策決定將取決於資料。"
+    },
+    {
+      "id": "5260573",
+      "time": "2026-12-05 16:45:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國軍情六處負責人麥特·裡德表示，我們並非註定要走向戰爭。與俄羅斯的衝突並非“不可避免”；英國無意讓俄羅斯在戰略上遭受失敗；其機構正在追蹤人工智慧帶來的“潛在災難性”新興風險。"
+    },
+    {
+      "id": "5260572",
+      "time": "2026-12-05 16:45:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "【國際原子能機構：扎波羅熱核電站相關區域第九次區域性停火生效】國際原子能機構總幹事格羅西當地時間12月5日表示，在該機構斡旋下，俄羅斯和烏克蘭在扎波羅熱核電站相關區域達成的第九次區域性停火當天生效，核電站外部供電線路的修復工作已經展開。據國際原子能機構訊息，一個多星期前，該核電站失去最後一條外部供電線路，此後一直依靠應急柴油發電機，在零攝氏度以下的低溫環境中維持基本的核安全與核安保功能。（央視新聞）"
+    },
+    {
+      "id": "5260571",
+      "time": "2026-12-05 16:44:55",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "菲律賓央行行長雷莫洛納：此輪通脹預期錨定情況更好。"
+    },
+    {
+      "id": "5260570",
+      "time": "2026-12-05 16:40:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【阿聯酋富查伊拉以東海域一油輪遭不明物體襲擊】英國海上貿易行動辦公室12月5日釋出通報稱，阿聯酋富查伊拉以東18海里處發生一起海上安全事件。據船舶公司安全員報告，一油輪遭不明拋射物擊中並引發火災，目前火已被撲滅，船上全體船員均安全。此次事件未造成環境影響。英國海上貿易行動辦公室提醒過往船舶謹慎航行，並要求船隻發現任何可疑活動時及時報告。目前，相關部門正在對此事展開調查。（央視新聞）"
+    },
+    {
+      "id": "5260569",
+      "time": "2026-12-05 16:40:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍：將對胡塞武裝襲擊平民和民用基礎設施的行為作出回應。"
+    },
+    {
+      "id": "5260568",
+      "time": "2026-12-05 16:38:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍稱胡塞武裝使用導彈襲擊了法拉桑港，造成港口物資損失，無人員傷亡。"
+    },
+    {
+      "id": "5260567",
+      "time": "2026-12-05 16:27:40",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "英國海上貿易行動辦公室：收到阿聯酋富查伊拉以東18海里處發生襲擊的報告。船舶安全員報告稱，一艘油輪遭不明拋射物擊中並引發火災，火勢已被撲滅。所有船員均安全，未收到環境影響報告。"
+    },
+    {
+      "id": "5260566",
+      "time": "2026-12-05 16:23:00",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【石家莊至莫斯科跨境電商快線首發】一列裝載服裝、小家電等跨境電商貨物的中歐班列5日從石家莊國際陸港啟程，駛向俄羅斯的莫斯科別雷拉斯特物流中心。這是該國際陸港與俄羅斯鐵路股份公司合作開行的首趟中俄跨境電商快線。 據瞭解，該快線共搭載110個標準集裝箱，抵達滿洲里口岸後，優先換裝出境，全程時效穩定在12天至15天，填補了京津冀對俄陸路直髮跨境電商專列的空白。（中新社）"
+    },
+    {
+      "id": "5260565",
+      "time": "2026-12-05 16:22:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "【烏茲別克執政黨更名為新烏茲別克黨】烏茲別克執政黨自由民主黨4日在塔什干舉行的該黨第二次代表大會透過決議，將黨名更改為新烏茲別克黨。據該黨社交媒體賬號釋出的訊息，本次代表大會重點審議了改進黨內工作以及批准新黨綱、黨章和黨徽等議題。與會代表認為，更名為新烏茲別克黨有助於擴大黨的社會基礎，推動實施促進國家發展的各項倡議。此外，大會還選舉烏茲別克總統辦公廳主任米爾濟約耶娃為新烏茲別克黨主席。烏茲別克自由民主黨全稱為“烏茲別克企業家和實業界人士運動－自由民主黨”，成立於2003年。"
+    },
+    {
+      "id": "5260564",
+      "time": "2026-12-05 16:22:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊在多哈論壇間隙會見埃及外長。"
+    },
+    {
+      "id": "5260563",
+      "time": "2026-12-05 16:22:19",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【天問二號探測器首次成功開展小行星取樣】從國家航天局獲悉，天問二號探測器於2026年12月5日對小行星2016HO3實施首次取樣，成功獲取到小行星樣品。當天，探測器在距離小行星30米高度，透過自主導航與控制完成與小行星轉動速度、姿態匹配和取樣區位置對準，豎直下降，於11時59分觸地，高精度接觸取樣區，使用激勵取樣裝置獲取樣品，之後順利復飛。探測器上取樣過程監視相機的影片資料顯示，成功實現取樣。天問二號探測器於2026年7月1日與小行星交會之後，在距離其不同高度開展科學探測，獲取了高解析度影像、光譜、熱輻射等科學資料。任務團隊透過分析研究獲取的資料，得到了小行星的軌道、轉動特性、形狀大小、形貌特徵和表面特性。天問二號探測器在國際上首次抵近小行星2016HO3開展探測，所獲結果彌補了之前地基、空間望遠鏡觀測精度不高的侷限，深化了人類對近地小行星的科學認知。小行星2016HO3轉動特性複雜，是國際上開展采樣的最小天體，難度和風險極大。為此，任務團隊堅持“邊飛邊探邊設計邊決策”，持續開展小行星轉動特性監測與規律分析、取樣策略最佳化設計、地面模擬驗證試驗，分別實施了探測器下降至不同高度的飛行控制和取樣策略驗證，為成功實施首次取樣奠定技術基礎。後續，天問二號任務將在2027年4月啟程返回地球前，在確保探測器安全前提下，繼續實施取樣和科學探測。（央視新聞）"
+    },
+    {
+      "id": "5260562",
+      "time": "2026-12-05 16:20:55",
+      "tags": [
+        "行業",
+        "其他"
+      ],
+      "text": "【2026中國人工智慧大會在成都開幕 聚焦前沿技術與人才培養】12月5日，2026中國人工智慧大會(CCAI2026)暨全國人工智慧學院院長(系主任)年會在成都開幕。本屆大會由中國人工智慧學會主辦，電子科技大學承辦，來自全國高校、科研院所的專家學者、產業精英千餘人齊聚蓉城，共探人工智慧前沿趨勢，共話科技創新與人才培養融合發展新路徑。（中新網）"
+    },
+    {
+      "id": "5260561",
+      "time": "2026-12-05 16:20:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國今年麻疹確診病例接近7000例】美國疾病控制和預防中心4日公佈的最新資料顯示，截至3日，美國今年累計報告麻疹確診病例6943例，是去年全年病例數的3倍多，為1991年以來年度最高水平。資料顯示，今年以來，美國47個州和地區共報告6924例麻疹病例，另有19例為赴美國際訪客。目前已有775名患者住院治療。約97%的確診病例未接種過麻疹疫苗或接種情況不明。美疾控中心統計顯示，今年美國麻疹相關死亡病例已增至12例。不過，各州衛生部門公佈的相關資料與疾控中心統計有所不同。11月17日，泛美衛生組織宣佈，美國已失去麻疹消除狀態認證，不再被認定為“麻疹消除國”。（新華社）"
+    },
+    {
+      "id": "5260560",
+      "time": "2026-12-05 16:20:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "【提前26天！青茂口岸客流超去年全年】記者從青茂邊檢站獲悉，截至12月5日上午8時，今年該站共查驗出入境人員約3635萬人次，超去年驗放量總和，同比增長約8% ，創口岸開通五年來歷史新高。（大灣區之聲）"
+    },
+    {
+      "id": "5260559",
+      "time": "2026-12-05 16:18:38",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【央行副行長宣昌能出席IMF上海中心第二屆年度研究會議並發表主旨演講】12月4日，國際貨幣基金組織上海中心舉辦第二屆年度研究會議。中國人民銀行副行長宣昌能應邀出席並發表主旨演講。宣昌能表示，今年以來中國經濟展現出強勁韌性和活力，內需結構持續改善，外需走勢保持穩健。“十五五”期間中方將進一步擴大有效內需，大力提振消費，堅持投資於物和投資於人緊密結合。近年來中國人民銀行不斷推進貨幣政策框架轉型，完善利率體系，豐富貨幣政策工具箱，用好結構性貨幣政策工具，為中國經濟穩定增長和金融市場的平穩執行營造良好的貨幣金融環境。宣昌能指出，應從更全面的視角看待所謂的全球經濟失衡。全球貿易順差與逆差的分佈與全球分工格局演進、國際貨幣體系固有矛盾等密切相關，需要逆差國和順差國共同努力，推動結構性改革和國際貨幣體系變革。同時，鼓勵基金組織上海中心開展更多實地調研，更深入瞭解中國經濟的競爭力與創新優勢。(中國人民銀行)"
+    },
+    {
+      "id": "5260558",
+      "time": "2026-12-05 16:17:54",
+      "tags": [
+        "公司",
+        "其他"
+      ],
+      "text": "【湖南中老班列累計開行934列 每週2至3列常態化開行】陸海新通道運營(湖南)有限公司5日透露，中老鐵路開通運營滿五週年，懷化從零起步建設國際陸港，中老班列連續四年、冷鏈班列連續兩年穩居第一方陣。截至今年11月，中老班列已累計開行934列，實現每週2至3列圖定常態化開行。（中新網）"
+    },
+    {
+      "id": "5260557",
+      "time": "2026-12-05 16:15:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "幣安：正在設立一個後量子支援計劃，初始承諾投入不低於1000萬美元。"
+    },
+    {
+      "id": "5260556",
+      "time": "2026-12-05 16:13:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "幣安：將對冷錢包進行預防性調整，將資產分批整合到公鑰從未在鏈上出現過的新地址中。"
+    },
+    {
+      "id": "5260555",
+      "time": "2026-12-05 16:12:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "【內蒙古呼倫貝爾“3·31”較大中毒和窒息事故調查報告公佈】記者5日從內蒙古自治區應急管理廳獲悉，呼倫貝爾東能化工有限公司“3·31”較大中毒和窒息事故調查報告已公佈。經查，2026年3月31日3時40分許，位於呼倫貝爾市陳巴爾虎旗的呼倫貝爾東能化工有限公司發生一起較大窒息事故，造成3人死亡、1人受傷，直接經濟損失626.78萬元。經調查認定，該事故是一起生產安全責任事故。 經調查，事故直接原因是：企業在1號間冷器清洗作業時，未在布袋除塵器至1號間冷器之間採取有效措施對受限空間進行安全隔離，致使用於布袋除塵器置換和保護的氮氣進入1號間冷器內部，形成致命性缺氧空間，外包單位作業人員違章進入，盲目施救導致傷亡進一步擴大。 調查組認定，事故暴露出多重管理漏洞：企業安全生產主體責任落實不到位，受限空間作業前未進行有效安全隔離與安全交底，檢維修作業未制定方案，夜間作業現場管理存在漏洞；對外包單位安全培訓走過場，外包單位作業人員安全意識淡薄，未經審批和培訓、未佩戴防護裝備即進入作業；上級公司隱患排查督促整改流於形式；屬地黨委、政府及有關部門監管不力。 目前，調查組已對有關責任人和責任單位提出處理建議，並要求深刻汲取教訓，嚴格執行受限空間作業安全隔離、持續通風、氣體檢測、專人監護、現場警示、作業許可等風險管控措施，規範外包單位安全管理，防範類似事故再次發生。（新華社）"
+    },
+    {
+      "id": "5260554",
+      "time": "2026-12-05 16:11:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "幣安：沒有公開證據表明量子計算機可以破解比特幣、以太坊或其他主要網路使用的簽名演算法。"
+    },
+    {
+      "id": "5260553",
+      "time": "2026-12-05 16:11:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達首相：正與巴基斯坦合作推進調解工作。"
+    },
+    {
+      "id": "5260552",
+      "time": "2026-12-05 16:10:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達首相表示，對調解努力仍抱有希望。"
+    },
+    {
+      "id": "5260551",
+      "time": "2026-12-05 16:10:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "【甘比亞舉行新一屆總統選舉】12月5日，甘比亞，選舉負責官員展示空票箱甘比亞當地時間5日舉行新一屆總統選舉，包括現任總統阿達馬·巴羅在內的9名候選人角逐下屆總統。"
+    },
+    {
+      "id": "5260550",
+      "time": "2026-12-05 16:10:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "據INTERTEK，馬來西亞12月1日至5日棕櫚油出口量為155,990噸。"
+    },
+    {
+      "id": "5260549",
+      "time": "2026-12-05 16:08:53",
+      "tags": [
+        "公司"
+      ],
+      "text": "【安利股份：公司與蘋果合作深化 有新專案處於開發階段】安利股份(300218)12月4日接受機構調研時表示，公司在消費電子品類具有良好的先發優勢，覆蓋了國內外較多品牌客戶，在其部分終端產品及官方配件上實現應用，近兩年公司消費電子品類銷售情況總體穩定。公司與蘋果合作深化，有新專案處於開發階段。同時積極拓展谷歌、亞馬遜等品牌，努力提高市場份額。"
+    },
+    {
+      "id": "5260548",
+      "time": "2026-12-05 16:05:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "【俄羅斯和白俄羅斯對北約挑戰兩國安全與利益表示關切】俄羅斯和白俄羅斯4日發表聯合宣告，對北約及其成員國旨在對俄羅斯和白俄羅斯的安全與利益製造挑戰和威脅的活動表示關切，這些活動包括在烏克蘭危機背景下采取升級緊張局勢的舉措，在俄羅斯和白俄羅斯邊境附近部署軍事基礎設施和大規模作戰部隊，並加強軍事活動等。俄白兩國深信有必要防止危險的軍事活動，隨時準備為加強穩定與安全、防止戰爭作出努力。"
+    },
+    {
+      "id": "5260547",
+      "time": "2026-12-05 16:04:20",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【福特在美國召回56384輛汽車】美國國家公路交通安全管理局（NHTSA）：福特汽車公司在美國召回56384輛汽車 ，因為發動機機油洩漏到高溫發動機表面可能會增加發動機引擎蓋下起火的風險。此外，連桿斷裂可能會導致驅動力喪失，增加碰撞風險。"
+    },
+    {
+      "id": "5260546",
+      "time": "2026-12-05 15:59:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "【內蒙古釋出暴雪黃色預警訊號】內蒙古自治區氣象臺2026年12月05日15時50分發布暴雪黃色預警訊號：6日凌晨至夜間，鄂爾多斯市東北部、包頭市南部、呼和浩特市、烏蘭察布市中部和南部、錫林郭勒盟西南部降雪量將達6毫米以上，其中，鄂爾多斯市東北部偏北、包頭市東南部、呼和浩特市中部和南部、烏蘭察布市南部降雪量可達10毫米以上，能見度較低，對交通或者農牧業有較大影響。請有關單位和人員做好防範準備。"
+    },
+    {
+      "id": "5260545",
+      "time": "2026-12-05 15:57:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "【南京博物院院長王奇志被免職】江蘇省政府關於李揚等職務任免的通知 （蘇政發〔2026〕120號） 各市、縣（市、區）人民政府，省各委辦廳局，省各直屬單位： 經研究決定： 任命李揚為省社會科學院院長，試用期一年； 任命李曉林為省智慧財產權局局長； 任命王國亮為省發展和改革委員會副主任，免去其省戰略與發展研究中心主任、省資訊中心主任職務； 任命徐國敏為省教育廳副廳長（掛職，時間一年）； 免去姜昕的省商務廳副廳長職務； 免去楊永生的省政府駐北京辦事處副主任職務； 免去王奇志的南京博物院院長職務。 江蘇省人民政府 2026年11月27日"
+    },
+    {
+      "id": "5260544",
+      "time": "2026-12-05 15:55:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "【烏方稱基輔遭襲已致2人死亡 17人受傷】當地時間5日，烏克蘭警方通報，俄軍持續襲擊首都基輔，造成2人死亡、17人受傷。戈洛謝耶夫斯基區、達爾尼茨基區、第聶伯羅夫斯基區、舍甫琴科夫斯基區四個城區受損，住宅、行政辦公樓、車輛及基礎設施遭到不同程度破壞，其中第聶伯羅夫斯基區多棟私人住宅損毀。通報稱，截至釋出時，全市共有17人受傷。目前警方、排爆人員及相關部門仍在現場開展善後工作，核查傷亡與財產損失情況。俄方對此暫無回應。"
+    },
+    {
+      "id": "5260543",
+      "time": "2026-12-05 15:45:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【世界最快高鐵列車完成設計定型】從中國國家鐵路集團有限公司獲悉，經過70項整車型式試驗和60萬公里運用考核，世界最快高鐵列車CR450動車組近日完成設計定型，標誌著CR450科技創新工程取得決定性進展，我國在世界上率先構建起時速400公里高速列車技術體系。 CR450動車組試驗時速為450公里，運營時速為400公里。與現有CR400動車組相比，CR450動車組整車減重10%，執行阻力降低22%。  （新華社）"
+    },
+    {
+      "id": "5260542",
+      "time": "2026-12-05 15:43:57",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【鍾南山：不認為AI能代替醫生】12月5日，在2026年大灣區（官洲）醫學人工智慧大會暨金域醫學大資料與人工智慧生態大會上，中國工程院院士鍾南山表示，不認同“未來醫生會失業”的說法。“我不認為AI能代替醫生。”鍾南山說，“我們看的不只是病，是病人。患者有思想、情緒、顧慮、期待，這些人文層面的溝通、共情、解釋工作，AI解決不了，它只能提供客觀資料供我們參考評估。一個好的醫生應學AI、懂AI、用AI，把它當作輔助工具，並結合患者實際情況綜合判斷診斷，同時要顧及患者感受，做好溝通。”（科技日報）"
+    },
+    {
+      "id": "5260541",
+      "time": "2026-12-05 15:41:45",
+      "tags": [
+        "行業",
+        "國際"
+      ],
+      "text": "【國產儲能產品海外爆單 儲能產品訂單火到按小時發貨】今年以來，我國儲能產品海外銷售持續火熱。深圳一家儲能企業負責人介紹，“今年是史上賣得最好的，現在我們的產品在歐洲屬於脫銷的狀態，原來我們是按天來排發運物流，但現在我們是按小時來發運的。”記者瞭解到，由於春節期間工廠放假、船期減少，海外客戶通常提前下單，目前，已經有不少企業提前備貨，部分企業明年一季度訂單已經鎖定。資料顯示，今年前三季度全球儲能電池出貨量達779.9GWh（吉瓦時），同比增長73%，出貨量前17名的企業中16家來自中國，合計市場份額超過92%。（央視財經）"
+    },
+    {
+      "id": "5260540",
+      "time": "2026-12-05 15:40:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "【吉林今年將居民供熱室溫標準提高至22℃ 提質不提價】近期，吉林省氣溫持續下降，今天長春的最低氣溫-10℃，下週還會繼續下降。為了保證居民溫暖過冬，從今年起，吉林將居民供熱室溫標準由18℃提高到22℃，長春等8個設區城市和延吉市主城區先行實施。吉林省《城鎮供熱持續提質增效行動方案》裡明確規定“供熱提質不提價”，改造費用不向居民轉嫁。今年，長春市供熱企業累計投入各類資金23億元，推進多項供熱提質工程，補齊低溫點位、管網薄弱環節等短板。（央視新聞）"
+    },
+    {
+      "id": "5260539",
+      "time": "2026-12-05 15:34:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "鴻海：仍需密切關注全球政治和經濟環境波動的影響。"
+    },
+    {
+      "id": "5260538",
+      "time": "2026-12-05 15:33:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦俾路支省官員5日發表宣告說，該省一處採礦專案營地當天發生的恐怖襲擊事件及隨後的交火已造成5人死亡、14人受傷。（新華社）"
+    },
+    {
+      "id": "5260537",
+      "time": "2026-12-05 15:33:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "鴻海：預計整體業績將與當前市場預期基本一致。"
+    },
+    {
+      "id": "5260536",
+      "time": "2026-12-05 15:33:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "鴻海：預計本季度環比和同比均實現強勁增長。"
+    },
+    {
+      "id": "5260535",
+      "time": "2026-12-05 15:33:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "鴻海：預計第四季度人工智慧相關業務將繼續增長。"
+    },
+    {
+      "id": "5260534",
+      "time": "2026-12-05 15:31:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "【阿聯酋“騎士”飛行表演隊抵達珠海】今天，阿聯酋“騎士”飛行表演隊飛抵珠海，參加本屆中國航展。本屆航展，是“騎士”飛行表演隊時隔12年重返珠海，也是表演隊全面換裝的由中國自主研發L-15E高階教練機首次“回孃家”。航展期間，阿聯酋飛行員將駕駛中國飛機，在珠海上空進行特技飛行表演。他們還將與中國空軍八一飛行表演隊、俄羅斯聯邦空天軍“勇士”飛行表演隊同臺展演。"
+    },
+    {
+      "id": "5260533",
+      "time": "2026-12-05 15:31:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "【中美舉辦低碳電力市場發展對話】12月3日至4日，2026冬季中美低碳電力市場發展對話會議在陝西西安舉行。會議期間，中美嘉賓圍繞資料中心等大型負荷快速併網、風電光伏滲透率提升後現貨價格能否支撐長期投資以及跨區域互聯的電力市場設計等關鍵問題分享前沿研究成果與國際實踐經驗。（新華社）"
+    },
+    {
+      "id": "5260532",
+      "time": "2026-12-05 15:30:54",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "鴻海精密11月營收臺幣12608億元，同比增長49.3%，上年同期為臺幣8442.8億元。"
+    },
+    {
+      "id": "5260531",
+      "time": "2026-12-05 15:28:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "【容百集團襄陽（一期）年產20萬噸鈉電正極材料一體化專案開工】據“襄陽釋出”，12月5日，襄陽市委書記彭勇，市委副書記、市長杜海洋到高新區調研重點專案建設工作，並出席容百集團襄陽（一期）年產20萬噸鈉電正極材料一體化專案開工活動，強調要努力打造鈉離子電池正極材料產業高地，培育壯大新能源新材料產業叢集。容百集團襄陽（一期）年產20萬噸鈉電正極材料一體化專案建成後，將補齊襄陽新能源新材料產業鏈上游核心材料的短板，助力襄陽打造全球單體規模最大鈉電正極材料製造基地。"
+    },
+    {
+      "id": "5260530",
+      "time": "2026-12-05 15:27:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦巴里克礦山發生事故致5人死亡。"
+    },
+    {
+      "id": "5260529",
+      "time": "2026-12-05 15:25:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗伊斯蘭革命衛隊稱扣押一艘美軍無人艦艇】當地時間5日，伊朗伊斯蘭革命衛隊海軍宣佈，前一晚，革命衛隊海軍部隊在一次情報與作戰行動中，成功扣押了一艘美國無人艦艇。伊朗革命衛隊表示，此次行動的成功，再次顯示出衛隊海軍在維護伊朗海上安全與主權方面所具備的情報監控能力、作戰警覺性以及全面的戰備狀態。伊朗革命衛隊強調，其在捍衛國家利益與安全的問題上，絕不會有絲毫遲疑。"
+    },
+    {
+      "id": "5260528",
+      "time": "2026-12-05 15:24:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "訊息人士稱，沙烏地阿拉伯將1月份銷往亞洲的阿拉伯輕質原油官方售價定為較阿曼/迪拜均價貼水8美元/桶。"
+    },
+    {
+      "id": "5260527",
+      "time": "2026-12-05 15:23:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "【天山發動機首次亮相】第16屆中國航展現場，“天山”發動機首次亮相。“天山”發動機是我國完全自主正向研製的新一代大推力軍用渦扇發動機，採用整體葉盤、單晶渦輪葉片、全許可權數字控制等先進技術，整體效能達到國際先進水平，是我國航空發動機自主創新發展的重要標誌。"
+    },
+    {
+      "id": "5260526",
+      "time": "2026-12-05 15:16:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦俾路支省首席部長：安全部隊正在開展行動，以確保安全釋放剩餘的約二十多名人質，其中包括少數被劫持的外國人。"
+    },
     {
       "id": "5260525",
       "time": "2026-12-05 15:15:51",
