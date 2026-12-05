@@ -1,7 +1,23 @@
 {
   "date": "2026-12-05",
-  "count": 446,
+  "count": 448,
   "items": [
+    {
+      "id": "mkt:01a24390-c873-7bbc-ad9d-3dab273abfad",
+      "time": "2026-12-05 08:18:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. Justice Department appealed a ruling blocking President Trump's triumphal arch project."
+    },
+    {
+      "id": "5260280",
+      "time": "2026-12-05 08:18:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國司法部就阻止特朗普凱旋門專案的裁決提起上訴。"
+    },
     {
       "id": "5260279",
       "time": "2026-12-05 08:12:09",
