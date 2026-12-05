@@ -1,7 +1,36 @@
 {
   "date": "2026-12-05",
-  "count": 776,
+  "count": 779,
   "items": [
+    {
+      "id": "mkt:01a24502-982f-7bbc-ada0-5bc6b261fe9a",
+      "time": "2026-12-05 15:02:07",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "【Iranian official: U.S. F-16 crashes in apparent friendly-fire incident】A spokesman for Iran’s Khatam al-Anbiya Central Command said a U.S. F-16 fighter jet crashed near the Strait of Hormuz after being hit by a missile fired by another U.S. F-16."
+    },
+    {
+      "id": "5260518",
+      "time": "2026-12-05 15:01:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗哈塔姆·安比亞中央總部發言人表示，一架美軍F-16戰機被另一架美軍F-16戰機擊落。"
+    },
+    {
+      "id": "5260517",
+      "time": "2026-12-05 15:00:51",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【天津市市場監管委：寶坻區疾控中心涉嫌出具不實檢驗檢測報告】從天津市市場監督管理委員會日前釋出的《關於2026年度檢驗檢測機構監督抽查情況的通報》（以下簡稱：《通報》）獲悉，天津市寶坻區疾病預防控制中心（天津市寶坻區衛生監督所）涉嫌在食品領域出具不實檢驗檢測報告，執法部門正在進行後續調查處理。《通報》稱，按照安排，天津市市場監管委在全市組織開展了檢驗檢測機構監督抽查。2026年度共計抽查70家。其中，自然資源檢驗檢測領域3家，生態環境監測領域20家，食品檢驗領域10家，室內空氣甲醛檢測領域5家，建築保溫材料領域5家，消防產品、成品油、勞動防護用品、電池檢驗檢測領域共12家，其他領域10家，國家級檢驗檢測機構5家。（澎湃）"
+    },
     {
       "id": "mkt:01a24500-0fd5-7bbc-ada0-57db071d0fe9",
       "time": "2026-12-05 14:59:21",
