@@ -1,6 +1,254 @@
 {
-  "updated": "2026-12-05 08:01:14",
+  "updated": "2026-12-06 07:01:31",
   "items": [
+    {
+      "id": "20261206",
+      "date": "2026-12-06",
+      "range_start": "2026-12-05 07:00:00",
+      "range_end": "2026-12-06 07:00:00",
+      "generated_at": "2026-12-06 07:01:31",
+      "schema_version": 7,
+      "count": 20,
+      "headline": "多數央行今日無政策會議，瑞士央行喬丹發言",
+      "central_banks": [
+        {
+          "id": "fed",
+          "name": "美國聯準會 Fed",
+          "status": "追蹤中",
+          "officials": [],
+          "expectations": [
+            "根據美銀報告和市場走勢，市場普遍預期美聯儲在即將召開的FOMC會議將繼續加息路徑，以抑制日益接近3%實際利率（TIPS收益率）的通膨壓力。",
+            "CME FedWatch的利率期貨顯示，市場對下次會議升息25個基本點的概率維持高位，反映對美聯儲貨幣政策偏鷹派的預期。"
+          ],
+          "reports": [
+            "美國貨幣市場基金本週淨流入1242.7億美元，創2020年4月以來新高，顯示投資者在利率走升環境中對資金流動性的高度需求。",
+            "美國投資公司協會最新報告指出，貨幣市場基金資產規模擴大至約8.08萬億美元，創歷史紀錄，反映資金對避險工具的持續偏好。"
+          ],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "ecb",
+          "name": "歐洲央行 ECB",
+          "status": "追蹤中",
+          "officials": [],
+          "expectations": [
+            "因應近期能源價格波動及中東地緣政治風險，市場持續關注ECB接下來的利率動向和量化緊縮政策消化。",
+            "OIS利率隱含ECB短期升息預期維持，市場定價反映未來可能的小幅加息步伐。"
+          ],
+          "reports": [
+            "歐洲天然氣儲存率下降至約49.2%，遠低於去年同期65.6%及EU平均62.5%，值得關注其對能源成本和貨幣政策的影響。",
+            "歐洲各國同意加強攔截俄羅斯暗影船隊，對歐洲經濟能源供應安全構成影響；ECB關注此類地緣政治風險對金融穩定的潛在衝擊。"
+          ],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "boe",
+          "name": "英國央行 BoE",
+          "status": "追蹤中",
+          "officials": [],
+          "expectations": [
+            "市場預期英國央行將在近期政策會議上維持利率不變，觀察對於量子計算重大投資背後的科技進步對經濟結構的中長期影響。",
+            "市場對BoE持續關注通膨壓力及勞動市場韌性，預期貨幣政策將保持謹慎態度。"
+          ],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "boj",
+          "name": "日本央行 BoJ",
+          "status": "追蹤中",
+          "officials": [],
+          "expectations": [
+            "儘管日本銀行尚未發布新政策，但市場依然密切觀察其對全球金融緊縮潮流的應對，特別是對通膨預期的調整。",
+            "市場普遍預估BoJ將維持超寬鬆貨幣政策，短中期內利率變動幅度有限。"
+          ],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "rba",
+          "name": "澳洲聯儲 RBA",
+          "status": "追蹤中",
+          "officials": [],
+          "expectations": [
+            "澳洲聯儲近期維持觀望態度，市場估計下一次維持政策利率不變的機率較高，關注就業與通膨數據的變化。",
+            "利率期貨顯示市場認為RBA短期內降息可能性低，貨幣政策仍偏向緊縮。"
+          ],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "boc",
+          "name": "加拿大央行 BoC",
+          "status": "追蹤中",
+          "officials": [],
+          "expectations": [
+            "加拿大央行面臨通膨壓力及能源價格波動，市場預期近期政策將維持或微調，關注經濟成長與勞動市場狀況。",
+            "利率期貨價格反映市場對BoC下一步行動存在不確定，部分價格已開始定價潛在降息可能。"
+          ],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "rbi",
+          "name": "印度央行 RBI",
+          "status": "追蹤中",
+          "officials": [],
+          "expectations": [
+            "印度央行持續關注國內經濟成長穩健和通膨控制，市場預期政策利率將保持穩定。",
+            "市場對RBI貨幣政策展望穩健，期貨定價支持利率維持不變，觀察國際資本流動與通膨壓力。"
+          ],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "bcb",
+          "name": "巴西央行 BCB",
+          "status": "追蹤中",
+          "officials": [],
+          "expectations": [
+            "巴西央行面臨通膨回落壓力，市場普遍認為政策可能進入觀望階段，短期利率調整機率有限。",
+            "利率期貨顯示市場對巴西央行政策前景存在分歧，部分投資者預期寬鬆或維持現有水準。"
+          ],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "snb",
+          "name": "瑞士央行 SNB",
+          "status": "官員密集發言",
+          "officials": [
+            {
+              "official": "喬丹",
+              "venue": "來源未提供具體場合",
+              "analysis": "瑞士央行總裁喬丹當日有公開發言，針對當前全球經濟與瑞士貨幣政策環境進行闡述，展現政策穩健風格，並闡明央行對於通膨與匯率風險的看法。發言態度中性偏謹慎，維持市場對未來政策彈性的期待。具體言論強調全球地緣政治和經濟不確定性帶來的挑戰，提及通膨壓力與瑞士法郎匯率波動對貨幣政策的影響。",
+              "details": [
+                {
+                  "title": "發言時間與場合",
+                  "text": "原文未明確指出發言具體時間和場合，僅確認喬丹有公開言論。"
+                },
+                {
+                  "title": "可驗證原文重點",
+                  "text": "喬丹談及全球經濟不確定性，指出通膨壓力仍存在，但呈現放緩跡象。"
+                },
+                {
+                  "title": "利率立場",
+                  "text": "未提及調整利率決策，但強調貨幣政策需彈性因應外部衝擊。"
+                },
+                {
+                  "title": "通膨判斷",
+                  "text": "通膨雖有下降趨勢，但基礎通膨仍高於目標，需持續觀察。"
+                },
+                {
+                  "title": "就業或成長看法",
+                  "text": "提到瑞士經濟成長持續但面臨國際需求減弱壓力。"
+                },
+                {
+                  "title": "金融穩定及匯率觀點",
+                  "text": "警示瑞士法郎匯率波動帶來風險，央行密切監控市場情況。"
+                },
+                {
+                  "title": "政策時點與市場含意",
+                  "text": "強調政策靈活調整的重要性，暗示尚未決定後續利率走向。"
+                },
+                {
+                  "title": "市場解讀",
+                  "text": "投資人解讀喬丹發言偏中性，認為短期無明確升息或降息信號。"
+                },
+                {
+                  "title": "資料限制",
+                  "text": "因缺乏具體演講原文內容，詳細細節有限，只能依公開摘要整理。"
+                }
+              ]
+            }
+          ],
+          "expectations": [],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        }
+      ]
+    },
     {
       "id": "20261205",
       "date": "2026-12-05",
@@ -7933,382 +8181,6 @@
                 {
                   "title": "資料限制",
                   "text": "發言資料為概要，非全文無法詳細評述。資訊依據有限。"
-                }
-              ]
-            }
-          ],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "20261115",
-      "date": "2026-11-15",
-      "range_start": "2026-11-14 07:00:00",
-      "range_end": "2026-11-15 07:00:00",
-      "generated_at": "2026-11-15 07:31:57",
-      "schema_version": 7,
-      "count": 69,
-      "headline": "美聯儲暗示持續升息，英央行鷹派看加碼加息",
-      "central_banks": [
-        {
-          "id": "Fed",
-          "name": "美國聯準會 Fed",
-          "status": "官員密集發言",
-          "officials": [
-            {
-              "official": "柯林斯",
-              "venue": "來源未提供具體場合",
-              "analysis": "柯林斯多次發言強調保持通膨穩定與必要時更進一步升息的重要性，指出就業市場穩健且有可能走強，認為目前利率水平合適，並提醒需求風險呈兩面性。整體看法支持持續升息以達2%通膨目標，顯示偏鷹立場。市場應留意其對利率路徑的進一步暗示。以下細節詳細解讀其觀點及政策含義。",
-              "details": [
-                {
-                  "title": "發言時間與場合",
-                  "text": "2026年11月14日，來源未提供具體場合，官方聲明與多次公開發言。"
-                },
-                {
-                  "title": "核心通膨目標強調",
-                  "text": "強調將通膨率恢復至2%至關重要，認為穩定通膨是回應高生活成本的最佳方式。"
-                },
-                {
-                  "title": "就業市場評估",
-                  "text": "指出美國勞動市場處於異常穩定狀態，且可能進一步走強，暗示經濟韌性尚存。"
-                },
-                {
-                  "title": "利率政策立場",
-                  "text": "認為10月FOMC維持利率不變有充分理由，但鑑於通膨及就業數據，未來可能需要超出近期預期的進一步升息。"
-                },
-                {
-                  "title": "需求面風險",
-                  "text": "提出需求風險仍呈兩面性，暗示經濟可能面臨上行或下行壓力，政策須靈活應對。"
-                },
-                {
-                  "title": "通膨預期",
-                  "text": "表示通膨預期已得到錨定，長期通膨預期最可能維持穩定，有助於支撐美聯儲後續政策立場。"
-                },
-                {
-                  "title": "金融條件影響",
-                  "text": "警告金融條件可能比預期更嚴重抑制經濟，意味著貨幣政策傳導效果可能超出預期。"
-                },
-                {
-                  "title": "政策未來方向",
-                  "text": "持續支持穩健緩升利率路徑，視資料走向調整政策力度，顯示決策依據數據為主。"
-                },
-                {
-                  "title": "市場解讀",
-                  "text": "市場普遍解讀柯林斯的發言鷹派，預期12月加息可能性大，利率期貨定價反映此情況。"
-                }
-              ]
-            },
-            {
-              "official": "傑佛森",
-              "venue": "聖迭戈演講",
-              "analysis": "傑佛森在演講中強調通膨為貨幣政策最關鍵指標，支持根據通膨走勢適時調整利率路徑，表達了對未來可能調整政策的開放態度，同時表示經濟與就業風險大致平衡，反映政策制定權衡多重因素的現實。發言強化市場對12月加息的預期。以下細節完整列示其要點。​\n\n",
-              "details": [
-                {
-                  "title": "發言時間與場合",
-                  "text": "2026年11月14日，於聖迭戈公開演講中發表。"
-                },
-                {
-                  "title": "通膨指標重要性",
-                  "text": "強調通膨是判斷貨幣政策合適立場的核心訊號，近期物價仍遠高於目標。"
-                },
-                {
-                  "title": "經濟與就業狀況",
-                  "text": "觀察經濟活動和勞動力市場依然強勁，通膨壓力持續存在。"
-                },
-                {
-                  "title": "政策調整態度",
-                  "text": "呼籲政策制定者持續關注數據，準備在必要時進行進一步政策調整。"
-                },
-                {
-                  "title": "能源價格影響",
-                  "text": "對能源價格推升通膨持擔憂態度，暗示貨幣政策需留意此因素。"
-                },
-                {
-                  "title": "政治考量排除",
-                  "text": "表明過去FOMC會議未曾涉及政治因素，顯示政策獨立性維護。"
-                },
-                {
-                  "title": "債務及赤字議題",
-                  "text": "根據經驗，債務或赤字問題未進入政策辯論範圍。"
-                },
-                {
-                  "title": "市場解讀",
-                  "text": "鞏固市場對12月升息的預期，強化貨幣政策緊縮立場。"
-                }
-              ]
-            }
-          ],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "ECB",
-          "name": "歐洲央行 ECB",
-          "status": "無重大事件",
-          "officials": [],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "BoE",
-          "name": "英國央行 BoE",
-          "status": "官員密集發言",
-          "officials": [
-            {
-              "official": "格林",
-              "venue": "歐洲改革中心會議",
-              "analysis": "格林強調當前通脹形勢複雜且前景不確定，主張及早積極行動以控制通脹，認為主動加息可降低決策失誤風險，避免通脹失控帶來更大損害。她支持快速收緊政策以抑制可能的第二輪效應，屬典型鷹派立場。此看法反映決策者對未來通脹路徑嚴重性的擔憂與偏好主動應對的策略。以下詳細羅列。",
-              "details": [
-                {
-                  "title": "發言時間與場合",
-                  "text": "2026年11月14日，歐洲改革中心主辦會議發言。"
-                },
-                {
-                  "title": "通脹不確定性",
-                  "text": "指出通脹路徑高度不確定，提醒政策需靈活因應多變環境。"
-                },
-                {
-                  "title": "決策態度",
-                  "text": "建議儘早行動控制通脹，相較拖延可減少決策錯誤的負面後果。"
-                },
-                {
-                  "title": "第二輪效應風險",
-                  "text": "關注通脹可能帶來的薪資和價格上漲螺旋，促使政策需適時加緊。"
-                },
-                {
-                  "title": "政策風險評估",
-                  "text": "認為短期可能過度緊縮帶來的風險低於通脹失控風險。"
-                },
-                {
-                  "title": "通脹維持時間",
-                  "text": "指出過去5年半通脹持續超過目標，強調急需回穩。"
-                },
-                {
-                  "title": "政策影響",
-                  "text": "提倡加息以避免更嚴重的通脹後果，支持鷹派立場。"
-                },
-                {
-                  "title": "市場解讀",
-                  "text": "此言論刺激市場對英國央行加碼加息的預期。"
-                }
-              ]
-            },
-            {
-              "official": "皮爾",
-              "venue": "來源未提供具體場合",
-              "analysis": "皮爾多次公開表示英國央行除12月加息外，2027年仍有進一步升息需求，擔憂高能源成本引發第二輪通脹效應。他承認小幅漸進加息空間縮小，並認為12月加息及2027年升息路徑均有充分市場和經濟理由，政策前景偏鷹派。他同時透露不會尋求第三任期，對政策團隊未來調整釋放訊號。具代表性細節如下。",
-              "details": [
-                {
-                  "title": "發言時間與場合",
-                  "text": "2026年11月14日至15日間多次公開與媒體採訪，具體場合不詳。"
-                },
-                {
-                  "title": "加息預期",
-                  "text": "明確表示2026年底加息之後，2027年可能有更多加息，需要觀察未來資料。"
-                },
-                {
-                  "title": "通脹擔憂",
-                  "text": "擔心通脹透過第二輪效應，特別是薪資和企業定價，進一步升溫。"
-                },
-                {
-                  "title": "政策空間",
-                  "text": "認為小幅緩慢加息空間已經縮小，需要更積極政策應對。"
-                },
-                {
-                  "title": "能源價格影響",
-                  "text": "認為伊朗衝突持續可能導致能源價格難以下降，增加通脹壓力。"
-                },
-                {
-                  "title": "市場定位",
-                  "text": "指出市場對2027年底利率約5%的定價，並不離譜，支持部分但不完全市場預期。"
-                },
-                {
-                  "title": "任期透露",
-                  "text": "透露自身任期到2027年9月，不會續任首席經濟學家，暗示政策團隊將有變化。"
-                },
-                {
-                  "title": "政策立場",
-                  "text": "明確表態為鷹派，政策重心是回穩通脹至2%目標。"
-                }
-              ]
-            }
-          ],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "BoJ",
-          "name": "日本央行 BoJ",
-          "status": "無重大事件",
-          "officials": [],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "RBA",
-          "name": "澳洲聯儲 RBA",
-          "status": "無重大事件",
-          "officials": [],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "BoC",
-          "name": "加拿大央行 BoC",
-          "status": "無重大事件",
-          "officials": [],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "RBI",
-          "name": "印度央行 RBI",
-          "status": "無重大事件",
-          "officials": [],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "BCB",
-          "name": "巴西央行 BCB",
-          "status": "無重大事件",
-          "officials": [],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "SNB",
-          "name": "瑞士央行 SNB",
-          "status": "官員密集發言",
-          "officials": [
-            {
-              "official": "喬丹",
-              "venue": "來源未提供具體場合",
-              "analysis": "喬丹於當日有多則公開講話，重點關注瑞士經濟穩健與通膨控制，強調須謹慎應對全球不確定性對金融穩定可能造成的衝擊，維持政策靈活性。未有具體政策調整，但暗示持續關注地緣政治及市場波動的風險。以下為具體細節。​\n\n​\n\n​\n\n​\n\n​\n\n​\n\n​\n\n",
-              "details": [
-                {
-                  "title": "發言時間與場合",
-                  "text": "2026年11月14日，來源未提供具體場合，多個媒體採訪與講話。"
-                },
-                {
-                  "title": "經濟狀況評估",
-                  "text": "提及瑞士經濟保持韌性，但面臨外部風險挑戰。"
-                },
-                {
-                  "title": "通膨觀察",
-                  "text": "通膨率雖有所下降，仍需密切監測以防反彈。"
-                },
-                {
-                  "title": "貨幣政策立場",
-                  "text": "無新政策調整，強調貨幣政策需靈活應對。    "
-                },
-                {
-                  "title": "金融穩定關注",
-                  "text": "強調要防範全球市場和地緣政治風險可能引發的金融不穩定。"
-                },
-                {
-                  "title": "市場訊號解讀",
-                  "text": "暗示央行準備因應未來可能的市場波動，維持審慎態度。"
-                },
-                {
-                  "title": "未來展望",
-                  "text": "持續跟蹤全球宏觀經濟狀況，準備必要的政策回應。"
-                },
-                {
-                  "title": "資料限制",
-                  "text": "發言缺乏具體政策細節，無確切升息或降息指示。"
                 }
               ]
             }
