@@ -1,7 +1,858 @@
 {
   "date": "2026-12-06",
-  "count": 23,
+  "count": 121,
   "items": [
+    {
+      "id": "5261155",
+      "time": "2026-12-06 06:29:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "法國極右翼總統候選人勒龐：我常常對德國態度強硬，尤其是在軍事合作方面。他們確實牽著我們的鼻子走，飛機、坦克、採購。我們的領導人也不想看清現實，因為他們被法德夥伴關係矇蔽了雙眼，在這個問題上自欺欺人。"
+    },
+    {
+      "id": "5261154",
+      "time": "2026-12-06 06:28:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "法國極右翼總統候選人勒龐：我認為大家都對德國的重新武裝有所擔憂。如果德國重新武裝曾面臨限制，那是有原因的。我並非說這些原因應永遠存在。我認為，到了某個時候，圍繞德國的限制肯定將不再必要。但二戰結束後，各方明確認定德國不應重新武裝。德國本身是和平主義國家，它自己也不想武裝自己。它正在改變立場。我們將拭目以待結果如何。"
+    },
+    {
+      "id": "5261153",
+      "time": "2026-12-06 06:26:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "五角大樓審計長：國防法案中需要450億美元用於彈藥採購。"
+    },
+    {
+      "id": "5261152",
+      "time": "2026-12-06 06:23:51",
+      "tags": [
+        "行業",
+        "焦點",
+        "國際"
+      ],
+      "text": "五角大樓審計長：伊朗戰事迄今耗資約480億美元。"
+    },
+    {
+      "id": "5261151",
+      "time": "2026-12-06 06:16:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "【英歐破鏡重圓難】英國是否要重回歐盟，成為當前全球關注的熱點話題之一。在近日舉行的第二次英歐峰會上，英國與歐盟宣佈在貿易、碳排放、安全防務、青年交流等領域達成72項共識。歐盟委員會主席馮德萊恩稱，這標誌著英歐關係的“轉折點”。英國首相伯納姆更藉此契機，呼籲英國社會就英歐長期關係方向展開辯論，重返歐盟正是可供探討的方向之一。此舉也讓“脫歐、悔脫歐、再入歐”的政治鏈條第一次有了現實輪廓。"
+    },
+    {
+      "id": "5261150",
+      "time": "2026-12-06 06:14:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國防部長赫格塞思：我們擁有大量潛艇，正如總統所指出的，它們是世界上最好的，領先任何對手10年。但我們需要更多潛艇，而且需要更快地獲得，我們的盟友也是如此。"
+    },
+    {
+      "id": "5261149",
+      "time": "2026-12-06 06:14:26",
+      "tags": [
+        "公司"
+      ],
+      "text": "波音防務執行長：新“空軍一號”將“在我們能儘快準備好時”交付。"
+    },
+    {
+      "id": "5261148",
+      "time": "2026-12-06 06:13:06",
+      "tags": [
+        "公司"
+      ],
+      "text": "波音防務執行長：PAC-3導引頭產量18個月內增長70%。"
+    },
+    {
+      "id": "5261147",
+      "time": "2026-12-06 06:12:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國眾議員帕內塔表示，民主黨認為國防補充撥款規模將在650億至1000億美元之間。"
+    },
+    {
+      "id": "5261146",
+      "time": "2026-12-06 06:11:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國防部長赫格塞思：去年我論述了為什麼特朗普總統而非新保守派或國家安全建制派才是羅納德·里根遺產的真正繼承者。過去這一年，我們已經證明了這一點。"
+    },
+    {
+      "id": "5261145",
+      "time": "2026-12-06 06:07:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國防部長赫格塞思談伊朗：伊朗已在軍事上被摧毀，如今正遭受經濟扼制。這是一次歷史性行動，也是一道鐵桶般的封鎖。"
+    },
+    {
+      "id": "5261144",
+      "time": "2026-12-06 05:58:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門胡塞武裝軍事發言人：沙特部隊過去24小時內發動了91次空襲和導彈打擊，目標包括薩那及另外10個省的民用設施。"
+    },
+    {
+      "id": "5261143",
+      "time": "2026-12-06 05:57:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "【沙特、埃及、巴基斯坦、土耳其四國外長多哈會晤，支援巴卡調解並呼籲緩和地區緊張】巴基斯坦外交部週六釋出的聯合宣告稱，沙烏地阿拉伯、埃及、巴基斯坦和土耳其四國外長在多哈舉行會議，重申支援由巴基斯坦和卡達主導的調解努力。外長們呼籲緩和地區緊張局勢，尋求尊重地區國家安全關切、主權和獨立的外交解決方案。"
+    },
+    {
+      "id": "5261142",
+      "time": "2026-12-06 05:56:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：在多哈論壇間隙會見了沙特外交大臣費薩爾·本·法爾漢親王。"
+    },
+    {
+      "id": "5261141",
+      "time": "2026-12-06 05:56:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "【黎總理：抗議活動致80餘名軍警受傷，相關暴力屬於戰爭行為】黎巴嫩總理薩拉姆表示，在近期伊朗支援的真主黨支持者發起的抗議活動中，超過80名軍隊和安全人員受傷。“不要讓任何人告訴我們這是和平抗議，”薩拉姆說，並將暴力行為形容為戰爭行為。自週二以來，真主黨支持者一直在抗議政府決定將一起涉及13人被控為該組織走私爆炸物的案件移交法院審理。"
+    },
+    {
+      "id": "5261140",
+      "time": "2026-12-06 05:54:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍公佈影片，顯示胡塞武裝用於襲擊利雅得的一處彈道導彈發射裝置被摧毀。"
+    },
+    {
+      "id": "mkt:01a24831-b7e1-7bbc-ada5-220313f2465b",
+      "time": "2026-12-06 05:52:27",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Stones and bottles thrown at Venezuelan opposition leader Machado’s convoy; no injuries reported】Stones and bottles were thrown at opposition leader María Corina Machado’s convoy in western Venezuela on Saturday, witnesses said. No injuries were reported, and the convoy continued to a religious shrine in Guanare, Portuguesa state. It was the first public security threat against an opposition figure since Machado returned to Venezuela in October. The Communications Ministry did not immediately respond to questions about whether the government knew of the incident or had taken steps to protect her."
+    },
+    {
+      "id": "5261139",
+      "time": "2026-12-06 05:52:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：就在不久前，2009年胡德堡慘案中殘忍的兇手尼達爾·馬利克·哈桑，在得克薩斯州胡德堡軍事基地被行刑隊執行槍決。這是正義的裁決。哈桑在那起可怕的事件中奪走13條鮮活生命，其中包括一名孕婦和她腹中的孩子，另有30人重傷。這名暴恐分子的惡行帶來無盡悲痛，摧毀了眾多家庭。在我的領導下，美國絕不會成為殘忍殺害、襲擊無辜美國人的恐怖分子的避風港。"
+    },
+    {
+      "id": "5261138",
+      "time": "2026-12-06 05:50:18",
+      "tags": [
+        "公司"
+      ],
+      "text": "【英國政府選定Quantinuum推進容錯量子計算】全棧量子計算龍頭企業Quantinuum今日宣佈，英國政府已向其授予合同，在英國搭建量子計算開發平臺。該專案是英國打造本土大規模容錯量子計算機的第一步，也是英國政府最高20億英鎊量子技術投入計劃的一部分。這套開發平臺將搭建測試臺，採用支撐Quantinuum大型商用裝置、包括全球精度最高的量子計算機Helios在內的成熟離子阱架構。Quantinuum、Nu Quantum、Riverlane將整合量子硬體與糾錯技術，共同完成測試臺開發。為支撐專案，Quantinuum計劃擴大在英國的研發工作，該公司目前在倫敦、劍橋、牛津已有超過200名員工。"
+    },
+    {
+      "id": "mkt:01a2482f-62e7-7bbc-ada5-182858c9fea3",
+      "time": "2026-12-06 05:49:54",
+      "tags": [
+        "MKT News",
+        "S&P500",
+        "Impact bullish",
+        "XAUUSD",
+        "Impact bearish",
+        "DXY"
+      ],
+      "text": "Iraq’s prime minister and Syria’s president stressed the importance of strengthening cooperation to ease tensions and prevent conflict, the Iraqi government said."
+    },
+    {
+      "id": "mkt:01a2482f-0551-7bbc-ada5-10e17495606f",
+      "time": "2026-12-06 05:49:30",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Former Israeli Prime Minister Yair Lapid: Our shared task is to quickly form a government led by Eisenkot to advance reforms in Israel."
+    },
+    {
+      "id": "5261137",
+      "time": "2026-12-06 05:48:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿波羅全球管理同意支付5800萬美元，了結指控該機構不當承擔創始人相關潛在個人稅負的訴訟。"
+    },
+    {
+      "id": "5261136",
+      "time": "2026-12-06 05:40:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國調查F-16戰機在伊朗附近墜毀是否為友軍火力所致】據知情美國官員透露，美國正在調查上週五在霍爾木茲海峽附近墜毀的F-16戰機是否是被友軍火力擊落。事件仍在調查中，飛行員已經安全獲救。部分官員稱，除友軍誤擊外，其他可能性也還在排查。知情人士稱，美方同時在核查執行救援任務的“薩羅尼克海盜”無人艇的情況。伊朗伊斯蘭革命衛隊宣稱俘獲了這艘艇，其關聯社交賬號還發布影片，聲稱展示了繳獲該艇的畫面。這一說法令人擔憂敏感技術是否落入對手手中。"
+    },
+    {
+      "id": "5261133",
+      "time": "2026-12-06 05:39:36",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美方正在調查伊朗附近墜毀的F-16戰機是否遭友軍火力擊中。"
+    },
+    {
+      "id": "5261131",
+      "time": "2026-12-06 05:37:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "本週加密貨幣市場爆倉金額超過90億美元。其中，多頭爆倉69億美元，空頭爆倉22億美元。"
+    },
+    {
+      "id": "mkt:01a24823-a20c-7bbc-ada5-0cf37a86e1c5",
+      "time": "2026-12-06 05:37:04",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "South Korea’s semiconductor exports to Vietnam totaled $24.6 bln last year, or 14.2% of its total, according to the Korea Institute for Industrial Economics & Trade. Exports to Malaysia were $5 bln (2.9%), India $3.2 bln (1.9%) and the Philippines $3 bln (1.7%)."
+    },
+    {
+      "id": "5261128",
+      "time": "2026-12-06 05:31:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "【特斯拉與英特爾磋商AI晶片代工，作為Terafab專案應急方案】特斯拉已與英特爾就由英特爾代工其AI晶片事宜進行磋商，此舉是為Terafab無法滿足馬斯克的激進時間表而準備的應急方案。這一SpaceX與特斯拉的合資專案目標是在明年年中實現試生產，但晶片工廠的建設通常需要三到五年。"
+    },
+    {
+      "id": "mkt:01a2481a-5b48-7bbc-ada5-000ece2851d3",
+      "time": "2026-12-06 05:26:56",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran’s Mehr News Agency reported that the foreign ministers of Pakistan, Saudi Arabia, Turkey and Egypt met in Doha to discuss easing tensions."
+    },
+    {
+      "id": "5261119",
+      "time": "2026-12-06 05:21:08",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【國產儲能產品走俏海外 訂單按小時排程發貨】臨近年底，廣東深圳儲能企業迎來集中出貨高峰，便攜儲能、家庭儲能產品在歐洲、北美等市場持續熱銷，部分品類出現脫銷。火熱行情快速傳導至生產端，企業滿負荷運轉、兩班倒趕交付，部分企業訂單已排至明年一季度。在深圳一家儲能企業的物流區，一批便攜儲能產品正集中裝車，趕最近的船期發往海外。這是客戶在原訂單交付後追加的補貨單，這樣的加急發貨近期已成常態。華寶新能產品中心高階總監謝紅偉介紹，今年是公司歷史上銷售最好的年份，核心市場歐洲已處於脫銷狀態，物流發運節奏從原來的按天排班，收緊到按小時排程，這批貨物將直達鹽田港，發往德國。（央視財經）"
+    },
+    {
+      "id": "mkt:01a24814-8ccc-7bbc-ada4-fbe2fdf8573e",
+      "time": "2026-12-06 05:20:35",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "A Google GEMINI API technologist said software is rapidly shifting from productivity-focused infrastructure to consumer entertainment centered on experiences and emotional value, likely one of the biggest shifts of 2027."
+    },
+    {
+      "id": "5261115",
+      "time": "2026-12-06 05:16:55",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【以軍總參謀長立場轉變，支援條件有利時美以聯合打擊伊朗】以軍總參謀長埃亞爾·扎米爾已改變對重啟對伊朗軍事行動的立場，目前支援在作戰條件有利的情況下實施美以聯合打擊。扎米爾認為以色列敏感的政治局勢不應再決定軍事行動的時機。他的支援仍以美國參與為前提。以色列高階安全官員已形成共識，軍事情報局局長什洛米·賓德爾、摩薩德局長羅曼·戈夫曼和空軍司令奧梅爾·蒂什勒也支援聯合打擊。訊息人士稱，扎米爾曾在以色列選舉前提出擔憂，認為擬議的軍事行動可能在政治敏感時期引發與伊朗的對峙。"
+    },
+    {
+      "id": "5261109",
+      "time": "2026-12-06 05:13:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "SpaceX：獵鷹9號一級火箭已在無人回收船上著陸。"
+    },
+    {
+      "id": "5261108",
+      "time": "2026-12-06 05:09:29",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "澳大利亞財政部長查默斯表示，澳大利亞將於12月11日釋出年中經濟與財政展望預算更新。"
+    },
+    {
+      "id": "5261105",
+      "time": "2026-12-06 05:05:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國防長赫格塞思：伊朗在軍事上已被摧毀，目前正承受巨大的經濟壓力。美軍將繼續增強自身實力，以便在華盛頓選擇的任何時間和地點發動毀滅性打擊。"
+    },
+    {
+      "id": "mkt:01a24805-45a0-7bbc-ada4-f454a23f9193",
+      "time": "2026-12-06 05:03:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Hegseth urges Congress to approve $1.5 trillion defense budget】Defense Secretary Hegseth urged Congress to approve President Trump’s proposed $1.5 trillion defense budget at the Reagan National Defense Forum. U.S. government funding runs out in less than a week, while Republicans set to lose power in a month have taken no action to advance the plan. Hegseth said U.S. military strength was unmatched but would not be used to pursue unconstrained foreign policy detached from national interests, calling that approach a betrayal of public trust."
+    },
+    {
+      "id": "5261098",
+      "time": "2026-12-06 04:50:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國防部長赫格塞思：美國軍事實力確實無可匹敵，但我們不會用它來推行脫離國家利益、不受約束的外交政策。這種愚蠢做法違背了美國人民的信任。"
+    },
+    {
+      "id": "5261097",
+      "time": "2026-12-06 04:41:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "【真主黨支持者連日抗議 黎巴嫩總統呼籲各方保持克制】12月4日，黎巴嫩總統奧恩就連日來的街頭抗議活動呼籲各方保持克制，強調透過合作與民族團結幫助國家渡過當前困難時期。1日起，黎巴嫩真主黨支持者在首都貝魯特及其他地區舉行抗議活動，反對黎巴嫩內閣將一起涉及黎真主黨的爆炸物運輸案移交司法委員會審理。黎真主黨稱這批爆炸物原計劃用於打擊黎南部的以色列軍隊，要求政府歸還查獲物資並釋放被捕人員。（新華社）"
+    },
+    {
+      "id": "5261096",
+      "time": "2026-12-06 04:35:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以色列北部發生槍擊事件 至少5人受傷】當地時間5日，據以色列急救組織訊息稱，以色列北部城市拿撒勒附近的60號公路當天發生一起槍擊事件，一輛汽車遭到槍擊，造成車內5人受傷。以色列警方隨後封鎖拿撒勒附近60號公路路段並搜捕嫌疑人。另據以色列方面訊息，除上述事件外，拿撒勒市內也發生槍擊事件。 （央視新聞）"
+    },
+    {
+      "id": "mkt:01a247e9-8bd2-7bbc-ada4-ea7bc9cd5f1f",
+      "time": "2026-12-06 04:33:37",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【At least 5 injured in shootings in northern Israel】At least five people were injured when a car came under fire on Highway 60 near Nazareth in northern Israel on the 5th, according to an Israeli emergency service. Police closed the road near Nazareth and searched for the suspect. A separate shooting was reported in the city."
+    },
+    {
+      "id": "5261085",
+      "time": "2026-12-06 04:16:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊拉克政府宣告：伊拉克總理與敘利亞總統強調，應加強合作以緩解局勢升級和緊張。"
+    },
+    {
+      "id": "mkt:01a247d9-07a4-7bbc-ada4-e1fcf7001076",
+      "time": "2026-12-06 04:15:35",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraq’s Security Media Cell chief: The prime minister’s directive on refugees’ return is a national commitment."
+    },
+    {
+      "id": "mkt:01a247d7-b9c0-7bbc-ada4-df7810c91e74",
+      "time": "2026-12-06 04:14:09",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "EURUSD",
+        "Impact bearish"
+      ],
+      "text": "【German gas storage falls below 50%, well under year-earlier level】German gas storage is about 49.2%, compared with 65.6% a year earlier and an EU average of 62.5%, data from Gas Infrastructure Europe show. Analysts say higher gas prices amid the Middle East conflict have slowed Germany’s summer storage refill. EU storage overall is also below year-earlier levels. Germany’s Federal Network Agency said it was closely monitoring storage, which is well below the seasonal norm, but added that imports remain stable and the decline does not signal a supply shortage."
+    },
+    {
+      "id": "mkt:01a247d6-3084-7bbc-ada4-d6f04363a555",
+      "time": "2026-12-06 04:12:28",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Fort Hood shooter executed】The U.S. military said on Dec. 5 local time that Nidal Hasan, the gunman in the Fort Hood shooting, had been executed, marking the military’s first execution since 1961. Hasan, then a U.S. Army psychiatrist, opened fire at the base in November 2009, killing 13 people and wounding more than 30."
+    },
+    {
+      "id": "5261083",
+      "time": "2026-12-06 04:12:10",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【德國天然氣儲備率跌破50% 明顯低於往年同期水平】當地時間12月5日，歐洲天然氣基礎設施協會公佈的資料顯示，德國天然氣儲備率已降至約49.2%，明顯低於去年同期的65.6%，也低於目前歐盟62.5%的平均水平。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a247c9-8aed-7bbc-ada4-ca93da8c3bec",
+      "time": "2026-12-06 03:58:40",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraq’s foreign minister reiterated to his Saudi counterpart that Iraq rejects the use of its territory as a launchpad for any attacks."
+    },
+    {
+      "id": "mkt:01a247c9-3cd9-7bbc-ada4-c2dc2f1faf32",
+      "time": "2026-12-06 03:58:20",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraq’s foreign minister briefed his Saudi counterpart on government measures to strengthen state authority."
+    },
+    {
+      "id": "mkt:01a247bd-b545-7bbc-ada4-b8a2d1b2875e",
+      "time": "2026-12-06 03:45:44",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "CENTCOM: The destroyer John Paul Jones transited the Arabian Sea in support of military operations in the Middle East."
+    },
+    {
+      "id": "5261073",
+      "time": "2026-12-06 03:44:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴里克：正在努力確保所有剩餘人員的安全。"
+    },
+    {
+      "id": "5261072",
+      "time": "2026-12-06 03:44:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴里克暫停了雷科迪克的所有作業。"
+    },
+    {
+      "id": "5261071",
+      "time": "2026-12-06 03:44:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "巴里克公司證實，雷科迪克襲擊事件造成人員傷亡。"
+    },
+    {
+      "id": "5261070",
+      "time": "2026-12-06 03:43:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國中央司令部：約翰·保羅·瓊斯號驅逐艦穿越阿拉伯海，支援中東地區的軍事行動。"
+    },
+    {
+      "id": "5261066",
+      "time": "2026-12-06 03:33:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗：五艘油輪在霍爾木茲海峽以東海域發生爆炸】當地時間12月5日晚，伊朗伊斯蘭革命衛隊海軍表示，當晚在霍爾木茲海峽以東海域，五艘油輪發生爆炸並起火。伊朗伊斯蘭革命衛隊海軍稱，這些油輪此前存在多項違規行為，包括非法運輸原油、使用未經授權的航線，以及將貨物轉運至大型船舶。這些油輪透過關閉定位系統並藉助夜色掩護，試圖經由未經授權的南部航線秘密運輸原油。在霍爾木茲海峽東部海域進行“船對船”轉運作業時，發生了爆炸並起火。（央視新聞）"
+    },
+    {
+      "id": "5261065",
+      "time": "2026-12-06 03:31:21",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【俄國家原子能公司：扎波羅熱核電站恢復外部供電】當地時間12月5日，俄羅斯國家原子能公司執行長利哈喬夫表示，扎波羅熱核電站外部供電已恢復，但目前仍面臨柴油儲備不足的難題。他指出，俄方正全力以最安全的方式組織燃料運送。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a247ae-e54a-7bbc-ada4-b5ee01e54442",
+      "time": "2026-12-06 03:29:33",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "Iran has cut gasoline consumption by 9%-10%, and the gasoline supply-demand imbalance will be resolved in the near future, the acting oil minister said."
+    },
+    {
+      "id": "5261064",
+      "time": "2026-12-06 03:25:54",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【FBI稱駭客越來越多地利用AI攻擊美國目標 加快竊取資料】美國聯邦調查局(FBI)警告稱，駭客越來越多地利用人工智慧對美國政府機構和私營企業發動網路攻擊，使他們能夠以人類操作人員難以企及的速度探查計算機系統並竊取資料。FBI在週六釋出的一份公共服務公告中表示，這些駭客正在利用AI工具，在人類參與有限的情況下實施多階段的網路入侵。至少自10月以來，已觀察到針對關鍵基礎設施、政府和執法機構的此類攻擊活動。"
+    },
+    {
+      "id": "5261063",
+      "time": "2026-12-06 03:17:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗革命衛隊公共關係辦公室通報稱，發現並控制了一架美軍“海盜”型水面無人機。"
+    },
+    {
+      "id": "mkt:01a247a2-f067-7bbc-ada4-ac9a306e9b04",
+      "time": "2026-12-06 03:16:30",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bearish",
+        "S&P500",
+        "Impact bullish",
+        "DXY"
+      ],
+      "text": "UN Secretary-General Guterres said the Iran-U.S. conflict could be resolved if Iran reopens the Strait of Hormuz and the United States accepts its right to enrich uranium."
+    },
+    {
+      "id": "5261062",
+      "time": "2026-12-06 02:51:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國最高法院駁回尼達爾·哈桑的上訴，允許對其執行死刑。"
+    },
+    {
+      "id": "5261061",
+      "time": "2026-12-06 02:49:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗革命衛隊稱，五艘油輪在霍爾木茲海峽附近“透過未經授權渠道進行非法石油轉運後發生爆炸”。"
+    },
+    {
+      "id": "mkt:01a24783-4503-7bbc-ada4-a794d7a0cad3",
+      "time": "2026-12-06 02:41:54",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Iran's Revolutionary Guard said five unauthorized oil tankers exploded this afternoon while conducting ship-to-ship transfers in unofficial lanes east of the Strait of Hormuz."
+    },
+    {
+      "id": "5261060",
+      "time": "2026-12-06 02:37:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯總統普京：我們當然需要吸引有才華、受過良好教育且專業技能過硬的人才來俄羅斯工作。在這裡學習的專業技能過硬的人才中，只有10%留在俄羅斯。這是不可接受的。太少了。這很糟糕。"
+    },
+    {
+      "id": "5261059",
+      "time": "2026-12-06 02:35:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯總統普京：那些離開的人不僅失去了俄羅斯市場，我們還將把他們擠出其他市場。這一過程正在逐步發生。"
+    },
+    {
+      "id": "mkt:01a24777-4880-7bbc-ada4-9a822e780549",
+      "time": "2026-12-06 02:28:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Lebanese security forces commander: 30 security force members injured."
+    },
+    {
+      "id": "mkt:01a24774-73c4-7bbc-ada4-94b467075e7f",
+      "time": "2026-12-06 02:25:43",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Lebanese prime minister: Attacks on the army and security forces are not peaceful protests."
+    },
+    {
+      "id": "mkt:01a24771-b110-7bbc-ada4-8c2276e65c72",
+      "time": "2026-12-06 02:22:42",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran should expand agricultural cooperation with Russia, remove trade barriers and improve infrastructure for goods trade through Caspian Sea ports, the head of Iran’s Plant Protection Organization said."
+    },
+    {
+      "id": "5261058",
+      "time": "2026-12-06 02:21:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格奇：《伊斯蘭堡諒解協議》這件事實在蹊蹺，是特朗普本人親自簽署的。這並非奧巴馬時期的協議，而是特朗普自己達成的協議，可僅僅兩週之內，他就背棄了自己簽下的這份檔案。"
+    },
+    {
+      "id": "5261057",
+      "time": "2026-12-06 02:08:30",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "義大利總理梅洛尼：義大利正準備出臺新的25億歐元能源援助法令。"
+    },
+    {
+      "id": "5261056",
+      "time": "2026-12-06 02:06:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際原子能機構：扎波羅熱核電站附近電力基礎設施的關鍵維修工作已完成。"
+    },
+    {
+      "id": "mkt:01a2475e-fe44-7bbc-ada4-84a5f918a247",
+      "time": "2026-12-06 02:02:17",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "DXY",
+        "WTI"
+      ],
+      "text": "Russia's Defence Ministry says 332 Ukrainian drones were destroyed across several regions, including Moscow."
+    },
+    {
+      "id": "5261055",
+      "time": "2026-12-06 01:56:08",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "巴基斯坦外交部：巴、沙、埃及、土耳其外長在多哈會晤，商討緩和地區局勢。"
+    },
+    {
+      "id": "5261054",
+      "time": "2026-12-06 01:55:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯國防部：在包括莫斯科在內的多個地區摧毀了332架烏克蘭無人機。"
+    },
+    {
+      "id": "5261053",
+      "time": "2026-12-06 01:53:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國駐沙特使館釋出安全提醒】當地時間12月5日晚，中國駐沙特大使館釋出安全提醒。鑑於地區緊張局勢進一步升溫，中國駐沙特使領館再次提醒在沙中資機構和中國公民，非必要不外出，遠離標誌性高層建築、機場、能源電力設施和軍事基地等敏感區域。收到警報或遇到緊急情況時，應保持冷靜，立即就地避險。（央視新聞）"
+    },
+    {
+      "id": "5261052",
+      "time": "2026-12-06 01:43:52",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "歐盟考慮強制大型石油公司儲存碳。"
+    },
+    {
+      "id": "5261051",
+      "time": "2026-12-06 01:43:33",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【Anthropic和OpenAI將把後量子密碼技術遷移提前至2027年上半年】Anthropic和OpenAI在一份聯合宣告中表示，兩家公司分別發現了用於保護網際網路的一些加密技術存在弱點。兩家公司迅速向美國政府報告了這些弱點，此後一直與政府密切合作，包括就披露哪些資訊以及何時披露進行密切磋商，同時強調必須以負責任的方式迅速採取行動。兩家公司重申，堅決支援美國政府關於加快向後量子密碼技術遷移的呼籲。Anthropic和OpenAI正積極將自身系統的遷移時間表從數年後大幅提前至2027年上半年，關鍵系統將更早完成遷移。"
+    },
+    {
+      "id": "5261050",
+      "time": "2026-12-06 01:42:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗外長說伊美之間的局勢仍然危險】伊朗外交部長阿拉格齊5日出席卡達多哈論壇時表示，在伊朗和美國建立起一定程度的信任之前，伊美之間的局勢仍然危險。如何推進下一步談判，取決於美方。阿拉格齊說，伊方仍堅持此前提出的結束戰爭方案。該方案以伊美雙方今年6月簽署的諒解備忘錄為基礎。（新華社）"
+    },
+    {
+      "id": "mkt:01a2474a-2598-7bbc-ada4-7a1fd3b99e5d",
+      "time": "2026-12-06 01:39:31",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "S&P500",
+        "Impact bullish",
+        "DXY",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "Rosatom CEO: Power supply to the Zaporizhzhia Nuclear Plant has been restored."
+    },
+    {
+      "id": "5261049",
+      "time": "2026-12-06 01:37:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "黎巴嫩：政府宮周邊已加強安保措施，通往政府宮的道路已封閉。"
+    },
+    {
+      "id": "5261048",
+      "time": "2026-12-06 01:34:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：最高領袖因安全原因無法公開露面，但我們與他保持溝通渠道。他完全掌握一切情況，接收匯報並作出指示。正因如此，我們才得以抵禦美國和以色列的侵略。"
+    },
+    {
+      "id": "5261047",
+      "time": "2026-12-06 01:32:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "巴基斯坦外交部：巴里克巴基斯坦金礦遭分離主義分子襲擊，一名澳大利亞人和兩名南非人死亡。"
+    },
+    {
+      "id": "5261046",
+      "time": "2026-12-06 01:31:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "巴基斯坦外交部：強烈譴責針對雷科迪克採礦專案的襲擊。"
+    },
+    {
+      "id": "5261045",
+      "time": "2026-12-06 01:27:46",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【OpenAI與Anthropic關於近期密碼學進展的聯合宣告】近幾個月，在測試未釋出模型的過程中，OpenAI和Anthropic的研究人員各自獨立發現部分用於網際網路防護的密碼體系存在缺陷。這些缺陷源自底層數學問題，原本就一直存在。相關發現不會影響美國國家標準與技術研究院的後量子密碼標準，也不會對公眾構成迫在眉睫的威脅。已及時向美國政府上報這些缺陷，並在此後與其密切協作，包括就披露內容和披露時間開展深度磋商，同時強調需要穩妥且迅速地推進處置。美國國家安全域性在其公告中提及了上述發現。全力支援相關聯合宣告，加快向後量子密碼體系遷移。新標準依託不同的數學原理，不存在同類缺陷。這些缺陷也與格數學專案無關。人工智慧發展迅猛，開展相關研究的並不只有美國實驗室。我們以及其他各方可以依照美國國家安全域性給出的方案應對這類風險。OpenAI和Anthropic正大幅提前自有系統的遷移計劃，由原本規劃的數年之後提前至2027年上半年，其中關鍵系統會更早完成遷移。我們在模型正式釋出前測試其密碼學能力，一方面是摸清模型能力邊界，另一方面，儘早發現漏洞，能夠給防禦方留出應對時間。這是密碼學領域的通行做法：系統經受反覆破解測試，才能建立信任。正如圖靈獎得主、密碼學家沙菲·戈德瓦塞爾所說，限制合規研究，並不能阻止對手得出同類發現。我們已經對相關發現設定訪問許可權，強化高效能模型的安全管控，不會公開所用方法以及確切發現時間。兩家企業同時加強商用模型和內部模型的防護機制，避免模型被用來開發針對通用密碼體系的新型攻擊手段。"
+    },
+    {
+      "id": "mkt:01a2473f-3007-7bbc-ada4-7748cb0c6790",
+      "time": "2026-12-06 01:27:32",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "Crypto Concepts"
+      ],
+      "text": "【Anthropic, OpenAI find weaknesses in internet security cryptography while testing unreleased models】Anthropic and OpenAI said their researchers separately identified weaknesses in cryptography used to secure the internet while testing unreleased models in recent months. They promptly notified the U.S. government and have maintained close cooperation, and strongly support accelerating the transition to post-quantum cryptography."
+    },
+    {
+      "id": "5261044",
+      "time": "2026-12-06 01:26:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "Anthropic：兩家公司均在加強我們商業模型和內部模型的安全防護措施，以防止它們協助開發針對廣泛使用的加密技術的新型攻擊。"
+    },
+    {
+      "id": "5261043",
+      "time": "2026-12-06 01:24:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "Anthropic：強烈支援加快向量子後密碼學過渡。"
+    },
+    {
+      "id": "5261042",
+      "time": "2026-12-06 01:23:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "Anthropic：近幾個月，在測試未釋出的模型時，Anthropic和OpenAI的研究人員分別發現了某些保護網際網路的加密技術存在弱點。"
+    },
+    {
+      "id": "mkt:01a2473b-a342-7bbc-ada4-6b41f7fb2054",
+      "time": "2026-12-06 01:23:40",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "MBG.DE",
+        "Impact bullish",
+        "DAX",
+        "EURUSD"
+      ],
+      "text": "【Mercedes-Benz reaches deal with German workers to avert plant closures】Mercedes-Benz and employee representatives reached a deal after weeks of tense talks and strikes, averting German plant closures. The company pledged to invest more than 7 bln euros in Germany, while workers agreed to work an extra 2.5 hours a week without additional pay and accept wage concessions, with the terms running through the early 2030s. Management warned in June that German production costs were too high and said in November it had suspended all investment at its German sites while considering closing some plants. Volkswagen is negotiating pay for about 120,000 German workers; a deal this year is unlikely, with strikes possible from January. A union negotiator said concession clauses in industry agreements could serve as a model for the talks."
+    },
+    {
+      "id": "5261041",
+      "time": "2026-12-06 01:23:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "OpenAI和Anthropic向美國政府報告了自身存在的薄弱環節。"
+    },
+    {
+      "id": "5261040",
+      "time": "2026-12-06 01:23:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "Anthropic與OpenAI將於2027年上半年把系統遷移至後量子加密。"
+    },
+    {
+      "id": "5261039",
+      "time": "2026-12-06 01:23:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "Anthropic與OpenAI發現網際網路加密技術存在弱點。"
+    },
+    {
+      "id": "5261038",
+      "time": "2026-12-06 01:22:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "Anthropic與OpenAI就密碼學釋出聯合宣告。"
+    },
+    {
+      "id": "5261037",
+      "time": "2026-12-06 01:17:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦總理謝里夫：強烈譴責雷科迪克襲擊事件，該事件奪去了3名外國公民、5名巴基斯坦平民和1名英勇士兵的寶貴生命。"
+    },
+    {
+      "id": "5261036",
+      "time": "2026-12-06 01:07:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "【巴基斯坦礦區恐襲中被劫持的三名外國人質已遇害】巴基斯坦政府5日發表宣告說，在該國西南部俾路支省礦區恐襲中被劫持的三名外國人質已遇害。（新華社）"
+    },
+    {
+      "id": "mkt:01a24726-6e26-7bbc-ada4-61bbbf1adea4",
+      "time": "2026-12-06 01:00:30",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Pakistan's government said three foreign nationals and five Pakistanis were killed in the Reko Diq rescue operation. All seven attackers were killed."
+    },
+    {
+      "id": "5261035",
+      "time": "2026-12-06 00:59:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦政府關於雷科迪克救援行動：7名襲擊者全部被擊斃。"
+    },
+    {
+      "id": "5261034",
+      "time": "2026-12-06 00:58:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦政府就雷科迪克救援行動發表宣告：3名外國人、5名巴基斯坦人遇難。"
+    },
+    {
+      "id": "mkt:01a24723-d082-7bbc-ada4-5da562d74039",
+      "time": "2026-12-06 00:57:39",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "DXY"
+      ],
+      "text": "Lebanon's prime minister said Hezbollah dragged the country into war, forcing people in the south to pay the price and flee to shelters."
+    },
+    {
+      "id": "5261033",
+      "time": "2026-12-06 00:57:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "黎巴嫩總理：禁止真主黨軍事活動的決議在政府中獲得了憲法多數的支援。"
+    },
+    {
+      "id": "mkt:01a2471e-b99c-7bbc-ada4-545dcaaff65f",
+      "time": "2026-12-06 00:52:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Eisenkot may announce coalition before mandate expires; ultra-Orthodox parties’ participation remains uncertain】National Unity leader Eisenkot is preparing to announce a government before his mandate expires late Sunday, but whether ultra-Orthodox parties will join remains unclear, media reports said. He is expected to wait for their leaders to clarify their positions. Any government would need to win a confidence vote in parliament. Talks with United Torah Judaism center on a draft plan to exempt all Torah students from military service, which lacks effective enforcement against draft evasion and faces opposition from several National Unity lawmakers. Eisenkot said Friday that if he cannot form the broadest possible unity government, he would first put a national emergency government proposal to a parliamentary vote, then seek to broaden the coalition after taking office; failing that within a set period, he would seek new elections. Netanyahu renewed his offer of a unity government, proposing to freeze judicial reform, establish a state commission of inquiry into the Oct. 7 attacks and give Eisenkot the first turn as prime minister under a rotation deal."
+    },
     {
       "id": "5261020",
       "time": "2026-12-06 00:45:49",
