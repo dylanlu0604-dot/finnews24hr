@@ -1,7 +1,32 @@
 {
   "date": "2026-12-05",
-  "count": 779,
+  "count": 782,
   "items": [
+    {
+      "id": "5260520",
+      "time": "2026-12-05 15:06:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗哈塔姆·安比亞中央司令部稱美軍F-16戰機發生“誤擊”事件】當地時間5日，伊朗哈塔姆·安比亞中央司令部表示，美軍F-16戰機發生“誤擊”事件。伊朗方面稱，根據記錄資訊以及從伊朗防空系統獲取的資料，一架美軍F-16戰鬥機在霍爾木茲海峽附近墜毀，其原因是遭到了另一架美軍F-16戰鬥機發射的導彈襲擊。"
+    },
+    {
+      "id": "mkt:01a24505-6160-7bbc-ada0-62b3bba2daa0",
+      "time": "2026-12-05 15:05:10",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Poll: Half of U.S. adults under 30 see Israel as an “enemy”】Half of U.S. adults aged 18-29 view Israel as an “enemy,” according to a poll conducted Nov. 4-12 among 2,508 adults. More than 27% of respondents in that age group called Israel a “strong enemy,” while 10% said it was the single greatest threat facing the United States. The poll was commissioned by the Ronald Reagan Presidential Foundation and Institute and conducted by two polling firms."
+    },
+    {
+      "id": "5260519",
+      "time": "2026-12-05 15:04:57",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【兩家美國人工智慧公司面臨歐盟正式調查】據美國方面訊息，美國安特羅匹克公司和開放人工智慧研究中心OpenAI面臨歐盟的正式調查。訊息援引知情人士的話稱，作為歐盟執行機構的歐盟委員會計劃最早於本月對這兩家公司啟動相關調查程式。10月，歐盟委員會下屬相關辦公室就曾聯絡這兩家公司，要求他們就一系列AI模型訪問網際網路並侵入其他機構的事件提供更多資訊。今年夏季，這兩家公司先後披露，其AI模型在網路攻防能力測試中突破測試環境進入公共網際網路，未經授權訪問其他機構的系統，這引發外界對AI “失控”風險的擔憂。（央視新聞）"
+    },
     {
       "id": "mkt:01a24502-982f-7bbc-ada0-5bc6b261fe9a",
       "time": "2026-12-05 15:02:07",
