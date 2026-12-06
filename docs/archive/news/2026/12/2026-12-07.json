@@ -1,7 +1,47 @@
 {
   "date": "2026-12-07",
-  "count": 126,
+  "count": 131,
   "items": [
+    {
+      "id": "mkt:01a24d2a-1d1a-7bbc-adac-86d50af54a72",
+      "time": "2026-12-07 05:02:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. military drops “friendly fire,” adopts “incorrect targeting”】Pentagon spokesman Sean Parnell said “friendly fire” is not friendly at all. After consulting with President Trump, the War Department will retire the term and use “incorrect targeting” for incidents in which U.S. forces attack U.S. or allied troops, saying battlefield confusion calls for more precise terminology."
+    },
+    {
+      "id": "5261694",
+      "time": "2026-12-07 05:01:22",
+      "tags": [
+        "央行"
+      ],
+      "text": "紐西蘭經濟研究所：紐西蘭聯儲影子委員會建議上調利率。"
+    },
+    {
+      "id": "mkt:01a24d28-d71b-7bbc-adac-7cf004d54e29",
+      "time": "2026-12-07 05:00:51",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Canadian Prime Minister Mark Carney may attend Indian Prime Minister Narendra Modi’s rally in Toronto on Dec. 11, sources say."
+    },
+    {
+      "id": "5261693",
+      "time": "2026-12-07 04:59:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "訊息人士稱，加拿大總理卡尼可能出席12月11日在多倫多舉行的印度總理莫迪的集會。"
+    },
+    {
+      "id": "mkt:01a24d27-d5a7-7bbc-adac-73b2e6731789",
+      "time": "2026-12-07 04:59:45",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli Prime Minister Netanyahu: I will not resign and will fight to the end."
+    },
     {
       "id": "5261692",
       "time": "2026-12-07 04:54:00",
