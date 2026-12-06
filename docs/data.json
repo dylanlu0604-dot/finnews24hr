@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-06 12:25:14",
-  "count": 5606,
+  "updated": "2026-12-06 12:29:07",
+  "count": 5608,
   "items": [
+    {
+      "id": "mkt:01a2499b-ff4e-7bbc-ada6-9edd416f0396",
+      "time": "2026-12-06 12:28:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Korean stocks’ rally lifts number of wealthy investors with at least 1 bln won in financial assets above 500,000】The number of South Koreans with at least 1 bln won ($690,000) in financial assets, including deposits and stocks, reached 545,000 at the end of last year, up 14.6% from a year earlier and equivalent to 1.07% of the population, according to a KB Financial Group report. It was the first time the share exceeded 1% since the report began in 2011. The group holds assets equal to 60% of South Korean household financial assets. The increase was driven by a 75.6% rise in local stocks over the year; 66% of surveyed wealthy investors said they made gains from stocks, triple the 20% reported in 2024. The figures do not reflect asset-value changes following this year’s H2 stock-market decline."
+    },
+    {
+      "id": "5261249",
+      "time": "2026-12-06 12:27:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "【交通運輸部啟動低溫雨雪冰凍三級防禦響應】中央氣象臺12月6日10時釋出暴雪黃色預警，交通運輸部啟動低溫雨雪冰凍三級防禦響應。預計12月6日14時至7日14時，內蒙古中部偏南地區、陝西北部、華北北部、東北地區東南部及西藏東部等地部分地區有大雪，其中，內蒙古中部偏南地區、山西北部、河北西北部、北京西部山區、遼寧東北部、吉林東南部、西藏東部等地局地有暴雪（10～18毫米）；上述地區新增積雪深度3～8釐米，局地可達13釐米以上。6日，交通運輸部影片排程內蒙古、山西、河北、北京、遼寧、青海、甘肅、陝西省（區、市）交通運輸廳（委）及相關交投、高速集團，江蘇、上海海事局，要求各地加強會商研判，根據預警等級相應啟動防禦響應；堅持“力量跟著風險走”，及時調整最佳化力量預置點位，提前將鏟冰除雪裝備物資和人員預置到位；強化公路巡查，加密重點路段巡查頻次；強化主動管控，做到“應停盡停、應關盡關、應撤盡撤”；強化鏟冰除雪，及時開展作業；強化出行服務，啟動應急直播，並多渠道釋出出行資訊，引導公眾合理出行。（央視新聞）"
+    },
+    {
+      "id": "5261248",
+      "time": "2026-12-06 12:27:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國電信推出AI服務統一量綱——天翼詞元】近期，中國電信推出了AI服務統一量綱--天翼詞元，使用者訂購一份額度即可跨模型、跨終端、跨智慧體使用，無需為不同模型分別充值、分別核算。正如長度以米計量、重量以千克計量，天翼詞元是中國電信為AI服務建立的統一換算標準，各模型的計量規則被納入同一套標準之下，一份額度可按需兌換不同模型的用量。天翼詞元提供智慧路由策略，可根據任務自動匹配優選模型。按照與各模型Token的兌換公式自動換算，預設使用智慧路由，按任務型別匹配最優價效比模型，兼顧效果與消耗，使用者也可以根據需要選擇指定模型。兌換所得可用於智慧體任務執行、程式碼開發、日常辦公等場景，明細全程可追溯。"
+    },
     {
       "id": "5261247",
       "time": "2026-12-06 12:19:18",
@@ -48868,15 +48892,6 @@
         "公司"
       ],
       "text": "【證券、基金公司積極運用互換便利工具 實際投放金額已超1/3】11月3日，中國人民銀行、中國證監會聯合啟動了第三批互換便利操作，共31家證券基金公司參與，操作金額1000億元，規模遠超前兩次操作。據瞭解，目前實際投放金額已超1/3，落地速度明顯加快。相關資金在市場波動期間發揮了積極穩市作用。（新華財經）"
-    },
-    {
-      "id": "5245523",
-      "time": "2026-11-29 12:28:22",
-      "tags": [
-        "行業",
-        "焦點"
-      ],
-      "text": "【長征六號丙遙三運載火箭發射成功】北京時間2026年11月29日11時53分，長征六號丙遙三運載火箭在太原衛星發射中心發射升空，將天基雲技術驗證01星、02星，中科衛星12星、13星共4顆衛星送入預定軌道，飛行試驗任務取得圓滿成功。"
     }
   ]
 }
