@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-06 21:20:46",
-  "count": 5697,
+  "updated": "2026-12-06 21:24:31",
+  "count": 5698,
   "items": [
+    {
+      "id": "mkt:01a24b86-23df-7bbc-adaa-01bc8abeaee3",
+      "time": "2026-12-06 21:23:31",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite"
+      ],
+      "text": "【China Merchants Securities sees potential start of spring rally, with policy signals and early-year product catalysts in focus】China Merchants Securities sees a spring rally taking shape, driven by the combination of policy signals and early-year product catalysts. Historically, the rally has delivered a median 13.1% gain in the Wind All A Index over a median 40 trading days. Liquidity determines market capacity to absorb risk, macro policy shapes risk premia and industry trends drive excess returns. TMT tends to offer greater upside, while cyclicals deliver steadier relative returns; TMT leads when innovation dominates, cyclicals when prices and credit recover, and consumer stocks when demand improves. Computer hardware and software, machinery, telecoms, electronics, electrical equipment and basic chemicals have historically had a higher probability of outperforming. Key near-term catalysts include late-December policy signals, year-end funding conditions and overseas rate decisions, followed by January’s CES product launches. Focus areas include Chinese domestic computing, AI applications, robotics, AI security, edge AI and defense."
+    },
+    {
+      "id": "5261478",
+      "time": "2026-12-06 21:21:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "【招商證券：春季躁動行情有望開啟 關注政策定調與年初產品催化的共振】招商證券釋出策略研報稱，春季躁動行情有望開啟，關注政策定調與年初產品催化的共振。歷史上，春季躁動往往帶來階段性指數行情，萬得全A漲幅中位數為13.1%，持續期中位數為40個交易日。其傳導邏輯在於，流動性決定市場能否承接，宏觀政策決定風險溢價，產業變化決定超額收益落點。風格上，TMT彈性更高，週期相對收益更穩定；科技創新主導時TMT佔優，價格和信用修復時週期佔優，需求改善時消費佔優。行業層面，計算機、機械裝置、通訊、電子、電力裝置及基礎化工獲得超額收益的機率較高。往後看，重點關注12月下旬政策定調、跨年資金安排及海外議息結果，結合明年1月CES新品催化，關注國產算力、AI應用、機器人、AI安全、端側AI和軍工等方向。"
+    },
     {
       "id": "5261477",
       "time": "2026-12-06 21:15:27",
@@ -49748,14 +49769,6 @@
         "其他"
       ],
       "text": "據代表透露，OPEC+旗下一個工作組將停止每月舉行有關產量的會議。"
-    },
-    {
-      "id": "5245724",
-      "time": "2026-11-29 21:22:18",
-      "tags": [
-        "公司"
-      ],
-      "text": "【金龍魚：目前大健康業務整體進展良好 產品復購情況較好】金龍魚(300999)在投資者關係活動記錄表中披露，目前大健康業務整體進展良好。公司已推出甘油二酯油（DAG油）、植物甾醇系列、低GI米麵產品、卵磷脂、小麥胚芽等產品，上市後獲得了廣泛好評。目前主要透過產品體驗和口碑傳播為主的方式進行推廣，產品復購情況較好。"
     }
   ]
 }
