@@ -1,7 +1,39 @@
 {
   "date": "2026-12-07",
-  "count": 144,
+  "count": 147,
   "items": [
+    {
+      "id": "5261705",
+      "time": "2026-12-07 06:04:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "【沙特主導多國聯軍稱葉門胡塞武裝襲擊沙特一發電站】當地時間12月7日凌晨，沙烏地阿拉伯主導的多國聯軍發言人通報稱，葉門胡塞武裝襲擊了沙特西南部吉贊省法拉桑島上的一座發電站。襲擊未造成人員傷亡，沙特有關部門已趕赴現場處置。（央視新聞）"
+    },
+    {
+      "id": "5261704",
+      "time": "2026-12-07 06:02:15",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "據CME“美聯儲觀察”：美聯儲12月加息25個基點的機率為96.6%。"
+    },
+    {
+      "id": "mkt:01a24d60-c4ca-7bbc-adac-a868f7b185ab",
+      "time": "2026-12-07 06:01:57",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "DXY",
+        "Impact bullish",
+        "US10Y",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Fed seen raising rates by 25 bps this week, with 96.6% probability】CME FedWatch puts the probability of a 25-bp rate hike in December at 96.6%, versus 3.4% for a 50-bp hike. By January, the probability of cumulative hikes of 25 bps, 50 bps and 75 bps is 32.3%, 65.5% and 2.3%, respectively."
+    },
     {
       "id": "5261703",
       "time": "2026-12-07 05:57:51",
