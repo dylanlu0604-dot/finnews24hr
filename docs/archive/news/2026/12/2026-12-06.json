@@ -1,7 +1,43 @@
 {
   "date": "2026-12-06",
-  "count": 250,
+  "count": 254,
   "items": [
+    {
+      "id": "mkt:01a24991-860e-7bbc-ada6-94d4308379de",
+      "time": "2026-12-06 12:16:43",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Fujian plastics industry event signs seven projects worth 130 mln yuan】Fujian’s 2026 plastics industry supply-and-demand event in Xiamen signed seven cooperation projects worth a total of 130 mln yuan, covering high-performance inflatable materials, smart pipelines, modified plastics and green manufacturing technologies."
+    },
+    {
+      "id": "mkt:01a24990-f4d9-7bbc-ada6-88f01338d6f5",
+      "time": "2026-12-06 12:16:06",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China's MPS cybersecurity bureau: Generative AI security requires collective effort】China's Ministry of Public Security Cybersecurity Bureau said police conducted inspections in 2026 of filed AI models and services, focusing on operators' cybersecurity, data security and information security obligations. The inspections found that safeguards largely focus on preventing incorrect model outputs, while operators lack verifiable controls over model outputs and data flows and use. The bureau urged operators to clarify accountability and the distinction between filing and security requirements, ensure policies are implemented in practice, and adopt preventive, system-wide risk controls."
+    },
+    {
+      "id": "5261246",
+      "time": "2026-12-06 12:15:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "【福建省塑膠行業開展供需對接活動 7個優質專案現場簽約】據福建日報，近日，以“鏈聚八閩 塑新未來”為主題的2026年福建省塑膠行業供需對接活動在廈門舉辦。活動現場設定塑膠新產品、科研成果展示區，集中展示了數十款塑膠及裝置新產品。活動還集中籤約高效能充氣材料、智慧管道、高效能改性塑膠採購以及三嗪類紫外線吸收劑綠色合成工藝研究及產業化、竹基環保複合新材料技術開發與產業化等7個優質合作專案，簽約金額1.3億元。"
+    },
+    {
+      "id": "5261245",
+      "time": "2026-12-06 12:14:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "沙特外交部上週六在X平臺發帖稱，沙特外交大臣費薩爾·本·法爾漢親王在多哈論壇間隙與伊朗、卡達、埃及、巴基斯坦和土耳其外長舉行了會晤。沙特外交部補充稱，各部長討論了最新地區局勢，強調有必要加強協調與對話，並加大外交努力以應對共同挑戰、緩和緊張局勢、增強地區安全與穩定。"
+    },
     {
       "id": "mkt:01a2498e-3836-7bbc-ada6-8007badf01e0",
       "time": "2026-12-06 12:13:06",
