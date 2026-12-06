@@ -1,7 +1,47 @@
 {
   "date": "2026-12-06",
-  "count": 242,
+  "count": 246,
   "items": [
+    {
+      "id": "mkt:01a24982-9519-7bbc-ada6-7e6f76f3f161",
+      "time": "2026-12-06 12:00:24",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Singapore seeks energy security agreements】Singapore is seeking bilateral supply-chain agreements with other countries to bolster energy security and resilience to global shocks amid the conflict in the Middle East. The import-dependent city-state wants more deals like the one signed with New Zealand this year, aimed at ensuring two-way flows of essential supplies, Minister of State Gan Siow Huang said."
+    },
+    {
+      "id": "5261241",
+      "time": "2026-12-06 11:59:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "【韓國貿易協會預測：2027 年韓國出口規模將達 1.4 萬億美元】韓國貿易協會週日表示，在半導體等科技產品海外出貨強勁的帶動下，韓國出口有望保持增長勢頭，明年出口額將達到 1.4 萬億美元。韓國貿易協會在最新報告中預測，2027 年韓國出口同比增長 18.6% 至 1.4 萬億美元，進口同比增長 5.7% 至 8300 億美元，貿易順差 5700 億美元。韓國貿易協會稱，儘管中東局勢持續存在不確定性、主要經濟體保護主義抬頭，韓國出口明年仍有望維持增長態勢。韓國 15 大類主要產品中，預計有 10 類出口實現增長，半導體、電腦、無線通訊裝置等資訊科技產品領跑。報告認為，儲存晶片供應緊張的局面或將有所緩解，但供需失衡持續存在，價格大機率保持堅挺。與此同時，一家韓國國立智庫指出，越南正成為韓國半導體出口的重要目的地，凸顯其在東盟供應鏈中的地位愈發關鍵。韓國產業經濟與貿易研究院的資料顯示，韓國去年對越南晶片出口額達 246 億美元，佔韓國半導體出口總額的 14.2%。該數值遠高於報告中其他國家：馬來西亞 50 億美元、印度 32 億美元、菲律賓 30 億美元。"
+    },
+    {
+      "id": "mkt:01a24981-9646-7bbc-ada6-703bbfc08d7d",
+      "time": "2026-12-06 11:59:18",
+      "tags": [
+        "MKT News",
+        "Hang Seng Tech Index",
+        "Impact bullish",
+        "Hang Seng Index"
+      ],
+      "text": "【Hang Seng Tech Index to expand to 50 constituents in major reshuffle】Hang Seng Indexes Co. announced the results of its Q3 index review on Nov. 20. Changes to the Hang Seng Index, Hang Seng China Enterprises Index, Hang Seng Tech Index and Hang Seng Composite Index will take effect on Dec. 7, 2026, following the close on Dec. 4. The Hang Seng Index will retain 95 constituents. The Hang Seng China Enterprises Index will remain at 50, adding Zhipu and MiniMax-W and dropping Postal Savings Bank of China and Shenzhou International. The Hang Seng Tech Index will expand from 30 to 50 constituents, adding 20 stocks, including Kingboard Holdings, AAC Technologies, Luxshare Precision, Victory Giant Technology, Hesai-W, Innoscience, Zhongji Innolight, Xunce, CATL, Kingsoft Cloud, Biren Technology, Montage Technology, Yangtze Optical Fibre and Cable, and UBTECH. The Hang Seng Composite Index will expand from 580 to 585 constituents."
+    },
+    {
+      "id": "mkt:01a24981-1d71-7bbc-ada6-6d01cb541dec",
+      "time": "2026-12-06 11:58:48",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact mixed",
+        "USDJPY"
+      ],
+      "text": "【Hegseth says he hopes Japan will increase defense spending】U.S. Defense Secretary Hegseth said he hopes Japan will boost defense spending, Kyodo reported. Tokyo is nearing completion of a five-year spending plan that takes effect in April. The government plans to cap total defense spending for the five years starting in fiscal 2027 at 60 trillion yen ($373 billion), likely below Washington’s expectations. Prime Minister Sanae Takaichi is preparing to clarify her position on the plan as early as next week, sources said Friday."
+    },
     {
       "id": "5261240",
       "time": "2026-12-06 11:57:04",
