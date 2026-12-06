@@ -1,7 +1,20 @@
 {
   "date": "2026-12-07",
-  "count": 134,
+  "count": 135,
   "items": [
+    {
+      "id": "mkt:01a24d41-26ca-7bbc-adac-9377bcc01a55",
+      "time": "2026-12-07 05:27:24",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "Nasdaq100",
+        "Impact mixed",
+        "S&P500"
+      ],
+      "text": "【Nasdaq and four other U.S. exchanges begin 23/5 trading today; why are exchanges worldwide extending trading hours?】Extending trading hours is a global trend that could deepen cross-market spillovers, but longer sessions do not necessarily mean higher volumes, said Hu Zhihao, a researcher at the Chinese Academy of Social Sciences’ Institute of Finance. The key issues are information transmission, price discovery and liquidity management during newly added hours. Drivers include rising cross-time-zone demand and competition from new trading venues and technologies. Asian investors held $5.82 trillion in U.S. equities as of August 2026, or 23.1% of foreign holdings, according to a CITIC Securities report. As quantitative trading expands, more information-driven trades occur outside core hours; thin overnight and after-hours liquidity can delay the incorporation of new information into prices. Tokenized securities also offer the prospect of round-the-clock trading."
+    },
     {
       "id": "5261696",
       "time": "2026-12-07 05:18:14",
