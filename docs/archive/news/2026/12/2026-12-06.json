@@ -1,7 +1,15 @@
 {
   "date": "2026-12-06",
-  "count": 249,
+  "count": 250,
   "items": [
+    {
+      "id": "mkt:01a2498e-3836-7bbc-ada6-8007badf01e0",
+      "time": "2026-12-06 12:13:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Market building collapse in Indonesia's East Java kills 3】A partial collapse of a two-story building at a market in Malang regency, East Java, killed three people early on the day, Indonesian authorities said. Vendors and shoppers were inside, and some were trapped under the debris. Police and firefighters launched a search-and-rescue operation. The cause is under investigation."
+    },
     {
       "id": "5261244",
       "time": "2026-12-06 12:08:47",

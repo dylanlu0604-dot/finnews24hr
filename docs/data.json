@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-06 12:09:39",
-  "count": 5607,
+  "updated": "2026-12-06 12:13:33",
+  "count": 5606,
   "items": [
+    {
+      "id": "mkt:01a2498e-3836-7bbc-ada6-8007badf01e0",
+      "time": "2026-12-06 12:13:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Market building collapse in Indonesia's East Java kills 3】A partial collapse of a two-story building at a market in Malang regency, East Java, killed three people early on the day, Indonesian authorities said. Vendors and shoppers were inside, and some were trapped under the debris. Police and firefighters launched a search-and-rescue operation. The cause is under investigation."
+    },
     {
       "id": "5261244",
       "time": "2026-12-06 12:08:47",
@@ -48865,23 +48873,6 @@
         "其他"
       ],
       "text": "【今年以來廈門口岸出入境旅客量突破600萬人次】記者從廈門邊檢總站高崎邊檢站獲悉，截至11月29日12時，廈門口岸今年出入境旅客突破600萬人次，同比增長近10%。較去年提前28天邁過這一量級。（央視新聞）"
-    },
-    {
-      "id": "5245517",
-      "time": "2026-11-29 12:10:26",
-      "tags": [
-        "其他"
-      ],
-      "text": "幣安擴大股票交易業務，進軍傳統金融領域。"
-    },
-    {
-      "id": "5245516",
-      "time": "2026-11-29 12:10:12",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "【各大車企正把重心轉向混動車】近十年間，各大車企投入數百億美元轉向電動車賽道，眼下正把重心轉向混動車型。車企和行業分析師表示，當下缺少混動選擇正在流失客戶。受油價走高影響，美國消費者在有混動版本可選時，越來越傾向選擇混動。野村證券分析師預計，到2034年，傳統混動在美國市場份額將增至當前三倍以上，接近60%。行業資料機構Motor Intelligence統計，10月混動汽車銷量同比上漲30%。通用汽車高管此前長期認為混動是通往電動車的過渡環節，可以跳過。如今通用計劃為三排座SUV以及熱門的探界者推出混動版本。福特今年向投資者強調，將在全系車型上增加混動版本。馬自達拿到豐田混動技術授權的同時，也在自研部分車型的混動系統。大眾計劃為美國市場推出三款混動SUV。現代改造佐治亞州“超級工廠”，在生產電動車之外增產混動，以應對需求上漲。"
     }
   ]
 }
