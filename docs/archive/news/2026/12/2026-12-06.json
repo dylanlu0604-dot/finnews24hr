@@ -1,7 +1,49 @@
 {
   "date": "2026-12-06",
-  "count": 227,
+  "count": 232,
   "items": [
+    {
+      "id": "mkt:01a2496d-e347-7bbc-ada6-5704c5a14dbd",
+      "time": "2026-12-06 11:37:47",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. Embassy warns MS-13 plotting attacks on Guatemala City bars and nightclubs】The U.S. Embassy issued a security alert Saturday after receiving specific, credible intelligence that MS-13 was plotting attacks on bars and nightclubs in several areas of Guatemala City, including tourist hotspots and zones 4, 9, 10 and 16. Zone 9 is near the international airport. The U.S. designated MS-13 a terrorist organization in 2025."
+    },
+    {
+      "id": "5261231",
+      "time": "2026-12-06 11:37:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "【張雪機車兩款廠隊同款賽車正式發售】12月6日，張雪機車宣佈ZX450RALLY+MX450正式發售，售價分別為7.98萬元、3.48萬元。張雪機車提醒，兩款車型為廠隊同款賽車，屬於非道路用車，不能上牌上路；採用廠家直售模式，僅在張雪機車小程式發售，僅支援全款。MX450競技版於2027年1月底陸續交付，ZX450RALLY競技版於2027年2月底陸續交付。"
+    },
+    {
+      "id": "5261230",
+      "time": "2026-12-06 11:36:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "【多哈論壇與會代表探討AI治理國際合作\n】第24屆多哈論壇5日在卡達首都多哈開幕。在當天舉行的“分裂世界中的人工智慧治理”分論壇上，與會代表圍繞各國如何協調人工智慧（AI）治理規則、加強國際合作展開討論。\n聯合國教科文組織總幹事哈立德·阿納尼在分論壇開場致辭中說，人工智慧有望加快科學發現，拓寬人們獲取知識和資訊的渠道，促進文化多樣性，並助力實現可持續發展目標。同時，人工智慧也可能加劇虛假資訊傳播，放大演算法偏見，給個人隱私保護帶來挑戰。他呼籲加強多邊合作、採取集體行動，推動各方共同參與人工智慧治理，使人工智慧造福人類。\n阿納尼表示，教科文組織會員國透過的《人工智慧倫理問題建議書》確立了人工智慧倫理領域的首個全球性規範框架。許多會員國正推進落實該建議書，教科文組織透過評估幫助各國加強人工智慧治理能力、完善相關政策。\n數字合作組織秘書長迪瑪·葉海亞說，人工智慧治理需要在鼓勵技術創新的同時，建立適當的標準和規範。有關治理不應僅由政府推動，還應吸納產業界和民間社會組織參與，同時要加強人才培養，提升人們應用人工智慧、評估其結果並對其進行有效監管的能力。她還表示，應重視人工智慧技術的可及性，努力縮小數字鴻溝，讓更多國家和民眾能夠共享技術發展帶來的機遇。\n本場分論壇由多哈論壇與全球化智庫合作舉辦。全球化智庫創始人兼理事長王輝耀說，人工智慧治理是全球性議題，需要各國和各界加強對話與協作。\n多哈論壇通常每年舉辦一屆，主要聚焦地區和國際形勢、全球挑戰等議題。本屆論壇以“重塑全球信任”為主題，主要議程於12月5日至6日舉行，7日將舉行由論壇合作伙伴主辦的專題活動。主辦方預計，本屆論壇將吸引來自120多個國家和地區的超過6700人參加。（新華社）"
+    },
+    {
+      "id": "mkt:01a2496c-9774-7bbc-ada6-4feda5e1c77d",
+      "time": "2026-12-06 11:36:23",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Doha Forum delegates discuss international cooperation on AI governance】The 24th Doha Forum opened in Qatar on the 5th, with delegates discussing coordination of AI governance rules and international cooperation. UNESCO Director-General Khaled El-Enany said AI could accelerate scientific discovery, expand access to knowledge and support sustainable development, but could also amplify misinformation and algorithmic bias and threaten privacy. He called for multilateral cooperation and collective action to ensure AI benefits humanity."
+    },
+    {
+      "id": "mkt:01a2496b-2ab2-7bbc-ada6-41afa104c3d7",
+      "time": "2026-12-06 11:34:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Acting U.S. Navy Secretary: If Trump had chosen to wait, Iran would have amassed a huge number of drones and missiles, making it impossible to destroy or breach its defenses."
+    },
     {
       "id": "5261229",
       "time": "2026-12-06 11:26:12",

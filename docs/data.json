@@ -1,7 +1,49 @@
 {
-  "updated": "2026-12-06 11:35:04",
-  "count": 5591,
+  "updated": "2026-12-06 11:38:50",
+  "count": 5594,
   "items": [
+    {
+      "id": "mkt:01a2496d-e347-7bbc-ada6-5704c5a14dbd",
+      "time": "2026-12-06 11:37:47",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. Embassy warns MS-13 plotting attacks on Guatemala City bars and nightclubs】The U.S. Embassy issued a security alert Saturday after receiving specific, credible intelligence that MS-13 was plotting attacks on bars and nightclubs in several areas of Guatemala City, including tourist hotspots and zones 4, 9, 10 and 16. Zone 9 is near the international airport. The U.S. designated MS-13 a terrorist organization in 2025."
+    },
+    {
+      "id": "5261231",
+      "time": "2026-12-06 11:37:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "【張雪機車兩款廠隊同款賽車正式發售】12月6日，張雪機車宣佈ZX450RALLY+MX450正式發售，售價分別為7.98萬元、3.48萬元。張雪機車提醒，兩款車型為廠隊同款賽車，屬於非道路用車，不能上牌上路；採用廠家直售模式，僅在張雪機車小程式發售，僅支援全款。MX450競技版於2027年1月底陸續交付，ZX450RALLY競技版於2027年2月底陸續交付。"
+    },
+    {
+      "id": "5261230",
+      "time": "2026-12-06 11:36:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "【多哈論壇與會代表探討AI治理國際合作\n】第24屆多哈論壇5日在卡達首都多哈開幕。在當天舉行的“分裂世界中的人工智慧治理”分論壇上，與會代表圍繞各國如何協調人工智慧（AI）治理規則、加強國際合作展開討論。\n聯合國教科文組織總幹事哈立德·阿納尼在分論壇開場致辭中說，人工智慧有望加快科學發現，拓寬人們獲取知識和資訊的渠道，促進文化多樣性，並助力實現可持續發展目標。同時，人工智慧也可能加劇虛假資訊傳播，放大演算法偏見，給個人隱私保護帶來挑戰。他呼籲加強多邊合作、採取集體行動，推動各方共同參與人工智慧治理，使人工智慧造福人類。\n阿納尼表示，教科文組織會員國透過的《人工智慧倫理問題建議書》確立了人工智慧倫理領域的首個全球性規範框架。許多會員國正推進落實該建議書，教科文組織透過評估幫助各國加強人工智慧治理能力、完善相關政策。\n數字合作組織秘書長迪瑪·葉海亞說，人工智慧治理需要在鼓勵技術創新的同時，建立適當的標準和規範。有關治理不應僅由政府推動，還應吸納產業界和民間社會組織參與，同時要加強人才培養，提升人們應用人工智慧、評估其結果並對其進行有效監管的能力。她還表示，應重視人工智慧技術的可及性，努力縮小數字鴻溝，讓更多國家和民眾能夠共享技術發展帶來的機遇。\n本場分論壇由多哈論壇與全球化智庫合作舉辦。全球化智庫創始人兼理事長王輝耀說，人工智慧治理是全球性議題，需要各國和各界加強對話與協作。\n多哈論壇通常每年舉辦一屆，主要聚焦地區和國際形勢、全球挑戰等議題。本屆論壇以“重塑全球信任”為主題，主要議程於12月5日至6日舉行，7日將舉行由論壇合作伙伴主辦的專題活動。主辦方預計，本屆論壇將吸引來自120多個國家和地區的超過6700人參加。（新華社）"
+    },
+    {
+      "id": "mkt:01a2496c-9774-7bbc-ada6-4feda5e1c77d",
+      "time": "2026-12-06 11:36:23",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Doha Forum delegates discuss international cooperation on AI governance】The 24th Doha Forum opened in Qatar on the 5th, with delegates discussing coordination of AI governance rules and international cooperation. UNESCO Director-General Khaled El-Enany said AI could accelerate scientific discovery, expand access to knowledge and support sustainable development, but could also amplify misinformation and algorithmic bias and threaten privacy. He called for multilateral cooperation and collective action to ensure AI benefits humanity."
+    },
+    {
+      "id": "mkt:01a2496b-2ab2-7bbc-ada6-41afa104c3d7",
+      "time": "2026-12-06 11:34:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Acting U.S. Navy Secretary: If Trump had chosen to wait, Iran would have amassed a huge number of drones and missiles, making it impossible to destroy or breach its defenses."
+    },
     {
       "id": "5261229",
       "time": "2026-12-06 11:26:12",
@@ -48727,22 +48769,6 @@
         "國際"
       ],
       "text": "【韓國交易所擬放寬市值不達標企業的退市規則】韓國交易所決定大幅放寬市值不達標企業的退市規則。盈利企業即便市值低於門檻，也不會被列為行政監管物件；交易所新增退市決定申訴機制，並設定整改期。本次調整旨在回應法院提出的異議 —— 原有制度侵害了上市公司的程式參與權。韓國交易所 29 日表示，將於 30 日至下月 7 日在官網公示主機板與科斯達克市場上市規則修訂草案。修訂內容包括：市值不足被列為行政監管標的時新增盈利條件，增設申訴渠道與整改期。交易所計劃 12 月取得金融委員會批准，明年 1 月 1 日正式實施。"
-    },
-    {
-      "id": "5245511",
-      "time": "2026-11-29 11:37:31",
-      "tags": [
-        "國際"
-      ],
-      "text": "【以媒：阿拉伯裔政黨領導人“承認哈馬斯是恐怖組織”】以色列阿拉伯裔政黨聯合阿拉伯黨領導人曼蘇爾·阿巴斯28日晚在接受以色列第12頻道電視臺採訪時，以間接方式認可了將巴勒斯坦伊斯蘭抵抗運動（哈馬斯）列為“恐怖組織”。 阿巴斯在採訪中談及他所在政黨共同發起的一項法案，以調查2023年10月7日哈馬斯襲擊事件，該法案將哈馬斯稱為“恐怖組織”。以色列媒體普遍將這段問答解讀為阿巴斯“親口承認哈馬斯是恐怖組織”。 以色列媒體稱，阿巴斯此前拒絕將哈馬斯定義為“恐怖組織”，這是以色列阿拉伯政黨立場的一次重大轉變，此舉可能為他的政黨加入聯盟推翻看守總理內塔尼亞胡鋪平道路。（新華社）"
-    },
-    {
-      "id": "5245510",
-      "time": "2026-11-29 11:36:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "【運20B抵達珠海將首次亮相中國航展】今天，運-20B抵達珠海，將首次亮相中國航展。運-20B是我國自主研製的新一代軍用大型運輸機，在運-20A基礎上換裝國產發動機，可執行各種物資和人員長距離空中戰略投送任務。（央視軍事）"
     }
   ]
 }
