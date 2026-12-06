@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-06 20:38:36",
-  "count": 5687,
+  "updated": "2026-12-06 20:42:32",
+  "count": 5690,
   "items": [
+    {
+      "id": "5261465",
+      "time": "2026-12-06 20:40:48",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣升破47000美元，日內漲9.16%。"
+    },
+    {
+      "id": "5261464",
+      "time": "2026-12-06 20:39:01",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【獵奇智慧：12月8日在創業板上市】獵奇智慧公告稱，公司首次公開發行的股票將於2026年12月8日在深圳證券交易所創業板上市。本次發行價格為97.53元/股，發行後總股本為5500.00萬股，其中無限售流通股為914.1014萬股，佔發行後總股本的16.62%。公司所屬行業為專用裝置製造業，本次發行對應2025年扣非前後孰低歸母淨利潤攤薄後市盈率為31.30倍，低於行業最近一個月靜態平均市盈率36.46倍。"
+    },
+    {
+      "id": "mkt:01a24b5d-15e4-7bbc-ada9-e069d6f350ac",
+      "time": "2026-12-06 20:38:41",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "Market Regions",
+        "Greater China",
+        "DXY",
+        "Impact mixed",
+        "S&P500",
+        "WTI"
+      ],
+      "text": "【Key events and data next week: Fed leads major central-bank week; Nasdaq to start 23-hour trading; U.S. and China CPI, China FX reserves due】Monday: U.K. November Halifax house prices; Swiss November unemployment; euro zone December Sentix investor confidence, revised Q3 GDP and preliminary Q3 employment; China November FX reserves. Bank of England's Bailey speaks; Hernández de Cos attends a European Parliament hearing for ECB president candidates. Nasdaq begins 23-hour trading at 10 a.m. Beijing time on Dec. 7. Tuesday: U.S. November New York Fed 1-year inf expectations; Japan October trade balance; RBA rate decision; Germany October industrial output; France October trade balance; U.S. NFIB small-business optimism, weekly ADP employment change and October trade balance; China November trade balance. RBA Governor Bullock holds a press conference. Wednesday: U.S. API and EIA crude inventories; RBNZ rate decision; China November CPI; Germany October trade balance; BOC rate decision; U.S. November existing-home sales and October wholesale sales. EIA releases its monthly Short-Term Energy Outlook; ECB President Lagarde speaks. BOC Governor Macklem and Senior Deputy Governor Rogers hold a press conference. Broadcom reports after the U.S. market close. Thursday: Fed rate decision; final German November CPI; Swiss National Bank policy rate; U.S. November CPI, weekly jobless claims and EIA natural-gas inventories; China November M2 growth (date TBA). The FOMC releases its decision and Summary of Economic Projections; Kevin Warsh holds a press conference. The Swiss National Bank announces its decision. China's next refined-fuel price adjustment window opens. Friday: U.K. October GDP, manufacturing output, goods trade balance and industrial output; final French November CPI. The IEA releases its monthly oil market report. 2027 FOMC voter and Chicago Fed President Goolsbee speaks. Saturday: U.S. weekly oil rig count. Fed Governors Lisa Cook and Waller speak."
+    },
     {
       "id": "5261463",
       "time": "2026-12-06 20:37:20",
