@@ -1,7 +1,783 @@
 {
   "date": "2026-12-06",
-  "count": 142,
+  "count": 227,
   "items": [
+    {
+      "id": "5261229",
+      "time": "2026-12-06 11:26:12",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "以太坊升破1400美元，日內漲5.36%。"
+    },
+    {
+      "id": "mkt:01a24962-fee1-7bbc-ada6-3b1bb06cc36b",
+      "time": "2026-12-06 11:25:54",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "【ABC: Early indications show U.S. forces may have mistakenly shot down own F-16】ABC cited people familiar with the matter as saying on the 5th that early indications suggest a U.S. F-16 that crashed in the Strait of Hormuz on the 4th was mistakenly hit by friendly fire. Investigators are examining whether another U.S. aircraft may have shot it down. U.S. Central Command has not confirmed the report."
+    },
+    {
+      "id": "5261228",
+      "time": "2026-12-06 11:24:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中匈各界人士在布達佩斯共話深化務實合作】以“賡續傳統友誼，深化互利共贏”為主題的中匈關係研討會4日在匈牙利首都布達佩斯舉行，中匈各界友好人士約150人出席。與會人士表示，中匈應在傳統友好基礎上加強對話溝通，深化經貿、科技創新和人文領域合作，推動兩國關係持續健康發展。（新華社）"
+    },
+    {
+      "id": "5261227",
+      "time": "2026-12-06 11:20:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廣西將完善以平陸運河為牽引的江海連通網路 打造中國與東盟互聯互通新紐帶】據廣西日報，近日，自治區政府印發《平陸運河經濟帶建設“十五五”實施方案》。根據方案，廣西將完善以平陸運河為牽引的江海連通網路，構建以平陸運河為牽引的集疏運體系，完善以平陸運河為牽引的物流網路，提升物流組織效率和服務水平，把西部陸海新通道建設成為競爭優勢明顯的江海聯運出海大通道，打造中國與東盟互聯互通新紐帶。到2030年，平陸運河經濟帶現代化交通物流體系和高效能集疏運網路基本建成，力爭三年內平陸運河貨運量達到設計能力的50%，以江鐵海為主的多式聯運取得突破性進展，鐵路和水路貨物週轉量分擔率提高到69%。"
+    },
+    {
+      "id": "5261226",
+      "time": "2026-12-06 11:18:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廣西印發平陸運河經濟帶建設“十五五”實施方案】據廣西日報，近日，自治區政府印發《平陸運河經濟帶建設“十五五”實施方案》，預計到2030年，平陸運河經濟帶現代化交通物流體系基本建成，貨暢其流、高效集散、要素支撐、鏈式集聚、陸海協同的產業生態加快形成，平陸運河綜合效益有效發揮，輻射帶動能力顯著增強，重點實施區域地區生產總值年均增速6.5%以上、總量佔全區比重54%，進出口貿易總額年均增速8%左右，支撐引領向海經濟發展的“主脈”作用不斷顯現。"
+    },
+    {
+      "id": "mkt:01a24957-a148-7bbc-ada6-36bd6cc9ffb7",
+      "time": "2026-12-06 11:13:29",
+      "tags": [
+        "MKT News",
+        "EH.O"
+      ],
+      "text": "【EHang’s EH216-S completes emergency-response flight validation in Spain】EHang completed a flight validation under EU project ALAIRE on Dec. 3 in Llíria, Valencia, with its EH216-S autonomous passenger aircraft demonstrating emergency-response applications. The event advanced integration of autonomous eVTOLs with Europe’s U-space airspace management system and regional deployment of advanced air mobility."
+    },
+    {
+      "id": "5261225",
+      "time": "2026-12-06 11:12:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "【億航智慧EH216-S在西班牙利里亞完成應急響應飛行驗證】據億航智慧訊息，12月3日，億航智慧完成歐盟專案ALAIRE在西班牙瓦倫西亞自治區利里亞市的飛行驗證活動，EH216-S無人駕駛載人航空器參與應急響應場景的綜合應用示範。該專案重點研究領域包括無人駕駛航空器執行安全、U-space空域規劃、5G通訊網路及低空通訊走廊、模組化垂直起降場，以及無人駕駛航空器與數字化空域管理平臺的整合。"
+    },
+    {
+      "id": "5261224",
+      "time": "2026-12-06 11:11:38",
+      "tags": [
+        "公司"
+      ],
+      "text": "【羊年玩具賣爆了 AI設計玩具5分鐘就能出方案】臨近年底，節日消費、年貨禮贈需求開始提升，多地企業開始了新一輪趕訂單。河北保定白溝新城是國內毛絨玩具重要產業集聚區，從生產車間到電商直播間，當地毛絨玩具產業進入產銷旺季。某公司負責人介紹，進入11月份是訂貨高峰，到了12月份是交貨高峰 ，現在銷售比平時高出3到5倍，其中生肖系列佔總銷售的8成以上。 越來越多“90後”“00後”從業者用新的審美重新定義產品，生肖、國潮、情緒陪伴、故事敘事紛紛融入設計。創意提速的背後，新技術也在為設計環節提速。在白溝·AI智創中心，工作人員正依託大資料打磨生肖系列，從創意構思到縫製指引，五分鐘就能形成方案。 目前，白溝集聚各類毛絨玩具生產、加工、銷售和電商配套經營主體3600餘家，年產值達到200億元。（央視財經）"
+    },
+    {
+      "id": "mkt:01a24954-0646-7bbc-ada6-2e5b18f30931",
+      "time": "2026-12-06 11:09:32",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars"
+      ],
+      "text": "【Korean think tank: Vietnam becomes key hub in South Korea’s semiconductor supply chain】Vietnam is emerging as a key hub in South Korea’s semiconductor supply chain, with more than 14% of South Korean semiconductor exports going to the country and a local ecosystem spanning semiconductor back-end processing and electronics manufacturing taking shape. South Korea’s exports to Vietnam, Malaysia, the Philippines and India totaled $35.88 bln last year, or 20.7% of its semiconductor exports, the Korea Institute for Industrial Economics and Trade said in a report released on the 6th. Vietnam was the largest destination, with $24.6 bln in exports, or 14.2%, followed by Malaysia at $5 bln (2.9%), India at $3.2 bln (1.9%) and the Philippines at $3 bln (1.7%). The report examined cooperation with major ASEAN economies and India amid global supply-chain realignment."
+    },
+    {
+      "id": "5261223",
+      "time": "2026-12-06 11:09:32",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣升破44000美元，日內漲2.75%。"
+    },
+    {
+      "id": "5261222",
+      "time": "2026-12-06 11:07:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "【約100個顛覆性專案參展，全國顛覆性技術創新成果展雄安站即將啟動】據雄安釋出，12月11日—12日，京津冀國家技術創新中心在科學技術部新質生產力促進中心指導下，將舉辦全國顛覆性技術創新成果展，搭建顛覆性技術創新專案與政府、金融機構、龍頭企業、創新平臺之間的交流對接平臺，協同推動成果在區域內轉化。由京津冀國家技術創新中心雄安中心承辦的全國顛覆性技術創新成果展雄安站即將啟動，約100個顛覆性專案參展，並同步組織投資對接會。"
+    },
+    {
+      "id": "mkt:01a24951-9b4f-7bbc-ada6-21f80e2967d3",
+      "time": "2026-12-06 11:06:54",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【National disruptive technology showcase in Xiongan to feature about 100 projects】The Beijing-Tianjin-Hebei National Technology Innovation Center will hold a national showcase of disruptive technology innovations in Xiongan on Dec. 11-12, with about 100 projects and an investment matchmaking session. Hosted by the center’s Xiongan branch under the guidance of the Ministry of Science and Technology’s New Quality Productive Forces Promotion Center, the event will connect projects with government bodies, financial institutions, leading companies and innovation platforms to support regional commercialization."
+    },
+    {
+      "id": "5261220",
+      "time": "2026-12-06 11:05:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國國防部長赫格塞思敦促日本增加國防開支】美國國防部長皮特・赫格塞思週六敦促日本提高國防支出，稱日本應當承擔更多區域防務責任。目前日本正準備修訂國家安全戰略。赫格塞思在加州一場論壇上表示：“我們希望東京承擔和其切身利益相匹配的責任，這就意味著增加國防投入。”這位國防部長稱，日本清楚自身面臨嚴峻的安全環境，同時呼籲印太地區其他美國盟友以 “務實、公平” 的方式分擔防務負擔。"
+    },
+    {
+      "id": "5261219",
+      "time": "2026-12-06 10:55:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "【培育鑽石專屬節日在鄭州發起設立】12月6日，在2026培育鑽石產業大會上，在多方見證下“12·6培育鑽石日”在鄭州發起設立。（河南日報）"
+    },
+    {
+      "id": "5261218",
+      "time": "2026-12-06 10:41:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國中央情報局局長約翰・拉特克利：美國掌握伊朗濃縮鈾的存放位置】記者佈雷特・拜爾問拉特克利夫，特朗普政府是否可以同德黑蘭高層溝通。拉特克利夫回應：“可以對接伊斯蘭革命衛隊的將領”，但沒有進一步說明。拉特克利夫稱，美國掌握伊朗濃縮鈾的存放位置，對伊朗核計劃擁有可靠情報，清楚所有相關材料在伊朗境內的存放地點。他表示：“我們在這方面的情報非常精準。”被問及伊朗能否撐過明年時，這位中情局局長說：“伊朗還有活下去的機會，前提是放棄拖垮它的東西。如果願意放棄核野心與核計劃，它就能存續下去。”但他同時表示，如果伊朗不肯在核計劃上讓步，經濟壓力有可能在伊朗國內引發民眾反抗。他說：“伊朗當局固然有能力壓制民眾，但到某個臨界點，如果局勢持續惡化，即便手無寸鐵，9300 萬人的忍耐也是有限度的。”伊朗方面表示仍願意開展外交談判，希望透過協商達成方案，結束同美國的戰爭。不過伊朗官員至今拒絕放棄核計劃，稱其核專案僅用於民用目的。"
+    },
+    {
+      "id": "mkt:01a24938-ed8d-7bbc-ada6-1cac76c19996",
+      "time": "2026-12-06 10:39:57",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "CIA director: Iran’s regime has a chance to survive if it abandons its nuclear program."
+    },
+    {
+      "id": "mkt:01a24938-a3d9-7bbc-ada6-127f58dc1677",
+      "time": "2026-12-06 10:39:38",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【CIA chief warns Cuba could face action similar to operation against Maduro】CIA Director John Ratcliffe said he warned Cuban leaders during a May visit that Cuba could face a fate similar to Venezuelan leader Nicolás Maduro, who was captured by U.S. forces earlier this year. “My message was: Don’t let what happened to Maduro happen to you,” Ratcliffe said."
+    },
+    {
+      "id": "5261217",
+      "time": "2026-12-06 10:38:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "【加密貨幣普遍反彈 比特幣現漲3.4%至43708美元】加密貨幣普遍反彈，比特幣現漲3.4%，報43708美元，以太坊漲6.02%，報1365.51美元，OKB漲7.6%，報71.67美元，SOL漲9.54%，報59.32美元。"
+    },
+    {
+      "id": "mkt:01a24936-f854-7bbc-ada6-0f550254f452",
+      "time": "2026-12-06 10:37:48",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "CIA director: If Iran's regime does not make concessions, its people will be unable to withstand sanctions."
+    },
+    {
+      "id": "mkt:01a24936-a56a-7bbc-ada6-037536fe3472",
+      "time": "2026-12-06 10:37:27",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "CIA director: There are generals within Iran’s Islamic Revolutionary Guard Corps who can be contacted."
+    },
+    {
+      "id": "mkt:01a24936-564b-7bbc-ada5-fe8822ecc737",
+      "time": "2026-12-06 10:37:07",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "CIA Director: Trump is exercising “strategic patience”; Iran’s options will eventually run out."
+    },
+    {
+      "id": "mkt:01a24936-00ae-7bbc-ada5-f439d84b0790",
+      "time": "2026-12-06 10:36:45",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "The United States does not need an agreement to end its war with Iran, the CIA director says."
+    },
+    {
+      "id": "mkt:01a24935-a9de-7bbc-ada5-e99f617a824a",
+      "time": "2026-12-06 10:36:23",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "The CIA director said Washington knows the exact location of Iran’s enriched uranium."
+    },
+    {
+      "id": "5261216",
+      "time": "2026-12-06 10:35:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "【凱迪拉克：已對“虛假召回”詐騙行為取證，將追責】12月6日，凱迪拉克官微釋出宣告稱，近日有不法分子冒用“上汽通用”“凱迪拉克”等看似官方的名義，向凱迪拉克車主傳送虛假簡訊，謊稱車輛涉及召回，“以逾期召回將取消質保服務”等理由相要挾，將不明連結謊稱為上汽通用或凱迪拉克官網地址，誘導車主提供個人資訊、辦理所謂召回手續。上述虛假簡訊中提及的產品召回純屬虛構。凱迪拉克官方已對該侵權行為取證，將追究相關主體法律責任，並提醒廣大車主提高警惕，切勿點選可疑連結、回複相關資訊或向不明來源提供個人及車輛資訊，謹防上當受騙。"
+    },
+    {
+      "id": "mkt:01a24932-d29e-7bbc-ada5-e0938189cd99",
+      "time": "2026-12-06 10:33:17",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Yemen government approves Saudi joint venture telecom company】Yemen’s internationally recognized government approved a joint venture telecom company with Saudi Arabia to modernize the sector and improve services. Prime Minister Shaia Mohsen al-Zindani chaired a cabinet meeting in Aden to approve the project after five months of technical and feasibility studies."
+    },
+    {
+      "id": "5261215",
+      "time": "2026-12-06 10:30:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "【山西釋出暴雪黃色預警】據山西氣象，山西省氣象臺2026年12月6日7時27分發布暴雪黃色預警，預警區域：忻州市、朔州市、大同市。預計未來24小時預警區域降雪量將達10毫米以上。請有關單位和人員做好防範準備。"
+    },
+    {
+      "id": "mkt:01a2492f-dc0d-7bbc-ada5-d85ac70be62d",
+      "time": "2026-12-06 10:30:02",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Standard Chartered hit by widespread digital banking outage】A digital banking outage lasting several hours affected Standard Chartered customers across Asia and Africa. The bank posted notices about digital service maintenance in markets including Hong Kong, India, Pakistan, Singapore, Kenya and Botswana, but gave no cause or expected duration. Service disruptions in Singapore and India were the most-reported issues on outage-tracking site Downdetector. It was unclear whether the outages were linked; some customers complained on social media."
+    },
+    {
+      "id": "5261214",
+      "time": "2026-12-06 10:28:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【梅賽德斯-賓士將保留德國所有工廠，工人同意延長工時】12月6日，根據梅賽德斯-賓士集團股份公司與工會的聯合宣告，該公司將向德國整車組裝以及零部件工廠投入超過70億歐元，而員工每週將額外工作2.5小時，且不獲得額外報酬。宣告稱，該臨時協議規定保留梅賽德斯所有德國生產基地，併為其進一步發展設定具有約束力的目標。自2027年起，集體協議附加津貼（T-ZUG A）將按比例削減。集體協議補充金額（T-ZUG B）將自2027年1月1日起不再適用。這些條款有效期至2031年12月31日。"
+    },
+    {
+      "id": "5261213",
+      "time": "2026-12-06 10:24:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "【受雨雪霧天氣影響 多地國省幹線實施封閉管控】記者從交通運輸部路網中心瞭解到，截至今早（6日）9時，因降雪及路面結冰，山西、內蒙古、遼寧、青海等4省（區）國省幹線共有26個路段採取主動封閉管控措施（涉及23條高速公路）。因大霧，河北、山東、重慶、四川等4省（市）國省幹線共有26個路段採取主動封閉管控措施（涉及24條高速公路），均為關閉收費站。因降雨，山西國省幹線共有14個路段採取主動封閉管控措施（涉及10條高速公路），均為關閉收費站。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a24929-4ba9-7bbc-ada5-d34550f18a90",
+      "time": "2026-12-06 10:22:52",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "China Tech Giants"
+      ],
+      "text": "【China Telecom releases 285B-parameter MoE model trained on Ascend supernode】China Telecom’s Star General AI Lab has released Xing4.1-Preview, a MoE language model with 285B total parameters, 17B active parameters and native support for a 1M-token context window. The model was trained on an 8,192-NPU Ascend supernode cluster using MindSpore, with coordinated optimizations to the model architecture, training framework and cluster system. China Telecom said the model has strong agentic and coding capabilities."
+    },
+    {
+      "id": "5261212",
+      "time": "2026-12-06 10:21:32",
+      "tags": [
+        "公司"
+      ],
+      "text": "【葉門政府批准成立葉門與沙特合資電信公司】據葉門政府控制的薩巴通訊社5日報道，國際社會承認的葉門政府已批准成立一家葉門與沙烏地阿拉伯合資的電信公司，以推進電信行業現代化建設，提高電信服務質量。報道援引葉門政府一名高階官員的話說，經過5個月的技術和可行性研究，葉門總理沙亞·穆赫辛·津達尼日前在葉門臨時首都、南部港口城市亞丁主持召開內閣會議，批准了該專案。（新華社）"
+    },
+    {
+      "id": "mkt:01a24923-e9d1-7bbc-ada5-cee218d4c0d4",
+      "time": "2026-12-06 10:16:59",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Market Themes",
+        "China EV Leaders",
+        "Chip Wars",
+        "AI Revolution",
+        "CSI300",
+        "Impact bullish",
+        "Hang Seng Index"
+      ],
+      "text": "【Several regions roll out new policies to accelerate L3 and L4 autonomous driving】China's Guangdong province will hold a hearing on Dec. 8 on a draft regulation to promote intelligent connected vehicles, with Pony.ai, China's WeRide, XPeng and GAC Group among the participants. The draft targets breakthroughs in automotive-grade chips, smart sensors, autonomous-driving algorithms, sensing and communications, and vehicle-road-cloud integration. Shandong's 2026-30 action plan aims to expand mass-market supply of L2 vehicles, accelerate development of L3 and L4 technologies and attract production of new L3 and L4 models. Zhejiang has also issued a three-year action plan for its new-energy vehicle industry cluster for 2026-28."
+    },
+    {
+      "id": "5261211",
+      "time": "2026-12-06 10:14:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "SpaceX：獵鷹9號從加利福尼亞州4E發射臺發射NROL-132入軌。"
+    },
+    {
+      "id": "mkt:01a2491d-2553-7bbc-ada5-c5d85f140fef",
+      "time": "2026-12-06 10:09:36",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "CSI300",
+        "Impact bullish",
+        "Hang Seng Index"
+      ],
+      "text": "【ByteDance says domestic chips will support large-scale training】ByteDance’s Seed team said it is pursuing model development through in-house research and larger-scale pretraining, rather than relying on distillation, while improving model capabilities through better data and training efficiency. Seed management said distillation may be unsustainable over the long term and can obscure feedback needed to build a complete R&D methodology. Chinese model-chip integration is moving from basic compatibility to deeper collaboration: ByteDance has completed end-to-end pretraining on domestic chips, DeepSeek and Huawei’s Ascend are optimizing low-level operators, and MiniMax has deployed a new model on Ascend and other Chinese chip platforms. Competition is shifting toward long-term investment in data, algorithms, computing power and engineering."
+    },
+    {
+      "id": "mkt:01a2491b-87a6-7bbc-ada5-bb967065af15",
+      "time": "2026-12-06 10:07:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【California to require large companies to offer human customer service】California consumers will be able to request a human agent instead of an AI chatbot from Jan. 1 under the state’s Right to Human Customer Service Act. Companies must respond to requests within 15 minutes or schedule a consultation within one business day. They must clearly disclose when users are interacting with AI and may not present chatbots as human. Violators face fines of up to $5,000 for a first offense and an additional $10,000 for each subsequent violation. The requirements apply only to companies with annual sales of at least $500 million."
+    },
+    {
+      "id": "5261210",
+      "time": "2026-12-06 10:04:56",
+      "tags": [
+        "宏觀",
+        "公司"
+      ],
+      "text": "【多地出臺智慧網聯汽車產業新政 加速佈局L3、L4級高階自動駕駛】智慧網聯汽車加速走向真實場景。《人民財訊》記者獲悉，12月8日，《廣東省智慧網聯汽車發展促進條例（徵求意見稿）》聽證會將召開，小馬智行、文遠知行、小鵬汽車、廣汽集團等將出席。據悉，廣東擬推動車規級晶片、智慧感測器、自動駕駛演算法、感知通訊技術、車路雲一體化等關鍵核心技術突破。除了廣東，近期，全國多地釋出支援智慧網聯汽車產業發展的新政。其中，山東釋出《山東省智慧網聯新能源汽車產業高質量發展行動計劃（2026-2030年）》，提出提升L2級智慧網聯整車規模化供給能力，加快L3、L4級高階自動駕駛技術方案研釋出局，積極爭取L3、L4級全新車型省內排產。同時，《浙江省新能源汽車產業叢集發展三年行動計劃（2026—2028年）》近期出臺。浙江將推動L3級及以上級別自動駕駛車型產業化程序。積極推動L3級及以上級別自動駕駛車型研釋出局與生產製造，前瞻佈局Robotaxi等基於自動駕駛技術的新形態整車。引導企業提前佈局L4、L5級前沿技術。值得注意的是，記者獲悉，杭州也將單獨出臺相關三年行動方案。根據徵求意見稿，杭州將建成高階別自動駕駛示範區。到2028年，雲控平臺賦能L3級及以上自動駕駛車輛突破3000輛；L3級及以上智慧網聯新能源汽車滲透率達45%以上。另外，重慶在《支援智慧網聯新能源汽車產業發展政策措施（徵求意見稿）》中提出，支援開展智慧網聯汽車准入和上路通行試點，鼓勵整車企業加快自動駕駛技術研發和創新應用。"
+    },
+    {
+      "id": "5261209",
+      "time": "2026-12-06 10:04:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "【西工大牽頭研製全無線腦機介面“霄遙” 隨“小鼠航天員”開展在軌腦科學實驗】4只經該校三航腦科學與腦技術研究中心地面訓練和科學選拔的“小鼠航天員”正在執行在軌腦科學實驗任務，探索太空微重力環境對齧齒類哺乳動物的睡眠和情緒帶來的影響，從而為人類未來長期駐留過程中的腦健康研究探路。（中新網）"
+    },
+    {
+      "id": "mkt:01a24918-50bc-7bbc-ada5-b59231bf131c",
+      "time": "2026-12-06 10:04:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【China's first domestically developed 4,500-meter-class deep-sea ROV completes 1,000th dive】China's Haima ROV completed its 1,000th mission in the South China Sea. Three units have been developed, with core components fully domestically produced. Its operating depth has been upgraded to 6,000 meters, enabling it to reach 98% of the world's ocean area."
+    },
+    {
+      "id": "5261208",
+      "time": "2026-12-06 09:58:25",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【渣打銀行數字銀行服務出現大範圍故障】渣打集團數字銀行服務中斷數小時，亞洲、非洲多地客戶受到影響。該行在香港、印度、巴基斯坦、新加坡、肯亞、波札那等市場的網站釋出數字服務維護通知，未說明故障原因以及預計恢復時間。故障監測網站 Downdetector 的資料顯示，在新加坡、印度等國，渣打相關故障是上報最多的問題。新加坡渣打銀行週六下午在臉書發文稱，線上及手機銀行服務暫時無法使用，正全力搶修恢復。波札那渣打銀行則表示，因故障延長網點營業時間，未進一步說明情況。"
+    },
+    {
+      "id": "5261207",
+      "time": "2026-12-06 09:57:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "【超百場冰雪活動，今冬遼寧省“百萬市民上冰雪”火熱開滑】據瀋陽釋出，12月5日，助力“十五冬”2026—2027雪季遼寧省百萬市民上冰雪系列活動啟動儀式在瀋陽東北亞國際滑雪場舉行。遼寧省體育局群體處處長王海泉表示：“今冬全省將舉辦各類冰雪賽事活動超過100項，其中省級、國家級超過50項，各市超過60項，覆蓋全省各地。我們還將重點推動文旅體商融合發展，推動冰雪加溫泉、民俗加旅遊，把冰雪的冷資源轉化為民生福祉和經濟發展的熱經濟。”"
+    },
+    {
+      "id": "mkt:01a2490d-0147-7bbc-ada5-ab3f442246a8",
+      "time": "2026-12-06 09:51:58",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Nidal Malik Hasan, the gunman behind the infamous 2009 Fort Hood massacre, was executed by firing squad at Fort Hood, Texas, moments ago. Under my leadership, the United States will never be a safe haven for terrorists who brutally kill and attack innocent Americans."
+    },
+    {
+      "id": "mkt:01a24909-b4f2-7bbc-ada5-a302d2c86d5f",
+      "time": "2026-12-06 09:48:22",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Copper",
+        "Impact bearish"
+      ],
+      "text": "【Copper net-long positions retreat 80% as funds exit】Markets have sharply scaled back expectations for higher U.S. copper tariffs since the midterm elections, prompting a broad retreat from copper. Prices fell nearly 15% in November, while COMEX net longs dropped 80% from their September peak. The COMEX premium over LME copper has virtually disappeared, with the spread falling below -$110/mt late in November. The Yangshan copper premium, a gauge of spot flows to China, hit a record above $500/mt on Nov. 19 and remains elevated at around $400/mt. Lower returns from shipping copper to the U.S. have reversed the flow of non-U.S. supplies into the country, with markets now watching for U.S. inventory outflows and some cargoes returning to China and other markets."
+    },
+    {
+      "id": "mkt:01a24908-76ea-7bbc-ada5-9da2700c491a",
+      "time": "2026-12-06 09:47:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Quantinuum plans to expand UK R&D】U.S. quantum computing company Quantinuum said on Dec. 5 that it had won a UK government contract to build a quantum computing development platform in the country. The platform will include a testbed based on the proven trapped-ion architecture used in Quantinuum’s larger commercial systems, including Helios, which the company describes as the world’s most accurate quantum computer. Quantinuum will work with Nu Quantum and Riverlane, combining expertise in quantum hardware and error correction to deliver the testbed. It plans to expand its UK R&D operations, where it currently employs more than 200 people across London, Cambridge and Oxford."
+    },
+    {
+      "id": "mkt:01a24906-d5c2-7bbc-ada5-91e6dcc26543",
+      "time": "2026-12-06 09:45:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【ByteDance’s PICO opens presales for new headset today as production ramps, with no immediate stock】ByteDance’s XR brand PICO said its Space Pro headset’s initial sales period has ended. Presales will open at 11 a.m. on Dec. 6 at retail prices of 15,999 yuan for the 256GB model and 17,499 yuan for the 512GB model. Production is ramping up, but the headset is not yet available for immediate delivery. Presale quantities are limited, with deliveries expected around Dec. 20."
+    },
+    {
+      "id": "mkt:01a24906-1727-7bbc-ada5-8c4e871cc073",
+      "time": "2026-12-06 09:44:25",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Amazon",
+        "Market Regions",
+        "Greater China",
+        "Market Themes",
+        "Magnificent 7"
+      ],
+      "text": "【IPO subscription due next week for Foxconn supplier Youbang Technology】One IPO is scheduled for subscription next week: Youbang Technology, which plans to list on Shenzhen’s ChiNext, with applications due Dec. 10. Its subscription code is 301639; the offer price and offering P/E have not been disclosed. The industry average P/E is 52.31x. Customers include Foxconn, Delta Group, Pegatron, Luxshare Precision and EVE Energy, with products ultimately used by Huawei, Sony, HP, Dell, Amazon, ZTE and XPeng. Foxconn was Youbang Technology’s largest customer, accounting for 34.87% of revenue from its principal business in 2023, 31.78% in 2024, 26.55% in 2025 and 16.07% in 1H 2026."
+    },
+    {
+      "id": "5261206",
+      "time": "2026-12-06 09:42:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國學者：除了內塔尼亞胡 以色列沒人想重啟戰爭】美國著名學者、芝加哥大學教授約翰·米爾斯海默近日在接受美國一檔新聞節目採訪時表示，美國與伊朗均無意主動升級局勢，衝突可能長期維持低烈度摩擦。談及以色列可能的政府更替對以色列對伊政策的影響，他表示，除了內塔尼亞胡，以色列其他政治力量並不希望重啟戰爭。（央視新聞）"
+    },
+    {
+      "id": "5261205",
+      "time": "2026-12-06 09:41:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱美軍F16戰機墜毀因友軍誤擊】12月4日，美軍一架F-16戰鬥機在霍爾木茲海峽附近墜毀，飛行員被救起，美國總統特朗普當天表示，飛機墜毀原因尚不清楚。但伊朗哈塔姆·安比亞中央司令部5日表示，該戰機墜毀原因是被美軍另一架戰機發射的導彈擊中。目前，美方尚未證實這一說法。 （CCTV國際時訊）"
+    },
+    {
+      "id": "mkt:01a24902-012a-7bbc-ada5-81dc877d69a8",
+      "time": "2026-12-06 09:39:57",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "DXY",
+        "Impact bullish",
+        "US10Y",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Huatai Securities expects 25-bps hike at December FOMC meeting】Huatai Securities expects the Fed to raise rates by 25 bps to 4.00%-4.25% at its December meeting, citing resilient economic fundamentals, stickier-than-expected core inf and a broadly more hawkish stance among Fed officials. The bank expects the Fed’s new economic projections to show lower growth, higher inf and a modestly higher unemployment rate. The dot plot is expected to shift from no change in 2027 to at least one hike, signaling a hawkish rate outlook. In its base case, Huatai expects one hike in late January 2027, with the subsequent path dependent on AI financing and liquidity risks. A credit event among emerging cloud providers under high rates could force the Fed to pivot to easing."
+    },
+    {
+      "id": "5261204",
+      "time": "2026-12-06 09:39:46",
+      "tags": [
+        "觀點",
+        "央行",
+        "國際"
+      ],
+      "text": "【華泰證券12月FOMC前瞻：預計將加息25bp】華泰證券研報表示，北京時間12月10日（週四）凌晨美聯儲將公佈12月議息會議決定，考慮到經濟基本面不弱、核心通脹粘性超預期、美聯儲委員普遍更鷹，華泰證券預計會議將加息25bp至4.00%—4.25%。同時，預計在新的經濟預測摘要SEP中，美聯儲將下調增長、上調通脹預測，小幅上調失業率；預計點陣圖顯示2027年由維持利率不變轉為至少加息1次，釋放鷹派加息訊號。向前看，基準情形下預計美聯儲於2027年1月下旬加息1次，後續利率路徑取決於AI融資和流動性風險。若高利率下新雲廠商信用風險爆發，可能倒逼美聯儲轉向寬鬆。"
+    },
+    {
+      "id": "5261203",
+      "time": "2026-12-06 09:35:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "【受低溫雨雪冰凍天氣影響，截至6日8時30分，內蒙古11條高速公路實施臨時交通管制】據內蒙古日報，受低溫雨雪冰凍天氣影響，截至12月6日8時30分，內蒙古11條高速公路實施臨時交通管制，封閉收費站（入口）69個。目前交通運輸部門正在全力組織清雪作業。"
+    },
+    {
+      "id": "5261202",
+      "time": "2026-12-06 09:34:59",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中電信釋出基於昇騰超節點訓練千億引數MoE大模型Xing4.1-Preview】據華為計算官微訊息，中電信人工智慧公司星辰通用人工智慧實驗室自研的大規模混合專家（MoE）語言模型——Xing4.1-Preview，正式釋出，總引數規模達285B，推理啟用引數量17B，原生支援1M上下文視窗。據介紹，中電信立足昇騰Atlas 900 A3 SuperPoD超節點算力計算特性，以及大頻寬、低時延的互聯優勢，開展模型架構、訓練框架與超節點叢集系統的協同創新，基於昇騰超節點叢集8192張NPU與MindSpore框架高效訓練完成Xing4.1-Preview模型。"
+    },
+    {
+      "id": "5261201",
+      "time": "2026-12-06 09:34:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "【我國首個全模組化無人艇“瑤光”號珠海亮相，可切換場景作業】12月4日，我國自主研發的20米級全模組化無人艇“瑤光”號在珠海正式亮相。該艇排水量約50噸，以“智慧平臺+任務模組”為底層架構，在同一艇身平臺上，透過換裝不同任務模組，即可切換無人艇的功能。據悉，這是全球首個實現整艇平臺級模組化的50噸級無人艇。研發單位雲洲智慧表示，“瑤光”號無人艇最高航速50節，續航5000海里，適應5級海況作業，即日起將投入實際應用，以巡邏、警戒為主，協同執行本屆中國航展水上安保巡邏任務，守護展區周邊海上秩序。（21財經）"
+    },
+    {
+      "id": "5261200",
+      "time": "2026-12-06 09:33:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "【英國軍情六處警告：AI越強大就越危險 大規模網路攻擊威脅正在逼近】英國秘密情報局(MI6，軍情六處)局長布萊斯·梅特雷韋利在卡達多哈論壇發表講話時警告，AI帶來的危險已經真實存在，全球應為一輪廣泛而複雜的網路安全擾動做好準備。她強調，沒有任何一個國家能夠獨自確保AI安全，呼籲主要國家加強溝通與合作，避免技術發展超出人類控制範圍。梅特雷韋利指出，MI6及其合作伙伴正在追蹤一系列可能造成災難性後果的風險，包括AI被用於加速化學、生物及自主武器研發，對關鍵國家基礎設施發動攻擊，以及威脅支撐全球經濟執行的加密技術。尤其值得警惕的是AI的遞迴自我改進能力。隨著模型逐漸具備自主最佳化和提升能力，其進步速度可能超過人類監督和控制能力，進一步放大潛在風險。"
+    },
+    {
+      "id": "mkt:01a248fb-b389-7bbc-ada5-7d359b7acbcf",
+      "time": "2026-12-06 09:33:04",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【China unveils first fully modular unmanned surface vessel, designed for multiple missions】China unveiled the domestically developed 20-meter, 50-tonne unmanned surface vessel Yaoguang in Zhuhai on Dec. 4. Its platform can switch functions by changing mission modules, making it the world’s first 50-tonne-class vessel with full platform-level modularity, developer Yunzhou Tech said. The vessel has a top speed of 50 knots, a range of 5,000 nautical miles and can operate in sea state 5. It will enter service immediately, primarily for patrol and security missions, including maritime security patrols during the China Airshow."
+    },
+    {
+      "id": "5261199",
+      "time": "2026-12-06 09:31:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "【位元組PICO新品今日開啟預售：產能爬坡中，暫無現貨供應】12月6日凌晨，位元組旗下XR品牌PICO宣佈，頭顯Space Pro首銷期已結束，將於12月6日上午11:00按照零售價15999元（256GB）/17499元（512GB）開啟預售。PICO方面解釋，目前產能正在全力爬坡中，暫時還無法做到現貨供應。本次預售數量有限，預計到貨時間為12月20日左右。"
+    },
+    {
+      "id": "mkt:01a248f2-2bc2-7bbc-ada5-7778436fda3b",
+      "time": "2026-12-06 09:22:40",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "【Iran warns countries assisting U.S. sanctions they will face consequences】Iran’s Foreign Ministry warned that countries knowingly helping implement or maintain unilateral sanctions would face consequences, and said Tehran would use all legal and diplomatic means to hold the United States and complicit governments accountable. It called unilateral economic and banking sanctions illegal and said they violate countries’ fundamental rights and cause widespread civilian suffering."
+    },
+    {
+      "id": "5261198",
+      "time": "2026-12-06 09:22:11",
+      "tags": [
+        "市場"
+      ],
+      "text": "【洪災肆虐導致厄瓜多農業受損 食品價格上漲】厄爾尼諾現象持續影響厄瓜多，致使今年該國持續面臨強降雨天氣。洪災導致該國農業受損嚴重，災民也面臨著公共衛生風險的上升以及生活成本的上漲。（央視新聞）"
+    },
+    {
+      "id": "5261197",
+      "time": "2026-12-06 09:20:28",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【美國眾議院將召開聽證會 審議美國應對“AI引發的加密威脅”的準備情況】繼人工智慧公司Anthropic的一項研究引發了人們對“旨在抵禦量子計算機攻擊的加密方法”安全性的擔憂後，美國眾議院的一個小組委員會將審議聯邦機構及關鍵基礎設施運營方是否已做好準備，以應對人工智慧對加密技術構成的威脅。根據官方通知，眾議院國土安全委員會下屬的“網路安全與基礎設施保護小組委員會”將於12月10日舉行聽證會。該小組委員會由共和黨眾議員安迪·奧格爾斯擔任主席。該委員會在12月3日釋出的媒體通告中表示，此次聽證會將審議聯邦機構及關鍵基礎設施運營方在應對網路攻擊、人工智慧相關威脅以及大規模技術故障方面的準備情況。議員們還將評估現有的網路安全框架，並總結近期服務中斷事件所帶來的經驗教訓。"
+    },
+    {
+      "id": "5261196",
+      "time": "2026-12-06 09:19:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗駁斥英國情報機構負責人的指控，稱倫敦作為美國侵略行為的支持者，缺乏教訓他人的道德立場。"
+    },
+    {
+      "id": "5261195",
+      "time": "2026-12-06 09:16:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "【北京市釋出道路結冰黃色預警】北京市釋出道路結冰黃色預警：預計12月6日傍晚至夜間，我市將出現降雪天氣；因地表溫度低於0℃，部分地區將出現道路結冰，請注意交通安全。"
+    },
+    {
+      "id": "mkt:01a248eb-7e4a-7bbc-ada5-68ccb458df95",
+      "time": "2026-12-06 09:15:22",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "Crypto Concepts"
+      ],
+      "text": "【U.S. House panel to assess readiness for AI threats to encryption】A U.S. House subcommittee will hold a Dec. 10 hearing on whether federal agencies and critical infrastructure operators are prepared for AI-related threats to encryption, following an Anthropic study that raised concerns about the security of cryptographic methods designed to withstand quantum-computer attacks. The Cybersecurity and Infrastructure Protection Subcommittee will also review existing cybersecurity frameworks and lessons from recent service outages."
+    },
+    {
+      "id": "5261194",
+      "time": "2026-12-06 09:14:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【呼和浩特中歐（中亞）班列年發運量首次突破200列】據呼和浩特釋出，今年1—11月，全市發運中歐（中亞）班列201列，同比增長60%，年度班列開行數量首次突破200列，其中去程145列、回程56列，JSQ商品車班列89列。"
+    },
+    {
+      "id": "mkt:01a248ea-610a-7bbc-ada5-63e90bf9cc84",
+      "time": "2026-12-06 09:14:09",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "TSM.O",
+        "Impact bullish"
+      ],
+      "text": "【TSMC may produce 1.4-nm chips in the U.S.】TSMC held a groundbreaking ceremony on Dec. 4 for an expansion of its semiconductor manufacturing site in Arizona, according to reports. Trump attended and said the new facility would eventually produce the world’s first 1.4-nm chips."
+    },
+    {
+      "id": "mkt:01a248e9-c030-7bbc-ada5-5e0548e82d95",
+      "time": "2026-12-06 09:13:28",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【CASIC to showcase nearly 100 defense products at China air show】China Aerospace Science and Industry Corp. (CASIC) will showcase nearly 100 products across five defense systems at the 16th China International Aviation and Aerospace Exhibition: air and missile defense, counter-drone, coastal defense, ground strike and unmanned combat. The HQ-19 air defense missile system will be among the advanced systems on display, with several key platforms making their debut."
+    },
+    {
+      "id": "5261193",
+      "time": "2026-12-06 09:10:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國航天科工五大體系近百項裝備即將重磅亮相】據中國航天科工訊息，第十六屆中國航展啟幕在即。中國航天科工將攜防空反導體系、反無人機體系、海防體系、對地打擊體系、無人作戰體系等全域攻防裝備五大體系、近百項裝備展品重磅亮相。其中以紅旗-19地空導彈武器系統等為代表的一批先進裝備將悉數參展，多型重點裝備將在本屆航展首次亮相。"
+    },
+    {
+      "id": "5261192",
+      "time": "2026-12-06 09:08:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "【臺積電未來或在美生產1.4奈米晶片】據《日本經濟新聞》報道，臺積電12月4日在美國亞利桑那州舉行半導體生產基地擴建工程動工儀式。美國總統特朗普出席儀式。特朗普在演講中提到，臺積電此次動工的新廠房未來將“生產全球首款1.4奈米晶片”。（參考訊息）"
+    },
+    {
+      "id": "5261191",
+      "time": "2026-12-06 09:07:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "【我國海上風電裝機容量突破5000萬千瓦 佔全球比重超過一半】根據國家能源局統計資料，截至2026年10月底，我國海上風電累計裝機容量達到5127萬千瓦，新增裝機容量和累計裝機容量連續5年位居全球首位，累計裝機已佔全球比重超過一半。我國海上風電年發電量突破1000億千瓦時，相當於天津市全社會用電量，可滿足超3000萬戶家庭全年用電需求。海上風電在盤活海洋風能資源、保障電力穩定供應、推動能源綠色低碳轉型等方面發揮的作用愈發明顯。"
+    },
+    {
+      "id": "mkt:01a248e3-aaf4-7bbc-ada5-54b2ef6bfd3a",
+      "time": "2026-12-06 09:06:49",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "CNH",
+        "Impact bullish",
+        "CSI300",
+        "Hang Seng Index"
+      ],
+      "text": "【China offshore wind capacity tops 51 GW, more than half of global total】China’s cumulative offshore wind capacity reached 51.27 GW at end-October 2026, accounting for more than half of the global total, the National Energy Administration said. China has led the world in both new additions and cumulative capacity for five consecutive years. Annual offshore wind generation exceeded 100 TWh. The agency said it would accelerate development of deepwater offshore wind bases as nearshore resources are progressively tapped."
+    },
+    {
+      "id": "5261190",
+      "time": "2026-12-06 09:06:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國中情局局長拉特克利夫警告古巴，其可能遭遇類似針對馬杜羅的行動】美國中央情報局局長約翰・拉特克利夫稱，他在今年 5 月訪問古巴期間向古巴領導層發出警告：古巴可能面臨和委內瑞拉前強人尼古拉斯・馬杜羅一樣的結局，馬杜羅已於今年初被美軍抓獲。拉特克利夫在加州西米谷羅納德・里根總統圖書館舉辦的國防論壇上表示：“傳遞的資訊就是，不要讓發生在馬杜羅身上的事落到你們頭上。”拉特克利夫還表示，網上一則招募古巴人協助美國的廣告 “收效不錯，意義重大”。"
+    },
+    {
+      "id": "mkt:01a248df-c470-7bbc-ada5-4dc9ecb8b2ad",
+      "time": "2026-12-06 09:02:33",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "【AI-related metal prices surge 350%】Demand from the AI computing supply chain is driving a rally in indium, with prices rising from less than 1 mln yuan per metric ton in 2020 to around 4.5 mln yuan currently. A leading company has secured an overseas indium phosphide substrate order worth at least $601 mln, with production for some products booked out for years. Monthly capacity at micro-drill bit makers serving the PCB industry has risen from 70 mln to nearly 110 mln units."
+    },
+    {
+      "id": "5261189",
+      "time": "2026-12-06 08:55:58",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【“算力金屬”爆發，銦價格大漲350%】AI算力產業鏈帶動“算力金屬”需求。金屬銦價格從2020年不到每噸100萬元漲到目前450萬元左右。有頭部公司拿下一筆預計不低於6.01億美元的磷化銦襯底海外訂單，部分產品排產已排到未來數年。與此同時，用於給印刷電路板(PCB)鑽孔的微型鑽針企業，月產能從7000萬支升至接近1.1億支。（央視財經）"
+    },
+    {
+      "id": "5261188",
+      "time": "2026-12-06 08:55:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "希音獲國海證券首次覆蓋，評級為買入。"
+    },
+    {
+      "id": "5261187",
+      "time": "2026-12-06 08:48:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：伊拉克表示，巴格達二十年來首次沒有軍事力量駐紮。"
+    },
+    {
+      "id": "5261186",
+      "time": "2026-12-06 08:46:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍稱，其攔截並摧毀了葉門胡塞武裝向利雅得地區發射的無人機。"
+    },
+    {
+      "id": "mkt:01a248cf-d616-7bbc-ada5-46f687b50337",
+      "time": "2026-12-06 08:45:09",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "The Saudi-led coalition said it intercepted and destroyed a drone launched by Yemen’s Houthis toward the Riyadh region."
+    },
+    {
+      "id": "5261183",
+      "time": "2026-12-06 08:34:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "委內瑞拉代總統羅德里格斯呼籲結束“政治暴力”。"
+    },
+    {
+      "id": "mkt:01a248b7-448d-7bbc-ada5-3a5e426bf4cd",
+      "time": "2026-12-06 08:18:19",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "【CIA director says Iran will have no oil revenue by year-end】CIA Director John Ratcliffe said on Saturday that Iran would have no oil revenue by year-end, for the first time in 47 years. He said economic pressure would force Iran’s leaders to comply with U.S. demands."
+    },
+    {
+      "id": "5261182",
+      "time": "2026-12-06 08:16:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國在覆盤歐洲兵力部署後，計劃加快推進北約 3.0 轉型】美國國防部長皮特・赫格塞思在羅納德・里根總統圖書館舉辦的論壇上表示，華盛頓希望加快向北約 3.0 轉型，透過評估美軍在歐洲基地的部署安排，把歐洲防務責任移交至歐洲各國。他說：“依託本次評估，國防部計劃加速推進北約 3.0 轉型，讓歐洲國家、北約承擔起歐洲大陸常規防務的首要責任。”訊息人士的話稱，美國已經推遲評估報告發布時間。報告原定 12 月出爐，現延後至明年。這項評估由赫格塞思在 6 月啟動，計劃為期六個月，目標是削減美國在歐洲的駐軍規模，同時降低危機狀態下美國能夠向北約盟友提供的資源。"
+    },
+    {
+      "id": "5261181",
+      "time": "2026-12-06 08:13:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國中情局局長稱，伊朗到年底將失去全部石油收入】美國中央情報局局長約翰・拉特克利夫週六表示，伊朗到今年年底將不再有石油收入，這是 47 年來首次。他指出，經濟壓力將迫使伊朗領導層順從美方要求。拉特克利夫呼應了特朗普此前的表態：美國不需要和德黑蘭達成協議，來結束這場推高通脹、並令共和黨在中期選舉中遭遇慘敗的對伊戰爭。拉特克利夫在加州西米谷羅納德・里根總統圖書館舉辦的國防論壇上說：“總統正在實施戰略耐心。他們終究會無路可走。”他表示：“只要維持當前這套經濟施壓手段，結局只是時間問題。” 他同時提到美國對伊朗實施海上封鎖，以及伊朗國內通脹率接近 100%。"
+    },
+    {
+      "id": "mkt:01a248ad-4b22-7bbc-ada5-30df9a26fc07",
+      "time": "2026-12-06 08:07:26",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Tesla",
+        "Market Themes",
+        "Magnificent 7",
+        "TSLA.O",
+        "Impact mixed"
+      ],
+      "text": "【Tesla raises U.S. Model Y L price and Cybertruck deposit】Tesla raised the U.S. price of the Model Y L launch edition by $2,000 to $63,990, with new orders estimated for delivery in February-April 2027. The company also quadrupled the Cybertruck’s nonrefundable order deposit to $1,000 from $250; the vehicle’s price was unchanged."
+    },
+    {
+      "id": "mkt:01a248a8-9553-7bbc-ada5-2be93fddbc8f",
+      "time": "2026-12-06 08:02:17",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Six National Unity lawmakers to join Yashar party】Israel’s Yashar party said late Dec. 5 that six lawmakers from National Unity had agreed to join it as soon as possible and work with party leader Gadi Eisenkot, who has been tasked with forming a new government. Yashar’s Knesset seats would rise to 27 from 21, matching Likud’s total. Eisenkot welcomed the lawmakers, saying on social media: “Together, we will deliver the change voters chose.”"
+    },
+    {
+      "id": "5261180",
+      "time": "2026-12-06 07:59:56",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【恒生科技指數大調整，明日（7日）生效：成份股由30只擴容至50只，納入立訊精密、中際旭創、寧德時代、瀾起科技】11月20日，恒生指數公司釋出今年第三季度恒生指數系列季度檢討結果。恒生指數、恒生國企指數、恒生科技指數及恒生綜合指數的成份股變動將於2026年12月4日收市後實施，並於2026年12月7日起生效。恒生指數成份股沒有變動，成份股數目維持95只。恒生國企指數成份股數目維持50只，納入智譜、MINIMAX-W，剔除郵儲銀行、申洲國際。恒生科技指數成份股由30只擴容至50只，納入建滔集團、瑞聲科技、立訊精密、勝宏科技、禾賽-W、英諾賽科、中際旭創、迅策、寧德時代、金山雲、壁仞科技、瀾起科技、長飛光纖光纜、優必選等。一名港股市場資深人士對記者表示，恒生科技指數已從“網際網路平臺指數”轉向“泛硬科技指數”。“過去恒生科技指數可選消費行業佔比較高，缺乏AI、算力、晶片股。新納入股票以先進硬體、人工智慧主題為主，這些調整有望進一步呈現當前港股科技產業全貌。”上述人士表示。（中新經緯）"
+    },
+    {
+      "id": "5261179",
+      "time": "2026-12-06 07:56:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國家海洋預報臺根據《海洋災害應急預案》釋出海浪黃色警報】受黃海氣旋和冷空氣的共同影響，預計：12月6日上午到7日上午，渤海將出現2.5到4米的大浪到巨浪區；山東北部近岸海域將出現2.5到3.5米的大浪，該近岸海域海浪預警級別為黃色，遼寧西部、遼東半島南部、河北近岸海域將出現2到3米的中浪到大浪，該近岸海域海浪預警級別為藍色。請在上述海域作業的船隻注意安全，沿海各有關單位提前採取防浪避浪措施。"
+    },
+    {
+      "id": "5261178",
+      "time": "2026-12-06 07:47:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【《復仇者聯盟5》預售票房突破一億元】據燈塔專業版實時資料，截至12月5日21時06分，由迪士尼影業出品、漫威影業製作的超級英雄電影《復仇者聯盟5：毀滅之日》（Avengers: Doomsday）的中國內地預售票房累計突破一億元人民幣大關。"
+    },
+    {
+      "id": "5261177",
+      "time": "2026-12-06 07:46:38",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【6名以色列團結黨議員將加入正直黨】以色列正直黨5日晚發表宣告稱，以色列團結黨6名議員已同意儘快加入正直黨。屆時，正直黨在議會中的席位將由21席增至27席，與看守政府總理內塔尼亞胡領導的利庫德集團在議會中的席位數持平。正直黨領導人艾森科特當晚在社交媒體發文，對6位團結黨議員的加入表示歡迎。他說，“我們將攜手實現選民所選擇的變革。”（新華社）"
+    },
     {
       "id": "5261176",
       "time": "2026-12-06 07:44:14",
