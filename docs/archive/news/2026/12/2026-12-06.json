@@ -1,7 +1,37 @@
 {
   "date": "2026-12-06",
-  "count": 527,
+  "count": 530,
   "items": [
+    {
+      "id": "mkt:01a24b70-0b62-7bbc-ada9-f5764616f75b",
+      "time": "2026-12-06 20:59:23",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "000660.KS",
+        "Impact bullish"
+      ],
+      "text": "【Nomura sees SK Hynix HBM average prices topping conventional DRAM from 4Q26】Nomura estimates SK Hynix’s HBM average selling price will rise from $14.1/GB in 4Q26 to $19.0/GB in 1Q27, topping conventional DRAM in its model. Using SK Hynix as a pricing benchmark, Nomura sees conventional DRAM prices increasing from $17.9/GB to $18.6/GB over the same period. By 4Q27, it forecasts HBM at $21.9/GB and conventional DRAM at $19.5/GB. Faster HBM price gains are expected to narrow the profitability gap with conventional DRAM. Nomura expects conventional DRAM prices to rise modestly in 1H27 before stabilizing near the ceiling for long-term agreement prices. SK Hynix has disclosed customer numbers, contract durations and the share of shipments covered by memory agreements. Nomura said disclosed pricing terms so far offer limited visibility into downside protection; price floors would show how well committed shipments are protected if memory prices fall."
+    },
+    {
+      "id": "mkt:01a24b6f-d40b-7bbc-ada9-ea782748bcbc",
+      "time": "2026-12-06 20:59:09",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【South African state-owned logistics company declares force majeure after malware attack】South African state-owned logistics company Transnet declared force majeure on Sunday after malware prompted the precautionary isolation of a terminal operating system, disrupting five container terminals. Transnet Port Terminals said the cybersecurity threat was contained and recovery work was underway to bring the terminals back online. Refrigerated containers will be prioritized, with operating arrangements being coordinated with customers. Independently operated Durban Gateway Terminal was unaffected because it uses its own systems."
+    },
+    {
+      "id": "5261470",
+      "time": "2026-12-06 20:57:51",
+      "tags": [
+        "市場"
+      ],
+      "text": "【野村預計SK海力士HBM均價2026年四季度起超過普通DRAM】野村估計，SK海力士HBM平均售價將從2026年第四季度的每GB 14.1美元升至2027年第一季度的19.0美元，在該行模型中高於普通DRAM。野村以SK海力士作為定價參照，估計普通DRAM均價將在同期從每GB 17.9美元升至18.6美元。到2027年第四季度，野村預計HBM均價為每GB 21.9美元，普通DRAM為19.5美元。該行預計HBM價格更大幅度的上漲將縮小其與普通DRAM的盈利能力差距。野村預計普通DRAM價格將在2027年上半年溫和上漲，並在接近長期協議價格上限時趨穩。SK海力士已披露客戶數量、合同期限及其儲存協議覆蓋的出貨量比例。野村表示，迄今披露的定價條款對下行保護的可見度有限；若儲存價格下跌，合同價格下限將有助於顯示這些承諾出貨量所獲保護的程度。"
+    },
     {
       "id": "5261469",
       "time": "2026-12-06 20:56:20",
