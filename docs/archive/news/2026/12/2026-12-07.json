@@ -1,7 +1,25 @@
 {
   "date": "2026-12-07",
-  "count": 141,
+  "count": 143,
   "items": [
+    {
+      "id": "mkt:01a24d56-5b8e-7bbc-adac-a2f7e9ce3033",
+      "time": "2026-12-07 05:50:34",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【NSA’s deep role in AI security may explain Trump’s choice of intelligence chief to lead ‘superintelligence’ task force】The NSA’s behind-the-scenes role in AI security may be one reason Trump tapped Director of National Intelligence Jay Clayton to lead his “superintelligence” task force, Axios reported. Clayton oversees U.S. intelligence agencies, including the NSA, which is uniquely equipped within the federal government to red-team leading AI models and respond to sudden cryptographic threats. Its advanced cyber and codebreaking capabilities are concentrated at Fort Meade, Maryland, where tens of thousands of military personnel, civilians and contractors work with tools that are largely classified."
+    },
+    {
+      "id": "5261702",
+      "time": "2026-12-07 05:50:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國首相伯納姆準備提議削減BBC牌照費。"
+    },
     {
       "id": "5261701",
       "time": "2026-12-07 05:48:13",

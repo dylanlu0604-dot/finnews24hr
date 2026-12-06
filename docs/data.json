@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-07 05:50:33",
+  "updated": "2026-12-07 05:54:10",
   "count": 5761,
   "items": [
+    {
+      "id": "mkt:01a24d56-5b8e-7bbc-adac-a2f7e9ce3033",
+      "time": "2026-12-07 05:50:34",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【NSA’s deep role in AI security may explain Trump’s choice of intelligence chief to lead ‘superintelligence’ task force】The NSA’s behind-the-scenes role in AI security may be one reason Trump tapped Director of National Intelligence Jay Clayton to lead his “superintelligence” task force, Axios reported. Clayton oversees U.S. intelligence agencies, including the NSA, which is uniquely equipped within the federal government to red-team leading AI models and respond to sudden cryptographic threats. Its advanced cyber and codebreaking capabilities are concentrated at Fort Meade, Maryland, where tens of thousands of military personnel, civilians and contractors work with tools that are largely classified."
+    },
+    {
+      "id": "5261702",
+      "time": "2026-12-07 05:50:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國首相伯納姆準備提議削減BBC牌照費。"
+    },
     {
       "id": "5261701",
       "time": "2026-12-07 05:48:13",
@@ -50370,23 +50388,6 @@
         "國際"
       ],
       "text": "日本央行前理事：前田榮治預計日本央行12月加息，明年3月或將再次加息。"
-    },
-    {
-      "id": "5246047",
-      "time": "2026-11-30 05:53:09",
-      "tags": [
-        "其他",
-        "焦點"
-      ],
-      "text": "西班牙首相佩德羅·桑切斯致電人民黨領袖費霍，承認在週日選舉中落敗。"
-    },
-    {
-      "id": "5246046",
-      "time": "2026-11-30 05:52:53",
-      "tags": [
-        "國際"
-      ],
-      "text": "【特朗普稱讚黃仁勳，稱其將推出新晶片】美國總統特朗普稱，英偉達能發展到今天離不開黃仁勳。他表示黃仁勳即將推出新晶片，相信沒有其他人能夠造出這類晶片，新品效能大幅領先Blackwell，並稱黃仁勳是行業史上最傑出的人物，美國要保護這名天才。"
     }
   ]
 }
