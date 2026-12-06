@@ -1,7 +1,23 @@
 {
   "date": "2026-12-07",
-  "count": 137,
+  "count": 139,
   "items": [
+    {
+      "id": "mkt:01a24d52-b625-7bbc-adac-9e3f79a3732d",
+      "time": "2026-12-07 05:46:35",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【NSA's behind-the-scenes AI cryptography push: sufficient compute may enable code-breaking; several models blocked】At least three U.S. frontier AI companies — Anthropic, OpenAI and, to a lesser extent, Google — told the NSA and the Center for AI Standards and Innovation that advances in some areas of complex mathematics were far faster than expected and could help break existing encryption, Axios reported. The companies have not broken encryption but believe it may now be possible with sufficient computing power. The disclosures, which began in private discussions with the Trump administration this summer, shocked the NSA. The agency has scrutinized unreleased AI models more closely than previously known, sometimes delaying releases, and the U.S. government has blocked or sought the withdrawal of several models. The rationale for keeping this oversight largely under wraps is unclear."
+    },
+    {
+      "id": "5261699",
+      "time": "2026-12-07 05:43:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國媒體：一架美國戰機在霍爾木茲海峽附近誤襲另一架戰機後，美軍在阿曼海岸將被擊落的F-16飛行員救至安全地帶。"
+    },
     {
       "id": "5261698",
       "time": "2026-12-07 05:36:50",

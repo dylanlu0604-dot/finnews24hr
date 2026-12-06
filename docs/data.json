@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-07 05:43:19",
-  "count": 5762,
+  "updated": "2026-12-07 05:46:56",
+  "count": 5761,
   "items": [
+    {
+      "id": "mkt:01a24d52-b625-7bbc-adac-9e3f79a3732d",
+      "time": "2026-12-07 05:46:35",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【NSA's behind-the-scenes AI cryptography push: sufficient compute may enable code-breaking; several models blocked】At least three U.S. frontier AI companies — Anthropic, OpenAI and, to a lesser extent, Google — told the NSA and the Center for AI Standards and Innovation that advances in some areas of complex mathematics were far faster than expected and could help break existing encryption, Axios reported. The companies have not broken encryption but believe it may now be possible with sufficient computing power. The disclosures, which began in private discussions with the Trump administration this summer, shocked the NSA. The agency has scrutinized unreleased AI models more closely than previously known, sometimes delaying releases, and the U.S. government has blocked or sought the withdrawal of several models. The rationale for keeping this oversight largely under wraps is unclear."
+    },
+    {
+      "id": "5261699",
+      "time": "2026-12-07 05:43:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國媒體：一架美國戰機在霍爾木茲海峽附近誤襲另一架戰機後，美軍在阿曼海岸將被擊落的F-16飛行員救至安全地帶。"
+    },
     {
       "id": "5261698",
       "time": "2026-12-07 05:36:50",
@@ -50371,32 +50387,6 @@
         "其他"
       ],
       "text": "航天員張志遠、黎家盈、穆罕默德·齊尚·阿里身體狀態良好，神舟二十三號返回任務取得圓滿成功。（央視新聞）"
-    },
-    {
-      "id": "5246043",
-      "time": "2026-11-30 05:46:15",
-      "tags": [
-        "其他"
-      ],
-      "text": "紐西蘭10月份新增就業崗位環比增長0.3%。"
-    },
-    {
-      "id": "5246038",
-      "time": "2026-11-30 05:45:54",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國總統特朗普：正在將大量罪犯驅逐出境。他們是在拜登政府時期進入美國的。這是一項非常艱難的工作。他們會躲藏，但我們已經將數百萬這樣的人驅逐出境。"
-    },
-    {
-      "id": "5246036",
-      "time": "2026-11-30 05:43:56",
-      "tags": [
-        "公司",
-        "觀點",
-        "焦點"
-      ],
-      "text": "【SpaceX和特斯拉接近合併 目前重點敲定換股比例】SpaceX和特斯拉正在商討一項全股票合併交易，有望在年底前或不久之後達成協議。兩家由馬斯克執掌的公司或將成為史上規模最大的企業合併。相關人士提醒，談判仍有可能持續更久，兩個委員會都聘請了投行和律所，特斯拉這邊是艾弗考爾投行，SpaceX這邊聘請了高盛和摩根士丹利。目前重點敲定換股比例。"
     }
   ]
 }
