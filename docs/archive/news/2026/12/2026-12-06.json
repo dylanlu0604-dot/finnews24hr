@@ -1,7 +1,23 @@
 {
   "date": "2026-12-06",
-  "count": 261,
+  "count": 263,
   "items": [
+    {
+      "id": "mkt:01a249a6-05bd-7bbc-ada6-b61caa7c714e",
+      "time": "2026-12-06 12:39:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Shanghai’s Xujiahui sets another 100-year December temperature record; readings top 30°C at several sites】Shanghai saw unusually warm December weather, with morning temperatures of 17-20°C setting a December record. Xujiahui reached 25.2°C at 10:18 a.m., matching the record set the previous day, then rose to 25.3°C three minutes later, setting a new record for the period in more than 100 years. By 11:35 a.m., it had reached 26.2°C, while readings at several Shanghai sites topped 30°C. A cold front approaching from the north is expected to bring a sharp change in weather."
+    },
+    {
+      "id": "5261251",
+      "time": "2026-12-06 12:38:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "【珠海航展明天開幕 近50個國家和地區超3000件裝備參展】第十六屆中國航展明天（7日）將在廣東珠海開幕，一批航空航天前沿創新成果將集中迎來首秀。近50個國家和地區的超1100家企業參展，參展裝備超過3000件。（央視新聞）"
+    },
     {
       "id": "mkt:01a249a2-5406-7bbc-ada6-aa67d658e11b",
       "time": "2026-12-06 12:35:04",

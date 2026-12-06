@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-06 12:36:46",
+  "updated": "2026-12-06 12:40:41",
   "count": 5609,
   "items": [
+    {
+      "id": "mkt:01a249a6-05bd-7bbc-ada6-b61caa7c714e",
+      "time": "2026-12-06 12:39:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Shanghai’s Xujiahui sets another 100-year December temperature record; readings top 30°C at several sites】Shanghai saw unusually warm December weather, with morning temperatures of 17-20°C setting a December record. Xujiahui reached 25.2°C at 10:18 a.m., matching the record set the previous day, then rose to 25.3°C three minutes later, setting a new record for the period in more than 100 years. By 11:35 a.m., it had reached 26.2°C, while readings at several Shanghai sites topped 30°C. A cold front approaching from the north is expected to bring a sharp change in weather."
+    },
+    {
+      "id": "5261251",
+      "time": "2026-12-06 12:38:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "【珠海航展明天開幕 近50個國家和地區超3000件裝備參展】第十六屆中國航展明天（7日）將在廣東珠海開幕，一批航空航天前沿創新成果將集中迎來首秀。近50個國家和地區的超1100家企業參展，參展裝備超過3000件。（央視新聞）"
+    },
     {
       "id": "mkt:01a249a2-5406-7bbc-ada6-aa67d658e11b",
       "time": "2026-12-06 12:35:04",
@@ -48886,22 +48902,6 @@
         "其他"
       ],
       "text": "【徐聞縣海域發生3.6級地震，廣東省地震局：近幾日原震區發生4級以上地震可能性不大】廣東應急官微訊息，據中國地震臺網正式測定，11月29日07時53分在廣東湛江市徐聞縣海域（北緯20.41度，東經110.66度）發生3.6級地震，震源深度7公里。地震發生後，廣東省應急管理廳高度重視，第一時間排程湛江市、徐聞縣。經瞭解，徐聞震感強烈，雷州、霞山部分群眾反映有震感，未發現人員傷亡。廣東省地震局對本次地震後續地震趨勢進行快速研判。根據區域構造、歷史地震活動、地震序列型別等分析認為，近幾日原震區發生4級以上地震的可能性不大。"
-    },
-    {
-      "id": "5245527",
-      "time": "2026-11-29 12:38:44",
-      "tags": [
-        "其他"
-      ],
-      "text": "【殲16D抵達珠海金灣機場】今天，殲-16D抵達珠海金灣機場。殲-16D飛機是以殲-16飛機為平臺自主研製的新型電子戰飛機，具備“偵、攻、防”一體綜合作戰能力，可提升空軍電子進攻能力。（央視軍事）"
-    },
-    {
-      "id": "5245526",
-      "time": "2026-11-29 12:38:33",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國地質調查局訊息，日本那霸西北偏西36公里處發生5.0級地震。"
     }
   ]
 }
