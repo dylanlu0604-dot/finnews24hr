@@ -1,7 +1,40 @@
 {
-  "updated": "2026-12-06 12:40:41",
-  "count": 5609,
+  "updated": "2026-12-06 12:44:33",
+  "count": 5612,
   "items": [
+    {
+      "id": "5261254",
+      "time": "2026-12-06 12:43:58",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【墨西哥宣佈：調查美國FBI】據墨西哥《論壇報》報道，當地時間4日，墨西哥聯邦總檢察長埃內斯蒂娜·戈多伊表示，墨西哥聯邦檢察機關已啟動調查，以查明美國聯邦調查局（FBI）是否參與了2024年7月將墨西哥錫那羅亞販毒集團頭目伊斯梅爾·“埃爾·馬約”·贊巴達強行帶往美國的行動。墨方希望查明，FBI是否未經墨西哥政府授權，就在墨西哥境內策劃、組織或實施了相關行動。在一場新聞釋出會上，戈多伊表示，如果調查證實，美國特工曾在墨西哥領土開展相關行動，那麼此次行動將涉嫌違反墨西哥國內法和國際法，侵害墨西哥國家主權。（環球網）"
+    },
+    {
+      "id": "5261253",
+      "time": "2026-12-06 12:41:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "【駐沖繩美軍士兵涉嫌酒駕被捕】據日本共同社6日報道，日本沖繩縣警方當天以涉嫌酒後駕駛逮捕了一名駐沖繩美國海軍陸戰隊士兵。報道說，這名美軍士兵涉嫌於5日23時40分許，在沖繩縣北谷町酒後駕駛車輛。（新華社）"
+    },
+    {
+      "id": "5261252",
+      "time": "2026-12-06 12:40:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "【AI有望輔助腎癌早期篩查】英國劍橋大學研究人員利用最新開發的人工智慧（AI）工具複核了一項腎癌篩查試驗中近4000人的計算機斷層掃描（CT）影像，成功識別出其中全部已確診的13例腎癌。這項技術有望用於輔助腎癌早期篩查。據劍橋大學介紹，近九成早期腎癌患者沒有症狀，目前缺乏可用於大規模篩查的可靠血液或尿液檢測方法。醫生通常採用增強CT掃描檢查疑似腎癌患者，但這種檢查需要注射造影劑，耗時更長、費用更高。劍橋大學早期癌症研究所領銜的團隊在新一期英國《自然-健康》雜誌上發表論文介紹，他們利用配對的增強CT和非增強CT（即平掃CT）影像訓練AI，使其能在未使用造影劑的影像中識別可疑病灶。研究團隊隨後利用約克郡腎癌篩查試驗的資料驗證了這一工具。這項試驗涉及近4000人。結果顯示，除了準確識別出全部13例確診腎癌外，該工具還識別出5個良性腎腫瘤，以及8處需隨訪評估的病灶中的4處，而被漏診的4處病灶直徑均不超過18毫米。據團隊的評估，與放射科醫生逐一閱片相比，先由AI標記可疑影像再交由醫生複核，篩查成本可能降低約44%，參與者還可減少約29%後續掃描的輻射暴露。研究人員表示，這項技術在常規應用前仍需更多驗證，但前景可觀。他們還將探究能否將其推廣應用到其他型別癌症的篩查上。（新華社）"
+    },
+    {
+      "id": "mkt:01a249a7-8406-7bbc-ada6-bc494aa9721a",
+      "time": "2026-12-06 12:40:44",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【AI Could Aid Early Kidney Cancer Screening】Researchers at the University of Cambridge used a newly developed AI tool to review CT scans from nearly 4,000 participants in a kidney cancer screening trial, identifying all 13 confirmed cases. The technology could help with early screening, as nearly 90% of early-stage kidney cancer patients have no symptoms and no reliable blood or urine test is available for large-scale screening. The team trained the AI on paired contrast-enhanced and non-contrast CT scans to detect suspicious lesions without contrast dye, then validated it using data from the Yorkshire Kidney Screening Trial. Contrast-enhanced scans are commonly used to assess suspected kidney cancer but take longer and cost more."
+    },
     {
       "id": "mkt:01a249a6-05bd-7bbc-ada6-b61caa7c714e",
       "time": "2026-12-06 12:39:06",
@@ -48894,14 +48927,6 @@
         "其他"
       ],
       "text": "萬那杜維拉港附近海域發生5.1級地震。"
-    },
-    {
-      "id": "5245528",
-      "time": "2026-11-29 12:44:01",
-      "tags": [
-        "其他"
-      ],
-      "text": "【徐聞縣海域發生3.6級地震，廣東省地震局：近幾日原震區發生4級以上地震可能性不大】廣東應急官微訊息，據中國地震臺網正式測定，11月29日07時53分在廣東湛江市徐聞縣海域（北緯20.41度，東經110.66度）發生3.6級地震，震源深度7公里。地震發生後，廣東省應急管理廳高度重視，第一時間排程湛江市、徐聞縣。經瞭解，徐聞震感強烈，雷州、霞山部分群眾反映有震感，未發現人員傷亡。廣東省地震局對本次地震後續地震趨勢進行快速研判。根據區域構造、歷史地震活動、地震序列型別等分析認為，近幾日原震區發生4級以上地震的可能性不大。"
     }
   ]
 }
