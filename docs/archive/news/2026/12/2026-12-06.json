@@ -1,7 +1,17 @@
 {
   "date": "2026-12-06",
-  "count": 260,
+  "count": 261,
   "items": [
+    {
+      "id": "mkt:01a249a2-5406-7bbc-ada6-aa67d658e11b",
+      "time": "2026-12-06 12:35:04",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China safety regulator summons officials in Quanzhou and Taiyuan after major fires】The State Council Work Safety Commission Office held talks with the top officials of the governments of Quanzhou, Fujian province, and Taiyuan, Shanxi province, after major fires. It called on both cities to strengthen safety measures and accountability and prevent major accidents."
+    },
     {
       "id": "5261250",
       "time": "2026-12-06 12:32:16",
