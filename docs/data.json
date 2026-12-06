@@ -1,7 +1,2154 @@
 {
-  "updated": "2026-12-06 12:44:33",
-  "count": 5612,
+  "updated": "2026-12-06 20:34:44",
+  "count": 5684,
   "items": [
+    {
+      "id": "5261460",
+      "time": "2026-12-06 20:32:57",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "烏克蘭總統澤連斯基：美國總統特朗普代表美國出席二十國集團峰會。他邀請了俄羅斯總統普京，卻沒有邀請我。為什麼？"
+    },
+    {
+      "id": "5261459",
+      "time": "2026-12-06 20:31:28",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣升破46000美元，日內漲7.34%。"
+    },
+    {
+      "id": "5261458",
+      "time": "2026-12-06 20:30:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "【梅德韋傑夫再次當選統一俄羅斯黨主席】當地時間12月6日，統一俄羅斯黨第二十四次代表大會當天在莫斯科市舉行。大會審議透過了黨的新綱領，並選舉梅德韋傑夫連任統一俄羅斯黨主席。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a24b55-24b8-7bbc-ada9-da3e2d41426b",
+      "time": "2026-12-06 20:30:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Medvedev re-elected chairman of United Russia】United Russia’s 24th congress was held in Moscow on Dec. 6, adopting a new party program and re-electing Medvedev as chairman."
+    },
+    {
+      "id": "mkt:01a24b51-aec9-7bbc-ada9-d18bdd39fedd",
+      "time": "2026-12-06 20:26:13",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "The Pentagon told Japan its defense spending plan is insufficient."
+    },
+    {
+      "id": "mkt:01a24b51-7be7-7bbc-ada9-ce031ddace0d",
+      "time": "2026-12-06 20:26:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "cenc recorded a magnitude 3.3 earthquake in Changli County, Qinhuangdao, Hebei, at 8:14 p.m. on Dec. 6, at a depth of 10 km."
+    },
+    {
+      "id": "mkt:01a24b50-878b-7bbc-ada9-c7a921283752",
+      "time": "2026-12-06 20:24:58",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "All expressways in Tianjin are currently closed."
+    },
+    {
+      "id": "5261457",
+      "time": "2026-12-06 20:20:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "本週兩融餘額增幅最大：高凱技術兩融餘額：2.06億元，餘額增幅：126.29%，融資買入額：1.12億元，融券賣出量：0；三未信安兩融餘額：1.6億元，餘額增幅：125.97%，融資買入額：1.61億元，融券賣出量：0"
+    },
+    {
+      "id": "mkt:01a24b4b-2aaf-7bbc-ada9-bbf8f33cf932",
+      "time": "2026-12-06 20:19:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【South Korea's Lee moves back into presidential residence at Cheong Wa Dae after 1,672 days】South Korea's Lee and his wife moved into the presidential residence at Cheong Wa Dae on Thursday, the presidential office said, marking the first return of a president to the compound in 1,672 days. The move reunites the presidential office and residence after 4 years and 212 days apart. Former President Moon Jae-in left Cheong Wa Dae on May 9, 2022; his successor, Yoon Suk Yeol, moved the office to the Defense Ministry building in Seoul's Yongsan district and the residence to Hannam-dong. Lee took office on June 4, 2025. Major renovations at Cheong Wa Dae were completed late last year, and Lee began working there on Dec. 29, commuting from Hannam-dong until Thursday."
+    },
+    {
+      "id": "5261456",
+      "time": "2026-12-06 20:17:42",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "目前天津界內高速公路全部封閉。（天津發布）"
+    },
+    {
+      "id": "mkt:01a24b49-9b85-7bbc-ada9-b58cb449d66a",
+      "time": "2026-12-06 20:17:24",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "China Earthquake Networks Center automatic monitoring detected an approximately magnitude 3.3 earthquake near Changli County, Qinhuangdao, Hebei, at 20:14 on Dec. 6. The final magnitude is subject to the official bulletin."
+    },
+    {
+      "id": "mkt:01a24b49-63bc-7bbc-ada9-a89dcb6b9e1e",
+      "time": "2026-12-06 20:17:10",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Zelenskiy: My advice to U.S. President Trump, leader of the world’s most powerful military and economy, is to change tactics with Putin and push him to negotiate. Trump can decide whether to take a softer or tougher approach."
+    },
+    {
+      "id": "5261455",
+      "time": "2026-12-06 20:16:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國雄資本：將在兩年內投入20億元，重倉大灣區AI與硬科技】12月6日，介面新聞獲悉，國雄資本有限公司董事長姚尚坤公開表示，未來兩年計劃在粵港澳大灣區投入20億元專項資金。據悉，該筆投資將重點瞄準AI底層大模型、AI+生物醫藥、具身智慧機器人及高階製造等賽道。"
+    },
+    {
+      "id": "5261454",
+      "time": "2026-12-06 20:16:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭總統澤連斯基：我們才剛剛進入冬季，但防空反導導彈就已經短缺了。"
+    },
+    {
+      "id": "mkt:01a24b48-8bb1-7bbc-ada9-a1a387906b26",
+      "time": "2026-12-06 20:16:15",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "DXY",
+        "Brent"
+      ],
+      "text": "Ukrainian President Volodymyr Zelenskiy said Russia made no progress on the battlefield and suffered more than 60,000 casualties last month. He said Russia had therefore adopted new tactics, targeting civilians and civilian infrastructure."
+    },
+    {
+      "id": "5261453",
+      "time": "2026-12-06 20:16:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國地震臺網自動測定：12月06日20時14分在河北秦皇島市昌黎縣附近（北緯39.74度，東經118.78度）發生3.3級左右地震，最終結果以正式速報為準。"
+    },
+    {
+      "id": "5261452",
+      "time": "2026-12-06 20:15:59",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國貨航：預計2029—2033年將有10架空客350貨機交付】國貨航近日接受機構調研時表示，截至2026年11月，國貨航運營全貨機24架，其中包括14架B777、2架B747以及8架A330全貨機，覆蓋長航距市場，並持續完善中遠端市場的佈局。根據公司已披露的計劃，公司尚有2架波音777全貨機正在推進交付中。此外，預計2029—2033年將有10架空客350貨機交付。"
+    },
+    {
+      "id": "5261451",
+      "time": "2026-12-06 20:12:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "【河南省氣象臺釋出道路結冰黃色預警】河南省氣象臺6日下午釋出道路結冰黃色預警。據悉，預計7日5時至8日5時，河南省淮河以北小雨轉雨夾雪或小到中雪，其中西北部、中西部、東部有大雪，中西部區域性暴雪，高海拔山區有凍雨或冰粒；其他縣（市、區）有小到中雨。河南省西北部、中西部、西南部路表溫度低於0℃，將出現對交通有較大影響的道路結冰，其中焦作西部、濟源、三門峽、洛陽北部和南部、鄭州西南部、平頂山西北部、南陽北部將出現對交通有較嚴重影響的道路結冰。河南省氣象臺提示上述地區及相鄰的縣（市、區）注意防範，交通運輸、公安、市政等部門提前做好道路結冰應對準備工作，及時組織人力和機械裝置清理積冰，必要時對危險路段採取臨時交通管制措施；公眾減少駕車出行，車輛應採取防滑措施，保持安全車距、減速慢行；儘量減少外出，注意防滑，老年人特別是骨質疏鬆患者儘可能不要出門。（新華社）"
+    },
+    {
+      "id": "mkt:01a24b45-4f38-7bbc-ada9-9bdbe7d5fc53",
+      "time": "2026-12-06 20:12:43",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Yemeni government forces conducted military operations against 17 Houthi targets."
+    },
+    {
+      "id": "5261450",
+      "time": "2026-12-06 20:08:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "【李在明夫婦正式入住青瓦臺總統官邸 】韓國總統府青瓦臺6日宣佈，韓國總統李在明夫婦當天下午正式入住位於青瓦臺的總統官邸。這是韓國總統時隔1672天重返青瓦臺官邸。青瓦臺表示，出於維護國政執行的正統性、歷史象徵意義以及確保危機管理穩定性等方面考慮，現政府成立以來加快推進青瓦臺設施修繕工作。隨著李在明夫婦入住官邸，青瓦臺歷時4年212天終於實現總統辦公室和官邸的“合體”。2022年5月9日時任總統文在寅搬離青瓦臺後，其繼任者尹錫悅將總統辦公室移至首爾市龍山區國防部大樓，官邸移至漢南洞。尹錫悅遭彈劾後，李在明於2025年6月4日就任總統。2025年年底，青瓦臺主樓、國家危機管理中心、與民館、春秋館等主要設施修繕工作完畢，李在明同年12月29日起到青瓦臺上班，並在漢南洞官邸與青瓦臺之間往返通勤。（新華社）"
+    },
+    {
+      "id": "5261449",
+      "time": "2026-12-06 20:07:29",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "市場訊息：美國國防部告知日本防衛開支計劃不充分。"
+    },
+    {
+      "id": "5261448",
+      "time": "2026-12-06 20:06:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "【我國科研人員釋出目前精度最高的“地球重力圖”】記者12月6日從中國測繪科學研究院獲悉，我國科研人員成功構建11000階地球重力場模型，在目前同類模型中精度最高，空間解析度約1.85公里，區域性精度較此前國際最高水平最多提升約37%。 中國測繪科學研究院2026年度科技成果推介會12月5日至6日在北京舉辦。團隊負責人蔣濤研究員說，這項成果由中國測繪科學研究院聯合武漢大學團隊聯合研發。此前國際地球重力場模型中心已釋出9個超高階模型，最高階數為5540階，在地形複雜區域誤差仍可達數十毫伽；中國模型提升至11000階，研究團隊綜合利用全球範圍的重力和地形資料，在中美歐等複雜地形地區全面驗證表明，與5540階XGM2019e相比，中國模型精度最多提升約37%，達到國際先進水平。該模型已透過國際地球重力場模型中心權威評測並公開發布。"
+    },
+    {
+      "id": "5261447",
+      "time": "2026-12-06 20:05:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2026賀歲檔票房已近4億元】剛剛開啟的2026年電影賀歲檔已經有超50部中外影片宣佈定檔，涵蓋喜劇、懸疑、科幻等多種型別，目前賀歲檔票房已接近4億元，年度總票房已超過325億元。與此同時，在各地影院多元化經營轉型和豐富的“電影+”以及“跟著電影遊中國”活動帶動下，中國電影外溢效應明顯，不斷激發文旅、文創、餐飲、運動等消費新活力。據測算，今年以來，電影全產業鏈產值已經突破5100億元。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a24b3e-afac-7bbc-ada9-91896f53b46e",
+      "time": "2026-12-06 20:05:28",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UK Maritime Trade Operations: All crew are safe, and the incident had no environmental impact."
+    },
+    {
+      "id": "mkt:01a24b3d-6ed2-7bbc-ada9-8ec7f978fd79",
+      "time": "2026-12-06 20:04:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The UK Maritime Trade Operations agency received a report of an incident 13 nautical miles east of Khor Fakkan, UAE. A tanker was reportedly struck by an unidentified projectile while at anchor."
+    },
+    {
+      "id": "5261446",
+      "time": "2026-12-06 20:03:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "【英國海事貿易行動辦公室：一艘油輪在阿聯酋附近海域遭不明拋射物擊中】12月6日，英國海事貿易行動辦公室（UKMTO）釋出通報稱，一艘油輪在阿聯酋豪爾費坎以東13海里處停泊時遭不明拋射物擊中。目前所有船員均安全，未收到環境汙染相關報告，有關部門正在展開調查。英國海事貿易行動辦公室建議途經該海域的船隻謹慎航行，並及時報告任何可疑活動。"
+    },
+    {
+      "id": "5261445",
+      "time": "2026-12-06 20:00:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "德國12月7日電力價格結算價為352.60歐元/兆瓦時。"
+    },
+    {
+      "id": "5261444",
+      "time": "2026-12-06 20:00:13",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【報道：AI正在重塑美國勞動力市場，高階崗位招聘需求同比增長18%，初級崗位需求下降】有報道指出，隨著AI逐漸承擔電子表格製作、簡報編寫等基礎工作，美國企業對初級員工的需求正在減少，而對能夠監督AI工作、識別並糾正其錯誤的資深員工的需求不斷增加。過去一年，美國高階崗位招聘數量增長了18%，而初級崗位招聘數量則小幅下降。這一趨勢可能給美國經濟帶來長期風險：畢業後未能及時就業的年輕人可能在職業發展中長期處於劣勢，而初級崗位的減少也將加大企業培養下一代資深員工的難度。"
+    },
+    {
+      "id": "5261443",
+      "time": "2026-12-06 19:54:57",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【美人工智慧企業稱將加快向後量子密碼遷移】美國人工智慧（AI）企業Anthropic公司和開放人工智慧研究中心（OpenAI）5日發表聯合宣告說，兩家公司的研究人員近期在測試尚未釋出的AI模型時，分別發現網際網路部分加密技術存在弱點。他們正加快推進自身系統向後量子密碼技術遷移，計劃在2027年上半年完成遷移。宣告說，相關弱點存在於加密技術所依賴的基礎數學原理中，且長期以來一直存在。這些發現不會影響美國國家標準與技術研究所批准的後量子密碼學相關標準，也不會對公眾構成迫切威脅。宣告說，兩家公司發現相關弱點後已及時向美國政府報告，並一直與政府保持密切合作。他們支援美國政府關於加快向後量子密碼學相關標準遷移的指導意見。新的後量子密碼標準採用不同的數學原理，不存在此次發現的相關弱點。兩家公司正將原定數年後實施的自身系統遷移計劃提前至2027年上半年，其中關鍵系統的遷移將更早完成。宣告還說，Anthropic和OpenAI會在模型釋出前測試其密碼學能力，以瞭解模型可能具備的能力，並儘早發現潛在弱點，為防禦方爭取應對時間。兩家公司已限制有關發現的訪問許可權，加強對能力最強模型的安全保護，暫不公開具體研究方法和發現這些弱點的時間線。同時，兩家公司正在加強各自商業模型和內部模型的安全措施，防止這些模型被用於開發針對加密技術的新型攻擊。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a24b32-8b38-7bbc-ada9-81fb53ed58e2",
+      "time": "2026-12-06 19:52:13",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Guoyuan Securities’ Liang Huabin: Link buy-side adviser pay to client AUM, service delivery and satisfaction】Guoyuan Securities Executive Committee member and Vice President Liang Huabin said AI is unlikely to replace advisers in service-intensive roles. A shift to buy-side advice requires overhauling frontline pay: low base salaries and high commissions create an inherent conflict with clients, so compensation should be tied to client AUM, service delivery and satisfaction. He also called for talent development to better reflect market needs."
+    },
+    {
+      "id": "mkt:01a24b31-155e-7bbc-ada9-7bb4b8a9f4bd",
+      "time": "2026-12-06 19:50:37",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran's parliament speaker said in a call with his Lebanese counterpart that ties between Hezbollah and the Amal Movement serve Lebanon's interests."
+    },
+    {
+      "id": "5261442",
+      "time": "2026-12-06 19:45:00",
+      "tags": [
+        "宏觀",
+        "焦點",
+        "國際"
+      ],
+      "text": "【12月6日《新聞聯播》主要內容】今天《新聞聯播》主要內容有：1.【新思想引領新徵程】擔負起新的文化使命 譜寫文藝事業繁榮發展新篇章； 2.【勇毅前行開新局——2026年中國經濟回望】服務業擴能提質 拓展經濟增長新空間； 3.我國電力裝備出口結構持續最佳化； 4.搶抓工期 多個重大水利工程迎來新節點； 5.【鑄牢共同體 中華一家親】雲南：心手相牽繪就幸福新畫卷； 6.【一線調研】一場航展如何帶動一條產業鏈； 7.大範圍雨雪天氣來襲 各地多舉措防範； 8.國內聯播快訊： （1）國務院安委辦對福建泉州 山西太原開展安全生產約談； （2）資訊通訊行業首個反詐自律公約釋出； （3）我國首個重複使用火箭標準體系釋出； （4）西渝高鐵華鎣山特長隧道貫通； （5）北京口岸出入境客流創新高； （6）2026賀歲檔票房已近4億元； 9.伊朗外長：“非戰非和”的局面是不可接受的 美軍懷疑霍爾木茲海峽墜毀戰機為己方火力擊落； 10.國際聯播快訊： （1）日本北海道民眾集會反對部署長射程導彈； （2）聯軍和胡塞武裝互襲 均要求民眾撤離； （3）加沙地帶遭多輪強降雨 超22萬人受災。"
+    },
+    {
+      "id": "5261441",
+      "time": "2026-12-06 19:43:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【合計超200億元 滬市主機板24家公司年內披露多輪迴購】最近一週，東陽光、能科科技等多家滬市主機板公司釋出新增回購計劃或提議回購。值得關注的是，這些公司並非今年首次啟動回購，均為“多輪迴購”的典型。最新統計顯示，年內滬市主機板開展多輪迴購的公司達到24家，對應合計51單回購，涉及回購金額127.88億元至216.77億元，實際已投入123.45億元，其中31單回購已經實施完畢。從“一次性表態”到“接續執行”，上市公司的穩價託市力量正在顯現。從51單回購的時間分佈看，多輪迴購在行情波動大時更為密集。截至12月4日，24家公司發起的第二輪、第三輪迴購合計27單，對應回購上限125.77億元，其中第二輪迴購24單、第三輪迴購為3單。從節奏看，11月以13單、77億元成為多輪迴購最密集的月份，11家公司在11月釋出了第二輪方案，百傲化學、華勤技術在該月分別啟動第三輪。（新華財經）"
+    },
+    {
+      "id": "mkt:01a24b2a-018b-7bbc-ada9-7075a9893193",
+      "time": "2026-12-06 19:42:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【24 Shanghai Main-Board Companies Announce Multiple Buyback Rounds This Year, Totaling More Than 20 Billion Yuan】Dongyangguang, Nengke Technology and other Shanghai-listed companies announced new buyback plans or proposals over the past week, after launching earlier rounds this year. In total, 24 Shanghai main-board companies have announced 51 buyback rounds this year, with planned purchases of 12.788 billion to 21.677 billion yuan; 12.345 billion yuan has been spent and 31 rounds completed. As of Dec. 4, the companies had launched 27 second- or third-round plans, with a combined upper limit of 12.577 billion yuan. November was the busiest month, with 13 rounds totaling 7.7 billion yuan; 11 companies announced second-round plans, while Bai’ao Chemical and Huaqin Technology launched third rounds."
+    },
+    {
+      "id": "5261440",
+      "time": "2026-12-06 19:37:57",
+      "tags": [
+        "公司"
+      ],
+      "text": "【百利天恆首次披露“倫康依隆妥單抗”多瘤種的研究資料】記者從百利天恆獲悉，公司在ESMO Asia 2026首次釋出“倫康依隆妥單抗”治療肝癌、胃癌、子宮內膜癌及宮頸癌等多瘤種資料。其中，後線治療晚期肝癌的中位總生存期達18.5個月，較現有治療提升近4個月；宮頸癌、子宮內膜癌中位無進展生存期分別為5.5個月、8.3個月，均高於標準治療。據悉，該雙抗ADC已獲批兩項適應症並進入醫保，另有3項上市申請在審，泛瘤種潛力加速兌現。"
+    },
+    {
+      "id": "5261439",
+      "time": "2026-12-06 19:37:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭總統澤連斯基：昨晚，基輔以及第聶伯羅、哈爾科夫和蘇梅地區的發電設施和變電站遭到襲擊。"
+    },
+    {
+      "id": "5261438",
+      "time": "2026-12-06 19:36:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特聯軍：兩架針對南部地區的無人機被攔截。"
+    },
+    {
+      "id": "5261437",
+      "time": "2026-12-06 19:36:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭總統澤連斯基：本週，俄羅斯對烏克蘭發射了約1750架攻擊無人機、1600多枚航空炸彈和82枚各類導彈，其中許多為彈道導彈。"
+    },
+    {
+      "id": "mkt:01a24b23-28c7-7bbc-ada9-6a1bc1564dce",
+      "time": "2026-12-06 19:35:24",
+      "tags": [
+        "MKT News",
+        "STAN.L",
+        "Impact bearish"
+      ],
+      "text": "Standard Chartered suffers widespread service disruption after implementing security restrictions."
+    },
+    {
+      "id": "mkt:01a24b22-f132-7bbc-ada9-62ebb6bed1c1",
+      "time": "2026-12-06 19:35:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite",
+        "CNH"
+      ],
+      "text": "【State-backed funds step up market support as stabilization policies take effect】Since early October, equity ETFs have seen nearly 800 bln yuan in net inflows during A-share market volatility, lifting assets to 3.1 tln yuan. Assets have risen by more than 200 bln yuan since the State Council executive meeting on Nov. 27. Market participants say implementation is accelerating of measures to strengthen the role of state-backed funds in stabilizing markets, improve Central Huijin’s quasi-stabilization fund function and ensure ample liquidity, with state-backed and other investors stepping up purchases to support the A-share market."
+    },
+    {
+      "id": "5261436",
+      "time": "2026-12-06 19:34:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "比亞迪汽車：中國最北閃充站！ 比亞迪漠河閃充站投運 零下30℃極寒閃充實測 充飽只需12分鐘，比常溫只多3分鐘。"
+    },
+    {
+      "id": "mkt:01a24b22-52c4-7bbc-ada9-5fe25051b1ae",
+      "time": "2026-12-06 19:34:30",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite"
+      ],
+      "text": "【New margin-financing purchases total about 190 bln yuan since Nov. 30】China’s exchanges cut the margin requirement for financing purchases to 80% from 100% on Nov. 22. Margin financing balances have risen steadily since Nov. 23, reaching 2.2 tln yuan. Since the change took effect on Nov. 30, balances have increased by a total of 93.2 bln yuan over four consecutive trading days, while new margin-financing purchases totaled about 190 bln yuan. Such purchases rose to about 10% of total market turnover from less than 8% previously, indicating stabilizing expectations and improving confidence."
+    },
+    {
+      "id": "5261435",
+      "time": "2026-12-06 19:34:14",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【“國家隊”入市護盤訊號明顯 穩市政策效果持續顯現】證券時報記者瞭解到，10月初以來A股市場波動過程中，股票型ETF淨申購近8000億元，總規模快速增長至3.1萬億元，其中11月27日國常會以來規模增加超過2000億元。市場機構普遍認為，隨著國常會提出的加力發揮“國家隊”穩市作用、進一步最佳化中央匯金公司類“平準基金”功能、提供充足流動性保障等加快落地，包括“國家隊”在內的各類資金正以更大力度入市，為A股市場穩定執行提供堅實資金保障。（證券時報）"
+    },
+    {
+      "id": "5261434",
+      "time": "2026-12-06 19:29:55",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【11月30日以來新增融資買入額1900億元左右】記者獲悉，11月22日滬深北交易所宣佈將融資保證金比例由100%下調至80%後，政策效果開始加速顯現。11月23日以來場內融資餘額穩步回升至2.2萬億元。11月30日政策調整正式實施後，場內融資餘額連續4日合計增加932億元；新增融資買入額1900億元左右；融資買入金額佔全市場比重由前期不足8%上升至目前的10%左右。（上證報）"
+    },
+    {
+      "id": "5261433",
+      "time": "2026-12-06 19:29:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "【雪球金融產品與研究部負責人姜玉婷：投資者既要跨資產 也要跨收益來源】面對波動分化加劇的市場，什麼樣的策略更合適？雪球金融產品與研究部負責人姜玉婷12月5日在2026雪球嘉年華上進行了主題為《不確定中，哪類策略更佔優？》的演講。她表示，今年資產輪動加快，源於投資確定性的稀缺；沒有低波動而持續高收益的資產；面對可能進一步加大的波動，投資者既要跨資產，也要跨收益來源，資產配置依然是投資中最好的免費午餐。姜玉婷坦言投資者既要跨資產，也要跨收益來源。她表示，資產之間存在非相關性和低相關性，不同板塊之間有適當分散的必要；工具層面同樣要尋找與其他型別的資產和策略有較穩定低相關關係的策略。“投資中最好的免費午餐仍是資產配置。可能今年有投資者感覺在資產配置上效果不如從前。”姜玉婷坦言，今年即便用股債商做風險平價，收益可能也不如此前，但相對單資產，資產配置依然能穿越週期、管理回撤、改善體驗。（上證報）"
+    },
+    {
+      "id": "5261432",
+      "time": "2026-12-06 19:28:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "【端側AI加快發展 科創板半導體企業開啟第二增長曲線】當前，憑藉本地感知、即時響應、隱私保護和成本可控等特性，端側AI加快嵌入手機、PC、眼鏡、機器人、智慧家居與工業裝置。從科創板半導體企業2026年三季報及管理層近期表態看，晶片設計公司的技術優勢正在終端市場兌現為收入，端側需求同時向上遊製造、儲存、封測環節傳導，也為科創板半導體企業帶來未來發展的新機遇。（上證報）"
+    },
+    {
+      "id": "5261431",
+      "time": "2026-12-06 19:25:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "【北方稀土：甘肅稀土高效能低鈷新型稀土貯氫粉NRL-NTH透過客戶前期驗證】據北方稀土訊息，近日，甘肅稀土自主研發的高效能低鈷新型稀土貯氫粉NRL-NTH成功完成客戶前期驗證，產品各項電化學指標均滿足客戶預期標準。"
+    },
+    {
+      "id": "5261430",
+      "time": "2026-12-06 19:23:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "【上海剛剛釋出中心城區大風藍色預警訊號，目前“一黃一藍”雙預警高掛，注意防範】市氣象臺19時10分發布中心城區大風藍色預警訊號：預計今天半夜以前，中心城區大部將出現陣風7級以上的大風，請注意防範大風對高空作業、交通出行等的不利影響。此外，預計明天上午以前，中心城區大部將發生雷電活動，可能會造成雷電災害事故，請大家注意防範。(上海釋出）"
+    },
+    {
+      "id": "5261429",
+      "time": "2026-12-06 19:21:37",
+      "tags": [
+        "市場"
+      ],
+      "text": "【分析師：美股遠期市盈率大幅下降或形成“低估值陷阱”，美股仍然過於昂貴】12月6日，分析師James Mackintosh撰文指出，儘管近期科技股大幅回撥，英偉達未來12個月的預期市盈率已降至10倍以下，美光科技甚至不足5倍，標普500指數也從一年前的23倍降至17倍，與1995年以來的歷史均值持平，但這些傳統估值指標可能低估了美股的實際估值水平。文章指出，過去一年，華爾街對標普500指數及納斯達克100指數未來12個月的盈利預期分別上升了38%和57%，盈利預期的大幅增長是遠期市盈率下降的重要原因。然而，當前AI基礎設施建設熱潮所帶來的超額利潤未必具有可持續性，科技股的長期投資價值更多取決於AI需求及相關資本支出能否持續增長，而非未來一年的盈利表現。相比之下，以過去10年經通脹調整後的平均盈利為計算基礎的週期調整市盈率（CAPE），在本輪市場回撥中僅降至今年3月的水平，仍處於歷史高位。文章認為，除非AI能夠從根本上改變企業的長期盈利能力，使歷史盈利水平失去參考價值，否則當前美股估值仍然過高，投資者應降低對未來長期投資回報率的預期。"
+    },
+    {
+      "id": "5261428",
+      "time": "2026-12-06 19:18:04",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【美股即將邁入23小時交易時代，但大型機構投資者暫不計劃參與夜盤交易】12月6日，據報道，納斯達克及紐約證券交易所旗下NYSE Arca等交易所將於美國當地時間週日晚間正式啟動每週5天、每天23小時的美股及ETF交易機制，僅在美東時間每日20:00至21:00暫停交易。不過，由於大型機構投資者暫不計劃參與夜盤交易，除超大型市值股票及主要指數ETF外，其餘標的的夜盤流動性預計仍然有限，個人投資者可能面臨更大的買賣價差及價格波動。瑞士交易員、期權研究社群運營者阿德里安·梅爾基奧爾-博內（Adrian Melchior-Bonnet）表示：“延長交易時間並不會真正創造新的流動性，只會讓現有流動性變得更加分散。”對於個人投資者而言，這可能意味著夜間交易的買賣價差更大，交易成本更高，價格也更容易出現劇烈波動。市場人士預計，亞洲及澳大利亞等地區的投資者將成為夜盤交易的主要參與者。據美國證券交易委員會（SEC）資料，今年8月美股夜盤日均成交量同比增長359%，達到1.446億股，海外投資者參與度顯著提升。隨著個人投資者夜盤交易需求增加，以及機構投資者對及時應對突發訊息和管理風險的需求上升，對沖基金等大型機構未來也可能逐步參與夜盤交易。"
+    },
+    {
+      "id": "5261427",
+      "time": "2026-12-06 19:15:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "【奈及利亞中部暴力衝突已致80人死亡】奈及利亞中部高原州地方政府和民間組織當地時間6日表示，高原州日前發生的暴力衝突導致的死亡人數上升到80人，數百間房屋被毀，數千人被迫流離失所。高原州一個貝羅姆族青年組織先前發表宣告說，此次衝突始於3日夜間，持續至4日，波及該州多個社群，造成數百間房屋被毀。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a24b11-280b-7bbc-ada9-57d96b2079a3",
+      "time": "2026-12-06 19:15:45",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Death toll from violence in central Nigeria rises to 80】Violence in Nigeria’s central Plateau state has killed 80 people, destroyed hundreds of homes and displaced thousands, local authorities and civil groups said on the 6th. Clashes began on the night of the 3rd and continued through the 4th, affecting several communities, a Berom youth group said."
+    },
+    {
+      "id": "mkt:01a24b10-507b-7bbc-ada9-49940d0250cf",
+      "time": "2026-12-06 19:14:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Putin: Enemies will never destroy Russia."
+    },
+    {
+      "id": "5261425",
+      "time": "2026-12-06 19:12:02",
+      "tags": [
+        "公司"
+      ],
+      "text": "【鵬華基金：自2026年12月07日起增加國海證券為申購贖回代理券商】經上海證券交易所確認，根據鵬華基金管理有限公司與國海證券股份有限公司簽署的協議，自2026年12月07日起增加國海證券為適用基金的申購贖回代理券商。投資人可透過國海證券及鵬華基金官網或客服電話瞭解相關情況。"
+    },
+    {
+      "id": "mkt:01a24b09-63ad-7bbc-ada9-422647c20862",
+      "time": "2026-12-06 19:07:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Transnet Port Terminals: The latest assessment continues to show that its cybersecurity systems prevented a breach of company data."
+    },
+    {
+      "id": "mkt:01a24b09-1e20-7bbc-ada9-383dc7202624",
+      "time": "2026-12-06 19:06:58",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Transnet Port Terminals said the independently operated Durban Gateway Terminal was unaffected by the incident because it uses separate systems. Transnet’s cybersecurity team has begun restoring systems to bring container terminals back online."
+    },
+    {
+      "id": "mkt:01a24b08-d087-7bbc-ada9-3220fca4751f",
+      "time": "2026-12-06 19:06:38",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Transnet Port Terminals declared force majeure after a cybersecurity incident."
+    },
+    {
+      "id": "5261424",
+      "time": "2026-12-06 19:05:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "【行雲科技：累計公告披露的算力相關訂單規模已超過200億元】行雲科技(300209.SZ)釋出投資者關係活動記錄表公告，目前國內高階算力供給持續緊張，市場存在明顯的供需錯配，頭部客戶算力業務擴張提速。今年公司累計公告披露的算力相關訂單規模已超過200億元。今年下半年以來，公司訂單穩步交付、陸續起租，並已經完成大客戶多輪加價，最近15天內，公司自有供應鏈渠道有數十臺伺服器到貨，正在陸續交付到專案中。截至2026年12月5日，目前已入庫待交付的伺服器超200臺。目前公司自有供應渠道執行正常，存貨相對充足，能保障在手訂單正常交付及新接訂單業務拓展需要。"
+    },
+    {
+      "id": "5261423",
+      "time": "2026-12-06 19:05:46",
+      "tags": [
+        "市場",
+        "觀點"
+      ],
+      "text": "【中信證券： 南向資金的紅利配置正在擴散，基於資金訊號構建紅利方向配置組合】中信證券釋出研報指出，2024年以來，南向資金在多輪市場波動視窗中大舉增配港股紅利方向，銀行始終是持倉主力；但當前南向資金持有銀行板塊倉位已處於高位，疊加銀行股息率相較其他行業已不具顯著吸引力，2026年8月以來南向資金流入銀行趨勢明顯放緩甚至階段性流出，短期內進一步增配空間有限。2026 年下半年以來紅利板塊南向資金整體轉為淨流出72.3億港元，且正向機械、電力、食品飲料等細分行業擴散。基於南向資金在36個紅利細分行業的流入持續性、淨買入強度與波動率構建的紅利推薦組合，2022年中以來累計收益162.5%，顯著跑贏恒生綜指及港股通紅利指數，且組合最大回撤、夏普比率均明顯更優。同時，跟蹤8個紅利防禦方向代表性行業的資金訊號排名，基於排名的提升與下降，形成港股市場預警與恢復訊號，可有效預判市場風險與風格調整。"
+    },
+    {
+      "id": "mkt:01a24b07-c040-7bbc-ada9-29fcdbbfeedb",
+      "time": "2026-12-06 19:05:28",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Crypto Concepts",
+        "DXY",
+        "Impact bullish",
+        "US10Y",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "【CITIC Securities: Reduce volatility, focus on quality core holdings】CITIC Securities said traditional low-volatility products continue to trade below NAV, weighing on risk appetite among conservative investors and prompting a shift toward cash, cross-border wealth management products and defensive equities. Near-term incremental demand for equities is likely to come mainly from rebuilding existing margin-financed positions; any resulting surge is likely to be smaller than in Q4 2015 and short-lived. Overseas, sharp swings in cryptocurrencies are heightening marginal liquidity concerns and weighing on global risk appetite. More importantly, the U.S. and Japanese central banks could raise rates in succession this month. Pressure via the yen and Japanese government bonds could squeeze cash flows at highly leveraged funding providers, indirectly affecting AI financing and disrupting expectations for future compute capacity purchases—a risk not yet fully priced in. Amid domestic and external liquidity constraints, CITIC recommended continuing to reduce portfolio volatility and using quality, low-volatility strategies in the middle of a barbell as core holdings."
+    },
+    {
+      "id": "5261422",
+      "time": "2026-12-06 19:04:55",
+      "tags": [
+        "央行",
+        "觀點"
+      ],
+      "text": "【中信證券策略：主動降波 聚焦質量底倉】中信證券釋出策略研報稱，傳統低波產品破淨趨勢還在持續，穩健型資金風險偏好受損，投資者正主動降波並轉向現金、跨境理財與穩健型股票。在此背景下，短期權益市場增量主要來自存量融資盤迴補，脈衝量級難及2015年第四季度，持續性有限。海外方面，加密貨幣巨震正放大邊際流動性擔憂，並壓制全球風偏；更值得關注的是本月美日央行可能接力加息，經由日元與日債擠壓高槓杆出資方現金流，對AI融資鏈條產生間接影響並擾動遠期算力採購預期，這一風險尚未充分定價。在內外流動性約束下，未來一段時間建議繼續組合降波，聚焦低波動的槓鈴中段質量型組合作為打底配置。"
+    },
+    {
+      "id": "mkt:01a24aff-28ab-7bbc-ada9-2779f17bacb5",
+      "time": "2026-12-06 18:56:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Magnitude 6.1 earthquake hits Russia’s Lake Baikal】A magnitude 6.1 earthquake struck Lake Baikal at 9:43 a.m. Moscow time, Russia’s Irkutsk regional emergency department said. Shaking in settlements in the lakeside Olkhon District measured 3-4. No casualties or disruption to infrastructure were reported."
+    },
+    {
+      "id": "5261421",
+      "time": "2026-12-06 18:55:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "奈及利亞高原州當地官員和青年團體表示，多個社群遭襲，死亡人數升至80人。"
+    },
+    {
+      "id": "5261420",
+      "time": "2026-12-06 18:55:18",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "參議院民主黨領袖舒默的辦公室證實了關於其退休的報道。"
+    },
+    {
+      "id": "mkt:01a24afe-0384-7bbc-ada9-1b54d438e3da",
+      "time": "2026-12-06 18:54:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Pakistan's interior minister said 23 workers were taken hostage and security forces had rescued 19."
+    },
+    {
+      "id": "5261419",
+      "time": "2026-12-06 18:54:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦內政部長：23名工人被劫持為人質，安全部隊已解救其中19人。"
+    },
+    {
+      "id": "5261418",
+      "time": "2026-12-06 18:54:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "【北京兩機場迎今冬首場顯著降雪 民航全力保障執行】今天，北京首都、大興兩機場迎來今冬首場顯著降雪。華北空管局啟動冰雪保障應急預案，協同駐場各民航單位共同開展航空器除冰除雪等保障工作。截至16時25分，華北空管局已保障首都機場進出港航班784架次，大興機場進出港航班614架次。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a24afd-7968-7bbc-ada9-10d634ceec7b",
+      "time": "2026-12-06 18:54:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Romania energy minister resigns less than two months after taking office】Romanian Energy Minister Dumitru Chisăliță resigned unexpectedly on Sunday for personal reasons, less than two months after taking office. Prime Minister Luca Niculescu will temporarily assume his duties until a successor is appointed. The government’s top priority this winter is securing energy supplies while protecting vulnerable households and industry. High energy costs have weighed on economic growth and fueled inf in recent years. Chisăliță said his resignation reflected his commitment to preserving the ministry’s independence and professionalism."
+    },
+    {
+      "id": "5261417",
+      "time": "2026-12-06 18:53:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中科電氣感應加熱裝備助力首條全國產UTE產線正式投運】據中科電氣訊息，由中科電氣提供成套感應加熱裝備與技術的國內首條全國產UTE（超薄帶無頭連鑄連軋）產線在鑫匯冶金正式投運，併成功軋製0.7mm規格SPHC熱軋鋼卷。其中，中科電氣自主研發的橫向磁通板帶感應加熱系統順利透過工業化驗證，成為國內首臺套應用於超薄帶無頭連鑄連軋產線的成套感應加熱裝備，實現該關鍵裝備國產化零的突破。"
+    },
+    {
+      "id": "5261416",
+      "time": "2026-12-06 18:53:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "參議院民主黨領袖舒默將於北京時間凌晨12時發表講話。"
+    },
+    {
+      "id": "mkt:01a24afc-04f3-7bbc-ada9-0e894862f913",
+      "time": "2026-12-06 18:52:39",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Schumer decides not to seek re-election to U.S. Senate in 2028】U.S. Senate Democratic Leader Chuck Schumer has decided not to seek re-election in 2028, the New York Times reported, after recently fending off an internal challenge and retaining his leadership post. “It’s time to pass the baton to the next generation,” Schumer told the newspaper. The challenge raised questions about whether he could win another term representing New York."
+    },
+    {
+      "id": "mkt:01a24af5-9d90-7bbc-ada9-03f53d9f4ec2",
+      "time": "2026-12-06 18:45:40",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Pakistan's Balochistan chief minister said militants attacked the camp from multiple directions. It housed 347 foreigners and 1,356 Pakistanis; three foreigners were killed that night and 1,693 staff rescued. The attackers used a new-model Land Cruiser carrying 2,000 kg of explosives, which they detonated."
+    },
+    {
+      "id": "5261415",
+      "time": "2026-12-06 18:44:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦內政部長：已救出1693名工人。"
+    },
+    {
+      "id": "5261414",
+      "time": "2026-12-06 18:43:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦內政部長：他們使用一輛新蘭德酷路澤引爆了2000公斤炸藥。"
+    },
+    {
+      "id": "5261413",
+      "time": "2026-12-06 18:42:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "俾路支省首席部長就襲擊事件表示：恐怖分子在同一晚殺害了三名外國人。"
+    },
+    {
+      "id": "5261412",
+      "time": "2026-12-06 18:42:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "俾路支省首席部長就襲擊事件表示：恐怖分子從不同方向襲擊了營地；營地內有347名外國人和1356名巴基斯坦人。"
+    },
+    {
+      "id": "mkt:01a24af0-8e4a-7bbc-ada8-fb62e90b5d9a",
+      "time": "2026-12-06 18:40:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "WHO Director-General TEDROS: Two employees of a company transporting Ebola supplies were killed in an armed attack in the Democratic Republic of the Congo."
+    },
+    {
+      "id": "mkt:01a24af0-708e-7bbc-ada8-f3012ea86907",
+      "time": "2026-12-06 18:40:01",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Balochistan Chief Minister: A vehicle carrying 2,000 kg of explosives was detonated near Reko Diq."
+    },
+    {
+      "id": "mkt:01a24aeb-ea96-7bbc-ada8-eeec8b4235fd",
+      "time": "2026-12-06 18:35:04",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【MiniMax becomes one of China’s leading operators of AI computing assets】MiniMax released its M4 model. Founder Yan Junjie said on Dec. 6 that although M4 is considered one of China’s best models, the team gave it an internal score of just 50. MiniMax built 80% of its AI infrastructure in-house over the past year, including computing clusters, sandbox and storage systems, making it one of China’s leading operators of AI computing assets. Yan said larger-scale foundation models are needed to tackle more complex, higher-value problems, including in biopharma and robotics."
+    },
+    {
+      "id": "mkt:01a24aea-387f-7bbc-ada8-e43ba5f52384",
+      "time": "2026-12-06 18:33:13",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【MiniMax has become an AI-native infrastructure company focused on frontier intelligence, founder says】MiniMax founder Yan Junjie said at the company’s partner day in Shanghai on Dec. 6 that AI-native infrastructure includes heterogeneous clusters, high-performance sandboxes and storage. Extreme efficiency is not just about cutting costs but is essential to continued progress toward frontier intelligence. The company remains focused on improving model capabilities; M4 scored just 50 in internal evaluations, with a more capable version expected later. MiniMax has grown beyond a foundation-model company into an AI-native infrastructure provider, reshaping its division of labor, organization and customer partnerships around frontier intelligence. It is building its own AI-native infrastructure and aims to work with industry partners to expand capacity."
+    },
+    {
+      "id": "5261411",
+      "time": "2026-12-06 18:32:43",
+      "tags": [
+        "公司"
+      ],
+      "text": "【閆俊傑：MiniMax已成為追求智慧前沿的AI原生基建公司】MiniMax夥伴日12月6日在上海舉行。MiniMax創始人閆俊傑表示，AI原生基建包含異構叢集、高效能沙盒、高效能儲存等。他表示，極致效率的意義不止降本，它是持續向智慧前沿推進的前提條件。公司始終致力於提升模型智慧水平，M4的內部評估僅為50分，後續有望推出能力更強的版本。經過過去一段時間的努力，MiniMax不僅是大模型公司，還成長為面向智慧前沿的AI原生基建公司，並圍繞前沿智慧重構分工、組織和客戶合作模式。此外，公司持續自建AI原生基礎設施，也期待攜手行業夥伴共同擴大基建規模。"
+    },
+    {
+      "id": "5261410",
+      "time": "2026-12-06 18:32:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【MiniMax已成為國內前幾的算力資產運營者】MiniMax M4模型近日釋出。MiniMax創始人閆俊傑在12月6日舉行的MiniMax夥伴日上表示，儘管M4模型被認為是“國內最好的模型”，但團隊內部評分僅有50分。過去一年，公司自主構建了80%的AI基建，包括叢集、沙盒系統、儲存系統等，以支援模型研發和業務進步，併成為國內名列前茅的算力資產運營者。閆俊傑認為，要讓模型解決更復雜、更有價值的問題，首先必須讓基礎模型具備足夠大的規模。他觀察到，越來越多原本難以利用AI解決的問題開始變得可行，例如生物製藥、機器人操控等。當模型足夠聰明時，它就有機會從解決相對簡單的問題，進入能夠產生實際經濟價值的專業領域。"
+    },
+    {
+      "id": "5261409",
+      "time": "2026-12-06 18:32:26",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【邁威生物：9MW2821兩項III期臨床試驗期中分析達到主要終點】邁威生物公告，公司靶向Nectin-4 ADC創新藥9MW2821在2026年歐洲腫瘤內科學會亞洲年會（ESMO Asia）以口頭報告形式公佈聯合特瑞普利單抗聯合或不聯合貝伐珠單抗用於一線宮頸癌的Ib/II期臨床研究資料：截至2026年9月20日，60例可評估療效患者客觀緩解率（ORR）為76.7%，疾病控制率（DCR）為100%。截至目前，9MW2821針對尿路上皮癌（UC）和宮頸癌（CC）適應症的單藥療法III期臨床試驗期中分析均已達到主要終點，公司正積極推進新藥上市申請前會議（Pre-BLA）。"
+    },
+    {
+      "id": "mkt:01a24ae5-dcf5-7bbc-ada8-deebbb0cc418",
+      "time": "2026-12-06 18:28:27",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【CSRC completes review of business-finance integration at A-share companies】The CSRC has completed a review of business-finance integration at A-share companies, finding that many have begun building integrated systems but that implementation needs to deepen. Regulators are urging companies to strengthen systems and internal controls. In one case, an inspection identified weak controls in revenue recognition and a risk of revenue being recorded in the wrong period; regulators pressed the company to synchronize business and financial data to improve consistency and reliability."
+    },
+    {
+      "id": "mkt:01a24ae5-0c5d-7bbc-ada8-d0fd1fb66cb6",
+      "time": "2026-12-06 18:27:34",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Hamas military official killed in Israeli airstrike; several others killed and wounded】An Israeli military airstrike hit an apartment in central Gaza City early on the 6th, killing six people and wounding several others, Palestinian sources said. The dead included Hamas military official Nafez Sabih and senior Qassam Brigades commander Malik Shubeir, Hamas sources said. Shifa Hospital said two children were among the six killed."
+    },
+    {
+      "id": "5261406",
+      "time": "2026-12-06 18:27:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗軍隊地面部隊司令稱該國邊境保持高度戒備狀態】伊朗軍隊地面部隊司令賈漢沙希當地時間6日強調，地面部隊在伊朗所有邊境沿線均處於全面戰備狀態。他強調，特種部隊、裝甲部隊、空降部隊及機動部隊已被部署至各邊境地區，透過持續監測局勢動態並保持作戰就緒狀態，伊朗軍隊地面部隊正致力於捍衛國家安全，同時抵禦任何針對國家領土完整的威脅。 (央視新聞)"
+    },
+    {
+      "id": "mkt:01a24ae3-5389-7bbc-ada8-cc0f40d185a8",
+      "time": "2026-12-06 18:25:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【China National Data Group: Circulating notice and related documents and seals claiming the group will centrally handle business transfers are forged】China National Data Group Co. said it has received reports that fraudsters are impersonating the company by developing apps and websites and falsely claiming businesses in the data sector are being transferred to the group. They also claim users can earn points by checking in through the platforms and redeem them for gifts. The company said it has never developed or operated these apps or websites, nor authorized any entity or individual to conduct such activities in its name. A circulating notice claiming the group will centrally handle business transfers, along with related documents and seals, is forged; the activities are not affiliated with the company."
+    },
+    {
+      "id": "5261405",
+      "time": "2026-12-06 18:25:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國家資料集團：網傳國家資料集團統一承接業務移交的通知及相關檔案、印章等均系偽造】國家資料集團釋出嚴正宣告稱，近期，國家資料集團有限公司（簡稱“國家資料集團”）接到多名群眾反映，有不法分子假冒國家資料集團名義開發App、網頁等，謊稱向國家資料集團移交資料領域業務，或宣稱可透過相關App、網頁簽到領取積分，兌換禮品。為維護社會公眾合法權益和公司聲譽，現宣告如下：國家資料集團從未開發、運營上述App、網頁，亦未授權任何單位或個人以公司名義開展相關活動。網路流傳的國家資料集團統一承接業務移交的通知及相關檔案、印章等均系偽造，相關活動與國家資料集團無任何關聯。"
+    },
+    {
+      "id": "mkt:01a24ae0-ce13-7bbc-ada8-c61574ea15ec",
+      "time": "2026-12-06 18:22:56",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "DXY"
+      ],
+      "text": "【Iranian army ground forces on high alert along borders】Iranian Army Ground Force chief Jahanshahi said on the 6th that forces were at full combat readiness along all of Iran’s borders, with special forces, armored, airborne and mobile units deployed to monitor developments and counter threats to the country’s territorial integrity."
+    },
+    {
+      "id": "5261404",
+      "time": "2026-12-06 18:22:50",
+      "tags": [
+        "宏觀",
+        "公司",
+        "焦點"
+      ],
+      "text": "【證監會：已將加強對上市公司分紅監管、加強對上市公司收購的監管等工作納入專項行動】中國證監會有關部門負責人就公司治理專項行動進展情況答記者問時表示，證監會將堅決貫徹落實國務院常務會議精神，持續深化資本市場改革，依法強化全鏈條監管，推動增強高質量發展內生動力。一方面，繼續推進專項行動前期已明確的8項重點任務，擴大覆蓋面，爭取更多實踐案例。另一方面，結合監管中發現的新情況新問題，進一步豐富專項行動任務型別，努力破解治理領域更多重點難點問題。近期，已經將加強對上市公司分紅監管、加強對上市公司收購的監管、督促引導長期未更換會計師事務所的上市公司主動開展審計輪換、加強對上市公司資訊披露低階錯誤的監管等工作納入專項行動，進一步鞏固擴大專項行動成果。後續將持續評估工作成效，更好發揮資本市場對完善公司治理的推動作用，進一步提高上市公司質量和投資價值，促進資本市場平穩健康發展。"
+    },
+    {
+      "id": "5261403",
+      "time": "2026-12-06 18:21:49",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國證監會：已成功止付追索虛假業績對應超發高管薪酬金額合計超1億元】中國證監會有關部門負責人就公司治理專項行動進展情況答記者問。證監會表示，專項行動以來，證監會積極推動上市公司完善高管薪酬管理制度，明確高管績效薪酬止付追索安排，督促造假公司重新核算高管績效薪酬，依據公司薪酬制度追回超額髮放部分。有的公司根據重述後的財務報告對董事、高管以及相關責任人員重新核算相關年度績效薪酬，追索多發的薪酬。有的公司被控股股東違規佔用資金，董事會薪酬與考核委員會及時決策，止付負有責任的董事、高管的績效薪酬。還有的公司配合其他公司造假，公司對負有責任的高管按照合規指標進行績效扣分並追索相應績效薪酬。截至目前，已成功止付追索的金額合計超1億元。透過這項工作，上市公司自我規範、自我管理、自我約束的意識不斷增強，公司內部約束制衡制度機制逐步完善。"
+    },
+    {
+      "id": "5261402",
+      "time": "2026-12-06 18:20:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中央氣象臺12月6日18時繼續釋出暴雪黃色預警】中央氣象臺12月6日18時繼續釋出暴雪黃色預警：預計12月6日20時至7日20時，內蒙古東南部、吉林東部、遼寧中北部、北京、天津北部、河北中部和東北部、陝西南部、山西東南部、河南西北部以及青海東部、甘肅南部、西藏東北部等地部分地區有大雪，其中，吉林東部、遼寧東北部、河南西北部、陝西秦嶺山區、青海東北部等地局地有暴雪(10～18毫米)；上述地區新增積雪深度3～10釐米，局地可達15釐米以上。"
+    },
+    {
+      "id": "5261401",
+      "time": "2026-12-06 18:20:31",
+      "tags": [
+        "公司"
+      ],
+      "text": "【MiniMax創始人閆俊傑反思M3模型不及預期：整個公司應統一向著單一目標對齊】MiniMax夥伴日12月6日在上海舉行。MiniMax創始人閆俊傑談及了MiniMax M3模型的不夠成功。他表示，當時公司只有一個部門在做大模型，“既然我們是大模型公司，就應該是整個公司來做這件事。”他反思，Founder Mode（創始人模式）不是創始人一個人的Mode（模式），而是整個公司的Mode。應當是整個公司統一向著單一目標對齊，一起往智慧前沿推進。"
+    },
+    {
+      "id": "mkt:01a24ade-973a-7bbc-ada8-b8543cf2f2ba",
+      "time": "2026-12-06 18:20:31",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact mixed",
+        "SSE Composite",
+        "Hang Seng Index"
+      ],
+      "text": "【China's CSRC to expand corporate governance campaign and tackle more key issues】A CSRC official said the regulator will continue the campaign's eight existing priorities and broaden its coverage, while adding new tasks to address emerging governance issues. New priorities include tighter oversight of listed-company dividends and acquisitions, encouraging companies that have retained the same auditor for an extended period to rotate auditors, and cracking down on basic errors in disclosures. The CSRC will continue to assess the campaign's effectiveness and seek to improve listed-company quality and investment value."
+    },
+    {
+      "id": "mkt:01a24add-069f-7bbc-ada8-b20c0407b842",
+      "time": "2026-12-06 18:18:48",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bearish"
+      ],
+      "text": "【CSRC: Major shareholders at 37 companies returned 19.6 bln yuan in misappropriated funds this year】China’s CSRC said it had recovered 19.6 bln yuan in misappropriated funds from major shareholders at 37 listed companies this year and resolved about 6.7 bln yuan in illegal guarantees at eight companies. It penalized 15 companies and responsible parties over fund misappropriation and illegal guarantees, and referred 38 suspected criminal cases to police. Misappropriated funds have fallen 98% from their peak. The regulator said it would maintain pressure on such violations, warning that companies that fail to repay misappropriated funds face delisting."
+    },
+    {
+      "id": "5261400",
+      "time": "2026-12-06 18:18:41",
+      "tags": [
+        "公司"
+      ],
+      "text": "【證監會： 今年以來，證監會透過通報線索等方式，支援投服中心建立中小投資者參與治理促進中心，指導投服中心累計行權454家次】證監會有關部門負責人就公司治理專項行動半年來階段性進展情況回答記者提問。證監會支援投服中心積極履行法定投資者保護機構職責，透過持有上市公司一手股票以股東身份持股行權，促進上市公司治理完善。今年以來，證監會透過通報線索等方式，支援投服中心建立中小投資者參與治理促進中心，指導投服中心累計行權454家次。針對中小股東重大關切事項、併購重組關鍵領域中可能損害中小投資者合法權益事項，向98家上市公司提出股東建議；推動62家公司補齊獨立董事人數、修訂公司章程、開展內部追責；督促24家公司啟動關聯方債務追償、最佳化董事高管薪酬安排、規範募集資金使用，累計收回業績補償款等各類欠款2.29億元；針對高溢價、利益輸送等不當關聯併購風險，督促12家公司充分披露潛在風險、調整或取消可能損害中小股東權益的關聯交易。投服中心今年還參加了21家去年因財務造假被行政處罰並被實施風險警示公司的股東會，示範引領中小股東主動參與治理，督促上市公司建立健全防範財務造假的長效機制。證監會將更大力度指導投服中心提高持股行權的針對性和實效性，形成對行政和自律監管的補充。"
+    },
+    {
+      "id": "5261399",
+      "time": "2026-12-06 18:17:57",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣升破45000美元，日內漲4.49%。"
+    },
+    {
+      "id": "5261398",
+      "time": "2026-12-06 18:16:49",
+      "tags": [
+        "宏觀",
+        "公司",
+        "焦點"
+      ],
+      "text": "【證監會：專項行動以來已督促37家公司大股東歸還佔用資金超196億元】證監會有關部門負責人就公司治理專項行動半年來階段性進展情況回答記者提問。證監會堅持“追回+追責”並舉，今年累計督促37家公司大股東歸還佔用資金超196億元，累計化解8家公司違規擔保金額約67億元，支援投服中心提起代位訴訟1起。同時，證監會嚴肅懲處15家涉及資金佔用、違規擔保的上市公司及有關責任人，並向公安機關移送38起刑事犯罪線索。截至目前，違規佔用資金已較峰值減少98%。下一步，證監會還將保持整治違規佔用擔保高壓態勢，堅決遏制增量、化解存量、分類處置、從嚴追責，並積極配合有關部門推動背信損害上市公司利益罪相關司法解釋出臺。近期，已經將加強對上市公司分紅監管、加強對上市公司收購的監管、督促引導長期未更換會計師事務所的上市公司主動開展審計輪換、加強對上市公司資訊披露低階錯誤的監管等工作納入專項行動。（證監會）"
+    },
+    {
+      "id": "mkt:01a24adb-181a-7bbc-ada8-a95d5df8c338",
+      "time": "2026-12-06 18:16:42",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact mixed",
+        "SSE Composite",
+        "SZSE Component"
+      ],
+      "text": "【495 Chinese listed companies replace or reassign non-compliant board secretaries】As of end-November, 495 companies listed in Shanghai, Shenzhen and Beijing had replaced board secretaries who failed to meet requirements or ended their incompatible dual roles, the CSRC said. Rules effective May 24, 2026, with a transition period through Dec. 31, 2027, bar board secretaries from also serving as general manager, deputy general manager overseeing operations or CFO, and tighten qualification and experience requirements. Companies have mainly addressed violations by replacing secretaries, splitting roles or appointing candidates with relevant finance, legal or capital-markets experience."
+    },
+    {
+      "id": "5261397",
+      "time": "2026-12-06 18:15:11",
+      "tags": [
+        "公司"
+      ],
+      "text": "【證監會：截至11月底，滬深北證券交易所已有495家原董秘不符合規定的上市公司完成了董秘更換或兼職整改】中國證監會有關部門負責人就公司治理專項行動進展情況答記者問中提到，二、今年4月21日，證監會印發了《上市公司董事會秘書監管規則》。近期也有不少上市公司啟動董事會秘書更換調整，能否介紹當前整體進展？答：《上市公司董事會秘書監管規則》自2026年5月24日起施行，設定過渡期至2027年12月31日。新規明確董秘不得兼任經理、分管經營業務的副經理、財務負責人，同時完善了董秘任職資格、從業經驗等相關要求，推動董秘專職化、專業化，更好發揮董秘在資訊披露和公司治理中的橋樑作用。截至11月底，滬深北證券交易所已有495家原董秘不符合規定的上市公司完成了董秘更換或兼職整改。對於董秘同時兼任財務負責人、分管經營的副總經理等情形，主要透過更換或者拆分崗位等方式整改，董秘的職責進一步聚焦。對於董秘不符合任職資格的情形，主要透過改聘具備財務、法律專業資格或資本市場從業經驗的人員完成整改。"
+    },
+    {
+      "id": "mkt:01a24ad9-5cbe-7bbc-ada8-a2523388b9df",
+      "time": "2026-12-06 18:14:48",
+      "tags": [
+        "MKT News",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite"
+      ],
+      "text": "A CSRC official answered questions on progress in its corporate governance campaign."
+    },
+    {
+      "id": "5261396",
+      "time": "2026-12-06 18:14:29",
+      "tags": [
+        "宏觀",
+        "公司",
+        "焦點"
+      ],
+      "text": "【證監會： 公司治理專項行動就是要透過強化全鏈條監管，推動近年來新出臺規則制度的落地見效，增強資本市場高質量發展的內生動力，促進資本市場平穩健康發展】中國證監會有關部門負責人就公司治理專項行動進展情況答記者問中提到，一、今年4月，證監會組織開展了新一輪上市公司治理專項行動，請問目前有哪些階段性進展？答：11月27日，國務院常務會議指出，要透過深化改革增強資本市場高質量發展的內生動力，並強調要依法強化資本市場全鏈條監管。總的來看，上市公司是現代企業制度的率先踐行者，但也有一些公司治理機制健全但形似而神不至。本次專項行動就是要透過強化全鏈條監管，推動近年來新出臺規則制度的落地見效，增強資本市場高質量發展的內生動力，促進資本市場平穩健康發展。專項行動堅持目標導向、問題導向，聚焦三個重點。一是重點公司，結合不同公司的具體情況，特別是監管執法中已經發現苗頭性問題的公司，有針對性地督促補齊短板；二是重點人員，以獨立董事、董事會秘書等人員為抓手，壓實實際控制人等“關鍵少數”責任；三是重點事項，安排了支援審計委員會專項核查、督促追回違規發放的高管薪酬等關注度較高的多項任務。在具體工作方面，狠抓“三個到位”，啟用上市公司內生動力。一是人員到位。重點是督促公司按照《上市公司董事會秘書監管規則》更換不符合條件的董秘，支援中證中小投資者服務中心（簡稱投服中心）和機構投資者等其他第三方公開提名獨立董事，並加強培訓。二是履職到位。重點推動審計委員會開展專項核查，透過支援投服中心行權壓實公司責任，讓各類主體督促公司完善治理機制。三是追責到位。督促造假公司追回虛假業績對應超發的高管薪酬，對存在的違規佔用透過訴訟等多種方式追回，透過追責壓力倒逼各類主體履職盡責。公司治理不是抽象的，而是具體的。專項行動以來，證監會堅持突出實效，重點推動落地更多案例，在案例中觀察和檢驗公司相關治理機制的執行狀況。透過這種“小切口”督促相關主體增強內生動力、提升履職能力。專項行動半年多來，各項重點任務取得積極進展，推動案例上千家次，培訓覆蓋上萬人次，上市公司治理正從抽象的規則條文加快轉變為鮮活的治理實踐。"
+    },
+    {
+      "id": "5261395",
+      "time": "2026-12-06 18:13:18",
+      "tags": [
+        "宏觀",
+        "公司",
+        "焦點"
+      ],
+      "text": "【中國證監會有關部門負責人就公司治理專項行動進展情況答記者問】11月27日，國務院常務會議指出，要依法強化資本市場全鏈條監管。2026年4月以來，中國證監會組織開展新一輪上市公司治理專項行動，目前已有半年多時間。近日，證監會有關部門負責人就專項行動半年來階段性進展情況回答記者提問。（證監會）"
+    },
+    {
+      "id": "5261394",
+      "time": "2026-12-06 18:11:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "理想汽車：2026-2027賽季國際雪聯滑雪大跳臺世界盃（北京站），理想汽車連續三年擔任賽事官方指定用車，為參賽運動員及賽事相關人員提供專屬出行保障。"
+    },
+    {
+      "id": "mkt:01a24ad5-2184-7bbc-ada8-99cf06708902",
+      "time": "2026-12-06 18:10:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Moscow faces another large-scale drone attack】Moscow Mayor Sergei Sobyanin said 484 drones flew toward the Moscow region from 2 p.m. on the 5th to 8:30 a.m. on the 6th, with most destroyed at long range and 91 intercepted near the city. The Russian Defence Ministry said air defenses intercepted and destroyed 417 Ukrainian fixed-wing drones overnight over Belgorod, Bryansk, Tula, Kursk and Ryazan regions and the Moscow region."
+    },
+    {
+      "id": "mkt:01a24ad4-bd02-7bbc-ada8-94a3ae152966",
+      "time": "2026-12-06 18:09:45",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bullish",
+        "DXY",
+        "Impact bearish",
+        "S&P500"
+      ],
+      "text": "France, Estonia, Latvia and Lithuania reaffirmed their support for Ukraine’s Euro-Atlantic integration and NATO membership."
+    },
+    {
+      "id": "5261393",
+      "time": "2026-12-06 18:09:36",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "法國、愛沙尼亞、拉脫維亞、立陶宛：我們重申支援烏克蘭的歐洲—大西洋一體化及北約成員國身份。"
+    },
+    {
+      "id": "5261392",
+      "time": "2026-12-06 18:08:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "【俄首都再遭大規模無人機襲擊】俄羅斯首都莫斯科市市長索比亞寧6日在社交媒體上說，當地時間5日14時至6日8時30分，484架無人機飛往莫斯科地區，其中大部分在遠距離被摧毀，91架無人機在靠近莫斯科市時被攔截。俄羅斯國防部6日通報說，過去一夜，俄防空部隊在別爾哥羅德州、布良斯克州、圖拉州、庫爾斯克州、梁贊州、莫斯科地區等地攔截並摧毀417架烏克蘭固定翼無人機。通報還說，俄武裝力量過去一夜繼續使用無人機打擊烏克蘭軍隊使用的能源設施、物流基礎設施和海上船隻，命中多處目標，包括兩座為烏克蘭軍工企業供電的變電站以及兩處用來存放和分發供給烏軍武器裝備的物流中心。此外，俄軍在烏克蘭敖德薩東北方向的黑海水域打擊了一艘載有烏軍軍用物資的乾貨船。"
+    },
+    {
+      "id": "mkt:01a24ad1-d2b9-7bbc-ada8-88cfcc52a94d",
+      "time": "2026-12-06 18:06:34",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "France, Estonia, Latvia and Lithuania said European actors must be involved in all negotiations on European security."
+    },
+    {
+      "id": "mkt:01a24ad0-af36-7bbc-ada8-84c7aa3125ba",
+      "time": "2026-12-06 18:05:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "France, Estonia, Latvia and Lithuania said a ceasefire and peace agreement are prerequisites for talks with Russia on Europe’s security architecture."
+    },
+    {
+      "id": "mkt:01a24acf-dd8c-7bbc-ada8-7fd8ebeacbff",
+      "time": "2026-12-06 18:04:26",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The New York Times reports that New York Senator Chuck Schumer will not seek reelection in 2028."
+    },
+    {
+      "id": "5261391",
+      "time": "2026-12-06 18:04:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "紐約州參議員，參議院民主黨領袖查克·舒默將不會在2028年尋求連任。"
+    },
+    {
+      "id": "5261390",
+      "time": "2026-12-06 18:03:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "法國、愛沙尼亞、立陶宛、拉脫維亞聯合宣告，要求俄羅斯同意無條件、立即停火，以啟動烏克蘭和平談判。"
+    },
+    {
+      "id": "mkt:01a24ace-9677-7bbc-ada8-70ad58e8c5ee",
+      "time": "2026-12-06 18:03:02",
+      "tags": [
+        "MKT News",
+        "S&P500",
+        "Impact bullish",
+        "DXY",
+        "Impact bearish",
+        "XAUUSD"
+      ],
+      "text": "France, Estonia, Lithuania and Latvia called on Russia to agree to an unconditional, immediate ceasefire to enable peace talks on Ukraine."
+    },
+    {
+      "id": "mkt:01a24ace-4fa0-7bbc-ada8-6b9c833db7a1",
+      "time": "2026-12-06 18:02:44",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite",
+        "SZSE Component"
+      ],
+      "text": "【Margin financing targets CPO, leading brokerages; computer stocks see net repayments】From Nov. 27 to Dec. 3, the A-share margin financing balance rebounded from a low to 2.207 trillion yuan. Net purchases totaled 100.007 billion yuan, with all 31 Shenwan first-level industries recording net buying. Electronics led at 31.531 billion yuan, followed by communications at 9.614 billion yuan, machinery at 8.360 billion yuan and computers at 8.331 billion yuan. Nonferrous metals, power equipment and basic chemicals each attracted more than 4 billion yuan in net purchases. Among individual stocks, 54 saw net purchases above 300 million yuan. Eoptolink, Innolight, Cambricon and Accelink led with 1.607 billion yuan, 1.488 billion yuan, 1.427 billion yuan and 1.062 billion yuan, respectively. TFC Communication, Huafeng Technology, Victory Giant Technology and Dongshan Precision each drew more than 700 million yuan. Leading brokerages Guotai Haitong and East Money attracted net purchases of 644 million yuan and 624 million yuan, respectively. Six stocks recorded net repayments of at least 100 million yuan: Tianma Technology and Sangfor Technologies, 221 million yuan each; Wangsu Science & Technology, 173 million yuan; Information Development, 153 million yuan; GF Securities, 103 million yuan; and JLC Technology, 100 million yuan. Sangfor, Wangsu and Information Development are in the computer sector."
+    },
+    {
+      "id": "5261389",
+      "time": "2026-12-06 18:02:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【海信家電：收到青島證監局責令改正措施決定】海信家電(000921.SZ)公告稱，公司收到青島證監局出具的《關於海信家電集團股份有限公司採取責令改正監管措施的決定》。該決定指出公司存在應收票據會計核算不規範、與集團財務公司業務往來管理不規範、公司治理不規範等問題。公司表示將嚴格按照監管要求積極整改，加強內部控制體系建設，本次行政監管措施不會影響公司正常經營管理活動。"
+    },
+    {
+      "id": "5261388",
+      "time": "2026-12-06 18:01:22",
+      "tags": [
+        "焦點"
+      ],
+      "text": "【近一週融資資金加碼CPO、券商龍頭股 淨償還多隻計算機股】近一週（11月27日至12月3日），A股融資餘額觸底反彈，最新值已升至22074.87億元。融資資金呈現淨買入態勢，金額合計1000.07億元。31個申萬一級行業均呈現融資淨買入態勢。電子行業高居榜首，淨買入額高達315.31億元；通訊、機械裝置、計算機行業淨買入額依次為96.14億元、83.60億元、83.31億元；有色金屬、電力裝置、基礎化工行業淨買入額也均超過40億元。個股方面，54股融資淨買入額超過3億元。新易盛、中際旭創、寒武紀、光迅科技排名前四，淨買入額依次為16.07億元、14.88億元、14.27億元、10.62億元；天孚通訊、華豐科技、勝宏科技、東山精密等股緊隨其後，淨買入額均在7億元以上。國泰海通、東方財富兩隻頭部券商股獲得融資資金青睞，淨買入額分別為6.44億元、6.24億元。6股融資淨償還額在1億元及以上，分別為天馬科技、深信服、網宿科技、資訊發展、廣發證券和嘉立創，對應淨償還額依次為2.21億元、2.21億元、1.73億元、1.53億元、1.03億元、1.00億元。其中，深信服、網宿科技、資訊發展均屬於計算機板塊。"
+    },
+    {
+      "id": "mkt:01a24ac7-f0d1-7bbc-ada8-63f57dca9523",
+      "time": "2026-12-06 17:55:46",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Iranian military says a tanker caught fire after hitting a mine east of the Strait of Hormuz, the Iranian Students' News Agency reports."
+    },
+    {
+      "id": "5261387",
+      "time": "2026-12-06 17:55:12",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗軍隊稱，一艘油輪在霍爾木茲海峽以東海域觸雷後起火。"
+    },
+    {
+      "id": "5261385",
+      "time": "2026-12-06 17:43:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【閆俊傑：MiniMax發明了稀疏注意力機制MSA】在2026MiniMax夥伴日上，MiniMax創始人閆俊傑表示，新發布的M4大模型應該是現在國內最好的模型。但公司內部的評分只做到了50 分，還有提升空間。他表示，MiniMax過去一年投入了大量精力，構建AI原生基建，包括叢集、沙盒系統、儲存系統等，以支撐大模型研發和業務應用，在國內有限的算力條件下，訓練最大量級的模型。目前國內非常缺乏HBM，希望系統設計儘可能少依賴 HBM，為此MiniMax發明了稀疏注意力機制 MSA，並把KV的計算放到了SSD裡。此外，Minimax很早就跑通了異構算力，不同的專家模型可以跑在不同的算力上，在強化學習方面幾乎不會受到算力的困擾。"
+    },
+    {
+      "id": "mkt:01a24abc-4ac5-7bbc-ada8-5fb504f9cc54",
+      "time": "2026-12-06 17:43:03",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Hang Seng Index",
+        "Impact bullish"
+      ],
+      "text": "【Paul Chan says Hong Kong economy remains on improving track】Hong Kong’s economy grew 5.1% YoY in the first three quarters, its fastest pace for the period in five years, and the full-year growth forecast was revised up to 4.8%, Financial Secretary Paul Chan said. In the first 10 months, InvestHK assisted nearly 600 companies, with projects expected to bring HK$78 billion in investment and create more than 11,200 jobs. Hong Kong Investment Corporation has invested in more than 250 projects this year, including 11 companies that have since listed in Hong Kong. Grade A office vacancy has fallen for six straight months, with rents broadly flat; prime retail vacancy has declined for three consecutive quarters as businesses expand."
+    },
+    {
+      "id": "mkt:01a24abb-13de-7bbc-ada8-547939971bc2",
+      "time": "2026-12-06 17:41:43",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Coalition talks drag on; United Torah Judaism says negotiations with the Integrity Party remain unfinished】United Torah Judaism said on the 6th that talks with the Integrity Party were ongoing and had not reached the allocation of ministerial posts. Key issues remained unresolved, and the party would raise portfolio demands only after an agreement was reached and approved by its leadership. Israeli media reported that Eisenkot planned to tell President Isaac Herzog by midnight that he had succeeded in forming a government, regardless of United Torah Judaism’s decision."
+    },
+    {
+      "id": "5261384",
+      "time": "2026-12-06 17:38:21",
+      "tags": [
+        "公司"
+      ],
+      "text": "【最高法：物業不作為不敢為將承擔法律責任】近年來，個別業主亂佔車位、私搭亂建、妨礙消防通道等行為屢屢曝光，部分物業公司不管或不敢管現象經常發生，還有的小區消防設施不維護、不更換，發生火災時無法及時滅火，這樣的情況責任如何承擔？最高人民法院日前釋出的典型案例明確，物業服務人，也就是物業公司，未履行法定義務的，要對不利後果承擔責任。（央視新聞）"
+    },
+    {
+      "id": "5261383",
+      "time": "2026-12-06 17:37:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "【中國駐菲使館就美駐菲使館涉南海錯誤言論表明立場】中方強烈譴責美國駐菲使館無視中菲在南海部分海域權益主張重疊、中國科考船在中方管轄海域開展海洋調查的基本事實，無端指責中方正常海洋科考活動和中國海警依法維權。中國對南海諸島及其附近海域擁有無可爭辯的主權。12月5日，中國“探索二號”科考船在南海東沙以東海域正常開展海洋調查作業。其間，菲海警9701號船不顧中方多次警告，蓄意抵近中方科考船，嚴重威脅中方作業安全。中國海警中建艦依據《中華人民共和國海警法》採取必要措施，相關操作正當合法、專業規範。作為域外國家，美國不是南海問題的當事方，並一再聲稱對中菲爭議不持立場。然而，美方違背公開承諾，在雙方海洋權益主張重疊問題上選邊站隊、挑撥是非，破壞地區和平穩定。美國對國際法“合則用、不合則棄”，至今沒有批准《聯合國海洋法公約》，卻動輒拿《公約》對別國指手畫腳；自己不守約，卻斷章取義地拿《公約》評判中方行為。中方堅持同直接當事國透過談判協商妥善解決南海爭議，將繼續依法在中國管轄海域開展海洋科考和維權執法活動，堅定維護國家領土主權和海洋權益。中方敦促美方停止歪曲事實，停止為侵權挑釁站臺，停止在南海挑事生非。（澎湃新聞）"
+    },
+    {
+      "id": "5261382",
+      "time": "2026-12-06 17:36:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：Authentic Brands正著手選擇上市指定銀行。"
+    },
+    {
+      "id": "5261381",
+      "time": "2026-12-06 17:34:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以組閣談判拉鋸持續 聖經猶太教聯盟稱與正直黨談判尚未完成】當地時間6日，以色列猶太宗教政黨聖經猶太教聯盟發表宣告稱，該黨與正直黨的談判仍未完成，也未涉及部長職位的分配問題。宣告中說，該黨關切的多個重要議題仍未得到解決，只有就這些議題達成協議並獲得其領導層批准後，才會提出關於職位分配的要求。有以色列媒體報道稱，無論聖經猶太教聯盟作出何種決定，埃森科特都計劃於當天午夜前通知以色列總統赫爾佐格他已組閣成功。（央視新聞）"
+    },
+    {
+      "id": "5261380",
+      "time": "2026-12-06 17:33:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "羅馬尼亞總理表示將兼任臨時能源部長。"
+    },
+    {
+      "id": "5261379",
+      "time": "2026-12-06 17:32:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國12月7日電力價格結算價為266.74英鎊/兆瓦時。"
+    },
+    {
+      "id": "5261378",
+      "time": "2026-12-06 17:31:59",
+      "tags": [
+        "公司"
+      ],
+      "text": "【陳茂波：香港經濟穩中向好】香港特區政府財政司司長陳茂波6日發表網誌表示，香港經濟穩中向好，今年前三季度按年增長5.1%，為5年來同期最快，全年經濟增長預測向上修訂至4.8%，招商引資取得一定進展。陳茂波表示，今年前10個月，香港特區政府投資推廣署協助近600家企業，數量已超過去年全年，相關專案預計帶來近780億港元投資和超過1.12萬個職位。陳茂波介紹，香港投資管理有限公司今年以來已投資超過250個專案，其中11家已在港上市。香港整體甲級寫字樓空置率連續6個月下降，寫字樓租金大致持平；核心購物區街鋪空置率連續三個季度回落，企業開始租用更多樓面、擴充業務。特區政府正加大力度，支援更多企業將高增值業務帶到香港，擴大在港營運。陳茂波說，將於7日率20多人代表團啟程前往西安、重慶和成都，出席推介會和圓桌討論，併到訪當地科研機構和企業。去年陝西、重慶、四川三地與香港的進出口額近1600億元人民幣，三地共有超過70家企業在港上市。陳茂波表示，此行將深化合作，繼續發揮香港優勢，支援當地企業拓展國際業務，並將合作進一步拓展至研發、成果轉化、先進製造與人才培育等領域。（新華社）"
+    },
+    {
+      "id": "5261377",
+      "time": "2026-12-06 17:30:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "羅馬尼亞能源部長因個人原因意外辭職。"
+    },
+    {
+      "id": "5261376",
+      "time": "2026-12-06 17:29:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "【馬斯克：Colossus 2資料中心IT電力容量將在約30天內翻倍】馬斯克在社交平臺上發文稱，旗下人工智慧公司xAI的Colossus 2資料中心IT電力容量將在約30天內增至目前的兩倍。根據其轉發的訊息，Colossus 2目前是全球最大的AI資料中心，IT電力容量達1246兆瓦，超過亞馬遜新卡萊爾園區的1037兆瓦和OpenAI位於阿比林的“星際之門”資料中心的824兆瓦。據此推算，Colossus 2的IT電力容量屆時將達到約2.5吉瓦（GW）。"
+    },
+    {
+      "id": "5261375",
+      "time": "2026-12-06 17:29:37",
+      "tags": [
+        "公司"
+      ],
+      "text": "巴林證券交易所：Benefit與巴林清算公司合作，在BenefitPay平臺推出電子首次公開募股（EIPO）服務"
+    },
+    {
+      "id": "5261374",
+      "time": "2026-12-06 17:27:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯總統新聞秘書佩斯科夫表示，馬克龍和伯納姆對俄羅斯的言論與納粹德國領導層如出一轍。他稱，法英兩國領導人的表態證實歐盟實際上正計劃發動核戰爭，並補充說，歐盟對俄羅斯的侵略已不再是討論話題，而是具體的計劃。"
+    },
+    {
+      "id": "5261373",
+      "time": "2026-12-06 17:23:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "【宏潤建設控股企業星際動力釋出首款接待人形機器人“星勱機器人Model_A”】12月6日，宏潤建設控股子公司寧波星際動力科技有限公司（簡稱“星際動力”）在寧波前灣新區舉辦產品釋出會，正式推出旗下首款智慧互動接待人形機器人“星勱機器人Model_A”。星勱機器人Model_A主要面向文旅主題樂園、展館展廳、酒店前臺、服務大廳等大流量公共場景，提供迎賓互動、導覽介紹、人機對話與劇情演繹等接待服務，是星際動力首款真正面向商業落地使用的人形機器人產品。"
+    },
+    {
+      "id": "5261372",
+      "time": "2026-12-06 17:21:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國貿易大臣雷諾茲表示，英國將於週一與瑞士簽署貿易協議。"
+    },
+    {
+      "id": "5261371",
+      "time": "2026-12-06 17:13:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國空軍聚力智慧化訓練場景構設，推動飛行訓練向體系融合、數字轉型、全域聯動持續升級】記者6日從第九屆軍事飛行訓練國際交流會議上獲悉，中國空軍立足空天安全使命，聚力智慧化訓練場景構設，積極探索科學的訓練方法，最佳化人才培養體系，推動飛行訓練向體系融合、數字轉型、全域聯動持續升級。本屆軍事飛行訓練國際交流會議為期2天，以“智聯空天·互信共贏”為主題，設定“空天領域科技創新與發展”“軍事飛行人才培養與交流合作”2個專題展開研討交流。來自40個國家的105名空軍代表，中國軍地院校、行業主管部門、軍工企業的240餘名代表參會。（新華社）"
+    },
+    {
+      "id": "5261370",
+      "time": "2026-12-06 17:11:04",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【摩爾執行緒：20000卡全功能GPU完成交付 智算叢集點亮】摩爾執行緒公告稱，公司全功能GPU產品MTT S5000累計20000卡訂單對應產品已全部完成交付，應用於終端客戶主導建設的大型智算叢集。近期該GPU智算叢集已全部成功上架、點亮，後續將主要用於大模型訓練，可支援模型推理等任務。本次交付是公司智算GPU產品截至目前實現的單體智算叢集層面最大規模批次交付。未來新增訂單存在不確定性，收入將按約定及收入確認原則在相應會計期間確認。"
+    },
+    {
+      "id": "5261369",
+      "time": "2026-12-06 17:10:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "【MiniMax創始人閆俊傑：下一代影片模型，是智慧的視覺表達層】MiniMax夥伴日12月6日在滬舉行。MiniMax創始人閆俊傑表示，公司的開源影片模型H3開放權重僅4個月，累計下載量已突破2億次。下一代影片模型，是智慧的視覺表達層。他認為，可以將DiT（Diffusion Transformer）架構想象成一種視覺化工具，能夠與語言模型互動。模型生成能力會越來越強，生成將變得實時、可互動，並對文化娛樂產業產生巨大影響。"
+    },
+    {
+      "id": "5261368",
+      "time": "2026-12-06 17:10:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "【韓國總統李在明發推，官宣正式入駐青瓦臺】韓國總統李在明在社交平臺上發文宣佈，已正式遷入青瓦臺官邸。李在明表示，自就任以來，因客觀條件限制，不得不居住在漢南洞。由於入住時間晚於原定計劃，通勤期間的交通管制給民眾帶來不便，對此深表歉意。如今實現了“職住合一”，無需再往返通勤，能夠將更多時間投入政務工作。他表示，將在恢復完整功能的青瓦臺重溫初心，全力以赴改善國民生活。"
+    },
+    {
+      "id": "5261367",
+      "time": "2026-12-06 17:06:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "【河北啟動暴雪Ⅳ級應急響應】記者從河北省氣象災害防禦指揮部獲悉，河北省氣象臺於12月6日9時25分發布暴雪黃色預警訊號。河北省北部和西部山區道路結冰和設施農業氣象風險較高。按照《河北省重大氣象災害應急預案》，經會商研判，河北省氣象災害防禦指揮部決定於12月6日10時啟動重大氣象災害（暴雪）Ⅳ級應急響應。 河北省氣象災害防禦指揮部要求，各地各單位密切關注此次暴雪天氣過程，適時啟動應急響應，加強交通疏導，做好道路除冰除雪、設施農業除雪加固工作，並及時開展供電、供熱、供氣、供水和通訊裝置巡查維護及故障搶修。（新華社）"
+    },
+    {
+      "id": "5261366",
+      "time": "2026-12-06 17:04:21",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【美國50ETF匯添富：二級市場交易價格出現較大幅度溢價】美國50ETF匯添富公告稱，2026年12月4日，本基金二級市場收盤價為1.580元，收盤時基金份額參考淨值（IOPV）為1.4723元，二級市場交易價格明顯高於基金份額參考淨值，出現較大幅度溢價。若2026年12月7日溢價幅度未有效回落，基金有權申請盤中臨時停牌、延長停牌時間及連續停牌等措施警示風險。目前基金運作正常，無應披露而未披露的重大資訊，提醒投資者關注溢價風險，審慎投資。"
+    },
+    {
+      "id": "5261365",
+      "time": "2026-12-06 17:04:18",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【納指ETF匯添富：因交易價格溢價 12月7日起臨時停牌】納指ETF匯添富公告稱，本基金二級市場交易價格明顯高於基金份額參考淨值，出現較大幅度溢價。2026年12月4日，本基金二級市場收盤價為2.291元，收盤時基金份額參考淨值為2.0147元。為保護投資者利益，本基金將於2026年12月7日開市起停牌，自當日10:30起復牌，停牌期間贖回業務照常辦理。若當日溢價幅度未有效回落，本基金有權申請盤中臨時停牌、延長停牌時間及連續停牌等措施。"
+    },
+    {
+      "id": "5261364",
+      "time": "2026-12-06 17:04:15",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【納斯達克100ETF大成：因二級市場溢價將臨停並提示風險】納斯達克100ETF大成公告稱，本基金二級市場交易價格明顯高於基金份額參考淨值，出現較大幅度溢價。2026年12月4日，本基金二級市場收盤價為1.723元，收盤時基金份額參考淨值為1.5346元。為保護投資者利益，本基金將於2026年12月7日開市起停牌，當日10:30起復牌，停牌期間贖回業務照常辦理。若當日溢價幅度未有效回落，本基金有權申請盤中臨時停牌、延長停牌時間及連續停牌等措施。"
+    },
+    {
+      "id": "5261363",
+      "time": "2026-12-06 17:04:10",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【納指ETF嘉實：因交易價格溢價 12月7日起停牌後復牌】納指ETF嘉實公告稱，基金二級市場交易價格明顯高於基金份額參考淨值，出現較大幅度溢價。2026年12月4日，基金二級市場收盤價為2.019元，收盤時基金份額參考淨值為1.7320元。為保護投資者利益，基金將於2026年12月7日開市起停牌，當日10:30起復牌，停牌期間贖回業務照常辦理。若當日溢價幅度未有效回落，基金有權申請盤中臨時停牌等措施警示風險。目前基金運作正常，無應披露未披露重大資訊。"
+    },
+    {
+      "id": "5261362",
+      "time": "2026-12-06 17:04:07",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【納指ETF廣發：因交易價格溢價 12月7日起臨時停牌】納指ETF廣發公告稱，本基金二級市場交易價格明顯高於基金份額參考淨值，出現較大幅度溢價。2026年12月4日，本基金二級市場收盤價為1.575元，收盤時基金份額參考淨值（IOPV）為1.3775元。為保護投資者利益，本基金將於2026年12月7日開市起停牌，自當日10:30起復牌，停牌期間贖回業務照常辦理。若當日溢價幅度未有效回落，本基金有權申請盤中臨時停牌、延長停牌時間及連續停牌等措施。"
+    },
+    {
+      "id": "5261361",
+      "time": "2026-12-06 17:04:04",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【納斯達克100ETF招商：因二級市場溢價將臨停並提示風險】納斯達克100ETF招商公告稱，本基金二級市場交易價格明顯高於基金份額參考淨值，出現較大幅度溢價。2026年12月4日，本基金二級市場收盤價為2.286元，收盤時基金份額參考淨值（IOPV）為1.9937元。為保護投資者利益，本基金將於2026年12月7日開市起停牌，當日10:30起復牌，停牌期間贖回業務照常辦理。若當日溢價幅度未有效回落，本基金有權申請盤中臨時停牌、延長停牌時間及連續停牌等措施。"
+    },
+    {
+      "id": "5261360",
+      "time": "2026-12-06 17:04:00",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【納斯達克ETF華安：因二級市場溢價將臨時停牌並復牌】納斯達克ETF華安公告稱，旗下華安納斯達克100交易型開放式指數證券投資基金（QDII）二級市場交易價格明顯高於基金份額參考淨值，出現較大幅度溢價。2026年12月4日，該基金二級市場收盤價為2.373元，基金份額參考淨值為2.0944元。為保護投資者利益，基金將於2026年12月7日開市起停牌，當日10:30起復牌，停牌期間贖回業務照常辦理。若當日溢價幅度未有效回落，基金有權申請盤中臨時停牌等措施警示風險。"
+    },
+    {
+      "id": "5261359",
+      "time": "2026-12-06 17:03:57",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【納指科技ETF景順：因交易價格溢價 12月7日起臨時停牌】納指科技ETF景順公告稱，本基金二級市場交易價格明顯高於基金份額參考淨值，出現較大幅度溢價。2026年12月4日，本基金二級市場收盤價為2.687元，收盤時基金份額參考淨值為2.0147元。為保護投資者利益，本基金將於2026年12月7日開市起停牌，自當日10:30起復牌，停牌期間贖回業務照常辦理。若當日溢價幅度未有效回落，本基金有權申請盤中臨時停牌、延長停牌時間及連續停牌等措施。"
+    },
+    {
+      "id": "5261358",
+      "time": "2026-12-06 17:03:54",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【標普500ETF國泰：二級市場交易價格溢價 提示投資風險】標普500ETF國泰公告稱，基金二級市場交易價格明顯高於基金份額參考淨值，出現較大幅度溢價。2026年12月4日，基金二級市場收盤價為1.987元，收盤時基金份額參考淨值為1.8420元。若2026年12月7日溢價幅度未有效回落，基金有權申請盤中臨時停牌、延長停牌時間及連續停牌等措施警示風險。基金跟蹤標普500指數，目前運作正常，無應披露而未披露的重大資訊，提醒投資者審慎投資。"
+    },
+    {
+      "id": "5261357",
+      "time": "2026-12-06 17:03:49",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【納指ETF易方達：因二級市場價格溢價將臨停並提示風險】納指ETF易方達公告稱，本基金二級市場交易價格明顯高於基金份額參考淨值，出現較大幅度溢價。2026年12月4日，本基金二級市場收盤價為2.005元，收盤時基金份額參考淨值為1.7173元。為保護投資者利益，本基金將於2026年12月7日開市起停牌，當日10:30起復牌，停牌期間贖回業務照常辦理。若當日溢價幅度未有效回落，基金管理人有權申請盤中臨時停牌、延長停牌時間及連續停牌等措施。"
+    },
+    {
+      "id": "5261356",
+      "time": "2026-12-06 17:03:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度香料航空：我們正利用12月對運營體系進行整改，以便恢復後能夠按照可靠的時間表執飛，2027年，我們預計將開始引進更多飛機。"
+    },
+    {
+      "id": "5261355",
+      "time": "2026-12-06 17:01:33",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【國家航天局釋出首批商業航天公共試驗與中試驗證平臺目錄】國家航天局釋出首批商業航天公共試驗與中試驗證平臺目錄。商業航天公共試驗與中試驗證平臺是貫通創新鏈和產業鏈的關鍵抓手，是加速商業航天技術工程化產業化的重要載體。為統籌解決商業航天企業試驗驗證難、創新成本高和試驗驗證平臺建設散、危險源頭多等矛盾問題，避免低水平重複建設，國家航天局組織編制首批商業航天公共試驗與中試驗證平臺建立指南，並在2026年中國航天日活動期間公開發布。經評估遴選，形成首批平臺目錄。首批平臺聚焦商業液體運載火箭動力系統及發動機試驗、商業運載火箭和衛星綜合環境試驗兩個方面，涵蓋商業液體運載火箭動力系統、商業液體運載火箭發動機、商業液體運載火箭力學環境、商業航天電子器件產品空間力熱綜合環境、商業航天器空間輻射環境、商業航天器空間力熱綜合環境等7個公共試驗與中試驗證平臺。各平臺將建立開放共享機制，面向商業航天企事業單位提供優質公共試驗服務，助力商業航天安全可控、集約高效、健康有序發展。後續，國家航天局將持續健全商業航天公共試驗與中試驗證平臺體系，規範平臺建立、執行和考核機制，會同商業航天各企事業單位，共創商業航天高質量安全發展新格局。 (央視新聞)"
+    },
+    {
+      "id": "5261354",
+      "time": "2026-12-06 17:00:29",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【我國為重複使用火箭設立標準體系】12月6日，國家航天局正式釋出《重複使用運載火箭標準體系（1.0版）》，旨在充分發揮標準化引領帶動作用，推動我國重複使用運載火箭高質量發展和高水平安全。據悉，這一標準體系堅持統籌發展和安全，遵循全鏈統籌、規範實施，繼承創新、穩妥複用，需求牽引、問題導向的原則，包括10個一級板塊、65個二級分支。其中，一級板塊以設計分析、試驗驗證、生產製造、發射與測控、回收、複用6個任務板塊為主線，覆蓋重複使用運載火箭研製和任務實施全過程。(新華社)"
+    },
+    {
+      "id": "5261353",
+      "time": "2026-12-06 16:59:42",
+      "tags": [
+        "公司",
+        "市場",
+        "觀點",
+        "國際"
+      ],
+      "text": "【中信建投：金價快速回撥，短空長多，看好明年黃金珠寶板塊機遇】中信建投釋出研報指出，金價快速回撥，短空長多，看好明年黃金珠寶板塊機遇。消費者購買黃金飾品是總價原則，近期金價大幅回撥，有利於首飾金的購買力中長期改善。過去3年，在金價快速上行等背景下，行業快速閉店，上市的Top8大品牌門店數23年底達到頂峰3.2萬家，至26H1降至2.5萬家，門店數量下降22%，行業在持續出清。近期金價快速下跌，經銷商開店和拿貨意願、一口價銷售佔比都受到影響，最差階段已在進行時，部分公司股價回撥充分。展望明年，若3月美國加息結束，金價不再下跌（不要求金價上漲），具備競爭優勢的黃金珠寶公司將重新展現α。黃金飾品的美學提升仍在進行中，長期邏輯沒變。"
+    },
+    {
+      "id": "5261352",
+      "time": "2026-12-06 16:50:33",
+      "tags": [
+        "公司",
+        "資料",
+        "市場",
+        "焦點",
+        "國際"
+      ],
+      "text": "【SK海力士明年將暫停生產24GB LPDDR5X 客戶轉向12GB至16GB規格】據韓國媒體6日援引韓國半導體行業訊息報道，SK海力士決定明年不再生產其於2023年率先在全球實現量產的24GB LPDDR5X DRAM。隨著DRAM價格上漲，智慧手機搭載的LPDDR成本負擔不斷加重，公司客戶因此決定不再推出價格高昂的24GB記憶體手機。SK海力士表示：“移動端24GB封裝產品將根據客戶需求進行供應。目前智慧手機市場的主流產品搭載的是12至16GB LPDDR。”由於相關技術已經成熟，如果客戶提出要求，SK海力士隨時可以恢復量產。不過，鑑於DRAM價格高企已嚴重侵蝕智慧手機廠商的盈利能力，市場預計恢復量產並不容易。"
+    },
+    {
+      "id": "5261351",
+      "time": "2026-12-06 16:46:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "【哈馬斯證實軍事負責人薩比赫身亡】巴勒斯坦伊斯蘭抵抗運動（哈馬斯）訊息人士6日對新華社記者說，哈馬斯軍事負責人納菲茲·薩比赫在以色列軍方6日對加沙地帶的襲擊中身亡。(新華社)"
+    },
+    {
+      "id": "5261350",
+      "time": "2026-12-06 16:41:30",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2026珠海論壇開幕】今天，以“聚力向新：共促航天造福人類”為主題的2026珠海論壇在珠海開幕。本屆論壇聚焦商業航天創新驅動、太空製造、衛星網際網路、商業航天國際化等前沿熱點。現場還將重磅釋出首批商業航天公共試驗與中試驗證平臺目錄、《重複使用運載火箭標準體系（1.0版）》。（央視軍事）"
+    },
+    {
+      "id": "5261349",
+      "time": "2026-12-06 16:35:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "【山西升級釋出暴雪橙色預警】12月6日下午，山西省氣象臺升級釋出暴雪橙色預警，預警區域為大同市、朔州市，預警區域內的大部分縣市降雪量已達10毫米以上，預計未來6小時預警區域降雪持續，仍有可能出現5~10毫米降雪。（央視新聞）"
+    },
+    {
+      "id": "5261348",
+      "time": "2026-12-06 16:35:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "【日本防衛相妻子駕車撞傷其子】當地時間今天（12月6日）下午2時左右，日本防衛大臣小泉進次郎的妻子瀧川雅美在東京都港區一家超市的停車場駕車撞倒其6歲的長子及一名男性保安。據相關人士透露，兩名傷者已被送往醫院，其中孩子受輕傷，保安因骨盆骨折等傷勢被判定為重傷。目前，日本警視廳正在對事件進行調查。（CCTV國際時訊）"
+    },
+    {
+      "id": "5261347",
+      "time": "2026-12-06 16:32:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "【歐洲12月儲氣庫採氣速度創紀錄】據媒體基於歐洲天然氣基礎設施協會（GIE）資料的測算，歐洲正以有記錄以來最快速度消耗地下儲氣庫庫存。資料顯示，自10月28日供暖季開始以來，歐洲已從儲氣庫採出超過160億立方米天然氣；供暖季前38天淨採氣量達145億立方米，較五年均值高47%。歐洲儲氣庫秋季峰值填充率僅為74.96%，為紀錄低位，迄今總採氣量較前五年均值高37%。截至12月4日，歐洲儲氣庫填充率為61.74%，較五年均值低19.65個百分點，去年同期為73.1%，為2011年有記錄以來同期最低水平；歐盟儲氣庫現存約676億立方米天然氣，較去年同期少131億立方米，為2012年以來最低。"
+    },
+    {
+      "id": "5261346",
+      "time": "2026-12-06 16:29:30",
+      "tags": [
+        "其他"
+      ],
+      "text": "【日常使用魔力擦不必談塑色變】近日，“奈米海綿每磨損1克釋放650萬個微塑膠”的話題引發熱議，把無數家庭廚房裡那塊不起眼的白色海綿推上了風口浪尖。網友驚呼：“愛用魔力擦洗碗的人天塌了。” 廚房清潔的“去汙神器”，難道真成了微塑膠汙染源？ 東南大學公共衛生學院研究員蘇宇及團隊在此前針對奈米海綿的一項研究中，透過無透鏡陰影成像（LSM）後發現，每磨損1克奈米海綿，就會釋放出約650萬個塑膠微粒——這也是當前網傳“千萬別再用奈米海綿洗碗”的文獻來源。蘇宇對此專門作出澄清，研究中“1克”指的是1克奈米海綿完全崩解產生的數值，並不意味著使用一次就會釋放網傳的650萬個顆粒。這一數值是在實驗條件下模擬產生的，釋放量與海綿密度、表面粗糙度以及受力情況都相關，不能把實驗結果直接推算到日常清潔過程中，認為它會固定釋放這麼多。 既然資料被誤讀，那日常使用究竟安不安全？蘇宇給出了更貼近生活的判斷：消費者若用奈米海綿清潔餐具，即便海綿磨損產生顆粒，這些顆粒大部分在20微米以上，易隨水流沖走。（央視財經）"
+    },
+    {
+      "id": "5261345",
+      "time": "2026-12-06 16:27:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "【滴滴自動駕駛將獲得MUTUA戰略投資】12月4日，滴滴自動駕駛宣佈將獲得MUTUA戰略投資。滴滴自動駕駛方面介紹，在MUTUA的支援下，滴滴自動駕駛將穩步推進自動駕駛服務在歐洲落地。"
+    },
+    {
+      "id": "5261344",
+      "time": "2026-12-06 16:20:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "【天潤工業：擬 收購HOERBIGER集團旗下燃氣發動機噴射器及閥門業務 】天潤工業公告稱，公司擬以自有或自籌資金收購HOERBIGER集團旗下燃氣發動機噴射器及閥門業務，交易分為收購奧地利Skyrin Industrial GmbH 100%股權、收購賀爾碧格傳動技術（常州）有限公司相關經營性資產兩部分。本次交易基礎價格為1260萬歐元，預計最終交易價格不超過1600萬歐元。本次交易尚需履行境內外相關審批或備案手續，存在交易無法完成交割的風險。"
+    },
+    {
+      "id": "5261343",
+      "time": "2026-12-06 16:20:21",
+      "tags": [
+        "公司"
+      ],
+      "text": "【春暉智控：擬2.58億元購買春暉儀表61.31%股權】春暉智控公告稱，公司擬透過發行股份及支付現金的方式，向鄒華、鄒子涵等22名交易對方購買浙江春暉儀表股份有限公司61.3106%股權，交易作價25,750.44萬元。本次交易構成關聯交易，不構成重大資產重組及重組上市，設有業績補償與減值補償承諾。標的公司主營溫度感測器、微型鎧裝電加熱材料及元器件的研發、生產及銷售，與公司屬同行業，具備協同效應。本次交易尚需有關審批機關批准或註冊。"
+    },
+    {
+      "id": "5261342",
+      "time": "2026-12-06 16:19:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國地震臺網正式測定：12月06日16時14分在新疆巴音郭楞州且末縣（北緯37.10度，東經86.10度）發生3.2級地震，震源深度10千米。"
+    },
+    {
+      "id": "5261341",
+      "time": "2026-12-06 16:19:49",
+      "tags": [
+        "公司"
+      ],
+      "text": "【港交所：11月底證券市場市價總值為41.5萬億港元】香港交易所資料顯示，證券市場市價總值於2026年11月底為41.5萬億港元。2026年首十一個月有130家新上市公司，較去年同期的93家上升40%。2026年首11個月的首次公開招股集資金額為4103億港元，較去年同期2608億港元上升57%。"
+    },
+    {
+      "id": "5261340",
+      "time": "2026-12-06 16:18:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "【日本在野黨高層強調應堅持“無核三原則”】日本執政黨與在野黨高層6日在日媒一檔節目中，就日本政府計劃於年內修訂“安保三檔案”一事展開討論。在野黨方面強調，應堅持“無核三原則”，設定例外情形“絕對不能允許”。對於是否可能在“安保三檔案”中明確寫入“無核三原則”中“不允許核武器進入日本”這一原則的例外情況，即在緊急情況下允許核武器進入日本的相關方針，自民黨政務調查會長小林鷹之表示，“並沒有將其排除在選項之外”。日本國民民主黨政務調查會長濱口誠強調，應當堅持“無核三原則”。日本共產黨政策委員長山添拓批評計劃在檔案中明確寫入例外情況的做法，表示“這種做法絕對不能允許。”日本政府計劃在今年年內修訂“安保三檔案”。據日本方面訊息，日本政府擬在修訂“安保三檔案”時為“無核三原則”設定例外情形，相關動向引發廣泛擔憂。據日本方面此前訊息，從2025年10月高市早苗就任首相至今年10月底，日本參議院已收到全國地方議會提交的近300份意見書，要求堅持、尊重“無核三原則”或推動其法律化，數量相較以前顯著增加。（央視新聞）"
+    },
+    {
+      "id": "5261339",
+      "time": "2026-12-06 16:13:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "【眾生藥業：昂拉地韋片新增適應症III期臨床試驗完成首例參與者入組】眾生藥業公告，公司控股子公司廣東眾生睿創生物科技有限公司自主研發的一類創新藥物昂拉地韋片新增適應症“治療高併發症風險甲型流感”的III期臨床試驗完成首例參與者入組和給藥。該試驗採用多中心、隨機、雙盲、安慰劑對照設計，擬入組400餘例年齡12歲及以上存在流感相關併發症高風險的人群，全國80家以上研究中心參與。"
+    },
+    {
+      "id": "5261338",
+      "time": "2026-12-06 16:13:32",
+      "tags": [
+        "公司"
+      ],
+      "text": "【永達股份：發行股份購買資產並募資獲證監會註冊批覆】永達股份公告稱，公司收到證監會出具的批覆，同意公司向葛豔明發行3488.97萬股股份購買江蘇金源高階裝備有限公司49%股權的註冊申請，同時同意公司發行股份募集配套資金不超過4.87億元的註冊申請。該批覆自下發之日起12個月內有效，公司將在規定期限內辦理本次交易相關事宜。"
+    },
+    {
+      "id": "5261337",
+      "time": "2026-12-06 16:06:51",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【北京市釋出暴雪黃色預警】12月6日16時10分，北京市釋出暴雪黃色預警：目前我市已出現降雪天氣，預計6日傍晚至夜間降雪持續，大部分地區降雪量可達6毫米以上，山區降雪量8-12毫米。平原地區積雪深度4-7釐米，山區積雪深度8-15釐米，請注意防範。"
+    },
+    {
+      "id": "5261336",
+      "time": "2026-12-06 16:03:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "【久日新材：擬聯合投資方收購IGM100%股權】久日新材公告稱，公司擬聯合海泰海河等6家共同投資人向光聚科技增資7.999億元，增資完成後公司持股43.75%，光聚科技變為參股公司。待增資完成後，擬透過光曜科技香港子公司以1歐元收購IGM100%股權，交易完成後公司間接持有IGM43.75%股權，IGM不納入合併報表範圍。"
+    },
+    {
+      "id": "5261335",
+      "time": "2026-12-06 16:02:32",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【亞虹醫藥：與Theramex獨家授權許可協議正式生效】亞虹醫藥公告稱，公司與Theramex就APL-1702（商品名：希維她®/CEVIRA®）簽署的《獨家授權許可協議》已滿足全部生效條件，於近日正式生效。協議生效後，Theramex將獲得APL-1702在歐洲國家及澳大利亞、紐西蘭、土耳其的獨家權益，公司保留全球其餘區域相關權益。本次交易公司將獲得1500萬美元首付款、1100萬美元近期註冊里程碑付款，及商業化里程碑付款與分級銷售提成，交易總金額超2.5億美元。APL-1702能否在授權區域獲批上市、實際收款金額均存在不確定性。"
+    },
+    {
+      "id": "5261334",
+      "time": "2026-12-06 16:00:51",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【公安部原黨委委員、副部長孟慶豐被查】公安部原黨委委員、副部長孟慶豐涉嫌嚴重違紀違法，目前正接受中央紀委國家監委紀律審查和監察調查。（央視新聞）"
+    },
+    {
+      "id": "5261333",
+      "time": "2026-12-06 15:58:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國武夷：完成受讓重慶天仁49%股權 持股達100%】中國武夷公告稱，公司與重慶博建保證合同糾紛一案一審判決已履行完畢，涉案金額6958.95萬元及保險費。根據訴訟判決及仲裁裁決，重慶博建以其持有的重慶天仁49%股權、對重慶天仁的全部債權及相關追償權（評估價值合計7260.75萬元）抵償全部債務，超出部分重慶博建予以放棄。2026年12月3日，公司已完成重慶天仁49%股權的工商變更登記，現持有重慶天仁100%股權，該事項預計不會對公司利潤產生重大影響。"
+    },
+    {
+      "id": "5261332",
+      "time": "2026-12-06 15:50:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "【朝鮮《勞動新聞》：以社會主義為核心的朝中友誼萬古長青】據朝中社6日報道，朝鮮《勞動新聞》當日發表社論說，朝鮮勞動黨總書記、國務委員長金正恩日前訪問中國，是具有重大意義的歷史行程。以社會主義為核心的朝中友誼萬古長青。社論說，朝中關係在兩黨兩國最高領導人的往來、接觸和戰略引領下迎來了新的全盛期。兩黨兩國最高領導人的親密關係和真正的同志情誼是朝中友誼不為國際風雲變幻和挑戰所動搖、不斷取得發展的原動力。社論說，兩黨溝通進一步加強，兩國人民的友誼日益加深，根據共同利益加強相互支援與合作，在各領域大力推動雙邊關係發展。社論強調，不論國際形勢如何變幻，兩黨、兩國政府加強和發展朝中傳統友誼、維護雙方共同利益和良好戰略環境的立場堅定不移。社論說，因友誼的傳統而特殊、因共同的理念而特殊、因始終不渝的傳承而特殊的朝中關係，因兩黨、兩國人民的信賴和友誼而進一步得到鞏固。（新華社）"
+    },
+    {
+      "id": "5261331",
+      "time": "2026-12-06 15:46:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "【普萊柯：獲得利拉萘酯溶液新獸藥註冊證書】普萊柯公告稱，公司及全資子公司洛陽惠中獸藥有限公司等單位聯合申報的“利拉萘酯溶液”獲農業農村部批准為四類新獸藥，已公示核發《新獸藥註冊證書》事項。該產品用於治療貓由犬小孢子菌引起的皮膚感染，截至公告披露日尚無其他企業獲得該產品的新獸藥註冊證書和獸藥產品批准文號。該產品上市前還需取得獸藥產品批准文號，證書取得將豐富公司寵物用藥品矩陣，提升寵物用產品市場競爭力。"
+    },
+    {
+      "id": "5261330",
+      "time": "2026-12-06 15:46:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "【瀋海高速福鼎段隧道事故傷者病情趨穩】12月6日，據福建省福鼎市醫院訊息，瀋海高速福鼎段隧道著火事故共有10名傷者在此接受救治。其中3名重症傷者病情趨向穩定，其餘7名輕症傷者情況逐步好轉。據福鼎市醫院呼吸與危重症醫學科主任醫師、科主任吳正琮介紹，醫院從12月5日凌晨開始陸續收治傷員。醫院建立多學科聯合診療機制，呼吸、重症、麻醉、燒傷等專業組醫生會診，在救治同時，心理干預也同步跟進，全力幫助傷者早日康復。（新華社）"
+    },
+    {
+      "id": "5261329",
+      "time": "2026-12-06 15:44:15",
+      "tags": [
+        "行業",
+        "市場"
+      ],
+      "text": "【崔東樹： 2026年1-11月真正的新車144款，相對各類上市車型總體448款的佔比為32% 】乘聯分會崔東樹發文稱，2026年1-11月真正的新車144款，相對各類上市車型總體448款的佔比為32%。相對歷年的新車佔比在30%-34%區間，2026年的新車佔比32%相對正常。今年1-11月的新品共144款，其中增程車型45款，較去年同期多21款；混合動力車型13款，較同期多13款；狹義插混車型37款，較同期少7款；純電動車型79款，較同期多11款；常規燃油車10款，較同期少6款。這些新車有些是新車型，有些是改款改名字的新車型，更多的是新能源車型。近兩年的汽油車的數量較前期明顯減少，但今年很多混合動力新車推出，體現混合動力替代燃油車實現出口突破的新思路。今年1-11月豪華車新品有11款，合資19款，自主114款，自主的新品優勢明顯。從2024-2026年的資料來看，乘用車新車長度呈現出顯著的“中大型化”趨勢，市場重心正向5米區間集中。首先，SUV是絕對主力且瘋狂膨脹。 SUV新車數量遠超轎車和MPV，是上新最密集的品類。其5-5.5米大型化趨勢最為誇張，佔比從2024年的17%飆升至2026年的56%；而4.5-5米的中型SUV新品佔比則從72%暴跌至45%。這說明SUV市場已全面轉向中大型“大六座/七座”的高利潤混戰，緊湊型紅利已被吃盡。"
+    },
+    {
+      "id": "5261328",
+      "time": "2026-12-06 15:38:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "【Kimi17歲天才少年官宣新去向】12月6日訊息，前Kimi17歲天才少年陳廣宇宣佈加入谷歌前首席科學家Jeff Dean創辦的Discovery Loop。今年10月他宣佈離開月之暗面，距今不到兩個月。 12月2日，Discovery Loop宣佈完成12億美元（約合人民幣80億元）種子輪融資，由Radical Ventures和Khosla Ventures領投，光速創投、Kleiner Perkins、Doerr Capital及Alphabet等參投；包括諾貝爾獎得主傑弗裡·辛頓、圖靈獎得主楊立昆、斯坦福大學教授李飛飛在內的200多位個人投資者也參與其中。Jeff Dean在谷歌工作27年，主導MapReduce、BigTable、TensorFlow、TPU等核心基礎設施，今年8月離職創業。（鞭牛士）"
+    },
+    {
+      "id": "5261327",
+      "time": "2026-12-06 15:37:26",
+      "tags": [
+        "公司"
+      ],
+      "text": "【宇邦新材：蘇州德翎要約收購事項尚未生效 存不確定性】宇邦新材公告稱，蘇州德翎擬透過協議轉讓及部分要約方式取得公司控制權，以協議轉讓的29.99%公司股份完成交割過戶為前提，蘇州德翎擬進一步增持公司股份。2026年9月7日，蘇州德翎已將2870.93萬元履約保證金存入指定賬戶。截至本說明出具日，距要約收購提示性公告已滿90日，蘇州德翎正推進協議轉讓相關工作，待完成後將盡快披露要約收購報告書。本次收購要約尚未生效，具有不確定性。"
+    },
+    {
+      "id": "5261326",
+      "time": "2026-12-06 15:33:46",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【榮盛發展：連續11個交易日股價低於1元 存面值退市風險】榮盛發展公告稱，截至2026年12月4日，公司股票收盤價格已連續十一個交易日均低於1元，存在可能因股價低於面值被終止上市的風險。根據相關規則，若公司股票連續二十個交易日收盤價均低於1元，深交所將終止其股票上市交易，且因觸及交易類強制退市情形終止上市的股票不進入退市整理期。公司正積極探討債務風險化解路徑，日常經營正常開展，將依規及時履行資訊披露義務，敬請投資者理性投資、注意風險。"
+    },
+    {
+      "id": "5261325",
+      "time": "2026-12-06 15:33:01",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【快意電梯：擬收購江木智慧全部股權 評估值7.31億元】快意電梯公告稱，公司擬進行股權收購，委託評估機構對上海江木智慧科技有限公司股東全部權益價值進行評估，評估基準日為2026年6月30日。本次採用收益法評估結果作為最終結論，江木智慧股東全部權益價值為7.31億元，評估結論使用有效期為2026年6月30日至2027年6月9日。"
+    },
+    {
+      "id": "5261324",
+      "time": "2026-12-06 15:32:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "【*ST利源：實控人張源擬增持不低於5000萬元股份】*ST利源公告稱，公司實際控制人張源計劃自公告披露之日起6個月內，以集中競價、大宗交易或法律法規允許的其他方式增持公司股份，增持金額合計不低於5000萬元，增持價格不超過2元/股，資金來源為自有或自籌資金。本次增持前張源未直接持有公司股份，其間接控制的倍有智慧科技（長春）有限公司持有公司8億股股份。本次增持計劃可能因市場情況變化等因素存在延遲或無法實施的風險。"
+    },
+    {
+      "id": "5261323",
+      "time": "2026-12-06 15:32:47",
+      "tags": [
+        "公司"
+      ],
+      "text": "【天海電子：兩名董監高擬合計增持不超400萬元股份】天海電子公告稱，公司副董事長、總裁郭得歲及董事、副總裁、董事會秘書劉豐周擬於2026年12月7日至2027年6月6日，透過集中競價方式分別增持公司股份，增持金額均不低於100萬元、不高於200萬元，本次增持不設價格區間，資金來源為自有或自籌資金。增持主體在增持期間及法定期限內不減持所持公司股份，本次增持不會導致公司控股股東及實控人發生變化，增持計劃存在因資金籌措不到位無法全部實施的風險。"
+    },
+    {
+      "id": "5261322",
+      "time": "2026-12-06 15:32:43",
+      "tags": [
+        "公司"
+      ],
+      "text": "【貴州輪胎：收到3.90億元房屋徵收補償款】貴州輪胎公告稱，公司近日先後兩次收到部分房屋徵收補償款共計3.90億元，加上此前已收到的400萬元，佔剩餘應收補償款總額12.24億元的32.19%。本次徵收補償相關經濟利益流入存在不確定性，暫不能確認。剩餘應收補償款對利潤的影響將根據實際收款進度等確認。後續收款受土地招拍掛及競得方付款進度影響存在不確定性。"
+    },
+    {
+      "id": "5261321",
+      "time": "2026-12-06 15:32:38",
+      "tags": [
+        "公司"
+      ],
+      "text": "【嶺南控股：發行股份購買資產暨關聯交易事項推進中】嶺南控股公告稱，公司擬透過發行股份及支付現金方式購買廣州數字科技集團持有的廣電城市服務85%股份，並向控股股東下屬嶺南資本募集配套資金，本次交易預計構成重大資產重組、關聯交易，不構成重組上市。公司股票已於2026年7月8日開市起復牌。截至本公告披露日，本次交易涉及的審計、評估等工作尚未完成，公司將繼續推進相關工作，待相關工作完成後將再次召開董事會審議並召集股東會審議，本次交易尚需多項審批，能否完成存在不確定性。"
+    },
+    {
+      "id": "5261320",
+      "time": "2026-12-06 15:32:34",
+      "tags": [
+        "公司",
+        "市場",
+        "焦點"
+      ],
+      "text": "【吉大正元：股票交易異常波動 暫無抗量子密碼相關收入】吉大正元公告稱，公司股票於2026年12月3日、12月4日連續兩個交易日收盤價格漲幅偏離值累計達20.81%，屬於股票交易異常波動情形。經核查，公司目前經營情況正常，無控股股東，公司及實際控制人不存在應披露而未披露的重大事項，異動期間實控人、董監高無買賣公司股票行為。公司2026年前三季度歸母淨虧損3622.49萬元，同比虧損增加18.83%；扣非歸母淨虧損3665.78萬元，同比虧損增加10.94%。截至目前公司無抗量子密碼方面收入，當前市盈率為負，偏離所屬行業平均水平，提醒投資者注意投資風險。"
+    },
+    {
+      "id": "5261319",
+      "time": "2026-12-06 15:32:26",
+      "tags": [
+        "公司"
+      ],
+      "text": "【上海江木智慧：2026年上半年營收7382.67萬元】上海江木智慧科技有限公司公告稱，大信會計師事務所對公司2025年度及2026年1-6月財務報表出具標準無保留意見審計報告。2025年公司實現營業收入4691.00萬元；2026年1-6月實現營業收入7382.67萬元。截至2026年6月30日，公司應收賬款賬面餘額6379.70萬元，預期信用損失383.40萬元。"
+    },
+    {
+      "id": "5261316",
+      "time": "2026-12-06 15:31:55",
+      "tags": [
+        "公司"
+      ],
+      "text": "【蔚藍生物：獲得氟雷拉納莫昔克丁滴劑新獸藥註冊證書】蔚藍生物公告稱，公司全資子公司青島康地恩動物藥業有限公司與其他單位聯合申報的“氟雷拉納莫昔克丁滴劑”獲批為二類新獸藥，已取得農業農村部核發的《新獸藥註冊證書》，監測期3年。該產品為新型複方寵物體內外同驅滴劑，用於治療貓跳蚤感染、貓蛔蟲感染。目前該產品上市前仍需取得獸藥產品批准文號，本次獲證有利於豐富公司產品品類、完善產品佈局。"
+    },
+    {
+      "id": "5261315",
+      "time": "2026-12-06 15:31:43",
+      "tags": [
+        "公司"
+      ],
+      "text": "【能科科技：收到中信銀行1980萬元回購專項貸款承諾函】能科科技公告稱，公司此前審議透過以集中競價方式回購股份方案，擬使用不低於1800萬元、不超過2200萬元自有及/或自籌資金回購股份，用於未來實施員工持股計劃。近日公司收到中信銀行北京分行出具的貸款承諾函，該行擬提供不超過1980萬元、期限不超過三年的專項貸款，用於公司回購A股股票，具體事宜以最終簽訂的貸款合同為準。本次收到承諾函不代表公司對回購金額的承諾，公司將根據資金及市場情況擇機實施回購。"
+    },
+    {
+      "id": "5261314",
+      "time": "2026-12-06 15:31:36",
+      "tags": [
+        "公司"
+      ],
+      "text": "【邁威生物：9MW2821兩項III期臨床期中分析達主要終點】邁威生物公告稱，公司靶向Nectin-4 ADC創新藥9MW2821針對尿路上皮癌、宮頸癌適應症的單藥療法III期臨床試驗期中分析均已達到主要終點，正推進新藥上市申請前會議。尿路上皮癌聯合療法III期臨床試驗於2025年10月完成所有受試者入組，即將開展期中分析。此外，9MW2821聯合特瑞普利單抗聯合或不聯合貝伐珠單抗用於一線宮頸癌的Ib/II期臨床資料於2026年ESMO Asia年會以口頭報告形式公佈，截至2026年9月20日，60例可評估患者客觀緩解率為76.7%，疾病控制率為100%，未觀察到新的安全性訊號。藥品能否獲批上市尚存在不確定性。"
+    },
+    {
+      "id": "5261313",
+      "time": "2026-12-06 15:31:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國銀行：2026年半年度A股每股派現0.1190元】中國銀行公告稱，公司2026年半年度A股利潤分配方案已經2026年第二次臨時股東會審議透過。本次分配以方案實施前普通股總股本3222.12億股為基數，每股派發現金紅利0.1190元（稅前），共計派發現金紅利383.43億元（稅前）；其中A股普通股股本2385.90億股，派發A股現金紅利283.92億元（稅前）。A股股權登記日為2026年12月10日，除權（息）日及現金紅利發放日為2026年12月11日。"
+    },
+    {
+      "id": "5261312",
+      "time": "2026-12-06 15:31:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "【交通銀行：2026年半年度A股每股派現0.168元】交通銀行公告稱，公司2026年半年度A股利潤分配方案已經2026年第一次臨時股東會審議透過。本次分配以股權登記日2026年12月10日登記的總股本883.64億股為基數，每股派發現金紅利0.168元（含稅），合計派發現金紅利148.45億元（含稅），其中A股現金紅利89.63億元（含稅）。A股股權登記日為2026年12月10日，除權（息）日及現金紅利發放日均為2026年12月11日。H股股東現金紅利派發不適用本公告。"
+    },
+    {
+      "id": "5261311",
+      "time": "2026-12-06 15:30:05",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【馬斯克再連發數帖炮轟比爾·蓋茨，指美國國際開發署是其“私人金庫”】北京時間12月6日下午，馬斯克在社交平臺上再次接連發文抨擊微軟聯合創始人比爾·蓋茨，稱其是“人渣”，並指美國國際開發署（USAID）曾是比爾·蓋茨的“小金庫”。此前，馬斯克還轉發了一則聲稱美國國際開發署累計向比爾·蓋茨創立及資助的機構提供逾90億美元資金的帖文，並稱蓋茨想將美國國際開發署據為己有。相關資金及利益輸送指控尚未經獨立核實。12月3日，比爾·蓋茨在接受採訪時稱，馬斯克有關削減美國國際開發署經費未造成人員死亡的說法是“彌天大謊”。"
+    },
+    {
+      "id": "5261310",
+      "time": "2026-12-06 15:28:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "【閆俊傑談MiniMax上市後表現：給M4打50分，過去一年跌宕起伏像短劇】經歷股價的起伏波動後，MiniMax CEO閆俊傑覆盤了過去一年的表現。12月6日，在MiniMax2026夥伴日上，閆俊傑表示，他把過去一年比作一部短劇：年初做出最早的智慧體模型，研發一度遇到困難、歷經挑戰，直到做出M4推出後受到外界好評：“路還很長，希望後面有機會和大家一起經歷更多。”談及M3推出後不及預期的原因，閆俊傑認為核心癥結在於：當時公司裡只有一個部門在做大模型，“既然我們是大模型公司，就應該是整個公司來做這件事。”此後，MiniMax對組織、技術和基礎設施進行針對性重構，讓全公司圍繞同一個目標運轉——把智慧推向更前沿，在過去5個月，內部唯一在做的就是這樣一件事。12月3日MiniMax釋出M4，總引數2.74萬億，單Token啟用引數660億，是開源旗艦模型。閆俊傑稱，它大機率是目前國內最好的模型，但在內部，M4只被打了“50分”，因為“只是模型進步的一個小起點。”（澎湃）"
+    },
+    {
+      "id": "5261309",
+      "time": "2026-12-06 15:24:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "【全球單機容量最大沖擊式水電機組轉輪在西藏完成安裝】12月6日，全球單機容量最大的500兆瓦衝擊式水輪機轉輪在西藏大唐扎拉水電站安裝就位，首臺機組具備執行除錯條件。（新華社）"
+    },
+    {
+      "id": "5261308",
+      "time": "2026-12-06 15:22:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "埃及電信：在沙姆沙伊赫實現首次海底光纜登陸，擴充套件西奈半島海底網路。"
+    },
+    {
+      "id": "5261307",
+      "time": "2026-12-06 15:17:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "【馬斯克再度炮轟美國國際開發署，指其為比爾·蓋茨的“私人金庫”】當地時間12月6日，馬斯克在社交平臺上發文稱，美國國際開發署（USAID）曾是比爾·蓋茨的“小金庫”（slush fund），暗指該機構存在向比爾·蓋茨輸送利益的行為。馬斯克並未在該帖文中提供相關證據。"
+    },
+    {
+      "id": "5261306",
+      "time": "2026-12-06 15:14:24",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【阿達尼港口獲批收購孟買附近航運碼頭】阿達尼港口及經濟特區有限公司週日表示，已獲得批准收購Karanja Terminal & Logistics Pvt.，此舉將強化億萬富翁高塔姆·阿達尼在孟買港附近不斷擴大的海運版圖。該公司在一份宣告中表示，印度國家公司法法庭孟買法庭批准了阿達尼港口根據《企業破產解決程式》提交的收購決議計劃。該計劃涉及總對價68.2億盧比（7330萬美元），包括注資以及向金融債權人、運營債權人及政府欠款的支付，具體以條款為準。阿達尼港口表示，計劃在未來10年內投資200億盧比，將Karanja打造為現代化、高吞吐能力的港口設施。該投資旨在將碼頭的貨物處理能力提升至1000萬噸，深化公司在孟買港地區的佈局，並改善西北部腹地的連通性。此次收購擴充了阿達尼港口在印度西海岸的運營，並增強了其處理多種貨物的能力。"
+    },
+    {
+      "id": "5261305",
+      "time": "2026-12-06 15:12:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗農業部公佈白砂糖新價格：散裝白砂糖每公斤消費者價格為12.5萬土曼（ 約合2.75元人民幣 ），一公斤裝白砂糖為14.5萬土曼（ 約合3.19元人民幣 ）。"
+    },
+    {
+      "id": "5261304",
+      "time": "2026-12-06 15:12:18",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【陝西啟動地下水儲備制度建設】據陝西日報，近日，據省水利廳訊息：該廳日前聯合省自然資源廳印發《陝西省建立地下水儲備制度工作方案》，標誌著陝西地下水儲備制度建設啟動，地下水戰略儲備管理步入制度化、規範化軌道。《工作方案》提出，相關部門要按照動員部署、資源摸底、關中試點、細則出臺、體系建成分步推進，2029年底前印發《陝西省地下水儲備管理實施細則》，2030年底前初步形成科學佈局、嚴格管理、有效保護的地下水儲備體系，2035年底前實現地下水儲備劃定、管護、動用、回補、評估全流程閉環管理。"
+    },
+    {
+      "id": "5261303",
+      "time": "2026-12-06 15:08:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "芬蘭大型核能企業TVO將於11月26日至11月28日減產。"
+    },
+    {
+      "id": "5261302",
+      "time": "2026-12-06 15:02:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "【扎波羅熱核電站確認恢復外部供電】俄方控制的扎波羅熱核電站12月6日在社交平臺發文確認，“鐵合金-1”號輸電線路已投入執行，核電站的外部供電已恢復。通報指出，所有安全系統執行正常。電站及周邊地區輻射狀況穩定，符合天然本底水平。（央視新聞）"
+    },
+    {
+      "id": "5261301",
+      "time": "2026-12-06 15:00:59",
+      "tags": [
+        "公司"
+      ],
+      "text": "【法拉第未來收到納斯達克退市決定】當地時間12月4日，法拉第未來宣佈，已收到納斯達克工作人員出具的認定函，告知公司已不再滿足納斯達克上市規則第5550(a)(2)條的持續上市要求。納斯達克向公司出具通知，公司證券面臨自納斯達克資本市場摘牌。"
+    },
+    {
+      "id": "5261300",
+      "time": "2026-12-06 14:59:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列警方逮捕了6名涉嫌為伊朗從事間諜活動的公民。"
+    },
+    {
+      "id": "5261299",
+      "time": "2026-12-06 14:52:44",
+      "tags": [
+        "公司"
+      ],
+      "text": "【西渝高鐵華鎣山隧道貫通】記者6日從京昆高速鐵路西昆有限公司獲悉，隨著最後一次爆破作業順利完成，由中鐵十五局承建的西渝高鐵（西安至重慶）重難點控制性工程——華鎣山隧道貫通，為全線按期建成通車奠定堅實基礎。（新華社）"
+    },
+    {
+      "id": "5261298",
+      "time": "2026-12-06 14:52:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國海警驅離日非法進入我釣魚島領海船隻】中國海警局新聞發言人姜略表示，12月5日至6日，日本“鶴丸”號漁船非法進入中國釣魚島領海，中國海警艦艇依法對其採取必要管控措施並警告驅離。釣魚島及其附屬島嶼是中國固有領土，我們敦促日方立即停止在該海域的一切侵權挑釁行徑。中國海警將持續在釣魚島及其附屬島嶼領海內開展維權執法，維護國家主權和海洋權益。（中國海警）"
+    },
+    {
+      "id": "5261297",
+      "time": "2026-12-06 14:49:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍稱，其摧毀了葉門胡塞武裝向利雅得地區發射的一架無人機。"
+    },
+    {
+      "id": "5261296",
+      "time": "2026-12-06 14:43:55",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【浙江特種裝置安全治理增添新動力】浙江省特種裝置安全發展與創新服務大會暨特種機器人安全與創新聯合體成立大會日前在杭州召開。會上，浙江省特種機器人安全與創新聯合體宣告成立，成為全省第9個特種裝置安全與創新聯合體，至此浙江9大特種裝置安全與創新聯合體系統佈局全面完成；浙江省特種裝置安全與節能技術委員會正式授牌，浙江省市場監管局特種機器人智慧化檢測技術科創中心同步揭牌。三塊“牌子”同日落地，標誌著浙江特種裝置安全治理與高階裝備協同創新邁入融合發展新階段，“智庫引領、平臺承載、聯合體攻堅”的一體化載體從構想變為實景。（浙江釋出）"
+    },
+    {
+      "id": "5261295",
+      "time": "2026-12-06 14:33:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "德國地質學研究中心訊息，南東太平洋海隆發生6.1級地震。"
+    },
+    {
+      "id": "5261294",
+      "time": "2026-12-06 14:29:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯總統普京收到了美國總統特朗普發出的正式邀請，邀請其本月前往邁阿密出席活動。記者問：您收到正式邀請了嗎？烏克蘭總統澤連斯基：沒有，我沒收到。"
+    },
+    {
+      "id": "5261293",
+      "time": "2026-12-06 14:29:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "【古茗回應“買一送一活動小程式卡死”：今年消費者熱情更高，參與人多】12月6日，近日，茶飲品牌“古茗”開啟買一送一活動，但多位消費者在社交媒體上反饋稱，活動火爆，全國消費者一起擠在小程式排隊購買。有網友表示，在小程式下單時，“點是沒反應了，付是付不了的，點完發現根本不是買一送一的價格”，因小程式卡死，導致原本六萬多人排了一個半小時，後又需要重新排兩萬多人。對於該情況，古茗方面向新浪財經解釋稱：“每年的冬季買一送一活動，今年消費者熱情更高，參與人多。”"
+    },
+    {
+      "id": "5261292",
+      "time": "2026-12-06 14:22:59",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中科機器人大腦研究院落戶武漢經開區】12月6日，神經網路與計算智慧學術會議在武漢經開區舉行。據悉，中科機器人大腦研究院已落戶武漢經開區，該研究院由經開產投集團聯合中國科學院國家領軍人才團隊共建。“目前，研究院已在肌骨疼痛、睡眠障礙等康養治療場景開展驗證，並對接了多家機器人廠商和康養產業整合商。”研究院院長楊磊介紹，研究院運營主體元本智慧今年7月完成工商註冊，8月即完成首輪股權融資，第二輪融資正在推進中。"
+    },
+    {
+      "id": "5261291",
+      "time": "2026-12-06 14:21:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "【黎真主黨向政府喊話 揚言“無限期”抗議 】由黎巴嫩真主黨支持者發起的大規模示威抗議5日進入第五天。黎巴嫩真主黨領導人納伊姆·卡西姆當天出面向政府喊話，威脅將動用一切手段“無限期”抗議。黎巴嫩總理納瓦夫·薩拉姆指責部分示威者使用暴力，呼籲停止騷亂。（新華社）"
+    },
+    {
+      "id": "5261290",
+      "time": "2026-12-06 14:20:22",
+      "tags": [
+        "央行",
+        "焦點",
+        "國際"
+      ],
+      "text": "日本央行已通知政府，計劃在12月17日和18日的下次貨幣政策會議上將政策利率從當前的1.25%上調至1.5%。"
+    },
+    {
+      "id": "5261289",
+      "time": "2026-12-06 14:20:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【MiniMax閆俊傑：M4重回前沿是因為意識到“我們首先是一家大模型公司”】12月6日，MiniMax舉辦2026夥伴日活動，MiniMax創始人兼CEO閆俊傑在現場表示，近期釋出的M4可能是目前“國內最好的模型”。他覆盤稱，此前M3模型做得“非常不好”，M4能夠重新做到國內開源模型智慧前沿，主要原因在於意識到“我們首先是一家大模型公司”，而此前僅有一個部門在做相關工作，“我們應該整個公司來做大語言模型”，隨後公司針對性重構了組織、技術、Infra(基礎設施)等。"
+    },
+    {
+      "id": "5261288",
+      "time": "2026-12-06 14:16:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國地質調查局：印度尼西亞邦卡蘭東北偏北108公里處發生5.6級地震。"
+    },
+    {
+      "id": "5261287",
+      "time": "2026-12-06 14:16:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【MiniMax創始人閆俊傑：H3開源四個月下載量破2億，近30天約26次/秒】今日舉辦的MiniMax夥伴日活動上，MiniMax公佈了其開源影片模型H3的最新生態成績單。資料顯示，H3開放權重僅4個月，累計下載量已強勢突破2.05億次，成為當前最活躍的開源影片生態。（新浪科技）"
+    },
+    {
+      "id": "5261286",
+      "time": "2026-12-06 14:09:55",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【海軍新聞發言人：四川艦建設工作和入列準備非常順利】今天下午，在第十六屆中國航展海軍專場新聞釋出會上，海軍新聞發言人介紹說，四川艦的建設工作和入列準備非常順利。按照既定計劃，即將加入人民海軍的戰鬥序列，不會讓大家等太久，請共同拭目以待！（央視軍事）"
+    },
+    {
+      "id": "5261285",
+      "time": "2026-12-06 14:09:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "【海軍新聞發言人回應：新型055大驅啟用新號段】今天下午，在第十六屆中國航展海軍專場新聞釋出會上，海軍新聞發言人介紹說，舷號排列和命名，需要結合裝備發展規劃、批次進度、序列接續，以及各個城市的申請等多種因素進行統籌安排，並非簡單按連續數字依次排列。（央視軍事）"
+    },
+    {
+      "id": "5261284",
+      "time": "2026-12-06 14:09:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "【海軍新聞發言人介紹新型艦載機配屬情況】今天下午，在第十六屆中國航展海軍專場新聞釋出會上，海軍新聞發言人介紹說，近年來，伴隨著海軍艦艇平臺的迭代發展，航母配殲擊機、預警機、反潛機，兩棲攻擊艦配攻擊機、直升機，驅護艦配直升機等傳統配屬，已經成功全面實現。我海軍持續在無人化、智慧化、系列化奮勇攻堅，開始陸續結出碩果，請大家繼續關注海軍艦載機的跨越式發展工作，相信後續會有一個個驚喜呈現。（央視軍事）"
+    },
+    {
+      "id": "5261283",
+      "time": "2026-12-06 14:08:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "【科創板ETF近期淨流入超120億元】11月30日至12月3日，科創板ETF合計淨流入123.36億元。其中，科創50ETF、科創100ETF分別淨流入50.99億元、11.83億元，兩者合計佔科創板ETF本週淨流入總額的一半以上。科創半導體材料裝置ETF淨流入58.16億元，佔比近五成。"
+    },
+    {
+      "id": "5261282",
+      "time": "2026-12-06 14:07:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "【海軍官宣：萬噸大驅183艦命名為珠海艦】海軍專場新聞釋出會今天舉行。釋出會介紹，本屆中國航展，海軍首創的高欄海上裝備展示區，等待開放的戰艦就停靠大家面前，主要有4個方面：一是開放1艘075型兩棲攻擊艦湖北艦（舷號34），靜態搭載直-20J、直-8C、直-8D直升機各1架、1艘氣墊登陸艇、3輛兩棲裝甲車；二是開放1艘055型驅逐艦珠海艦（舷號183）；三是開放1艘054A型護衛艦黃山艦（舷號570）；四是位艦艇開放活動港口布設3型6輛兩棲裝甲車、1艘20噸級無人潛航器模型和4型8件導彈模型。"
+    },
+    {
+      "id": "5261281",
+      "time": "2026-12-06 14:06:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "【聚焦“人工智慧+”腦機介面 國家智慧財產權局釋出專利申請指引】記者今天（6日）瞭解到，國家智慧財產權局組織編制“人工智慧+”戰略性新興產業和未來產業專利申請系列指引，現釋出“人工智慧+”腦機介面相關專利申請指引，指引旨在闡釋現行專利法律框架下“人工智慧+”腦機介面相關審查標準，引導創新主體提升專利申請質量，助推產業創新發展。指引指出，腦機介面是建立人類或動物中樞神經系統與外部軟硬體系統間直接通訊連線的系統，能夠實現腦與外部裝置間的單向或雙向通訊。腦機介面透過建立中樞神經系統與外部裝置間的直接資訊通路，有望在醫療康復、人機互動等領域催生突破性變革。伴隨著技術持續更新迭代，應用場景日益豐富多元，相關專利申請日益凸顯出倫理、是否屬於動物品種、是否屬於疾病診斷和治療方法、是否屬於外科手術方法、說明書是否充分公開等五個方面的法律問題。圍繞上述產業關切的熱點法律問題，指引結合我國現行法律規定、申請注意事項和相關案例，逐一作出回應。（央視）"
+    },
+    {
+      "id": "5261280",
+      "time": "2026-12-06 14:05:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "【海軍裝備部：本屆航展海軍有10型裝備首次亮相】根據統一安排，本屆中國航展，海軍再次組織實裝參展，將從室內展廳、室外靜態展示、飛行表演和艦艇開放4個方面，集中展出主戰艦艇、艦載戰鬥機、艦載直升機、反潛巡邏機、艦載武器系統、裝甲裝備等31型57件實裝和模型。其中，075型兩棲攻擊艦、055型驅逐艦、054A型護衛艦、殲-35艦載戰鬥機、空警-600預警機、運-9反潛巡邏機、教-15教練機，直-20F、直-8D直升機，無直-2無人直升機，均是首次亮相中國航展。（央視軍事）"
+    },
+    {
+      "id": "5261279",
+      "time": "2026-12-06 14:02:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊拉克外長：伊擬組建地區代表團與衝突各方對話】伊拉克外交部12月5日釋出訊息稱，伊拉克外交部長侯賽因當天在卡達與伊朗外交部長阿拉格齊會面，雙方討論瞭如何加強兩國關係，並就地區局勢發展等問題交換意見。侯賽因向阿拉格齊介紹了一項擬提出的倡議，該倡議將在與地區國家外長磋商後啟動。倡議內容是組建一個地區代表團，負責與衝突各方進行直接對話。侯賽因強調，直接對話是將局勢暫時降級轉變為可持續的政治諒解的最有效途徑。（央視新聞）"
+    },
+    {
+      "id": "5261278",
+      "time": "2026-12-06 13:58:43",
+      "tags": [
+        "公司"
+      ],
+      "text": "【摩爾執行緒限售股解禁視窗臨近，多家央國資股東表態繼續持有】12月6日，介面新聞從摩爾執行緒方面獲悉，隨著公司首發前限售股及戰略配售股份解禁視窗臨近，多家央國資股東表態繼續持有。其中，中國移動鏈長基金表示，本次解禁暫無減持計劃；惠山國控表示將長期持有。國調基金二期、招商局創投、北京電控產投、天翼資本、南方資產等股東也表示將繼續持有，如未來有減持計劃，將充分考慮市場影響，合理、有序進行。此前，摩爾執行緒已釋出5億元至10億元股份回購方案。"
+    },
+    {
+      "id": "5261277",
+      "time": "2026-12-06 13:57:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "埃安：埃安N60在“智駕紐北1.0”線路上首次實現零接管。"
+    },
+    {
+      "id": "5261276",
+      "time": "2026-12-06 13:56:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "【塞內加爾中非研究中心揭牌成立】中國非洲研究院-非洲可持續發展研究所中非研究中心揭牌儀式4日在塞內加爾首都達喀爾舉行。該中心旨在為中非學者開展長期合作研究搭建平臺。（新華社）"
+    },
+    {
+      "id": "5261275",
+      "time": "2026-12-06 13:56:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "【三峽水運新通道工程葛洲壩航運擴能下游圍堰首倉水下混凝土開始澆築】12月5日，三峽水運新通道工程葛洲壩航運擴能下游圍堰專案首倉水下混凝土開始澆築。下游圍堰是保障船閘主體工程乾地施工的屏障，沿軸線分段採用混凝土圍堰、鋼管樁圍堰、土石圍堰及巖埂圍堰四種結構形式，圍堰軸線全長963.61米。本次澆築的首倉位於混凝土圍堰段，倉面尺寸為18米×12米，澆築深度達12米，設計澆築高強度自密實混凝土2592立方米。"
+    },
+    {
+      "id": "5261274",
+      "time": "2026-12-06 13:54:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱本地區所有戰爭販子都在以色列】當地時間12月5日，伊朗外交部長阿拉格齊出席卡達多哈論壇時表示，即使以色列新政府上臺，對伊朗來說也不會有什麼改變，伊朗並不在乎以色列誰掌權。阿拉格齊稱，所有人都知道本地區真正的戰爭販子都在以色列，以色列才是問題的關鍵。以色列需要不斷在地區製造流血，不斷侵略才能繼續生存，這也是他們將美國拖入戰爭的原因，而伊朗想要結束戰爭。（CCTV國際時訊）"
+    },
+    {
+      "id": "5261273",
+      "time": "2026-12-06 13:54:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：伊朗外長阿拉格齊與伊拉克外長侯賽因回顧了兩國雙邊關係的最新進展，並探討了加強德黑蘭與巴格達在政治、經濟和安全領域合作的途徑。"
+    },
+    {
+      "id": "5261272",
+      "time": "2026-12-06 13:53:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "【德國經濟研究所：2027年德預算赤字將超千億歐元】近日，德國經濟研究所預測稱，德國預算赤字在2027年將首次超過2000億歐元，達到2170億歐元，比今年高出270億歐元，佔德國國內生產總值的比重約為4.5%。與此同時，德國商業投資的下降趨勢仍在繼續，目前的投資額仍低於2019年的水平。德國經濟研究所還警告稱，高企的能源價格正在抑制德國經濟增長，預計德國2027年的經濟增長率僅為1%，比今年下降0.2個百分點。（央視新聞）"
+    },
+    {
+      "id": "5261271",
+      "time": "2026-12-06 13:47:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "【今年1-11月海南省接待國內外遊客同比增長8.7%】12月5日至6日，2026年海南省旅遊發展大會在儋州海花島召開。今年1—11月，海南全省接待國內外遊客同比增長8.7%，入境遊客達187.01萬人次，同比增長45.2%；自貿港封關運作以來，海南省離島免稅銷售額累計301.12億元，同比增長10.9%。"
+    },
+    {
+      "id": "5261270",
+      "time": "2026-12-06 13:39:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國產大飛機C919飛抵珠海參加第十六屆中國航展】第十六屆中國國際航空航天博覽會將於明天（7日）在廣東珠海開幕。今天，南航國產大飛機C919“大美灣區號”飛抵珠海金灣機場。這也是國產大飛機C919首次以在役運營身份亮相中國航展。（央視）"
+    },
+    {
+      "id": "5261269",
+      "time": "2026-12-06 13:35:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "【榮耀中國區人事調整：林林履新電商部長，“榮耀平板利用哥”接任全場景業務部部長榮耀平板利用哥，釋出微博，稱其已調任榮耀中國區全場景業務部部長，接替林林此前負責的工作。他表示，自己在產品線工作9年後，再次回到了銷售與服務體系。（新浪科技）"
+    },
+    {
+      "id": "5261268",
+      "time": "2026-12-06 13:27:30",
+      "tags": [
+        "其他"
+      ],
+      "text": "【12月全國自然災害風險形勢釋出 部分地區雪災風險高】近日，國家防災減災救災委員會辦公室、應急管理部會同自然資源部、水利部、農業農村部、中國氣象局、國家能源局、國家林草局等部門召開會商會，對2026年12月全國自然災害風險形勢進行會商研判。綜合分析認為，12月份，東北、華北、西北、西藏等地部分地區雪災風險高，華中、西南等地部分地區低溫雨雪冰凍災害風險高；華北、華中、華南、西南、西北局地森林火險等級較高，四川、西藏、青海部分地區草原火險等級較高；華北、華東、中南、西南、西北等部分地區地質災害風險較高；黃河上游寧蒙河段將於12月中旬出現首封；西南部分地區可能出現階段性乾旱。（央視新聞）"
+    },
+    {
+      "id": "5261267",
+      "time": "2026-12-06 13:27:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列看守政府總理內塔尼亞胡6日在社交媒體上發文說，以軍打死了巴勒斯坦伊斯蘭抵抗運動（哈馬斯）軍事部門一名指揮官。（新華社）"
+    },
+    {
+      "id": "5261266",
+      "time": "2026-12-06 13:22:29",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【特朗普任命前國安事務助理華爾茲為白宮新聞秘書 曾因捲入“群聊門”被解職】12月4日，在美國首都華盛頓經歷了國會兩院連番質詢英偉達CEO黃仁勳的喧鬧一週後，美國總統特朗普突然在當天夜間宣佈，他已經任命於一年半前卸任白宮國家安全事務助理的邁克爾·華爾茲（Mike Waltz）擔任下一任白宮新聞秘書。"
+    },
+    {
+      "id": "5261265",
+      "time": "2026-12-06 13:22:05",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【以色列組閣談判拉鋸持續】以色列正直黨領導人埃森科特當前正在組建新政府，期限截止到當地時間今天（12月6日）。以色列正直黨5日晚發表宣告稱，以色列團結黨6名議員已同意儘快加入正直黨。屆時，正直黨在議會中的席位將由21席增至27席，與看守政府總理內塔尼亞胡領導的利庫德集團在議會中的席位數持平。團結黨今年4月由貝內特與“擁有未來”黨領導人拉皮德組建。《以色列時報》報道稱，隨著團結黨6名議員加入正直黨，貝內特的黨派實際上“解散”，貝內特將作為獨立議員留在以色列議會當中。擁有5個席位的“擁有未來”黨將重新成為獨立政黨。以色列總統赫爾佐格11月8日正式授權埃森科特組建新政府。根據以色列法律，埃森科特有28天時間組建新政府，期限截止到12月6日，必要時可申請最多延長14天。據以色列媒體此前報道，貝內特意圖阻止新政府的組建，成為埃森科特組閣的“重大阻礙”。 （CCTV國際時訊）"
+    },
+    {
+      "id": "5261264",
+      "time": "2026-12-06 13:21:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "【前11月江蘇接待遊客7.24億人次 遊客總消費超7800億元】據交匯點新聞，記者從江蘇省文旅廳獲悉，今年1—11月，全省納入監測的重點文旅場所接待遊客7.24億人次、遊客總消費7814.53億元，同比分別增長6.97%、6.35%；銀聯渠道異地文旅消費7181.12億元，同比增長10.72%、佔全國10.3%、保持全國第一。"
+    },
+    {
+      "id": "5261263",
+      "time": "2026-12-06 13:15:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理：以軍夜間在加沙打擊哈馬斯軍事部門負責人。"
+    },
+    {
+      "id": "5261262",
+      "time": "2026-12-06 13:14:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗警告：伊美局勢“隨時可能失控”】伊朗外交部長阿拉格齊5日在卡達出席多哈論壇時表示，在伊朗和美國建立起“一定程度的信任”之前，兩國之間的局勢仍舊危險，“隨時可能失控”。出席這場論壇的中東地區國家官員呼籲，該地區應擺脫對美國的軍事依賴，構建新型安全保障機制。（央視新聞）"
+    },
+    {
+      "id": "5261261",
+      "time": "2026-12-06 13:13:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "【山東棗莊翼雲機場正式通航】12月6日上午，從深圳起飛的東海航空DZ6213航班平穩降落在山東棗莊，標誌著棗莊翼雲機場正式通航。據介紹，翼雲機場按4C級標準建設，跑道長2600米，航站樓面積1.4萬平方米，設11個機位，可起降空客A320、波音737及國產C919等主流機型。設計目標年旅客吞吐量120萬人次、貨郵吞吐量7000噸。首航開通棗莊至深圳航線，7日起調整為深圳—棗莊—長春常態化航線，每週一、三、五、日執飛。後續還將陸續開通至成都、桂林、哈爾濱等地航線，形成南向對接大灣區、西南連通成渝、北向輻射東北的航線網路。（新華社）"
+    },
+    {
+      "id": "5261260",
+      "time": "2026-12-06 13:06:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "【粵港澳教育界人士齊聚肇慶共商基礎教育協同創新】2026粵港澳大灣區中小學校長交流活動近日在廣東肇慶舉辦，粵港澳三地中小學校長代表、教育科研機構代表齊聚一堂，共商灣區基礎教育協同創新，凝聚育人共識。與會代表認為，三地教育交流合作機制不斷健全，多層次交流合作平臺持續擴容，基礎教育合作發展不斷走深走實。廣東省教育廳二級巡視員方樹生表示，一流灣區需要一流教育。基礎教育是推動國民科學素養整體提升、培養創新精神的奠基工程。粵港澳教育各有優勢，三地教育工作者緊抓機遇深化協作，攜手為教育強國建設貢獻灣區力量。（新華社）"
+    },
+    {
+      "id": "5261259",
+      "time": "2026-12-06 13:01:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "【海瀾之家與張雪機車達成戰略合作】12月6日，海瀾之家與張雪機車正式達成戰略合作，將出徵2027年MXGP（世界摩托車越野錦標賽）。"
+    },
+    {
+      "id": "5261258",
+      "time": "2026-12-06 12:53:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "Nebras Energy完成阿曼發電專案融資。"
+    },
+    {
+      "id": "5261257",
+      "time": "2026-12-06 12:48:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "【上海振華重工集團與卡塔赫納港口集團簽署深化合作協議】12月4日至5日，上海振華重工集團黨委書記、董事長由瑞凱拜訪哥倫比亞卡塔赫納港口集團，與董事長阿方索·薩拉斯進行工作會談，雙方就深化合作事宜進行深入交流，並簽署了深化合作協議。阿方索·薩拉斯對雙方既有合作表示肯定，希望雙方進一步在智慧港口、綠色低碳、科技轉型及人才培養等方面加強合作。"
+    },
+    {
+      "id": "5261256",
+      "time": "2026-12-06 12:46:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "【紅果短劇重生穿越入口已撤】12月5日，記者登入紅果短劇App發現，平臺搜尋導航中已不再顯示“重生”“穿越”等此前長期存在的題材標籤。在搜尋框輸入相關關鍵詞，雖仍能返回部分劇集結果，但以題材為單位的分類入口已被撤下。"
+    },
+    {
+      "id": "5261255",
+      "time": "2026-12-06 12:45:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "【騰訊混元釋出3D 3.6 & Texture 積分檔位調整通知】騰訊混元釋出通知： 為讓您在生成效果上有更靈活的選擇，我們將在2026年12月8日0點對混元3D 3.6（Hy3D 3.6）及混元3D Texture（Hy3D Texture 3.6）相關介面的積分計費方式進行了梳理與最佳化。 最佳化後，介面將支援按標準、高畫質、8K超清三檔解析度分別計費，您可根據業務場景按需選擇。計費按您所選檔位執行，用量與檔位一一對應。同時，我們對各檔位的積分檔位做了動態的調整，標準與高畫質檔位所需積分相應最佳化，整體更貼合實際用量。"
+    },
     {
       "id": "5261254",
       "time": "2026-12-06 12:43:58",
@@ -47479,1454 +49626,6 @@
         "國際"
       ],
       "text": "以色列反對派領導人艾森科特與內塔尼亞胡因重大分歧中止會談。"
-    },
-    {
-      "id": "5245706",
-      "time": "2026-11-29 20:34:19",
-      "tags": [
-        "公司"
-      ],
-      "text": "【獵奇智慧：披露創業板IPO網上搖號中籤結果】獵奇智慧公告稱，公司首次公開發行1375.00萬股A股並在創業板上市的申請已獲深交所上市委審議透過及中國證監會同意註冊。本次網上發行中籤搖號儀式已在公證監督下完成，中籤號碼共9625個，每個中籤號碼可認購500股公司股票。網上中籤投資者需於2026年11月30日（T+2日）確保資金賬戶有足額新股認購資金，不足部分視為放棄認購，放棄認購股份由保薦人（主承銷商）國泰海通包銷。"
-    },
-    {
-      "id": "5245705",
-      "time": "2026-11-29 20:31:47",
-      "tags": [
-        "國際"
-      ],
-      "text": "【日本擬重新定義“老年人” 或將門檻提升至70歲】據日本媒體29日報道，日本執政黨自民黨近期擬向政府提議，修改老年人最低年齡標準，以應對人口減少和老齡化相關問題。自民黨方面建議將老年人最低年齡門檻提升至70歲或75歲。 這一提議由自民黨下屬的人口戰略本部提出，預計下月提交給日本政府。現階段，日本老年人最低年齡標準為65歲。自民黨方面表示，在日本人口減少背景下，應重新審視老年人的定義，討論將老年人的最低年齡標準提升至70歲或75歲。自民黨希望上述提議能寫入日本政府年底前釋出的“人口綜合戰略”中。（新華社）"
-    },
-    {
-      "id": "5245704",
-      "time": "2026-11-29 20:22:26",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊拉克判處7名法國籍“伊斯蘭國”成員終身監禁】伊拉克最高司法委員會29日發表宣告說，伊拉克卡爾赫刑事法院以加入極端組織“伊斯蘭國”的罪名，判處該組織7名法國籍成員終身監禁，另外兩名法國籍成員被判處15年監禁。宣告說，此次宣判後，已有35名法國籍人員獲刑，他們均為此前被從敘利亞轉移至伊拉克的“伊斯蘭國”成員。（新華社）"
-    },
-    {
-      "id": "5245703",
-      "time": "2026-11-29 20:20:02",
-      "tags": [
-        "市場"
-      ],
-      "text": "本週兩融餘額增幅最大：奧瑞德兩融餘額：0.75億元，餘額增幅：78.36%，融資買入額：0.44億元，融券賣出量：0；金牛化工兩融餘額：1.86億元，餘額增幅：63.69%，融資買入額：1.32億元，融券賣出量：900"
-    },
-    {
-      "id": "5245702",
-      "time": "2026-11-29 20:19:06",
-      "tags": [
-        "其他"
-      ],
-      "text": "【福瑞泰克高畫質攝像頭量產交付，將配套多款車型】近日，福瑞泰克方面表示，其800萬畫素單目前視攝像頭模組FVM85已實現規模化量產交付。該模組已獲國內頭部自主品牌車企定點，將為其多款車型提供前向視覺感知支援。FVM85面向遠距離目標和複雜光照下的前視成像需求。800萬畫素成像有助於保留遠處車輛、行人等目標的影象細節，為駕駛輔助系統的感知演算法提供輸入。模組還支援LED閃爍抑制，可減輕LED光源在畫面中的閃爍。據福瑞泰克介紹，FVM85採用平臺化設計，可適配多款主流系統級晶片（SoC）平臺。車企可根據車型需求，在既有平臺上選用不同規格的前視模組，減少重複適配工作。（新浪科技）"
-    },
-    {
-      "id": "5245701",
-      "time": "2026-11-29 20:13:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "內塔尼亞胡與艾森科特尋求彌合“重大分歧”。"
-    },
-    {
-      "id": "5245700",
-      "time": "2026-11-29 20:12:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "路易威登計劃在銷售下滑後更換中國區負責人。"
-    },
-    {
-      "id": "5245699",
-      "time": "2026-11-29 20:10:00",
-      "tags": [
-        "公司"
-      ],
-      "text": "【證券時報評論：資本市場穩市有支撐，改革有後勁】文章稱，穩市既要穩住當下，更要謀及長遠。會議對完善保險、企業年金、社保基金等中長期資金入市支援引導政策作出部署，著眼點不僅是入市比例，更是入市之後能否留得住、用得好。10月初以來，公募基金、券商自營、私募證券、社保基金、保險資金等相繼淨買入，上市公司預計回購增持金額上限超1100億元，專業機構等市場參與各方與“國家隊”一起，形成了穩市合力，推動資本市場內在穩定性持續強化。"
-    },
-    {
-      "id": "5245698",
-      "time": "2026-11-29 20:09:23",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗核事務負責人埃斯拉米表示，國際原子能機構若不譴責軍事打擊，就無權要求檢查遭襲核設施。"
-    },
-    {
-      "id": "5245697",
-      "time": "2026-11-29 20:02:01",
-      "tags": [
-        "宏觀",
-        "觀點"
-      ],
-      "text": "【開源證券：春季躁動搶跑的國內條件已基本具備 海外風險是最大的制約】開源證券釋出研報稱，覆盤了歷史上五次年末政策催化下的春季躁動搶跑行情，2012年、2014年搶跑成功，2008年、2018年、2023年則呈現兩段式演繹。搶跑成功需要關注三個條件：政策能夠直接作用於流動性或風險偏好、前期市場調整充分、外部環境及其他不利因素不再持續惡化。站在當下，前期市場充分調整、本次穩市政策開啟、12月政治局會議及中央經濟工作會議漸近，如果不是海外風險及不確定性仍然較大，僅從國內因素來看，基本已經可以確認春季躁動提前開啟。當前可以明顯提高配置的積極性，重點關注下週初市場量價關係及行情的延續性。"
-    },
-    {
-      "id": "5245696",
-      "time": "2026-11-29 19:52:15",
-      "tags": [
-        "其他"
-      ],
-      "text": "【羅文當選中共河北省委書記】中共河北省第十一屆委員會第一次全體會議11月29日選舉羅文為省委書記，趙辰昕、常斌為省委副書記，當選為省委常委的還有陳少波（土家族）、耿長有、王剛、葛巧紅（女）、王嬌萍（女）、王立彤、趙新海、王曦（滿族）、劉靖。中共河北省第十一屆紀委第一次全體會議選舉耿長有為省紀委書記，張秀新、金軼、王國銘、吳紅智（女）為省紀委副書記。（新華社）"
-    },
-    {
-      "id": "5245695",
-      "time": "2026-11-29 19:51:22",
-      "tags": [
-        "其他"
-      ],
-      "text": "據資料，剛果民主共和國埃博拉疫情已造成逾6000人死亡。"
-    },
-    {
-      "id": "5245694",
-      "time": "2026-11-29 19:51:02",
-      "tags": [
-        "公司",
-        "焦點",
-        "國際"
-      ],
-      "text": "【11月29日《新聞聯播》主要內容】今天《新聞聯播》主要內容有： 1.【新思想引領新徵程】厚植全民法治信仰 築牢法治中國根基； 2.【學習貫徹五中全會精神在基層】遼寧本溪：讓路燈亮到百姓的心坎上 新疆烏魯木齊：回應群眾關切 辦好民生實事； 3.縣域流通短板加速補齊 消費供給擴容提質； 4.我國新能源裝備迴圈利用體系加快成型； 5.各地小麥田間管理有序開展； 6.地下管網加快建設 築牢城市執行“生命線”； 7.中國第43次南極考察隊“雪龍”號平穩穿越西風帶； 8.2026電影賀歲檔開啟 “跟著電影遊中國”海外放映啟動； 9.國內聯播快訊： （1）我國首次明晰劃定非常規水用水領域； （2）今年以來廈門口岸出入境旅客量突破600萬人次； （3）上合組織（連雲港）國際物流園前10個月物流量同比增長超14%； （4）西藏那曲巴青縣梅帕塘水庫併網發電； 10.日本人士表示長崎修改南京大屠殺展陳表述是篡改歷史的錯誤行為 日本生化戰罪行學術研討會在首爾舉行 與會者敦促日本清除日遺化武毒害； 11.國際聯播快訊： （1）伊朗稱將取消軍事行動地理範圍限制； （2）內塔尼亞胡與埃森科特開始組閣談判； （3）葉門胡塞武裝稱對沙特發動多次打擊； （4）受超強厄爾尼諾影響 秘魯北部遭強降雨； （5）美國航空公司兩架客機發生擦碰事故。"
-    },
-    {
-      "id": "5245693",
-      "time": "2026-11-29 19:42:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗海軍：霍爾木茲海峽將繼續保持關閉狀態】據伊朗伊斯蘭共和國通訊社報道，伊朗海軍司令伊拉尼29日表示，霍爾木茲海峽將繼續保持關閉狀態，直至伊朗的敵人承認伊朗國家地位並尊重伊朗人民。伊拉尼當天在一場活動上表示，針對伊朗的海上封鎖“已被打破”，“‘封鎖’一詞必須永遠從伊朗敵人的詞彙中刪除”。伊拉尼還表示，伊朗海軍已做好與敵人對抗的準備。他同時指責外部勢力破壞地區安全，並呼籲地區國家不要支援危害地區安全的行為。（新華社）"
-    },
-    {
-      "id": "5245692",
-      "time": "2026-11-29 19:39:00",
-      "tags": [
-        "國際"
-      ],
-      "text": "【湄公河流域五國舉行峰會推進全面合作】據拉美社11月28日報道，湄公河流域五國領導人28日透過了第十一屆伊洛瓦底江—湄南河—湄公河經濟合作戰略（ACMECS）峰會聯合宣告。 為實現建設繁榮、智慧、可持續的ACMECS地區的共同目標，泰國、寮國、柬埔寨、越南和緬甸領導人一致同意在貿易、投資、工業、農業、交通、教育、環境和能源等多個領域開展全面合作。（參考訊息）"
-    },
-    {
-      "id": "5245691",
-      "time": "2026-11-29 19:37:33",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗美元匯率首次突破300萬里亞爾】據追蹤伊朗市場報價的網站資料顯示，週日，美元在伊朗公開外匯市場的匯率首次達到300萬里亞爾，並在交易期間創下3,047,000里亞爾的歷史新高。隨後里亞爾略有回升，美元交易價格回落至2,989,808里亞爾。TGJU指出，目前的官方匯率約為1美元兌196萬里亞爾。"
-    },
-    {
-      "id": "5245690",
-      "time": "2026-11-29 19:28:48",
-      "tags": [
-        "公司"
-      ],
-      "text": "【超470億元！深市公司密集披露回購增持計劃】深市上市公司回購增持熱情持續升溫。資料顯示，2026年以來，深市公司累計披露回購計劃542家次，回購金額上限為1877.87億元；披露增持計劃232家次，增持金額上限為320.22億元，二者合計近2200億元。進入11月，深市公司回購增持力度進一步加大，截至11月29日，深市公司累計披露回購計劃175家次，回購金額上限為399.95億元；披露增持計劃50家次，增持金額上限為74.79億元，二者合計達474.74億元。與此同時，上市公司回購增持計劃也在持續推進。11月以來，深市公司披露回購進展475家次、增持進展72家次，回購增持相關公告合計達772份。"
-    },
-    {
-      "id": "5245689",
-      "time": "2026-11-29 19:27:40",
-      "tags": [
-        "國際"
-      ],
-      "text": "辛巴威正尋求從歐洲獲得25億美元貸款，用於償還其對世界銀行的債務。"
-    },
-    {
-      "id": "5245688",
-      "time": "2026-11-29 19:27:30",
-      "tags": [
-        "國際"
-      ],
-      "text": "據烏克蘭報道：烏克蘭國防部情報總區域性隊襲擊了俄羅斯薩馬拉州陶里亞蒂的庫比雪夫氮肥廠。"
-    },
-    {
-      "id": "5245687",
-      "time": "2026-11-29 19:26:31",
-      "tags": [
-        "其他"
-      ],
-      "text": "【趙龍當選中共福建省委書記】中國共產黨福建省第十二屆委員會第一次全體會議11月29日選舉趙龍為省委書記，郭寧寧（女）、林濤為省委副書記，當選為省委常委的還有張彥、吳偕林、史文斌、石好勇、秦海翔、徐青森、趙世通、趙增連、陳嶽峰。中國共產黨福建省第十二屆紀律檢查委員會第一次全體會議選舉史文斌為省紀委書記，陳鐵晗（女）、張嬌興、蘇文光、吳國順為省紀委副書記。（新華社）"
-    },
-    {
-      "id": "5245686",
-      "time": "2026-11-29 19:24:25",
-      "tags": [
-        "國際"
-      ],
-      "text": "【瑞士選民支援放寬武器出口，軍工企業迎來勝利】根據在週日官方資料公佈前的趨勢預測，瑞士選民有望投票支援放寬武器出口限制。此舉將為瑞士軍工企業帶來一場勝利，此前他們曾辯稱，獲得更廣泛的外國市場準入對於將生產線留在瑞士至關重要。這一結果也為議會此前批准的一項改革掃清了障礙，而反對派曾試圖透過全民公投來挑戰該法案。根據新規，瑞士製造商將能夠向36個以西方國家為主的國家出售武器，即使這些國家正處於武裝衝突中。這一舉措放鬆了源於瑞士傳統中立原則的限制。該名單包括美國、大多數歐洲國家、日本、澳大利亞和阿根廷。"
-    },
-    {
-      "id": "5245685",
-      "time": "2026-11-29 19:23:59",
-      "tags": [
-        "觀點"
-      ],
-      "text": "【中信證券：以槓鈴中段非AI穩健回報組合打底，靜待AI反彈】中信證券研報表示，建議組合上延續槓鈴中段“行業分散、聚焦ROE拐點龍頭”的配置思路：1、底倉配置以非AI、非金融的槓鈴中段穩健回報龍頭為主，構建相應組合重點覆蓋化工、創新藥與連鎖藥房、航運物流與快遞、高階工控海纜與核心元器件、智慧硬體出海、韌性細分消費六條線索；2、科技板塊，建議迴避漲價鏈與高融資邊緣的小票，底倉保留晶圓廠、半導體裝置、核心光模組等依靠量驅動的核心標的，耐心等“傑文斯悖論”的重啟與年初業績指引季觸發AI反撲；3、廣義出海縮圈至船舶與白電龍頭，傳統消費出口鏈需要等明年上半年低油價傳導驗證；4、A股部分白酒龍頭、乳製品以及恒生消費等內需品種作為紅利以外的階段性防禦配置選擇。活躍資金可能還會在題材中反覆，量化多頭資金的贖回也是緩慢的程序，預計小微盤高估值股票的出清是較為漫長的過程，建議繼續規避微盤與高槓杆題材。"
-    },
-    {
-      "id": "5245684",
-      "time": "2026-11-29 19:17:24",
-      "tags": [
-        "公司"
-      ],
-      "text": "【首創環保中標靈璧縣地下水汙染防控與綜合整治EPC專案】11月29日訊息，近日，安徽省宿州市靈璧縣生活垃圾填埋場地下水汙染防控與綜合整治工程（EPC）專案完成招標，北京首創環境科技有限公司作為聯合體牽頭方中標，中標金額9300餘萬元。該專案將統籌存量垃圾無害化處置、滲濾液全量消納和地下水汙染風險阻斷，為縣域水土複合汙染場地系統治理提供實踐樣本。"
-    },
-    {
-      "id": "5245683",
-      "time": "2026-11-29 19:15:05",
-      "tags": [
-        "其他"
-      ],
-      "text": "【東風著陸場將首次迎回外籍航天員 目前各項準備工作已就緒】11月29日，記者從酒泉衛星發射中心瞭解到，目前東風著陸場各項準備工作已經就緒，將於近日迎接張志遠、黎家盈、穆罕默德·齊尚·阿里3名航天員乘神舟二十三號載人飛船返回。（新華社）"
-    },
-    {
-      "id": "5245682",
-      "time": "2026-11-29 19:12:39",
-      "tags": [
-        "其他"
-      ],
-      "text": "民調顯示瑞士選民支援放寬武器出口規定。"
-    },
-    {
-      "id": "5245681",
-      "time": "2026-11-29 19:07:14",
-      "tags": [
-        "公司"
-      ],
-      "text": "市場訊息：三星爭奪伺服器代工訂單：瞄準2奈米制程。"
-    },
-    {
-      "id": "5245680",
-      "time": "2026-11-29 19:06:48",
-      "tags": [
-        "其他"
-      ],
-      "text": "【一汽解放：將舉行11月新能源單月銷售突破萬輛儀式】據一汽解放訊息，11月30日，將舉行一汽解放11月新能源單月銷售突破萬輛儀式暨單月第10000輛車發車儀式。"
-    },
-    {
-      "id": "5245679",
-      "time": "2026-11-29 19:02:05",
-      "tags": [
-        "其他"
-      ],
-      "text": "SRF尚未就放寬武器出口計劃形成趨勢。"
-    },
-    {
-      "id": "5245678",
-      "time": "2026-11-29 19:01:28",
-      "tags": [
-        "其他"
-      ],
-      "text": "瑞士選民否決針對雙收入夫婦的稅收提案。"
-    },
-    {
-      "id": "5245677",
-      "time": "2026-11-29 19:00:51",
-      "tags": [
-        "其他"
-      ],
-      "text": "瑞士選民將否決透過提高增值稅為養老金融資的提案。"
-    },
-    {
-      "id": "5245676",
-      "time": "2026-11-29 18:58:14",
-      "tags": [
-        "國際"
-      ],
-      "text": "俄羅斯任命的盧甘斯克地區負責人稱，烏克蘭襲擊該地區造成兩人死亡。"
-    },
-    {
-      "id": "5245675",
-      "time": "2026-11-29 18:53:27",
-      "tags": [
-        "其他"
-      ],
-      "text": "【新型浮動費率基金已達200只 首批產品業績分化明顯】近日，全市場新型浮動費率基金數量正式達到200只，迎來新的里程碑。自2025年5月新型浮動費率基金面世以來，這一創新產品在近一年多時間迎來了數量、規模、發行主體的全面擴容，但業績分化也隨之大幅拉開，首批26只新型浮動費率基金的收益率首尾相差超100個百分點。值得關注的是，部分基金憑藉重倉科技獲得較高超額收益，卻也經歷了淨值腰斬，另有基金經理仍然堅守均衡配置的投資風格，獲得了相對穩健的持有體驗。如何區分階段性市場風格紅利與長期主動管理能力，兼顧超額收益激勵與風險約束，成為浮動費率改革進一步深化的重要課題。"
-    },
-    {
-      "id": "5245674",
-      "time": "2026-11-29 18:51:01",
-      "tags": [
-        "公司",
-        "市場",
-        "焦點",
-        "國際"
-      ],
-      "text": "【韓國金融機構同意向10.76萬億韓元穩市基金繳款】韓國金融機構已就繳納此前承諾的10.76萬億韓元出資款達成共識，並決定啟動資金催繳程式（Capital Call）。報道指出，韓國穩市基金投資管理委員會29日在首爾召開會議，約20名金融業代表出席，包括韓國五大金融控股集團副行長級別人士、未來資產證券、三星生命及前韓國國民年金公團基金管理本部負責人姜冕旭等。會議決定向此前承諾出資的機構發出繳款通知。會議還討論了基金啟動標準。2020年新冠疫情期間制定的投資指引規定，當韓國KOSPI指數跌破1500點時啟動基金。鑑於KOSPI指數較當時已有明顯上漲，相關機構認為有必要大幅上調啟動基準。一名金融控股集團人士表示，會議討論了修訂投資指引，但具體內容暫不公開，因為披露具體指數點位可能削弱基金的啟動效果。基金擴容問題並未列入29日會議議程。業內預計，相關討論將於11月30日舉行的金融業緊急檢查會議上展開。"
-    },
-    {
-      "id": "5245673",
-      "time": "2026-11-29 18:49:19",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列國防軍（IDF）：以色列國防軍與以色列國家安全總局（辛貝特）在加沙地帶擊斃了三名哈馬斯組織成員。"
-    },
-    {
-      "id": "5245672",
-      "time": "2026-11-29 18:47:57",
-      "tags": [
-        "國際"
-      ],
-      "text": "【印尼中爪哇省發生山體滑坡 已致4人死亡】據印度尼西亞搜救部門29日訊息，印尼中爪哇省班加內加拉縣多個村莊發生山體滑坡災害，已致4人死亡、2人失蹤。初步統計顯示，災害已造成超過1000名居民受災。目前，當地多個部門正聯合開展搜救及救災工作。 (央視新聞)"
-    },
-    {
-      "id": "5245671",
-      "time": "2026-11-29 18:47:24",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭武裝部隊：“燃料未能送達目的地”：烏克蘭國防軍打擊布良斯克地區油罐車及頓巴斯佔領區倉庫。"
-    },
-    {
-      "id": "5245670",
-      "time": "2026-11-29 18:46:22",
-      "tags": [
-        "公司"
-      ],
-      "text": "【香港一物流公司倉庫發生火災 火警升為三級】香港警方29日向新華社記者證實，位於新界的一家物流公司鐵皮倉庫當天下午發生火災，多人報案。目前暫未接獲人員受傷及疏散報告。據瞭解，火警於下午5時53分升為三級。消防人員正進行灌救。警方表示，起火倉庫內堆放物品情況尚不明確，起火原因有待進一步調查。（新華社）"
-    },
-    {
-      "id": "5245668",
-      "time": "2026-11-29 18:44:10",
-      "tags": [
-        "公司"
-      ],
-      "text": "【娃哈哈下沙基地多條生產線暫停，知情人士：娃小宗產品未進入生產階段】11月29日，據報道，位於杭州市錢塘區下沙經濟開發區的杭州娃哈哈集團有限公司下沙基地多條生產線於11月13日左右開始陸續停工，有知情人士稱停產或與原材料供應有關。公開資訊顯示，下沙基地是娃哈哈集團規模較大、生產品種最多的生產基地之一。知情人士透露，隸屬浙江杭州的生產基地共三個，分別為下沙基地、海寧基地和橋南基地。下沙基地是娃哈哈生產基地中很重要的基地。目前，有宏勝飲料集團有限公司對娃哈哈與KELLYONE兩個品牌並行經營，同時還在持續申請新的商標。"
-    },
-    {
-      "id": "5245667",
-      "time": "2026-11-29 18:43:24",
-      "tags": [
-        "焦點",
-        "國際"
-      ],
-      "text": "韓國金融界29日達成共識，將向此前已承諾的10.76萬億韓元規模的證券市場穩定基金繳納出資款。"
-    },
-    {
-      "id": "5245666",
-      "time": "2026-11-29 18:37:04",
-      "tags": [
-        "公司"
-      ],
-      "text": "合肥優艾智合機器人股份有限公司更新聆訊後資料集，意味著該公司港交所IPO透過聆訊。"
-    },
-    {
-      "id": "5245665",
-      "time": "2026-11-29 18:32:33",
-      "tags": [
-        "國際"
-      ],
-      "text": "【國家能源局負責人會見非洲三國能源部門負責人】11月26日，中國國家能源局副局長汪劍波在青島分別會見來華出席第四屆“一帶一路”能源部長會議的南蘇丹石油部部長阿沃•丹尼爾•莊，蘇丹能源和石油部部長穆塔西姆•易卜拉欣•艾哈邁德，茅利塔尼亞能源與石油部秘書長塔爾•西德•艾勒穆斯塔夫。汪劍波表示，中方願與各方加強能源領域溝通協調，支援企業按照市場化原則參與相關領域合作，共同推動雙方能源合作取得新進展。三國代表均表示，中方是其重要能源合作伙伴，願與中方加強在油氣、電力、可再生能源等領域務實合作，共同惠及雙方人民。中國國家能源局油氣司、國際司負責同志參加會見。"
-    },
-    {
-      "id": "5245664",
-      "time": "2026-11-29 18:27:45",
-      "tags": [
-        "其他"
-      ],
-      "text": "【莫高義當選中共雲南省委書記】中共雲南省第十二屆委員會第一次全體會議11月29日選舉莫高義為省委書記，劉奇凡、劉洪建為省委副書記，當選為省委常委的還有陳春平、趙月霞（女）、曾豔（女）、黃禕、李保俊、徐浩、袁方、王進健、李慶元。 中共雲南省第十二屆紀委第一次全體會議選舉黃禕為省紀委書記，周航、方誌鳴（女）、彭海寶、王治安為省紀委副書記。（新華社）"
-    },
-    {
-      "id": "5245663",
-      "time": "2026-11-29 18:26:11",
-      "tags": [
-        "國際"
-      ],
-      "text": "【俄軍稱摧毀三套烏克蘭“海王星”導彈系統發射裝置】俄羅斯國防部表示，俄羅斯武裝部隊摧毀了三套烏克蘭“海王星”反艦導彈系統的發射裝置，並對烏克蘭146個區域的各類軍事設施實施了打擊。俄國防部補充說，俄武裝部隊還對146個區域的“無人機裝配車間、儲存和發射陣地、軍用機場，以及烏克蘭武裝部隊和外國僱傭兵的臨時駐紮點”實施了打擊。"
-    },
-    {
-      "id": "5245662",
-      "time": "2026-11-29 18:24:21",
-      "tags": [
-        "其他"
-      ],
-      "text": "【空天光子8臺星載光纖放大器隨星入軌】11月29日11時53分，長征六號丙遙三運載火箭在太原衛星發射中心發射升空，將天基雲技術驗證01星、02星，中科衛星12星、13星共4顆衛星送入預定軌道，飛行試驗任務取得圓滿成功。記者從……獲悉，該衛星星間鐳射通訊終端配套的8臺星載光纖放大器由西安空天光子自主研製，將隨終端在軌開展星間、星地高速鐳射通訊試驗驗證。本次搭載的星載發射光纖放大器，是衛星鐳射通訊終端發射鏈路的核心部元件，面向低軌衛星複雜空間環境，產品針對性完成抗空間輻照等設計，滿足商業衛星星座批次配套需求。"
-    },
-    {
-      "id": "5245661",
-      "time": "2026-11-29 18:23:09",
-      "tags": [
-        "國際"
-      ],
-      "text": "【內塔尼亞胡與埃森科特結束組閣會談 持續約兩小時】總檯記者獲悉，當地時間29日，以色列看守政府總理內塔尼亞胡與受命組建新政府的正直黨領導人埃森科特，在特拉維夫的以色列國防軍總部舉行組閣會談，會談時長約兩小時，目前會談已經結束。截至目前，雙方尚未公佈會談具體成果。（央視新聞）"
-    },
-    {
-      "id": "5245660",
-      "time": "2026-11-29 18:22:46",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特領導的聯盟發言人：亞丁是“紅線”，聯盟將不惜一切代價保護亞丁。"
-    },
-    {
-      "id": "5245659",
-      "time": "2026-11-29 18:22:37",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特領導的聯軍發言人表示：葉門軍方承認指揮存在漏洞，我們希望他們能夠修復。"
-    },
-    {
-      "id": "5245658",
-      "time": "2026-11-29 18:22:30",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特領導的聯軍發言人表示，沙烏地阿拉伯並不缺乏攔截器，有能力自衛。"
-    },
-    {
-      "id": "5245657",
-      "time": "2026-11-29 18:22:22",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特領導的聯軍發言人圖爾基·馬利基表示，如果胡塞武裝同意和平政治路線圖，戰爭明天就能結束。"
-    },
-    {
-      "id": "5245656",
-      "time": "2026-11-29 18:19:53",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗稱兩艘油輪在霍爾木茲海峽發生爆炸】當地時間29日，伊朗伊斯蘭革命衛隊海軍表示，當天清晨，兩艘油輪在霍爾木茲海峽南部海域觸雷爆炸並燃起大火。這兩艘油輪當時違反了伊朗的相關警告，正行駛在未經授權且非法的航線上。其中一艘為載有超過200萬桶原油的超級油輪，在海塞卜港以北海域觸雷爆炸。另一艘油輪則在位於該水道東段區域駛離霍爾木茲海峽時觸雷，隨後起火。（央視新聞）"
-    },
-    {
-      "id": "5245655",
-      "time": "2026-11-29 18:18:25",
-      "tags": [
-        "其他"
-      ],
-      "text": "【吞吐量超億噸 運河岸邊崛起內陸港】初冬時節，在京杭大運河山東濟寧段龍拱港，一臺臺高大的岸橋精準起落，無人駕駛集卡載著集裝箱往來穿梭，偌大的港區機器轟鳴，裝卸區內卻鮮見碼頭工人。宋文慶的轉變，折射出這座資源型城市的轉型發展。濟寧曾是山東重要的能源基地，然而隨著煤炭資源枯竭，資源型城市如何實現高質量發展，一度困擾著這座城市。濟寧選擇將目光投向內河航運業。如今，濟寧市將現代港航物流產業作為區域經濟高質量發展的重要突破口，今年1至10月，全市港口貨物吞吐量達1.14億噸，同比增長18.7%；集裝箱運輸量達53.2萬標箱，同比增長32%。（新華社）"
-    },
-    {
-      "id": "5245654",
-      "time": "2026-11-29 18:14:34",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "土耳其央行行長卡拉漢表示，家庭對里拉的需求尤為重要。"
-    },
-    {
-      "id": "5245653",
-      "time": "2026-11-29 18:13:36",
-      "tags": [
-        "其他"
-      ],
-      "text": "【新一屆湖南省委常委選舉產生】11月29日下午，中國共產黨湖南省第十三屆委員會第一次全體會議在長沙舉行。王志軍受省第十三次黨代會主席團委託主持會議。新一屆省委委員、省委候補委員出席會議；新一屆省紀委委員列席會議。全會以無記名投票方式，選舉王志軍、謝衛江、靳偉、魏建鋒、王道席、劉紅兵、郭靈計、王俊壽、陳競、餘紅勝、胡賀波、劉濤12位同志為中共湖南省第十三屆委員會常務委員會委員；選舉王志軍為省委書記，謝衛江、靳偉為省委副書記。（澎湃）"
-    },
-    {
-      "id": "5245652",
-      "time": "2026-11-29 18:13:00",
-      "tags": [
-        "央行",
-        "市場"
-      ],
-      "text": "土耳其央行行長卡拉漢表示，金價下跌和全球資金流動衝擊了外匯儲備。"
-    },
-    {
-      "id": "5245651",
-      "time": "2026-11-29 18:11:31",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "土耳其央行行長表示，里拉需求依然強勁。"
-    },
-    {
-      "id": "5245650",
-      "time": "2026-11-29 18:08:17",
-      "tags": [
-        "公司"
-      ],
-      "text": "【張朝陽談“關注流”：像“織毛衣”一樣去中心化，不依賴演算法推薦】2026關注流舞蹈盛典上，搜狐創始人、董事局主席兼執行長張朝陽表示，“關注流”是搜狐深耕真人社交賽道的戰略級產品，堅持以社交分發為核心，在行業普遍追逐演算法風口的當下，走出了一條差異化的發展路徑。“我們的‘關注流’發展像織毛衣一樣，它是去中心化的，是網狀，不是演算法推薦。”張朝陽以“織毛衣”比喻“關注流”的整體成長邏輯，需要仔細打磨、一點點積累。據他介紹，經過多年深耕，“關注流”已在多個垂類圈層建立起行業級影響力，其中翻跳、漢服國風是平臺最核心的兩大賽道。其中“翻跳”賽道僅用四年時間就已經成長為國內頂級平臺。（新浪科技）"
-    },
-    {
-      "id": "5245649",
-      "time": "2026-11-29 18:03:48",
-      "tags": [
-        "國際"
-      ],
-      "text": "【代表稱，歐佩克+將在2027年初維持原油產量配額不變】據兩名要求匿名的代表透露，歐佩克+（OPEC+）已達成原則性協議，將在第一季度維持原油產量配額不變。沙烏地阿拉伯及其合作伙伴定於週日晚些時候透過一系列線上會議批准該計劃。受伊朗戰爭持續帶來的干擾影響，原油市場的前景依然不明朗。與此同時，石油輸出國組織及其合作伙伴正在敲定一項備受爭議的外部評估，以核實各成員國在技術上的最大產油量。凍結配額的決定表明，儘管近期波斯灣出口國的石油流量已成功恢復至戰前水平，但美伊衝突仍在持續制約著這些國家的出口。由於該聯盟的大多數成員國目前都在滿負荷生產，這項協議不太可能對實際供應產生太大影響。與此同時，各方對一項為期一年的外部產能評估結果存在分歧，伊拉克拒絕了該評估為其設定的產量上限。此前，正是對歐佩克+產量上限的不滿，促使阿聯酋在今年早些時候退出了該聯盟。"
-    },
-    {
-      "id": "5245648",
-      "time": "2026-11-29 17:59:29",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特領導的聯盟稱，其正在對胡塞武裝襲擊平民的行為採取軍事回應。"
-    },
-    {
-      "id": "5245647",
-      "time": "2026-11-29 17:51:58",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗革命衛隊：兩艘違規油輪在霍爾木茲海峽南部航道爆炸並引發大火。"
-    },
-    {
-      "id": "5245646",
-      "time": "2026-11-29 17:49:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "【英媒：中國採用市場化機制賦能綠色能源轉型】英國《金融時報》網站11月29日發表專題文章認為，中國持續數十年推進全國統一電力市場建設，這一程序不僅將對全球氣候治理產生深遠影響，還有助於提升中國製造業和人工智慧資料中心的競爭力。（央視新聞）"
-    },
-    {
-      "id": "5245645",
-      "time": "2026-11-29 17:44:28",
-      "tags": [
-        "其他"
-      ],
-      "text": "IEA署長比羅爾表示，羅斯班克油田對英國而言不會成為改變遊戲規則的因素。"
-    },
-    {
-      "id": "5245644",
-      "time": "2026-11-29 17:41:01",
-      "tags": [
-        "公司"
-      ],
-      "text": "【廣東品勝電子股份有限公司召回部分PISEN牌移動電源】據廣東深圳市場監督管理局網站訊息，日前，廣東品勝電子股份有限公司按照《消費品召回管理暫行規定》的要求，主動向深圳市市場監督管理局報告了召回計劃，將自即日起，召回2025年5月1日至2026年7月31日期間製造的部分PISEN牌移動電源（型號TP-D114，生產批次為202509101，涉及數量為708個；型號TP-D133，生產批次為202505101，涉及數量為3175個；型號TP-D151，生產批次為202602101，涉及數量為1418個；型號TP-D168，生產批次為202605101，涉及數量為1519個；型號TP-D156，生產批次為202511101，涉及數量為1075個；型號KC-DY08，生產批次為202607VMI，涉及數量為3965個），六款產品共計11860個。"
-    },
-    {
-      "id": "5245643",
-      "time": "2026-11-29 17:39:13",
-      "tags": [
-        "其他"
-      ],
-      "text": "【胡塞武裝稱沙特聯軍襲擊葉門荷臺達省港口】薩那訊息：據葉門胡塞武裝控制的媒體29日報道，沙烏地阿拉伯主導的多國聯軍當天對葉門荷臺達省伊薩角港發動襲擊。(新華社)"
-    },
-    {
-      "id": "5245642",
-      "time": "2026-11-29 17:37:19",
-      "tags": [
-        "其他",
-        "焦點"
-      ],
-      "text": "代表稱，歐佩克+（OPEC+）將把現行產量配額維持不變至第一季度。"
-    },
-    {
-      "id": "5245641",
-      "time": "2026-11-29 17:35:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "【香港舉行2026年度勳銜頒授典禮】香港2026年度勳銜頒授典禮28日和29日在香港禮賓府宴會廳舉行。香港特區行政長官李家超在典禮上頒授勳銜及獎狀予出席的受勳人士。（新華社）"
-    },
-    {
-      "id": "5245640",
-      "time": "2026-11-29 17:30:47",
-      "tags": [
-        "其他"
-      ],
-      "text": "【擔憂厄爾尼諾影響 紐西蘭奶農提前做準備】隨著南半球夏季臨近，厄爾尼諾現象可能給紐西蘭乳業帶來的影響受到當地業界關注。業內人士表示，如果紐西蘭乳製品產區遭遇極端天氣，牛奶產量可能發生變化，進而給國際乳製品市場供應帶來不確定性。總檯記者日前在紐西蘭北島西海岸採訪時瞭解到，當地奶農正採取多種措施，應對可能出現的極端天氣。（央視新聞）"
-    },
-    {
-      "id": "5245639",
-      "time": "2026-11-29 17:28:48",
-      "tags": [
-        "其他"
-      ],
-      "text": "【首次擔任領跑員，榮耀機器人亮相2026高百接力賽總決賽】2026高百接力賽總決賽在上海開跑，賽事首次引入人形機器人擔任領跑員。榮耀自研高效能機器人閃電在決勝組帶領全國80餘所高校千餘名學子完成競速；通用機器人元氣仔現場與選手互動，並參與頒獎環節。榮耀機器人閃電曾以50分26秒獲第二屆北京亦莊人形機器人半程馬拉松賽冠軍，並打破人類半馬世界紀錄。其搭載自研高動態運動系統，具備自主感知導航能力；同時採用與榮耀消費電子同源的能效管理、液冷熱管理和輕量化結構，以支撐高負荷工況下的動力輸出與長效續航。（新浪科技）"
-    },
-    {
-      "id": "5245638",
-      "time": "2026-11-29 17:26:38",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "【德黑蘭股市綜合指數首次突破900萬點關口】當地時間11月29日，伊朗德黑蘭證券交易所綜合指數（TEDPIX）首次突破900萬點關口，創下歷史新高。當天德黑蘭股市開盤後迅速走高，綜合指數大幅上漲。當地時間上午9時54分，該指數報9074618點，較前一交易日上漲175260點，漲幅約1.97%。此前，該指數於11月28日報收8899358點。與此同時，德黑蘭股市等權重指數上漲33327點，至2702318點，漲幅約1.25%。"
-    },
-    {
-      "id": "5245637",
-      "time": "2026-11-29 17:24:38",
-      "tags": [
-        "公司"
-      ],
-      "text": "【湖北成立聯合調查組 對公安縣丹水河受汙染情況展開調查】今天，總檯《每週質量報告》曝光了湖北荊州公安縣青吉工業園區企業利用雨水管網偷排汙水，導致長江支流東清河的一條主要河渠——丹水河，這個主要承擔沿線農業灌溉和排澇功能的河渠遭受汙染，致使魚蝦盡死、秧苗遭殃、村民多次投訴卻缺乏監管的問題。聯合工作組到達現場後，第一時間商請荊州生態環境監測中心對相關點位開展采樣監測；隨後會同記者及專家對荊州瑞東醫藥科技有限公司進行現場檢查。因該企業生產原料中含甲苯，且10月18日暗訪時廠外溝渠曾檢出甲苯，現場組重點檢查了汙水處理設施、應急池、雨水收集池和管網執行情況。檢查中發現一輛運輸罐車正在裝載該企業生產廢水母液，該母液屬於危險廢物，擬運往河南平頂山處置；現場已對該車予以扣押，對駕駛員開展詢問並製作筆錄。目前企業負責人已承認存在汙水直排行為，取樣監測和調查取證工作正在同步推進，監測結果出具後將依法依規作出處理。（央視新聞）"
-    },
-    {
-      "id": "5245636",
-      "time": "2026-11-29 17:22:05",
-      "tags": [
-        "其他"
-      ],
-      "text": "【中國海警位中國黃巖島領海及周邊區域執法巡查】據央視新聞，11月29日，中國海警位中國黃巖島領海及周邊區域開展執法巡查。11月份以來，中國海警持續加強黃巖島領海及周邊區域執法巡查，依法依規處置非法侵權船隻，進一步強化有關海域管控，堅決維護國家領土主權和海洋權益。"
-    },
-    {
-      "id": "5245635",
-      "time": "2026-11-29 17:20:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "【廣西柳州：今年已立案涉鳥刑事案件81起 抓獲107人】11月29日，記者從柳州市林業和園林局獲悉，今年以來，當地統籌開展“清風行動2026”“網盾行動”“平安原野”等專項執法，從嚴打擊涉候鳥非法獵捕、交易等違法犯罪行為，截至11月28日，全市公安機關共立案涉鳥刑事案件81起，破案75起，抓獲犯罪嫌疑人107人。（央視新聞）"
-    },
-    {
-      "id": "5245634",
-      "time": "2026-11-29 17:19:26",
-      "tags": [
-        "其他"
-      ],
-      "text": "胡塞武裝稱，沙烏地阿拉伯襲擊了葉門荷臺達省的拉斯伊薩港。"
-    },
-    {
-      "id": "5245633",
-      "time": "2026-11-29 17:17:14",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特襲擊葉門薩那居民區，造成7人受傷，其中5人為兒童。"
-    },
-    {
-      "id": "5245632",
-      "time": "2026-11-29 17:16:45",
-      "tags": [
-        "其他",
-        "焦點"
-      ],
-      "text": "葉門胡塞武裝稱，吉達港和紅海沿岸的所有沙特港口將成為其部隊的打擊目標，以回應沙特對拉斯伊薩港的襲擊。"
-    },
-    {
-      "id": "5245631",
-      "time": "2026-11-29 17:16:40",
-      "tags": [
-        "公司"
-      ],
-      "text": "葉門胡塞武裝呼籲工人立即撤離沙特紅海港口，並敦促航運公司將其船隻駛離港口。"
-    },
-    {
-      "id": "5245630",
-      "time": "2026-11-29 17:15:06",
-      "tags": [
-        "其他"
-      ],
-      "text": "【中國人民解放軍南部戰區位中國黃巖島領海領空及周邊區域組織戰備警巡】據“南部戰區”微信公眾號，11月29日，中國人民解放軍南部戰區組織海空兵力位中國黃巖島領海領空及周邊海空域開展戰備警巡。黃巖島是中國固有領土。11月份以來，戰區部隊組織海空兵力持續加強黃巖島領海周邊海空域巡邏警戒，進一步強化有關海空域管控力度，有力有效應對各類侵權挑釁行徑，堅決捍衛國家主權安全，堅定維護南海地區和平穩定。"
-    },
-    {
-      "id": "5245629",
-      "time": "2026-11-29 17:10:40",
-      "tags": [
-        "國際"
-      ],
-      "text": "【俄國防部：俄軍一夜擊落1017架烏克蘭無人機】據法新社報道，俄羅斯國防部29日通報稱，俄防空部隊一夜之間在包括莫斯科在內的十多個地區擊落1017架烏克蘭無人機。（環球網）"
-    },
-    {
-      "id": "5245628",
-      "time": "2026-11-29 17:09:36",
-      "tags": [
-        "公司"
-      ],
-      "text": "【信宇人：累計回購股份比例達1.39% 回購金額1778.21萬元】信宇人公告稱，公司回購股份方案經調整後，回購資金總額為3000萬元-6000萬元，回購價格不超過24.00元/股，回購用途為維護公司價值及股東權益，實施期限為2026年10月20日至2027年1月19日。截至2026年11月25日，公司透過集中競價方式累計回購股份136.15萬股，佔總股本比例為1.3927%，回購價格區間為11.950元/股-15.396元/股，累計支付資金1778.21萬元。"
-    },
-    {
-      "id": "5245627",
-      "time": "2026-11-29 17:06:08",
-      "tags": [
-        "公司",
-        "市場",
-        "國際"
-      ],
-      "text": "【美國50ETF匯添富：因交易價格溢價 11月30日起臨時停牌】美國50ETF匯添富公告稱，本基金二級市場交易價格明顯高於基金份額參考淨值，出現較大幅度溢價。2026年11月27日，本基金二級市場收盤價為1.613元，收盤時基金份額參考淨值為1.4257元。為保護投資者利益，本基金將於2026年11月30日開市起停牌，自當日10:30起復牌，停牌期間贖回業務照常辦理。若當日溢價幅度未有效回落，本基金有權申請盤中臨時停牌、延長停牌時間及連續停牌等措施。"
-    },
-    {
-      "id": "5245626",
-      "time": "2026-11-29 17:06:03",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "【納指ETF嘉實：因二級市場價格溢價 11月30日臨停後復牌】納指ETF嘉實公告稱，基金二級市場交易價格明顯高於基金份額參考淨值，出現較大幅度溢價。2026年11月27日，基金二級市場收盤價為2.019元，收盤時基金份額參考淨值為1.6351元。基金將於2026年11月30日開市起停牌，當日10:30起復牌，停牌期間贖回業務照常辦理。若當日溢價幅度未有效回落，基金有權申請盤中臨時停牌、延長停牌時間及連續停牌等措施。"
-    },
-    {
-      "id": "5245625",
-      "time": "2026-11-29 17:01:38",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特領導的聯軍發言人稱，為安全起見，呼籲平民撤離葉門拉薩伊薩港。"
-    },
-    {
-      "id": "5245624",
-      "time": "2026-11-29 16:59:28",
-      "tags": [
-        "國際"
-      ],
-      "text": "【韓國總統李在明：改善市場基本面至關重要】韓國總統李在明週日表示，加強市場基本面至關重要，但他懷疑考慮到市場的總規模，該國的股市穩定基金能否產生實質性效果。李在明是在一次徒步活動上作出上述表態的。他表示，該基金能夠為市場情緒提供短期支援。李在明表示，他依然認為該國的房地產市場估值過高，並警告該領域是一顆“定時炸彈”。他補充說，核心地區的房價正在下降至令人驚訝的水平。關於公共機構向地方搬遷一事，李在明表示相關討論仍在進行中。"
-    },
-    {
-      "id": "5245623",
-      "time": "2026-11-29 16:58:39",
-      "tags": [
-        "國際"
-      ],
-      "text": "宜家計劃未來五年在印度實現產量翻番。"
-    },
-    {
-      "id": "5245622",
-      "time": "2026-11-29 16:49:14",
-      "tags": [
-        "國際"
-      ],
-      "text": "利比亞國民軍政府外交部長稱，在烏克蘭武裝部隊襲擊班加西港後，利比亞已向聯合國和安理會提出申訴。"
-    },
-    {
-      "id": "5245621",
-      "time": "2026-11-29 16:46:06",
-      "tags": [
-        "其他"
-      ],
-      "text": "【我國首個核電設計“源頭工具”釋出】我國核電領域首個自主可控的三維工廠設計軟體——“核樞龍宸”今天（29日）正式釋出。要知道，一座百萬千瓦級核電機組背後，是上千人的研發設計團隊，資料的一致性容不得半點差錯。而有了這套軟體，標誌著我國擁有了核電站設計的“源頭工具”，更在底層圖形技術、專業設計效率、資料資產繼承等多個維度實現關鍵突破。（央視新聞）"
-    },
-    {
-      "id": "5245620",
-      "time": "2026-11-29 16:42:39",
-      "tags": [
-        "公司"
-      ],
-      "text": "【慧博雲通：重組標的原實控人相關風險已消除】慧博雲通公告稱，公司發行股份購買寶德計算65.47%股份並募集配套資金暨關聯交易事項收到深交所稽核中心意見落實函，中介機構就相關事項出具專項核查意見。截至核查意見出具日，寶德計算原實控人已轉讓全部持股、完全退出公司治理，非經營性資金佔用已清理完畢，其行政處罰事項與寶德計算無關，寶德計算不存在相關連帶責任或公司治理風險。2025年10月控制權變更後，寶德計算治理及內控持續完善，2026年1-9月營收108.41億元，同比增長112%，扣非歸母淨利潤3.23億元，同比扭虧為盈。"
-    },
-    {
-      "id": "5245619",
-      "time": "2026-11-29 16:42:33",
-      "tags": [
-        "公司"
-      ],
-      "text": "【慧博雲通：回覆深交所重組稽核中心意見落實函】慧博雲通公告稱，公司就深交所下發的發行股份購買資產並募集配套資金申請的稽核中心意見落實函進行逐項回覆並修訂重組報告書等相關檔案。回覆顯示，本次交易標的資產寶德計算不存在涉及原實控人的公司治理、承擔連帶責任等風險，原實控人非經營性資金佔用已清理完畢，新實控人入主後內控改善成效顯著。寶德計算2026年1-9月營收108.41億元，同比增長112%；扣非歸母淨利潤約3.23億元，同比扭虧為盈。"
-    },
-    {
-      "id": "5245618",
-      "time": "2026-11-29 16:40:50",
-      "tags": [
-        "公司"
-      ],
-      "text": "【大智慧：上交所終止湘財股份換股吸收合併公司事項稽核】大智慧公告稱，公司此前審議透過撤回湘財股份換股吸收合併公司並募集配套資金暨關聯交易申請的議案，湘財股份、公司及雙方獨立財務顧問均向上交所提交了該交易的申請檔案撤回申請。公司收到湘財股份通知，湘財股份已收到上交所決定，根據相關規則，上交所決定終止對本次換股吸收合併並募集配套資金暨關聯交易的稽核。"
-    },
-    {
-      "id": "5245617",
-      "time": "2026-11-29 16:40:29",
-      "tags": [
-        "公司"
-      ],
-      "text": "【湘財股份：上交所終止稽核其換股吸收合併大智慧事項】湘財股份(600095.SH)公告稱，公司收到上交所《關於終止對湘財股份有限公司換股吸收合併上海大智慧股份有限公司並募集配套資金暨關聯交易稽核的決定》，上交所決定終止對公司換股吸收合併大智慧並募集配套資金暨關聯交易的稽核。"
-    },
-    {
-      "id": "5245616",
-      "time": "2026-11-29 16:36:01",
-      "tags": [
-        "國際"
-      ],
-      "text": "【艾森科特與內塔尼亞胡面談組閣可能性】據以色列媒體29日報道，以色列正直黨領導人艾森科特當天與看守政府總理內塔尼亞胡在特拉維夫會面，就組建聯合政府的可能性進行談判。（新華社）"
-    },
-    {
-      "id": "5245615",
-      "time": "2026-11-29 16:32:40",
-      "tags": [
-        "觀點"
-      ],
-      "text": "【華夏基金陽琨：穩市機制與資本市場改革並進，堅定看好A股中長期投資價值】華夏基金副總經理、投資總監陽琨29日在接受記者採訪時表示，今年下半年，受到全球主要經濟體貨幣政策轉向、美債收益率大幅波動、地緣政治因素不確定性增加等各類因素影響，A股市場出現了較為明顯的波動。隨著穩市機制逐步建立，逆週期政策持續加碼，企業盈利能力改善得到進一步驗證，華夏基金堅定看好A股中長期投資價值。陽琨表示，華夏基金將貫徹落實會議部署，把長期投資理念貫穿投研、考核和持有人服務的各個環節。具體而言，要進一步落實長週期考核，持續提升投研和風險管理能力，立足企業的盈利質量、現金流和股東回報開展長期投資。同時，豐富寬基ETF等權益產品供給，為居民和中長期資金提供透明、低成本的配置工具。透過專業投資和持續服務，努力為持有人創造長期回報，也為資本市場平穩健康發展貢獻公募力量。"
-    },
-    {
-      "id": "5245614",
-      "time": "2026-11-29 16:26:39",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗伊斯蘭革命衛隊推出新型無人機】伊朗伊斯蘭革命衛隊航空航天部隊推出三款新型無人機。其中一款用於防空任務，另外兩款為自殺式無人機，專為近距離打擊敵方目標而設計。革命衛隊稱，該三款無人機能夠滿足地面戰術部隊在防空方面的多項需求，有效應對當前近距離作戰中日益增長的微型無人機威脅。 (CCTV國際時訊)"
-    },
-    {
-      "id": "5245613",
-      "time": "2026-11-29 16:26:29",
-      "tags": [
-        "國際"
-      ],
-      "text": "【內塔尼亞胡律師團隊同意就結束貪腐案審判展開對話】當地時間29日，以色列看守政府總理內塔尼亞胡的律師團隊發表宣告，稱同意在以色列總統赫爾佐格的斡旋下前往總統府展開對話，以期儘快結束針對內塔尼亞胡的貪腐案審判。 其律師團隊在宣告中表示，鑑於主審法官此前就該案審理情況作出的表態，這場持續多年的審判應當儘快結束，辯護團隊將應邀出席在總統府舉行的會晤。當天早些時候，赫爾佐格邀請以色列總檢察長與內塔尼亞胡的辯護團隊在總統府的主持下開展實質性對話，尋求達成協議以結束審判。  （央視新聞）"
-    },
-    {
-      "id": "5245612",
-      "time": "2026-11-29 16:26:10",
-      "tags": [
-        "其他"
-      ],
-      "text": "英美菸草（BAT）旗下部門或將透過大宗交易出售ITC酒店股權。"
-    },
-    {
-      "id": "5245611",
-      "time": "2026-11-29 16:25:18",
-      "tags": [
-        "其他"
-      ],
-      "text": "【西班牙新一屆議會選舉開始投票】當地時間11月29日上午9時，西班牙新一屆議會選舉投票正式開始。此次選舉原定於2027年舉行。今年10月2日，西班牙政府提出的兩項住房問題緊急法令遭議會眾議院否決，執政黨與反對黨之間的政治僵局進一步加劇。西班牙首相佩德羅·桑切斯於10月5日宣佈提前舉行大選，議會隨後正式解散。（央視新聞）"
-    },
-    {
-      "id": "5245610",
-      "time": "2026-11-29 16:20:17",
-      "tags": [
-        "公司"
-      ],
-      "text": "【塞內加爾總統：塞中合作助力改善農村供水條件】法耶在坦巴昆達大區昆彭圖姆市舉行的儀式上致辭說，感謝中地海外集團等合作伙伴為塞內加爾發展提供支援，這是“塞內加爾與中國成功合作的成果”。（環球網）"
-    },
-    {
-      "id": "5245609",
-      "time": "2026-11-29 16:19:58",
-      "tags": [
-        "其他"
-      ],
-      "text": "【官方通報“丸子加工點生產環境髒亂”】11月29日，平遙縣市場監督管理局釋出情況通報：近日，媒體報道我縣一處丸子加工點生產環境髒亂、涉嫌無證加工問題。我局高度重視，第一時間聯合公安、屬地鄉鎮開展現場核查處置。經查，洪善鎮北長壽村某村民利用冬閒時段，在自家院內加工蘿蔔丸子，加工場所環境衛生不達標，未按規定辦理食品小作坊相關許可。經核查，其加工所用的麵粉、食用植物油等原料均來源合法，具備供貨方相關資質。目前，我局已依法責令該加工點停止生產經營，依法查封加工場所，對違法行為予以立案調查。後續將積極幫扶該村民規範生產，達到相關標準辦證驗收後加工生產，嚴把食品質量關。下一步，我局將在全縣範圍內深入排查食品小作坊生產過程、環境衛生、原輔料等環節，持續築牢食品安全防線。衷心感謝媒體和社會各界的監督與支援。如發現食品安全違法線索，可撥打12315進行舉報。"
-    },
-    {
-      "id": "5245608",
-      "time": "2026-11-29 16:15:55",
-      "tags": [
-        "其他"
-      ],
-      "text": "【強降雨持續 秘魯遭遇史無前例超強厄爾尼諾】受超強厄爾尼諾影響，秘魯近日遭遇強降雨並引發洪水，秘魯北部城市皮烏拉等多地街道和房屋遭洪水侵襲。28日，秘魯與厄瓜多邊境附近的通貝斯河漫堤，附近民居、學校和道路被洪水淹沒。據當地政府訊息，受連日強降雨影響，通貝斯河流量已遠超警戒值。河流漫堤引發洪水，導致附近農田和房屋大面積被淹，目前暫未造成人員傷亡。此外，秘魯文化部28日宣佈，強降雨導致秘魯北部的庫埃拉普古城建築面臨受損風險，將進入為期90天的緊急狀態。當地時間27日晚，秘魯總統藤森慶子在災區表示，皮烏拉地區一天內的降雨量就達到了往常一年的總量，另有一些地區一天的降雨量甚至達到兩年的總量。因此，這確實是一次史無前例的超強厄爾尼諾現象。截至目前，當地已有400人獲救。相關部門將持續開展搜救和排查工作。（央視新聞）"
-    },
-    {
-      "id": "5245607",
-      "time": "2026-11-29 16:14:15",
-      "tags": [
-        "公司"
-      ],
-      "text": "【ST西王：股票交易可能被實施退市風險警示】ST西王公告稱，公司因2025年度內部控制審計報告被出具否定意見，股票已於2026年4月30日起被實施其他風險警示。若2026年度財務報告內部控制再次被出具無法表示意見或否定意見的審計報告，公司股票交易將面臨被實施退市風險警示的風險。目前關聯方西王澱粉非經營性佔用資金已全部償還完畢，公司正推進內控整改，後續將在整改完成後申請撤銷風險警示。"
-    },
-    {
-      "id": "5245606",
-      "time": "2026-11-29 16:13:47",
-      "tags": [
-        "公司"
-      ],
-      "text": "【美盈森：深圳中院駁回歐陽宣及新天地撤裁申請】美盈森公告稱，深圳中院分別裁定駁回歐陽宣、西藏新天地投資合夥企業（有限合夥）撤銷深圳國際仲裁院(2018)深仲裁字第2269號仲裁裁決的申請，相關裁定為終審裁定。根據該仲裁裁決，歐陽宣、新天地應連帶向公司支付違約金、律師費等合計3027.54萬元，公司應向歐陽宣支付律師費15萬元。本次裁定預計對公司有一定正面影響，公司將積極推進仲裁裁決的執行程式。"
-    },
-    {
-      "id": "5245605",
-      "time": "2026-11-29 16:13:40",
-      "tags": [
-        "公司"
-      ],
-      "text": "【*ST步森：民間借貸糾紛一審勝訴 原告訴求被駁回】*ST步森公告稱，公司收到諸暨市人民法院就左愛華訴公司民間借貸糾紛一案的一審民事判決書，法院駁回原告左愛華全部訴訟請求，案件受理費20.66萬元由原告負擔。該案涉案金額3296.59萬元，其中本金2125萬元。該判決為一審判決，當事人若不服可在判決書送達之日起十五日內上訴，最終結果及對公司損益的影響仍存在不確定性。此外，公司發現原實控人王雅珠等人涉嫌犯罪線索，已移送公安機關，諸暨市公安局已對王雅珠等人職務侵佔一案立案偵查。"
-    },
-    {
-      "id": "5245604",
-      "time": "2026-11-29 16:13:33",
-      "tags": [
-        "公司"
-      ],
-      "text": "【華智數媒：擬接受控股股東擔保並提供反擔保】華智數媒公告稱，公司擬向寧波銀行杭州分行申請借款不超過1.70億元，每筆借款期限不超過1年。控股股東浙江易通傳媒投資有限公司擬為其中5000萬元借款提供連帶責任保證擔保，公司及控股子公司以實際接受的擔保金額向其提供反擔保，反擔保方式為連帶責任保證及相關資產收益權權利擔保。本次交易構成關聯交易，已經公司董事會審議透過，尚需提交股東會經非關聯股東審議透過。"
-    },
-    {
-      "id": "5245603",
-      "time": "2026-11-29 16:13:30",
-      "tags": [
-        "公司"
-      ],
-      "text": "【*ST步森：部分銀行賬戶解除凍結及新增凍結】*ST步森公告稱，公司及下屬公司部分銀行賬戶解除凍結，合計解除凍結金額198.62萬元，系相關合同糾紛、勞動爭議案件處理完成。同時公司及下屬公司新增銀行賬戶凍結，合計凍結金額70.84萬元，系公司與紹興奧龍紡織品有限公司合同糾紛案件導致。截至目前，公司（含子公司）合計銀行賬戶被凍結額度為151.50萬元，實際凍結金額為128.59萬元，佔2025年度經審計淨資產比例分別為3.56%、3.02%，本次凍結事項不會對公司資金週轉和正常經營活動產生重大影響。"
-    },
-    {
-      "id": "5245602",
-      "time": "2026-11-29 16:12:58",
-      "tags": [
-        "其他"
-      ],
-      "text": "【蔚來全新ES8完成第17萬臺新車交付】據蔚來訊息，11月29日，蔚來在澳門蔚來中心完成了第170000臺全新ES8交付。"
-    },
-    {
-      "id": "5245601",
-      "time": "2026-11-29 16:11:44",
-      "tags": [
-        "國際"
-      ],
-      "text": "內塔尼亞胡與艾森科特在以色列國防部總部的會晤開始。"
-    },
-    {
-      "id": "5245600",
-      "time": "2026-11-29 16:11:31",
-      "tags": [
-        "公司"
-      ],
-      "text": "【萬向德農：控股子公司擬向控股股東出售玉米種子】萬向德農公告稱，公司控股子公司德農種業擬向控股股東萬向三農出售759.79萬公斤玉米種子，交易對價8770.71萬元，以2026年9月30日為評估基準日的評估值為定價依據，評估增值率18.46%。本次交易構成關聯交易，具有權益性交易特徵，不影響上市公司合併當期營業收入及淨利潤，不構成重大資產重組，尚需提交公司股東會審議。"
-    },
-    {
-      "id": "5245599",
-      "time": "2026-11-29 16:11:15",
-      "tags": [
-        "公司"
-      ],
-      "text": "【光弘科技：已在惠州大亞灣和深圳坪山為算力相關業務預留較大空間】光弘科技在互動平臺表示，隨著算力時代硬體需求的不斷提升，尤其是國產算力產業鏈的發展，公司正大力推動算力相關業務的產能建設。公司已在惠州大亞灣和深圳坪山為相關業務預留了較大的空間，但可以預見，隨著客戶產品品類和訂單量的增加，未來兩到三年內，公司仍需更大的場地方可滿足客戶日益增長的需求。為此，公司正積極評估在區內新設生產場地的可行性，以保障客戶訂單的實現。"
-    },
-    {
-      "id": "5245598",
-      "time": "2026-11-29 16:05:34",
-      "tags": [
-        "國際"
-      ],
-      "text": "【巴勒斯坦：若條件允許願將大選提前至2027年上半年】當地時間29日，巴勒斯坦外交和僑民事務部發表宣告說，巴方堅定致力於在2027年9月同步舉行立法委員會選舉和總統選舉，重塑巴勒斯坦民主合法性並鞏固國家機構與政治體制統一。宣告同時表示，若必要條件得以創造、阻礙選舉的現實障礙得以清除，巴方願將大選提前至2027年上半年舉行。（央視新聞）"
-    },
-    {
-      "id": "5245597",
-      "time": "2026-11-29 15:52:42",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國地質調查局稱，中大西洋海嶺發生5.3級地震。"
-    },
-    {
-      "id": "5245596",
-      "time": "2026-11-29 15:52:30",
-      "tags": [
-        "其他"
-      ],
-      "text": "【MiniMax披露內部模型逆向評估結果：用Rust重寫複雜閉源軟體主要功能】11月28日，MiniMax 在技術部落格中披露了最新內部模型的軟體逆向評估結果，MiniMax 內部最智慧的模型已具備規模化逆向工程的實力：能自主編排多個智慧體，對複雜閉源軟體進行端到端的功能復刻（其工程規模與自動化程度遠超單點人工分析）；在對抗層面，面對程式碼混淆、虛擬化保護（VMP）等深度防護手段，該模型的分析能力已超越人類專家水平。在隔離環境中，該內部模型使用 Rust 等價重構了一款知名閉源二進位制分析軟體的大部分功能，重編譯生成的核心共享庫透過了與原版程式的二進位制級介面相容性測試。在另一項評估中，該模型在沒有針對性人工提示的情況下，對一組商業級虛擬化保護樣本的綜合邏輯還原率超過 90%。"
-    },
-    {
-      "id": "5245595",
-      "time": "2026-11-29 15:52:04",
-      "tags": [
-        "國際"
-      ],
-      "text": "【澤連斯基：烏克蘭願沿當前戰線停火併啟動談判】當地時間29日，烏克蘭總統澤連斯基表示，烏克蘭願意沿當前戰線停火、啟動外交談判，並稱這一提議是烏方作出的“非常大的妥協”。澤連斯基稱，由於俄方拒絕從烏克蘭領土撤軍，基輔提議雙方在現有陣地停止軍事行動，透過外交途徑解決衝突。他強調，沿當前戰線停火併開啟談判，是烏克蘭作出的重大讓步。（央視新聞）"
-    },
-    {
-      "id": "5245594",
-      "time": "2026-11-29 15:50:50",
-      "tags": [
-        "國際"
-      ],
-      "text": "【俄羅斯期待伊朗完成相關國內程式，以推動雙方經濟運營商互認協議生效】俄羅斯駐伊朗聯邦海關局代表馬克西姆·皮安津表示，俄方期待伊朗完成推動“經認證的經營者”（AEO）互認協議生效所需的國內程式。他在接受採訪時說：“相關政府間協議已於2023年5月17日簽署。同年，俄方已通知伊方，俄方已完成使該協議生效所需的國內程式。目前，我們正在等待伊方的相應通知，並繼續就此問題與伊方同行保持對話。”皮安津指出，伊朗目前有近900家機構獲得了AEO資質，該資質可為企業提供海關便利。互認協議的達成將使海關當局在評估風險時能夠考量對方國家授予的資質，並優先處理相關貨物。這位海關代表強調：“這將提高貨物交付的可預測性，並縮短守法企業的通關時間。”"
-    },
-    {
-      "id": "5245593",
-      "time": "2026-11-29 15:40:18",
-      "tags": [
-        "公司"
-      ],
-      "text": "【康泰生物：公司以新獲批產品收入、海外收入增量對沖四聯苗收入下滑的影響】康泰生物在投資者關係活動中表示，百白破疫苗免疫程式調整對公司四聯苗銷售收入產生較大影響，目前四聯苗銷售仍在推進中，2026年前三季度均有貢獻收入利潤。由於公司在研產品梯隊較為完整，覆蓋“短期+中期+長期”，雖然四聯苗受到百白破疫苗免疫程式調整的影響，但凍幹人用狂犬病疫苗（人二倍體細胞）上市後快速持續放量，水痘減毒活疫苗、脊髓灰質炎滅活疫苗、破傷風疫苗、流感疫苗等新獲批品種陸續貢獻收入，疊加海外業務快速增長，公司以新獲批產品收入、海外收入增量對沖四聯苗收入下滑的影響，整體經營保持相對平穩。"
-    },
-    {
-      "id": "5245592",
-      "time": "2026-11-29 15:37:03",
-      "tags": [
-        "公司"
-      ],
-      "text": "【安德利：JIANGQI HE辭任副總裁】安德利11月29日公告，公司董事會於2026年11月26日收到公司首席科學家、副總裁JIANGQI HE遞交的書面辭職報告。JIANGQI HE因工作調整原因，申請辭去公司副總裁職務。辭去上述職務後，JIANGQI HE將繼續擔任公司首席科學家及寧波甬強科技有限公司董事長職務，其首席科學家任期不變。其辭去副總裁職務的申請自書面辭職報告送達公司董事會之日起生效。"
-    },
-    {
-      "id": "5245591",
-      "time": "2026-11-29 15:34:17",
-      "tags": [
-        "公司"
-      ],
-      "text": "【萬豐股份：擬以2500萬元-5000萬元回購公司股份】萬豐股份公告，擬以集中競價交易方式回購公司股份，回購資金總額不低於人民幣2500萬元（含）、不超過人民幣5000萬元（含），其中用於員工持股計劃或股權激勵的資金不低於人民幣1000萬元（含）、不超過人民幣2000萬元（含），用於維護公司價值及股東權益的資金不低於人民幣1500萬元（含）、不超過人民幣3000萬元（含）。回購價格不超過人民幣20元/股（含），回購股份用途為用於員工持股計劃或股權激勵及維護公司價值及股東權益。"
-    },
-    {
-      "id": "5245590",
-      "time": "2026-11-29 15:32:50",
-      "tags": [
-        "公司"
-      ],
-      "text": "【東方新能：重大資產購買事項按方案推進】東方新能公告稱，公司及全資子公司持股的新能企管中心以現金方式購買海城銳海100%股權、電投瑞享80%股權，本次交易構成重大資產重組，不構成重組上市及關聯交易。目前公司已取得兩家標的公司控制權並將其納入合併報表範圍，標的資產經營狀態正常。電投瑞享工商變更登記手續尚未辦結，不影響股權實質轉移及交易效力，雙方就該股權轉讓無爭議糾紛。電投瑞享剩餘40%交易對價將在其工商變更完成後10個工作日內支付，後續過戶時間尚存不確定性。"
-    },
-    {
-      "id": "5245589",
-      "time": "2026-11-29 15:32:43",
-      "tags": [
-        "公司"
-      ],
-      "text": "【奧拓電子：首次回購股份23萬股 成交金額107.43萬元】奧拓電子公告稱，公司此前審議透過回購股份方案，擬使用自有資金以集中競價方式回購股份，資金總額不低於1000萬元且不超過2000萬元，回購價格不超過7.50元/股，回購期限為董事會審議透過之日起不超過12個月。2026年11月27日，公司首次透過集中競價方式回購股份23萬股，佔公司總股本的0.0351%，最高成交價4.69元/股，最低成交價4.65元/股，成交總金額107.43萬元（不含交易費用）。公司後續將在回購期限內繼續實施回購計劃。"
-    },
-    {
-      "id": "5245588",
-      "time": "2026-11-29 15:32:38",
-      "tags": [
-        "公司"
-      ],
-      "text": "【錦龍股份：控股股東及一致行動人部分股份將被司法拍賣】錦龍股份公告稱，公司控股股東東莞市新世紀科教拓展有限公司及其一致行動人朱鳳廉所持部分公司股份將被司法拍賣。其中新世紀公司400萬股（佔總股本0.45%）將於2026年12月19日至20日被上海市浦東新區人民法院拍賣；朱鳳廉1100萬股（佔總股本1.23%）將於2026年12月28日至29日被廣州市天河區人民法院拍賣。二者合計被拍賣股份1500萬股，佔公司總股本1.67%。本次拍賣尚處於公示階段，最終結果存在不確定性，預計不會對公司經營產生重大影響，不會導致控股股東及實控人變更。"
-    },
-    {
-      "id": "5245587",
-      "time": "2026-11-29 15:32:21",
-      "tags": [
-        "公司"
-      ],
-      "text": "【鎮洋發展：A股股票將連續停牌直至終止上市】鎮洋發展公告稱，浙江滬杭甬擬透過向公司所有股東發行A股股票的方式換股吸收合併公司。經申請，公司A股股票自2026年12月4日（異議股東現金選擇權申報首日）開市起連續停牌，不再交易，2026年12月3日為公司A股股票最後一個交易日。公司將於“鎮洋轉債”還本付息申報結束後向上交所申請終止上市，A股股票繼續停牌直至終止上市。終止上市後，公司股東所持A股股票將按確定的換股比例轉換為浙江滬杭甬本次發行的A股股票並在上交所上市流通。"
-    },
-    {
-      "id": "5245586",
-      "time": "2026-11-29 15:32:18",
-      "tags": [
-        "公司"
-      ],
-      "text": "【華峰測控：提示華峰轉債轉股投資者適當性風險】華峰測控公告稱，公司發行的華峰轉債自2026年12月29日起可轉換為公司股份，轉股期限至2032年6月22日止。公司為科創板上市公司，參與可轉債轉股的投資者應當符合科創板股票投資者適當性管理要求，不符合要求的可轉債持有人不能將所持可轉債轉換為公司股票，敬請相關投資者關注相應風險。"
-    },
-    {
-      "id": "5245585",
-      "time": "2026-11-29 15:32:12",
-      "tags": [
-        "公司"
-      ],
-      "text": "【聯泰環保：重大資產重組事項正推進問詢函回覆工作】聯泰環保公告稱，公司擬向晢傑企業管理(上海)有限公司出售汕頭聯泰水務有限公司100%股權及湖南聯泰環保有限公司100%股權，該交易構成重大資產重組，不涉及控制權變更、不構成重組上市。公司此前已披露重大資產出售預案及報告書（草案），於2026年11月20日收到上交所問詢函，截至目前正組織各方逐項落實回覆，相關工作有序推進，後續將召開董事會審議相關事項並提交股東會審議。本次交易尚需履行內部決策及監管批准程式，存在不確定性。"
-    },
-    {
-      "id": "5245584",
-      "time": "2026-11-29 15:32:09",
-      "tags": [
-        "公司"
-      ],
-      "text": "【振華股份：取得1.80億元股票回購專項貸款承諾函】振華股份公告稱，公司此前審議透過以不低於1億元、不超過2億元自有及/或自籌資金，以集中競價方式回購A股股份，用於股權激勵、員工持股計劃、可轉債轉股。近日公司取得招商銀行黃石分行出具的貸款承諾函，獲批不超過1.80億元專項貸款，借款期限36個月，專項用於回購公司股票，具體權利義務以貸款合同約定為準。本次取得承諾函不代表公司對回購金額的承諾，具體回購資金總額、股份數量以實施結果公告為準。"
-    },
-    {
-      "id": "5245583",
-      "time": "2026-11-29 15:31:45",
-      "tags": [
-        "公司"
-      ],
-      "text": "【摩爾執行緒：擬5億元-10億元回購股份用於股權激勵】摩爾執行緒公告稱，公司擬透過集中競價交易方式回購股份，回購資金總額不低於5.00億元、不高於10.00億元，回購價格不超過511.00元/股，按上限測算回購數量為97.85萬股-195.69萬股，佔總股本比例0.21%-0.42%。回購期限自董事會審議透過方案之日起12個月內，回購股份擬用於員工持股計劃或股權激勵，若3年內未轉讓完畢將予以登出。公司已獲中國銀行北京分行不超過9.00億元的回購專項貸款承諾。公司實控人、董監高及持股5%以上股東未來6個月無減持計劃。"
-    },
-    {
-      "id": "5245582",
-      "time": "2026-11-29 15:31:40",
-      "tags": [
-        "公司"
-      ],
-      "text": "【天瑪智控：2.45億股限售股將於12月7日上市流通】天瑪智控公告稱，公司首次公開發行部分限售股將於2026年12月7日起上市流通，本次上市流通的限售股股東為天地科技股份有限公司，對應股份數量為2.45億股，佔公司總股本的56.54%。該部分股份原限售期為36個月，因觸發延長鎖定期承諾條件，鎖定期延長6個月。截至核查意見出具日，相關股東已嚴格履行股份鎖定承諾，本次限售股上市流通符合相關規定。"
-    },
-    {
-      "id": "5245581",
-      "time": "2026-11-29 15:31:38",
-      "tags": [
-        "公司",
-        "焦點"
-      ],
-      "text": "【*ST瑞茂：公司因涉嫌資訊披露違法違規被中國證監會立案】*ST瑞茂公告，公司於2026年11月29日收到中國證監會出具的《立案告知書》（編號：證監立案字0042026019號），因公司涉嫌資訊披露違法違規，根據《中華人民共和國證券法》《中華人民共和國行政處罰法》等法律法規，中國證監會決定對公司立案。立案調查期間，公司將積極配合中國證監會的調查工作，並嚴格按照相關法律法規及監管要求履行資訊披露義務。"
-    },
-    {
-      "id": "5245580",
-      "time": "2026-11-29 15:31:35",
-      "tags": [
-        "公司"
-      ],
-      "text": "【浦發銀行：擬2026年12月3日全部贖回1.5億股浦發優1，12月2日起停牌】浦發銀行公告，公司已收到金融監管總局答覆，對公司贖回優先股事項無異議，擬於2026年12月3日全部贖回公司於2014年12月3日非公開發行的1.5億股優先股（浦發優1，優先股程式碼：360003）。為保證公平資訊披露，維護投資者利益，公司擬申請於2026年12月2日對浦發優1停牌，並將於2026年12月3日對浦發優1贖回登出。"
-    },
-    {
-      "id": "5245579",
-      "time": "2026-11-29 15:31:32",
-      "tags": [
-        "公司"
-      ],
-      "text": "【摩爾執行緒：1.86億股限售股將於12月7日上市流通】摩爾執行緒公告稱，公司首次公開發行部分限售股及部分戰略配售限售股鎖定期即將屆滿，將於2026年12月7日起上市流通（因2026年12月5日為非交易日順延）。本次上市流通的限售股對應股東47名，股份數量為185,906,357股，佔公司股本總數的39.55%；其中戰略配售限售股1260萬股，對應股東9名，首發其他限售股1.73億股，對應股東38名。相關股東均已嚴格履行股份鎖定承諾。"
-    },
-    {
-      "id": "5245578",
-      "time": "2026-11-29 15:29:45",
-      "tags": [
-        "其他"
-      ],
-      "text": "【大灣區樞紐建設提速 南沙站迎來關鍵施工節點】11月28日，深江鐵路廣州南沙站專案迎來新進展，首塊承軌層板混凝土澆築順利完成，這標誌著站房主體施工從下部結構轉入承軌層以上施工新階段。（新華社）"
-    },
-    {
-      "id": "5245577",
-      "time": "2026-11-29 15:20:05",
-      "tags": [
-        "國際"
-      ],
-      "text": "印度稱大眾汽車在12億美元稅務糾紛中提供的競爭對手資料“片面/零散”。"
-    },
-    {
-      "id": "5245576",
-      "time": "2026-11-29 15:19:52",
-      "tags": [
-        "國際"
-      ],
-      "text": "印度稱大眾汽車對競爭對手的進口行為做出了誤導性宣告。"
-    },
-    {
-      "id": "5245575",
-      "time": "2026-11-29 15:19:22",
-      "tags": [
-        "公司"
-      ],
-      "text": "【融資保證金比例降至80%明起施行 各證券公司已做好準備】此前，滬深北交易所釋出通知調整融資保證金比例，將投資者融資買入證券的最低保證金比例由100%調低至80%，相關規則調整明起正式施行。記者瞭解到，目前各家證券公司已做好準備。降低融資保證金比例，有助於適度提高槓杆比例、釋放融資空間、提升市場流動性，促進市場長期穩定健康發展。（央視新聞）"
-    },
-    {
-      "id": "5245574",
-      "time": "2026-11-29 15:14:53",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【菲律賓航空一架客機因故障緊急降落】當地時間29日，一架菲律賓航空公司的飛機在位於菲律賓首都馬尼拉附近的尼諾伊·阿基諾國際機場緊急降落。菲律賓航空公司表示，該航班原定飛往阿爾拜省達拉加，因飛機“液壓系統故障”返航並降落，所有乘客目前已經安全下機。（央視新聞）"
-    },
-    {
-      "id": "5245573",
-      "time": "2026-11-29 15:08:55",
-      "tags": [
-        "國際"
-      ],
-      "text": "【日本擬對石腦油和原油裝置翻新提供六成補貼，以應對擴大替代採購】日本經濟產業省已著手研究，擬對作為化工原料的石腦油（粗製汽油）裂解裝置的更新費用提供三分之二（約66%）的補貼，該計劃預計於2027財年啟動。此舉旨在支援國內企業針對中東局勢動盪帶來的替代採購來源地的原油特性進行裝置改造，透過大力度的資金扶持，維持國內的供應能力。"
-    },
-    {
-      "id": "5245572",
-      "time": "2026-11-29 15:05:37",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：日本考慮為石腦油工廠改造提供補貼。"
-    },
-    {
-      "id": "5245571",
-      "time": "2026-11-29 14:57:31",
-      "tags": [
-        "國際"
-      ],
-      "text": "據知情人士透露，日本政府正考慮將2027財年起五年的防衛總開支設定在略低於60萬億日元（合3760億美元）的水平；目前仍存在變數：特朗普政府已私下向日方表示，60萬億日元以下的規模不足。"
-    },
-    {
-      "id": "5245570",
-      "time": "2026-11-29 14:50:16",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "【境外理財不香了，外貿商忙結匯】11月24日，謝勇前往銀行，遞交了400萬美元出口貨款結匯的相關材料。作為江浙地區一家智慧終端產品出口企業的財務總監，謝勇長期負責企業的外貿資金結匯操作。他說，這項決定是企業CEO（執行長）在11月23日臨時做出的。原先，這筆錢打算留在境外，投資美元理財產品，但CEO發現人民幣匯率升值所帶來的結匯縮水金額，明顯超過境外理財的利息收入。馬暉是一家股份制銀行華東分行的對公部門業務主管，負責逾百家大中型外貿企業客戶的跨境金融服務。他告訴記者，在10月初人民幣對美元匯率升破6.7整數關口後，急於結匯的外貿企業客戶超過50家。瑞銀證券首席中國經濟學家宋宇向記者指出，較大規模的經常賬戶順差以及資本流出壓力緩解，有望為人民幣匯率持續堅挺提供支撐。瑞銀預計，2027年底，美元兌人民幣匯率將觸及6.25。（經濟觀察報）"
-    },
-    {
-      "id": "5245569",
-      "time": "2026-11-29 14:49:33",
-      "tags": [
-        "公司"
-      ],
-      "text": "【娃哈哈下沙基地多條生產線暫停】記者獲悉，位於杭州市錢塘區下沙經濟開發區的杭州娃哈哈集團有限公司（下稱“娃哈哈”）下沙基地多條生產線於11月13日左右開始陸續停工，有知情人士稱停產或與原材料供應有關。11月27日，記者實地走訪發現，下沙基地門口偶有個別運輸車輛進出，而基地內多條生產線大門關閉，廠區內未觀察到裝置執行、人員集中作業或明顯的裝卸發貨場景。在基地內部道路上，有兩三名員工經過。除此之外，第一財經記者未觀察到其他明顯的生產活動或人員往來。截至記者發稿，依然未有恢復。(第一財經)"
-    },
-    {
-      "id": "5245568",
-      "time": "2026-11-29 14:47:05",
-      "tags": [
-        "公司"
-      ],
-      "text": "【四方股份“變電站全域空間智慧巡視技術研究及應用”科技成果透過鑑定】據四方股份訊息，11月28日，由中國電機工程學會組織的四方股份“變電站全域空間智慧巡視技術研究及應用”科技成果鑑定會在西安召開。專案團隊提交併彙報了專案綜合研究報告、檢測、應用情況、科技查新等報告及智慧財產權相關材料。鑑定委員會權威專家聽取了專案彙報，審閱了相關技術資料，經質詢和討論，認為該項成果整體處於國際領先水平，並在多座變電站應用，經濟和社會效益顯著。"
-    },
-    {
-      "id": "5245567",
-      "time": "2026-11-29 14:44:04",
-      "tags": [
-        "其他"
-      ],
-      "text": "【沙特稱攔截並摧毀一枚向利雅得發射的彈道導彈】當地時間29日，沙烏地阿拉伯主導的多國聯軍發言人在社交媒體上表示，葉門胡塞武裝向沙特首都利雅得發射了一枚彈道導彈，聯軍防空系統已將其攔截並摧毀。29日凌晨，沙特首都利雅得市區內傳出爆炸聲，當地民眾此前曾收到防空警報。（央視新聞）"
-    },
-    {
-      "id": "5245566",
-      "time": "2026-11-29 14:43:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "【優必選釋出全新一代人形機器人Walker S3】優必選11月29日訊息，優必選釋出全新一代工業人形機器人Walker S3，實現智慧、感知、本體工程能力的全面進化。產品融合VLA大模型、Thinker‑RSI自進化機制與Co‑Agent群腦網路3.0，搭配全球首個工業人形機器人純視覺空間智慧方案，構建全棧式端到端閉環智慧體系。依託更擬人的全新髖關節結構設計，兼顧運動靈活與作業剛性，採用高度模組化國產化工程設計。"
-    },
-    {
-      "id": "5245565",
-      "time": "2026-11-29 14:37:27",
-      "tags": [
-        "國際"
-      ],
-      "text": "【特朗普或是國際足聯和平獎唯一得主】2025年12月，國際足聯主席因凡蒂諾為美國總統特朗普頒發了首屆國際足聯和平獎。 《紐約時報》今年11月28日報道稱，特朗普或許會成為最後一個獲得該獎項的人。三名高階足球官員透露，國際足聯近期指定了一個委員會，審查國際足聯和平獎設立的原因，以及是否還應繼續存在。該機構傾向於取消或重新命名這一獎項。 其中兩名高階足球官員表示，推動重新考慮該獎項反映了對因凡蒂諾和特朗普密切關係廣泛擔憂，以及對誰將接受後續獎項的疑問。 國際足聯拒絕置評，僅重申將“在適當時候作出決定”。白宮並未回應置評請求。 （觀察者網）"
-    },
-    {
-      "id": "5245564",
-      "time": "2026-11-29 14:33:00",
-      "tags": [
-        "公司"
-      ],
-      "text": "【成渝鐵路改造工程新金家巖隧道順利貫通】記者從中國鐵路成都局集團重慶建設指揮部獲悉，11月29日，隨著最後一次掘進，成渝鐵路改造工程取得重大進展，由中鐵八局承建的新金家巖隧道順利貫通，為全線按期推進奠定了堅實基礎。（央視新聞）"
-    },
-    {
-      "id": "5245563",
-      "time": "2026-11-29 14:27:04",
-      "tags": [
-        "公司"
-      ],
-      "text": "【幣安擬擴大股票交易業務 加碼佈局傳統金融】全球最大的加密貨幣交易所幣安計劃提供香港上市股票和ETF的交易服務，在尋求拓展數字資產以外業務之際，進一步加碼傳統金融領域。幣安聯席執行長兼聯合創始人何一週日在曼谷舉行的一場會議上宣佈了這一訊息。她表示，此舉是幣安將這家加密貨幣交易所轉型為“全金融（all finance）”平臺計劃的第一步。在數字資產持續低迷之際，幣安的這一雄心反映出整個加密貨幣行業正日益向主流金融市場拓展。Coinbase Global Inc.和Kraken已開始在各自平臺上提供一系列產品，而Hyperliquid則以打造“全金融之家”的願景而聞名，希望成為面向所有資產類別的區塊鏈結算和交易層。"
-    },
-    {
-      "id": "5245562",
-      "time": "2026-11-29 14:24:03",
-      "tags": [
-        "其他"
-      ],
-      "text": "【受厄爾尼諾現象影響，秘魯千年古城庫埃拉普進入緊急狀態】當地時間11月28日，秘魯文化部宣佈，受厄爾尼諾現象及新一輪雨季影響，位於該國北部亞馬孫大區的庫埃拉普古城面臨強降雨帶來的建築受損風險，進入為期90天的緊急狀態。根據相關決議，有關部門將在古城西南側三處脆弱區域安裝金屬支撐裝置，對古城建築進行預防性加固，以降低強降雨引發的建築坍塌風險。（央視新聞）"
-    },
-    {
-      "id": "5245561",
-      "time": "2026-11-29 14:22:05",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美環保署稱美軍炸藥未致鉛汙染 環保人士：不信】美國陸軍近日在美國艾奧瓦州引爆並銷燬近5噸含鉛炸藥，引發公眾對相關環境汙染與健康影響的擔憂。美國環境保護署28日在官網上公佈其採集的附近水樣實驗室檢測初步結果，稱在目前已檢測的64份水樣中沒有發現與軍方引爆行動相關的鉛汙染跡象。一些環保人士對這一結論表示質疑。美國非政府環保組織塞拉俱樂部艾奧瓦州分部法律事務負責人沃利·泰勒質疑環保署公佈的初步結論。他說，現在下結論為時尚早，他將等待艾奧瓦大學和其他獨立機構的檢測結果，“（爆炸釋放的）鉛總得有個去處”。（新華社）"
-    },
-    {
-      "id": "5245560",
-      "time": "2026-11-29 14:21:10",
-      "tags": [
-        "市場"
-      ],
-      "text": "【18只主動ETF上市首周先抑後揚，總規模卻縮水至270億元】本週（11月23日~11月29日），首批18只主動ETF於週一集中掛牌上市，並完成首個完整交易周。當週前4個交易日主動ETF普遍承壓，產品淨值多在面值下方，週五在A股重磅利好催化下，多數產品淨值反彈至1元面值上方。不過，資金流向方面，首批18只ETF在上市首周淨流出明顯，有17只產品出現資金淨流出，整體規模從上市前的360億元降至270.75億元，平均縮水近25%。業內分析認為，首批主動ETF個人投資者佔比達77.12%，部分資金在淨值回到面值附近時選擇兌現，屬於典型的處置效應。（每經）"
-    },
-    {
-      "id": "5245559",
-      "time": "2026-11-29 14:16:14",
-      "tags": [
-        "其他"
-      ],
-      "text": "【巴基斯坦宣佈向沙烏地阿拉伯派遣部隊】巴基斯坦三軍新聞局今天（11月29日）發表宣告稱，巴基斯坦陸軍28日為即將前往沙烏地阿拉伯的部隊舉行了歡送儀式。巴基斯坦國防部長阿西夫、沙烏地阿拉伯駐巴基斯坦大使等出席儀式。 宣告稱，根據雙方商定的承諾及既有防務合作框架，這批部隊將在沙烏地阿拉伯境內履行相關職責。面對當前出現的新安全關切，此次軍事部署將有助於進一步增強沙烏地阿拉伯的防禦能力。巴基斯坦堅定致力於維護沙烏地阿拉伯的安全、主權和領土完整。 宣告未透露此次派遣部隊的規模、具體部署地點及任務細節。 11月27日，巴基斯坦、沙烏地阿拉伯和土耳其在伊斯蘭堡舉行《麥加聯合防務協定》框架下第二次戰略政治與防務委員會會議。三方強烈譴責葉門胡塞武裝持續對沙烏地阿拉伯發動襲擊，並重申該防務聯盟具有純粹防禦性質。（CCTV國際時訊）"
-    },
-    {
-      "id": "5245558",
-      "time": "2026-11-29 14:07:37",
-      "tags": [
-        "公司"
-      ],
-      "text": "【國投瑞銀基金“換帥” 曲剛履新】11月28日，國投瑞銀基金髮布公告稱，自11月26日起，聘任曲剛為該公司新任董事長，原董事長傅強因工作原因離任。"
-    },
-    {
-      "id": "5245557",
-      "time": "2026-11-29 14:03:10",
-      "tags": [
-        "其他"
-      ],
-      "text": "【澳政府嘉獎邦迪灘恐襲中見義勇為者】澳大利亞政府29日宣佈嘉獎去年澳大利亞邦迪灘槍擊事件中4名見義勇為者，其中3人已不幸罹難，一名倖存者被授予“英勇十字”勳章，這是澳大利亞官方表彰平民英勇行為的最高榮譽獎項。（新華社）"
-    },
-    {
-      "id": "5245556",
-      "time": "2026-11-29 14:02:32",
-      "tags": [
-        "國際"
-      ],
-      "text": "內塔尼亞胡與以色列反對派領導人艾森科特將於當地時間上午10點在特拉維夫以安全簡報開啟會談。"
-    },
-    {
-      "id": "5245555",
-      "time": "2026-11-29 14:01:44",
-      "tags": [
-        "其他"
-      ],
-      "text": "比亞迪：方程豹鯊魚上市釋出會 12月2日19:00，敬請期待。"
-    },
-    {
-      "id": "5245554",
-      "time": "2026-11-29 13:58:57",
-      "tags": [
-        "其他"
-      ],
-      "text": "【2026賀歲檔票房破億】據貓眼專業版資料，2026年賀歲檔（11月27日-12月31日）總票房破億，《魔法秘境》《泥麵人》《飢餓遊戲：收穫日出》暫列賀歲檔票房榜前三位。"
-    },
-    {
-      "id": "5245553",
-      "time": "2026-11-29 13:57:31",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗軍方稱美軍無人機擊中伊朗漁船】據伊朗伊斯蘭共和國廣播電視臺報道，伊朗軍方公共關係部門29日發表宣告說，一架美軍無人機當天凌晨在伊朗南部錫裡克地區擊中一艘漁船，導致一人失蹤。宣告說，這艘漁船載有3人。其中，漁船所有者下落不明，兩名船員已被送往當地醫院。搜救行動仍在進行中。（新華社）"
-    },
-    {
-      "id": "5245552",
-      "time": "2026-11-29 13:49:13",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "薩博公司：烏克蘭價值4.5億歐元的訂單將於2027年交付。"
-    },
-    {
-      "id": "5245551",
-      "time": "2026-11-29 13:46:26",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "薩博公司獲得烏克蘭“長頸鹿”1X雷達訂單。"
-    },
-    {
-      "id": "5245550",
-      "time": "2026-11-29 13:45:31",
-      "tags": [
-        "國際"
-      ],
-      "text": "【AI衝擊律師收費模式，美國多家律所推遲引入私募資本】人工智慧正在改變美國律所的收費模式，也讓一些考慮引入私募股權資本的律所推遲決定。隨著AI有望承擔原本由初級律師完成的工作，客戶開始質疑高額律師費，潛在投資者則希望看到律所能否調整收費方式、維持盈利。Cohen & Gresser原本希望在今年年中敲定私募交易，如今仍在改進複雜訴訟的成本估算，以便對更多業務採用固定收費。"
-    },
-    {
-      "id": "5245549",
-      "time": "2026-11-29 13:45:02",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【全球石油市場前景不明 OPEC+明年產量配額談判料艱難】沙烏地阿拉伯、俄羅斯及石油輸出國組織與盟友（OPEC+）的其他19個成員國星期天將舉行線上會議，商討明年的石油產量配額。分析師預計，全球石油市場前景不明朗，加上成員國之間存在分歧，談判將相當艱難。OPEC+星期天舉行的會議也將討論各成員國新的基準產能水平，這是制定石油產量配額的依據。挪威諮詢公司睿諮得能源（Rystad Energy）分析師萊昂指出，這將是OPEC+近年來最複雜的會議之一，“該組織要最終敲定一些目標將非常困難”。"
-    },
-    {
-      "id": "5245548",
-      "time": "2026-11-29 13:42:56",
-      "tags": [
-        "其他"
-      ],
-      "text": "【直20F首次公開亮相】今天，一架海軍艦載反潛直升機直-20F抵達珠海，這是該型直升機首次公開亮相。本屆中國航展期間，直-20F直升機將以地面靜展方式向公眾開放。（央視軍事）"
-    },
-    {
-      "id": "5245547",
-      "time": "2026-11-29 13:40:20",
-      "tags": [
-        "其他"
-      ],
-      "text": "【巴基斯坦樓房坍塌事故死亡人數升至15人】據巴基斯坦救援組織“救援1122”當地時間11月29日公佈的訊息，巴基斯坦信德省卡拉奇發生的樓房坍塌事故，目前已造成15人死亡。（央視新聞）"
-    },
-    {
-      "id": "5245546",
-      "time": "2026-11-29 13:37:36",
-      "tags": [
-        "國際"
-      ],
-      "text": "【澤連斯基下令禁言：禁止媒體釋出有關關鍵基礎設施受損情況及修復所需時間】綜合《烏克蘭真理報》和英國《衛報》報道，烏克蘭總統澤連斯基當地時間28日簽署總統令，禁止媒體釋出有關關鍵基礎設施受損情況以及修復所需時間的資訊。 該決定要求政府“採取緊急措施，禁止媒體報道關鍵基礎設施的損壞情況和修復計劃，以及在關鍵燃料和能源設施和提供基本公共服務的設施中建造防護結構的進展情況，包括各地區和各個城市綜合韌性計劃涵蓋的專案”。（國是直通車）"
-    },
-    {
-      "id": "em:qqyh_zgyh:202611293942455017",
-      "time": "2026-11-29 13:27:55",
-      "tags": [
-        "央行",
-        "中國央行"
-      ],
-      "text": "【大額存單新規來了！起存門檻降到10萬】買大額存單的門檻調低了！11月27日，央行出臺新版《大額存單管理辦法》，改動都有哪些，對咱們存錢有啥影響？"
-    },
-    {
-      "id": "5245545",
-      "time": "2026-11-29 13:26:50",
-      "tags": [
-        "其他"
-      ],
-      "text": "【戰亂疊加厄爾尼諾現象影響 蘇丹糧食安全形勢嚴峻】今年以來，受厄爾尼諾現象等因素影響，蘇丹多地降雨量明顯減少，持續高溫和乾旱進一步加劇了農業和畜牧業生產困境，不僅給當地農民和牧民的生計帶來更大壓力，也讓蘇丹本已嚴峻的糧食安全形勢雪上加霜。（央視新聞）"
-    },
-    {
-      "id": "5245544",
-      "time": "2026-11-29 13:21:45",
-      "tags": [
-        "其他"
-      ],
-      "text": "【厄爾尼諾引發大旱 塞爾維亞農業生產面臨考驗】受氣候變化影響，塞爾維亞近年來持續面臨乾旱、高溫和極端天氣增多等多重挑戰。而隨著厄爾尼諾現象的發展，塞爾維亞今年出現大旱，農業生產面臨考驗。居住在貝爾格萊德附近的克爾斯馬諾維奇近日剛剛完成冬小麥播種。據他介紹，塞爾維亞冬小麥通常在10月集中播種，而今年夏秋連旱導致土壤水分嚴重不足，播種期較往年推遲近一個月。由於播種時間推遲，氣溫已經下降，可能影響小麥的出苗和生長。為降低風險，他不得不增加了播種量。（央視新聞）"
-    },
-    {
-      "id": "5245543",
-      "time": "2026-11-29 13:15:18",
-      "tags": [
-        "其他"
-      ],
-      "text": "【李政道研究所啟動AI驅動的自主物理實驗室】11月28日，上海交通大學李政道研究所在李所天問廳舉行建所十週年高質量發展大會，宣佈啟動AI驅動的自主物理實驗室。實驗室由李政道研究所籌建，將面向“極端宇宙條件下物質的起源與演化”這一基礎物理問題，首批依託暗物質、中微子、天文觀測和鐳射聚變等大科學平臺開展研究。(上觀新聞)"
-    },
-    {
-      "id": "5245542",
-      "time": "2026-11-29 13:13:35",
-      "tags": [
-        "其他"
-      ],
-      "text": "【上海口岸出入境人員數量突破4000萬人次】記者從上海邊檢總站獲悉，11月29日9時，今年上海口岸出入境人員突破4000萬人次，較去年提前6天達到這一規模。（央視新聞）"
-    },
-    {
-      "id": "5245541",
-      "time": "2026-11-29 13:09:53",
-      "tags": [
-        "公司",
-        "資料"
-      ],
-      "text": "【谷歌DeepMind：AI自我改進推動近期模型能力躍升】DeepMind新任負責人科雷·卡武克丘奧盧表示，DeepMind近期模型能力躍升、釋出節奏加快，得益於遞迴式自我改進技術的進展。這項技術讓AI系統能夠改進自身，但他強調，為防止能力遠超人類的AI失控，谷歌不會完全放棄人工監督。他說，保持在AI技術前沿是谷歌的首要任務，率先實現通用人工智慧（AGI）仍是長期目標，儘管AGI尚無明確統一的定義。"
-    },
-    {
-      "id": "5245540",
-      "time": "2026-11-29 13:09:45",
-      "tags": [
-        "其他"
-      ],
-      "text": "【報告：前三季度國內城市NOA搭載量達288.79萬輛，第三方供應商佔比超五成】11月29日訊息，介面新聞獲悉高工智慧汽車研究院與《21世紀經濟報道》近日聯合釋出的榜單顯示，2026年前三季度，中國乘用車市場（不含進出口）中，Momenta城區領航輔助駕駛（NOA）方案搭載量達63.22萬輛，位居首位。華為和小米分別以46.50萬輛和28.67萬輛位列第二、第三。工信部新聞宣傳中心援引中國汽車工業協會資料稱，今年前三季度，國內搭載城市NOA的新車累計達288.79萬輛，含標配和選配。其中，第三方供應商方案搭載量為149.76萬輛，佔比超過五成，9月單月佔比為57.9%。"
-    },
-    {
-      "id": "5245539",
-      "time": "2026-11-29 13:09:28",
-      "tags": [
-        "國際"
-      ],
-      "text": "【英媒：烏計劃徹底摧毀克里米亞大橋】據英國《每日電訊報》網站11月28日報道，基輔的官員向《每日電訊報》透露，烏克蘭正計劃發動更多襲擊，旨在徹底摧毀克里米亞大橋。 據軍方知情人士透露，烏克蘭總統澤連斯基已向軍隊指揮官下令，他希望看到這座大橋剩餘的部分也被徹底切斷。（參考訊息）"
-    },
-    {
-      "id": "5245538",
-      "time": "2026-11-29 13:09:01",
-      "tags": [
-        "其他"
-      ],
-      "text": "【吉利汽車計劃明年英國銷量翻番 有望達5萬輛】吉利汽車計劃明年在英國市場實現銷量翻番以上。吉利汽車英國業務負責人Michael Yang在採訪中表示，英國是中國汽車第三大出口市場，吉利將加碼當地擴張節奏，2027年推出三款全新車型，屆時銷量有望“輕鬆達到”5萬輛；而今年的預計銷量為2萬輛。他說：“理論上銷量有望達到今年的三至四倍，但……我們設定了非常保守的目標。”他透露，吉利2027年在英國的官方目標定為4.5萬輛，以此保障經銷商盈利，維持長期可持續增長。吉利目前在英國擁有106個經銷商網點，計劃在明年年中把網點數量擴充至140家。"
-    },
-    {
-      "id": "5245537",
-      "time": "2026-11-29 13:01:42",
-      "tags": [
-        "其他"
-      ],
-      "text": "吉利汽車目標將英國銷量提高一倍以上。"
-    },
-    {
-      "id": "5245536",
-      "time": "2026-11-29 13:01:11",
-      "tags": [
-        "其他"
-      ],
-      "text": "【胡塞武裝稱48小時內5次打擊沙特】葉門胡塞武裝發言人葉海亞·薩雷亞當地時間11月28日晚發表宣告稱，該組織在過去48小時內對沙特境內目標發動5次軍事打擊。襲擊目標包括利雅得的哈立德國王國際機場，艾卜哈和海米斯穆謝特地區的兩處雷達設施，吉贊煉油廠等。沙烏地阿拉伯主導的多國聯軍發言人圖爾基·馬利基今天（11月29日）在社交媒體上說，防空部隊攔截了胡塞武裝向東部地區發射的兩枚彈道導彈，以及向利雅得發射的一枚彈道導彈。（CCTV國際時訊）"
-    },
-    {
-      "id": "5245535",
-      "time": "2026-11-29 12:57:13",
-      "tags": [
-        "公司"
-      ],
-      "text": "【深入算力運營，數字政通與九章雲極達成戰略合作】11月25日，以“算力喚醒真實世界”為主題的2026物理AI行業峰會暨九章雲極智算生態大會在深圳舉行。數字政通高階副總裁趙明明受邀參會，並代表公司與北京九章雲極科技股份有限公司（以下簡稱“九章雲極”）簽署AI算力產業協同戰略合作協議。雙方將充分發揮各自在技術、產品、算力及產業資源方面的優勢，圍繞算力支援、生態合作、資料與場景協同、產業應用等方向開展深度合作，共同推動物理AI產業生態建設與產業化落地。(數字政通官微)"
-    },
-    {
-      "id": "5245534",
-      "time": "2026-11-29 12:56:20",
-      "tags": [
-        "公司"
-      ],
-      "text": "【銀河航天兩顆智慧SAR衛星發射成功 公司SAR衛星累計發射20顆】北京時間2026年11月29日11時53分，長征六號丙遙三運載火箭在太原衛星發射中心發射升空，成功將銀河航天（北京）科技集團股份有限公司（以下簡稱：銀河航天）研製的中科衛星12星、13星送入預定軌道，飛行試驗任務取得圓滿成功。 其中中科衛星12星、13星為銀河航天承擔研製的智慧SAR衛星，使用者為中科衛星。兩顆衛星均為X波段SAR衛星，整星最高解析度達到亞米級，具備重軌干涉測量的能力，可實現毫米級地質形變監測。同時，單星搭載超過200Tops高效能星載異構算力單元，能實現SAR影象在軌預處理、智慧解譯、特徵提取、冗餘濾除、壓縮編碼等全鏈路閉環處理。衛星將為自然資源、農業農村、應急防災、水利建設、城市規劃等領域提供有力的SAR遙感資料支援。"
-    },
-    {
-      "id": "5245533",
-      "time": "2026-11-29 12:55:33",
-      "tags": [
-        "其他"
-      ],
-      "text": "【澳大利亞住房拍賣清盤率降至六年多來最低水平】澳大利亞住房拍賣清盤率降至六年多來的最低水平，該國曾經繁榮的房地產市場持續低迷。房地產研究機構Cotality週日表示，初步清盤率降至41.1%，較上週下降5.8個百分點，為2020年4月以來的最低水平。該資料也低於春季平均的49.4%和冬季平均的52.3%。"
-    },
-    {
-      "id": "5245532",
-      "time": "2026-11-29 12:54:36",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗稱軍事行動目標是將美逐出西亞】據伊朗塔斯尼姆通訊社報道，伊朗海軍司令伊拉尼11月27日表示，伊朗最高領袖穆傑塔巴已向伊朗武裝力量下達指示，取消軍事行動的地理範圍限制。伊朗武裝力量已接到相關任務指令，將於不久後執行。隨著地理範圍限制被取消，伊朗可以投入射程更遠的武器裝備。伊拉尼表示，伊朗武裝力量已將美軍阻擋在阿拉伯海和印度洋北部，未來將進一步迫使其後撤。美軍不僅必須撤出西亞，還必須撤離印度洋海域。（CCTV國際時訊）"
-    },
-    {
-      "id": "5245531",
-      "time": "2026-11-29 12:53:33",
-      "tags": [
-        "其他"
-      ],
-      "text": "【突破2148萬人次！北京口岸出入境總量超去年全年】記者從北京邊檢總站瞭解到，今年截至11月29日，北京口岸出入境人員總量突破2148萬人次，超過2025年全年總量，同比增長9.4%。從出入境人員構成看，內地居民達1276萬人次，佔出入境人員總量的59.4%；入出境外國人達761萬人次，佔出入境人員總量的35.4%，同比增長29.1%。其中，享受免籤政策入境的外國人達278萬人次，佔入境外國人總數的70.6%。(北京日報)"
-    },
-    {
-      "id": "5245530",
-      "time": "2026-11-29 12:49:38",
-      "tags": [
-        "其他"
-      ],
-      "text": "【西藏阿里地區首個風電專案全容量併網發電】11月29日，西藏阿里地區首個風電專案中廣核阿里改則縣5萬千瓦風電專案全容量併網發電，這也是中廣核在西藏的首個風電專案。專案位於海拔4600米至4800米的改則縣，總投資約2.8億元，安裝10臺單機容量5兆瓦的風電機組，配套建設110千伏升壓站及10兆瓦/40兆瓦時構網型儲能系統，預計年上網電量達1.3億千瓦時。專案投運後，將與當地光伏、小水電等電源形成互補，有助於緩解阿里地區冬春季電力供需偏緊局面，預計每年減排二氧化碳約10.6萬噸。"
-    },
-    {
-      "id": "5245529",
-      "time": "2026-11-29 12:49:35",
-      "tags": [
-        "其他"
-      ],
-      "text": "萬那杜維拉港附近海域發生5.1級地震。"
     }
   ]
 }
