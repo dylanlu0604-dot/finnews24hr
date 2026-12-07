@@ -1,7 +1,144 @@
 {
-  "updated": "2026-12-07 20:14:08",
-  "count": 5654,
+  "updated": "2026-12-07 20:21:33",
+  "count": 5670,
   "items": [
+    {
+      "id": "mkt:01a25073-5267-7bbc-adbd-b9ef26df4004",
+      "time": "2026-12-07 20:21:04",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UK PM spokesperson Wells: Details of UK Prime Minister Burnham's meeting with Manchester City executives are expected soon."
+    },
+    {
+      "id": "5263835",
+      "time": "2026-12-07 20:20:51",
+      "tags": [
+        "市場"
+      ],
+      "text": "【Shopify盤前漲5.88%，現報150.00美元】Shopify盤前漲5.88%，現報150.00美元。訊息面上，Shopify黑五網一全球銷售額181億美元同比增長24%創歷史新高，AI購物代理帶來銷售同比增長3.3倍，AI電商敘事獲銷售資料驗證。"
+    },
+    {
+      "id": "mkt:01a25072-9e46-7bbc-adbd-b408a7bf2ccb",
+      "time": "2026-12-07 20:20:18",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "UK PM Starmer’s spokesperson Wells said the findings of the investigation into Manchester City were very serious and that the rules must apply to everyone."
+    },
+    {
+      "id": "mkt:01a25072-5206-7bbc-adbd-adca489bc8c0",
+      "time": "2026-12-07 20:19:58",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "UK Prime Minister's spokesperson Wells: No decision has been made on the BBC's future funding."
+    },
+    {
+      "id": "5263834",
+      "time": "2026-12-07 20:19:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國首相發言人威爾斯表示，曼城的上訴程式需迅速推進。曼城相關調查結果嚴重，規則必須適用於所有人。"
+    },
+    {
+      "id": "mkt:01a25071-9ad6-7bbc-adbd-a58db17dcd25",
+      "time": "2026-12-07 20:19:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Oman and EU hold sixth political consultation, discuss cooperation and regional issues】Oman and the EU held their sixth political consultation in Muscat, discussing bilateral ties, future cooperation and regional and international issues. Both sides emphasized strengthening political dialogue and coordination."
+    },
+    {
+      "id": "5263833",
+      "time": "2026-12-07 20:19:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國首相發言人威爾斯表示，關於BBC未來資金問題，尚未作出決定。"
+    },
+    {
+      "id": "5263832",
+      "time": "2026-12-07 20:18:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國首相發言人威爾斯表示，英國正在研究BBC資金方面的廣泛選項。"
+    },
+    {
+      "id": "5263831",
+      "time": "2026-12-07 20:17:12",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【上海市召開全市領導幹部會議，石泰峰宣佈中央決定，張國清講話】12月7日，上海市召開全市領導幹部會議。中共中央政治局委員、中央組織部部長石泰峰同志出席並宣佈中央決定：張國清同志兼任上海市委委員、常委、書記。中共中央政治局委員兼上海市委書記張國清出席會議並講話。上海市委副書記、市長朱忠明在會上發言。張國清表示，堅決擁護黨中央決定。以習近平同志為核心的黨中央始終高度重視、十分關心上海工作。習近平總書記始終牽掛上海發展和上海乾部群眾。黨的十八大以來，習近平總書記先後九次親臨上海，發表重要講話，作出重要指示，賦予重大使命，交辦重大任務，出席重大活動，悉心指導上海各方面工作。上海取得的成績根本在於習近平新時代中國特色社會主義思想的科學指引，在於以習近平同志為核心的黨中央堅強領導。黨中央對上海的要求和期望十分明確，加快建設“五個中心”是黨中央賦予上海的重大使命，我們要把思想和幹勁聚焦到高質量抓好落實，統籌發展和安全，心無旁騖、忠誠履職，堅定不移當好習近平新時代中國特色社會主義思想的忠實踐行者，滿懷信心、充滿自豪地繼續當好改革開放排頭兵、創新發展先行者。（澎湃）"
+    },
+    {
+      "id": "5263830",
+      "time": "2026-12-07 20:15:10",
+      "tags": [
+        "市場"
+      ],
+      "text": "【臺積電美股盤前跌超3%】臺積電美股盤前跌超3%，現報347.657美元。"
+    },
+    {
+      "id": "5263829",
+      "time": "2026-12-07 20:14:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "【IBM：加快推動企業及政府機構向後量子密碼學遷移，將舉辦系列活動提供實操指導】12月7日，IBM宣佈將推出系列活動，幫助企業和政府機構加快向後量子密碼學（PQC）遷移。此舉是對美國國家安全域性（NSA）和英國國家網路安全中心（NCSC）加快相關遷移要求的響應。IBM指出，人工智慧技術的進步正幫助研究人員發現針對密碼系統的新型攻擊方式，加之“先竊取、後解密”攻擊已經出現，機構不應等到具備容錯能力的量子計算機問世後才採取行動。作為系列活動的首場活動，IBM將於美國東部時間12月9日上午9時舉辦線上會議，介紹美國國家安全域性最新指導意見、密碼技術風險識別與修復方法，以及IBM自身遷移經驗和相關產品服務的應用。"
+    },
+    {
+      "id": "5263828",
+      "time": "2026-12-07 20:14:00",
+      "tags": [
+        "宏觀",
+        "公司"
+      ],
+      "text": "【中船漢光：控股股東漢光重工100%股權無償劃轉至中國船舶集團】中船漢光公告，公司收到控股股東漢光重工轉來的中國船舶集團《股權劃轉通知》，中國船舶集團決定將中船重工集團持有的漢光重工100%股權無償劃轉至中國船舶集團。漢光重工持有並控制公司79605362股無限售流通股，約佔公司總股本的26.89%，為公司控股股東。本次控股股東股權結構變更後，公司間接控股股東由中國船舶集團、中船重工集團變更為中國船舶集團，控股股東及實際控制人不變，實際控制人仍為國務院國有資產監督管理委員會。"
+    },
+    {
+      "id": "5263827",
+      "time": "2026-12-07 20:13:57",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【國家發改委組織召開2027年春運工作預備會議】為切實組織做好2027年春運工作，近日國家發展改革委執行局組織召開春運工作預備會議，提早研判春運面臨的新形勢新特點，分析需關注的重點問題，會商研究下一步重點工作。會議指出，2027年春運期間，預計人員流動規模高位執行，自駕出行仍佔主導，出行需求更加多元，新能源汽車充電需求進一步增長，特別是區域性、階段性低溫雨雪冰凍等極端天氣可能對運輸服務保障帶來一定壓力。會議強調，春運工作各有關部門要加強形勢研判，密切協同配合，在運力安排、運輸組織、安全生產、氣象預警、應急應對、志願服務、宣傳引導以及能源和通訊保障等方面做實做細各項準備，為春運工作創造良好條件；切實強化安全生產，層層壓實責任，加強隱患排查，及時防範化解各類風險；加強預報預警，緊盯重點方面和薄弱環節，提升低溫雨雪冰凍等極端天氣防範應對的人防、物防、技防能力水平；加強宣傳引導，回應社會關切，營造良好春運氛圍。（國家發改委）"
+    },
+    {
+      "id": "mkt:01a2506c-c167-7bbc-adbd-9f81e2c051d7",
+      "time": "2026-12-07 20:13:54",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China's state planner holds preparatory meeting for 2027 Spring Festival travel rush】Passenger flows during the 2027 Spring Festival travel rush are expected to remain high, with self-driving trips still dominant and demand more diverse, China's state planner said. EV charging demand is set to rise further, while regional or periodic extreme cold, rain, snow and ice could strain transport services. Authorities were urged to prepare transport capacity, safety measures, weather alerts and emergency response."
+    },
+    {
+      "id": "5263826",
+      "time": "2026-12-07 20:13:42",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中科江南：擬現金收購聯信弘方不超65%股份，預估交易金額不超2.6億元】中科江南公告，公司於2026年12月6日與聯信弘方（北京）科技股份有限公司股東簽署《收購意向協議》，擬以現金方式收購標的公司不超過65%股份，交易金額初步預估不超過2.6億元，標的公司100%股份整體估值不超過4億元。本次交易完成後，標的公司將成為公司控股子公司。截至公告披露日，本次交易尚未完成盡職調查及審計、評估工作，正式收購協議尚未簽署。"
+    },
+    {
+      "id": "5263825",
+      "time": "2026-12-07 20:13:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "【崑山深化兩岸產業合作試驗區部省際聯席會議第十四次會議在北京召開】2026年12月4日，崑山深化兩岸產業合作試驗區（以下簡稱“崑山試驗區”）部省際聯席會議第十四次會議在北京召開。會議由國家發展改革委副主任周海兵主持，江蘇省委常委、常務副省長張文兵，蘇州市、崑山市有關負責同志，中央臺辦、工業和資訊化部等14個部門有關負責同志出席會議。（國家發改委）"
+    },
     {
       "id": "5263824",
       "time": "2026-12-07 20:13:18",
