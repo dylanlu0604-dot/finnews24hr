@@ -1,7 +1,79 @@
 {
   "date": "2026-12-07",
-  "count": 1025,
+  "count": 1036,
   "items": [
+    {
+      "id": "5263866",
+      "time": "2026-12-07 20:35:47",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "銀行家稱，土耳其央行上週淨儲備增加 60 億美元，達到 330 億美元。"
+    },
+    {
+      "id": "5263865",
+      "time": "2026-12-07 20:35:43",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "銀行家表示，土耳其央行上週買入5億美元外匯，此前在11月的最後兩週賣出了270億美元。"
+    },
+    {
+      "id": "mkt:01a25080-9638-7bbc-adbd-f42e4a10df8e",
+      "time": "2026-12-07 20:35:33",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Norway's Finance Minister Stoltenberg said the budget may have a neutral impact on the economy."
+    },
+    {
+      "id": "5263864",
+      "time": "2026-12-07 20:35:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "挪威財政大臣斯托爾滕貝格表示，預算可能對經濟產生中性影響。"
+    },
+    {
+      "id": "5263863",
+      "time": "2026-12-07 20:35:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "【香港成立藥物及醫療器械監督管理中心】香港特區政府衛生署轄下的藥物及醫療器械監督管理中心7日在香港舉行成立典禮。香港特區行政長官李家超致開幕辭時表示，該中心的成立，是香港建設國際醫療創新樞紐的重要里程碑。李家超表示，特區政府將在確保藥械安全、品質和效能的前提下，加快創新藥械臨床應用，支援生物醫藥技術研發等新興產業發展，助力創新藥械“引進來”和“走出去”。期待香港與內地有關部門持續深化協作，促進科研成果轉化，共同推動國家生物醫藥及醫療器械產業創新發展，為加快建設“健康中國”貢獻香港力量。（新華社）"
+    },
+    {
+      "id": "mkt:01a25080-08f7-7bbc-adbd-ec6daef100fb",
+      "time": "2026-12-07 20:34:57",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Tesla",
+        "Market Themes",
+        "Magnificent 7",
+        "TSLA.O",
+        "Impact bearish"
+      ],
+      "text": "【Tesla-SpaceX merger talks collapse, stalling Musk’s AI empire integration plans】Tesla ended merger talks with SpaceX on Monday after failing to agree on valuation and other terms, dealing a potential blow to Elon Musk’s plans to integrate his businesses and accelerate his AI ambitions. The deal would have combined Tesla’s energy, robotics and manufacturing operations with SpaceX’s rockets, Starlink satellite network and XAI business, making it one of the largest transactions ever. D.A. Davidson Managing Director Gil Luria said SpaceX initiated the proposal, but Tesla’s negotiating C.BANK could reject it because Musk controls SpaceX but no longer holds a controlling stake in Tesla. The talks’ collapse may let Tesla focus on its auto business and Optimus humanoid robot without the complexity of a merger, though Luria said the move could also be a negotiating tactic."
+    },
+    {
+      "id": "5263862",
+      "time": "2026-12-07 20:34:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "保加利亞中央銀行將從2月起收緊抵押貸款規定。"
+    },
+    {
+      "id": "5263861",
+      "time": "2026-12-07 20:32:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "南非最富裕城市約翰內斯堡的新任市長Herman Mashaba公佈了一項百日行動計劃，旨在結束多年管理不善的局面，恢復基本公共服務並穩定財政狀況。"
+    },
     {
       "id": "5263860",
       "time": "2026-12-07 20:32:47",
@@ -9,6 +81,14 @@
         "國際"
       ],
       "text": "【今日特朗普行程：主持肯尼迪中心榮譽獎授章儀式，與第一夫人出席頒獎典禮】\n12月7日21:00（北京時間，下同）：在白宮處理公務，閉門進行。\n12月7日23:00：在白宮參加拍照活動，閉門進行。\n12月8日00:30、01:30：在白宮橢圓形辦公室先後參加兩場政策會議，均閉門進行。\n12月8日04:00：在白宮橢圓形辦公室主持肯尼迪中心榮譽獎授章儀式，閉門進行。\n12月8日05:30：與第一夫人在白宮大門廳參加拍照活動，閉門進行。\n12月8日07:00：在白宮參加聖誕招待會，閉門進行。\n12月8日08:15：與第一夫人出席在華盛頓第一資本體育館舉行的第49屆肯尼迪中心榮譽獎頒獎典禮，閉門進行。兩人將從白宮前往場館，典禮結束後返回白宮，具體往返時間暫未公佈。"
+    },
+    {
+      "id": "5263859",
+      "time": "2026-12-07 20:31:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "【遠端股份：聯合體簽署產權交易合同收購中復碳芯48.3179%股權，成交價5.38億元】遠端股份公告，公司此前披露擬與連星投資組成聯合體透過公開摘牌方式收購中復碳芯股權。近日聯合體被確認為中復碳芯48.3179%股權轉讓專案受讓方，成交價格5.38億元，其中公司受讓43.3179%股權，受讓價格4.82億元。2026年12月7日，中聯投、哈玻院與公司、連星投資已就上述股權轉讓事項簽署《產權交易合同》，該合同需在完成經營者集中申報並取得國家市場監督管理總局不實施進一步審查或不予禁止決定後方可生效。"
     },
     {
       "id": "5263858",
@@ -43,6 +123,14 @@
         "其他"
       ],
       "text": "Oklo簽署多項數百萬美元協議，向Zeno Power供應鋂-241。"
+    },
+    {
+      "id": "5263855",
+      "time": "2026-12-07 20:31:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "【安徽省人大常委會原黨組成員、秘書長杜延安被雙開】經查，杜延安喪失理想信念，背棄初心使命，對黨不忠誠、不老實，對抗組織審查；無視中央八項規定精神，收受可能影響公正執行公務的禮品、禮金、消費卡；違背組織原則，違規為他人謀取人事利益；違規干預、插手市場經濟活動；利用職務便利為他人在專案建設、規劃調整等方面謀利，並非法收受鉅額財物。"
     },
     {
       "id": "5263854",
@@ -92,6 +180,14 @@
         "其他"
       ],
       "text": "SpaceX停止對與特斯拉潛在合併事項的評估。"
+    },
+    {
+      "id": "5263851",
+      "time": "2026-12-07 20:29:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "【蘭州銀行：董事長許建平因任職年限屆滿辭任】蘭州銀行公告，本行董事會近日收到董事長許建平先生的辭職報告，因任職年限屆滿，許建平申請辭去本行董事長、董事及董事會戰略與發展委員會主任委員等職務，其辭任自辭職申請送達董事會時生效。辭任後，許建平在本行及控股子公司不擔任任何職務。截至公告披露日，許建平持有本行股份19.11萬股。其辭任不會導致本行董事會成員低於法定人數，本行將按照有關規定儘快完成相關補選工作。"
     },
     {
       "id": "5263850",
