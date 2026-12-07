@@ -1,7 +1,144 @@
 {
   "date": "2026-12-07",
-  "count": 884,
+  "count": 900,
   "items": [
+    {
+      "id": "5263761",
+      "time": "2026-12-07 19:45:19",
+      "tags": [
+        "公司"
+      ],
+      "text": "【天地源：擬收購高科物業全部股權 評估值2.60億元】天地源公告稱，公司擬收購西安高科物業服務管理有限公司全部股權，以2026年7月31日為評估基準日，經收益法評估，高科物業股東全部權益評估價值為2.60億元。母公司口徑下其賬面淨資產1.12億元，增值率132.34%；合併口徑下賬面淨資產8296.59萬元，增值率213.69%。該評估結論有效期為評估基準日起一年內，為本次股權收購提供價值參考。"
+    },
+    {
+      "id": "5263760",
+      "time": "2026-12-07 19:45:10",
+      "tags": [
+        "公司"
+      ],
+      "text": "阿聯酋國民銀行與麥格理資產管理公司簽署諒解備忘錄，擴大客戶對實物資產和私募市場的投資渠道。"
+    },
+    {
+      "id": "5263759",
+      "time": "2026-12-07 19:44:57",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "蒂森克虜伯海洋系統公司執行長：非常有可能在6月中旬之前，我們在印度、加拿大、德國正在進行的訂單競標中達成確定的協議。"
+    },
+    {
+      "id": "5263758",
+      "time": "2026-12-07 19:44:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "【歐盟和歐元區第三季度經濟增速均有所放緩】當地時間12月7日，歐盟統計局公佈的最新資料顯示，經季節調整後，今年第三季度歐元區國內生產總值（GDP）環比增長0.4%，歐盟GDP環比增長0.5%。資料還顯示，與第二季度相比，歐元區三季度經濟增速放緩0.3個百分點，歐盟經濟增速放緩0.2個百分點。今年第二季度，歐元區及歐盟GDP環比均增長0.7%。從主要經濟體看，德國第三季度GDP環比增長0.1%，法國環比下降0.2%，義大利環比增長0.1%，西班牙環比增長0.6%。其中，德國和法國經濟增速較此前初步資料有所下修。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a25051-f6e4-7bbc-adbc-f951d394f62f",
+      "time": "2026-12-07 19:44:38",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Chinese teams advance high-efficiency biomanufacturing of secondary metabolites】A team from the Chinese Academy of Sciences’ Institute of Microbiology and a team from East China University of Science and Technology developed an orthogonal control system and precursor-supply modules to decouple secondary-metabolite biosynthesis from central carbon metabolism and endogenous regulatory constraints, directing carbon from alternative substrates toward target products. In industrial-scale fermentation, the approach raised erythromycin yield to about four times the previous level. It was also applied to production of the antifungal antibiotic crateromycin. The findings were published in Nature Chemical Engineering on Dec. 7, 2026."
+    },
+    {
+      "id": "mkt:01a25051-82bc-7bbc-adbc-f41e2c924210",
+      "time": "2026-12-07 19:44:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "India’s Food Ministry: Additional supplies will be made available for domestic sales in December."
+    },
+    {
+      "id": "5263757",
+      "time": "2026-12-07 19:44:03",
+      "tags": [
+        "公司"
+      ],
+      "text": "【萬科A：擬召開22萬科MTN005持有人會議審議展期事項】萬科A公告稱，公司2022年度第五期中期票據（債券簡稱：22萬科MTN005，債項餘額22.18億元，本金兌付日為2026年12月28日）的存續期管理機構交通銀行，已披露召開該期中期票據2026年第二次持有人會議的公告。本次會議由發行人提議召開，擬審議本期債券展期相關事項，會議召開時間為2026年12月21日，債權登記日為2026年12月18日，表決截止日為2026年12月23日17:00。"
+    },
+    {
+      "id": "5263756",
+      "time": "2026-12-07 19:43:50",
+      "tags": [
+        "公司"
+      ],
+      "text": "【*ST開元：法院裁定準許債權人撤回重整申請，終止預重整】*ST開元公告，公司此前被債權人長沙開元儀器有限公司申請破產重整，長沙中院曾准許預重整並指定臨時管理人。公司於2026年12月7日收到長沙中院《民事裁定書》，裁定準許開元儀器撤回對公司的重整申請；同日收到《通知書》，即日起終止對公司進行預重整。目前公司生產經營管理情況正常。"
+    },
+    {
+      "id": "5263755",
+      "time": "2026-12-07 19:43:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "【微生物所團隊合作在次級代謝產物高效生物製造研究中取得進展】中國科學院微生物研究所（簡稱“微生物所”）王為善團隊與華東理工大學張立新團隊合作，透過從頭建立正交的控制系統與前體供應模組，實現了次級代謝的生物合成擺脫對中心碳代謝（CCM）的依賴，同時規避自身調控網路約束，使替代底物來源的碳流定向匯聚至目標次級代謝產物。針對我國作為主要生產國的重要次級代謝藥物紅黴素，該技術在工業規模發酵條件下實現產率提升至原有水平約4倍；同時，該技術策略還被應用於抗真菌抗生素龜裂黴素的合成生產。相關成果2026年12月7日發表在Nature Chemical Engineering上。"
+    },
+    {
+      "id": "mkt:01a25050-bf17-7bbc-adbc-ed5ae7852c9f",
+      "time": "2026-12-07 19:43:18",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "ASML.AS",
+        "Impact bullish"
+      ],
+      "text": "The Dutch foreign trade minister will travel to the United States to try to prevent export restrictions on ASML."
+    },
+    {
+      "id": "5263754",
+      "time": "2026-12-07 19:42:50",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【長虹美菱：淨利潤下降主要受大宗原材料價格上漲、海運費上漲、行業競爭加劇等因素疊加影響】長虹美菱公告，公司A股連續2個交易日（12月4日、12月7日）收盤價格漲幅累計偏離25.40%，屬於股票交易異常波動。公司稱近期經營情況正常、內外部經營環境未發生重大變化，不存在關於公司的應披露而未披露或處於籌劃階段的重大事項。控股股東四川長虹的一致行動人長虹（香港）貿易有限公司增持計劃正在實施，截至公告披露日累計增持B股1452.95萬股，約佔公司總股本的1.41%。2026年前三季度，公司營業收入同比下降10.34%，歸屬於上市公司股東淨利潤同比下降98.27%；淨利潤下降主要受大宗原材料價格上漲、海運費上漲、行業競爭加劇等因素疊加影響。"
+    },
+    {
+      "id": "5263753",
+      "time": "2026-12-07 19:42:19",
+      "tags": [
+        "公司",
+        "焦點",
+        "國際"
+      ],
+      "text": "荷蘭外貿部長將前往美國以阻止 ASML 出口限制。"
+    },
+    {
+      "id": "5263752",
+      "time": "2026-12-07 19:42:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度食品部：12月國內銷售追加配額。"
+    },
+    {
+      "id": "5263751",
+      "time": "2026-12-07 19:40:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度12月向北方邦糖廠額外分配10萬噸食糖。"
+    },
+    {
+      "id": "5263750",
+      "time": "2026-12-07 19:40:23",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "歐洲央行管委斯圖納拉斯：希臘經濟增長率在2028年前將維持在約2%。"
+    },
+    {
+      "id": "mkt:01a2504d-eea5-7bbc-adbc-e31e0db66f5e",
+      "time": "2026-12-07 19:40:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "ECB Governing Council member Stournaras: Greece’s economic growth will remain around 2% through 2027."
+    },
     {
       "id": "5263749",
       "time": "2026-12-07 19:39:23",
