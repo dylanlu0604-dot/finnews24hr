@@ -1,7 +1,92 @@
 {
   "date": "2026-12-07",
-  "count": 548,
+  "count": 556,
   "items": [
+    {
+      "id": "mkt:01a24e81-b6bb-7bbc-adb0-62640470eb65",
+      "time": "2026-12-07 11:17:33",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "Market Regions",
+        "Japan & APAC",
+        "S&P500",
+        "Impact mixed",
+        "Nasdaq100",
+        "Dow"
+      ],
+      "text": "【Extended U.S. trading hours may challenge Asia’s market-setting influence】The New York Stock Exchange and Nasdaq have extended premarket and after-hours trading to 23 hours a day, five days a week, meaning the Monday open in Japan, South Korea and Hong Kong may no longer be the only early-week gauge of global equity sentiment. The move could reinforce U.S. market dominance and draw Asian traders away from local exchanges, while allowing them to react in real time to overnight U.S. news. Overlapping trading hours may also improve price discovery, said Jason Lui, head of Asia-Pacific strategy at BNP Paribas. It is too early to assess whether the change will hurt trading volumes in Asia, he said, adding that seasonal factors and this week’s Federal Reserve meeting could also affect activity."
+    },
+    {
+      "id": "5262636",
+      "time": "2026-12-07 11:17:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【地瓜機器人CEO王叢：晶片出貨破1000萬，明年將發三款“旭日7”系列晶片】在DDC 2026地瓜機器人開發者大會上，地瓜機器人CEO王叢交出了過去一年的成績單，並公佈了明年的產品規劃藍圖。王叢透露，過去一年公司實現了爆發式增長，晶片累計出貨量已突破1000萬+，下游機器人品類超100+，生態圈開發者達25萬+。與去年同期相比，出貨量增長+180%，客戶數量同比增長+200%，營收與出貨量均實現翻倍以上增長。值得一提的是，在國內具身智慧客戶中，已有六七成正在使用地瓜S100及S600晶片。（新浪科技）"
+    },
+    {
+      "id": "mkt:01a24e81-16f6-7bbc-adb0-5f78cfc7958a",
+      "time": "2026-12-07 11:16:52",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "China lithium carbonate futures’ most-active contract is down 2.00% intraday at 84,460 yuan/mt."
+    },
+    {
+      "id": "mkt:01a24e80-797a-7bbc-adb0-572ca06f487d",
+      "time": "2026-12-07 11:16:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Singapore’s Straits Times Index fell 1.1% to 4,951.36."
+    },
+    {
+      "id": "5262635",
+      "time": "2026-12-07 11:15:13",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印尼盾兌美元匯率走弱至 18,410 印尼盾兌 1 美元。"
+    },
+    {
+      "id": "mkt:01a24e7f-0b61-7bbc-adb0-4b34ef3c87d4",
+      "time": "2026-12-07 11:14:38",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "NVIDIA (NVDA.O) shares fell more than 1% in after-hours trading to $136.95."
+    },
+    {
+      "id": "mkt:01a24e7e-f643-7bbc-adb0-46302f6635a1",
+      "time": "2026-12-07 11:14:33",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Sifang Optoelectronics’ Commercial Ultrasonic Gas Meter Wins EU MID Type-Examination Certification】Sifang Optoelectronics’ self-developed USM series commercial ultrasonic gas meter has received EU MID Module B type-examination certification from Tifernogas, the company said. It is the first commercial ultrasonic gas meter in China with a proprietary metering module to obtain the certification."
+    },
+    {
+      "id": "5262634",
+      "time": "2026-12-07 11:14:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "【四方光電商用超聲波燃氣表獲歐盟MID型式檢驗認證】四方光電訊息，近日，四方光電自主研發的USM系列商用超聲波燃氣表獲歐盟機構Tifernogas簽發的MID Module B（型式檢驗）認證。該產品為國內首款搭載自主研發計量模組並透過MID Module B認證的商用型超聲波燃氣表。"
+    },
     {
       "id": "5262633",
       "time": "2026-12-07 11:14:18",
