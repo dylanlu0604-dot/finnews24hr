@@ -1,7 +1,90 @@
 {
   "date": "2026-12-07",
-  "count": 524,
+  "count": 534,
   "items": [
+    {
+      "id": "5262620",
+      "time": "2026-12-07 11:01:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "OpenAI指出ChatGPT對話錯誤率上升。"
+    },
+    {
+      "id": "5262619",
+      "time": "2026-12-07 11:01:39",
+      "tags": [
+        "市場"
+      ],
+      "text": "【乳業板塊持續走高】貝因美觸及漲停，南方乳業漲超8%，熊貓乳品、妙可藍多、光明乳業等紛紛走高。"
+    },
+    {
+      "id": "mkt:01a24e73-0c34-7bbc-adb0-35c3a7446e12",
+      "time": "2026-12-07 11:01:32",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Indonesia’s foreign exchange reserves stood at $147.9 bln at end-November."
+    },
+    {
+      "id": "mkt:01a24e72-fb65-7bbc-adb0-2851d7e4745f",
+      "time": "2026-12-07 11:01:27",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "【Philippines ramps up renewables to offset El Nifio hit to hydropower】The Philippines expects El Nifio-driven heat and drought to cut hydropower output by as much as 60% from March to June 2027, prompting a push for renewables and battery storage. Output has already fallen 5%-10% in recent months, Energy Undersecretary Marasigan said. Hydropower accounted for about 10% of Philippine electricity generation last year. The country is adding about 4 GW of capacity this year, mainly solar and battery storage, with at least 2 GW more expected online in 1H 2027. Wind and biomass projects are also expected to help offset the shortfall."
+    },
+    {
+      "id": "5262618",
+      "time": "2026-12-07 11:01:21",
+      "tags": [
+        "市場"
+      ],
+      "text": "【上海銀行間同業拆放利率(Shibor)漲跌互現】隔夜shibor報1.2600%，上漲0.50個基點；7天shibor報1.2800%，與前一交易日持平；14天shibor報1.3020%，下跌0.70個基點；1月shibor報1.3690%，下跌0.10個基點；3月shibor報1.3890%，下跌0.10個基點。"
+    },
+    {
+      "id": "5262617",
+      "time": "2026-12-07 11:01:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "印尼11月底外匯儲備升至1479億美元。"
+    },
+    {
+      "id": "5262616",
+      "time": "2026-12-07 11:00:56",
+      "tags": [
+        "市場"
+      ],
+      "text": "資料顯示，今日MMLC電池級碳酸鋰（早盤）價格較昨日下跌1350元/噸，中間價報85750元/噸。 (Mysteel)"
+    },
+    {
+      "id": "5262615",
+      "time": "2026-12-07 11:00:43",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【高盛預警標普盈利放緩，增長仍依賴少數科技巨頭】高盛預計，隨著人工智慧（AI）投資帶來的增長勢頭減弱以及半導體利潤率收窄，標準普爾500指數的盈利增長將在2028年放緩至11%。高盛策略師Ben Snider及其同事在最新報告中釋出預測稱，2028年每股收益為460美元，低於市場普遍預期的499美元。該行預計，2027年盈利增長18%，2026年增長約30%。上述測算均剔除了大型科技企業股權投資帶來的會計擾動。這些預測假設人工智慧支出將繼續支撐企業盈利，儘管其貢獻會逐漸減弱。高盛策略師們表示，支出下降或晶片製造商利潤率大幅下滑都可能導致更大的虧損。"
+    },
+    {
+      "id": "5262614",
+      "time": "2026-12-07 11:00:11",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【摩爾執行緒迎來超500億元限售股解禁，盤中成交額超73億元】12月7日，摩爾執行緒迎來上市一週年後的限售股解禁，涉及約1.86億股，佔總股本的39.55%，按上一交易日收盤價計算，解禁市值超500億元。當天早盤，公司股價一度上漲超8%，截至發稿成交額超過73億元。此前，多家央國資股東表態繼續持有。12月6日，摩爾執行緒披露，MTT S5000首次實現單體智算叢集2萬卡交付，相關叢集已完成上架、點亮，後續將主要用於大模型訓練。"
+    },
+    {
+      "id": "5262613",
+      "time": "2026-12-07 10:59:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "【威騰電氣、晶澳科技等成立新材料科技公司 註冊資本1億元】企查查APP顯示，近日，無錫經成新材料科技有限公司成立，法定代表人為冷小紅，註冊資本為1億元，經營範圍包含：新材料技術研發；光伏裝置及元器件製造；電子專用材料製造；電子專用材料研發；太陽能發電技術服務等。企查查股權穿透顯示，該公司由威騰電氣旗下江蘇威騰新材料科技有限公司、晶澳科技旗下晶澳（無錫）光伏科技有限公司等共同持股。"
+    },
     {
       "id": "5262612",
       "time": "2026-12-07 10:58:15",
