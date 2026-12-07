@@ -1,7 +1,133 @@
 {
-  "updated": "2026-12-07 10:17:17",
-  "count": 5677,
+  "updated": "2026-12-07 10:21:11",
+  "count": 5685,
   "items": [
+    {
+      "id": "mkt:01a24e4c-f830-7bbc-adaf-d5e58a399ee1",
+      "time": "2026-12-07 10:19:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite",
+        "SZSE Component"
+      ],
+      "text": "【Beijing’s specialized SME board grows to more than 1,500 firms, emerging as a listing pipeline】Seventeen companies nurtured on Beijing’s specialized SME board have cleared approval for listing on the National Equities Exchange and Quotations, 13 through a fast-track channel. The board had 1,578 companies at end-November, up from 50 initially, and has raised more than 70 bln yuan in equity financing, among the highest levels nationwide alongside policy support."
+    },
+    {
+      "id": "5262556",
+      "time": "2026-12-07 10:19:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "港股人工智慧股震盪走高，腦洞科技漲超7%，芯智控股漲超4%，智譜漲超3%。"
+    },
+    {
+      "id": "5262555",
+      "time": "2026-12-07 10:19:14",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "南向資金淨賣出額達10億港元。"
+    },
+    {
+      "id": "mkt:01a24e4b-fb17-7bbc-adaf-c9fa83110143",
+      "time": "2026-12-07 10:18:51",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution",
+        "00100.HK",
+        "Impact bullish",
+        "02203.HK",
+        "02166.HK"
+      ],
+      "text": "Hong Kong-listed AI stocks traded higher amid volatility, with MiniMax-W (00100.HK) rising more than 18% intraday, Brainhole Technology (02203.HK) up more than 7%, Sino ICT Holdings (02166.HK) up more than 4% and Zhipu (02513.HK) up more than 3%. MiniMax founder Yan Junjie previously said the company developed its MSA sparse-attention mechanism to minimize reliance on HBM and moved KV computation to SSDs."
+    },
+    {
+      "id": "mkt:01a24e4b-9955-7bbc-adaf-c58b19a6d778",
+      "time": "2026-12-07 10:18:26",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Copper",
+        "Impact bearish"
+      ],
+      "text": "【Tech selloff weighs on sentiment, copper falls】Copper fell in Asian trading as a tech-stock selloff and weaker risk appetite pressured prices, ANZ analysts said. The selloff may signal shifting expectations for AI demand, given copper’s role in AI infrastructure. ANZ expects AI investment to continue but capital deployment to become more cautious, with power constraints and permitting potentially delaying projects."
+    },
+    {
+      "id": "5262554",
+      "time": "2026-12-07 10:17:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "【北京“專精特新”專板擴容至1500餘家 】記者從專板運營機構北京股權交易中心瞭解到，截至目前，北京“專精特新”專板累計培育17家企業完成新三板掛牌過審，其中13家是透過“綠色通道”機制完成。 截至今年11月底，專板在板企業已由最初的50家增至1578家，累計股權融資超700億元，融資規模與政策支援力度位居全國前列。（北京日報）"
+    },
+    {
+      "id": "5262553",
+      "time": "2026-12-07 10:17:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "【應急管理部發布12月自然災害風險形勢：西南部分地區可能出現階段性乾旱】12月6日，應急管理部發布2026年12月全國自然災害風險形勢。通報稱，近日，國家防災減災救災委員會辦公室、應急管理部會同自然資源部、水利部、農業農村部、中國氣象局、國家能源局、國家林草局等部門召開會商會，對2026年12月全國自然災害風險形勢進行會商研判。綜合分析認為，12月份，東北、華北、西北、西藏等地部分地區雪災風險高，華中、西南等地部分地區低溫雨雪冰凍災害風險高；華北、華中、華南、西南、西北局地森林火險等級較高，四川、西藏、青海部分地區草原火險等級較高；華北、華東、中南、西南、西北等部分地區地質災害風險較高；黃河上游寧蒙河段將於12月中旬出現首封；西南部分地區可能出現階段性乾旱。（澎湃新聞）"
+    },
+    {
+      "id": "mkt:01a24e4a-684b-7bbc-adaf-bb893ceccb99",
+      "time": "2026-12-07 10:17:08",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bullish",
+        "Hang Seng Index"
+      ],
+      "text": "South Korea’s KOSPI jumped nearly 1% at one point."
+    },
+    {
+      "id": "5262552",
+      "time": "2026-12-07 10:16:56",
+      "tags": [
+        "市場"
+      ],
+      "text": "MINIMAX盤中漲幅一度擴大至18.1%，延續M4模型釋出後的升勢。"
+    },
+    {
+      "id": "5262551",
+      "time": "2026-12-07 10:16:14",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【百貨零售板塊短線拉昇，中央商場漲停】百貨零售板塊短線拉昇，中央商場漲停，合百集團、國芳集團、東百集團、國光連鎖、廣百股份等紛紛走高。"
+    },
+    {
+      "id": "mkt:01a24e48-a3e6-7bbc-adaf-b71a07234167",
+      "time": "2026-12-07 10:15:12",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Wall Street (US)",
+        "Nasdaq100",
+        "Impact bullish",
+        "S&P500"
+      ],
+      "text": "Nasdaq futures turned positive again, up about 0.1%, while S&P 500 futures were flat in choppy trading."
+    },
+    {
+      "id": "5262550",
+      "time": "2026-12-07 10:15:09",
+      "tags": [
+        "市場"
+      ],
+      "text": "越南VN指數開盤基本持平，報1659.55點。"
+    },
     {
       "id": "5262549",
       "time": "2026-12-07 10:14:53",
@@ -49782,41 +49908,6 @@
         "公司"
       ],
       "text": "【蔚來助理副總裁、川藏區域總經理趙敏宣佈將離職】蔚來助理副總裁、川藏區域總經理趙敏近日在微博上宣佈，已向公司提了離職，將於12月31日正式離開。她表示，這個決定想了很久。在蔚來近九年，從零到一，從一到十，和公司、團隊、使用者一起走了很長一段路。2018美股上市，2019股價1.19美元，2021股價起飛，再到2025年Q4開始連續三個季度盈利；從二三十人團隊到一千二百人；從PPT看車到年銷售規模70億。“這段路，我走得很值得。”（新浪科技）"
-    },
-    {
-      "id": "5246900",
-      "time": "2026-11-30 10:20:15",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "滬深兩市成交額超1萬億元，較上日此時放量4686億元。"
-    },
-    {
-      "id": "5246898",
-      "time": "2026-11-30 10:18:33",
-      "tags": [
-        "其他"
-      ],
-      "text": "【剛果（金）埃博拉疫情已致逾6000人死亡 】最新資料顯示，剛果（金）本輪埃博拉疫情暴發半年以來，已造成6000多人死亡。據媒體11月29日獲取的官方資料，自5月疫情暴發以來，剛果（金）共報告12254例病例，其中6025人死亡，3387人康復，病死率約為50%。（新華社）"
-    },
-    {
-      "id": "5246897",
-      "time": "2026-11-30 10:18:15",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "農業股走強，利民股份、四川美豐雙雙漲停，潞化科技、金正大、花溪科技、秋樂種業、萬向德農、中糧糖業、金健米業等紛紛大幅衝高。"
-    },
-    {
-      "id": "5246896",
-      "time": "2026-11-30 10:17:20",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "【韓元收窄跌幅 之前韓國同意擴大股市穩定基金規模】韓元收復部分失地，之前韓國金融業官員同意進一步擴大該國的股市穩定基金。韓股維持漲勢，Kospi指數漲3.4%左右，較早盤高點略有回落。在金融服務委員會發布基金擴容宣告後，美元/韓元漲幅收窄至0.3%，報1,339.05，之前漲幅一度達到0.7%。"
     }
   ]
 }
