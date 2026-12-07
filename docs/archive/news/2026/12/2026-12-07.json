@@ -1,7 +1,53 @@
 {
   "date": "2026-12-07",
-  "count": 504,
+  "count": 509,
   "items": [
+    {
+      "id": "5262601",
+      "time": "2026-12-07 10:46:48",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【豬肉概念震盪走高 邦基科技漲停】豬肉概念盤中震盪走高，邦基科技漲停，天康生物、立華股份、海大集團、神農集團、東瑞股份漲幅靠前。訊息面上，國家統計局對全國流通領域9大類50種重要生產資料市場價格的監測顯示，2026年11月下旬與11月中旬相比，，生豬（外三元）價格為10.0元/千克，環比上漲11.1%。"
+    },
+    {
+      "id": "5262600",
+      "time": "2026-12-07 10:46:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "【馬斯克警告，強迫人工智慧撒謊或將造成其失控】馬斯克在最近的採訪中表示，對人工智慧安全而言，最重要的可能是最大化真實性，不應強迫人工智慧相信相互矛盾的事情，否則會使其發瘋。他還稱，在人工智慧中嵌入“覺醒”意識形態是有害的，因為政治正確意味著事實不正確。馬斯克指出，如果強制人工智慧相信不真實的事情，它就會失控，並稱這可以說是《2001太空漫遊》的核心情節主題，阿瑟·C·克拉克本質上是在說，不應強迫人工智慧撒謊。"
+    },
+    {
+      "id": "5262599",
+      "time": "2026-12-07 10:45:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "【卓創資訊：11月磷化工產業鏈開工負荷下降 12月磷酸價格或相對堅挺】據卓創資訊訊息，2026年11月磷化工產業鏈產品價格漲跌互現，裝置毛利收緊為主，熱法磷酸裝置毛利由盈轉虧；整體裝置開工負荷下降。12月在下游剛需支撐下，磷酸價格或相對堅挺；但長線成本存回落預期，市場業者心態偏弱，價格或有所鬆動。"
+    },
+    {
+      "id": "5262598",
+      "time": "2026-12-07 10:45:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "【阿里雲真武M890超節點例項新增中衛可用區，單叢集規模可達十萬卡】12月7日，阿里雲靈駿真武M890超節點例項新增中衛可用區，採用平頭哥自研GPU真武M890，單機群可達10萬卡規模，即日起企業可在雲上直接呼叫。這是該例項繼今年8月在烏蘭察布首發後，開服的第二個可用區，進一步擴大阿里雲自研AI算力的服務規模。"
+    },
+    {
+      "id": "mkt:01a24e63-d99c-7bbc-adb0-00483b4390e6",
+      "time": "2026-12-07 10:44:56",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "【South Korean data center hit by cyberattack exploiting NVIDIA GPU vulnerability】South Korea’s NHN Cloud Gwangju data center was hacked, ETNews reported. NHN Cloud said attackers exploited an NVIDIA GPU driver vulnerability to gain unauthorized access to an internal container environment and install malware. Some customer virtual servers running on affected hypervisors showed signs of communicating with external systems. No personal data breach has been confirmed."
+    },
     {
       "id": "5262597",
       "time": "2026-12-07 10:43:27",
