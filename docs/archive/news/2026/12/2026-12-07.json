@@ -1,7 +1,90 @@
 {
   "date": "2026-12-07",
-  "count": 1036,
+  "count": 1045,
   "items": [
+    {
+      "id": "5263874",
+      "time": "2026-12-07 20:40:14",
+      "tags": [
+        "市場"
+      ],
+      "text": "倫銅日內跌近2.00%，現報12135.50美元/噸。"
+    },
+    {
+      "id": "mkt:01a25084-bd7d-7bbc-adbe-0602f0d76728",
+      "time": "2026-12-07 20:40:06",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Industrial Metals",
+        "Copper",
+        "Impact bearish"
+      ],
+      "text": "LME copper falls nearly 2% intraday to $12,135.50 a tonne."
+    },
+    {
+      "id": "5263872",
+      "time": "2026-12-07 20:39:55",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美光科技美股盤前跌超5%】美光科技美股盤前跌超5%，現報690.5美元。"
+    },
+    {
+      "id": "5263871",
+      "time": "2026-12-07 20:39:31",
+      "tags": [
+        "公司"
+      ],
+      "text": "【策略師評特斯拉與SpaceX合併告吹：想法雖好 實際操作可能非常複雜】盛寶銀行英國投資策略師Neil Wilson表示：“儘管從理論上看，這筆交易具有戰略合理性，但實際操作可能非常複雜，鑑於兩家公司目前高得驚人的估值，就交易價格達成一致始終是一項挑戰。合併將使馬斯克整合其持股，並實現人工智慧、機器人、能源、交通運輸及太空業務的垂直整合，所有這些都將得到價值數萬億美元的Terafab工廠的支援。兩家公司已經在運營層面展開整合，例如Terafab專案，而馬斯克在SpaceX今年10月的財報電話會議上也曾表示，合併兩家公司的業務是個‘好主意’。想法雖好，但雙方未能就價格達成共識。”"
+    },
+    {
+      "id": "5263870",
+      "time": "2026-12-07 20:37:20",
+      "tags": [
+        "市場"
+      ],
+      "text": "STABILUS SE 股價漲幅擴大，現上漲 9.1%，有望創下自 2025 年 4 月以來的最大單日漲幅。"
+    },
+    {
+      "id": "5263869",
+      "time": "2026-12-07 20:37:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【分析師：特斯拉或對直接合並缺乏興趣 談判破裂並不意外】特斯拉週一終止了與SpaceX的合併談判，XTB研究總監凱瑟琳·布魯克斯Kathleen Brooks表示：“這完全不令人意外。我原本預計會出現某種形式的業務分拆，但馬斯克可能已經發現，特斯拉股東對直接合並並不特別熱衷。這或許應被視為對兩家公司均不利的訊息。特斯拉可能略微受益，因為部分投資者認為其核心汽車業務正面臨壓力，並將此事視為潛在利好。但歸根結底，促成此類合併非常困難，因為目前很難對純人工智慧企業進行估值。”"
+    },
+    {
+      "id": "5263868",
+      "time": "2026-12-07 20:37:00",
+      "tags": [
+        "公司"
+      ],
+      "text": "【匯頂科技推出新一代安全晶片GSE30】據匯頂科技訊息，公司推出新一代安全晶片GSE30，將經典密碼相容、後量子硬體加速與晶片內安全連線能力整合在一起，幫助智慧裝置兼顧當前應用與未來升級。"
+    },
+    {
+      "id": "mkt:01a25081-e0f4-7bbc-adbd-f9afed98a429",
+      "time": "2026-12-07 20:36:58",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Tesla",
+        "Market Themes",
+        "Magnificent 7",
+        "TSLA.O",
+        "Impact mixed"
+      ],
+      "text": "【Analyst: Tesla may have little appetite for a direct merger; collapse of talks no surprise】Tesla ended merger talks with SpaceX on Monday, XTB research director Kathleen Brooks said. She had expected some form of business separation, but Musk may have found Tesla shareholders were not keen on a direct merger. The outcome could be negative for both companies, though Tesla may benefit slightly as some investors see its core auto business under pressure and view the development as a potential positive. Such a merger would be difficult to execute, given the challenge of valuing a pure-play AI company."
+    },
+    {
+      "id": "5263867",
+      "time": "2026-12-07 20:36:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "【智慧機器人、量子科技等四川企業參與申報，最高可獲200萬元支援】日前，四川省經濟和資訊化廳釋出通知組織開展支援新興產業未來產業場景應用推廣政策兌現工作，根據具體應用場景落地情況，省級財政對單個專案將給予最高200萬元支援。主要支援新興產業、未來產業領域〔含首臺（套）重大技術裝備、首批次新材料、首版次軟體產品等“三首”產品重點領域〕應用場景落地。其中，首臺（套）重大技術裝備為已認定且在有效期內的屬於智慧機器人、高階儀器儀表、量子科技、生物製造、氫能、腦機介面領域的產品。"
+    },
     {
       "id": "5263866",
       "time": "2026-12-07 20:35:47",
