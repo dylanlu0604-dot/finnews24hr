@@ -1,7 +1,56 @@
 {
   "date": "2026-12-07",
-  "count": 512,
+  "count": 517,
   "items": [
+    {
+      "id": "5262607",
+      "time": "2026-12-07 10:54:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "【小馬智行成立智行科技公司 含AI及智慧機器人業務】企查查APP顯示，近日，東莞小馬智行科技有限公司成立，法定代表人為莫璐怡，註冊資本為2000萬元，經營範圍包含：人工智慧應用軟體開發；新材料技術研發；智慧機器人的研發；人工智慧硬體銷售；智慧無人飛行器銷售等。企查查股權穿透顯示，該公司由小馬智行關聯公司廣州小馬智行科技有限公司全資持股。"
+    },
+    {
+      "id": "mkt:01a24e6c-922d-7bbc-adb0-11e05a4f8f62",
+      "time": "2026-12-07 10:54:27",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Tencent Cloud to move TokenHub text-generation model billing from hourly to minute-level】Tencent Cloud will upgrade billing aggregation and settlement for postpaid, pay-as-you-go text-generation models on its TokenHub platform from hourly to minute-level, starting Dec. 10, 2026, Beijing time. The change will be automatic and require no user action; model prices, billable items and billing rules will remain unchanged. A phased rollout will begin on Dec. 10, with the change fully implemented by Dec. 31."
+    },
+    {
+      "id": "mkt:01a24e6b-37c4-7bbc-adb0-0eea11f8d64f",
+      "time": "2026-12-07 10:52:59",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "DXY",
+        "Brent",
+        "Impact mixed"
+      ],
+      "text": "【Russia says it will take necessary measures to protect Arctic interests】Russia will take necessary measures to protect its Arctic interests and secure its northern border, Foreign Ministry European Affairs Department Director Maslennikov said on the 6th. He said an agreement between the United States, Denmark and Greenland strengthens NATO’s Arctic role, supporting more active operations including exercises and intelligence gathering while limiting the activities of non-NATO, non-EU countries and NATO partner states in Greenland. Russia poses no threat to any party in the Arctic and is willing to resolve outstanding issues through political and diplomatic channels, he told RIA."
+    },
+    {
+      "id": "5262606",
+      "time": "2026-12-07 10:52:59",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【野村：全球儲存器超級週期料延續至2027至2028年，降韓國“儲存雙雄”目標價】野村發表研報指，全球儲存器超級週期料延續至2027至2028年，儘管美國規管措施對短期需求構成壓力，但嚴重供應短缺及穩健的美國資料中心需求應可緩衝潛在逆風，預期期內盈利能力仍顯著偏高。該行認為，近期韓股儲存器股價急調後，未見足以令盈利預測大幅下調的催化劑，現價反映的憂慮過度。 該行預期資料中心資本開支於2027年增長逾60%、2028年增長逾30%，新增產能分別達56吉瓦及82吉瓦。該行估計供需最早於2028至2030年達致平衡；即使2027年底儲存器價格較2026年第四季線性下跌80%，2027年儲存器平均售價亦僅較2026年低約28%，經營利潤率仍可達約76%。該行維持三星電子及SK海力士“買入”評級，但因NAND價格下行風險、美國規管風險及對長期協議(LTA)假設趨於保守，目標價分別由67萬韓元及470萬韓元，下調至分別59萬韓元及380萬韓元。該行並下調盈利預測，預期三星電子2027年及2028年經營溢利分別約610萬億韓元及714萬億韓元，同比升57%及17%；SK海力士同期經營溢利分別約482萬億韓元及548萬億韓元，同比升66%及14%。"
+    },
+    {
+      "id": "5262605",
+      "time": "2026-12-07 10:52:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "【俄方稱將採取必要措施維護在北極的利益】俄羅斯外交部歐洲事務司司長馬斯連尼科夫6日表示，美國、丹麥和格陵蘭島之間的協議加強了北約在北極地區的作用，俄方將採取必要措施維護自身在北極的利益，並保障其北部邊界的安全。馬斯連尼科夫對俄新社說，該協議支援北約在北極地區開展更積極的活動，包括舉行演習和收集情報等，令北約在高緯度地區的角色得到強化，同時限制了非北約成員國、非歐盟成員國和非北約夥伴國在格陵蘭島的活動。他強調，俄方對北極地區的任何一方都不構成威脅，願意透過政治和外交渠道尋求現有問題的解決方案。丹麥議會11月19日表決透過一項涉及其自治領地格陵蘭島的安全與防衛協議。該協議由丹麥、格陵蘭島與美國於9月22日在紐約聯合國總部簽署，修訂了美國與丹麥1951年簽署的防務協定，允許美國在格陵蘭島設立新的防務區域，以及升級相關設施和擴大軍事行動。（新華社）"
+    },
     {
       "id": "5262604",
       "time": "2026-12-07 10:50:34",
