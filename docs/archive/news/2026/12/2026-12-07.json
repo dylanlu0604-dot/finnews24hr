@@ -1,7 +1,62 @@
 {
   "date": "2026-12-07",
-  "count": 1054,
+  "count": 1061,
   "items": [
+    {
+      "id": "5263887",
+      "time": "2026-12-07 20:47:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "【奈及利亞中部暴力衝突已致98人死亡】奈及利亞中部高原州民間組織當地時間6日晚表示，高原州日前發生的暴力衝突導致的死亡人數上升至98人，另有11人失蹤。衝突還導致數千人被迫流離失所，超過2000間房屋被毀。（央視新聞）"
+    },
+    {
+      "id": "5263886",
+      "time": "2026-12-07 20:47:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "因裝貨延誤，伊拉克在霍爾木茲海峽以外地區供應原油船貨。"
+    },
+    {
+      "id": "5263885",
+      "time": "2026-12-07 20:47:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度外交部：印度總理莫迪將於12月10日至17日訪問捷克、加拿大、美國和比利時。"
+    },
+    {
+      "id": "5263884",
+      "time": "2026-12-07 20:47:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "CENTRUS加速鈾濃縮擴建，目標是提前13年部署級聯。"
+    },
+    {
+      "id": "5263883",
+      "time": "2026-12-07 20:46:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "【日本擬推出新舉措 僱育兒、看護保姆可抵個稅】據《日本經濟新聞》12月2日報道，日本政府與執政黨正就2027年度稅制改革進行協調，擬建立一項新制度，即允許將保姆服務費用的20%從服務利用者的個人所得稅額中扣除。該項措施計劃自2028年1月起實施，為期5年，每年的減稅額度上限計劃設定為10萬日元（約合622美元）。此舉旨在減輕那些在育兒或照護家人的同時還要工作的人群的經濟負擔。為避免優惠過度向高收入群體傾斜，政府計劃對享受稅額扣除的服務費用總額設定上限。具體細節將由執政黨的“稅制調查會”進行討論，並納入稅制改革大綱。（參考訊息）"
+    },
+    {
+      "id": "mkt:01a25089-b411-7bbc-adbe-10b778830dac",
+      "time": "2026-12-07 20:45:31",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Nasdaq100",
+        "Impact mixed",
+        "Copper",
+        "Impact bearish",
+        "S&P500"
+      ],
+      "text": "【Goldman: AI infrastructure giants remain defensive, but spending cuts could ripple across the ecosystem】Goldman Sachs’ Peter Oppenheimer said the largest cloud and AI infrastructure companies remain relatively defensive, with strong balance sheets and the ability to turn cash flow positive by cutting spending. Their valuations are broadly in line with the rest of the U.S. market and attractive overall, he said. But hyperscaler spending cuts could ripple across the ecosystem by reducing demand for data centers, chips and memory. Oppenheimer said AI and cybersecurity spending should advance together, not compete for budgets, as AI adoption remains at an early stage and healthy corporate balance sheets support further investment in both."
+    },
     {
       "id": "mkt:01a25088-27f6-7bbc-adbe-090e067c44a4",
       "time": "2026-12-07 20:43:49",
@@ -98,6 +153,14 @@
         "Impact bearish"
       ],
       "text": "LME copper falls nearly 2% intraday to $12,135.50 a tonne."
+    },
+    {
+      "id": "5263873",
+      "time": "2026-12-07 20:40:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "【首宗預測市場內幕交易刑事案開審 特種部隊士兵涉嫌利用機密情報下注】首宗涉及預測市場內幕交易指控的刑事案件即將開庭審理，此案的審理結果可能決定未來是否會出現更多類似起訴。美國士兵Gannon Ken Van Dyke週一將在紐約曼哈頓出庭受審。他被控利用今年1月美軍突襲委內瑞拉、抓捕總統尼古拉斯·馬杜羅的機密情報，在預測市場平臺Polymarket下注獲利40萬美元。如果最嚴重的欺詐指控成立，他最高可能面臨20年監禁。加州大學洛杉磯分校法學院教授Andrew Verstein表示：“任何瞭解此案事實的人都會感到震驚。如果事實確實如目前呈現的那樣，陪審員會認為，‘這個人行為惡劣，理應受到懲罰。’”"
     },
     {
       "id": "5263872",
