@@ -1,7 +1,82 @@
 {
   "date": "2026-12-07",
-  "count": 471,
+  "count": 480,
   "items": [
+    {
+      "id": "5262576",
+      "time": "2026-12-07 10:31:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中證協：券商要把投資者滿意度與實際獲得感作為檢驗業務成效的重要標尺】中證協近日釋出了《中國證券業協會關於進一步深化證券行業文化建設與廉潔從業工作的意見》。《意見》要求，券商要將保護投資者合法權益擺在經營管理優先位置，構建投資者利益優先的價值導向，培育尊重投資者、回報投資者、守護投資者的展業理念。對標 “十五五” 規劃保障民生、推進共同富裕部署，依託普惠金融、減費讓利、常態化投資者教育延伸服務觸角，把投資者滿意度與實際獲得感作為檢驗業務成效的重要標尺。順應財富管理轉型趨勢，堅持買方立場，持續提升從業人員專業服務能力與受託責任意識，全方位保護廣大投資者特別是中小投資者合法權益，穩定市場預期，提振市場信心。"
+    },
+    {
+      "id": "5262575",
+      "time": "2026-12-07 10:31:28",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "日本東證指數早盤收跌0.2%，報3907.94點。"
+    },
+    {
+      "id": "5262574",
+      "time": "2026-12-07 10:31:21",
+      "tags": [
+        "市場"
+      ],
+      "text": "日經指數早盤收跌0.04%，報59,918.48點。"
+    },
+    {
+      "id": "5262573",
+      "time": "2026-12-07 10:31:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "【\"十五五\"時期證券業文化建設綱領檔案釋出 提出減少同質化無序競爭】中證協近日釋出了《中國證券業協會關於進一步深化證券行業文化建設與廉潔從業工作的意見》，被視為“十五五”時期證券業文化建設的綱領性檔案之一。《意見》提出，行業未來發展目標之一是文化建設與廉潔從業成果持續轉化為行業共同價值追求和行為準則，特色化、差異化發展格局更加穩固，同質化無序競爭明顯減少。誠實守信、理性競爭、協同共治成為行業普遍自覺。行業整體呈現規範有序、穩健向善的發展生態，社會美譽度顯著提升。"
+    },
+    {
+      "id": "5262572",
+      "time": "2026-12-07 10:30:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "【OpenAI 將開設首家快閃店，推廣 AI 助手 Dots】開發 ChatGPT 的 OpenAI 週一宣佈，將於下週在韓國開設首家快閃店，展示其智慧體 Dots。這家快閃店將於 12 月 17 日開業，為期四天。這家美國科技企業表示，參觀者可以體驗這款智慧體處理日常事務，例如規劃健身計劃、搜尋培養新愛好所需的器材。Dots 是內建在 ChatGPT 中的 AI 助手功能，能夠調取使用者在 ChatGPT 中的記憶與偏好，持續處理各項任務。該功能自本月初起，已在 ChatGPT Plus 等高推理模型選項中上線。OpenAI 已和時尚平臺 Musinsa、電商平臺 G-Market 等八家本土企業合作，把 Dots 接入它們的服務。推出該舉措的背景是，智慧體在韓國迅速興起，矽谷 AI 助手初創企業 Pickle 近期在當地熱度很高。在一項由政府主導、面向全民普及人工智慧服務的專案下，三家韓國企業預計也將於 12 月 15 日釋出對接政府系統的 AI 助手。"
+    },
+    {
+      "id": "5262571",
+      "time": "2026-12-07 10:29:16",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【大摩：維持MINIMAX-W“增持”評級 目標價300港元】摩根士丹利釋出研報稱，維持MINIMAX-W“增持”評級及目標價300港元。估值採用DCF，關鍵假設為18% WACC及3%終端增長，目標價隱含2027年預測8倍市銷率。摩根士丹利指出，MINIMAX-W推出新一代旗艦模型M4，為總引數2.74萬億、每token活躍引數660億的原生多模態MoE模型，具備100萬token上下文視窗，在程式設計、代理任務、電腦使用、專業推理及創意應用等方面，於中國及開源權重模型中聲稱達前沿水平。"
+    },
+    {
+      "id": "5262570",
+      "time": "2026-12-07 10:29:10",
+      "tags": [
+        "市場"
+      ],
+      "text": "大盤主力淨流出超100億。"
+    },
+    {
+      "id": "mkt:01a24e55-0af5-7bbc-adaf-e0c2ade010a4",
+      "time": "2026-12-07 10:28:45",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "【Dingsheng New Materials: Aluminum foil under development and sample testing with downstream customers】At its third-quarter 2026 earnings briefing, Dingsheng New Materials said it is closely monitoring developments in next-generation battery technologies, including solid-state batteries, and tracking relevant technology pathways and commercialization progress. Its aluminum foil is being developed and sample-tested with downstream customers. The company will continue to track customer progress and build its technology pipeline for related aluminum foil products. Solid-state battery commercialization is still underway; the timing of material revenue will depend on downstream validation and industry development."
+    },
+    {
+      "id": "5262569",
+      "time": "2026-12-07 10:28:22",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【大摩：維持MINIMAX-W“增持”評級 目標價300港元】摩根士丹利釋出研報稱，維持MINIMAX-W(00100)“增持”評級及目標價300港元。估值採用DCF，關鍵假設為18% WACC及3%終端增長，目標價隱含2027年預測8倍市銷率。摩根士丹利指出，MINIMAX-W推出新一代旗艦模型M4，為總引數2.74萬億、每token活躍引數660億的原生多模態MoE模型，具備100萬token上下文視窗，在程式設計、代理任務、電腦使用、專業推理及創意應用等方面，於中國及開源權重模型中聲稱達前沿水平。"
+    },
     {
       "id": "5262568",
       "time": "2026-12-07 10:28:13",
