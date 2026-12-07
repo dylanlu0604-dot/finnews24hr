@@ -1,7 +1,90 @@
 {
-  "updated": "2026-12-07 20:25:35",
-  "count": 5674,
+  "updated": "2026-12-07 20:29:28",
+  "count": 5684,
   "items": [
+    {
+      "id": "5263847",
+      "time": "2026-12-07 20:28:47",
+      "tags": [
+        "市場"
+      ],
+      "text": "紐約期銀日內跌2%，現報45.18美元/盎司。"
+    },
+    {
+      "id": "5263846",
+      "time": "2026-12-07 20:27:56",
+      "tags": [
+        "市場"
+      ],
+      "text": "美股半導體股盤前延續跌勢，英偉達(NVDA.O)跌幅擴大至5%，美光科技(MU.O)跌4.8%，AMD(AMD.O)、邁威爾科技(MRVL.O)跌近4%，SK海力士(SKHY.O)跌3.6%。"
+    },
+    {
+      "id": "mkt:01a25079-8e59-7bbc-adbd-ce0029f13273",
+      "time": "2026-12-07 20:27:53",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish",
+        "MU.O",
+        "AMD.O"
+      ],
+      "text": "U.S. semiconductor stocks extended losses premarket, with NVIDIA down 5%, Micron 4.8%, AMD and Marvell nearly 4%, and SK Hynix 3.6%."
+    },
+    {
+      "id": "5263845",
+      "time": "2026-12-07 20:27:33",
+      "tags": [
+        "市場"
+      ],
+      "text": "鈀金期貨日內跌1%，現報957.00美元/盎司。"
+    },
+    {
+      "id": "5263844",
+      "time": "2026-12-07 20:26:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿曼與歐盟第六輪雙邊政治磋商在阿曼首都馬斯喀特舉行。雙方就當前雙邊關係及未來發展途徑進行了討論，並圍繞共同關心的地區和國際問題交換了意見。"
+    },
+    {
+      "id": "5263843",
+      "time": "2026-12-07 20:26:42",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國光電器：擬授予2026年限制性股票1676.2萬股】國光電器公告，公司第十一屆董事會第三十三次會議審議透過《2026年限制性股票激勵計劃（草案）》及其摘要等議案，擬向激勵物件授予限制性股票總計1676.2萬股，股票來源為向激勵物件定向發行A股普通股。其中首次授予1521.1萬股，佔草案公告日公司股本總額5.62億股的2.7043%；預留155.1萬股，佔股本總額的0.2757%。董事長王婕、總裁黃文同、職工代表董事楊流江擬參與本次激勵計劃，已迴避表決。相關議案尚需提交股東會審議，公司決定暫不召開股東會。"
+    },
+    {
+      "id": "5263842",
+      "time": "2026-12-07 20:26:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "【巴特爾任自然資源部黨組書記】12月7日下午，中央組織部有關負責同志出席自然資源部領導幹部會議，宣佈中央決定：巴特爾同志任自然資源部黨組書記，免去劉國洪同志的自然資源部黨組書記職務。"
+    },
+    {
+      "id": "mkt:01a25077-df27-7bbc-adbd-c4b76b8cd8d6",
+      "time": "2026-12-07 20:26:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【South Africa’s richest city has cash for just 8 days as new mayor launches 100-day turnaround plan】Johannesburg has cash to cover just 8 days of operating expenses, below the Treasury’s recommended 30-day minimum, new Mayor Herman Mashaba said as he unveiled a 100-day plan to restore services and stabilize the city’s finances. Residents and businesses owe the city 78 bln rand ($4.5 bln), much of it potentially unrecoverable, while clearing a 220 bln-rand infrastructure backlog would take 25 years at current spending levels. Johannesburg accounts for about 16% of South Africa’s GDP, but deteriorating infrastructure and unreliable services are increasingly weighing on business and investment."
+    },
+    {
+      "id": "5263841",
+      "time": "2026-12-07 20:25:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【博世全乾式電子機械制動系統（EMB）在蘇州工業園區率先量產】今天（12月7日），博世全乾式電子機械制動系統（EMB）量產里程碑儀式在蘇州工業園區舉行。園區黨工委書記毛偉，博世車輛運動智控系統事業部全球總裁羅孟瑤（Marliani Gerta），園區黨工委副書記、管委會主任盧淵，博世智慧出行集團中國區董事會總裁王偉良出席活動。自1999年落戶蘇州以來，博世持續擴大研發和製造投入。隨著汽車電子、車輛運動智控系統、智慧駕駛等業務相繼落地，博世蘇州已成為集團在華最大的研發製造中心之一。（蘇州工業園區）"
+    },
     {
       "id": "5263840",
       "time": "2026-12-07 20:24:33",
@@ -25,6 +108,14 @@
         "國際"
       ],
       "text": "伊朗原子能組織負責人埃斯拉米表示，美國尋求將各國的核活動納入雙邊協議框架，使鈾濃縮、乏燃料後處理及其他活動以與華盛頓達成協議為條件。"
+    },
+    {
+      "id": "5263837",
+      "time": "2026-12-07 20:23:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "【調查：德國近六成藉助AI學習者擔心能力退化】德國高校一項7日釋出的調查顯示，隨著人工智慧(AI)在學習中的應用日益普及，近六成藉助AI學習的德國人擔心，過度依賴AI可能削弱自身計算能力或獨立思考能力。德國IU國際應用科學大學當天釋出的《2026年學習報告》中提及“藉助人工智慧學習”。依據7月開展、有2512名16歲至65歲德國民眾參與的調查，研究人員發現德國使用AI輔助學習的人增多，從2024年的36%增至今年的58%。其中，在25歲以下調查物件中，這一比例達87%。（新華社）"
     },
     {
       "id": "5263836",
