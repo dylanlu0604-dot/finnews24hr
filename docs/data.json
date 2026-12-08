@@ -1,7 +1,74 @@
 {
-  "updated": "2026-12-08 09:43:02",
-  "count": 5744,
+  "updated": "2026-12-08 09:46:51",
+  "count": 5751,
   "items": [
+    {
+      "id": "mkt:01a25353-7cd7-7bbc-adcb-ce5000c440d4",
+      "time": "2026-12-08 09:45:09",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite"
+      ],
+      "text": "China’s A-share aircraft carrier stocks rally; Sichuan Chengfa Aero Science & Technology hits the 10% daily limit, while China Spacesat, AECC Aviation Power, Tellhow Sci-Tech, Highlander and Xingchen Technology also rise."
+    },
+    {
+      "id": "mkt:01a25353-6e96-7bbc-adcb-c2a7fbbc0fec",
+      "time": "2026-12-08 09:45:06",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "373220.KS",
+        "Impact bullish"
+      ],
+      "text": "【LG Energy Solution expects to restart all battery plants by Wednesday】LG Energy Solution expects all 15 battery plants to resume operations by Wednesday morning; 13 have already restarted production. The cyberattack that shut down the company’s global operations has raised concerns about AI’s potential to disrupt financial and industrial systems."
+    },
+    {
+      "id": "5264643",
+      "time": "2026-12-08 09:44:56",
+      "tags": [
+        "市場"
+      ],
+      "text": "【國產航母板塊短線拉昇，航發科技漲停】國產航母板塊短線拉昇，航發科技漲停，中國衛星、航發動力、泰豪科技、海蘭信、星辰科技等紛紛走高。"
+    },
+    {
+      "id": "5264642",
+      "time": "2026-12-08 09:44:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "白酒股震盪走弱，皇臺酒業跌超5%，山西汾酒、金種子酒、迎駕貢酒、捨得酒業、酒鬼酒、今世緣等紛紛走低。"
+    },
+    {
+      "id": "5264641",
+      "time": "2026-12-08 09:44:20",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "北證50日內漲幅達2.08%，成分股中，諾思蘭德漲3.90%，錦波生物漲3.59%，蘅東光漲3.01%，國航遠洋漲2.96%。"
+    },
+    {
+      "id": "5264640",
+      "time": "2026-12-08 09:43:39",
+      "tags": [
+        "市場"
+      ],
+      "text": "【華為算力概念震盪走弱 神州數碼等多股跌停】早盤華為算力概念震盪走弱，神州數碼、深圳華強、東華軟體、榮聯科技跌停，創意資訊跌超15%，四川長虹、拓維資訊、卡萊特、真視通等跌幅靠前。"
+    },
+    {
+      "id": "5264639",
+      "time": "2026-12-08 09:42:59",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【通訊裝置板塊異動拉昇，匯源通訊、瑞斯康達直線漲停】通訊裝置板塊異動拉昇，匯源通訊、瑞斯康達直線漲停，意華股份、司南導航、兆龍互連、華脈科技、蘅東光跟漲。"
+    },
     {
       "id": "5264638",
       "time": "2026-12-08 09:42:13",
