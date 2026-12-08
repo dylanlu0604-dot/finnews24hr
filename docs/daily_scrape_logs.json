@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08 16:01:56",
+  "updated": "2026-12-08 16:59:23",
   "items": [
     {
       "id": "2026120816",
       "date": "2026-12-08",
       "run_hour": 16,
-      "started_at": "2026-12-08 16:01:26",
-      "finished_at": "2026-12-08 16:01:56",
+      "started_at": "2026-12-08 16:58:55",
+      "finished_at": "2026-12-08 16:59:23",
       "status": "PARTIAL",
       "total_sources": 12,
       "success_count": 8,
@@ -32,7 +32,7 @@
           "source": "cnyes",
           "ok": false,
           "status": "NETWORK_ERROR",
-          "reason": "網路或 HTTP 請求失敗：500 Server Error: Internal Server Error for url: https://news.cnyes.com/tag/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C",
+          "reason": "網路或 HTTP 請求失敗：502 Server Error: Bad Gateway for url: https://news.cnyes.com/tag/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C",
           "title": "",
           "url": "",
           "expected_date": "2026-12-08",
