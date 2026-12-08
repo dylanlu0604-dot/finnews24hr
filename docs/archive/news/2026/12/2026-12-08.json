@@ -1,7 +1,125 @@
 {
   "date": "2026-12-08",
-  "count": 400,
+  "count": 412,
   "items": [
+    {
+      "id": "mkt:01a25349-dc07-7bbc-adcb-68b2735a836f",
+      "time": "2026-12-08 09:34:38",
+      "tags": [
+        "MKT News",
+        "Important",
+        "SZSE Component",
+        "Impact bearish",
+        "SSE Composite"
+      ],
+      "text": "The ChiNext Index fell more than 1%, the Shenzhen Component Index dropped more than 0.65% and the Shanghai Composite Index lost 0.35%. Quantum technology, memory chips and computing infrastructure stocks led declines."
+    },
+    {
+      "id": "5264630",
+      "time": "2026-12-08 09:34:34",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "科創50日內跌幅達2.06%，成分股中，國盾量子跌5.91%，拓荊科技跌4.26%，華虹宏力跌4.52%，華豐科技跌3.95%。"
+    },
+    {
+      "id": "5264629",
+      "time": "2026-12-08 09:34:07",
+      "tags": [
+        "市場"
+      ],
+      "text": "【休閒食品板塊再度拉昇，黑芝麻漲停】休閒食品板塊再度拉昇，黑芝麻漲停，立高食品、青島食品、好想你、三隻松鼠、紫燕食品等紛紛走高。"
+    },
+    {
+      "id": "5264628",
+      "time": "2026-12-08 09:33:20",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "創業板指跌1.01%，現報2277.907點；上證指數跌0.31%，現報3589.282點；深證成指跌0.61%，現報10534.137點。"
+    },
+    {
+      "id": "5264627",
+      "time": "2026-12-08 09:33:15",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【數字貨幣板塊持續走低，東信和平、楚天龍、恆寶股份跌停】數字貨幣板塊持續走低，東信和平、楚天龍、恆寶股份跌停，國芯科技、國民技術、飛天誠信、吉大正元、證通電子等跟跌。"
+    },
+    {
+      "id": "5264626",
+      "time": "2026-12-08 09:33:00",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【A股後量子密碼板塊短線走低】吉大正元觸及跌停"
+    },
+    {
+      "id": "mkt:01a25348-374c-7bbc-adcb-64a47a501302",
+      "time": "2026-12-08 09:32:51",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "9866.HK",
+        "Impact bearish",
+        "1211.HK",
+        "2015.HK"
+      ],
+      "text": "Most Hong Kong-listed auto stocks fell. Nio-SW (9866.HK) and BYD (1211.HK) dropped more than 3%, while Xpeng (9868.HK) and Li Auto (2015.HK) fell nearly 2%."
+    },
+    {
+      "id": "5264625",
+      "time": "2026-12-08 09:32:34",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "科創50日內跌幅達1.17%，成分股中，國盾量子跌4.85%，華虹宏力跌3.51%，沐曦股份跌3.20%，拓荊科技跌2.60%。"
+    },
+    {
+      "id": "5264624",
+      "time": "2026-12-08 09:32:30",
+      "tags": [
+        "市場"
+      ],
+      "text": "【乳業板塊短線拉昇，均瑤健康漲停】乳業板塊短線拉昇，均瑤健康漲停，品渥食品漲超10%，青島食品、一鳴食品、歡樂家、立高食品、熊貓乳品跟漲。"
+    },
+    {
+      "id": "mkt:01a25347-5246-7bbc-adcb-59f48a348f2c",
+      "time": "2026-12-08 09:31:52",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Where to park cash? Tracking wealth-management yields】The 7-day annualized yield on WeChat Licaitong Current+ ranged from 0.9000% to 1.2460%, Lingqiantong from 0.8270% to 1.0060%, and Alipay Yu’e Bao from 0.9000% to 1.0540%."
+    },
+    {
+      "id": "mkt:01a25347-50f3-7bbc-adcb-55859398bf27",
+      "time": "2026-12-08 09:31:52",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "03750.HK",
+        "Impact bearish",
+        "01211.HK",
+        "00285.HK"
+      ],
+      "text": "Hong Kong-listed battery stocks fell in early trading. CATL (03750.HK) dropped more than 5%, BYD Co. (01211.HK) and BYD Electronic (00285.HK) fell more than 2%, and TTANQT LITHIUM (09696.HK) declined more than 1%."
+    },
+    {
+      "id": "5264623",
+      "time": "2026-12-08 09:31:48",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【零售板塊走高，中央商場漲停】零售板塊走高，中央商場漲停，家家悅、東百集團、孩子王、國芳集團、茂業商業跟漲。"
+    },
     {
       "id": "5264622",
       "time": "2026-12-08 09:31:02",
