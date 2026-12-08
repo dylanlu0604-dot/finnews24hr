@@ -1,7 +1,76 @@
 {
   "date": "2026-12-08",
-  "count": 437,
+  "count": 445,
   "items": [
+    {
+      "id": "5264649",
+      "time": "2026-12-08 09:49:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "【華電新能在內蒙古成立子公司 含生物質能技術業務】企查查APP顯示，近日，內蒙古華電扎旗能源有限公司成立，經營範圍包含：發電技術服務；風力發電技術服務；太陽能發電技術服務；生物質能技術服務等。企查查股權穿透顯示，該公司由華電新能全資持股。"
+    },
+    {
+      "id": "5264648",
+      "time": "2026-12-08 09:48:31",
+      "tags": [
+        "市場"
+      ],
+      "text": "【養殖業板塊短線走高，好當家漲停】養殖業板塊短線走高，綠康生化2連板，好當家漲停，獐子島、巨星農牧、中水漁業、華英農業、開創國際跟漲。"
+    },
+    {
+      "id": "5264647",
+      "time": "2026-12-08 09:48:02",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【三星DRAM四季度再漲價20%】三星電子第四季度DRAM價格較上一季度上漲約20%。三星已與主要客戶簽訂相關供貨合同，並按調整後的價格供貨。其中，高頻寬記憶體（HBM）、AI記憶體及伺服器DRAM價格漲幅尤為明顯，部分產品漲幅超過20%。"
+    },
+    {
+      "id": "mkt:01a25355-cee0-7bbc-adcb-dd78e917d417",
+      "time": "2026-12-08 09:47:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Chinese Foreign Ministry's Asian Affairs chief meets Brunei's new ambassador to China】On Dec. 7, 2026, Shen Minjuan, director-general of the Chinese Foreign Ministry's Department of Asian Affairs, met Brunei's new ambassador to China, Hisham. Shen said China and Brunei had reached important consensus on building a community with a shared future, and that China was ready to strengthen strategic communication, advance key projects and deepen trade and economic cooperation. The two countries mark 35 years of diplomatic relations this year."
+    },
+    {
+      "id": "5264646",
+      "time": "2026-12-08 09:47:31",
+      "tags": [
+        "市場"
+      ],
+      "text": "【白酒板塊震盪下挫 皇臺酒業觸及跌停】早盤白酒板塊震盪下挫，皇臺酒業觸及跌停，順鑫農業、金種子酒、山西汾酒、迎駕貢酒、古井貢酒等快速跟跌。"
+    },
+    {
+      "id": "5264645",
+      "time": "2026-12-08 09:46:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "【外交部亞洲司司長沈敏娟會見汶萊新任駐華大使希沙姆】12月7日，外交部亞洲司司長沈敏娟會見汶萊新任駐華大使希沙姆。沈歡迎希沙姆來華履新並表示，在兩國元首戰略引領下，中文已就共建命運共同體達成重要共識。今年是中文建交35週年，中方願同文方加強戰略溝通，推進好重點專案建設，持續深化經貿等各領域合作，推動中文命運共同體建設走深走實。希沙姆祝賀中方成功舉辦亞太經合組織第三十三次領導人非正式會議，表示文方願同中方落實好兩國元首共識，推動經貿、農業等各領域務實合作取得更多成果，更好助力文經濟社會發展。"
+    },
+    {
+      "id": "5264644",
+      "time": "2026-12-08 09:46:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "【SK海力士或調整下一代HBM設計思路】市場訊息稱，SK海力士正研究下一代HBM（高頻寬記憶體）設計思路，擬在最底層的基底晶片（base die）中整合部分計算功能，將AI推理中大量重複的乘累加（MAC）運算交由記憶體處理，複雜運算仍由GPU負責。"
+    },
+    {
+      "id": "mkt:01a25354-dcb9-7bbc-adcb-d02b48c20d0f",
+      "time": "2026-12-08 09:46:40",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "AI Revolution",
+        "000660.KS"
+      ],
+      "text": "【SK Hynix may rethink next-generation HBM design】SK Hynix is reportedly exploring a next-generation HBM design that would integrate some compute functions into the base die, shifting repetitive multiply-accumulate (MAC) operations in AI inference to memory while leaving more complex workloads to GPUs."
+    },
     {
       "id": "mkt:01a25353-7cd7-7bbc-adcb-ce5000c440d4",
       "time": "2026-12-08 09:45:09",
