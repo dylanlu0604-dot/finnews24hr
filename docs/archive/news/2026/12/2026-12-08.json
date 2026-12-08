@@ -1,7 +1,133 @@
 {
   "date": "2026-12-08",
-  "count": 366,
+  "count": 379,
   "items": [
+    {
+      "id": "mkt:01a2533e-8c24-7bbc-adcb-065563a868f7",
+      "time": "2026-12-08 09:22:17",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "Chip Wars",
+        "0977.HK",
+        "Impact bullish"
+      ],
+      "text": "Kuxin (0977.HK) opened 99.39% higher on its first trading day. The company is a leading Chinese supplier of visual-processing AI SoCs."
+    },
+    {
+      "id": "5264611",
+      "time": "2026-12-08 09:22:14",
+      "tags": [
+        "公司"
+      ],
+      "text": "【融通基金總經理商小虎離職】融通基金12月8日釋出公告，商小虎因個人原因離任總經理，副總經理杜國彥代任總經理，首席經濟學家李少君升任副總經理。"
+    },
+    {
+      "id": "5264610",
+      "time": "2026-12-08 09:21:50",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "央行公開市場今日淨回籠1,190億元人民幣。"
+    },
+    {
+      "id": "mkt:01a2533d-feeb-7bbc-adca-fe9d0a1d70d2",
+      "time": "2026-12-08 09:21:41",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Meta Platforms",
+        "Market Themes",
+        "Magnificent 7",
+        "META.O"
+      ],
+      "text": "【Meta Drops Data Center NDAs】Meta said Monday it will no longer require government officials involved in its data center projects to sign nondisclosure agreements, following Amazon and Microsoft amid concerns over transparency. The company said it has ended existing agreements with state and local governments where its data centers are located and will continue reviewing its remaining agreements."
+    },
+    {
+      "id": "mkt:01a2533d-b0e5-7bbc-adca-f17fb0d674d2",
+      "time": "2026-12-08 09:21:21",
+      "tags": [
+        "MKT News",
+        "Important",
+        "CNH",
+        "Impact bullish"
+      ],
+      "text": "The PBOC conducted 185.5 bln yuan in overnight reverse repo operations today at 1.25%, unchanged from the previous rate."
+    },
+    {
+      "id": "mkt:01a2533d-8e52-7bbc-adca-e928be1cbec9",
+      "time": "2026-12-08 09:21:12",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "Hang Seng Index",
+        "Impact bullish",
+        "09999.HK",
+        "03750.HK",
+        "Impact bearish"
+      ],
+      "text": "Hong Kong shares opened higher, with the Hang Seng Index up 0.21% and the Hang Seng Tech Index up 0.36%. NetEase-S (09999.HK) rose nearly 2%, while CATL (03750.HK) fell more than 2%."
+    },
+    {
+      "id": "mkt:01a2533d-6bec-7bbc-adca-e1d6be144516",
+      "time": "2026-12-08 09:21:03",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Hang Seng Index",
+        "Impact bullish"
+      ],
+      "text": "Hong Kong stocks opened higher on Tuesday, Dec. 8. The HSI rose 0.21% to 22,398.4, the Hang Seng Tech Index gained 0.36% to 3,514.83 and the Hang Seng China Enterprises Index added 0.31% to 7,518.48. The Red Chip Index was little changed at 3,763.19."
+    },
+    {
+      "id": "5264609",
+      "time": "2026-12-08 09:21:00",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【港股開盤：恒生指數漲0.21%，恒生科技指數漲0.36%】網易漲1.85%，國藥控股漲1.85%，農夫山泉漲1.55%，京東物流漲1.38%，信達生物漲1.37%，長和漲1.36%，美團-W漲1.14%。"
+    },
+    {
+      "id": "5264608",
+      "time": "2026-12-08 09:20:48",
+      "tags": [
+        "市場"
+      ],
+      "text": "【港股酷芯上市首日開盤大漲超99%】港股酷芯上市首日開盤漲99.39%，現報261.60元，該股發行價為131.20元。"
+    },
+    {
+      "id": "5264607",
+      "time": "2026-12-08 09:20:38",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "央行進行 1,855 億元人民幣隔夜逆回購操作 操作利率 1.25%。"
+    },
+    {
+      "id": "mkt:01a2533c-ce36-7bbc-adca-ddb13069996d",
+      "time": "2026-12-08 09:20:23",
+      "tags": [
+        "MKT News",
+        "QAN.AX",
+        "Impact bearish"
+      ],
+      "text": "Australian pilots’ union: Airline pilots threaten Christmas-period strike over pay dispute."
+    },
+    {
+      "id": "5264606",
+      "time": "2026-12-08 09:20:19",
+      "tags": [
+        "公司"
+      ],
+      "text": "澳大利亞飛行員協會（AFAP）：與澳航子公司QantasLink陷入薪酬糾紛的飛行員投票贊成採取工業行動，這可能擾亂國內航班。"
+    },
     {
       "id": "mkt:01a2533c-6afe-7bbc-adca-d2f7a26ecc0d",
       "time": "2026-12-08 09:19:58",
@@ -94,6 +220,15 @@
         "Industrial Metals"
       ],
       "text": "The most-active lithium hydroxide futures contract is up more than 2% at 76,060 yuan/ton."
+    },
+    {
+      "id": "em:qqyh_zgyh:202612083949803960",
+      "time": "2026-12-08 09:17:10",
+      "tags": [
+        "央行",
+        "中國央行"
+      ],
+      "text": "【人民幣兌美元中間價報6.7062 上調11點】人民幣兌美元中間價報6.7062，上調11點。"
     },
     {
       "id": "5264600",
