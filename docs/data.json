@@ -1,7 +1,109 @@
 {
-  "updated": "2026-12-08 09:16:33",
-  "count": 5671,
+  "updated": "2026-12-08 09:20:21",
+  "count": 5681,
   "items": [
+    {
+      "id": "mkt:01a2533c-6afe-7bbc-adca-d2f7a26ecc0d",
+      "time": "2026-12-08 09:19:58",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Magnitude 5.3 earthquake strikes off Indonesia’s West Nusa Tenggara province】A magnitude 5.3 earthquake struck 31 km northwest of Panjang Island off Indonesia’s West Nusa Tenggara province at 8:03 a.m. local time on Dec. 8, at a depth of 10 km, the Meteorology, Climatology and Geophysics Agency said. No tsunami threat is expected."
+    },
+    {
+      "id": "5264605",
+      "time": "2026-12-08 09:19:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "澳大利亞飛行員聯合會：澳大利亞航空公司飛行員因薪酬糾紛威脅在聖誕節期間罷工。"
+    },
+    {
+      "id": "mkt:01a2533c-02ab-7bbc-adca-c85cfdc2b52d",
+      "time": "2026-12-08 09:19:31",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Qianxun Intelligence open-sources next-generation embodied foundation model Spirit v1.8 globally】Qianxun Intelligence on Dec. 8 globally open-sourced Spirit v1.8, its next-generation embodied foundation model. The model targets “data bloat,” where growing volumes of robot-operation data do not necessarily deliver commensurate capability gains. By jointly optimizing data quality, diversity and training mix, Spirit v1.8 improves the scaling learning curve, helping convert data growth more effectively into robot manipulation capabilities."
+    },
+    {
+      "id": "5264604",
+      "time": "2026-12-08 09:19:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "【千尋智慧全球開源新一代具身基礎模型Spirit v1.8】12月8日，千尋智慧面向全球開源新一代具身基礎模型Spirit v1.8。針對運算元據持續增加、能力收益卻未必同步增長的“資料虛胖”行業難題，Spirit v1.8透過協同最佳化資料質量、多樣性與訓練配比，改善Scaling學習曲線，讓資料增長更有效地轉化為機器人操作能力。"
+    },
+    {
+      "id": "5264603",
+      "time": "2026-12-08 09:19:04",
+      "tags": [
+        "公司"
+      ],
+      "text": "【英矽智慧與THPharm達成階段性合作成果】據英矽智慧訊息，英矽智慧與專注於心髒代謝疾病療法開發的生物製藥公司THPharm共同宣佈，雙方在一項適應症拓展合作中取得積極初步研究成果。圍繞THPharm在研的一款候選藥物，雙方依託英矽智慧AI靶點發現平臺PandaOmics，對其現有資料進行系統評估，發掘並鎖定其在心血管疾病與代謝性疾病領域的潛在新適應症。"
+    },
+    {
+      "id": "mkt:01a2533b-85d0-7bbc-adca-c663cb8d7d9b",
+      "time": "2026-12-08 09:18:59",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Precious Metals"
+      ],
+      "text": "Spot silver is up more than 1% on the day at $45.76/oz."
+    },
+    {
+      "id": "mkt:01a2533b-6866-7bbc-adca-bbc41aa7b66b",
+      "time": "2026-12-08 09:18:51",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "The most-active Shanghai tin futures contract is up 2.00% intraday at 320,110 yuan/mt."
+    },
+    {
+      "id": "mkt:01a2533b-1150-7bbc-adca-b3a45ca8caca",
+      "time": "2026-12-08 09:18:29",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "META.O"
+      ],
+      "text": "The New York Times reported that Meta Platforms said Monday it will no longer require government officials involved in its data center projects to sign nondisclosure agreements, joining Amazon and Microsoft in dropping the practice amid transparency concerns."
+    },
+    {
+      "id": "5264602",
+      "time": "2026-12-08 09:18:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "大日本印刷將在埼玉縣建設晶片材料工廠。"
+    },
+    {
+      "id": "mkt:01a2533a-3d95-7bbc-adca-ae3ca309a72f",
+      "time": "2026-12-08 09:17:35",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "The most-active lithium hydroxide futures contract is up more than 2% at 76,060 yuan/ton."
+    },
+    {
+      "id": "5264600",
+      "time": "2026-12-08 09:16:04",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【英偉達股東就黃仁勳復職起訴董事會】據彭博社12月7日報道，英偉達投資者羅布·詹尼斯（Rob Jennis）已在特拉華州衡平法院起訴該公司董事會，指控董事們違反受託責任——在黃仁勳辭職僅11天后便恢復其執行長職務，且當時針對他的獨立調查尚未完成。訴狀稱，董事會屈服於特朗普的壓力，且11名董事中至少有一半缺乏對黃仁勳的充分獨立性，而英偉達則表示，外部律師事務所的調查仍在進行中。這起訴訟進一步加大了英偉達面臨的壓力。（中新經緯）"
+    },
     {
       "id": "mkt:01a25338-8239-7bbc-adca-a0248c557b7c",
       "time": "2026-12-08 09:15:41",
@@ -49841,15 +49943,6 @@
         "中國央行"
       ],
       "text": "12月1日，央行進行13970億元人民幣隔夜逆回購操作，操作利率為1.25%。"
-    },
-    {
-      "id": "em:qqyh_zgyh:202612013943816637",
-      "time": "2026-12-01 09:18:03",
-      "tags": [
-        "央行",
-        "中國央行"
-      ],
-      "text": "人民幣兌美元中間價報6.7069，上調11點。"
     }
   ]
 }
