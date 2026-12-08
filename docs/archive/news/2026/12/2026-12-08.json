@@ -1,7 +1,84 @@
 {
   "date": "2026-12-08",
-  "count": 423,
+  "count": 430,
   "items": [
+    {
+      "id": "5264638",
+      "time": "2026-12-08 09:42:13",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【銅纜高速連線板塊走高，鑫科材料漲停】銅纜高速連線板塊走高，鑫科材料漲停，意華股份、華脈科技、創益通、兆龍互連、蘅東光跟漲。"
+    },
+    {
+      "id": "mkt:01a25350-7168-7bbc-adcb-bdd94240bed8",
+      "time": "2026-12-08 09:41:50",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite"
+      ],
+      "text": "A-share power stocks extend gains; Xichang Electric hits limit-up, with Mindong Electric, Jiantou Energy, Mingxing Electric and Leshan Electric also rising."
+    },
+    {
+      "id": "5264637",
+      "time": "2026-12-08 09:41:18",
+      "tags": [
+        "市場"
+      ],
+      "text": "【電力板塊短線衝高，西昌電力漲停】電力板塊短線衝高，西昌電力漲停，閩東電力、建投能源、明星電力、樂山電力跟漲。"
+    },
+    {
+      "id": "mkt:01a2534f-e363-7bbc-adcb-b34822ae1728",
+      "time": "2026-12-08 09:41:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bearish",
+        "SSE Composite"
+      ],
+      "text": "China's A-share brain-computer interface sector weakened, with Aipeng Medical falling more than 11%. Innovation Medical, Beyikang, Shiyun Circuit and Mland also declined."
+    },
+    {
+      "id": "5264636",
+      "time": "2026-12-08 09:41:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：日本2027財年防衛省預算目標超過10萬億日元。"
+    },
+    {
+      "id": "mkt:01a2534f-c1c0-7bbc-adcb-aba0ecbef865",
+      "time": "2026-12-08 09:41:05",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "USDJPY",
+        "Impact bearish",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "Japan's 30-year government bond yield fell 6 bps to 3.920%."
+    },
+    {
+      "id": "mkt:01a2534d-c5ba-7bbc-adcb-a7bc5cd4b32a",
+      "time": "2026-12-08 09:38:55",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "CSI300",
+        "Impact bullish"
+      ],
+      "text": "China's A-share coal stocks extended gains, with Xinji Energy up more than 4% and Jinneng Holding Shanxi Coal Industry up more than 3%. Antai Group, Shaanxi Coal Industry, Zhengzhou Coal Industry & Electric Power and Shanxi Coal International also rose."
+    },
     {
       "id": "5264635",
       "time": "2026-12-08 09:38:18",
