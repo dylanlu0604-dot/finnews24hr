@@ -1,7 +1,103 @@
 {
   "date": "2026-12-08",
-  "count": 477,
+  "count": 487,
   "items": [
+    {
+      "id": "5264675",
+      "time": "2026-12-08 10:04:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "Capcom表示，《鬼武者：劍之道》銷量突破200萬份。"
+    },
+    {
+      "id": "5264674",
+      "time": "2026-12-08 10:03:54",
+      "tags": [
+        "市場"
+      ],
+      "text": "三大指數集體翻紅，此前創業板指跌超1%。科創50指數漲超1%。航空發動機、乳業、黃金概念漲幅居前。"
+    },
+    {
+      "id": "mkt:01a25364-9c0f-7bbc-adcc-4b8980cae532",
+      "time": "2026-12-08 10:03:52",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals"
+      ],
+      "text": "COMEX silver futures rise 2% intraday to $45.97/oz."
+    },
+    {
+      "id": "mkt:01a25364-8e90-7bbc-adcc-413c1c3747d3",
+      "time": "2026-12-08 10:03:48",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "SSE Composite",
+        "Impact bullish",
+        "SZSE Component",
+        "XAUUSD"
+      ],
+      "text": "China's three major A-share indexes turned higher after the ChiNext Index fell more than 1%. The STAR 50 rose more than 1%, with aircraft engine, dairy and gold-related stocks leading gains."
+    },
+    {
+      "id": "mkt:01a25363-5099-7bbc-adcc-3c56bd610176",
+      "time": "2026-12-08 10:02:27",
+      "tags": [
+        "MKT News",
+        "Important",
+        "EURUSD",
+        "Impact bullish",
+        "DAX",
+        "Copper"
+      ],
+      "text": "【China’s commerce minister meets German foreign minister】China’s Commerce Minister Raimondo met German Foreign Minister Wadephul on Dec. 7 to discuss bilateral and China-EU economic ties. China said the two sides should expand cooperation in green transition, the digital economy and AI, and provide a fair, open and non-discriminatory environment for businesses. Beijing said China-EU trade and investment talks have produced agreements and a China-Germany economic dialogue has launched, adding it was willing to use existing channels to resolve trade differences under WTO rules and promote more balanced bilateral trade."
+    },
+    {
+      "id": "5264673",
+      "time": "2026-12-08 10:02:25",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "南向資金淨買入額達10億港元。"
+    },
+    {
+      "id": "5264672",
+      "time": "2026-12-08 10:02:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "【商務部部長王文濤會見德國外長瓦德富爾】12月7日，商務部部長王文濤會見德國外長瓦德富爾，雙方就中德、中歐經貿關係交換意見。王文濤表示，今年以來，中德高層交往密切，習近平主席分別與施泰因邁爾總統、默茨總理會談、會見，為深化中德經貿關係指明瞭方向。雙方應共同落實好兩國領導人達成的重要共識，與時俱進、面向未來，拓展綠色轉型、數字經濟、人工智慧等領域合作空間，為企業投資合作營造公平、開放、非歧視的營商環境。王文濤指出，中歐貿易投資磋商機制已舉行兩次例會並達成一系列成果共識，中德經濟對話機制也已正式啟動。中方願發揮現有對話機制作用，在遵守世貿組織規則的基礎上，妥處經貿分歧，推動雙邊貿易向上平衡、向前發展。"
+    },
+    {
+      "id": "5264671",
+      "time": "2026-12-08 10:02:15",
+      "tags": [
+        "市場"
+      ],
+      "text": "紐約期銀日內漲2%，現報45.97美元/盎司。"
+    },
+    {
+      "id": "5264670",
+      "time": "2026-12-08 10:01:53",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【水利部原黨組成員、副部長田學斌被提起公訴】記者今天（12月8日）從最高人民檢察院獲悉，水利部原黨組成員、副部長田學斌涉嫌受賄一案，由國家監察委員會調查終結，移送檢察機關審查起訴。最高人民檢察院依法以涉嫌受賄罪對田學斌作出逮捕決定，並交由北京市人民檢察院第一分院審查起訴。近日，北京市人民檢察院第一分院已向北京市第一中級人民法院提起公訴。檢察機關在審查起訴階段，依法告知了被告人田學斌享有的訴訟權利，並訊問了被告人，聽取了辯護人的意見。檢察機關起訴指控：被告人田學斌利用擔任中共中央辦公廳幹部，國務院研究室黨組成員、副主任，水利部黨組成員、副部長等職務上的便利以及職權或者地位形成的便利條件，為他人謀取利益，非法收受他人財物，數額特別巨大，依法應當以受賄罪追究其刑事責任。（央視新聞）"
+    },
+    {
+      "id": "5264669",
+      "time": "2026-12-08 10:01:45",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印尼盾兌美元升至18,350。"
+    },
     {
       "id": "5264668",
       "time": "2026-12-08 10:01:15",
