@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-09 06:42:42",
-  "count": 6007,
+  "updated": "2026-12-09 06:46:31",
+  "count": 6008,
   "items": [
+    {
+      "id": "5266602",
+      "time": "2026-12-09 06:45:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "【OpenAI發現Windows系統一處嚴重漏洞】OpenAI在社交媒體發文表示，微軟剛剛修復了Windows系統.NET Framework中的一處嚴重漏洞。該漏洞由SLCyberSec利用Codex以及OpenAI的Daybreak模型發現，OpenAI負責協調處置響應工作。Searchlight團隊提交該漏洞線索，協助研判漏洞的影響範圍。OpenAI稱，聯合使用Codex追蹤該漏洞在微軟Exchange、SharePoint中的傳播鏈路，在實驗室環境驗證漏洞實際影響，並將相關發現上報給微軟。"
+    },
     {
       "id": "5266601",
       "time": "2026-12-09 06:39:13",
