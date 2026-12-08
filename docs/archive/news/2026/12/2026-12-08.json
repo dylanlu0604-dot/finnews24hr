@@ -1,7 +1,61 @@
 {
   "date": "2026-12-08",
-  "count": 445,
+  "count": 451,
   "items": [
+    {
+      "id": "5264653",
+      "time": "2026-12-08 09:53:10",
+      "tags": [
+        "市場"
+      ],
+      "text": "【航空航天ETF漲幅居前】航空航天ETF華夏、航空航天ETF天弘、航空航天ETF華泰柏瑞等多隻航空航天ETF漲幅居前。航發科技觸及漲停，航發動力等跟漲。"
+    },
+    {
+      "id": "5264652",
+      "time": "2026-12-08 09:52:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國臺灣地區穩定基金承諾繼續支援股市。"
+    },
+    {
+      "id": "5264651",
+      "time": "2026-12-08 09:52:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "【並行科技等投資成立人工智慧科技公司】企查查APP顯示，近日，京峰並行（海南州）人工智慧科技有限公司成立，經營範圍包含：計算機系統服務；人工智慧基礎軟體開發；人工智慧應用軟體開發；軟體開發等。企查查股權穿透顯示，該公司由並行科技等共同持股。"
+    },
+    {
+      "id": "mkt:01a25359-5a2d-7bbc-adcb-ed6b35c8c134",
+      "time": "2026-12-08 09:51:34",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals"
+      ],
+      "text": "China's A-share precious metals stocks rallied, with Sichuan Gold rising more than 7%. Zhaojin Gold, Shanjin International, Chifeng Gold and Western Gold also advanced."
+    },
+    {
+      "id": "5264650",
+      "time": "2026-12-08 09:51:24",
+      "tags": [
+        "市場"
+      ],
+      "text": "【貴金屬板塊衝高，四川黃金漲超7%】貴金屬板塊衝高，四川黃金漲超7%，招金黃金、山金國際、赤峰黃金、西部黃金跟漲。"
+    },
+    {
+      "id": "mkt:01a25358-b2f8-7bbc-adcb-e1ea5be8d588",
+      "time": "2026-12-08 09:50:51",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish"
+      ],
+      "text": "Japan's 40-year bond yield fell 6.5 bps to 4.105%."
+    },
     {
       "id": "5264649",
       "time": "2026-12-08 09:49:24",
