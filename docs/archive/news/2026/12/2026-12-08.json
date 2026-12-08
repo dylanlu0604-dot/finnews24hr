@@ -1,7 +1,99 @@
 {
   "date": "2026-12-08",
-  "count": 390,
+  "count": 400,
   "items": [
+    {
+      "id": "5264622",
+      "time": "2026-12-08 09:31:02",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "量子科技板塊低開，先鋒電子觸及跌停，興圖新科跌超10%，國芯科技、大唐電信、恆寶股份、楚天龍、國民技術跟跌。"
+    },
+    {
+      "id": "mkt:01a25346-72fd-7bbc-adcb-4f177d778dc3",
+      "time": "2026-12-08 09:30:55",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bearish",
+        "SSE Composite"
+      ],
+      "text": "China A-share quantum technology stocks opened lower. Hangzhou Sunrise Technology hit the 10% down limit, while Wuhan Xingtu Xinke fell more than 10%. ChinaChip Technologies, Datang Telecom, Hengbao, Chutian Dragon and Nationz Technologies also declined."
+    },
+    {
+      "id": "mkt:01a25346-408e-7bbc-adcb-47ae299d85db",
+      "time": "2026-12-08 09:30:42",
+      "tags": [
+        "MKT News",
+        "CSI300",
+        "Impact bullish"
+      ],
+      "text": "A-share liquor stocks rose, with Kuaijishan and Jinhui Liquor gaining more than 6%. Quanjude, Homey Group, Juneyao Grand Healthy Drinks and COFCO Biotechnology also advanced."
+    },
+    {
+      "id": "5264621",
+      "time": "2026-12-08 09:30:25",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "乙二醇連續主力合約日內跌2%，現報5206.00元。"
+    },
+    {
+      "id": "5264620",
+      "time": "2026-12-08 09:30:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "【國債期貨開盤】 30年期主力合約漲0.22%， 10年期主力合約漲0.02%， 5年期主力合約漲0.01%， 2年期主力合約漲0.01%。"
+    },
+    {
+      "id": "5264619",
+      "time": "2026-12-08 09:30:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "【股指期貨早盤開盤】 中證1000指數期貨連續漲0.13%， 滬深300指數期貨連續跌0.10%， 中證500指數期貨連續漲0.04%， 上證50指數期貨連續跌0.11%。"
+    },
+    {
+      "id": "5264618",
+      "time": "2026-12-08 09:29:01",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【IMAX中國CEO孟丹青升任亞太區董事總經理：對中國市場投入只增不減，繼續深化合作】12月8日，IMAX Corporation與IMAX中國控股有限公司（IMAX中國，1970.HK）宣佈，IMAX中國執行長孟丹青（Daniel Manwaring）獲晉升，將兼任IMAX亞太區董事總經理，進一步擴大其在亞太地區的管理職責。根據安排，孟丹青將繼續擔任IMAX中國執行長，同時負責IMAX在東南亞、韓國、澳大利亞及紐西蘭的業務發展，進一步深化與電影人、製片公司及院線合作伙伴的關係，豐富本土影片片單，持續拓展IMAX在當地的業務佈局。對此，孟丹青回應記者稱，“中國始終是IMAX全球最重要的戰略市場之一，也是我們長期深耕、與中國電影產業夥伴共同成長的市場。此次管理職責的擴大，不會改變IMAX對中國業務的高度重視，我對中國市場的關注與投入也將只增不減。”他進一步指出，“未來，我們將持續深化與中國電影產業的合作，拓展IMAX影院網路，為中國觀眾帶來更多優質內容和高品質的觀影體驗。同時，我也期待以此次職責拓展為契機，進一步發揮中國市場積累的經驗與優勢，深化亞太區域在影院網路和內容領域的協同，為中國及整個亞太市場創造更多增長機遇。”（澎湃新聞）"
+    },
+    {
+      "id": "mkt:01a25344-4328-7bbc-adcb-3b24d0b8e201",
+      "time": "2026-12-08 09:28:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China shipbuilding-linked A-shares rose at the open, with Kunship Intelligent up nearly 4% and CSSC Hanguang up more than 2%. Jiuzhiyang and CSSC Emergency also gained."
+    },
+    {
+      "id": "5264617",
+      "time": "2026-12-08 09:28:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "【外國企業對特定蜂窩溫溼度監測裝置及其元件提起337調查申請】12月7日，美國Sensored Life,LLC根據《美國1930年關稅法》第337節規定向美國國際貿易委員會提出申請，主張對美出口、在美進口及銷售的特定蜂窩溫溼度監測裝置及其元件（Certain Cellular Temperature and Humidity Monitoring Devices and Components Thereof）違反了美國337條款。"
+    },
+    {
+      "id": "mkt:01a25343-a167-7bbc-adcb-337b192a5493",
+      "time": "2026-12-08 09:27:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "China's A-share tourism and hotel stocks were active. Xi'an Catering hit the daily limit for a second straight session, while Hu Tian Hotel, Jinjiang Hotels, Jinling Hotel, Junting Hotel and BTG Hotels also rose."
+    },
     {
       "id": "mkt:01a25343-04ac-7bbc-adcb-293e9ea7ca36",
       "time": "2026-12-08 09:27:10",
