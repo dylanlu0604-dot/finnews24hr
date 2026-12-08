@@ -1,7 +1,120 @@
 {
-  "updated": "2026-12-09 06:57:34",
-  "count": 6012,
+  "updated": "2026-12-09 07:04:32",
+  "count": 6025,
   "items": [
+    {
+      "id": "5266615",
+      "time": "2026-12-09 07:00:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國第三季度GDP同比增長3.5%，此前預期為3.4%。"
+    },
+    {
+      "id": "5266614",
+      "time": "2026-12-09 07:00:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國第三季度GDP環比增長1.1%，此前預期為增長1%。"
+    },
+    {
+      "id": "5266613",
+      "time": "2026-12-09 07:00:20",
+      "tags": [
+        "公司"
+      ],
+      "text": "三星與Modexus的交易預計將於2027年年中完成。"
+    },
+    {
+      "id": "mkt:01a257e2-a4a8-7bbc-add3-11524e94fcb8",
+      "time": "2026-12-09 07:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Japan | Reuters-Tankan Non-manufacturing Index (Dec) | actual 35 | previous 35"
+    },
+    {
+      "id": "mkt:01a257e2-a4bb-7bbc-add3-1cc371cfce19",
+      "time": "2026-12-09 07:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Japan | Reuters-Tankan Manufacturing Index (Dec) | actual 23 | previous 27"
+    },
+    {
+      "id": "mkt:01a257e2-a491-7bbc-add3-0c86d4b4ac96",
+      "time": "2026-12-09 07:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "South Korea | GDP Final (YoY) (Q3) | actual 3.5% | consensus 3.40% | previous 3.40%"
+    },
+    {
+      "id": "mkt:01a257e2-a479-7bbc-add3-0682a01415d1",
+      "time": "2026-12-09 07:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "South Korea | GDP Quarterly Final (Q3) | actual 1.1% | consensus 1% | previous 1%"
+    },
+    {
+      "id": "5266612",
+      "time": "2026-12-09 06:59:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國證券交易委員會提議制定適用於加密資產的經紀交易商規則。"
+    },
+    {
+      "id": "5266611",
+      "time": "2026-12-09 06:59:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "三星與Modexus的交易已獲雙方董事會一致批准。"
+    },
+    {
+      "id": "5266610",
+      "time": "2026-12-09 06:59:17",
+      "tags": [
+        "公司"
+      ],
+      "text": "三星預計動用現有現金儲備來資助本次收購交易。"
+    },
+    {
+      "id": "5266609",
+      "time": "2026-12-09 06:58:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "三星將以每股267.35美元現金收購Modexus Solutions。"
+    },
+    {
+      "id": "5266608",
+      "time": "2026-12-09 06:58:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽：受資產質量走弱和盈利能力壓力影響，2027年拉美銀行業狀況將溫和惡化。"
+    },
+    {
+      "id": "5266607",
+      "time": "2026-12-09 06:57:43",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "沙特利雅得標誌性建築王國塔遭葉門武裝力量打擊後升起濃煙。"
+    },
     {
       "id": "5266606",
       "time": "2026-12-09 06:54:39",
