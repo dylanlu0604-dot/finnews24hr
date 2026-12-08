@@ -1,7 +1,134 @@
 {
-  "updated": "2026-12-08 10:05:58",
-  "count": 5800,
+  "updated": "2026-12-08 10:09:47",
+  "count": 5814,
   "items": [
+    {
+      "id": "mkt:01a25369-b4d6-7bbc-adcc-7188ea6694e5",
+      "time": "2026-12-08 10:09:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Hang Seng Tech Index rises more than 1%; HSI gains more than 0.8%."
+    },
+    {
+      "id": "mkt:01a25369-b459-7bbc-adcc-6f9393594bcb",
+      "time": "2026-12-08 10:09:25",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "Spot silver rises above $46/oz, up 1.53% on the day."
+    },
+    {
+      "id": "mkt:01a25369-4e61-7bbc-adcc-67c14aee8d6f",
+      "time": "2026-12-08 10:08:59",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The BSE 50 Index rose more than 3%, with constituents Airong Software, Tonghui Electronics and Tianli Composite each gaining more than 5%."
+    },
+    {
+      "id": "5264684",
+      "time": "2026-12-08 10:08:53",
+      "tags": [
+        "市場"
+      ],
+      "text": "恒生科技指數上漲1%至3,538.11點。"
+    },
+    {
+      "id": "5264683",
+      "time": "2026-12-08 10:08:37",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【先進封裝概念探底回升 盛合晶微漲超10%】先進封裝概念盤中探底回升，盛合晶微漲超10%，華海誠科、燦芯股份、興森科技、偉測科技、甬矽電子、德邦科技跟漲。"
+    },
+    {
+      "id": "5264682",
+      "time": "2026-12-08 10:07:59",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "滬深兩市成交額超5000億元，較上日此時縮量868億元。"
+    },
+    {
+      "id": "5264681",
+      "time": "2026-12-08 10:07:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "【儲存晶片概念震盪走高 聯芸科技漲超10%】儲存晶片概念震盪走高，聯芸科技漲超10%，同有科技、朗科科技、金太陽、佰維儲存、江波龍跟漲。"
+    },
+    {
+      "id": "mkt:01a25367-f8cd-7bbc-adcc-5968371af204",
+      "time": "2026-12-08 10:07:32",
+      "tags": [
+        "MKT News",
+        "SZSE Component",
+        "Impact bullish",
+        "SSE Composite",
+        "CSI300"
+      ],
+      "text": "【STAR Market and ChiNext indexes turn positive; several broad-market ETFs rise】The STAR Market and ChiNext indexes turned positive after the STAR Composite Index fell nearly 2% and the ChiNext Index nearly 1.5%. Several STAR Market ETFs rose more than 1%, including Fullgoal and GF STAR 50 ETFs and Guotai and Penghua STAR 100 ETFs, after falling nearly 2% earlier. Several ChiNext ETFs, including GF and ChinaAMC products, gained more than 1% after dropping more than 1% in the morning."
+    },
+    {
+      "id": "5264680",
+      "time": "2026-12-08 10:07:13",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "中證500指數期貨連續主力合約日內漲1%，現報6393.00點。"
+    },
+    {
+      "id": "5264679",
+      "time": "2026-12-08 10:07:06",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "科創50日內漲幅達1.21%，成分股中，盛合晶微漲10.80%，西部超導漲8.21%，摩爾執行緒漲6.23%，影石創新漲5.76%。"
+    },
+    {
+      "id": "mkt:01a25367-53c9-7bbc-adcc-55c3cdf93982",
+      "time": "2026-12-08 10:06:50",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets",
+        "WTI",
+        "Impact bullish"
+      ],
+      "text": "【Nomura flags rich Indian equity valuations; oil and AI key 2027 drivers】India’s Nifty trades above its historical valuation premium to other major global indexes, while the gap between earnings and bond yields also points to overvaluation, Nomura said. Oil prices and AI are two key macro variables for Indian equities in 2027. The market has rebounded about 20% in dollar terms since its October low, leaving valuations vulnerable to further headwinds, particularly if oil remains elevated. Nomura set a year-end 2027 Nifty target of 28,000, implying 9% upside from current levels."
+    },
+    {
+      "id": "5264678",
+      "time": "2026-12-08 10:06:46",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期銀突破46美元/盎司，日內漲2.08%。"
+    },
+    {
+      "id": "5264677",
+      "time": "2026-12-08 10:06:39",
+      "tags": [
+        "市場"
+      ],
+      "text": "【雙創指數翻紅，多隻雙創寬基ETF上漲】雙創指數翻紅，此前科創綜指跌近2%，創業板指跌近1.5%，多隻雙創寬基ETF上漲。科創50ETF富國、科創50ETF廣發，科創100ETF國泰、科創100ETF鵬華等多隻科創ETF漲超1%，早盤一度跌近2%；創業板ETF廣發、創業板ETF華夏等多隻創業板ETF漲超1%，早盤一度跌超1%。"
+    },
+    {
+      "id": "5264676",
+      "time": "2026-12-08 10:06:31",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "中證1000指數期貨連續主力合約日內漲1%，現報6020.40點。"
+    },
     {
       "id": "5264675",
       "time": "2026-12-08 10:04:32",
