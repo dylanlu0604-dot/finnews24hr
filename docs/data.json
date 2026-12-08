@@ -1,7 +1,112 @@
 {
-  "updated": "2026-12-08 09:24:07",
-  "count": 5693,
+  "updated": "2026-12-08 09:27:55",
+  "count": 5704,
   "items": [
+    {
+      "id": "mkt:01a25343-04ac-7bbc-adcb-293e9ea7ca36",
+      "time": "2026-12-08 09:27:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "SSE Composite",
+        "Impact bearish",
+        "CSI300",
+        "Impact bullish",
+        "SZSE Component"
+      ],
+      "text": "China's Shanghai Composite Index opened down 0.01% at 3,600.10 on Tuesday, the Shenzhen Composite Index fell 0.08% to 10,590.28, the CSI 300 Index rose 0.01% to 3,994.35, the ChiNext Index declined 0.12% to 2,298.33 and the STAR 50 Index gained 0.14% to 1,330.27."
+    },
+    {
+      "id": "mkt:01a25342-f513-7bbc-adcb-20b307b41ec0",
+      "time": "2026-12-08 09:27:06",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "AUDUSD",
+        "Impact mixed"
+      ],
+      "text": "【OCBC: AUD remains vulnerable but has room to rebound; focus on RBA decision】AUD remains vulnerable to weak risk sentiment and a stronger U.S. dollar, but an RBA rate hold accompanied by hawkish guidance could support the currency, OCBC strategist Sim Moh Siong said. The AI-driven equity selloff has weighed on the risk-sensitive Aussie. Markets expect the RBA to hold rates at 4.85%; a hawkish stance could prompt a reduction in expectations for rate cuts by mid-2027. Investors will watch the vote, policy statement and Governor Bullock’s press conference for clues on the policy path. Bearish AUD positioning could also amplify a rebound if global equities recover."
+    },
+    {
+      "id": "5264616",
+      "time": "2026-12-08 09:27:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "【旅遊及酒店板塊高開，西安飲食2連板】旅遊及酒店板塊高開，西安飲食2連板，華天酒店、錦江酒店、金陵飯店、君亭酒店、首旅酒店跟漲。"
+    },
+    {
+      "id": "5264615",
+      "time": "2026-12-08 09:26:45",
+      "tags": [
+        "市場"
+      ],
+      "text": "【ETF開盤：恒指港股通ETF領漲3.30%，工業軟體ETF領跌2.49%】ETF開盤漲跌不一，恒指港股通ETF（520820）領漲3.30%，科創創業人工智慧ETF（588410）漲3.14%，港股通新經濟ETF（513320）漲2.56%，工業軟體ETF（159145）領跌2.49%，創業板電池ETF（158088）跌2.26%，資訊保安ETF（159613）跌1.94%。"
+    },
+    {
+      "id": "mkt:01a25342-5323-7bbc-adcb-1c85cd62f8c4",
+      "time": "2026-12-08 09:26:25",
+      "tags": [
+        "MKT News",
+        "Important",
+        "CSI300",
+        "Impact bullish"
+      ],
+      "text": "N Lieqi Intelligent opened up 361.4% on its first day of trading, above its IPO price of 97.53 yuan. The company develops, manufactures and sells intelligent production equipment for optical communications, semiconductors and automotive automation."
+    },
+    {
+      "id": "5264614",
+      "time": "2026-12-08 09:25:53",
+      "tags": [
+        "市場"
+      ],
+      "text": "【獵奇智慧上市首日開盤大漲超361%】獵奇智慧上市首日開盤漲361.4%，現報450元，該股發行價為97.53元。按開盤價計算，投資者中一簽（500股）浮盈約17.62萬元。"
+    },
+    {
+      "id": "5264613",
+      "time": "2026-12-08 09:25:28",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "A股三大股指開盤齊跌，上證指數跌0.01%，深證成指跌0.08%，創業板指跌0.12%。"
+    },
+    {
+      "id": "mkt:01a25341-5578-7bbc-adcb-15ca110459ed",
+      "time": "2026-12-08 09:25:20",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "SSE Composite",
+        "Impact bearish",
+        "SZSE Component",
+        "CSI300"
+      ],
+      "text": "A-shares opened lower, with the Shanghai Composite down 0.01%, the Shenzhen Composite Index off 0.08% and the ChiNext Index down 0.12%. Childcare services, micro-drama gaming and China State Shipbuilding-related stocks led gains; quantum technology and agricultural planting stocks lagged."
+    },
+    {
+      "id": "mkt:01a25340-f7d6-7bbc-adcb-0ceb21d42fca",
+      "time": "2026-12-08 09:24:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bullish"
+      ],
+      "text": "Japan's finance minister: The entire surplus in the Foreign Exchange Fund Special Account has been used in many cases in the past."
+    },
+    {
+      "id": "5264612",
+      "time": "2026-12-08 09:24:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本財務大臣片山：過去有很多充分利用外匯特別賬戶盈餘的案例。"
+    },
     {
       "id": "mkt:01a2533e-8c24-7bbc-adcb-065563a868f7",
       "time": "2026-12-08 09:22:17",
@@ -22,6 +127,15 @@
         "公司"
       ],
       "text": "【融通基金總經理商小虎離職】融通基金12月8日釋出公告，商小虎因個人原因離任總經理，副總經理杜國彥代任總經理，首席經濟學家李少君升任副總經理。"
+    },
+    {
+      "id": "em:qqyh_zgyh:202612083949807877",
+      "time": "2026-12-08 09:22:02",
+      "tags": [
+        "央行",
+        "中國央行"
+      ],
+      "text": "【央行今日進行1,855億元人民幣隔夜逆回購操作 操作利率為1.25%】央行今日進行1,855億元人民幣隔夜逆回購操作，操作利率為1.25%。"
     },
     {
       "id": "5264610",
