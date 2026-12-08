@@ -1,7 +1,142 @@
 {
   "date": "2026-12-08",
-  "count": 312,
+  "count": 327,
   "items": [
+    {
+      "id": "mkt:01a2532a-6bfd-7bbc-adca-6a18ab329a0c",
+      "time": "2026-12-08 09:00:18",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "Shanghai Gold Exchange gold T+D rose 0.03% to 805 yuan per gram at the start of Tuesday's morning session, while silver T+D fell 0.61% to 10,701 yuan per kg."
+    },
+    {
+      "id": "mkt:01a2532a-646d-7bbc-adca-666a251a5699",
+      "time": "2026-12-08 09:00:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "FTSE China A50 Index futures opened 0.06% lower."
+    },
+    {
+      "id": "5264577",
+      "time": "2026-12-08 09:00:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "臺灣證交所加權股價指數開低0.6%報38,663.35。"
+    },
+    {
+      "id": "5264576",
+      "time": "2026-12-08 09:00:06",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "苯乙烯連續主力合約日內跌1%，現報8618.00元。"
+    },
+    {
+      "id": "mkt:01a2532a-3538-7bbc-adca-5da10203903b",
+      "time": "2026-12-08 09:00:04",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Industrial Metals",
+        "Precious Metals"
+      ],
+      "text": "China’s domestic futures were mostly lower at the open. Asphalt fell more than 3%; cast aluminum, apples and Shanghai aluminum dropped more than 2%, while palladium, palm oil and pulp slipped nearly 2%. Synthetic rubber and coke rose nearly 3%; TSR 20 rubber, LPG, polypropylene, methanol and natural rubber gained more than 2%, while propylene and caustic soda rose nearly 2%."
+    },
+    {
+      "id": "5264575",
+      "time": "2026-12-08 09:00:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "富時中國A50指數期貨開盤下跌0.13%。"
+    },
+    {
+      "id": "5264574",
+      "time": "2026-12-08 09:00:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "【商品期貨開盤】瀝青連續跌2.80%，20號膠連續漲2.66%，焦炭連續漲2.56%，丁二烯橡膠連續漲2.40%，鋁連續跌2.21%。"
+    },
+    {
+      "id": "5264573",
+      "time": "2026-12-08 09:00:03",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "甲醇連續主力合約日內漲1%，現報3399.00元。"
+    },
+    {
+      "id": "mkt:01a25329-ab0d-7bbc-adca-51a692f27043",
+      "time": "2026-12-08 08:59:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. AI firms weigh transparency around cryptographic research】The National Security Agency and Office of the Director of National Intelligence have held talks with OpenAI and Anthropic in recent weeks over concerns that AI models two or three generations ahead could break cryptographic systems, people familiar with the matter said. The companies initiated the discussions; U.S. officials then asked them to promptly report mathematical research findings that could affect cryptographic security. OpenAI has not halted all cryptographic research but recently restricted it to dedicated internal teams. In late November, its chief research officer told staff to avoid speculating about potential encryption breakthroughs on internal platforms. OpenAI and Anthropic are also weighing research transparency against cybersecurity risks, reducing the detail they disclose and limiting internal discussion of some advances. The shift is adding urgent logistical and financial pressure on government agencies and companies, particularly those handling sensitive information, to upgrade data security."
+    },
+    {
+      "id": "5264572",
+      "time": "2026-12-08 08:59:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "【12月7日231股獲融資買入超億元 新易盛獲買入22.35億元居首】12月7日共有3540只個股獲融資資金買入，有231股買入金額超億元。其中，新易盛、中際旭創、摩爾執行緒融資買入金額排名前三，分別獲買入22.35億元、19.24億元、18.36億元。"
+    },
+    {
+      "id": "5264571",
+      "time": "2026-12-08 08:58:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "據紐約時報：美國計劃將加拿大軍隊排除在部分關鍵演習之外。"
+    },
+    {
+      "id": "mkt:01a25327-21ab-7bbc-adca-4a3d97ecdab1",
+      "time": "2026-12-08 08:56:43",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Asked why he thinks Zelenskiy hates Putin, Trump said the two have bad chemistry."
+    },
+    {
+      "id": "mkt:01a25327-02db-7bbc-adca-45b1ec1478ea",
+      "time": "2026-12-08 08:56:35",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact mixed"
+      ],
+      "text": "Japan's 10-year Bond yield fell 4.5 bps to 2.690%."
+    },
+    {
+      "id": "5264570",
+      "time": "2026-12-08 08:56:02",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "10年期日本國債收益率下降4.5個基點，至2.690%。"
+    },
+    {
+      "id": "5264569",
+      "time": "2026-12-08 08:55:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伯恩斯坦：隨著投資激增，是時候轉向中國AI股票了】投行伯恩斯坦（Bernstein）指出，隨著基礎設施投資的加速以及國內半導體供應鏈機遇的不斷湧現，現在正是投資者將資金轉向中國AI板塊的時機。伯恩斯坦分析師Qingyuan Lin等人在一份報告中寫道：“我們認為，現在是轉向中國AI板塊的時候了。”“中國的AI發展正從單純的技術應用故事，演變為一場長週期的基礎設施建設。其特點是：政策協同支援、大規模資金投入，以及與國家產業戰略的深度融合。”該投行預測，中國AI資本支出將從2025年的約810億美元，激增至2030年的5470億美元，年複合增長率達46%；相比之下，美國同期的年複合增長率為29%。該機構給予中芯國際、華虹半導體、北方華創、拓荊科技、寒武紀以及海光資訊“跑贏大盤”的評級。"
+    },
     {
       "id": "mkt:01a25324-5131-7bbc-adca-3adbedccc403",
       "time": "2026-12-08 08:53:38",
