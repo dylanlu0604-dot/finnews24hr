@@ -1,7 +1,116 @@
 {
-  "updated": "2026-12-08 09:35:26",
-  "count": 5726,
+  "updated": "2026-12-08 09:39:13",
+  "count": 5737,
   "items": [
+    {
+      "id": "5264635",
+      "time": "2026-12-08 09:38:18",
+      "tags": [
+        "市場"
+      ],
+      "text": "【面板板塊短線走低，華映科技跌停】面板板塊短線走低，華映科技跌停，秋田微、鴻合科技、冠石科技、天祿科技、康冠科技等跟跌。"
+    },
+    {
+      "id": "5264634",
+      "time": "2026-12-08 09:38:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "食品加工板塊早盤拉昇，品渥食品、一鳴食品、均瑤健康、黑芝麻漲停，立高食品、青島食品、好想你、三隻松鼠、紫燕食品等紛紛走高。"
+    },
+    {
+      "id": "mkt:01a2534c-e492-7bbc-adcb-9bedae0fe5dd",
+      "time": "2026-12-08 09:37:57",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish"
+      ],
+      "text": "China’s A-share dairy sector rallied, with Pinlive Foods surging 20% to the daily limit, Yiming Food and Juneyao Health both hitting their 10% limits, Ligao Foods rising more than 13% and Knight Dairy gaining over 6%."
+    },
+    {
+      "id": "5264633",
+      "time": "2026-12-08 09:37:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "港股“大模型”雙雄下挫，MINIMAX-W跌超6%，智譜跌近5%。"
+    },
+    {
+      "id": "mkt:01a2534c-72d4-7bbc-adcb-9738d34de986",
+      "time": "2026-12-08 09:37:28",
+      "tags": [
+        "MKT News",
+        "373220.KS",
+        "Impact bullish"
+      ],
+      "text": "LG Energy Solution said 13 of its 15 plants in South Korea and overseas have resumed operations following a cybersecurity incident."
+    },
+    {
+      "id": "mkt:01a2534b-b0d7-7bbc-adcb-8d67502d650b",
+      "time": "2026-12-08 09:36:38",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bearish"
+      ],
+      "text": "China's A-share computing-power leasing stocks fell broadly. SZZT Electronics, Digital China and DHC Software hit the 10% down limit; Huasheng Co. fell more than 10%, while Huafu Fashion, Zhizhen Technology and Shengshi Technology also declined."
+    },
+    {
+      "id": "mkt:01a2534b-7139-7bbc-adcb-8785c734ce65",
+      "time": "2026-12-08 09:36:22",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Pentagon has drafted plans to exclude the Canadian Armed Forces from some U.S.-led military exercises and war games, the New York Times reported."
+    },
+    {
+      "id": "5264632",
+      "time": "2026-12-08 09:36:09",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "算力租賃板塊持續走低，證通電子、神州數碼、東華軟體觸及跌停，華升股份跌超10%，華孚時尚、直真科技、盛視科技、漢鑫科技、宏川智慧跟跌。"
+    },
+    {
+      "id": "mkt:01a2534b-364d-7bbc-adcb-7ea6d50737bf",
+      "time": "2026-12-08 09:36:07",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "02701.HK",
+        "Impact bearish",
+        "00100.HK",
+        "09903.HK"
+      ],
+      "text": "Hong Kong-listed AI stocks fell broadly. Nations Technologies (02701.HK) dropped more than 8%, MiniMax-W (00100.HK) fell more than 6%, Iluvatar CoreX (09903.HK) and Zhipu (02513.HK) lost more than 5%, and Shanghai Fudan (01385.HK) and GigaDevice (03986.HK) declined more than 4%."
+    },
+    {
+      "id": "5264631",
+      "time": "2026-12-08 09:36:00",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【A股休閒食品板塊異動拉昇】黑芝麻觸及漲停，一致魔芋、歐福蛋業、青島食品、立高食品、熊貓乳品、良品鋪子跟漲。"
+    },
+    {
+      "id": "mkt:01a2534a-7a9a-7bbc-adcb-779dff931e96",
+      "time": "2026-12-08 09:35:19",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "China's most-active iron ore futures contract fell 2.00% to 637 yuan/mt."
+    },
     {
       "id": "mkt:01a25349-dc07-7bbc-adcb-68b2735a836f",
       "time": "2026-12-08 09:34:38",
