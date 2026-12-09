@@ -1,7 +1,406 @@
 {
   "date": "2026-12-09",
-  "count": 794,
+  "count": 836,
   "items": [
+    {
+      "id": "mkt:01a25b87-a5a2-7bbc-add4-716193dc55e7",
+      "time": "2026-12-09 23:59:06",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | EIA Weekly Reformulated Gasoline Blendstock for Oxygenate Blending (RBOB) Stocks Change (Dec.4) | actual 2000M | previous -11000M"
+    },
+    {
+      "id": "mkt:01a25b80-0f3b-7bbc-add4-6e5b2038edc7",
+      "time": "2026-12-09 23:50:48",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | EIA Weekly Crude Oil Input Into Refineries (Dec.4) | actual 37000M | previous 59000M"
+    },
+    {
+      "id": "mkt:01a25b7c-c93d-7bbc-add4-661a3e8c2630",
+      "time": "2026-12-09 23:47:14",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | EIA Weekly Gasoline Production (Dec.4) | actual -286000M | previous -34000M"
+    },
+    {
+      "id": "mkt:01a25b7a-e178-7bbc-add4-5ed3febb2db2",
+      "time": "2026-12-09 23:45:09",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | EIA Weekly Crude Oil Imports (Dec.4) | actual 920000M | previous -999000M"
+    },
+    {
+      "id": "mkt:01a25b76-7719-7bbc-add4-554d72b8549d",
+      "time": "2026-12-09 23:40:19",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | EIA Strategic Petroleum Reserve Stocks Change (Dec.4) | actual -3400000M | previous -3007000M"
+    },
+    {
+      "id": "mkt:01a25b6f-7f9b-7bbc-add4-484beaa8a6db",
+      "time": "2026-12-09 23:32:43",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | EIA Weekly Crude Oil Implied Demand (Dec.4) | actual 20322000M | previous 19322000M"
+    },
+    {
+      "id": "mkt:01a25b6f-5a1d-7bbc-add4-4784e7475df8",
+      "time": "2026-12-09 23:32:33",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | EIA Weekly Distillate Fuel Implied Demand (Dec.4) | actual 4743000M | previous 5450599.999999999M"
+    },
+    {
+      "id": "mkt:01a25b6f-347f-7bbc-add4-3bb1b8c35d9c",
+      "time": "2026-12-09 23:32:24",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | EIA Weekly Motor Gasoline Implied Demand (Dec.4) | actual 9620400M | previous 9571900M"
+    },
+    {
+      "id": "mkt:01a25b6e-a565-7bbc-add4-3286504b8041",
+      "time": "2026-12-09 23:31:47",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | EIA Weekly Refinery Utilization Rates (Dec.4) | actual 97.7% | consensus 97.6% | previous 97.8%"
+    },
+    {
+      "id": "mkt:01a25b6e-4a09-7bbc-add4-298ec077f570",
+      "time": "2026-12-09 23:31:24",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | EIA Weekly Gasoline Stocks Change (Dec.4) | actual 4415000M | consensus 1726000M | previous 1138000M"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612093951521010",
+      "time": "2026-12-09 23:31:04",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國上週EIA原油庫存增加236.1萬桶，預期131.3萬桶，前值328.8萬桶。"
+    },
+    {
+      "id": "mkt:01a25b6d-e6b4-7bbc-add4-22e482e71bb4",
+      "time": "2026-12-09 23:30:58",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | EIA Weekly Distillate Stocks Change (Dec.4) | actual 5894000M | consensus 1915000M | previous 1193000M"
+    },
+    {
+      "id": "mkt:01a25b6d-dadb-7bbc-add4-1aa924a134ab",
+      "time": "2026-12-09 23:30:55",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | EIA Weekly Cushing Crude Oil Stocks Change (Dec.4) | actual -532000M | previous -590000M"
+    },
+    {
+      "id": "mkt:01a25b6d-99f9-7bbc-add4-17553beb41e6",
+      "time": "2026-12-09 23:30:39",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | EIA Weekly Crude Oil Stocks Change (Dec.4) | actual 2361000M | consensus 1313000M | previous 3288000M"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612093951518638",
+      "time": "2026-12-09 23:25:16",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【美國二手房銷售跌至歷史次低 抵押貸款利率高企抑制需求】美國二手房銷售跌至有記錄以來第二低水平，房價也有所回落，反映出抵押貸款利率高企和購房需求疲軟的影響。美國全國地產經紀商協會(NAR)週三公佈的資料顯示，11月二手房銷售下降6.2%，摺合年率為349萬套。這是2010年7月以來最低水平，也低於經濟學家的預期。過去兩個月，二手房銷售累計下降逾12%。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612093951510915",
+      "time": "2026-12-09 23:12:44",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【美國10月批發庫存環比增長1% 超過預期】美國人口普查局資料顯示，10月批發庫存升至1.024523萬億美元，前一個月為1.01473萬億美元。調查的14位經濟學家預估中值為增長0.9%，預估區間為增長0.3%至0.9%。10月不含石油的批發庫存增長0.9%。10月批發銷售增長1.1%。10月不含汽車的批發銷售增長1.2%。10月庫存/銷售比為1.21，前一個月同樣為1.21。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612093951503321",
+      "time": "2026-12-09 23:00:33",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國10月批發銷售月率為1.1%，預期2.4%，前值2.80%。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612093951503020",
+      "time": "2026-12-09 23:00:19",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國11月成屋銷售總數年化349萬戶，預期365萬戶，前值由375萬戶修正為372萬戶。"
+    },
+    {
+      "id": "mkt:01a25b51-8d26-7bbc-add4-0bf6ea12ffcc",
+      "time": "2026-12-09 23:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Wholesale Sales (MoM) (Oct) | actual 1.1% | consensus 2.4% | previous 2.80%"
+    },
+    {
+      "id": "mkt:01a25b51-8d13-7bbc-add4-056f458f712e",
+      "time": "2026-12-09 23:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Wholesale inventories, final (MoM) (Oct) | actual 1% | consensus 0.9% | previous 0.90%"
+    },
+    {
+      "id": "mkt:01a25b51-8b85-7bbc-add3-fbba1b2fd219",
+      "time": "2026-12-09 23:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Existing Home Sales SAAR (MoM) (Nov) | actual -6.2% | consensus -2.7% | previous -5.50%"
+    },
+    {
+      "id": "mkt:01a25b51-8b2c-7bbc-add3-f0aface0880e",
+      "time": "2026-12-09 23:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Existing Home Sales Total SAAR (Nov) | actual 3490000M | consensus 3650000M | previous 3750000M"
+    },
+    {
+      "id": "em:qqyh_jndyh:202612093951498348",
+      "time": "2026-12-09 22:50:42",
+      "tags": [
+        "央行",
+        "加拿大央行"
+      ],
+      "text": "加拿大央行公佈利率決議後，加拿大2年期國債收益率下行4.5個基點，至3.299%。"
+    },
+    {
+      "id": "em:qqyh_jndyh:202612093951498464",
+      "time": "2026-12-09 22:49:36",
+      "tags": [
+        "央行",
+        "加拿大央行"
+      ],
+      "text": "加拿大央行稱，前三季度加拿大經濟增長2.4%，表明經濟閒置產能低於最初評估的水平。"
+    },
+    {
+      "id": "em:jjsj_jndsj:202612093951498464",
+      "time": "2026-12-09 22:49:36",
+      "tags": [
+        "經濟數據",
+        "加拿大"
+      ],
+      "text": "加拿大央行稱，前三季度加拿大經濟增長2.4%，表明經濟閒置產能低於最初評估的水平。"
+    },
+    {
+      "id": "em:qqyh_jndyh:202612093951489538",
+      "time": "2026-12-09 22:45:22",
+      "tags": [
+        "央行",
+        "加拿大央行"
+      ],
+      "text": "加拿大央行上調基準隔夜利率至2.75%。"
+    },
+    {
+      "id": "mkt:01a25b43-d00b-7bbc-add3-e87c4621138f",
+      "time": "2026-12-09 22:45:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Canada | Bank of Canada Interest Rate Decision (Dec.9) | actual 2.75% | consensus 2.75% | previous 2.50%"
+    },
+    {
+      "id": "em:qqyh_mlc:202612093951395289",
+      "time": "2026-12-09 21:02:47",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【美聯儲加息在即 華爾街押注“先緊後松” 擔憂緊縮過度】在美聯儲即將再次加息之際，華爾街已開始計入未來降息的可能性。儘管美國通脹依然居高不下，但市場通脹預期顯著回落，美債收益率曲線趨平，投資者開始擔憂美聯儲可能在通脹壓力趨於緩解之際過度收緊貨幣政策。"
+    },
+    {
+      "id": "mkt:01a25aac-c050-7bbc-add3-e04d9295ff94",
+      "time": "2026-12-09 20:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | MBA Mortgage Applications Composite Index (Dec.4) | actual 202.8 | previous 204.4"
+    },
+    {
+      "id": "mkt:01a25aac-c024-7bbc-add3-dda631b5872c",
+      "time": "2026-12-09 20:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | MBA Mortgage Purchase Index (Dec.4) | actual 149 | previous 155"
+    },
+    {
+      "id": "mkt:01a25aac-c00a-7bbc-add3-d6be5d82e4f4",
+      "time": "2026-12-09 20:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | MBA 30-Year Mortgage Rate (Dec.4) | actual 7.35% | previous 7.28%"
+    },
+    {
+      "id": "mkt:01a25aac-bff6-7bbc-add3-cf9f65a30f30",
+      "time": "2026-12-09 20:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | MBA Mortgage Refinance Index (Dec.4) | actual 505.4 | previous 468.5"
+    },
+    {
+      "id": "em:qqyh_ozyh:202612093951304718",
+      "time": "2026-12-09 19:54:38",
+      "tags": [
+        "央行",
+        "歐洲央行"
+      ],
+      "text": "歐洲央行管委內格爾表示，歐洲央行可能在12月不得不再次採取行動。"
+    },
+    {
+      "id": "em:qqyh_ozyh:202612093951276373",
+      "time": "2026-12-09 19:17:04",
+      "tags": [
+        "央行",
+        "歐洲央行"
+      ],
+      "text": "歐洲央行管委內格爾表示，歐洲央行可能需再次加息。"
+    },
+    {
+      "id": "em:qqyh_ozyh:202612093951180195",
+      "time": "2026-12-09 17:15:46",
+      "tags": [
+        "央行",
+        "歐洲央行"
+      ],
+      "text": "歐洲央行行長拉加德表示，當前利率水平定位恰當。"
+    },
+    {
+      "id": "mkt:01a25a09-0942-7bbc-add3-c3bafd958e5e",
+      "time": "2026-12-09 17:01:11",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United Kingdom | LME aluminum alloy inventory change (Dec.9) | actual 0 | previous 0"
+    },
+    {
+      "id": "mkt:01a25a08-f4c5-7bbc-add3-b995398b6113",
+      "time": "2026-12-09 17:01:05",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United Kingdom | LME lead inventory change (Dec.9) | actual -400 | previous -1050"
+    },
+    {
+      "id": "mkt:01a25a08-ce19-7bbc-add3-b349f9fd9569",
+      "time": "2026-12-09 17:00:56",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United Kingdom | LME tin inventory change (Dec.9) | actual 35 | previous 0"
+    },
+    {
+      "id": "mkt:01a25a08-b635-7bbc-add3-adac5868dfca",
+      "time": "2026-12-09 17:00:49",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United Kingdom | LME zinc inventory change (Dec.9) | actual 3850 | previous 1700"
+    },
+    {
+      "id": "mkt:01a25a08-92eb-7bbc-add3-a021e65c2438",
+      "time": "2026-12-09 17:00:40",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United Kingdom | LME nickel inventory change (Dec.9) | actual -108 | previous 3036"
+    },
+    {
+      "id": "mkt:01a25a08-7263-7bbc-add3-9c97401dd63c",
+      "time": "2026-12-09 17:00:32",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United Kingdom | LME aluminum inventory change (Dec.9) | actual -1000 | previous -650"
+    },
+    {
+      "id": "mkt:01a25a08-535b-7bbc-add3-9222679bfae6",
+      "time": "2026-12-09 17:00:24",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United Kingdom | LME copper inventory change (Dec.9) | actual -2400 | previous -1725"
+    },
     {
       "id": "5267452",
       "time": "2026-12-09 16:27:49",
