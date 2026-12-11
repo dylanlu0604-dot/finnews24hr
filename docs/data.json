@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-12 05:14:25",
-  "count": 6109,
+  "updated": "2026-12-12 05:18:15",
+  "count": 6105,
   "items": [
+    {
+      "id": "mkt:01a266f8-361f-7aad-9962-53fcb1853c5e",
+      "time": "2026-12-12 05:17:52",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "A senior U.S. Treasury official said Venezuela’s repayment of arrears removes a longstanding obstacle to securing financing from the Inter-American Development Bank and other international financial institutions."
+    },
+    {
+      "id": "mkt:01a266f5-03be-7aad-9962-4e34b865f191",
+      "time": "2026-12-12 05:14:22",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "A senior U.S. Treasury official said the bridge loan was disbursed through the Treasury’s Exchange Stabilization Fund and repaid the same day."
+    },
     {
       "id": "5275494",
       "time": "2026-12-12 05:12:55",
@@ -53077,57 +53095,6 @@
         "SPCX.O"
       ],
       "text": "According to an SEC filing, SpaceX (SPCX.O) signed a master equipment lease agreement with an Apollo affiliate on Dec. 1, 2026. The affiliate will purchase up to $51.3 bln of equipment. If all equipment is purchased, SpaceX’s initial rent payments will total $7.7 bln, with rent related to financing costs expected to reach $43.6 bln cumulatively."
-    },
-    {
-      "id": "5260142",
-      "time": "2026-12-05 05:18:12",
-      "tags": [
-        "國際"
-      ],
-      "text": "據美國證券交易委員會檔案，加拿大帝國商業銀行已提交初步招股說明書，擬發行300億美元證券。"
-    },
-    {
-      "id": "mkt:01a242eb-63ce-7bbc-ad9c-865ab1334bb9",
-      "time": "2026-12-05 05:17:32",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "ModExus Solutions shares surged 60% after hours on reports that Samsung is close to acquiring the company for $15 bln."
-    },
-    {
-      "id": "5260141",
-      "time": "2026-12-05 05:15:46",
-      "tags": [
-        "市場"
-      ],
-      "text": "MODEXUS股價盤後漲幅擴大至62%。"
-    },
-    {
-      "id": "mkt:01a242e9-36e7-7bbc-ad9c-7eb62892cb26",
-      "time": "2026-12-05 05:15:09",
-      "tags": [
-        "MKT News",
-        "RTX.O",
-        "Impact bullish"
-      ],
-      "text": "The U.S. State Department approved the potential sale of AIM-9X Sidewinder Block II missiles to Qatar, valued at an estimated $432 million."
-    },
-    {
-      "id": "5260140",
-      "time": "2026-12-05 05:14:33",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "美國國務院：批准向卡達出售潛在的 AIM-9X 響尾蛇 Block II 導彈，估計價值 4.32 億美元。"
-    },
-    {
-      "id": "5260139",
-      "time": "2026-12-05 05:14:26",
-      "tags": [
-        "其他"
-      ],
-      "text": "據SEC檔案，SpaceX與Apollo關聯方將採購裝置，交易金額最高達513億美元。"
     }
   ]
 }

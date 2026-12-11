@@ -1,7 +1,25 @@
 {
   "date": "2026-12-12",
-  "count": 344,
+  "count": 346,
   "items": [
+    {
+      "id": "mkt:01a266f8-361f-7aad-9962-53fcb1853c5e",
+      "time": "2026-12-12 05:17:52",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "A senior U.S. Treasury official said Venezuela’s repayment of arrears removes a longstanding obstacle to securing financing from the Inter-American Development Bank and other international financial institutions."
+    },
+    {
+      "id": "mkt:01a266f5-03be-7aad-9962-4e34b865f191",
+      "time": "2026-12-12 05:14:22",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "A senior U.S. Treasury official said the bridge loan was disbursed through the Treasury’s Exchange Stabilization Fund and repaid the same day."
+    },
     {
       "id": "5275494",
       "time": "2026-12-12 05:12:55",
