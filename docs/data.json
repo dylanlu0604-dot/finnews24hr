@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-12 05:18:15",
-  "count": 6105,
+  "updated": "2026-12-12 05:22:03",
+  "count": 6110,
   "items": [
+    {
+      "id": "mkt:01a266fb-5575-7aad-9962-6dc081ca4961",
+      "time": "2026-12-12 05:21:17",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Inter-American Development Bank: Venezuela has settled its outstanding financial obligations to the bank."
+    },
+    {
+      "id": "5275497",
+      "time": "2026-12-12 05:21:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "美洲開發銀行表示，委內瑞拉已清償其對該行的所有未結財務義務。"
+    },
+    {
+      "id": "mkt:01a266fa-a1c5-7aad-9962-62e6bbda2776",
+      "time": "2026-12-12 05:20:31",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "A senior U.S. Treasury official said the Inter-American Development Bank can support Venezuela’s economic recovery through development financing, technical assistance and institutional reform."
+    },
+    {
+      "id": "5275496",
+      "time": "2026-12-12 05:20:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "【馬斯克：《流放之路2》是史上最棒的遊戲之一】12月12日，馬斯克在社交平臺上轉發了動作角色扮演遊戲《流放之路2》（Path of Exile 2）的正式版預告片，並稱其為“史上最棒的遊戲之一”。該遊戲於2024年12月開啟搶先體驗，在歷經兩年開發與更新後迎來1.0正式版釋出，並轉為免費遊玩。由騰訊代理運營的國服版本《流放之路：降臨》也將於北京時間12月12日中午12時正式上線1.0版本。"
+    },
+    {
+      "id": "5275495",
+      "time": "2026-12-12 05:19:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國密爾沃基市發生槍擊案 造成人員死傷】當地時間12月11日，美國威斯康星州密爾沃基市一處伊斯蘭中心發生槍擊事件，造成1人死亡、1人受傷。據瞭解相關情況的官員表示，另有一人也在這起事件中死亡，此人被認為是槍手。官員稱，目前槍手的作案動機尚在調查中。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a266f9-5963-7aad-9962-5cfeeb73576c",
+      "time": "2026-12-12 05:19:06",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "【Trump reportedly makes Saudi-Israeli normalization a condition for U.S.-Saudi nuclear deal】The Wall Street Journal reported that Trump is requiring Saudi Arabia to normalize relations with Israel before the United States finalizes a multibillion-dollar civilian nuclear cooperation deal with Riyadh. A senior U.S. official said the two sides will not exchange the final diplomatic note needed to complete the agreement until Saudi Arabia joins the Abraham Accords. Riyadh has said it will not normalize ties unless Israel agrees to advance the establishment of a Palestinian state. The deal was signed in July, but final formalities remain outstanding."
+    },
     {
       "id": "mkt:01a266f8-361f-7aad-9962-53fcb1853c5e",
       "time": "2026-12-12 05:17:52",
@@ -53086,15 +53140,6 @@
         "其他"
       ],
       "text": "市場訊息：OpenAI上月選定的獨立評估機構負責測試其模型安全性，該機構表示，在這項試點計劃期間，OpenAI並未兌現其關於訪問許可權的承諾。"
-    },
-    {
-      "id": "mkt:01a242ed-6f93-7bbc-ad9c-887248d6b906",
-      "time": "2026-12-05 05:19:46",
-      "tags": [
-        "MKT News",
-        "SPCX.O"
-      ],
-      "text": "According to an SEC filing, SpaceX (SPCX.O) signed a master equipment lease agreement with an Apollo affiliate on Dec. 1, 2026. The affiliate will purchase up to $51.3 bln of equipment. If all equipment is purchased, SpaceX’s initial rent payments will total $7.7 bln, with rent related to financing costs expected to reach $43.6 bln cumulatively."
     }
   ]
 }
