@@ -1,7 +1,31 @@
 {
   "date": "2026-12-12",
-  "count": 314,
+  "count": 317,
   "items": [
+    {
+      "id": "5275474",
+      "time": "2026-12-12 04:58:25",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美元指數11日下跌】衡量美元對六種主要貨幣的美元指數當天下跌0.16%，在匯市尾市收於105.506。截至紐約匯市尾市，1歐元兌換1.0783美元，高於前一交易日的1.0766美元；1英鎊兌換1.2915美元，與前一交易日持平。1美元兌換161.40日元，低於前一交易日的161.65日元；1美元兌換0.8628瑞士法郎，低於前一交易日的0.8652瑞士法郎；1美元兌換1.4379加元，低於前一交易日的1.4407加元；1美元兌換10.4551瑞典克朗，低於前一交易日的10.4862瑞典克朗。"
+    },
+    {
+      "id": "mkt:01a266e4-a8e5-7aad-9962-0950c8905ffe",
+      "time": "2026-12-12 04:56:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. strike on alleged drug boat in eastern Pacific kills two】U.S. Southern Command said it struck a low-profile vessel on a known drug-trafficking route in the eastern Pacific, killing two people aboard. The strike was carried out by Joint Task Force Southern Spear, which described the targets as narco-terrorists."
+    },
+    {
+      "id": "5275473",
+      "time": "2026-12-12 04:55:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【美軍在東太平洋打擊所謂“販毒船”致2人死亡】美軍南方司令部11日在社交媒體釋出訊息說，美軍當天在東太平洋打擊一艘“販毒船”，打死船上2人。訊息稱，在美軍南方司令部指揮下，美軍“西半球聯合特遣部隊”對一艘在東太平洋“既定販毒路線上”的低矮船隻實施打擊，打死2名“毒品恐怖分子”。(新華社)"
+    },
     {
       "id": "mkt:01a266e3-3369-7aad-9962-0112018471f7",
       "time": "2026-12-12 04:54:55",
