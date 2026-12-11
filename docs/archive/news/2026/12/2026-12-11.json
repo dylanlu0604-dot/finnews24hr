@@ -1,7 +1,96 @@
 {
   "date": "2026-12-11",
-  "count": 366,
+  "count": 376,
   "items": [
+    {
+      "id": "mkt:01a26365-2fa6-7999-811b-705ac3aa8be4",
+      "time": "2026-12-11 12:38:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "OpenAI is investigating elevated error rates affecting CODEX requests, including starting and resuming threads, and some ChatGPT conversations."
+    },
+    {
+      "id": "5273364",
+      "time": "2026-12-11 12:37:39",
+      "tags": [
+        "市場",
+        "央行",
+        "國際"
+      ],
+      "text": "【日本國債全線上漲 AI交易擔憂推升避險需求】日本國債週五全線上漲，追隨美國國債漲勢。受人工智慧融資熱潮問題引發的擔憂影響，科技股遭到拋售，推動投資者轉向避險資產。基準10年期日本國債領漲，收益率一度下跌8個基點至2.555%。5年期日本國債收益率一度下跌7個基點。“這波上漲行情似乎是人工智慧概念股下跌而引發的普遍避險行為，”Robeco亞洲主權債策略師Philip McNicholas表示。隨著市場對人工智慧交易可持續性的疑慮加深，加之美聯儲可能進一步收緊貨幣政策重創科技股，亞洲股市週五大跌。日本藍籌股日經225指數一度下跌3.5%。McNicholas表示：“鑑於市場普遍傾向於低配日本國債，且市場流動性日益減少，在市場對人工智慧相關股票的悲觀情緒觸底前，這種趨勢可能會持續一段時間。”"
+    },
+    {
+      "id": "5273363",
+      "time": "2026-12-11 12:37:04",
+      "tags": [
+        "公司"
+      ],
+      "text": "【寧波一廠房發生火災致3人死亡】12月10日14時52分，浙江寧波北侖區大碶街道寧波德業科技有限公司一車間和寧波睿諾包裝材料有限公司起火。火災現場為單層大跨度鋼結構廠房，堆放珍珠棉等大量易燃可燃材料，燃燒蔓延快、處置難度大。經全力撲救，火情於11日3時39分撲滅。截至目前，火災造成3人死亡、33人受傷，傷者正在醫院接受救治。起火原因正在進一步調查核實中，已對相關企業涉事人員進行控制。（新華社）"
+    },
+    {
+      "id": "5273362",
+      "time": "2026-12-11 12:37:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "寧波一廠房火災3人死亡。（新華社）"
+    },
+    {
+      "id": "5273361",
+      "time": "2026-12-11 12:36:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "據報道，華平投資正考慮與業聚醫療（OrbusNeich）董事長錢永勳（David Chien）聯手推進對業聚醫療的收購交易。目前華平投資與業聚醫療方面尚未對此訊息作出回應。"
+    },
+    {
+      "id": "mkt:01a26363-72ee-7999-811b-6a718a3b985c",
+      "time": "2026-12-11 12:36:31",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Chip Wars",
+        "CSI300",
+        "Impact bullish",
+        "CNH",
+        "Hang Seng Index"
+      ],
+      "text": "【People’s Daily: Domestic computing power to drive China’s next phase of AI】MiniMax’s new M4 flagship native multimodal model has drawn attention for its inference deployment and optimization on Chinese-made AI chips. Higher throughput could enable large-scale, lower-cost reinforcement-learning post-training, while reducing reliance on a single chip ecosystem may trade higher near-term R&D costs for greater long-term supply-chain autonomy. Domestic computing is moving from usable to effective, gradually reducing China’s AI industry’s reliance on external suppliers."
+    },
+    {
+      "id": "mkt:01a26363-6a6c-7999-811b-6716fc35eef7",
+      "time": "2026-12-11 12:36:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "OpenAI is investigating errors affecting CODEX requests and ChatGPT."
+    },
+    {
+      "id": "5273360",
+      "time": "2026-12-11 12:36:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "【蒂森克虜伯預計2026/2027財年集團銷售額將增長1%至4%】儘管市場環境依然充滿挑戰，蒂森克虜伯預期，2026/2027財年集團銷售額將增長1%至4%；調整後息稅前利潤將達到6億至10億歐元，主要貢獻將來自持續推進的重組，以及APEX績效計劃框架下實施的其他措施。併購前自由現金流預期為負7億至負4億歐元，其中包括最高4億歐元的重組相關現金支出。"
+    },
+    {
+      "id": "5273359",
+      "time": "2026-12-11 12:35:54",
+      "tags": [
+        "公司"
+      ],
+      "text": "超智慧控股有限公司在香港暫停交易。"
+    },
+    {
+      "id": "5273358",
+      "time": "2026-12-11 12:34:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "OPENAI：正在調查 Codex 請求及 ChatGPT 出現的錯誤。"
+    },
     {
       "id": "5273345",
       "time": "2026-12-11 12:34:00",
