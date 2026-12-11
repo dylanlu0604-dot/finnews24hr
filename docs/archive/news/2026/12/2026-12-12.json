@@ -1,7 +1,99 @@
 {
   "date": "2026-12-12",
-  "count": 327,
+  "count": 335,
   "items": [
+    {
+      "id": "mkt:01a266ed-89bb-7aad-9962-3603c323e360",
+      "time": "2026-12-12 05:06:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "Dow",
+        "Impact bearish",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100"
+      ],
+      "text": "The Dow Jones Industrial Average fell 154.71 points, or 0.31%, to 48,993.88 on Friday, Dec. 11. The S&P 500 rose 19.59 points, or 0.28%, to 7,066.16, while the Nasdaq Composite gained 253.62 points, or 1.09%, to 23,587.96."
+    },
+    {
+      "id": "mkt:01a266ed-5f1d-7aad-9962-2b7cd808cbaf",
+      "time": "2026-12-12 05:06:01",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "NZD/USD is up more than 0.50% on the day at 0.5381."
+    },
+    {
+      "id": "mkt:01a266ed-4d8f-7aad-9962-25bc4dfd542a",
+      "time": "2026-12-12 05:05:57",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "Spot gold touched $3,720/oz, up 1.01% on the day."
+    },
+    {
+      "id": "mkt:01a266eb-0990-7aad-9962-193349489e84",
+      "time": "2026-12-12 05:03:29",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "The Saudi-led coalition said it intercepted and destroyed two ballistic missiles launched by Yemen’s Houthi forces toward Riyadh."
+    },
+    {
+      "id": "5275487",
+      "time": "2026-12-12 05:03:21",
+      "tags": [
+        "市場"
+      ],
+      "text": "KBW地區銀行指數進入技術性熊市，收盤下跌1.7%。"
+    },
+    {
+      "id": "mkt:01a266ea-bf5f-7aad-9962-10f8a9f0508d",
+      "time": "2026-12-12 05:03:09",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Wall Street (US)",
+        "Greater China",
+        "Star Stocks",
+        "Meta Platforms",
+        "Market Themes",
+        "Magnificent 7",
+        "Nasdaq100",
+        "Impact bullish",
+        "Dow",
+        "Impact bearish",
+        "META.O"
+      ],
+      "text": "【U.S. stocks mixed at close; Meta gains more than 5%】U.S. stocks closed mixed Friday, with the Dow down 0.32% preliminarily, the S&P 500 up 0.28% and the Nasdaq up 1.09%. Meta Platforms rose 5.85%, Anthropic 4.68%, SpaceX 3.98% and NVIDIA 1.56%; Dell fell 9.05% and Alphabet 1.15%. The Philadelphia Semiconductor Index climbed 4.24%, led by Broadcom up 8.72%, Micron Technology up 6.62% and ASML up 5.3%. The Nasdaq Golden Dragon China Index gained 2.88%; iQIYI rose 13.64%, Baidu 6.94%, NetEase 3.08% and Alibaba 2.27%."
+    },
+    {
+      "id": "5275486",
+      "time": "2026-12-12 05:03:02",
+      "tags": [
+        "公司"
+      ],
+      "text": "Quantum X Labs計劃分兩批出售其持有的GIX Media初始19.99%的股份。"
+    },
+    {
+      "id": "5275485",
+      "time": "2026-12-12 05:02:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特主導的聯軍：攔截並摧毀了葉門胡塞武裝向利雅得發射的兩枚彈道導彈。"
+    },
     {
       "id": "5275484",
       "time": "2026-12-12 05:02:19",
