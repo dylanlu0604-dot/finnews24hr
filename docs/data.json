@@ -1,7 +1,107 @@
 {
-  "updated": "2026-12-11 13:02:15",
-  "count": 6775,
+  "updated": "2026-12-11 13:06:04",
+  "count": 6787,
   "items": [
+    {
+      "id": "mkt:01a2637d-5dfe-7999-811b-c2aa4bbd4f0d",
+      "time": "2026-12-11 13:04:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Financial Times reported that South Africa’s ambassador to Washington offered the U.S. government wide-ranging mineral concessions to repair bilateral ties and secure an invitation for the country to attend the G20 summit in Miami."
+    },
+    {
+      "id": "5273445",
+      "time": "2026-12-11 13:04:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "南非駐華盛頓大使羅爾夫·邁耶向華盛頓提出全面的礦產優惠政策，並承諾購買價值高達310億美元的液化天然氣。"
+    },
+    {
+      "id": "5273444",
+      "time": "2026-12-11 13:03:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "據英國《金融時報》：南非特使尋求達成金屬協議，以爭取受邀參加特朗普的G20峰會。"
+    },
+    {
+      "id": "5273443",
+      "time": "2026-12-11 13:03:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "MINIMAX股價午後一度飆升近21%。"
+    },
+    {
+      "id": "5273438",
+      "time": "2026-12-11 13:02:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國首相伯納姆旨在爭取特朗普支援在AI實驗室內部設立監管機構。"
+    },
+    {
+      "id": "mkt:01a2637b-65d2-7999-811b-b981f0489b1b",
+      "time": "2026-12-11 13:02:40",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Ageing population keeps Australian government spending above historical levels】Australian Treasurer Jim Chalmers said an ageing population is driving demand for public services, making it impossible to return government spending to historical levels despite pressure to rein in outlays. The budget update projects spending at about 26% of GDP by decade-end, below the pandemic peak but above the historical average of nearly 25%. It includes billions of Australian dollars in planned cuts, which some economists and opposition parties say are insufficient to curb inf."
+    },
+    {
+      "id": "5273437",
+      "time": "2026-12-11 13:02:24",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "滬深兩市成交額超1萬億元，較上日此時縮量1269億元。"
+    },
+    {
+      "id": "mkt:01a2637b-2256-7999-811b-b62dc771b1fc",
+      "time": "2026-12-11 13:02:23",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish"
+      ],
+      "text": "WTI crude falls 2.00% intraday to $79.71/bbl."
+    },
+    {
+      "id": "mkt:01a2637a-faff-7999-811b-ac63eb565c3c",
+      "time": "2026-12-11 13:02:13",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Japan's 2-year bond yield fell 2 bps to 1.8%."
+    },
+    {
+      "id": "5273436",
+      "time": "2026-12-11 13:02:09",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "布倫特原油失守88美元/桶，日內跌2.47%。"
+    },
+    {
+      "id": "5273435",
+      "time": "2026-12-11 13:02:03",
+      "tags": [
+        "公司",
+        "市場",
+        "央行",
+        "國際"
+      ],
+      "text": "【多重利空重挫紐約股市】受美國貨幣政策收緊和人工智慧行業利空訊息打壓，美國紐約股市三大股指10日低開，早盤小幅反彈後持續走低，收盤時均大幅下跌。截至當天收盤，道瓊斯工業平均指數比前一交易日下跌1586.58點，收於49148.59點，跌幅為3.13%；標準普爾500種股票指數下跌211.50點，收於7046.57點，跌幅為2.91%；納斯達克綜合指數下跌729.04點，收於23334.34點，跌幅為3.03%。當日，市值龍頭股蘋果公司、谷歌母公司“字母表”、微軟公司股價跌幅均超3%，英偉達公司股價跌幅超5%。 美國總統特朗普10日上午對媒體表示，他對美聯儲宣佈加息感到失望。特朗普當日下午透過社交媒體表示，美聯儲剛剛導致美國股市暴跌1500點，其利率政策“十分愚蠢”。（新華社）"
+    },
     {
       "id": "mkt:01a2637a-b511-7999-811b-a388010b7e78",
       "time": "2026-12-11 13:01:55",
@@ -45,6 +145,15 @@
         "國際"
       ],
       "text": "【隨著科技股拋售加劇，印度作為AI對沖標的的吸引力凸顯】週五亞洲股市普遍下跌，但印度股市展現出強勁的韌性，再次證明了其作為新興市場中最清晰的避風港地位，以抵禦AI相關股票的進一步下滑。印度Nifty指數早盤幾乎持平。考慮到韓國和中國臺灣股市跌幅均超過4%，這一表現尤為亮眼。此前在2026年打壓印度股市的諸多不利因素正開始緩解。印度總理莫迪將於週六會見加拿大總理，兩國正接近達成一項臨時貿易協議。此外，原油價格持續走低，布倫特原油價格已穩穩跌破每桶90美元——這一點至關重要，因為2026年油價飆升曾對印度造成直接衝擊。"
+    },
+    {
+      "id": "em:qqyh_ygyh:202612113953339198",
+      "time": "2026-12-11 12:58:49",
+      "tags": [
+        "央行",
+        "英國央行"
+      ],
+      "text": "【渣打銀行預計英國央行將在2026年12月加息25個基點 而此前預測為2027年2月加息】渣打銀行預計英國央行將在2026年12月加息25個基點，而此前預測為2027年2月加息。"
     },
     {
       "id": "mkt:01a26377-9741-7999-811b-9eebd21c7c57",
