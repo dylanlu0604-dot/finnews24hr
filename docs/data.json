@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-12 05:06:47",
-  "count": 6108,
+  "updated": "2026-12-12 05:10:32",
+  "count": 6106,
   "items": [
+    {
+      "id": "5275489",
+      "time": "2026-12-12 05:08:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽評級：全球鋼鐵貿易保護措施支撐2027年中性展望。"
+    },
+    {
+      "id": "5275488",
+      "time": "2026-12-12 05:07:19",
+      "tags": [
+        "公司"
+      ],
+      "text": "【Tibo：OpenAI迎來成立11週年，將於今日中午前重置Codex使用額度】OpenAI Codex負責人Tibo在社交平臺X上發文稱，為慶祝GPT-6.3 Astra模型釋出及OpenAI成立11週年，公司將於北京時間12月12日中午12時前重置Codex使用額度。"
+    },
     {
       "id": "mkt:01a266ed-89bb-7aad-9962-3603c323e360",
       "time": "2026-12-12 05:06:12",
@@ -53082,51 +53098,6 @@
         "市場"
       ],
       "text": "ModExus Solutions股價在盤後交易中飆升40%。此前有報道傳出三星收購傳聞。"
-    },
-    {
-      "id": "mkt:01a242e4-8632-7bbc-ad9c-72929d75d11c",
-      "time": "2026-12-05 05:10:02",
-      "tags": [
-        "MKT News",
-        "005930.KS",
-        "Impact bullish"
-      ],
-      "text": "Market sources: Samsung is set to acquire Modexus for $15 billion to enter the data center business."
-    },
-    {
-      "id": "mkt:01a242e4-13f9-7bbc-ad9c-6c0f067daac9",
-      "time": "2026-12-05 05:09:33",
-      "tags": [
-        "MKT News",
-        "XAUUSD",
-        "Impact bullish",
-        "DXY",
-        "S&P500",
-        "Impact bearish"
-      ],
-      "text": "Kyiv’s military administration said a Russian attack on the Ukrainian capital killed two people."
-    },
-    {
-      "id": "mkt:01a242e3-eb84-7bbc-ad9c-6695734f336f",
-      "time": "2026-12-05 05:09:22",
-      "tags": [
-        "MKT News",
-        "Star Stocks",
-        "NVIDIA",
-        "Market Themes",
-        "Magnificent 7",
-        "NVDA.O"
-      ],
-      "text": "Fox News: Transcript of closed-door questioning of NVIDIA CEO Jensen Huang released."
-    },
-    {
-      "id": "5260134",
-      "time": "2026-12-05 05:08:45",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【訊息稱三星即將達成一筆價值150億美元收購Modexus Solutions的交易】據知情人士透露，三星電子正就收購冷卻系統製造商Modexus Solutions Inc.進行高階談判，交易金額約為150億美元。若交易達成，這將成為韓國企業史上最大規模的海外收購案。知情人士稱，三星正對這筆全現金交易進行最後的敲定。Modexus總部位於威斯康星州拉辛市，上個月剛從Modine Manufacturing Co.（莫丁製造公司）更名而來，該交易最早可能於下週宣佈。"
     }
   ]
 }
