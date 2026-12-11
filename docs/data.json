@@ -1,7 +1,272 @@
 {
-  "updated": "2026-12-12 04:28:32",
-  "count": 6070,
+  "updated": "2026-12-12 04:32:24",
+  "count": 6093,
   "items": [
+    {
+      "id": "5275456",
+      "time": "2026-12-12 04:31:49",
+      "tags": [
+        "公司"
+      ],
+      "text": "哥倫比亞國家石油公司Ecopetrol簽署諒解備忘錄，以評估從委內瑞拉進口天然氣及在10個油田開展生產事宜。"
+    },
+    {
+      "id": "5275455",
+      "time": "2026-12-12 04:31:38",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月8日當週，芝加哥期貨交易所（CBOT）小麥投機者淨空頭頭寸減少738手，至81,464手。"
+    },
+    {
+      "id": "5275454",
+      "time": "2026-12-12 04:31:30",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月8日當週，洲際交易所（ICE）咖啡投機者淨空頭頭寸減少1441手至4363手。"
+    },
+    {
+      "id": "mkt:01a266cd-b55e-7aad-9961-a9062a8ff6c6",
+      "time": "2026-12-12 04:31:26",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "US10Y",
+        "Impact mixed"
+      ],
+      "text": "CFTC data showed that in the week ended Dec. 8, speculators cut net shorts in CBOT ultra Treasury futures by 1,350 contracts to 369,836 and reduced net longs in CBOT Treasury futures by 4,617 contracts to 32,932."
+    },
+    {
+      "id": "5275453",
+      "time": "2026-12-12 04:31:22",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月8日當週，洲際交易所（ICE）可可期貨投機者淨空頭頭寸減少2309手至22835手。"
+    },
+    {
+      "id": "mkt:01a266cd-8cc9-7aad-9961-a6fda6c469a2",
+      "time": "2026-12-12 04:31:16",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "US10Y",
+        "Impact bearish"
+      ],
+      "text": "The CFTC reported that in the week ended Dec. 8, speculators cut net shorts in CBOT 2-year Treasury futures by 88,385 contracts to 954,961, in 5-year futures by 56,065 to 1,286,631, and in 10-year futures by 53,856 to 826,190."
+    },
+    {
+      "id": "5275452",
+      "time": "2026-12-12 04:31:15",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月8日當週，洲際交易所（ICE）棉花投機者淨多頭頭寸增加8,723手，至52,286手。"
+    },
+    {
+      "id": "5275451",
+      "time": "2026-12-12 04:31:08",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月8日當週，CBOT大豆投機者淨多頭頭寸減少14,297手，至84,696手。"
+    },
+    {
+      "id": "mkt:01a266cd-5b3e-7aad-9961-9fa6ab8c5113",
+      "time": "2026-12-12 04:31:03",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "CFTC: Equity fund managers cut net long S&P 500 CME futures positions by 6,031 contracts to 925,527 in the week ended Dec. 8."
+    },
+    {
+      "id": "mkt:01a266cd-46d5-7aad-9961-912d115064ac",
+      "time": "2026-12-12 04:30:58",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "S&P500",
+        "Impact bullish"
+      ],
+      "text": "CFTC: Equity-fund speculators cut net short positions in S&P 500 CME futures by 18,082 contracts to 199,166 in the week ended Dec. 8."
+    },
+    {
+      "id": "mkt:01a266cd-2e9c-7aad-9961-8f3b5a2a0a04",
+      "time": "2026-12-12 04:30:52",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish",
+        "GBPUSD",
+        "USDJPY"
+      ],
+      "text": "CFTC data for the week ended Dec. 8 showed net short positions of 20,487 contracts in the Swiss franc, 10,735 in sterling and 82,516 in the euro, while the yen had a net long position of 40,557 contracts."
+    },
+    {
+      "id": "5275450",
+      "time": "2026-12-12 04:30:49",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至2026年12月8日當週，歐元淨空頭頭寸為-82,516手。"
+    },
+    {
+      "id": "5275449",
+      "time": "2026-12-12 04:30:42",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至2026年12月8日當週，日元淨多頭持倉為40,557手。"
+    },
+    {
+      "id": "mkt:01a266cc-f3c4-7aad-9961-84433241fd77",
+      "time": "2026-12-12 04:30:37",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Industrial Metals",
+        "XAUUSD",
+        "Impact bullish",
+        "Copper"
+      ],
+      "text": "CFTC: In the week ended Dec. 8, COMEX gold speculators increased net longs by 9,409 contracts to 101,971; silver speculators increased net shorts by 2,169 to 4,839; and copper speculators increased net longs by 5,746 to 23,961."
+    },
+    {
+      "id": "5275448",
+      "time": "2026-12-12 04:30:35",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月8日當週，股票型基金管理人將標普500指數在CME的淨多頭頭寸減少6,031手，至925,527手。"
+    },
+    {
+      "id": "5275447",
+      "time": "2026-12-12 04:30:28",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）：12月8日當週，投機者所持COMEX黃金淨多頭頭寸增加9,409手合約，至101,971手合約，創三週新高。"
+    },
+    {
+      "id": "5275446",
+      "time": "2026-12-12 04:30:26",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月8日當週，股票基金投機者將標普500指數CME期貨淨空頭頭寸減少18,082手至199,166手。"
+    },
+    {
+      "id": "mkt:01a266cc-c201-7aad-9961-7d21385a8975",
+      "time": "2026-12-12 04:30:24",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "CFTC: Speculators across four NYMEX and ICE natural gas markets increased net short positions by 24,530 contracts to 289,740 in the week ended Dec. 8."
+    },
+    {
+      "id": "5275445",
+      "time": "2026-12-12 04:30:17",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月8日當週，投機者將CBOT美國5年期國債期貨淨空頭頭寸減少56,065手，至1,286,631手。"
+    },
+    {
+      "id": "mkt:01a266cc-9e76-7aad-9961-71124aad5f8a",
+      "time": "2026-12-12 04:30:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi Civil Defense issued an alert over a potential threat in Riyadh."
+    },
+    {
+      "id": "5275444",
+      "time": "2026-12-12 04:30:09",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月8日當週，投機者將CBOT美國10年期國債期貨淨空頭頭寸減少53,856手至826,190手。"
+    },
+    {
+      "id": "5275443",
+      "time": "2026-12-12 04:30:03",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月8日當週，投機者將CBOT美國兩年期國債期貨淨空頭頭寸減少88,385手至954,961手。"
+    },
+    {
+      "id": "5275442",
+      "time": "2026-12-12 04:29:56",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月8日當週，投機者將CBOT超長期國債期貨淨空頭頭寸減少1350手至369836手。"
+    },
+    {
+      "id": "mkt:01a266cc-43d1-7aad-9961-69e8a97dae8d",
+      "time": "2026-12-12 04:29:52",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish"
+      ],
+      "text": "CFTC: Speculators cut net long WTI crude futures positions by 20,366 contracts to 45,139 in the week ended Dec. 8."
+    },
+    {
+      "id": "5275441",
+      "time": "2026-12-12 04:29:42",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月8日當週，投機者將CBOT美國國債期貨淨多頭頭寸減少4617手至32932手。"
+    },
+    {
+      "id": "mkt:01a266cb-557d-7aad-9961-6051f310e725",
+      "time": "2026-12-12 04:28:51",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: I support passage of the Sunshine Protection Act to make daylight saving time permanent."
+    },
+    {
+      "id": "5275440",
+      "time": "2026-12-12 04:28:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：不希望任何因素阻礙參議院透過臨時撥款法案。"
+    },
     {
       "id": "5275439",
       "time": "2026-12-12 04:22:13",
@@ -52744,47 +53009,6 @@
         "Impact bullish"
       ],
       "text": "CFTC: Speculators increased net long WTI crude futures by 414 contracts to 65,505 in the week ended Dec. 1."
-    },
-    {
-      "id": "5260110",
-      "time": "2026-12-05 04:31:59",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "美國商品期貨交易委員會（CFTC）： 截至12月01日當週，投機者將CBOT美國超長期國債期貨淨空頭頭寸削減15,570手，至371,186手。投機者將CBOT美國2年期國債期貨淨空頭頭寸增加95,574手，至1,043,346手。投機者將CBOT美國10年期國債期貨淨空頭頭寸削減216,536手，至880,046手。白銀投機客在截至12月1日的一週內將淨空頭頭寸削減93份合約，至2,670份，黃金投機者在截至12月1日的一週內將淨多頭頭寸減少7,961份合約，至92,562份。"
-    },
-    {
-      "id": "mkt:01a242c1-9f12-7bbc-ad9c-0595044c16fe",
-      "time": "2026-12-05 04:31:54",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Precious Metals",
-        "Industrial Metals",
-        "XAUUSD",
-        "Impact bearish",
-        "Copper"
-      ],
-      "text": "CFTC data showed speculators cut net long COMEX gold futures positions by 7,961 contracts to 92,562 and net long copper positions by 4,934 to 18,215. Net short COMEX silver positions fell by 93 contracts to 2,670."
-    },
-    {
-      "id": "5260109",
-      "time": "2026-12-05 04:30:49",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "美國商品期貨交易委員會（CFTC）：2026年12月01日當週瑞士法郎淨空頭頭寸為-8,252份合約，英鎊淨空頭頭寸為-36,015份合約，歐元淨空頭頭寸為-95,094份合約。日元淨多頭頭寸為90,615份合約，小麥投機者將淨空頭頭寸削減7,024手，至82,201手，WTI原油投機者將WTI淨多頭頭寸增加414份合約，至65,505份，洲際交易所(ICE)咖啡投機客將淨空頭頭寸削減9手，至5,804手，洲際交易所（ICE）原糖投機者在截至12月1日的一週內將淨多頭頭寸增加了11,881手，至47,284手。"
-    },
-    {
-      "id": "5260108",
-      "time": "2026-12-05 04:29:31",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "比特幣跌破48000美元，日內跌9.24%。"
     }
   ]
 }
