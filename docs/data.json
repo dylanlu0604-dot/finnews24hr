@@ -1,7 +1,74 @@
 {
-  "updated": "2026-12-12 04:32:24",
-  "count": 6093,
+  "updated": "2026-12-12 04:36:10",
+  "count": 6091,
   "items": [
+    {
+      "id": "mkt:01a266d1-6470-7aad-9961-b80364056cfc",
+      "time": "2026-12-12 04:35:28",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukrainian President Zelenskiy said his call with U.S. President Trump lasted more than 50 minutes."
+    },
+    {
+      "id": "mkt:01a266d0-ebed-7aad-9961-b2116608ed14",
+      "time": "2026-12-12 04:34:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukrainian President Zelenskiy: Ukraine supports Trump’s proposed holiday ceasefire."
+    },
+    {
+      "id": "5275461",
+      "time": "2026-12-12 04:34:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "【澤連斯基：烏克蘭支援特朗普提出的節日期間停火方案，俄烏正籌備衝突爆發以來最大規模的戰俘交換】烏克蘭總統澤連斯基在社交平臺上發文稱，他與美國總統特朗普進行了超過50分鐘的通話，雙方團隊正在按照此前達成的協議籌備俄烏衝突爆發以來最大規模的戰俘交換，預計將很快實施。澤連斯基表示，烏克蘭支援特朗普提出的聖誕節及新年期間停火方案，目前正在討論的停火日期為12月24日至26日、12月31日至明年1月2日以及1月6日至8日，累計9天。澤連斯基希望俄烏雙方在此次停火結束後不再重啟戰事，並以此為契機，透過談判實現持久和平。他期待雙方團隊儘快敲定相關細節，並推進此次通話中提出的各項建議。"
+    },
+    {
+      "id": "5275460",
+      "time": "2026-12-12 04:33:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "澤連斯基：與特朗普的談話持續了50多分鐘。"
+    },
+    {
+      "id": "5275459",
+      "time": "2026-12-12 04:33:15",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "澤連斯基：烏克蘭支援特朗普提出的假日停火方案。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612123953942553",
+      "time": "2026-12-12 04:32:45",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【CFTC：截至12月8日當週 股票基金投機者將標普500 CME期貨淨空頭頭寸減少18,082份合約】據美國商品期貨交易委員會（CFTC），截至12月8日當週，股票基金投機者將標普500 CME期貨淨空頭頭寸減少18,082份合約，至199,166份合約。股票基金經理將標普500 CME期貨淨多頭頭寸減少6,031份合約，至925,527份合約。"
+    },
+    {
+      "id": "5275458",
+      "time": "2026-12-12 04:32:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普重申支援美國永久實行夏令時，但強調參議院應優先避免政府停擺】美國總統特朗普在社交平臺上發文稱，他強烈支援《陽光保護法案》，主張美國永久實行夏令時，取消每年兩次的時間調整。特朗普稱，該法案獲得民主、共和兩黨廣泛支援，至少70%的民眾希望下午擁有更長的日照時間。他認為，永久實行夏令時有助於降低犯罪率、減少交通事故及健康風險，提振體育、健身、旅遊、零售和餐飲行業，並降低能源開支。不過，特朗普強調，儘管他希望推動該法案獲得透過，但目前不應採取任何可能分散參議院注意力的行動，確保聯邦政府繼續運轉仍是當務之急。"
+    },
+    {
+      "id": "5275457",
+      "time": "2026-12-12 04:32:06",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【CFTC：截至12月8日當週 COMEX黃金投機者將淨多頭頭寸增加9,409份合約】據美國商品期貨交易委員會（CFTC），截至12月8日當週，COMEX黃金投機者將淨多頭頭寸增加9,409份合約，至101,971份合約。COMEX白銀投機者將淨空頭頭寸增加2,169份合約，至4,839份合約。COMEX銅投機者將淨多頭頭寸增加5,746份合約，至23,961份合約。"
+    },
     {
       "id": "5275456",
       "time": "2026-12-12 04:31:49",
@@ -52910,105 +52977,6 @@
         "市場"
       ],
       "text": "Trade Desk股價基本持平，此前一度上漲10%。"
-    },
-    {
-      "id": "5260114",
-      "time": "2026-12-05 04:35:38",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國海上貿易行動辦公室：此前歸類為起火的事件經重新評估後認定為襲擊，火情由發射物引發。"
-    },
-    {
-      "id": "5260113",
-      "time": "2026-12-05 04:34:21",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國海事貿易行動辦公室：安全官員報告一艘油輪發動機艙起火。"
-    },
-    {
-      "id": "mkt:01a242c3-b627-7bbc-ad9c-35eb85266d53",
-      "time": "2026-12-05 04:34:11",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "UK Maritime Trade Operations: An incident was reported 9 nautical miles east of Fujairah, UAE."
-    },
-    {
-      "id": "5260112",
-      "time": "2026-12-05 04:33:32",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國海上貿易行動辦公室收到報告稱，阿聯酋富查伊拉以東9海里處發生事件。"
-    },
-    {
-      "id": "mkt:01a242c2-eb4f-7bbc-ad9c-2cf9cc55e94f",
-      "time": "2026-12-05 04:33:20",
-      "tags": [
-        "MKT News",
-        "S&P500",
-        "Impact mixed"
-      ],
-      "text": "The CFTC said speculators increased net short positions in S&P 500 CME futures by 20,210 contracts to 217,247 in the week ended Dec. 1. Asset managers increased net long positions by 23,353 contracts to 931,557."
-    },
-    {
-      "id": "mkt:01a242c2-c3d7-7bbc-ad9c-213333be5cb0",
-      "time": "2026-12-05 04:33:09",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "Treasury Yields",
-        "US10Y",
-        "Impact bearish"
-      ],
-      "text": "CFTC: In the week ended Dec. 1, speculators cut net shorts in CBOT ultra U.S. Treasury bond futures by 15,570 contracts to 371,186, and increased net longs in CBOT U.S. Treasury bond futures by 2,064 contracts to 37,549."
-    },
-    {
-      "id": "mkt:01a242c2-8620-7bbc-ad9c-186f97248dd2",
-      "time": "2026-12-05 04:32:54",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "Treasury Yields",
-        "US10Y",
-        "Impact bearish",
-        "DXY",
-        "Impact bullish",
-        "USDJPY"
-      ],
-      "text": "CFTC: In the week ended Dec. 1, speculators increased net shorts in CBOT 5-year Treasury futures by 49,222 contracts to 1,342,696, cut net shorts in 10-year futures by 216,536 to 880,046, and increased net shorts in 2-year futures by 95,574 to 1,043,346."
-    },
-    {
-      "id": "5260111",
-      "time": "2026-12-05 04:32:49",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國監管機構最終確定秘密銀行評級調整方案。"
-    },
-    {
-      "id": "mkt:01a242c2-2509-7bbc-ad9c-17e6b0014281",
-      "time": "2026-12-05 04:32:29",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy"
-      ],
-      "text": "CFTC: Speculators increased net short positions in natural gas futures across four major NYMEX and ICE markets by 15,281 contracts to 265,210 in the week ended Dec. 1."
-    },
-    {
-      "id": "mkt:01a242c2-1836-7bbc-ad9c-0d2a1013b98c",
-      "time": "2026-12-05 04:32:26",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bullish"
-      ],
-      "text": "CFTC: Speculators increased net long WTI crude futures by 414 contracts to 65,505 in the week ended Dec. 1."
     }
   ]
 }
