@@ -1,7 +1,70 @@
 {
-  "updated": "2026-12-11 13:09:50",
-  "count": 6794,
+  "updated": "2026-12-11 13:13:46",
+  "count": 6802,
   "items": [
+    {
+      "id": "mkt:01a26385-0b8d-7999-811b-d560f5aed015",
+      "time": "2026-12-11 13:13:13",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "An Indonesian Energy Ministry official said biodiesel distribution reached 15.4 million kiloliters as of Dec. 9."
+    },
+    {
+      "id": "mkt:01a26384-9887-7999-811b-cf741d6692a1",
+      "time": "2026-12-11 13:12:43",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Precious Metals",
+        "Energy"
+      ],
+      "text": "【South African envoy offers minerals deal to secure Trump G20 invitation】South Africa’s ambassador to the U.S. offered broad mineral-sector concessions to repair bilateral ties and secure an invitation to the G20 summit in Miami, the FT reported, citing a letter. The proposal included giving the U.S. “priority offer rights” on South African chrome, manganese, vanadium and platinum-group metal exports, and buying up to 3 million tonnes of U.S. LNG annually for 20 years, worth about $31 billion over the term. It also pledged to ease sanitary rules and expand import quotas for U.S. poultry and pork. The letter said the embassy had “presidential authorization” to negotiate a new trade and economic partnership, but three people familiar with the matter said it appeared to have been sent without approval from President Cyril Ramaphosa or Foreign Minister Ronald Lamola."
+    },
+    {
+      "id": "5273479",
+      "time": "2026-12-11 13:12:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "印尼能源部官員：截至12月9日，生物柴油的配送量已達1540萬千升。"
+    },
+    {
+      "id": "5273478",
+      "time": "2026-12-11 13:12:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "印尼能源部官員：2027年生物柴油配額可能進一步提高，取決於額外產能。"
+    },
+    {
+      "id": "5273477",
+      "time": "2026-12-11 13:12:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "印尼能源部官員：將為2027年設定1680萬千升棕櫚基生物柴油的初始配額。"
+    },
+    {
+      "id": "5273473",
+      "time": "2026-12-11 13:11:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "【突尼西亞總統表示願同中方深化各領域合作】突尼西亞總統賽義德10日表示，突中友好源遠流長，自他2024年對中國進行國事訪問以來，兩國各領域合作快速發展。突方堅定發展對華關係，願進一步深化各領域合作，造福兩國人民。(新華社)"
+    },
+    {
+      "id": "5273472",
+      "time": "2026-12-11 13:11:25",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【南非駐美大使提議達成金屬協議並承諾採購310億美元美液化天然氣  以爭取受邀出席特朗普主持的G20峰會】據媒體看到的一封信函顯示，南非駐美大使羅爾夫·邁耶（Roelf Meyer）已向美國政府提出全面的礦產及能源讓步條件，旨在修復雙邊關係，併為南非爭取獲邀出席即將在邁阿密舉行的二十國集團（G20）峰會。邁耶在信中向華盛頓提議達成一項金屬貿易協議，並承諾在未來20年內每年從美國購買高達300萬噸液化天然氣（LNG），協議總價值約合310億美元。他在信中稱，此舉將“重塑美南經濟關係”並“為美國帶來重大勝利”。該檔案還指出，南非大使館已獲得“總統授權”，可就建立新的美南貿易與經濟夥伴關係展開談判，並表示“南非已準備好迅速採取行動”。"
+    },
     {
       "id": "5273468",
       "time": "2026-12-11 13:09:22",
@@ -19,6 +82,15 @@
         "國際"
       ],
       "text": "【高盛：油輪運費至2027年仍高於歷史常態】高盛表示，預計原油油輪運費率將繼續回落，但在2027年仍將保持在歷史平均水平的兩倍以上，這得益於持續的船對船轉運、對伊朗船隊的限制以及霍爾木茲海峽過境風險居高不下。該行在週四釋出的一份報告中稱：“我們認為，當前的油輪閒置運力完全耗盡——以至於成為石油出口的制約因素——這種可能性極低，且需要地緣政治局勢極端升級。”高盛預計，原油生產商和運輸商將透過穿梭轉運和新航線繼續調整，中東油輪的裝貨速度和載貨率最終將恢復。"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612113953345275",
+      "time": "2026-12-11 13:08:31",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【家電板塊區域性異動 北鼎股份漲超10%】午後家電板塊區域性異動，北鼎股份漲超10%，小熊電器、海信家電、老闆電器、海爾智家、春蘭股份跟漲。訊息面上，海關總署最新資料顯示，2026年11月中國出口家用電器40880.3萬臺，1-11月累計出口441767萬臺，同比增8.2%。"
     },
     {
       "id": "5273459",
