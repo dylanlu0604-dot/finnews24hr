@@ -1,7 +1,97 @@
 {
   "date": "2026-12-12",
-  "count": 304,
+  "count": 314,
   "items": [
+    {
+      "id": "mkt:01a266e3-3369-7aad-9962-0112018471f7",
+      "time": "2026-12-12 04:54:55",
+      "tags": [
+        "MKT News",
+        "DXY",
+        "Impact bearish",
+        "EURUSD",
+        "Impact bullish",
+        "USDJPY"
+      ],
+      "text": "【Dollar index falls 0.16%】The dollar index, which tracks the greenback against six major currencies, fell 0.16% to 105.506 at the New York close. The euro rose to $1.0783 from $1.0766, while sterling was unchanged at $1.2915. The dollar fell to 161.40 yen from 161.65, 0.8628 Swiss francs from 0.8652, C$1.4379 from C$1.4407 and 10.4551 Swedish kronor from 10.4862."
+    },
+    {
+      "id": "mkt:01a266e2-a15b-7aad-9961-f86860e0e53f",
+      "time": "2026-12-12 04:54:18",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. Supreme Court will hear a case over Trump’s effort to keep an ally in a senior federal prosecutor post."
+    },
+    {
+      "id": "5275472",
+      "time": "2026-12-12 04:54:00",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【美聯儲重啟儲備管理購債操作 防範年末資金市場緊張】美聯儲表示，將在本期購買約100億美元美國國庫券，為8月初以來首次恢復購買，此舉將增加銀行體系準備金，防範年末資金市場可能出現的緊張局面。紐約聯儲週五在網站上公佈，公開市場操作部門計劃在截至1月14日的月度操作期內開展儲備管理購買操作。此外，還計劃在同期進行約124億美元的再投資購買。儘管美聯儲對融資市場的平穩執行抱有信心，但恢復購買操作表明，決策者正主動採取措施，防範年末可能出現的市場擾動。這一變化並不意味著貨幣政策或資產負債表策略發生轉變。“這是預防性舉措，旨在確保不出現問題，”道明證券美國利率策略主管Gennadiy Goldberg表示。“重啟購買也向市場表明，美聯儲密切關注季節性壓力，並可在必要時進一步增加購買規模。”"
+    },
+    {
+      "id": "5275471",
+      "time": "2026-12-12 04:52:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "密爾沃基伊斯蘭中心發生槍擊事件，造成一人死亡，一人受傷；槍手也被認為已經死亡。"
+    },
+    {
+      "id": "mkt:01a266e1-1c74-7aad-9961-f78e8d1fc71b",
+      "time": "2026-12-12 04:52:38",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "Politico reports the White House is considering a new industry-backed AI safety group."
+    },
+    {
+      "id": "mkt:01a266e0-3bd3-7aad-9961-ea033ecd0f93",
+      "time": "2026-12-12 04:51:40",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "Politico reports that the White House is reviewing plans for the AI Safety Institute."
+    },
+    {
+      "id": "5275470",
+      "time": "2026-12-12 04:51:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國最高法院受理特朗普的請求，要求讓盟友繼續擔任最高聯邦檢察官。"
+    },
+    {
+      "id": "5275469",
+      "time": "2026-12-12 04:51:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "白宮正在審議設立人工智慧安全研究所的計劃。"
+    },
+    {
+      "id": "mkt:01a266df-c854-7aad-9961-e7a8bb84cf05",
+      "time": "2026-12-12 04:51:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Wall Street Journal reports that Trump will make normalization of ties with Israel a condition for a Saudi nuclear deal."
+    },
+    {
+      "id": "5275468",
+      "time": "2026-12-12 04:51:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "最高法院將審議特朗普任命代理聯邦檢察官的權力。"
+    },
     {
       "id": "5275467",
       "time": "2026-12-12 04:50:58",
