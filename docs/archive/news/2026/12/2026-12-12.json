@@ -1,7 +1,31 @@
 {
   "date": "2026-12-12",
-  "count": 296,
+  "count": 299,
   "items": [
+    {
+      "id": "mkt:01a266d7-1a2b-7aad-9961-d0589edd8d80",
+      "time": "2026-12-12 04:41:42",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi Civil Defense said the danger in Riyadh has passed."
+    },
+    {
+      "id": "mkt:01a266d7-0314-7aad-9961-cd602f287906",
+      "time": "2026-12-12 04:41:36",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian Foreign Minister Abbas Araghchi accused U.S. Treasury Secretary Scott Bessent of causing humanitarian suffering, calling his post evidence of desperation and saying Bessent believes he can achieve what the president could not."
+    },
+    {
+      "id": "mkt:01a266d5-4283-7aad-9961-c59e25a18807",
+      "time": "2026-12-12 04:39:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Treasury Secretary Bessent criticized The New York Times, saying it was running a propaganda campaign for Iran."
+    },
     {
       "id": "5275463",
       "time": "2026-12-12 04:39:03",

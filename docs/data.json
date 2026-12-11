@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-12 04:39:57",
-  "count": 6092,
+  "updated": "2026-12-12 04:43:47",
+  "count": 6089,
   "items": [
+    {
+      "id": "mkt:01a266d7-1a2b-7aad-9961-d0589edd8d80",
+      "time": "2026-12-12 04:41:42",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi Civil Defense said the danger in Riyadh has passed."
+    },
+    {
+      "id": "mkt:01a266d7-0314-7aad-9961-cd602f287906",
+      "time": "2026-12-12 04:41:36",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian Foreign Minister Abbas Araghchi accused U.S. Treasury Secretary Scott Bessent of causing humanitarian suffering, calling his post evidence of desperation and saying Bessent believes he can achieve what the president could not."
+    },
+    {
+      "id": "mkt:01a266d5-4283-7aad-9961-c59e25a18807",
+      "time": "2026-12-12 04:39:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Treasury Secretary Bessent criticized The New York Times, saying it was running a propaganda campaign for Iran."
+    },
     {
       "id": "5275463",
       "time": "2026-12-12 04:39:03",
@@ -52931,62 +52955,6 @@
         "AI Revolution"
       ],
       "text": "White House National Economic Council Director Hassett: AI companies are making a lot of money."
-    },
-    {
-      "id": "5260120",
-      "time": "2026-12-05 04:43:45",
-      "tags": [
-        "國際"
-      ],
-      "text": "哈塞特：特朗普與盧特尼克的關係從未如此牢固。"
-    },
-    {
-      "id": "mkt:01a242cc-57d4-7bbc-ad9c-3b668eaf379b",
-      "time": "2026-12-05 04:43:37",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "DXY",
-        "Impact bullish",
-        "S&P500",
-        "Impact bearish",
-        "US10Y"
-      ],
-      "text": "White House National Economic Council Director Hassett: I think the Fed will raise rates, but it shouldn’t."
-    },
-    {
-      "id": "5260119",
-      "time": "2026-12-05 04:43:14",
-      "tags": [
-        "國際"
-      ],
-      "text": "白宮國家經濟委員會主任哈塞特：美國總統特朗普將百分之百支援美國商務部長盧特尼克。"
-    },
-    {
-      "id": "5260118",
-      "time": "2026-12-05 04:42:13",
-      "tags": [
-        "其他"
-      ],
-      "text": "哈塞特：人工智慧發展勢頭強勁。"
-    },
-    {
-      "id": "5260117",
-      "time": "2026-12-05 04:41:53",
-      "tags": [
-        "其他"
-      ],
-      "text": "被問及人工智慧市場時，白宮國家經濟委員會主任哈塞特表示：企業正在賺很多錢。"
-    },
-    {
-      "id": "5260116",
-      "time": "2026-12-05 04:40:32",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "白宮國家經濟委員會主任哈塞特：認為美聯儲會加息，但不應該加息。"
     }
   ]
 }
