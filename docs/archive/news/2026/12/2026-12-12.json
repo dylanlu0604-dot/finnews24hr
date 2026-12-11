@@ -1,7 +1,46 @@
 {
   "date": "2026-12-12",
-  "count": 299,
+  "count": 303,
   "items": [
+    {
+      "id": "5275466",
+      "time": "2026-12-12 04:46:11",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "禮來公司：Foundayo現已在美國上市，適用於2型糖尿病和肥胖症治療。符合條件的參保患者每月只需支付 25 美元即可使用 Foundayo。"
+    },
+    {
+      "id": "5275465",
+      "time": "2026-12-12 04:45:57",
+      "tags": [
+        "央行",
+        "宏觀"
+      ],
+      "text": "【英國財政大臣對新任英國央行利率決策委員的多元化背景持開放態度】英國財政大臣約翰·希利（John Healey）暗示，在明年任命三名新的英國央行貨幣政策委員會（MPC）委員時，他將考慮具有“非傳統背景”的人選。此舉旨在響應央行及經濟學界關於拓寬決策者經驗多樣性的呼籲。目前MPC九名委員中有四人將於明年離任，希利需負責其中三人的替換任命（除首席經濟學家外）。此舉可能打破MPC長期由財政部及政府高官、傳統宏觀經濟學家主導的局面，但也引發了關於央行獨立性的擔憂。"
+    },
+    {
+      "id": "mkt:01a266d9-ae1f-7aad-9961-d83db69a1c28",
+      "time": "2026-12-12 04:44:31",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "S&P500",
+        "Impact bullish"
+      ],
+      "text": "【Fed to resume reserve management purchases after four months】The Fed will resume reserve management purchases (RMP) for the first time since August, buying about $10 bln in Treasury bills during the operation period through Jan. 14, alongside about $12.4 bln in reinvestment purchases. The move aims to ease year-end funding pressures and does not signal a monetary policy shift."
+    },
+    {
+      "id": "5275464",
+      "time": "2026-12-12 04:43:25",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【CFTC持倉週報：對沖基金大舉加碼10年期美債空頭頭寸，資產管理機構繼續增持長期美債】美國商品期貨交易委員會（CFTC）公佈的資料顯示，截至12月8日當週，對沖基金大幅增加10年期美國國債期貨淨空頭頭寸，同時加碼超10年期及長期國債期貨的淨空頭頭寸。與之相對，資產管理機構繼續增持長期及超長期美國國債期貨淨多頭頭寸，同時削減2年期、5年期及10年期美國國債期貨淨多頭頭寸。利率期貨方面，資產管理機構削減有擔保隔夜融資利率（SOFR）期貨淨多頭頭寸，對沖基金則削減淨空頭頭寸。"
+    },
     {
       "id": "mkt:01a266d7-1a2b-7aad-9961-d0589edd8d80",
       "time": "2026-12-12 04:41:42",

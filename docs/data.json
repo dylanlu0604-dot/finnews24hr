@@ -1,7 +1,46 @@
 {
-  "updated": "2026-12-12 04:43:47",
-  "count": 6089,
+  "updated": "2026-12-12 04:47:38",
+  "count": 6090,
   "items": [
+    {
+      "id": "5275466",
+      "time": "2026-12-12 04:46:11",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "禮來公司：Foundayo現已在美國上市，適用於2型糖尿病和肥胖症治療。符合條件的參保患者每月只需支付 25 美元即可使用 Foundayo。"
+    },
+    {
+      "id": "5275465",
+      "time": "2026-12-12 04:45:57",
+      "tags": [
+        "央行",
+        "宏觀"
+      ],
+      "text": "【英國財政大臣對新任英國央行利率決策委員的多元化背景持開放態度】英國財政大臣約翰·希利（John Healey）暗示，在明年任命三名新的英國央行貨幣政策委員會（MPC）委員時，他將考慮具有“非傳統背景”的人選。此舉旨在響應央行及經濟學界關於拓寬決策者經驗多樣性的呼籲。目前MPC九名委員中有四人將於明年離任，希利需負責其中三人的替換任命（除首席經濟學家外）。此舉可能打破MPC長期由財政部及政府高官、傳統宏觀經濟學家主導的局面，但也引發了關於央行獨立性的擔憂。"
+    },
+    {
+      "id": "mkt:01a266d9-ae1f-7aad-9961-d83db69a1c28",
+      "time": "2026-12-12 04:44:31",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "S&P500",
+        "Impact bullish"
+      ],
+      "text": "【Fed to resume reserve management purchases after four months】The Fed will resume reserve management purchases (RMP) for the first time since August, buying about $10 bln in Treasury bills during the operation period through Jan. 14, alongside about $12.4 bln in reinvestment purchases. The move aims to ease year-end funding pressures and does not signal a monetary policy shift."
+    },
+    {
+      "id": "5275464",
+      "time": "2026-12-12 04:43:25",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【CFTC持倉週報：對沖基金大舉加碼10年期美債空頭頭寸，資產管理機構繼續增持長期美債】美國商品期貨交易委員會（CFTC）公佈的資料顯示，截至12月8日當週，對沖基金大幅增加10年期美國國債期貨淨空頭頭寸，同時加碼超10年期及長期國債期貨的淨空頭頭寸。與之相對，資產管理機構繼續增持長期及超長期美國國債期貨淨多頭頭寸，同時削減2年期、5年期及10年期美國國債期貨淨多頭頭寸。利率期貨方面，資產管理機構削減有擔保隔夜融資利率（SOFR）期貨淨多頭頭寸，對沖基金則削減淨空頭頭寸。"
+    },
     {
       "id": "mkt:01a266d7-1a2b-7aad-9961-d0589edd8d80",
       "time": "2026-12-12 04:41:42",
@@ -52924,37 +52963,6 @@
         "其他"
       ],
       "text": "阿根廷央行調查預計，到2026年底通脹率將達31.1%。"
-    },
-    {
-      "id": "5260121",
-      "time": "2026-12-05 04:44:13",
-      "tags": [
-        "市場"
-      ],
-      "text": "【受經濟擔憂拖累，拉美資產本週料將收跌；哥倫比亞成市場焦點】由於市場對拉丁美洲本土經濟增長動能的擔憂持續發酵，追蹤該地區貨幣和股票的指數週五恐將錄得周線下跌；不過，隨著一項關鍵的財政改革法案獲得國會批准，哥倫比亞市場迎來了一定程度的喘息。MSCI明晟拉美貨幣指數下跌1.3%，恐創11月19日以來的最大單日跌幅；對應的拉美股票指數同樣下跌1.3%，連續第四個交易日收跌。在市場對人工智慧（AI）概念密集的亞洲市場重燃興趣、加之拉美經濟增長放緩的背景下，上述兩大指數本週均料將錄得周線下跌，這也削弱了年末反彈的可能性。"
-    },
-    {
-      "id": "mkt:01a242cc-c907-7bbc-ad9c-4fe12b9da0b1",
-      "time": "2026-12-05 04:44:06",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Nasdaq100",
-        "Impact bullish",
-        "S&P500"
-      ],
-      "text": "White House National Economic Council Director Hassett: AI momentum is strong."
-    },
-    {
-      "id": "mkt:01a242cc-ad13-7bbc-ad9c-4231065d3079",
-      "time": "2026-12-05 04:43:59",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "White House National Economic Council Director Hassett: AI companies are making a lot of money."
     }
   ]
 }
