@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-11 12:38:51",
-  "count": 6750,
+  "updated": "2026-12-11 12:42:40",
+  "count": 6755,
   "items": [
+    {
+      "id": "mkt:01a26368-4d74-7999-811b-82bb5911c5b9",
+      "time": "2026-12-11 12:41:49",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Macro & Rates",
+        "US10Y",
+        "Impact bullish",
+        "XAUUSD",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "【AI-linked stock selloff boosts safe-haven demand, Japanese bonds rise】Japanese bonds broadly rose on Friday in line with U.S. Treasuries, as concerns over financing the AI boom fueled a sharp tech-stock selloff and drove demand for safe havens. The benchmark 10-year yield fell as much as 8 bps to 2.555%, while the five-year yield dropped as much as 7 bps. The rally appeared to be a broad flight to safety triggered by declines in AI-related stocks, said Philip McNicholas, a Singapore-based strategist at Robeco. With the market broadly underweight Japanese bonds and liquidity dwindling, the rally could persist until pessimism toward AI-related stocks bottoms out, he said."
+    },
+    {
+      "id": "mkt:01a26368-1057-7999-811b-7f28b179a1fe",
+      "time": "2026-12-11 12:41:33",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "USDJPY",
+        "Impact bearish"
+      ],
+      "text": "Japan's 2-year Bond yield fell 1 bp to 1.810%."
+    },
+    {
+      "id": "5273386",
+      "time": "2026-12-11 12:41:22",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【三井住友銀行考慮開展10億美元SRT交易，以對沖亞洲基建及AI風險】據知情人士透露，隨著越來越多銀行探索類似交易以限制AI風險，三井住友銀行（SMBC）正尋求為其包括亞太地區資料中心交易在內的基礎設施貸款組合進行風險對沖。知情人士稱，這家日本貸款機構近期透過其亞太分支機構，與潛在投資者討論了一項與基礎設施和資料中心貸款相關的重大風險轉移（SRT）交易，金額至少為10億美元。知情人士補充稱，目前相關討論仍處於早期階段，細節可能會有所變動。由於涉及私密事務，他們要求不具名。知情人士透露，三井住友銀行最初曾試探投資者對構建一個主要由資料中心交易組成的貸款組合的興趣。但其中一位知情人士指出，近期針對該行業的擔憂日益加劇，促使銀行考慮調整方案，使此類貸款在組合中的佔比降至10%以下。全球市場近期遭遇動盪，在經歷了多年的建設狂潮和債務融資激增後，各類資產的投資者正重新評估與AI相關的風險，引發了該板塊的廣泛拋售。美國最新出臺的晶片限制措施進一步增加了地緣政治的不確定性。債權人正要求對AI相關債務提供更高的回報，而銀行則尋求透過SRT、保險、衍生品以及直接出售貸款等方式轉移風險敞口。SRT允許銀行透過掛鉤貸款組合的信用連線票據（CLN）將風險轉移給投資者。這有助於貸款機構提高償付能力比率，或釋放資本以支援業務增長。"
+    },
+    {
+      "id": "5273385",
+      "time": "2026-12-11 12:41:03",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "2年期日本國債收益率下跌1.0個基點至1.810%。"
+    },
+    {
+      "id": "5273377",
+      "time": "2026-12-11 12:39:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：三井住友銀行考慮斥資10億美元進行證券風險敞口交易，以對沖亞太地區基礎設施和人工智慧風險。"
+    },
     {
       "id": "mkt:01a26365-2fa6-7999-811b-705ac3aa8be4",
       "time": "2026-12-11 12:38:25",
