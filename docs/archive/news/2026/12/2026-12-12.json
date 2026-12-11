@@ -1,7 +1,41 @@
 {
   "date": "2026-12-12",
-  "count": 352,
+  "count": 356,
   "items": [
+    {
+      "id": "mkt:01a266fe-d25f-7aad-9962-75384bad3d68",
+      "time": "2026-12-12 05:25:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukraine's President Zelenskiy said the main suspect in the Kyiv car bombing is a pensioner with ties to Russia who has left the country."
+    },
+    {
+      "id": "5275500",
+      "time": "2026-12-12 05:23:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭總統澤連斯基表示，基輔汽車炸彈襲擊案的主要嫌疑人是一名與俄羅斯有關聯的退休人員，該嫌疑人已離開該國。"
+    },
+    {
+      "id": "5275499",
+      "time": "2026-12-12 05:23:03",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "美國證券交易委員會提議修改拜登政府時期針對GameStop事件出臺的賣空規則。"
+    },
+    {
+      "id": "5275498",
+      "time": "2026-12-12 05:22:48",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "美國財政部官員表示，委內瑞拉橋樑貸款使財政部外匯穩定基金（ESF）不再持有未結清的財務敞口，且無需由美國納稅人承擔成本。"
+    },
     {
       "id": "mkt:01a266fb-5575-7aad-9962-6dc081ca4961",
       "time": "2026-12-12 05:21:17",
