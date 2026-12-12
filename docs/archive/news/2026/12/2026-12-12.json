@@ -1,7 +1,23 @@
 {
   "date": "2026-12-12",
-  "count": 706,
+  "count": 708,
   "items": [
+    {
+      "id": "mkt:01a26a13-eef8-7aad-9966-8a2f787518eb",
+      "time": "2026-12-12 19:47:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Explosions heard in Yemen's Aden】Three explosions were heard in Aden, Yemen, on the 12th local time, possibly caused by missiles or drones."
+    },
+    {
+      "id": "5275826",
+      "time": "2026-12-12 19:46:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "【葉門亞丁傳出爆炸聲】當地時間12日，葉門亞丁市傳出三聲爆炸聲，疑似由導彈或無人機引發。（央視新聞）"
+    },
     {
       "id": "5275825",
       "time": "2026-12-12 19:40:15",
