@@ -1,7 +1,59 @@
 {
   "date": "2026-12-12",
-  "count": 700,
+  "count": 706,
   "items": [
+    {
+      "id": "5275825",
+      "time": "2026-12-12 19:40:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍發言人：不久前，一架以色列空軍飛機因技術故障在Dalton地區實施受控降落。隨後，以色列國防軍部隊立即抵達現場並對飛機進行保護。事件未造成損壞，也無人員傷亡。該事件正在調查中。"
+    },
+    {
+      "id": "mkt:01a26a0d-5254-7aad-9966-82261b2859dc",
+      "time": "2026-12-12 19:39:47",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Ukrainian President Zelenskiy: Russia could readily extend the temporary ceasefire into a permanent, unconditional one. Ending the war requires only political will."
+    },
+    {
+      "id": "mkt:01a26a0d-46af-7aad-9966-79be05bb9a85",
+      "time": "2026-12-12 19:39:44",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukrainian President Zelenskiy: Ukraine has always been open to ceasefire proposals that can actually stop the killing."
+    },
+    {
+      "id": "mkt:01a26a0d-1159-7aad-9966-72bd2979ee4f",
+      "time": "2026-12-12 19:39:30",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukrainian President Zelenskiy: We also discussed the U.S. proposal for a ceasefire over the Christmas and New Year holidays."
+    },
+    {
+      "id": "mkt:01a26a0c-c832-7aad-9966-6f5ea6181e85",
+      "time": "2026-12-12 19:39:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Ukrainian President Zelenskiy said he discussed priorities for cooperation with the EU this month with European Council President Costa."
+    },
+    {
+      "id": "5275824",
+      "time": "2026-12-12 19:38:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "【印尼北蘇拉威西省附近海域發生5.4級地震】據印尼氣象、氣候和地球物理局釋出的報告，雅加達時間12月12日18時20分，印尼北蘇拉威西省塔勞群島縣東南111公里海域發生5.4級地震，震源深度10公里。預計不會有海嘯風險。"
+    },
     {
       "id": "5275823",
       "time": "2026-12-12 19:38:04",
