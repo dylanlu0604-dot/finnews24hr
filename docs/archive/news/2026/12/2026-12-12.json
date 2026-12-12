@@ -1,7 +1,55 @@
 {
   "date": "2026-12-12",
-  "count": 695,
+  "count": 700,
   "items": [
+    {
+      "id": "5275823",
+      "time": "2026-12-12 19:38:04",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "澤連斯基：與科斯塔還討論了美國提出的在聖誕節和新年期間停火的建議；還就二十國集團峰會前的立場進行了協調。"
+    },
+    {
+      "id": "mkt:01a26a0a-d12c-7aad-9966-60a337ac4601",
+      "time": "2026-12-12 19:37:00",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "RYAAY.O",
+        "Impact bearish",
+        "JET2.L"
+      ],
+      "text": "【Cyberattack exposes data of more than 575,000 passengers at two European low-cost airlines】A cyberattack on London-based payment processor Apex exposed personal data belonging to about 500,000 Ryanair passengers, including names, contact details and booking references, but no payment information. Jet2 said about 75,000 passengers were affected, including more than 20 whose payment details were exposed. A third European low-cost carrier also reported a cyberattack on the same day."
+    },
+    {
+      "id": "5275822",
+      "time": "2026-12-12 19:35:46",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "德國社民黨發言人表示，社民黨提名東德州州長曼努埃拉·施韋西格共同領導該黨。"
+    },
+    {
+      "id": "5275821",
+      "time": "2026-12-12 19:35:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "澤連斯基：與科斯塔討論了與歐盟合作的重點領域。"
+    },
+    {
+      "id": "5275820",
+      "time": "2026-12-12 19:35:05",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【網路攻擊致歐洲兩家廉航超50萬乘客資訊洩露】歐洲兩家廉價航空公司11日說，因一家第三方支付處理商遭網路攻擊，這兩家航司共計超過57.5萬名乘客的個人資訊洩露。另一家歐洲廉航同日也報告了網路攻擊事件。據路透社報道，歐洲最大廉價航空運營商愛爾蘭瑞安航空表示，總部設在英國倫敦的支付處理商阿佩克斯公司遭網路攻擊，導致該航司約50萬名乘客個人資料洩露，包括姓名、聯絡方式和預訂編號，但未涉及支付資訊。英國捷特二航空公司表示同樣受到該網路攻擊事件影響，涉及約7.5萬名乘客的個人資訊，包括20餘人的支付資訊。匈牙利威茲航空公司說，該航司10日發現，多名乘客的賬戶遭未經授權訪問，其電子郵箱地址洩露，但密碼和銀行卡資訊未失竊。該航司未披露受影響乘客賬戶的具體數量。阿佩克斯公司尚未就網路攻擊事件作出回應。瑞安航空說，瑞安自身的電腦系統未受影響。 (新華社)"
+    },
     {
       "id": "5275819",
       "time": "2026-12-12 19:27:05",
