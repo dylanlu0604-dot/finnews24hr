@@ -1,7 +1,28 @@
 {
   "date": "2026-12-12",
-  "count": 688,
+  "count": 690,
   "items": [
+    {
+      "id": "mkt:01a269f5-2144-7aad-9966-53d600bcf4c6",
+      "time": "2026-12-12 19:13:22",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Europe & UK"
+      ],
+      "text": "【17th China-Germany Senior Military Officers’ Security Policy Seminar Held in Germany】The 17th China-Germany Senior Military Officers’ Security Policy Seminar was held in Germany from Dec. 7-12. The sides discussed national security and defense policy, military development, regional issues and bilateral military ties, and said they would continue to build military trust and advance practical defense cooperation."
+    },
+    {
+      "id": "mkt:01a269f3-5b91-7aad-9966-482376bd1b02",
+      "time": "2026-12-12 19:11:25",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Explosion at Serbian arms factory injures more than 1,000】Serbia’s Health Ministry said on Dec. 12 that medical facilities in Belgrade had treated more than 1,000 people injured in an explosion at the Barič arms factory. A total of 122 remained hospitalized for treatment or observation, including 41 children; one child was in intensive care."
+    },
     {
       "id": "5275815",
       "time": "2026-12-12 19:10:55",

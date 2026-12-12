@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-12 19:11:30",
+  "updated": "2026-12-12 19:15:24",
   "count": 5841,
   "items": [
+    {
+      "id": "mkt:01a269f5-2144-7aad-9966-53d600bcf4c6",
+      "time": "2026-12-12 19:13:22",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Europe & UK"
+      ],
+      "text": "【17th China-Germany Senior Military Officers’ Security Policy Seminar Held in Germany】The 17th China-Germany Senior Military Officers’ Security Policy Seminar was held in Germany from Dec. 7-12. The sides discussed national security and defense policy, military development, regional issues and bilateral military ties, and said they would continue to build military trust and advance practical defense cooperation."
+    },
+    {
+      "id": "mkt:01a269f3-5b91-7aad-9966-482376bd1b02",
+      "time": "2026-12-12 19:11:25",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Explosion at Serbian arms factory injures more than 1,000】Serbia’s Health Ministry said on Dec. 12 that medical facilities in Belgrade had treated more than 1,000 people injured in an explosion at the Barič arms factory. A total of 122 remained hospitalized for treatment or observation, including 41 children; one child was in intensive care."
+    },
     {
       "id": "5275815",
       "time": "2026-12-12 19:10:55",
@@ -50776,22 +50797,6 @@
         "其他"
       ],
       "text": "比利時首相呼籲週一舉行聯合政府預算談判。"
-    },
-    {
-      "id": "5260640",
-      "time": "2026-12-05 19:14:51",
-      "tags": [
-        "公司"
-      ],
-      "text": "【鹽+煤熱量接力，我國首個“零功率”上網專案投產】中國大唐集團訊息，我國首個“零功率”上網專案，今天（5日）在唐山大唐王灘發電公司正式投產。“零功率”上網，是指火電機組發電先不送上電網，轉換成熱暫時儲存起來，為風電光伏等新能源騰出空間，在無風或夜間等新能源發電能力不足的時段快速頂上，保障電網安全穩定執行。"
-    },
-    {
-      "id": "5260639",
-      "time": "2026-12-05 19:13:35",
-      "tags": [
-        "公司"
-      ],
-      "text": "【安利股份：應用於半導體領域的複合新材料已實現少量量產】安利股份在機構調研時表示，公司開發的應用於半導體領域的複合新材料已實現少量量產，但訂單金額較小，目前在公司整體營收中佔比較小。"
     }
   ]
 }
