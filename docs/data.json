@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-12 20:06:29",
-  "count": 5851,
+  "updated": "2026-12-12 20:10:23",
+  "count": 5841,
   "items": [
+    {
+      "id": "5275833",
+      "time": "2026-12-12 20:09:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "【神經重症腦機介面大會在津舉行】12月12日，神經重症腦機介面大會在天津舉行，參會嘉賓圍繞神經重症腦機介面前沿感測與調控、神經重症個性化臨床評估與體系建設等課題深入交流，探索醫工交叉融合的神經重症診療新正規化。（新華社）"
+    },
+    {
+      "id": "5275832",
+      "time": "2026-12-12 20:09:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "歐盟外交與安全政策高階代表卡拉斯：歐盟隨時準備以一切必要方式支援塞爾維亞，包括透過歐盟民防機制提供支援。"
+    },
     {
       "id": "mkt:01a26a25-4aa0-7aad-9966-904af4f88690",
       "time": "2026-12-12 20:05:58",
@@ -50791,109 +50807,6 @@
         "國際"
       ],
       "text": "印度財政部長：將妥善處理英國散裝蘇格蘭威士忌進口問題。"
-    },
-    {
-      "id": "mkt:01a2461c-9688-7bbc-ada2-bc35fc11ef76",
-      "time": "2026-12-05 20:10:08",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "India's finance minister: Feedback on tax changes for foreign investors is under review."
-    },
-    {
-      "id": "5260661",
-      "time": "2026-12-05 20:10:03",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國海上貿易行動辦公室（UKMTO）收到報告稱，阿聯酋富查伊拉以東10海里處一艘油輪 發生安全事件。油輪及船員狀況不明，未報告環境影響。"
-    },
-    {
-      "id": "5260660",
-      "time": "2026-12-05 20:09:41",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "印度財政部長：正在研究針對外國投資者稅收調整的意見。"
-    },
-    {
-      "id": "mkt:01a2461b-a356-7bbc-ada2-b39b465de772",
-      "time": "2026-12-05 20:09:05",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "India's finance minister said the government is implementing supply-side measures."
-    },
-    {
-      "id": "mkt:01a2461b-8c19-7bbc-ada2-acd4dda47c92",
-      "time": "2026-12-05 20:09:00",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "India's finance minister: Inf needs attention."
-    },
-    {
-      "id": "mkt:01a2461b-6170-7bbc-ada2-a1d28b4c57b7",
-      "time": "2026-12-05 20:08:49",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "India's finance minister is confident the government will meet its FY27 fiscal deficit target and aims to achieve the revenue target set in the FY27 budget."
-    },
-    {
-      "id": "5260659",
-      "time": "2026-12-05 20:08:21",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "印度財政部長：政府正在採取供給側措施。"
-    },
-    {
-      "id": "5260658",
-      "time": "2026-12-05 20:08:14",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "印度財政部長：需要解決通脹問題。"
-    },
-    {
-      "id": "mkt:01a2461a-a5cf-7bbc-ada2-9b61c6ca1d82",
-      "time": "2026-12-05 20:08:01",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【First turbine in second phase of world's largest single-site onshore wind farm connected to grid】The first turbine in the 1.2-GW local-consumption tranche of State Power Investment Corp.'s 6-GW Ulanqab wind base in China connected to the grid on Dec. 5, 2026. The tranche comprises 131 large turbines with domestically produced core equipment. The project is due to reach full capacity by year-end and generate about 3 bln kWh of green power annually, replacing around 900,000 tonnes of standard coal and cutting CO2 emissions by about 2.46 mln tonnes."
-    },
-    {
-      "id": "5260657",
-      "time": "2026-12-05 20:07:29",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "印度財政部長：將實現2027財年預算中預計的收入目標。"
-    },
-    {
-      "id": "5260656",
-      "time": "2026-12-05 20:07:10",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "印度財政部長：有信心實現2027財年財政赤字目標。"
-    },
-    {
-      "id": "5260655",
-      "time": "2026-12-05 20:07:02",
-      "tags": [
-        "公司"
-      ],
-      "text": "【特斯拉輔助駕駛國內開推，實測像“外國老司機剛來中國”】12月4日，特斯拉中國發布OTA軟體更新公告，宣佈特斯拉輔助駕駛在國內開始分批推送，首批覆蓋Model 3、Model Y、Model S、Model X四個系列共10個版本的車型。這10款車型的硬體都是HW4.0。有特斯拉銷售人員稱，該套件目前僅支援搭載HW4.0的車型。本次推送軟體版本為2026.26.300.12及2026.14.300.5，業內普遍認為其對應海外的FSD V14。目前，特斯拉中國官網已無法購買EAP（增強版自動輔助駕駛），僅保留6.4萬元“特斯拉輔助駕駛套件”。特斯拉強調，該功能目前仍屬於L2級組合駕駛輔助。多位博主連夜實測，評價稱“類似外國老司機來中國開車，還不熟悉本地的規則”，“仍然有很多細節要修正”。對於FSD入華許可的進展、哪些車型支援“特斯拉輔助駕駛套件”，特斯拉中國方面表示，沒有相關資訊。（紅星資本局）"
     }
   ]
 }
