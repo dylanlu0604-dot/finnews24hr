@@ -1,7 +1,40 @@
 {
   "date": "2026-12-12",
-  "count": 711,
+  "count": 714,
   "items": [
+    {
+      "id": "mkt:01a26a25-4aa0-7aad-9966-904af4f88690",
+      "time": "2026-12-12 20:05:58",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "Wall Street (US)",
+        "Emerging Markets",
+        "DAX",
+        "Impact bearish",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100"
+      ],
+      "text": "【Global asset managers turn cautious on European equities, favor U.S. and emerging markets for 2027】European equities outperformed this year as a haven from AI-related volatility, but major asset managers including BLACKROCK, State Street Investment Management and Pictet Asset Management doubt the rally will be repeated in 2027. They expect renewed AI investment to boost U.S. and some emerging-market stocks, while a shift back toward riskier trades could make Europe’s defensive appeal a drag, exposing slower corporate earnings growth and economic weakness. Managers with a combined $38 trillion in assets favor the U.S. and emerging markets over Europe for 2027, reflecting a shift in investor preferences."
+    },
+    {
+      "id": "5275831",
+      "time": "2026-12-12 20:03:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "【西柏坡電力四期工程7號機組透過168小時滿負荷試執行】據建投能源訊息，12月12日16時，西柏坡電力四期工程7號機組完成168小時滿負荷試執行，透過安全、質量、經濟、環保全方位考驗，正式移交生產執行，為地方經濟社會發展以及區域電力供應再添新的能源支撐。"
+    },
+    {
+      "id": "5275830",
+      "time": "2026-12-12 20:02:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙烏地阿拉伯釋出法拉桑潛在危險警報。"
+    },
     {
       "id": "5275829",
       "time": "2026-12-12 20:00:02",
