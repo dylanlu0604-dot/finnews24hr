@@ -1,7 +1,93 @@
 {
   "date": "2026-12-12",
-  "count": 670,
+  "count": 680,
   "items": [
+    {
+      "id": "mkt:01a269e2-52ac-7aad-9966-43acaec5ddda",
+      "time": "2026-12-12 18:52:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China’s National Disaster Prevention, Reduction and Relief Commission and Ministry of Emergency Management activated a Level IV emergency response to low-temperature, rain, snow and ice disasters in Anhui, Henan, Hubei, Hunan and Guizhou."
+    },
+    {
+      "id": "5275807",
+      "time": "2026-12-12 18:52:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國原子能管理局遭遇網路事件。"
+    },
+    {
+      "id": "mkt:01a269e1-cafd-7aad-9966-38557b2c5cdd",
+      "time": "2026-12-12 18:52:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Serbia's defense minister says sabotage not ruled out in explosion】Serbia's caretaker Defense Minister Bratislav Gasic said on the 12th that authorities had not ruled out sabotage after an explosion caused serious damage in Baric, southwest of Belgrade. State agencies will investigate the cause and circumstances."
+    },
+    {
+      "id": "5275806",
+      "time": "2026-12-12 18:51:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "國家防災減災救災委員會、應急管理部針對安徽河南湖北湖南貴州五省啟動國家低溫雨雪冰凍災害四級應急響應。（新華社）"
+    },
+    {
+      "id": "mkt:01a269e1-137e-7aad-9966-349a205bf2d6",
+      "time": "2026-12-12 18:51:27",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Houthis say Saudi-led coalition airstrike in Yemen’s Saada kills 55】Yemen’s Houthi movement said a Saudi-led coalition airstrike on a detention facility run by the security and intelligence services in the northern city of Saada on Dec. 12 killed 55 people and injured 27. Saudi Arabia also launched airstrikes on the Houthi-controlled capital, Sanaa, that day, according to reports."
+    },
+    {
+      "id": "5275805",
+      "time": "2026-12-12 18:50:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "【胡塞武裝稱沙特主導聯軍空襲葉門薩達 已致55人死亡】當地時間12月12日，據葉門胡塞武裝方面訊息，沙特主導的多國聯軍對葉門北部城市薩達安全與情報部門所屬的拘留所發動的空襲已致55人死亡，另有27人受傷。還有訊息稱，沙特方面12日當天對胡塞武裝控制的葉門首都薩那發動了空襲。"
+    },
+    {
+      "id": "5275802",
+      "time": "2026-12-12 18:49:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "【塞爾維亞防長稱爆炸事件不排除蓄意破壞可能性】塞爾維亞看守政府國防部長加希奇當地時間12日表示，貝爾格萊德西南郊區巴里奇地區發生的爆炸事件令他深感震驚，事件造成嚴重損失。目前不排除任何一種可能性，包括蓄意破壞的可能。國家有關主管部門將全面調查事件發生原因及相關情況。 (央視新聞)"
+    },
+    {
+      "id": "5275801",
+      "time": "2026-12-12 18:49:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "比利時首相將因預算僵局再次提交辭呈。"
+    },
+    {
+      "id": "mkt:01a269dc-7a65-7aad-9966-29a1312095dc",
+      "time": "2026-12-12 18:46:26",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Serbia cancels presidential campaign events】Serbian presidential candidate and Socialist Party leader Ivica Dacic, the caretaker government’s interior minister, said on Dec. 12 he was canceling all campaign events following an explosion at the Baric arms factory that caused heavy casualties. Serbia’s presidential election is scheduled for Dec. 27."
+    },
+    {
+      "id": "5275800",
+      "time": "2026-12-12 18:46:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "【塞爾維亞取消總統選舉競選活動】今天（12月12日），塞爾維亞總統候選人、社會黨主席、看守政府內務部長達契奇宣佈，鑑於巴里奇軍工廠爆炸事故造成嚴重人員傷亡，取消所有總統選舉競選活動。他呼籲塞爾維亞民眾放下分歧、加強團結，共同幫助受災居民。塞爾維亞總統選舉定於12月27日舉行。目前，貝爾格萊德市長已下令將貝爾格萊德會展中心設為受災居民安置點，並調動全市可用資源開展救災工作。塞爾維亞政府今天將召開緊急會議，討論相關應對措施。 歐盟委員會主席馮德萊恩當天就爆炸事故表示哀悼，並表示歐洲願向塞爾維亞提供一切必要援助。（CCTV國際時訊）"
+    },
     {
       "id": "mkt:01a269ca-8e4b-7aad-9966-20d61e7ecd66",
       "time": "2026-12-12 18:26:51",
