@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-14 01:11:59",
-  "count": 5712,
+  "updated": "2026-12-14 01:15:51",
+  "count": 5711,
   "items": [
+    {
+      "id": "5277133",
+      "time": "2026-12-14 01:14:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列軍方：南方司令部部隊正根據協議在該地區部署，並將繼續努力消除任何直接威脅。"
+    },
     {
       "id": "5277132",
       "time": "2026-12-14 00:59:39",
@@ -49624,22 +49632,6 @@
         "國際"
       ],
       "text": "英國：澤連斯基預計明日將在唐寧街會見首相伯納姆。"
-    },
-    {
-      "id": "mkt:01a24c5a-b730-7bbc-adab-5c59201579e8",
-      "time": "2026-12-07 01:15:43",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Eisenkot weighs seeking extension to form Israeli government】Israel’s Yashar Party leader Gadi Eisenkot is considering seeking an extension to his mandate to form a government, which expires today, Israeli media reported. Talks with ultra-Orthodox parties remain deadlocked, while opposition within his party to concessions on military conscription has delayed his update to the president. Eisenkot had hoped to avoid an extension, believing that declaring the government formed would strengthen his hand in negotiations. He also fears a delay would give caretaker Prime Minister Benjamin Netanyahu more time to pressure allies and potentially launch action against Iran, jeopardizing formation of a new government."
-    },
-    {
-      "id": "5261635",
-      "time": "2026-12-07 01:15:04",
-      "tags": [
-        "國際"
-      ],
-      "text": "【以色列媒體：艾森科特考慮申請延長組閣期限】據以色列媒體6日報道，以色列正直黨領導人艾森科特正考慮申請延長其組建政府的授權期限，該授權當天到期。報道稱，由於與極端正統派猶太教政黨的分歧尚未解決，以及正直黨內部反對在兵役徵召問題上做出讓步，艾森科特推遲了向總統報告組閣進展的時間，正考慮申請延長組建政府的授權期限。（新華社）"
     }
   ]
 }
