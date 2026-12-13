@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-13 10:33:16",
-  "count": 5788,
+  "updated": "2026-12-13 10:37:06",
+  "count": 5786,
   "items": [
+    {
+      "id": "5276643",
+      "time": "2026-12-13 10:35:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "有記者問及美國距離就古巴軍事行動作出決定還有多近，特朗普表示，目前還沒有考慮此事，但古巴處境非常糟糕，不久的將來古巴可能會發生一些事情。"
+    },
+    {
+      "id": "5276636",
+      "time": "2026-12-13 10:34:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普談及與烏克蘭總統澤連斯基的通話時表示：“我告訴澤連斯基，你必須達成協議。你必須開始達成協議。你們正在失去很多人，你們正在失去自己的國家——你必須達成協議。”"
+    },
     {
       "id": "5276630",
       "time": "2026-12-13 10:32:44",
@@ -50249,44 +50265,6 @@
         "MKT News"
       ],
       "text": "CIA Director: Trump is exercising “strategic patience”; Iran’s options will eventually run out."
-    },
-    {
-      "id": "mkt:01a24936-00ae-7bbc-ada5-f439d84b0790",
-      "time": "2026-12-06 10:36:45",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bullish",
-        "XAUUSD",
-        "DXY"
-      ],
-      "text": "The United States does not need an agreement to end its war with Iran, the CIA director says."
-    },
-    {
-      "id": "mkt:01a24935-a9de-7bbc-ada5-e99f617a824a",
-      "time": "2026-12-06 10:36:23",
-      "tags": [
-        "MKT News",
-        "XAUUSD",
-        "Impact bullish"
-      ],
-      "text": "The CIA director said Washington knows the exact location of Iran’s enriched uranium."
-    },
-    {
-      "id": "5261216",
-      "time": "2026-12-06 10:35:20",
-      "tags": [
-        "其他"
-      ],
-      "text": "【凱迪拉克：已對“虛假召回”詐騙行為取證，將追責】12月6日，凱迪拉克官微釋出宣告稱，近日有不法分子冒用“上汽通用”“凱迪拉克”等看似官方的名義，向凱迪拉克車主傳送虛假簡訊，謊稱車輛涉及召回，“以逾期召回將取消質保服務”等理由相要挾，將不明連結謊稱為上汽通用或凱迪拉克官網地址，誘導車主提供個人資訊、辦理所謂召回手續。上述虛假簡訊中提及的產品召回純屬虛構。凱迪拉克官方已對該侵權行為取證，將追究相關主體法律責任，並提醒廣大車主提高警惕，切勿點選可疑連結、回複相關資訊或向不明來源提供個人及車輛資訊，謹防上當受騙。"
-    },
-    {
-      "id": "mkt:01a24932-d29e-7bbc-ada5-e0938189cd99",
-      "time": "2026-12-06 10:33:17",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Yemen government approves Saudi joint venture telecom company】Yemen’s internationally recognized government approved a joint venture telecom company with Saudi Arabia to modernize the sector and improve services. Prime Minister Shaia Mohsen al-Zindani chaired a cabinet meeting in Aden to approve the project after five months of technical and feasibility studies."
     }
   ]
 }
