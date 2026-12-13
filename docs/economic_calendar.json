@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-13 10:29:33",
+  "updated": "2026-12-13 10:33:25",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
   "count": 415,
   "history_summary": {
-    "cached": 290,
-    "fetched": 120,
-    "pending": 5,
+    "cached": 410,
+    "fetched": 5,
+    "pending": 0,
     "failed": 0,
     "limit": 120
   },
@@ -16900,7 +16900,7 @@
                   "previous": "3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -16958,7 +16958,7 @@
                   "previous": "3.5"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17016,7 +17016,7 @@
                   "previous": "1.7"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17074,7 +17074,7 @@
                   "previous": "51.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17132,7 +17132,7 @@
                   "previous": "0.14"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17190,7 +17190,7 @@
                   "previous": "-19"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             }
           ]
@@ -17254,7 +17254,7 @@
                   "previous": "4.05"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17312,7 +17312,7 @@
                   "previous": "82.29"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17370,7 +17370,7 @@
                   "previous": "3.07"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17428,7 +17428,7 @@
                   "previous": "4.21"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17486,7 +17486,7 @@
                   "previous": "61.74"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17544,7 +17544,7 @@
                   "previous": "2.63"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17602,7 +17602,7 @@
                   "previous": "6.9"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17660,7 +17660,7 @@
                   "previous": "1.6"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17718,7 +17718,7 @@
                   "previous": "243.43"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17776,7 +17776,7 @@
                   "previous": "95.47"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17834,7 +17834,7 @@
                   "previous": "0.7"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17892,7 +17892,7 @@
                   "previous": "1.3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -17950,7 +17950,7 @@
                   "previous": "5.9"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18008,7 +18008,7 @@
                   "previous": "8.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18066,7 +18066,7 @@
                   "previous": "-210"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18124,7 +18124,7 @@
                   "previous": "48.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18182,7 +18182,7 @@
                   "previous": "3.34"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18240,7 +18240,7 @@
                   "previous": "8.8"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18298,7 +18298,7 @@
                   "previous": "0.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18356,7 +18356,7 @@
                   "previous": "2.475"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18414,7 +18414,7 @@
                   "previous": "93.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18472,7 +18472,7 @@
                   "previous": "121.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18530,7 +18530,7 @@
                   "previous": "74.4"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18588,7 +18588,7 @@
                   "previous": "9"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18646,7 +18646,7 @@
                   "previous": "13"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18704,7 +18704,7 @@
                   "previous": "-2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             }
           ]
@@ -18768,7 +18768,7 @@
                   "previous": "3.65"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18826,7 +18826,7 @@
                   "previous": "4.56"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18884,7 +18884,7 @@
                   "previous": "3.41"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -18942,7 +18942,7 @@
                   "previous": "3.95"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19000,7 +19000,7 @@
                   "previous": "2.83"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19058,7 +19058,7 @@
                   "previous": "5.12"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19116,7 +19116,7 @@
                   "previous": "1.67"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19174,7 +19174,7 @@
                   "previous": "2.55"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19232,7 +19232,7 @@
                   "previous": "1.8"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19290,7 +19290,7 @@
                   "previous": "1.5"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19348,7 +19348,7 @@
                   "previous": "14.16"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19406,7 +19406,7 @@
                   "previous": "8.3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19464,7 +19464,7 @@
                   "previous": "1.7"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19522,7 +19522,7 @@
                   "previous": "0.6"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19580,7 +19580,7 @@
                   "previous": "2.8"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19638,7 +19638,7 @@
                   "previous": "6.45"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19696,7 +19696,7 @@
                   "previous": "-11.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19754,7 +19754,7 @@
                   "previous": "9.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19812,7 +19812,7 @@
                   "previous": "0.4"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19870,7 +19870,7 @@
                   "previous": "-0.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19928,7 +19928,7 @@
                   "previous": "3.8"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -19986,7 +19986,7 @@
                   "previous": "0.4"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20044,7 +20044,7 @@
                   "previous": "0.5"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20102,7 +20102,7 @@
                   "previous": "0"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20160,7 +20160,7 @@
                   "previous": "0.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20218,7 +20218,7 @@
                   "previous": "-0.3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20276,7 +20276,7 @@
                   "previous": "1.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20334,7 +20334,7 @@
                   "previous": "-1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20392,7 +20392,7 @@
                   "previous": "3.3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20450,7 +20450,7 @@
                   "previous": "0.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20508,7 +20508,7 @@
                   "previous": "8"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20566,7 +20566,7 @@
                   "previous": "3.7"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20624,7 +20624,7 @@
                   "previous": "3.6"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20682,7 +20682,7 @@
                   "previous": "2.3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20740,7 +20740,7 @@
                   "previous": "-3.6"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20798,7 +20798,7 @@
                   "previous": "-0.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20856,7 +20856,7 @@
                   "previous": "0.5"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20914,7 +20914,7 @@
                   "previous": "1.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -20972,7 +20972,7 @@
                   "previous": "229249"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21030,7 +21030,7 @@
                   "previous": "-2.9"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21088,7 +21088,7 @@
                   "previous": "3.4"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21146,7 +21146,7 @@
                   "previous": "2.7"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21204,7 +21204,7 @@
                   "previous": "-6.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21262,7 +21262,7 @@
                   "previous": "62.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21320,7 +21320,7 @@
                   "previous": "-62.4"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21378,7 +21378,7 @@
                   "previous": "-189.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21436,7 +21436,7 @@
                   "previous": "1946.4"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21494,7 +21494,7 @@
                   "previous": "-79.6"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21552,7 +21552,7 @@
                   "previous": "65.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21610,7 +21610,7 @@
                   "previous": "-14.5"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21668,7 +21668,7 @@
                   "previous": "-10"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21726,7 +21726,7 @@
                   "previous": "-12.3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21784,7 +21784,7 @@
                   "previous": "-0.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21842,7 +21842,7 @@
                   "previous": "387"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21900,7 +21900,7 @@
                   "previous": "-50.9"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -21958,7 +21958,7 @@
                   "previous": "92.8"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22016,7 +22016,7 @@
                   "previous": "-146.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22074,7 +22074,7 @@
                   "previous": "4.3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22132,7 +22132,7 @@
                   "previous": "510.97"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22190,7 +22190,7 @@
                   "previous": "990.84"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             }
           ]
@@ -22254,7 +22254,7 @@
                   "previous": "4.14"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22312,7 +22312,7 @@
                   "previous": "3.08"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22370,7 +22370,7 @@
                   "previous": "130"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22428,7 +22428,7 @@
                   "previous": "462"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22486,7 +22486,7 @@
                   "previous": "603"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22544,7 +22544,7 @@
                   "previous": "106.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22602,7 +22602,7 @@
                   "previous": "3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22660,7 +22660,7 @@
                   "previous": "1.2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22718,7 +22718,7 @@
                   "previous": "433"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22776,7 +22776,7 @@
                   "previous": "11809"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22834,7 +22834,7 @@
                   "previous": "-926"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22892,7 +22892,7 @@
                   "previous": "2881"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -22950,7 +22950,7 @@
                   "previous": "2.85"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23008,7 +23008,7 @@
                   "previous": "0.3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23066,7 +23066,7 @@
                   "previous": "117.9"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23124,7 +23124,7 @@
                   "previous": "1.3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23182,7 +23182,7 @@
                   "previous": "115.9"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23240,7 +23240,7 @@
                   "previous": "7296"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23298,7 +23298,7 @@
                   "previous": "170.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23356,7 +23356,7 @@
                   "previous": "19.4"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23414,7 +23414,7 @@
                   "previous": "19.675"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23472,7 +23472,7 @@
                   "previous": "800"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             }
           ]
@@ -23536,7 +23536,7 @@
                   "previous": "3.91"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23594,7 +23594,7 @@
                   "previous": "16.96"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23652,7 +23652,7 @@
                   "previous": "3.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23710,7 +23710,7 @@
                   "previous": "4.02"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23768,7 +23768,7 @@
                   "previous": "2.63"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23826,7 +23826,7 @@
                   "previous": "2.5"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
@@ -23846,9 +23846,46 @@
               "actual_released": false,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179827",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-              "history": [],
-              "history_status": "pending",
-              "history_checked_at": ""
+              "history": [
+                {
+                  "date": "12/01",
+                  "actual": "1.19",
+                  "forecast": "1.19",
+                  "previous": "1.19"
+                },
+                {
+                  "date": "10/30",
+                  "actual": "1.19",
+                  "forecast": "1.18",
+                  "previous": "1.18"
+                },
+                {
+                  "date": "10/02",
+                  "actual": "1.18",
+                  "forecast": "1.18",
+                  "previous": "1.18"
+                },
+                {
+                  "date": "08/28",
+                  "actual": "1.18",
+                  "forecast": "1.19",
+                  "previous": "1.18"
+                },
+                {
+                  "date": "07/31",
+                  "actual": "1.18",
+                  "forecast": "1.17",
+                  "previous": "1.17"
+                },
+                {
+                  "date": "06/30",
+                  "actual": "1.17",
+                  "forecast": "1.18",
+                  "previous": "1.18"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-13 10:33:21"
             },
             {
               "id": "capital:1179824",
@@ -23867,9 +23904,46 @@
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179824",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-              "history": [],
-              "history_status": "pending",
-              "history_checked_at": ""
+              "history": [
+                {
+                  "date": "11/27",
+                  "actual": "2.8",
+                  "forecast": "3.1",
+                  "previous": "2.8"
+                },
+                {
+                  "date": "10/30",
+                  "actual": "2.8",
+                  "forecast": "2.7",
+                  "previous": "2.7"
+                },
+                {
+                  "date": "10/02",
+                  "actual": "2.7",
+                  "forecast": "2.5",
+                  "previous": "1.9"
+                },
+                {
+                  "date": "08/28",
+                  "actual": "1.9",
+                  "forecast": "1.9",
+                  "previous": "2"
+                },
+                {
+                  "date": "07/31",
+                  "actual": "2",
+                  "forecast": "1.8",
+                  "previous": "1.7"
+                },
+                {
+                  "date": "06/26",
+                  "actual": "1.7",
+                  "forecast": "1.6",
+                  "previous": "1.4"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-13 10:33:21"
             },
             {
               "id": "capital:1195229",
@@ -23888,9 +23962,46 @@
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195229",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-              "history": [],
-              "history_status": "pending",
-              "history_checked_at": ""
+              "history": [
+                {
+                  "date": "11/27",
+                  "actual": "0.4",
+                  "forecast": "-",
+                  "previous": "1"
+                },
+                {
+                  "date": "10/30",
+                  "actual": "1",
+                  "forecast": "-",
+                  "previous": "0.6"
+                },
+                {
+                  "date": "10/02",
+                  "actual": "0.6",
+                  "forecast": "-",
+                  "previous": "0.4"
+                },
+                {
+                  "date": "08/28",
+                  "actual": "0.4",
+                  "forecast": "-",
+                  "previous": "0.4"
+                },
+                {
+                  "date": "07/31",
+                  "actual": "0.4",
+                  "forecast": "-",
+                  "previous": "0"
+                },
+                {
+                  "date": "06/26",
+                  "actual": "0",
+                  "forecast": "-",
+                  "previous": "0.3"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-13 10:33:21"
             },
             {
               "id": "capital:1179825",
@@ -23909,9 +24020,46 @@
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179825",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-              "history": [],
-              "history_status": "pending",
-              "history_checked_at": ""
+              "history": [
+                {
+                  "date": "11/27",
+                  "actual": "2.9",
+                  "forecast": "3",
+                  "previous": "2.6"
+                },
+                {
+                  "date": "10/30",
+                  "actual": "2.6",
+                  "forecast": "2.6",
+                  "previous": "2.7"
+                },
+                {
+                  "date": "10/02",
+                  "actual": "2.7",
+                  "forecast": "2.3",
+                  "previous": "1.8"
+                },
+                {
+                  "date": "08/28",
+                  "actual": "1.8",
+                  "forecast": "1.7",
+                  "previous": "1.9"
+                },
+                {
+                  "date": "07/31",
+                  "actual": "1.9",
+                  "forecast": "1.8",
+                  "previous": "1.6"
+                },
+                {
+                  "date": "06/26",
+                  "actual": "1.6",
+                  "forecast": "1.6",
+                  "previous": "1.3"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-13 10:33:21"
             },
             {
               "id": "capital:1179828",
@@ -23930,9 +24078,46 @@
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179828",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-              "history": [],
-              "history_status": "pending",
-              "history_checked_at": ""
+              "history": [
+                {
+                  "date": "11/30",
+                  "actual": "-9.98",
+                  "forecast": "-6.9",
+                  "previous": "-2.7"
+                },
+                {
+                  "date": "10/30",
+                  "actual": "-2.74",
+                  "forecast": "2.9",
+                  "previous": "6.1"
+                },
+                {
+                  "date": "09/30",
+                  "actual": "6.14",
+                  "forecast": "7",
+                  "previous": "8.2"
+                },
+                {
+                  "date": "08/31",
+                  "actual": "8.19",
+                  "forecast": "7.8",
+                  "previous": "18.6"
+                },
+                {
+                  "date": "07/31",
+                  "actual": "18.57",
+                  "forecast": "12.8",
+                  "previous": "33.9"
+                },
+                {
+                  "date": "06/30",
+                  "actual": "33.9",
+                  "forecast": "31.8",
+                  "previous": "11.4"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-13 10:33:21"
             }
           ]
         }
@@ -40772,7 +40957,7 @@
           "previous": "3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -40830,7 +41015,7 @@
           "previous": "3.5"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -40888,7 +41073,7 @@
           "previous": "1.7"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -40946,7 +41131,7 @@
           "previous": "51.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41004,7 +41189,7 @@
           "previous": "0.14"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41062,7 +41247,7 @@
           "previous": "-19"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41120,7 +41305,7 @@
           "previous": "4.05"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41178,7 +41363,7 @@
           "previous": "82.29"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41236,7 +41421,7 @@
           "previous": "3.07"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41294,7 +41479,7 @@
           "previous": "4.21"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41352,7 +41537,7 @@
           "previous": "61.74"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41410,7 +41595,7 @@
           "previous": "2.63"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41468,7 +41653,7 @@
           "previous": "6.9"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41526,7 +41711,7 @@
           "previous": "1.6"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41584,7 +41769,7 @@
           "previous": "243.43"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41642,7 +41827,7 @@
           "previous": "95.47"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41700,7 +41885,7 @@
           "previous": "0.7"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41758,7 +41943,7 @@
           "previous": "1.3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41816,7 +42001,7 @@
           "previous": "5.9"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41874,7 +42059,7 @@
           "previous": "8.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41932,7 +42117,7 @@
           "previous": "-210"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -41990,7 +42175,7 @@
           "previous": "48.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42048,7 +42233,7 @@
           "previous": "3.34"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42106,7 +42291,7 @@
           "previous": "8.8"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42164,7 +42349,7 @@
           "previous": "0.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42222,7 +42407,7 @@
           "previous": "2.475"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42280,7 +42465,7 @@
           "previous": "93.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42338,7 +42523,7 @@
           "previous": "121.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42396,7 +42581,7 @@
           "previous": "74.4"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42454,7 +42639,7 @@
           "previous": "9"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42512,7 +42697,7 @@
           "previous": "13"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42570,7 +42755,7 @@
           "previous": "-2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42628,7 +42813,7 @@
           "previous": "3.65"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42686,7 +42871,7 @@
           "previous": "4.56"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42744,7 +42929,7 @@
           "previous": "3.41"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42802,7 +42987,7 @@
           "previous": "3.95"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42860,7 +43045,7 @@
           "previous": "2.83"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42918,7 +43103,7 @@
           "previous": "5.12"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -42976,7 +43161,7 @@
           "previous": "1.67"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43034,7 +43219,7 @@
           "previous": "2.55"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43092,7 +43277,7 @@
           "previous": "1.8"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43150,7 +43335,7 @@
           "previous": "1.5"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43208,7 +43393,7 @@
           "previous": "14.16"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43266,7 +43451,7 @@
           "previous": "8.3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43324,7 +43509,7 @@
           "previous": "1.7"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43382,7 +43567,7 @@
           "previous": "0.6"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43440,7 +43625,7 @@
           "previous": "2.8"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43498,7 +43683,7 @@
           "previous": "6.45"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43556,7 +43741,7 @@
           "previous": "-11.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43614,7 +43799,7 @@
           "previous": "9.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43672,7 +43857,7 @@
           "previous": "0.4"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43730,7 +43915,7 @@
           "previous": "-0.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43788,7 +43973,7 @@
           "previous": "3.8"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43846,7 +44031,7 @@
           "previous": "0.4"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43904,7 +44089,7 @@
           "previous": "0.5"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -43962,7 +44147,7 @@
           "previous": "0"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44020,7 +44205,7 @@
           "previous": "0.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44078,7 +44263,7 @@
           "previous": "-0.3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44136,7 +44321,7 @@
           "previous": "1.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44194,7 +44379,7 @@
           "previous": "-1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44252,7 +44437,7 @@
           "previous": "3.3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44310,7 +44495,7 @@
           "previous": "0.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44368,7 +44553,7 @@
           "previous": "8"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44426,7 +44611,7 @@
           "previous": "3.7"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44484,7 +44669,7 @@
           "previous": "3.6"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44542,7 +44727,7 @@
           "previous": "2.3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44600,7 +44785,7 @@
           "previous": "-3.6"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44658,7 +44843,7 @@
           "previous": "-0.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44716,7 +44901,7 @@
           "previous": "0.5"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44774,7 +44959,7 @@
           "previous": "1.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44832,7 +45017,7 @@
           "previous": "229249"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44890,7 +45075,7 @@
           "previous": "-2.9"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -44948,7 +45133,7 @@
           "previous": "3.4"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45006,7 +45191,7 @@
           "previous": "2.7"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45064,7 +45249,7 @@
           "previous": "-6.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45122,7 +45307,7 @@
           "previous": "62.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45180,7 +45365,7 @@
           "previous": "-62.4"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45238,7 +45423,7 @@
           "previous": "-189.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45296,7 +45481,7 @@
           "previous": "1946.4"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45354,7 +45539,7 @@
           "previous": "-79.6"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45412,7 +45597,7 @@
           "previous": "65.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45470,7 +45655,7 @@
           "previous": "-14.5"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45528,7 +45713,7 @@
           "previous": "-10"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45586,7 +45771,7 @@
           "previous": "-12.3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45644,7 +45829,7 @@
           "previous": "-0.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45702,7 +45887,7 @@
           "previous": "387"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45760,7 +45945,7 @@
           "previous": "-50.9"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45818,7 +46003,7 @@
           "previous": "92.8"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45876,7 +46061,7 @@
           "previous": "-146.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45934,7 +46119,7 @@
           "previous": "4.3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -45992,7 +46177,7 @@
           "previous": "510.97"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46050,7 +46235,7 @@
           "previous": "990.84"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46108,7 +46293,7 @@
           "previous": "4.14"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46166,7 +46351,7 @@
           "previous": "3.08"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46224,7 +46409,7 @@
           "previous": "130"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46282,7 +46467,7 @@
           "previous": "462"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46340,7 +46525,7 @@
           "previous": "603"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46398,7 +46583,7 @@
           "previous": "106.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46456,7 +46641,7 @@
           "previous": "3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46514,7 +46699,7 @@
           "previous": "1.2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46572,7 +46757,7 @@
           "previous": "433"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46630,7 +46815,7 @@
           "previous": "11809"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46688,7 +46873,7 @@
           "previous": "-926"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46746,7 +46931,7 @@
           "previous": "2881"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46804,7 +46989,7 @@
           "previous": "2.85"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46862,7 +47047,7 @@
           "previous": "0.3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46920,7 +47105,7 @@
           "previous": "117.9"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -46978,7 +47163,7 @@
           "previous": "1.3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -47036,7 +47221,7 @@
           "previous": "115.9"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -47094,7 +47279,7 @@
           "previous": "7296"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -47152,7 +47337,7 @@
           "previous": "170.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -47210,7 +47395,7 @@
           "previous": "19.4"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -47268,7 +47453,7 @@
           "previous": "19.675"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -47326,7 +47511,7 @@
           "previous": "800"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -47384,7 +47569,7 @@
           "previous": "3.91"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -47442,7 +47627,7 @@
           "previous": "16.96"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -47500,7 +47685,7 @@
           "previous": "3.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -47558,7 +47743,7 @@
           "previous": "4.02"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -47616,7 +47801,7 @@
           "previous": "2.63"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -47674,7 +47859,7 @@
           "previous": "2.5"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
@@ -47694,9 +47879,46 @@
       "actual_released": false,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179827",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-      "history": [],
-      "history_status": "pending",
-      "history_checked_at": ""
+      "history": [
+        {
+          "date": "12/01",
+          "actual": "1.19",
+          "forecast": "1.19",
+          "previous": "1.19"
+        },
+        {
+          "date": "10/30",
+          "actual": "1.19",
+          "forecast": "1.18",
+          "previous": "1.18"
+        },
+        {
+          "date": "10/02",
+          "actual": "1.18",
+          "forecast": "1.18",
+          "previous": "1.18"
+        },
+        {
+          "date": "08/28",
+          "actual": "1.18",
+          "forecast": "1.19",
+          "previous": "1.18"
+        },
+        {
+          "date": "07/31",
+          "actual": "1.18",
+          "forecast": "1.17",
+          "previous": "1.17"
+        },
+        {
+          "date": "06/30",
+          "actual": "1.17",
+          "forecast": "1.18",
+          "previous": "1.18"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-13 10:33:21"
     },
     {
       "id": "capital:1179824",
@@ -47715,9 +47937,46 @@
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179824",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-      "history": [],
-      "history_status": "pending",
-      "history_checked_at": ""
+      "history": [
+        {
+          "date": "11/27",
+          "actual": "2.8",
+          "forecast": "3.1",
+          "previous": "2.8"
+        },
+        {
+          "date": "10/30",
+          "actual": "2.8",
+          "forecast": "2.7",
+          "previous": "2.7"
+        },
+        {
+          "date": "10/02",
+          "actual": "2.7",
+          "forecast": "2.5",
+          "previous": "1.9"
+        },
+        {
+          "date": "08/28",
+          "actual": "1.9",
+          "forecast": "1.9",
+          "previous": "2"
+        },
+        {
+          "date": "07/31",
+          "actual": "2",
+          "forecast": "1.8",
+          "previous": "1.7"
+        },
+        {
+          "date": "06/26",
+          "actual": "1.7",
+          "forecast": "1.6",
+          "previous": "1.4"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-13 10:33:21"
     },
     {
       "id": "capital:1195229",
@@ -47736,9 +47995,46 @@
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195229",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-      "history": [],
-      "history_status": "pending",
-      "history_checked_at": ""
+      "history": [
+        {
+          "date": "11/27",
+          "actual": "0.4",
+          "forecast": "-",
+          "previous": "1"
+        },
+        {
+          "date": "10/30",
+          "actual": "1",
+          "forecast": "-",
+          "previous": "0.6"
+        },
+        {
+          "date": "10/02",
+          "actual": "0.6",
+          "forecast": "-",
+          "previous": "0.4"
+        },
+        {
+          "date": "08/28",
+          "actual": "0.4",
+          "forecast": "-",
+          "previous": "0.4"
+        },
+        {
+          "date": "07/31",
+          "actual": "0.4",
+          "forecast": "-",
+          "previous": "0"
+        },
+        {
+          "date": "06/26",
+          "actual": "0",
+          "forecast": "-",
+          "previous": "0.3"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-13 10:33:21"
     },
     {
       "id": "capital:1179825",
@@ -47757,9 +48053,46 @@
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179825",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-      "history": [],
-      "history_status": "pending",
-      "history_checked_at": ""
+      "history": [
+        {
+          "date": "11/27",
+          "actual": "2.9",
+          "forecast": "3",
+          "previous": "2.6"
+        },
+        {
+          "date": "10/30",
+          "actual": "2.6",
+          "forecast": "2.6",
+          "previous": "2.7"
+        },
+        {
+          "date": "10/02",
+          "actual": "2.7",
+          "forecast": "2.3",
+          "previous": "1.8"
+        },
+        {
+          "date": "08/28",
+          "actual": "1.8",
+          "forecast": "1.7",
+          "previous": "1.9"
+        },
+        {
+          "date": "07/31",
+          "actual": "1.9",
+          "forecast": "1.8",
+          "previous": "1.6"
+        },
+        {
+          "date": "06/26",
+          "actual": "1.6",
+          "forecast": "1.6",
+          "previous": "1.3"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-13 10:33:21"
     },
     {
       "id": "capital:1179828",
@@ -47778,9 +48111,46 @@
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179828",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=next_week&important=0",
-      "history": [],
-      "history_status": "pending",
-      "history_checked_at": ""
+      "history": [
+        {
+          "date": "11/30",
+          "actual": "-9.98",
+          "forecast": "-6.9",
+          "previous": "-2.7"
+        },
+        {
+          "date": "10/30",
+          "actual": "-2.74",
+          "forecast": "2.9",
+          "previous": "6.1"
+        },
+        {
+          "date": "09/30",
+          "actual": "6.14",
+          "forecast": "7",
+          "previous": "8.2"
+        },
+        {
+          "date": "08/31",
+          "actual": "8.19",
+          "forecast": "7.8",
+          "previous": "18.6"
+        },
+        {
+          "date": "07/31",
+          "actual": "18.57",
+          "forecast": "12.8",
+          "previous": "33.9"
+        },
+        {
+          "date": "06/30",
+          "actual": "33.9",
+          "forecast": "31.8",
+          "previous": "11.4"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-13 10:33:21"
     }
   ]
 }
