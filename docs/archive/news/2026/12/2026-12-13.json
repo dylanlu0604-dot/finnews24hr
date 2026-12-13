@@ -1,7 +1,35 @@
 {
   "date": "2026-12-13",
-  "count": 238,
+  "count": 241,
   "items": [
+    {
+      "id": "mkt:01a26d6b-6c01-7aad-996a-ac327476006b",
+      "time": "2026-12-13 11:21:26",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "India’s Foreign Ministry spokesperson said the India-Canada Comprehensive Economic Partnership Agreement (CEPA) marks a milestone in bilateral economic ties, opening new avenues for trade, investment and cooperation. The pact is expected to create opportunities for Indian farmers, MSMEs, exporters, manufacturers and technology professionals, strengthen domestic manufacturing and support job growth while protecting sensitive sectors."
+    },
+    {
+      "id": "5276778",
+      "time": "2026-12-13 11:21:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "【拓展臨近空間應用 國產新型太陽能無人機亮相航展】為期七天的第十六屆中國航展今天（13日）進入最後一天，今天也是本屆航展第三個公眾開放日。在本屆中國航展上，我國自主研製的大型臨近空間太陽能無人機亮相，無需攜帶燃油，僅依靠太陽能，就能實現月度級連續飛行，可以為通訊保障、對地觀測等提供新的技術手段。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a26d69-a4e5-7aad-996a-a127cd7b6d38",
+      "time": "2026-12-13 11:19:29",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【South Korea to ease foreign stock access and boost overnight FX liquidity】South Korea plans live transaction tests to confirm foreign investors can buy shares through currency conversion and settlement without opening domestic won cash accounts, the Ministry of Economy and Finance said. The government is encouraging global asset managers and domestic and foreign custodians to participate. It is also studying incentives for overnight FX trading to improve market liquidity."
+    },
     {
       "id": "5276777",
       "time": "2026-12-13 11:17:57",
