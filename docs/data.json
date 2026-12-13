@@ -1,7 +1,32 @@
 {
-  "updated": "2026-12-14 00:45:49",
-  "count": 5714,
+  "updated": "2026-12-14 00:49:30",
+  "count": 5717,
   "items": [
+    {
+      "id": "5277128",
+      "time": "2026-12-14 00:48:32",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "沙特能源部：四家沙特公司已在敘利亞簽署石油和天然氣服務合同。"
+    },
+    {
+      "id": "5277127",
+      "time": "2026-12-14 00:47:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特邀請歐盟委員會主席馮德萊恩訪問以色列。"
+    },
+    {
+      "id": "mkt:01a2704b-ef95-7aad-996d-b40d8d3c02c6",
+      "time": "2026-12-14 00:45:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli Prime Minister Eisenkot urged the EU to withdraw its proposed sanctions against Israel."
+    },
     {
       "id": "mkt:01a2704b-83ec-7aad-996d-ae8093d38580",
       "time": "2026-12-14 00:45:26",
