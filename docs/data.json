@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-13 11:03:46",
-  "count": 5791,
+  "updated": "2026-12-13 11:07:35",
+  "count": 5792,
   "items": [
+    {
+      "id": "5276752",
+      "time": "2026-12-13 11:06:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度總理莫迪：印度和加拿大正將重新建立的信任轉化為切實成果。 今天與卡尼總理的會談聚焦於共同建設戰略能力，實現共同進步。 我們將深化能源夥伴關係，涵蓋石油、天然氣、清潔能源和核能領域。 共同創新將推動我們在太空、技術和國防領域的合作。"
+    },
+    {
+      "id": "mkt:01a26d5d-0e78-7aad-996a-8f1fc6722534",
+      "time": "2026-12-13 11:05:44",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "9992.HK",
+        "Impact bullish"
+      ],
+      "text": "【Pop Mart to open its first global flagship store in the U.S. on Dec. 18】Pop Mart will open its first U.S. global flagship store at 680 Fifth Avenue in New York at 10 a.m. ET on Dec. 18."
+    },
+    {
+      "id": "mkt:01a26d5b-4abc-7aad-996a-800011654d8c",
+      "time": "2026-12-13 11:03:49",
+      "tags": [
+        "MKT News",
+        "TMV.DE",
+        "Impact bearish"
+      ],
+      "text": "【TeamViewer discloses critical vulnerability; China cybersecurity center issues alert】TeamViewer disclosed critical vulnerability CVE-2026-125690 that allows unauthenticated attackers to execute arbitrary code remotely on affected devices. It affects the TeamViewer Remote, Tensor and ONE client product lines across multiple platforms and versions. China’s National Cybersecurity Notification Center issued an alert specifying patched versions and safeguards for devices that cannot yet be upgraded. TeamViewer said it had found no evidence of exploitation and withheld technical details."
+    },
+    {
+      "id": "5276734",
+      "time": "2026-12-13 11:03:29",
+      "tags": [
+        "宏觀",
+        "央行",
+        "國際"
+      ],
+      "text": "【韓國正考慮推出夜間交易激勵措施提升流動性】韓國財政部在與全球投資者會談後的宣告中表示，韓國正考慮推出夜間交易激勵措施，提升夜間時段韓元流動性。 韓國政府稱，韓國央行國際結算網路計劃於明年1月正式上線，各項籌備工作按計劃推進。 政府預計結算便利支付規模將進一步下降；持續推進的改革允許金融機構使用所持證券支付、並將當日到期證券算作抵押品，機構籌措流動性的壓力將得到緩解。"
+    },
     {
       "id": "5276733",
       "time": "2026-12-13 11:02:26",
@@ -50283,32 +50323,6 @@
         "Chip Wars"
       ],
       "text": "【Korean think tank: Vietnam becomes key hub in South Korea’s semiconductor supply chain】Vietnam is emerging as a key hub in South Korea’s semiconductor supply chain, with more than 14% of South Korean semiconductor exports going to the country and a local ecosystem spanning semiconductor back-end processing and electronics manufacturing taking shape. South Korea’s exports to Vietnam, Malaysia, the Philippines and India totaled $35.88 bln last year, or 20.7% of its semiconductor exports, the Korea Institute for Industrial Economics and Trade said in a report released on the 6th. Vietnam was the largest destination, with $24.6 bln in exports, or 14.2%, followed by Malaysia at $5 bln (2.9%), India at $3.2 bln (1.9%) and the Philippines at $3 bln (1.7%). The report examined cooperation with major ASEAN economies and India amid global supply-chain realignment."
-    },
-    {
-      "id": "5261222",
-      "time": "2026-12-06 11:07:06",
-      "tags": [
-        "其他"
-      ],
-      "text": "【約100個顛覆性專案參展，全國顛覆性技術創新成果展雄安站即將啟動】據雄安釋出，12月11日—12日，京津冀國家技術創新中心在科學技術部新質生產力促進中心指導下，將舉辦全國顛覆性技術創新成果展，搭建顛覆性技術創新專案與政府、金融機構、龍頭企業、創新平臺之間的交流對接平臺，協同推動成果在區域內轉化。由京津冀國家技術創新中心雄安中心承辦的全國顛覆性技術創新成果展雄安站即將啟動，約100個顛覆性專案參展，並同步組織投資對接會。"
-    },
-    {
-      "id": "mkt:01a24951-9b4f-7bbc-ada6-21f80e2967d3",
-      "time": "2026-12-06 11:06:54",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【National disruptive technology showcase in Xiongan to feature about 100 projects】The Beijing-Tianjin-Hebei National Technology Innovation Center will hold a national showcase of disruptive technology innovations in Xiongan on Dec. 11-12, with about 100 projects and an investment matchmaking session. Hosted by the center’s Xiongan branch under the guidance of the Ministry of Science and Technology’s New Quality Productive Forces Promotion Center, the event will connect projects with government bodies, financial institutions, leading companies and innovation platforms to support regional commercialization."
-    },
-    {
-      "id": "5261220",
-      "time": "2026-12-06 11:05:43",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美國國防部長赫格塞思敦促日本增加國防開支】美國國防部長皮特・赫格塞思週六敦促日本提高國防支出，稱日本應當承擔更多區域防務責任。目前日本正準備修訂國家安全戰略。赫格塞思在加州一場論壇上表示：“我們希望東京承擔和其切身利益相匹配的責任，這就意味著增加國防投入。”這位國防部長稱，日本清楚自身面臨嚴峻的安全環境，同時呼籲印太地區其他美國盟友以 “務實、公平” 的方式分擔防務負擔。"
     }
   ]
 }

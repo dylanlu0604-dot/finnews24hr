@@ -1,7 +1,47 @@
 {
   "date": "2026-12-13",
-  "count": 227,
+  "count": 231,
   "items": [
+    {
+      "id": "5276752",
+      "time": "2026-12-13 11:06:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度總理莫迪：印度和加拿大正將重新建立的信任轉化為切實成果。 今天與卡尼總理的會談聚焦於共同建設戰略能力，實現共同進步。 我們將深化能源夥伴關係，涵蓋石油、天然氣、清潔能源和核能領域。 共同創新將推動我們在太空、技術和國防領域的合作。"
+    },
+    {
+      "id": "mkt:01a26d5d-0e78-7aad-996a-8f1fc6722534",
+      "time": "2026-12-13 11:05:44",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "9992.HK",
+        "Impact bullish"
+      ],
+      "text": "【Pop Mart to open its first global flagship store in the U.S. on Dec. 18】Pop Mart will open its first U.S. global flagship store at 680 Fifth Avenue in New York at 10 a.m. ET on Dec. 18."
+    },
+    {
+      "id": "mkt:01a26d5b-4abc-7aad-996a-800011654d8c",
+      "time": "2026-12-13 11:03:49",
+      "tags": [
+        "MKT News",
+        "TMV.DE",
+        "Impact bearish"
+      ],
+      "text": "【TeamViewer discloses critical vulnerability; China cybersecurity center issues alert】TeamViewer disclosed critical vulnerability CVE-2026-125690 that allows unauthenticated attackers to execute arbitrary code remotely on affected devices. It affects the TeamViewer Remote, Tensor and ONE client product lines across multiple platforms and versions. China’s National Cybersecurity Notification Center issued an alert specifying patched versions and safeguards for devices that cannot yet be upgraded. TeamViewer said it had found no evidence of exploitation and withheld technical details."
+    },
+    {
+      "id": "5276734",
+      "time": "2026-12-13 11:03:29",
+      "tags": [
+        "宏觀",
+        "央行",
+        "國際"
+      ],
+      "text": "【韓國正考慮推出夜間交易激勵措施提升流動性】韓國財政部在與全球投資者會談後的宣告中表示，韓國正考慮推出夜間交易激勵措施，提升夜間時段韓元流動性。 韓國政府稱，韓國央行國際結算網路計劃於明年1月正式上線，各項籌備工作按計劃推進。 政府預計結算便利支付規模將進一步下降；持續推進的改革允許金融機構使用所持證券支付、並將當日到期證券算作抵押品，機構籌措流動性的壓力將得到緩解。"
+    },
     {
       "id": "5276733",
       "time": "2026-12-13 11:02:26",
