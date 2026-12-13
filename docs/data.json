@@ -1,7 +1,64 @@
 {
-  "updated": "2026-12-14 00:42:04",
-  "count": 5710,
+  "updated": "2026-12-14 00:45:49",
+  "count": 5714,
   "items": [
+    {
+      "id": "mkt:01a2704b-83ec-7aad-996d-ae8093d38580",
+      "time": "2026-12-14 00:45:26",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "Fed's Kashkari: Will AI see short-term setbacks and misinvestment? I'm sure it will."
+    },
+    {
+      "id": "mkt:01a2704b-33de-7aad-996d-a107ef590042",
+      "time": "2026-12-14 00:45:06",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Macro & Rates",
+        "US Economy",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100"
+      ],
+      "text": "Fed's Kashkari: AI will boost the U.S. economy over the long term."
+    },
+    {
+      "id": "mkt:01a2704b-1ad7-7aad-996d-9af0cc022c9b",
+      "time": "2026-12-14 00:44:59",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Nasdaq100",
+        "Impact bullish"
+      ],
+      "text": "Fed's Kashkari: Companies are finding practical uses for AI and seeing productivity gains."
+    },
+    {
+      "id": "5277126",
+      "time": "2026-12-14 00:44:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特敦促歐盟撤銷針對以色列的制裁動議。"
+    },
+    {
+      "id": "5277125",
+      "time": "2026-12-14 00:43:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理辦公室：以色列與歐盟尋求開啟雙邊關係“新篇章”。"
+    },
     {
       "id": "mkt:01a27043-6e20-7aad-996d-974d2745e579",
       "time": "2026-12-14 00:36:36",
@@ -49597,14 +49654,6 @@
         "國際"
       ],
       "text": "伊朗外長阿拉格齊前往卡達參加多哈論壇，並於本週日下午在論壇間隙與土耳其外長哈坎·菲丹會晤並舉行會談。"
-    },
-    {
-      "id": "5261627",
-      "time": "2026-12-07 00:42:03",
-      "tags": [
-        "其他"
-      ],
-      "text": "馬斯克：令人意外的是，蓋茨並不懂技術，而且他連嘗試都不願意。"
     }
   ]
 }

@@ -1,7 +1,64 @@
 {
   "date": "2026-12-14",
-  "count": 34,
+  "count": 39,
   "items": [
+    {
+      "id": "mkt:01a2704b-83ec-7aad-996d-ae8093d38580",
+      "time": "2026-12-14 00:45:26",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "Fed's Kashkari: Will AI see short-term setbacks and misinvestment? I'm sure it will."
+    },
+    {
+      "id": "mkt:01a2704b-33de-7aad-996d-a107ef590042",
+      "time": "2026-12-14 00:45:06",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Macro & Rates",
+        "US Economy",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100"
+      ],
+      "text": "Fed's Kashkari: AI will boost the U.S. economy over the long term."
+    },
+    {
+      "id": "mkt:01a2704b-1ad7-7aad-996d-9af0cc022c9b",
+      "time": "2026-12-14 00:44:59",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Nasdaq100",
+        "Impact bullish"
+      ],
+      "text": "Fed's Kashkari: Companies are finding practical uses for AI and seeing productivity gains."
+    },
+    {
+      "id": "5277126",
+      "time": "2026-12-14 00:44:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特敦促歐盟撤銷針對以色列的制裁動議。"
+    },
+    {
+      "id": "5277125",
+      "time": "2026-12-14 00:43:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理辦公室：以色列與歐盟尋求開啟雙邊關係“新篇章”。"
+    },
     {
       "id": "mkt:01a27043-6e20-7aad-996d-974d2745e579",
       "time": "2026-12-14 00:36:36",
