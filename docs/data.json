@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-13 10:56:13",
-  "count": 5785,
+  "updated": "2026-12-13 10:59:55",
+  "count": 5786,
   "items": [
+    {
+      "id": "mkt:01a26d53-f906-7aad-996a-7f88306bc1bd",
+      "time": "2026-12-13 10:55:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【First samples returned as space-based “green factory” experiment progresses】A China-Brazil project to develop a “green microfactory” for sustainable life in space is progressing as planned. Astronauts have documented and monitored cyanobacteria cultures and collected and stored samples. The first batch has returned aboard the Shenzhou-23 spacecraft; remaining samples are continuing an in-orbit culture experiment that will run for 14 days. The study examines how combined microgravity and space radiation affect photosynthetic efficiency, growth and carbon-fixation capacity, supporting oxygen regeneration and biomanufacturing for space stations and future deep-space bases."
+    },
     {
       "id": "5276684",
       "time": "2026-12-13 10:48:15",
