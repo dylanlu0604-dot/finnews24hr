@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-14 00:26:50",
-  "count": 5708,
+  "updated": "2026-12-14 00:30:42",
+  "count": 5711,
   "items": [
+    {
+      "id": "mkt:01a2703d-62bb-7aad-996d-8df6bdc9d2d2",
+      "time": "2026-12-14 00:30:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Jordan’s foreign minister told his Israeli counterpart that addressing the consequences of the previous Israeli government’s policies was necessary to achieve positive change, according to Jordan’s state news agency."
+    },
+    {
+      "id": "5277123",
+      "time": "2026-12-14 00:29:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "約旦外交大臣向以色列外長表示：約旦拒絕人口遷移，並繼續致力於兩國方案。"
+    },
+    {
+      "id": "mkt:01a2703b-fdeb-7aad-996d-8187dca35840",
+      "time": "2026-12-14 00:28:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Jordan’s foreign minister told his Israeli counterpart that Jordan opposes forced displacement and remains committed to a two-state solution, Jordan’s state news agency reported."
+    },
+    {
+      "id": "mkt:01a2703a-cda6-7aad-996d-79d9880701d6",
+      "time": "2026-12-14 00:27:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Representative Lawler said he is set to meet with Trump and is willing to serve as U.S. ambassador to the United Nations."
+    },
+    {
+      "id": "5277122",
+      "time": "2026-12-14 00:26:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國眾議員勞勒：即將與特朗普會面，並願意出任美國駐聯合國大使一職。"
+    },
     {
       "id": "mkt:01a27035-fba1-7aad-996d-778f87c8861e",
       "time": "2026-12-14 00:21:55",
@@ -49575,26 +49615,6 @@
         "國際"
       ],
       "text": "【舒默宣佈不參加2028年連任競選】美國參議院民主黨領袖舒默宣佈將不在2028年競選連任，為其超過五十年的公職生涯畫上句號。這位76歲的紐約州民主黨人24歲剛過便首次當選州議員，回顧了自己從眾議院到參議院的晉升歷程，直至擔任本黨參議院最高領袖。舒默在退休宣告中表示：“今天上午，我宣佈這段畢生旅程即將落幕，我將不在2028年競選連任。”這一決定作出前幾天，舒默剛擊退了馬里蘭州參議員克里斯·範霍倫罕見的領袖職位挑戰，將在下屆國會繼續擔任參議院多數黨領袖，這也引發了紐約州和華盛頓方面接替他的激烈角逐。"
-    },
-    {
-      "id": "5261624",
-      "time": "2026-12-07 00:29:37",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列正直黨領導人艾森科特將於晚上7時與其政黨進行磋商，以決定是宣佈組建政府，還是請求延期。"
-    },
-    {
-      "id": "mkt:01a24c2d-fd80-7bbc-adab-23d35ee07998",
-      "time": "2026-12-07 00:26:51",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bullish",
-        "XAUUSD",
-        "DXY"
-      ],
-      "text": "【Houthis say they struck Riyadh’s Al Faisaliah Tower】The Houthis said their forces carried out a precision strike on Riyadh’s Al Faisaliah Tower, claiming a direct hit caused severe damage. They described the attack as retaliation for a Saudi strike on Yemen’s capital, Sanaa, the previous day, and said it fulfilled an earlier threat."
     }
   ]
 }

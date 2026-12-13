@@ -1,7 +1,47 @@
 {
   "date": "2026-12-14",
-  "count": 26,
+  "count": 31,
   "items": [
+    {
+      "id": "mkt:01a2703d-62bb-7aad-996d-8df6bdc9d2d2",
+      "time": "2026-12-14 00:30:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Jordan’s foreign minister told his Israeli counterpart that addressing the consequences of the previous Israeli government’s policies was necessary to achieve positive change, according to Jordan’s state news agency."
+    },
+    {
+      "id": "5277123",
+      "time": "2026-12-14 00:29:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "約旦外交大臣向以色列外長表示：約旦拒絕人口遷移，並繼續致力於兩國方案。"
+    },
+    {
+      "id": "mkt:01a2703b-fdeb-7aad-996d-8187dca35840",
+      "time": "2026-12-14 00:28:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Jordan’s foreign minister told his Israeli counterpart that Jordan opposes forced displacement and remains committed to a two-state solution, Jordan’s state news agency reported."
+    },
+    {
+      "id": "mkt:01a2703a-cda6-7aad-996d-79d9880701d6",
+      "time": "2026-12-14 00:27:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Representative Lawler said he is set to meet with Trump and is willing to serve as U.S. ambassador to the United Nations."
+    },
+    {
+      "id": "5277122",
+      "time": "2026-12-14 00:26:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國眾議員勞勒：即將與特朗普會面，並願意出任美國駐聯合國大使一職。"
+    },
     {
       "id": "mkt:01a27035-fba1-7aad-996d-778f87c8861e",
       "time": "2026-12-14 00:21:55",
