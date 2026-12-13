@@ -1,7 +1,36 @@
 {
-  "updated": "2026-12-14 00:57:03",
+  "updated": "2026-12-14 01:00:46",
   "count": 5718,
   "items": [
+    {
+      "id": "5277132",
+      "time": "2026-12-14 00:59:39",
+      "tags": [
+        "公司"
+      ],
+      "text": "越南航空服務公司簽署價值33億美元的合同，租賃19架波音飛機。"
+    },
+    {
+      "id": "mkt:01a27058-2c5b-7aad-996d-c33f4f821be0",
+      "time": "2026-12-14 00:59:16",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "BA.N",
+        "Impact bullish"
+      ],
+      "text": "Vietnam Airlines signed a $3.3 bln contract to lease 19 Boeing aircraft."
+    },
+    {
+      "id": "5277131",
+      "time": "2026-12-14 00:57:45",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【習近平抵達邁阿密出席二十國集團領導人第二十一次峰會】當地時間12月13日上午，國家主席習近平乘專機抵達邁阿密，應美國總統特朗普邀請，出席二十國集團領導人第二十一次峰會。 習近平抵達邁阿密國際機場時，禮兵分列紅毯兩側，美國政府高階官員熱情迎接。 蔡奇、王毅、何立峰等陪同人員同機抵達。 中國駐美國大使謝鋒也到機場迎接。（新華社）"
+    },
     {
       "id": "mkt:01a27054-f78e-7aad-996d-bc136bac0a1e",
       "time": "2026-12-14 00:55:46",
@@ -49663,30 +49692,6 @@
         "MKT News"
       ],
       "text": "Iran’s Revolutionary Guard said a U.S. military MQM-170 reconnaissance drone entered the area around Qeshm Island in the southern Strait of Hormuz this afternoon and was brought under control and landed safely."
-    },
-    {
-      "id": "5261631",
-      "time": "2026-12-07 01:00:12",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗革命衛隊海軍：在電子戰領域透過一次攻擊行動控制了一架美國無人機，但未將其摧毀。"
-    },
-    {
-      "id": "5261630",
-      "time": "2026-12-07 00:58:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "MicroStrategy創始人邁克爾·塞勒：目前無需更改協議。"
-    },
-    {
-      "id": "5261629",
-      "time": "2026-12-07 00:58:38",
-      "tags": [
-        "其他"
-      ],
-      "text": "MicroStrategy創始人邁克爾·塞勒：比特幣現有加密體系依舊安全。"
     }
   ]
 }
