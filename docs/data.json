@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-14 01:23:40",
-  "count": 5708,
+  "updated": "2026-12-14 01:27:28",
+  "count": 5709,
   "items": [
+    {
+      "id": "mkt:01a27071-12bc-7aad-996d-dd5db74ac343",
+      "time": "2026-12-14 01:26:28",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Eight Arab and Islamic countries issued a joint statement calling on Israel to abide by the ceasefire and fulfill its obligations under the Sharm el-Sheikh agreement and Trump's plan."
+    },
+    {
+      "id": "mkt:01a27070-db00-7aad-996d-d75e302c9c2f",
+      "time": "2026-12-14 01:26:13",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Eight Arab and Islamic countries said in a joint statement that Israel’s continued violations of the Gaza ceasefire are worsening the humanitarian catastrophe."
+    },
     {
       "id": "mkt:01a2706a-210b-7aad-996d-cb4bce776068",
       "time": "2026-12-14 01:18:52",
@@ -49594,14 +49610,6 @@
         "國際"
       ],
       "text": "航班資料顯示，一架美國註冊的政府飛機在未提前官宣訪問的情況下降落在莫斯科。"
-    },
-    {
-      "id": "5261639",
-      "time": "2026-12-07 01:24:26",
-      "tags": [
-        "其他"
-      ],
-      "text": "【我國在建離岸最遠海風專案完成首臺吊裝】12月6日，國家電投陽江三山島三海上風電專案順利完成首臺風機吊裝，全面進入安裝建設階段，這也是我國目前已開工的離岸距離最遠的海上風電專案。專案位於廣東省陽江市海陵島南側海域，場址中心離岸距離約83公里，最遠端離岸距離約90公里，作業水深47至52米，總裝機容量50萬千瓦，是國內深遠海風電的重要示範工程。專案規劃30臺16.2兆瓦固定式風電機組，還有1臺20兆瓦級超大漂浮式示範機組“圖強號”。“圖強號”是國家重點研發計劃“超大型深遠海、漂浮式風電機組基礎關鍵技術及應用”的核心實證專案，是目前全球首臺、全球單機最大的適配鋼混組合結構的深遠海漂浮式風電機組。（央視新聞）"
     }
   ]
 }

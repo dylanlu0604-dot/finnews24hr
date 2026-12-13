@@ -1,7 +1,23 @@
 {
   "date": "2026-12-14",
-  "count": 51,
+  "count": 53,
   "items": [
+    {
+      "id": "mkt:01a27071-12bc-7aad-996d-dd5db74ac343",
+      "time": "2026-12-14 01:26:28",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Eight Arab and Islamic countries issued a joint statement calling on Israel to abide by the ceasefire and fulfill its obligations under the Sharm el-Sheikh agreement and Trump's plan."
+    },
+    {
+      "id": "mkt:01a27070-db00-7aad-996d-d75e302c9c2f",
+      "time": "2026-12-14 01:26:13",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Eight Arab and Islamic countries said in a joint statement that Israel’s continued violations of the Gaza ceasefire are worsening the humanitarian catastrophe."
+    },
     {
       "id": "mkt:01a2706a-210b-7aad-996d-cb4bce776068",
       "time": "2026-12-14 01:18:52",
