@@ -1,7 +1,23 @@
 {
   "date": "2026-12-14",
-  "count": 49,
+  "count": 51,
   "items": [
+    {
+      "id": "mkt:01a2706a-210b-7aad-996d-cb4bce776068",
+      "time": "2026-12-14 01:18:52",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israel’s Prime Minister’s Office said Prime Minister Eisenkot plans to appoint Maj. Gen. Nitzan Alon as head of the National Security Council."
+    },
+    {
+      "id": "5277134",
+      "time": "2026-12-14 01:15:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理辦公室：總理艾森科特宣佈擬任命尼贊·阿隆將軍擔任國家安全委員會負責人。"
+    },
     {
       "id": "5277133",
       "time": "2026-12-14 01:14:55",
