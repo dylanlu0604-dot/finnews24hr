@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-14 01:27:28",
+  "updated": "2026-12-14 01:31:12",
   "count": 5709,
   "items": [
+    {
+      "id": "mkt:01a27075-04f4-7aad-996d-e5f1636c691b",
+      "time": "2026-12-14 01:30:46",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "An Israeli official said arrangements are being made for Prime Minister Eisenkot to travel to Mar-a-Lago next week to meet Trump."
+    },
     {
       "id": "mkt:01a27071-12bc-7aad-996d-dd5db74ac343",
       "time": "2026-12-14 01:26:28",
@@ -49602,14 +49610,6 @@
         "其他"
       ],
       "text": "特斯拉正考慮將主要為其Optimus人形機器人和資料中心設計的人工智慧晶片適配用於汽車，但這些晶片功耗更高，可能縮短車輛續航里程。"
-    },
-    {
-      "id": "5261640",
-      "time": "2026-12-07 01:28:08",
-      "tags": [
-        "國際"
-      ],
-      "text": "航班資料顯示，一架美國註冊的政府飛機在未提前官宣訪問的情況下降落在莫斯科。"
     }
   ]
 }

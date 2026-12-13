@@ -1,7 +1,15 @@
 {
   "date": "2026-12-14",
-  "count": 53,
+  "count": 54,
   "items": [
+    {
+      "id": "mkt:01a27075-04f4-7aad-996d-e5f1636c691b",
+      "time": "2026-12-14 01:30:46",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "An Israeli official said arrangements are being made for Prime Minister Eisenkot to travel to Mar-a-Lago next week to meet Trump."
+    },
     {
       "id": "mkt:01a27071-12bc-7aad-996d-dd5db74ac343",
       "time": "2026-12-14 01:26:28",
