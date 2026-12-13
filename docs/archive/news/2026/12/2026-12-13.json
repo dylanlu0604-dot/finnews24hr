@@ -1,7 +1,46 @@
 {
   "date": "2026-12-13",
-  "count": 214,
+  "count": 218,
   "items": [
+    {
+      "id": "mkt:01a26d45-80ab-7aad-996a-76eaccfb3bba",
+      "time": "2026-12-13 10:40:00",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "Trump: The Ukraine war has had little impact on the U.S.; we sell weapons to the EU, which pays in full."
+    },
+    {
+      "id": "mkt:01a26d44-a19f-7aad-996a-68d510ae9bc5",
+      "time": "2026-12-13 10:39:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump said he told Zelensky he must agree to a deal because Ukraine is losing many soldiers and losing its country."
+    },
+    {
+      "id": "mkt:01a26d44-48d9-7aad-996a-6399c96e6c6a",
+      "time": "2026-12-13 10:38:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Russia is much larger than Ukraine; the two sides must reach a deal."
+    },
+    {
+      "id": "mkt:01a26d44-0504-7aad-996a-5dd8263622ce",
+      "time": "2026-12-13 10:38:23",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bearish",
+        "Brent",
+        "DAX",
+        "Impact bullish"
+      ],
+      "text": "Trump said Putin is more eager than Zelenskiy to reach a deal to end the Ukraine conflict."
+    },
     {
       "id": "5276643",
       "time": "2026-12-13 10:35:46",

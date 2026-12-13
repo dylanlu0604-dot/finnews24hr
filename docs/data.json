@@ -1,7 +1,46 @@
 {
-  "updated": "2026-12-13 10:37:06",
-  "count": 5786,
+  "updated": "2026-12-13 10:40:57",
+  "count": 5784,
   "items": [
+    {
+      "id": "mkt:01a26d45-80ab-7aad-996a-76eaccfb3bba",
+      "time": "2026-12-13 10:40:00",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "Trump: The Ukraine war has had little impact on the U.S.; we sell weapons to the EU, which pays in full."
+    },
+    {
+      "id": "mkt:01a26d44-a19f-7aad-996a-68d510ae9bc5",
+      "time": "2026-12-13 10:39:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump said he told Zelensky he must agree to a deal because Ukraine is losing many soldiers and losing its country."
+    },
+    {
+      "id": "mkt:01a26d44-48d9-7aad-996a-6399c96e6c6a",
+      "time": "2026-12-13 10:38:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Russia is much larger than Ukraine; the two sides must reach a deal."
+    },
+    {
+      "id": "mkt:01a26d44-0504-7aad-996a-5dd8263622ce",
+      "time": "2026-12-13 10:38:23",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bearish",
+        "Brent",
+        "DAX",
+        "Impact bullish"
+      ],
+      "text": "Trump said Putin is more eager than Zelenskiy to reach a deal to end the Ukraine conflict."
+    },
     {
       "id": "5276643",
       "time": "2026-12-13 10:35:46",
@@ -50211,60 +50250,6 @@
         "國際"
       ],
       "text": "【美國中央情報局局長約翰・拉特克利：美國掌握伊朗濃縮鈾的存放位置】記者佈雷特・拜爾問拉特克利夫，特朗普政府是否可以同德黑蘭高層溝通。拉特克利夫回應：“可以對接伊斯蘭革命衛隊的將領”，但沒有進一步說明。拉特克利夫稱，美國掌握伊朗濃縮鈾的存放位置，對伊朗核計劃擁有可靠情報，清楚所有相關材料在伊朗境內的存放地點。他表示：“我們在這方面的情報非常精準。”被問及伊朗能否撐過明年時，這位中情局局長說：“伊朗還有活下去的機會，前提是放棄拖垮它的東西。如果願意放棄核野心與核計劃，它就能存續下去。”但他同時表示，如果伊朗不肯在核計劃上讓步，經濟壓力有可能在伊朗國內引發民眾反抗。他說：“伊朗當局固然有能力壓制民眾，但到某個臨界點，如果局勢持續惡化，即便手無寸鐵，9300 萬人的忍耐也是有限度的。”伊朗方面表示仍願意開展外交談判，希望透過協商達成方案，結束同美國的戰爭。不過伊朗官員至今拒絕放棄核計劃，稱其核專案僅用於民用目的。"
-    },
-    {
-      "id": "mkt:01a24938-ed8d-7bbc-ada6-1cac76c19996",
-      "time": "2026-12-06 10:39:57",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bearish",
-        "Brent"
-      ],
-      "text": "CIA director: Iran’s regime has a chance to survive if it abandons its nuclear program."
-    },
-    {
-      "id": "mkt:01a24938-a3d9-7bbc-ada6-127f58dc1677",
-      "time": "2026-12-06 10:39:38",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【CIA chief warns Cuba could face action similar to operation against Maduro】CIA Director John Ratcliffe said he warned Cuban leaders during a May visit that Cuba could face a fate similar to Venezuelan leader Nicolás Maduro, who was captured by U.S. forces earlier this year. “My message was: Don’t let what happened to Maduro happen to you,” Ratcliffe said."
-    },
-    {
-      "id": "5261217",
-      "time": "2026-12-06 10:38:34",
-      "tags": [
-        "其他"
-      ],
-      "text": "【加密貨幣普遍反彈 比特幣現漲3.4%至43708美元】加密貨幣普遍反彈，比特幣現漲3.4%，報43708美元，以太坊漲6.02%，報1365.51美元，OKB漲7.6%，報71.67美元，SOL漲9.54%，報59.32美元。"
-    },
-    {
-      "id": "mkt:01a24936-f854-7bbc-ada6-0f550254f452",
-      "time": "2026-12-06 10:37:48",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bullish",
-        "Brent"
-      ],
-      "text": "CIA director: If Iran's regime does not make concessions, its people will be unable to withstand sanctions."
-    },
-    {
-      "id": "mkt:01a24936-a56a-7bbc-ada6-037536fe3472",
-      "time": "2026-12-06 10:37:27",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "CIA director: There are generals within Iran’s Islamic Revolutionary Guard Corps who can be contacted."
-    },
-    {
-      "id": "mkt:01a24936-564b-7bbc-ada5-fe8822ecc737",
-      "time": "2026-12-06 10:37:07",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "CIA Director: Trump is exercising “strategic patience”; Iran’s options will eventually run out."
     }
   ]
 }
