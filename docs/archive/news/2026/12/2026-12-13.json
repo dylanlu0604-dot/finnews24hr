@@ -1,7 +1,28 @@
 {
   "date": "2026-12-13",
-  "count": 235,
+  "count": 237,
   "items": [
+    {
+      "id": "5276776",
+      "time": "2026-12-13 11:11:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國總統李在明：首爾主要地區明年的綜合不動產稅將減少，預計後年的綜合不動產稅將進一步大幅減少。政府將不惜一切力量，務必使不正常的投機房價恢復正常。"
+    },
+    {
+      "id": "mkt:01a26d61-f361-7aad-996a-9feb64839d41",
+      "time": "2026-12-13 11:11:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "EURUSD",
+        "Impact bearish",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "【FT: Trump accuses Zelenskiy of obstructing efforts to end Russia-Ukraine war】Trump accused Zelenskiy of obstructing efforts to end the Russia-Ukraine war and questioned Kyiv’s commitment to peace during a tense 50-minute call on June 11, the FT reported, citing Ukrainian and European officials. Trump repeatedly urged Zelenskiy to reach a deal with Putin, saying he should go to Moscow for direct talks. Trump said on June 12 that the call had gone well and told Zelenskiy to sign a deal and end the war, which he said was killing 25,000 people a month. He said he would visit Ukraine once peace was achieved."
+    },
     {
       "id": "5276775",
       "time": "2026-12-13 11:09:59",

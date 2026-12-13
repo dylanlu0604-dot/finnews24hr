@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-13 11:11:29",
-  "count": 5794,
+  "updated": "2026-12-13 11:15:22",
+  "count": 5793,
   "items": [
+    {
+      "id": "5276776",
+      "time": "2026-12-13 11:11:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國總統李在明：首爾主要地區明年的綜合不動產稅將減少，預計後年的綜合不動產稅將進一步大幅減少。政府將不惜一切力量，務必使不正常的投機房價恢復正常。"
+    },
+    {
+      "id": "mkt:01a26d61-f361-7aad-996a-9feb64839d41",
+      "time": "2026-12-13 11:11:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "EURUSD",
+        "Impact bearish",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "【FT: Trump accuses Zelenskiy of obstructing efforts to end Russia-Ukraine war】Trump accused Zelenskiy of obstructing efforts to end the Russia-Ukraine war and questioned Kyiv’s commitment to peace during a tense 50-minute call on June 11, the FT reported, citing Ukrainian and European officials. Trump repeatedly urged Zelenskiy to reach a deal with Putin, saying he should go to Moscow for direct talks. Trump said on June 12 that the call had gone well and told Zelenskiy to sign a deal and end the war, which he said was killing 25,000 people a month. He said he would visit Ukraine once peace was achieved."
+    },
     {
       "id": "5276775",
       "time": "2026-12-13 11:09:59",
@@ -50313,31 +50334,6 @@
         "其他"
       ],
       "text": "【廣西印發平陸運河經濟帶建設“十五五”實施方案】據廣西日報，近日，自治區政府印發《平陸運河經濟帶建設“十五五”實施方案》，預計到2030年，平陸運河經濟帶現代化交通物流體系基本建成，貨暢其流、高效集散、要素支撐、鏈式集聚、陸海協同的產業生態加快形成，平陸運河綜合效益有效發揮，輻射帶動能力顯著增強，重點實施區域地區生產總值年均增速6.5%以上、總量佔全區比重54%，進出口貿易總額年均增速8%左右，支撐引領向海經濟發展的“主脈”作用不斷顯現。"
-    },
-    {
-      "id": "mkt:01a24957-a148-7bbc-ada6-36bd6cc9ffb7",
-      "time": "2026-12-06 11:13:29",
-      "tags": [
-        "MKT News",
-        "EH.O"
-      ],
-      "text": "【EHang’s EH216-S completes emergency-response flight validation in Spain】EHang completed a flight validation under EU project ALAIRE on Dec. 3 in Llíria, Valencia, with its EH216-S autonomous passenger aircraft demonstrating emergency-response applications. The event advanced integration of autonomous eVTOLs with Europe’s U-space airspace management system and regional deployment of advanced air mobility."
-    },
-    {
-      "id": "5261225",
-      "time": "2026-12-06 11:12:58",
-      "tags": [
-        "國際"
-      ],
-      "text": "【億航智慧EH216-S在西班牙利里亞完成應急響應飛行驗證】據億航智慧訊息，12月3日，億航智慧完成歐盟專案ALAIRE在西班牙瓦倫西亞自治區利里亞市的飛行驗證活動，EH216-S無人駕駛載人航空器參與應急響應場景的綜合應用示範。該專案重點研究領域包括無人駕駛航空器執行安全、U-space空域規劃、5G通訊網路及低空通訊走廊、模組化垂直起降場，以及無人駕駛航空器與數字化空域管理平臺的整合。"
-    },
-    {
-      "id": "5261224",
-      "time": "2026-12-06 11:11:38",
-      "tags": [
-        "公司"
-      ],
-      "text": "【羊年玩具賣爆了 AI設計玩具5分鐘就能出方案】臨近年底，節日消費、年貨禮贈需求開始提升，多地企業開始了新一輪趕訂單。河北保定白溝新城是國內毛絨玩具重要產業集聚區，從生產車間到電商直播間，當地毛絨玩具產業進入產銷旺季。某公司負責人介紹，進入11月份是訂貨高峰，到了12月份是交貨高峰 ，現在銷售比平時高出3到5倍，其中生肖系列佔總銷售的8成以上。 越來越多“90後”“00後”從業者用新的審美重新定義產品，生肖、國潮、情緒陪伴、故事敘事紛紛融入設計。創意提速的背後，新技術也在為設計環節提速。在白溝·AI智創中心，工作人員正依託大資料打磨生肖系列，從創意構思到縫製指引，五分鐘就能形成方案。 目前，白溝集聚各類毛絨玩具生產、加工、銷售和電商配套經營主體3600餘家，年產值達到200億元。（央視財經）"
     }
   ]
 }
