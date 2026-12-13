@@ -1,7 +1,36 @@
 {
   "date": "2026-12-14",
-  "count": 23,
+  "count": 26,
   "items": [
+    {
+      "id": "mkt:01a27035-fba1-7aad-996d-778f87c8861e",
+      "time": "2026-12-14 00:21:55",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)"
+      ],
+      "text": "Kashkari: Cyber risk is the Federal Reserve’s top concern right now."
+    },
+    {
+      "id": "mkt:01a27035-d65e-7aad-996d-6d8efa407dc7",
+      "time": "2026-12-14 00:21:46",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "The Office of the U.S. Trade Representative said U.S. agricultural trade posted its first monthly surplus in nearly three years in October, totaling $272.3 million."
+    },
+    {
+      "id": "5277121",
+      "time": "2026-12-14 00:21:35",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "美聯儲卡什卡利：網路風險是美聯儲當前最關注的問題。"
+    },
     {
       "id": "5277120",
       "time": "2026-12-14 00:20:30",

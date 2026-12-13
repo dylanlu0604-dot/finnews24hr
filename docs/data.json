@@ -1,7 +1,36 @@
 {
-  "updated": "2026-12-14 00:22:53",
+  "updated": "2026-12-14 00:26:50",
   "count": 5708,
   "items": [
+    {
+      "id": "mkt:01a27035-fba1-7aad-996d-778f87c8861e",
+      "time": "2026-12-14 00:21:55",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)"
+      ],
+      "text": "Kashkari: Cyber risk is the Federal Reserve’s top concern right now."
+    },
+    {
+      "id": "mkt:01a27035-d65e-7aad-996d-6d8efa407dc7",
+      "time": "2026-12-14 00:21:46",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "The Office of the U.S. Trade Representative said U.S. agricultural trade posted its first monthly surplus in nearly three years in October, totaling $272.3 million."
+    },
+    {
+      "id": "5277121",
+      "time": "2026-12-14 00:21:35",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "美聯儲卡什卡利：網路風險是美聯儲當前最關注的問題。"
+    },
     {
       "id": "5277120",
       "time": "2026-12-14 00:20:30",
@@ -49566,35 +49595,6 @@
         "DXY"
       ],
       "text": "【Houthis say they struck Riyadh’s Al Faisaliah Tower】The Houthis said their forces carried out a precision strike on Riyadh’s Al Faisaliah Tower, claiming a direct hit caused severe damage. They described the attack as retaliation for a Saudi strike on Yemen’s capital, Sanaa, the previous day, and said it fulfilled an earlier threat."
-    },
-    {
-      "id": "5261623",
-      "time": "2026-12-07 00:26:28",
-      "tags": [
-        "其他",
-        "焦點"
-      ],
-      "text": "葉門胡塞武裝宣稱對利雅得費薩里塔襲擊事件負責。"
-    },
-    {
-      "id": "5261622",
-      "time": "2026-12-07 00:24:24",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總統澤連斯基呼籲美國改變結束烏克蘭衝突的策略，稱俄羅斯對民用基礎設施的襲擊需要更嚴厲的制裁和增加防空物資供應。"
-    },
-    {
-      "id": "mkt:01a24c2b-755f-7bbc-adab-1f6737e4e67c",
-      "time": "2026-12-07 00:24:06",
-      "tags": [
-        "MKT News",
-        "XAUUSD",
-        "Impact bullish",
-        "WTI",
-        "DXY"
-      ],
-      "text": "Iranian President: The United States and Israel invaded Iran on a pretext that the UN secretary-general has acknowledged gives Iran a legitimate right under international law. Iran seeks only the rights and entitlements it is owed under international law."
     }
   ]
 }
