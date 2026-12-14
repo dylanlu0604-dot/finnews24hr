@@ -1,7 +1,158 @@
 {
-  "updated": "2026-12-14 15:02:45",
-  "count": 5556,
+  "updated": "2026-12-14 15:06:27",
+  "count": 5573,
   "items": [
+    {
+      "id": "5278091",
+      "time": "2026-12-14 15:05:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "沙特國防大臣：與特朗普討論了地區局勢。"
+    },
+    {
+      "id": "mkt:01a2735e-c10c-7449-b96c-a35c4b1b3a4b",
+      "time": "2026-12-14 15:05:19",
+      "tags": [
+        "MKT News",
+        "9202.T"
+      ],
+      "text": "Market sources: ANA to raise fuel surcharges on international flights in January and February."
+    },
+    {
+      "id": "5278090",
+      "time": "2026-12-14 15:05:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【科大訊飛：星火端側開源模型下載超1000萬】從科大訊飛獲悉，截至2026年12月中旬，星火X2.5和X2.6端側模型及衍生版累計下載超1001萬次。實測中，星火X2.6-4B在BenchLM百億引數以下組第一，已被Osaurus、Linger等海外桌面應用採用。據公司介紹，普通PC執行1.7B四位量化版可完成基礎辦公Agent任務，推理效能將在星火X3持續最佳化，團隊後續計劃開源端側Harness。"
+    },
+    {
+      "id": "5278089",
+      "time": "2026-12-14 15:05:09",
+      "tags": [
+        "公司"
+      ],
+      "text": "Engie以49億歐元的企業價值出售其持有的法國Storengy公司30%股份。"
+    },
+    {
+      "id": "5278088",
+      "time": "2026-12-14 15:04:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "全日空將在1月至2月上調國際航班燃油附加費。"
+    },
+    {
+      "id": "5278087",
+      "time": "2026-12-14 15:04:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "【習近平主席特使諶貽琴將出席泰國詩麗吉王太后葬禮】外交部發言人宣佈：國家主席習近平特使、國務委員諶貽琴將於12月15日至17日赴泰國曼谷出席詩麗吉王太后葬禮。"
+    },
+    {
+      "id": "5278086",
+      "time": "2026-12-14 15:04:04",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【國元證券：予北方稀土“增持”評級，稀土業務盈利能力持續提升】國元證券日前研報指出，北方稀土稀土業務盈利能力持續提升，毛利率與現金流同步改善。2026年前三季度利潤增長，毛利率與經營現金流改善。前三季度，公司銷售回款增加，經營活動產生的現金流量淨額為44.55億元，同比增長63.46%。公司第四季度稀土精礦交易基準價為38,769元/噸（不含稅、乾量，REO=50%），較第三季度上漲0.53%。公司向包鋼股份採購白雲鄂博稀土精礦，並在總量控制指標範圍內組織生產。2026年前三季度，公司主要稀土產品產量增長，稀土金屬、磁性材料和拋光材料銷量同比增加。截至三季度末，綠色冶煉升級改造專案一期已投產，二期主工藝廠房基本建成，正在安裝裝置。給予“增持”評級。"
+    },
+    {
+      "id": "5278085",
+      "time": "2026-12-14 15:03:51",
+      "tags": [
+        "市場"
+      ],
+      "text": "【ETF兩市成交額報5323.54億元，較上一交易日收盤放量64.65億元】截至目前，ETF兩市成交額報5323.54億元，較上一交易日收盤放量64.65億元，分型別來看，股票型ETF成交額1428.93億元，債券型ETF成交額2911.14億元，貨幣型ETF成交額344.58億元，商品型ETF成交額79.67億元，QDII型ETF成交額541.71億元。其中，成交額最高的非貨幣型ETF分別是中韓半導體ETF（513310）、科創半導體ETF（588170）、科創50ETF（588000），成交額分別為：137.36億元、101.38億元、83.43億元。"
+    },
+    {
+      "id": "5278084",
+      "time": "2026-12-14 15:03:27",
+      "tags": [
+        "市場",
+        "其他"
+      ],
+      "text": "中國臺灣今日股市交易呈現外資淨買超249.1億元新臺幣。"
+    },
+    {
+      "id": "5278083",
+      "time": "2026-12-14 15:03:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "【印度東部一煤礦爆炸致2人死亡53人被困】據印度報業托拉斯14日報道，印度東部西孟加拉邦一座煤礦13日晚發生爆炸，已造成2人死亡，截至14日上午仍有53名工人被困。（新華社）"
+    },
+    {
+      "id": "5278082",
+      "time": "2026-12-14 15:02:51",
+      "tags": [
+        "市場"
+      ],
+      "text": "【ETF收評：港股通汽車ETF漲6.11%，能源化工ETF領跌3.77%】ETF收盤漲跌不一，中證2000增強ETF（159553）領漲9.24%，溢價率為7.77%，港股通汽車ETF（159186）漲6.11%，港股通汽車ETF（159210）漲5.30%，能源化工ETF（159981）領跌3.77%，標普油氣ETF（159518）跌3.13%，標普油氣ETF（513350）跌2.79%。"
+    },
+    {
+      "id": "5278081",
+      "time": "2026-12-14 15:02:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國競爭與市場管理局阻止Nexfibre與Substantial的合併。"
+    },
+    {
+      "id": "mkt:01a2735c-504c-7449-b96c-9dc4a705aad0",
+      "time": "2026-12-14 15:02:39",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "SSE Composite",
+        "Impact bullish",
+        "SZSE Component",
+        "CSI300"
+      ],
+      "text": "China's Shanghai Composite Index rose 0.1% to 3,632.59 on Monday, Dec. 14. The Shenzhen Composite Index gained 0.6% to 10,748.88, the CSI 300 rose 0.21% to 3,998.25 and the ChiNext Index added 0.25% to 2,322.64. The STAR 50 Index fell 1.1% to 1,333.12."
+    },
+    {
+      "id": "mkt:01a2735c-45ac-7449-b96c-95866a588770",
+      "time": "2026-12-14 15:02:36",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Shanghai and Shenzhen turnover totals 1.49 tln yuan; Zhongji Innolight leads】Shanghai and Shenzhen stocks recorded combined turnover of 1.49 tln yuan on Dec. 14, down 224.67 bln yuan from the previous session. Shanghai turnover was 714.33 bln yuan, with volume of 518 mln lots, versus 851.88 bln yuan and 558 mln lots previously. Shenzhen turnover was 775.11 bln yuan, with volume of 584 mln lots, versus 862.34 bln yuan and 614 mln lots. Zhongji Innolight led by turnover at 12.42 bln yuan, followed by Changshan Beiming at 10.38 bln yuan, Eoptolink at 10.17 bln yuan, Teamsun at 9.84 bln yuan and ChangXin Technology at 7.71 bln yuan."
+    },
+    {
+      "id": "5278080",
+      "time": "2026-12-14 15:02:28",
+      "tags": [
+        "市場",
+        "焦點",
+        "A股"
+      ],
+      "text": "【時隔12個交易日 A股千元股再度僅剩貴州茅臺】今日科創板第一高價股寒武紀高開低走跌近3%，收盤價時隔12個交易日重回1000元下方，當前A股千元股再度僅剩貴州茅臺一隻。"
+    },
+    {
+      "id": "5278079",
+      "time": "2026-12-14 15:02:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "【中國地震臺網釋出針對會寧5.8級地震最新分析】地震發生後，中國地震臺網中心組織專家對甘肅會寧附近地震活動進行研究分析。此次地震位於青藏高原東北緣，距離最近的斷層是會寧-義崗斷裂，距離約28公里。\n\n青藏高原東北緣是印度板塊與歐亞板塊持續碰撞擠壓遠端效應的重要響應區，是青藏高原向東北方向擴充套件的前緣地帶。地殼物質在該區域的北東向移動受鄂爾多斯盆地的阻擋，造成了東北緣周邊祁連山、六盤山等褶皺帶的強烈隆升，發育有海原斷裂、六盤山斷裂、西秦嶺北緣斷裂等多條深大斷裂。震源機制解結果顯示，此次會寧5.8級地震為一次逆衝型破裂，與區域構造特徵基本一致。\n\n在強烈地殼形變作用下，青藏高原東北緣及鄰區構造活動強烈。會寧5.8級地震位於1920年寧夏海原8½（8.5）級地震Ⅸ（9）度烈度區，震中距海原8½（8.5）級地震約110公里。此次地震震中附近100公里範圍內，1900年以來共發生5級以上地震11次，多為孤立型或主震-餘震型地震。截至2026年12月14日8時40分，共記錄到3.0級及以上餘震1次，為12月14日8時11分3.0級地震。目前餘震衰減基本正常，地震部門正在進一步密切跟蹤研判。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2735b-ee50-7449-b96c-8a28262e198c",
+      "time": "2026-12-14 15:02:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China science minister meets ITER chief on cooperation】Chinese Science and Technology Minister Yin Hejun met ITER Director-General Pietro Barabaschi in Beijing. Yin said the project was advancing steadily, with some key tasks completed ahead of schedule, and called for closer cooperation as ITER enters a critical phase. Barabaschi said China was an important participant and called for deeper cooperation in fusion research."
+    },
     {
       "id": "mkt:01a2735b-5dec-7449-b96c-8728b381eea6",
       "time": "2026-12-14 15:01:37",
