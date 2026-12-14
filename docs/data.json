@@ -1,7 +1,147 @@
 {
-  "updated": "2026-12-14 15:51:56",
-  "count": 5698,
+  "updated": "2026-12-14 15:55:46",
+  "count": 5713,
   "items": [
+    {
+      "id": "mkt:01a2738c-6d4f-7449-b96d-8c2bfd89f30d",
+      "time": "2026-12-14 15:55:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact mixed"
+      ],
+      "text": "【Commerzbank: Lagarde’s pending departure may limit euro gains from hawkish ECB guidance】Commerzbank analyst Volkmar Baur said the ECB may raise rates on Thursday and signal further hikes, but the euro may struggle to sustain any resulting gains. The policy outlook could be more hawkish than markets expect, though bets on another hike have recently eased. With ECB President Lagarde set to leave after the February meeting next year, markets may be cautious about her guidance, limiting the euro’s scope for lasting support from this week’s meeting."
+    },
+    {
+      "id": "5278205",
+      "time": "2026-12-14 15:54:36",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司量子測控產品在百位元級以上規模化組網中的工程驗證進展如何？電科思儀回應】12月14日，公司回答表示，公司是一家專業從事電子測量儀器研發、製造和銷售的高科技企業，目前百位元規模的量子測控產品仍在使用者驗證階段，相比海外高階測控產品，在相噪、整合度、價格等方面具有相對優勢。新興賽道相關業務領域市場競爭激烈，未來發展受技術迭代、市場環境變化、客戶訂單獲取、行業政策等多重因素影響，公司能否持續獲取訂單、實現技術突破及大規模商業化落地，均存在較大不確定性。敬請投資者注意投資風險，理性投資。"
+    },
+    {
+      "id": "5278204",
+      "time": "2026-12-14 15:54:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本財務大臣片山皋月表示，全年債券發行不會引發市場擔憂。"
+    },
+    {
+      "id": "mkt:01a2738b-a1ed-7449-b96d-86d1072841b0",
+      "time": "2026-12-14 15:54:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Japan's finance minister Katayama: I expect significant cost savings from cutting redundancies."
+    },
+    {
+      "id": "5278203",
+      "time": "2026-12-14 15:53:22",
+      "tags": [
+        "公司"
+      ],
+      "text": "【寶麗迪：COFs業務整體尚未形成工業化批次銷售】寶麗迪12月14日在互動平臺表示，公司COFs產品會結合下游需求與驗證反饋，評估其商業化推進的可行性。公司COFs業務整體尚未形成工業化批次銷售。新產品從驗證到規模化商用存在較大不確定性。"
+    },
+    {
+      "id": "5278202",
+      "time": "2026-12-14 15:53:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "Meta：影響WhatsApp商業平臺和Facebook廣告管理工具的問題已解決。"
+    },
+    {
+      "id": "mkt:01a2738a-86c5-7449-b96d-7930dcbab1c3",
+      "time": "2026-12-14 15:53:07",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bullish"
+      ],
+      "text": "Japan's finance minister Katayama: Annual bond issuance is expected to be kept at a level that maintains market confidence."
+    },
+    {
+      "id": "5278201",
+      "time": "2026-12-14 15:53:04",
+      "tags": [
+        "公司"
+      ],
+      "text": "【華自科技和長沙昇騰創新中心簽約，是否屬實？華自科技回應】有投資者向華自科技（300490.SZ）提問，華自科技和長沙昇騰創新中心簽約，基於華為昇騰底座、昇思框架做電力大模型，請問訊息屬實嗎12月14日，公司回答表示，公司2023年與長沙昇騰人工智慧創新中心完成算力服務簽約，基於華為國產化演算法、算力底座，在水利水電行業大模型的研究與應用、儲能安全預警等方面進行研發，多項產品已取得昇騰相容性認證。"
+    },
+    {
+      "id": "mkt:01a2738a-72eb-7449-b96d-7161b8236176",
+      "time": "2026-12-14 15:53:02",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Meta Platforms",
+        "Market Themes",
+        "Magnificent 7",
+        "META.O",
+        "Impact bullish"
+      ],
+      "text": "Meta Platforms (META.O): Issues affecting the WhatsApp Business Platform and Facebook Ads Manager have been resolved."
+    },
+    {
+      "id": "5278199",
+      "time": "2026-12-14 15:52:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本財務大臣片山皋月表示，透過削減冗餘的工作舉措有望帶來大幅節約。日本削減浪費的舉措將產生超過1萬億日元的影響。鑑於企業稅收收入增加及其他因素，可能無需追加赤字彌補債券。"
+    },
+    {
+      "id": "mkt:01a27389-70bc-7449-b96d-69155d62c13f",
+      "time": "2026-12-14 15:51:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish"
+      ],
+      "text": "Japan's Finance Minister Satsuki Katayama said higher corporate tax revenue and other factors may mean the government does not need to issue additional deficit-financing bonds."
+    },
+    {
+      "id": "mkt:01a27389-6a13-7449-b96d-6793c8214f71",
+      "time": "2026-12-14 15:51:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iranian police dismantle military-grade weapons smuggling ring】Tehran provincial police said on the 14th they had dismantled a gang that sourced military-grade weapons in western Iran, smuggled them to Tehran and sold them to criminals."
+    },
+    {
+      "id": "5278198",
+      "time": "2026-12-14 15:51:39",
+      "tags": [
+        "公司"
+      ],
+      "text": "【耐普礦機：再次透過高新技術企業認定】耐普礦機公告稱，公司被認定為2026年高新技術企業，證書編號GR202636000474，發證日期2026年11月10日，有效期三年。本次系原高新技術企業證書有效期滿後的重新認定，2026年度、2027年度、2028年度可享受按15%稅率繳納企業所得稅的相關稅收優惠政策。"
+    },
+    {
+      "id": "5278197",
+      "time": "2026-12-14 15:51:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "【帝爾鐳射：關於TGV，公司已有客戶多次復購】有投資者向帝爾鐳射（300776.SZ）提問，最近廠商改造bc電池線路，公司過去訂單數如何？ABC龍頭之前拖欠的貨款今年能有進展？還有就是TGV復購訂單有多少？12月14日，公司回答表示，公司在BC電池鐳射加工環節與客戶長期聯合研發、量產配套，積極推動技術進步，密切跟蹤客戶需求，具體客戶的改造安排由其資本開支決策等因素確定。"
+    },
+    {
+      "id": "5278196",
+      "time": "2026-12-14 15:51:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙烏地阿拉伯就沙魯拉地區的潛在危險發出警告。"
+    },
     {
       "id": "mkt:01a27388-dc6d-7449-b96d-5e9ef61f32b4",
       "time": "2026-12-14 15:51:18",
