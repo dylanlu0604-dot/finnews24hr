@@ -1,7 +1,112 @@
 {
-  "updated": "2026-12-14 14:58:25",
-  "count": 5545,
+  "updated": "2026-12-14 15:02:45",
+  "count": 5556,
   "items": [
+    {
+      "id": "mkt:01a2735b-5dec-7449-b96c-8728b381eea6",
+      "time": "2026-12-14 15:01:37",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish"
+      ],
+      "text": "【China index futures at midday】The lead CSI 300 futures contract rose 0.14%, the SSE 50 fell 0.20%, the CSI 500 gained 0.36% and the CSI 1000 rose 0.42%."
+    },
+    {
+      "id": "mkt:01a2735b-266a-7449-b96c-7b08a20a3f88",
+      "time": "2026-12-14 15:01:22",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "At midday, China’s domestic commodity futures were mostly lower. Bottle-grade PET and methanol hit limit down; polyethylene fell nearly 6%, while polypropylene and paraxylene dropped more than 5%. Fuel oil and styrene fell nearly 5%. Lithium carbonate rose more than 4%, lithium hydroxide nearly 4%, and polysilicon more than 3%; palladium and apple futures gained more than 2%, while European-route container shipping futures rose nearly 2%."
+    },
+    {
+      "id": "5278078",
+      "time": "2026-12-14 15:01:02",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "A股收盤，上證指數漲0.10%，深證成指漲0.60%，創業板指漲0.25%。"
+    },
+    {
+      "id": "5278077",
+      "time": "2026-12-14 15:01:02",
+      "tags": [
+        "公司",
+        "市場",
+        "焦點",
+        "A股"
+      ],
+      "text": "【A股收評：滬指窄幅震盪收漲0.1%，汽車整車、電力、豬肉板塊表現活躍】A股三大指數今日集體上漲，截至收盤，上證指數漲0.1%，深證成指漲0.6%，創業板指漲0.25%，北證50漲1.22%，科創50指數跌1.1%。全市場成交額14990億元，較上日縮量2258億元，全市場超3700只個股上漲。板塊題材上，汽車整車、電網裝置、電力、豬肉、中藥板塊漲幅居前；光刻機、半導體、量子科技、電子身份證、軟體開發板塊跌幅居前。盤面上，汽車整車板塊全天表現強勢，海馬汽車、長城汽車漲停，江鈴汽車、比亞迪、江淮汽車、中通客車、中集車輛跟漲。電網裝置板塊高開高走，望變電氣3連板，順鈉股份、新特電氣漲停，益坤電氣漲超15%，雙傑電氣、億能電力漲超10%，迦南智慧、漢纜股份、通光線纜、安靠智電、宏遠股份跟漲。電力板塊亦持續走高，大連熱電、杭州熱電、華光環能、華電遼能、豫能控股等多股漲停，西昌電力、華銀電力、大唐發電漲幅居前。豬肉板塊表現活躍，東瑞股份漲停，華統股份、唐人神、天邦食品、雙匯發展、禾豐股份跟漲。量子科技板塊熱門股調整明顯，長虹美菱、格爾軟體觸及跌停，興圖新科、成都華微、大唐電信、吉大正元、恆寶股份跟跌。"
+    },
+    {
+      "id": "5278076",
+      "time": "2026-12-14 15:00:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "【市場監管總局曝光4起售賣論文違法經營主體典型案例】今天（14日），市場監管總局集中曝光一批因售賣論文被依法行政處罰的違法經營主體，旨在堅決整治售賣論文黑灰產業鏈，切實維護良好科研環境和市場秩序。（央視新聞）"
+    },
+    {
+      "id": "5278075",
+      "time": "2026-12-14 15:00:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "【股指期貨午盤收盤】 中證1000指數期貨連續漲0.42%， 滬深300指數期貨連續漲0.14%， 中證500指數期貨連續漲0.36%， 上證50指數期貨連續跌0.20%。"
+    },
+    {
+      "id": "5278074",
+      "time": "2026-12-14 15:00:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "【商品期貨收盤】甲醇連續跌6.01%，瓶片連續跌5.71%，對二甲苯連續跌5.26%，丙烯連續跌5.26%，PTA連續跌5.10%。"
+    },
+    {
+      "id": "5278073",
+      "time": "2026-12-14 15:00:04",
+      "tags": [
+        "公司"
+      ],
+      "text": "【創意資訊：公司在量子通訊領域暫無相關業務佈局】有投資者在互動平臺向創意資訊提問，請問貴司在量子通訊領域是否有佈局？佈局了有哪些核心？創意資訊回覆稱，公司在量子通訊領域暫無相關業務佈局。"
+    },
+    {
+      "id": "5278072",
+      "time": "2026-12-14 14:59:42",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "科創50ETF易方達（588080）、滬深300ETF華泰柏瑞(510300)尾盤成交放量。"
+    },
+    {
+      "id": "mkt:01a27359-3298-7449-b96c-77fd00fae70b",
+      "time": "2026-12-14 14:59:15",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "South Korean Trade, Industry and Energy Minister Kim Jung-kwan will visit Washington on Feb. 15-17 for in-person follow-up talks with U.S. Commerce Secretary Lutnick on trade issues, including investment plans in the United States. It will be their first meeting since the announcement of major investment projects there, YONHAP reported."
+    },
+    {
+      "id": "mkt:01a27358-84d2-7449-b96c-68ef2f1459dc",
+      "time": "2026-12-14 14:58:30",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【QCraft denies reports of top executive changes, steps up L4 investment】QCraft said reports of top executive changes are false, describing the organizational adjustment as a routine efficiency measure. The company is increasing investment in L4 autonomous driving while maintaining its L2 business. Its driver-assistance solutions have been deployed in more than 1 mln vehicles, and it will continue to focus on production deliveries and technology development."
+    },
     {
       "id": "5278071",
       "time": "2026-12-14 14:57:38",
