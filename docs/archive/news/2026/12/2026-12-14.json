@@ -1,7 +1,70 @@
 {
   "date": "2026-12-14",
-  "count": 534,
+  "count": 541,
   "items": [
+    {
+      "id": "5278165",
+      "time": "2026-12-14 15:39:41",
+      "tags": [
+        "公司"
+      ],
+      "text": "【迪生力：控股股東解除質押1040萬股股份】迪生力公告稱，公司控股股東江門力鴻投資有限公司持有公司股份8937.35萬股，佔公司總股本的20.87%。本次解除質押股份1040萬股，佔其持股總數的11.64%，佔公司總股本的2.43%，解除質押日期為2026年12月11日。本次解除質押後，力鴻公司剩餘質押股份7340萬股，佔其持股總數的82.13%，佔公司總股本的17.14%。截至公告披露日，控股股東及其一致行動人合計質押股份7340萬股，佔其合計持股的43.68%，佔公司總股本的17.14%。"
+    },
+    {
+      "id": "5278164",
+      "time": "2026-12-14 15:39:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本內閣官房長官木原稔：將在兩年後恢復消費稅稅率。"
+    },
+    {
+      "id": "5278163",
+      "time": "2026-12-14 15:37:33",
+      "tags": [
+        "市場"
+      ],
+      "text": "【甘肅會寧5.8級地震 震中老君坡鎮設定13個緊急避險點】2026年12月14日5時13分，在甘肅白銀市會寧縣發生5.8級地震。記者瞭解到，白銀市老君坡鎮柳家岔村已經完成初步搜救，獲救群眾已經被及時轉移，震中老君坡鎮設定13個緊急避險點。目前，第一批救援物資已經抵達。除雪除冰作業正在持續進行，保障救援力量挺進。（央視新聞）"
+    },
+    {
+      "id": "5278162",
+      "time": "2026-12-14 15:37:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度新孟買機場：靛藍航空航空的登機系統受到印度全國性技術故障影響。"
+    },
+    {
+      "id": "5278161",
+      "time": "2026-12-14 15:37:15",
+      "tags": [
+        "公司",
+        "焦點",
+        "國際"
+      ],
+      "text": "【商務部公告2026年第68號 公佈將德國辛德豪瑟材料有限公司移出出口管制管控名單】根據《中華人民共和國出口管制法》第十八條和《中華人民共和國兩用物項出口管制條例》第三十條等相關規定，對德國辛德豪瑟材料有限公司關於移出出口管制管控名單的申請，經審查評估，決定將其移出出口管制管控名單。"
+    },
+    {
+      "id": "5278160",
+      "time": "2026-12-14 15:36:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度政府：靛藍航空預計不會再出現大規模航班取消情況。"
+    },
+    {
+      "id": "mkt:01a2737b-7909-7449-b96d-35b386674ed2",
+      "time": "2026-12-14 15:36:41",
+      "tags": [
+        "MKT News",
+        "DXY",
+        "Impact bullish",
+        "US10Y",
+        "Impact bearish",
+        "S&P500"
+      ],
+      "text": "【Year-end liquidity decline may support dollar, weigh on risk assets】First Abu Dhabi Bank’s Simon Ballard said market-wide liquidity may decline this week or next, keeping global markets cautious in the coming days. Global bond yields may face further upward pressure and the dollar remain supported, while sentiment toward risk assets could become more fragile. Resilience in the U.S. and UAE economies should help limit downside in regional risk assets."
+    },
     {
       "id": "5278158",
       "time": "2026-12-14 15:35:56",
