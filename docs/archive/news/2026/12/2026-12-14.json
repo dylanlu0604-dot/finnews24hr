@@ -1,7 +1,151 @@
 {
   "date": "2026-12-14",
-  "count": 488,
+  "count": 504,
   "items": [
+    {
+      "id": "5278136",
+      "time": "2026-12-14 15:24:49",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【高盛：標普見底條件尚未齊備】高盛策略師表示，反映美股投資者倉位的情緒指標已經大幅回落，但要確認標普 500 這一輪調整已經見底，還需要滿足其他條件。由本·斯奈德牽頭的策略團隊稱，市場回暖還需要兩項支撐：市場重新對 AI 相關盈利建立信心，以及宏觀環境改善。"
+    },
+    {
+      "id": "5278135",
+      "time": "2026-12-14 15:24:31",
+      "tags": [
+        "公司"
+      ],
+      "text": "【廣州工控集團、萬力輪胎投資成立產業股權基金】企查查APP顯示，近日，廣州工控萬力產業股權投資基金合夥企業（有限合夥）成立，經營範圍包含：以私募基金從事股權投資、投資管理、資產管理等活動。企查查股權穿透顯示，該企業由萬力輪胎股份有限公司、廣州工業投資控股集團有限公司旗下廣州工控資本管理有限公司等共同出資。"
+    },
+    {
+      "id": "mkt:01a27370-3374-7449-b96c-e18dfa38a99a",
+      "time": "2026-12-14 15:24:22",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Wall Street (US)"
+      ],
+      "text": "【Wall Street bullishness on Anthropic grows; Morgan Stanley sets Street-high $175 PT】At least nine brokerages, including Goldman Sachs and Morgan Stanley, initiated coverage of Anthropic with Buy ratings on Monday after post-IPO research restrictions were lifted, setting PTs of $148-$175. Morgan Stanley's $175 PT is the highest on Wall Street. Jefferies said Anthropic is gaining enterprise market share on its talent, models and scale, with customer spending stickier and growth more durable than widely expected. Barclays cited AI's potential across the $26 tln global knowledge-work market and the potential structural cost advantages of Anthropic's enterprise focus. The stock has 33 Buy and four Hold ratings, with no Sells; the average PT implies 18% upside over the next 12 months."
+    },
+    {
+      "id": "5278134",
+      "time": "2026-12-14 15:24:08",
+      "tags": [
+        "公司"
+      ],
+      "text": "【好上好：在電力鴻蒙生態上可提供硬體模組及相關軟體層面的適配和應用開發】好上好(001298)12月14日在互動平臺表示，公司在電力鴻蒙生態上，可提供硬體模組及相關軟體層面的適配和應用開發，目前已處於批次推廣和應用階段，相關業務收入佔公司整體營收比例較小。"
+    },
+    {
+      "id": "mkt:01a2736f-db2a-7449-b96c-dc23822cc6f2",
+      "time": "2026-12-14 15:23:59",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Hang Seng Index",
+        "Impact bullish"
+      ],
+      "text": "【Hong Kong visitor arrivals top 50 mln in first 11 months, exceeding full-year 2025 total】Hong Kong received about 50.48 mln visitors in the first 11 months, up 12% YoY and exceeding the full-year 2025 total, the Hong Kong Tourism Board said. November arrivals rose 11% YoY to about 4.65 mln, including 3.44 mln from mainland China, up 13%, and 1.21 mln from other markets, up 5%."
+    },
+    {
+      "id": "5278133",
+      "time": "2026-12-14 15:23:47",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【國家衛生健康委：今年國家對重點人群接種流感疫苗出臺一系列免費和支援性政策】國家衛生健康委舉行新聞釋出會，介紹時令節氣與健康有關情況。中國疾病預防控制中心研究員安志傑介紹，我國的流感疫苗接種越來越經濟便捷。今年，國家對重點人群接種流感疫苗出臺了一系列免費和支援性政策。透過財政資金、職工醫保個人賬戶支付、工會經費等多渠道籌資保障，支援農村地區的義務教育階段中小學生和65歲及以上老年人免費接種1劑次三價流感病毒裂解疫苗，允許使用職工醫保個人賬戶支付參保人及已參保近親屬在定點醫療機構接種流感疫苗費用和注射服務費，透過工會經費支援新就業形態勞動者群體接種流感疫苗等。請大家及時主動、就近前往接種單位接種。另外，目前絕大多數社群衛生服務中心、鄉鎮衛生院已能提供週末預防接種服務，工作日不便接種的上班、上學人群，可選擇預約週末接種號源，大家可聯絡所在地相關機構瞭解情況。"
+    },
+    {
+      "id": "5278131",
+      "time": "2026-12-14 15:23:27",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "一名訊息人士透露，印度市場監管機構不會對法院要求其向Jane Street披露調查檔案的命令提出異議。"
+    },
+    {
+      "id": "5278130",
+      "time": "2026-12-14 15:23:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "【工業和資訊化部已派工作組赴會寧地震災區】記者14日從工業和資訊化部瞭解到，截至14日10時，會寧5.8級地震災區累計退服基站27個，目前當地通訊企業已啟動5G異網漫遊服務，通訊網路執行平穩。工業和資訊化部已派工作組指導現場應急通訊搶修和保障工作。（新華社）"
+    },
+    {
+      "id": "5278129",
+      "time": "2026-12-14 15:22:54",
+      "tags": [
+        "公司"
+      ],
+      "text": "【強達電路：公司量子科技PCB產品目前是樣品或小批次交付】強達電路回覆稱，公司量子科技PCB產品目前是樣品或小批次交付。截至目前，相關業務尚未形成規模化訂單，亦無應披露而未披露的重大合同。所取得的收入對公司當期業績暫無重大影響。量子技術商業化尚存重大不確定性，未來能否形成規模收入存在不確定性。"
+    },
+    {
+      "id": "mkt:01a2736e-c560-7449-b96c-d03c9bfb0e0c",
+      "time": "2026-12-14 15:22:48",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China opposes NATO invoking alleged China threat in Arctic】China opposes NATO using the alleged China threat to stoke tensions and confrontation in the Arctic, Foreign Ministry spokesman Guo Jiakun said. China’s Arctic activities comply with international law and aim to promote peace, stability and sustainable development. His remarks followed a Russian navy chief’s claim that NATO was expanding its Arctic military presence, citing alleged threats from Russia and China."
+    },
+    {
+      "id": "mkt:01a2736e-a3f0-7449-b96c-ca463e9161cc",
+      "time": "2026-12-14 15:22:40",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "India's NSE is expected to launch bond index futures within 10 days, sources say."
+    },
+    {
+      "id": "5278128",
+      "time": "2026-12-14 15:22:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "【塞爾維亞軍工廠爆炸事故造成嚴重人員傷亡 外交部回應】12月14日，外交部發言人郭嘉昆主持例行記者會。有記者問，據報道12日塞爾維亞一家國防工廠發生爆炸，已有附近中國公民受傷，請問外交部對此事故有何評論？郭嘉昆表示，中方關注塞爾維亞一家軍工廠爆炸並造成嚴重人員傷亡有關情況，中方對此次不幸事故中的遇難者表示哀悼，對遇難者家屬致以誠摯慰問，希望傷者得到及時醫治並早日康復。據初步瞭解，有一些附近地區的中國企業人員在事故中不幸受傷，目前正在醫院醫治。中國政府一貫重視維護海外中國公民的安全，事故發生後，中國駐塞爾維亞使館立即想方設法核實情況，將同塞方有關部門一道，繼續全力做好受影響中國公民的救治和安置工作。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2736e-29c9-7449-b96c-c62d65f2acd1",
+      "time": "2026-12-14 15:22:09",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Cuban president calls U.S. actions ‘collective punishment’; China responds】China opposes threats of force, sanctions and a blockade against Cuba and will continue to support Havana in safeguarding its sovereignty and opposing external interference, Foreign Ministry spokesman Guo Jiakun said on Dec. 14."
+    },
+    {
+      "id": "5278127",
+      "time": "2026-12-14 15:21:48",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【英偉達夜盤首周成交額22億美元 領銜美股盤前非常規時段交易】道瓊斯市場資料顯示，英偉達、閃迪、特斯拉、谷歌和英特爾是過去一週美股盤前非常規交易時段成交額最大的5只個股。其中，英偉達在夜盤首周的名義成交額高達22億美元。"
+    },
+    {
+      "id": "5278126",
+      "time": "2026-12-14 15:21:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "【古巴領導人稱美國對古採取的行動是“集體懲罰”，外交部回應】12月14日，外交部發言人郭嘉昆主持例行記者會。有外媒記者提問，古巴國家主席迪亞斯-卡內爾表示，美國對古巴採取的行動是集體懲罰。他還警告說，美國對古巴發動攻擊的威脅真實存在且日益加劇，並強調古巴人民絕不會屈服。中方對此有何評論？郭嘉昆表示，中方一貫反對針對古巴的武力威脅和制裁封鎖，將繼續堅定支援古巴維護國家主權，反對外來干涉。（澎湃新聞）"
+    },
+    {
+      "id": "5278125",
+      "time": "2026-12-14 15:21:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "【俄海軍司令稱北約正以所謂“俄、中威脅”在北極擴充軍力，外交部回應】12月14日，外交部發言人郭嘉昆主持例行記者會。塔斯社記者提問，12月10日，俄羅斯海軍總司令表示，北約正在以所謂“俄羅斯和中國威脅”為藉口，在北極地區擴充軍事力量。中方是否認同這一評估？中方如何看待北約在該地區日益增長的軍事存在？郭嘉昆表示，北極涉及國際社會的整體利益，中國在北極的活動旨在促進北極和平、穩定和可持續發展，符合國際法。中方一貫反對北約翻炒所謂“中國威脅”，在北極渲染緊張、製造對抗。（澎湃新聞）"
+    },
     {
       "id": "5278124",
       "time": "2026-12-14 15:20:42",
