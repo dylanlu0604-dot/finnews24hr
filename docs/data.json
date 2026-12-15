@@ -1,7 +1,139 @@
 {
-  "updated": "2026-12-15 11:29:14",
-  "count": 5167,
+  "updated": "2026-12-15 11:32:58",
+  "count": 5180,
   "items": [
+    {
+      "id": "mkt:01a277c2-22d2-7449-b98a-0041a827d42f",
+      "time": "2026-12-15 11:32:21",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "ORCL.N",
+        "Impact bearish"
+      ],
+      "text": "Piper Sandler cuts ORACLE PT to $175 from $225."
+    },
+    {
+      "id": "5281144",
+      "time": "2026-12-15 11:32:16",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "南向資金淨買入額達50億港元。"
+    },
+    {
+      "id": "5281143",
+      "time": "2026-12-15 11:32:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度尼西亞氣象機構表示，2027年印尼大部分地區降雨量將處於正常至偏高水平。"
+    },
+    {
+      "id": "mkt:01a277c1-ba5d-7449-b989-fb208463c0fa",
+      "time": "2026-12-15 11:31:54",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bearish"
+      ],
+      "text": "【Equity index futures morning session close】The most-active CSI 300 futures contract fell 0.33%, the CSI 50 fell 0.49%, the CSI 500 rose 0.28% and the CSI 1,000 fell 0.16%."
+    },
+    {
+      "id": "mkt:01a277c1-99b3-7449-b989-f76657f6704e",
+      "time": "2026-12-15 11:31:46",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Chinese government Bond futures morning close】The most-active 2-year (TS), 5-year (TF) and 10-year (T) Chinese government Bond futures contracts each rose 0.01%, while the 30-year (TL) contract fell 0.07%."
+    },
+    {
+      "id": "5281139",
+      "time": "2026-12-15 11:31:36",
+      "tags": [
+        "市場"
+      ],
+      "text": "【ETF午評：機器人ETF領漲2.39%，金融科技ETF領跌】ETF午間收盤漲跌不一，機器人ETF（159559）領漲2.39%，機器人ETF（159039）漲2.35%，機器人ETF（159278）漲2.29%，中證2000增強ETF（159553）領跌7.81%，金融科技ETF（563670）跌2.72%，港股通醫療ETF（159167）跌2.59%。"
+    },
+    {
+      "id": "5281137",
+      "time": "2026-12-15 11:31:05",
+      "tags": [
+        "公司",
+        "市場",
+        "A股"
+      ],
+      "text": "【午評：創業板指震盪半日跌0.57%，人形機器人、半導體、電池板塊表現活躍】A股三大指數早盤集體下跌，截至午盤，上證指數跌0.17%，深證成指跌0.41%，創業板指跌0.57%，北證50跌0.1%，科創50指數漲0.63%。全市場成交額8448億元，較上日縮量1530億元，全市場超3900只個股下跌。板塊題材上，電機、燃氣、自動化裝置、電池、半導體板塊漲幅居前；電子身份證、數字貨幣、旅遊及酒店、乳業、遊戲板塊跌幅居前。盤面上，人形機器人板塊表現活躍，華新精科5連板，浙江榮泰2連板，萬向錢潮、巨輪智慧、華昌達、兆威機電漲停，鼎智科技、捷眾科技漲超10%，偉創電氣、天博智慧、上緯新材、雷迪克、朗信電氣跟漲。燃氣板塊盤中異動走高，德龍匯能、貴州燃氣漲停，新疆火炬、凱添燃氣、天壕能源、水發燃氣、東方環宇跟漲。半導體板塊探底回升，大港股份、上海貝嶺、電科晶片漲停，臺基股份漲超10%，賽微微電、晶豐明源、恆玄科技、託倫斯、恆運昌跟漲。量子科技板塊延續調整，長虹美菱、大唐電信、東信和平、格爾軟體、吉大正元、信雅達觸及跌停，三未信安跌超10%，飛天誠信、楚天龍、恆寶股份、興圖新科、盛邦安全跟跌。"
+    },
+    {
+      "id": "mkt:01a277c0-c012-7449-b989-ef93a9d03153",
+      "time": "2026-12-15 11:30:50",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "Industrial Metals",
+        "Precious Metals",
+        "Copper",
+        "Impact bearish"
+      ],
+      "text": "At the morning session close, most actively traded domestic futures contracts were lower. LPG fell nearly 4%, fuel oil and asphalt dropped more than 3%, international copper slid nearly 3%, and red dates, Shanghai copper, methanol, Shanghai silver and No. 1 soybean fell more than 2%. Lithium hydroxide, European-route container freight, soda ash and urea rose more than 1%, while coke, coking coal and paraxylene gained nearly 1%."
+    },
+    {
+      "id": "5281136",
+      "time": "2026-12-15 11:30:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度尼西亞氣象機構表示，2027年7月至9月印尼可能出現拉尼娜溼潤天氣模式。"
+    },
+    {
+      "id": "5281135",
+      "time": "2026-12-15 11:30:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "【國債期貨早盤收盤】 30年期主力合約跌0.07%， 10年期主力合約漲0.01%， 5年期主力合約漲0.01%， 2年期主力合約漲0.01%。"
+    },
+    {
+      "id": "5281134",
+      "time": "2026-12-15 11:30:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "【股指期貨早盤收盤】 中證1000指數期貨連續跌0.17%， 滬深300指數期貨連續跌0.40%， 中證500指數期貨連續漲0.27%， 上證50指數期貨連續跌0.49%。"
+    },
+    {
+      "id": "5281133",
+      "time": "2026-12-15 11:30:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "【商品期貨早盤收盤】液化石油氣連續跌4.01%，燃料油連續跌3.27%，瀝青連續跌3.05%，國際銅連續跌2.77%，紅棗連續跌2.68%。"
+    },
+    {
+      "id": "mkt:01a277bf-9933-7449-b989-e26799b2d85c",
+      "time": "2026-12-15 11:29:34",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Institutions expect Mobile NAND prices to reach an inflection point in Q2 2027】CFM Flash Market expects server DDR5 RDIMM prices to hold at elevated levels in 2027 before edging lower in Q4. Prices are nearing downstream customers’ cost tolerance, limiting further upside as pricing shifts from shortage-driven increases to a high-level supply-demand balance. Server eSSD prices are expected to decline gradually quarter by quarter. Mobile LPDDR5X prices are forecast to rise slightly in 1H and hold flat in H2, while Mobile NAND prices are expected to reach an inflection point in Q2 2027."
+    },
+    {
+      "id": "5281132",
+      "time": "2026-12-15 11:29:21",
+      "tags": [
+        "市場"
+      ],
+      "text": "【機構：預計2027年第二季度Mobile NAND將迎來價格拐點】根據CFM快閃記憶體市場最新報告，預計2027年伺服器DDR5 RDIMM價格走勢為“高位持穩、第四季度小幅回落”，據介紹，當前DDR5 RDIMM價格已逐步逼近下游客戶的成本承受上限，持續上行空間有限，市場定價邏輯正由前期供需緊張驅動的持續漲價轉向高位供需平衡。另外，伺服器eSSD價格預計將逐季緩慢下行；Mobile LPDDR5X上半年價格小幅上漲，下半年轉為持平；Mobile NAND預計將於2027第二季度迎來價格拐點。"
+    },
     {
       "id": "5281131",
       "time": "2026-12-15 11:28:45",
@@ -44879,15 +45011,6 @@
         "澳洲聯儲"
       ],
       "text": "【澳洲聯儲維持政策利率在4.85%不變】12月8日，澳洲聯儲將政策利率維持在4.85%不變，符合市場預期。澳洲聯儲表示，利率決定獲得一致透過，委員會將繼續採取必要措施使通脹迴歸目標水平；預計通脹將在2027年大部分時間維持高位，並有望在2027年底回落至2%至3%目標區間上限。"
-    },
-    {
-      "id": "em:qqyh_ozlc:202612083949891826",
-      "time": "2026-12-08 11:30:47",
-      "tags": [
-        "央行",
-        "澳洲聯儲"
-      ],
-      "text": "【澳大利亞央行現金利率目標維持在4.85% 符合預期】澳大利亞央行現金利率目標維持在4.85%，符合預期。"
     }
   ]
 }
