@@ -1,7 +1,147 @@
 {
-  "updated": "2026-12-15 10:42:54",
-  "count": 5063,
+  "updated": "2026-12-15 10:46:55",
+  "count": 5076,
   "items": [
+    {
+      "id": "5280891",
+      "time": "2026-12-15 10:46:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國一汽捐贈款物500萬元支援甘肅會寧地震災區】12月15日，中國一汽宣佈，攜旗下一汽紅旗、一汽解放捐贈款物共計500萬元，支援甘肅會寧地震災區。"
+    },
+    {
+      "id": "5280890",
+      "time": "2026-12-15 10:45:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中科曙光釋出scaleX超節點系列】中科曙光今日釋出scaleX8、sacleX32/64、scaleX96/192在內的超節點系列，訓推一體，支援數十億到十萬億引數模型訓推。其中scaleX192超節點實現單櫃192顆國產GPU一級互連，單臺提供0.6EFLOPS的FP8和1.2EFLOPS的FP4算力，55.3TB視訊記憶體統一編址，聚合頻寬1.3PB/s，支援十萬億引數模型訓練，多項關鍵效能指標達到國際領先水平。"
+    },
+    {
+      "id": "5280887",
+      "time": "2026-12-15 10:44:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "【杭州市上城區政府與群核科技共同釋出物理AI空間智慧資料共建計劃】12月15日，群核科技在杭州舉辦2026空間智慧峰會。在峰會上，杭州市上城區政府與群核科技共同啟動“物理AI空間智慧資料共建計劃”。據悉，雙方將依託群核的空間智慧技術，構建服務於物理AI訓練的高質量空間資料集，並探索建設機器人落地先行先試區。除機器人訓練外，高質量資料集還將面向影視、遊戲、文化遺產保護和公共治理等領域開放。"
+    },
+    {
+      "id": "5280883",
+      "time": "2026-12-15 10:44:14",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "科創50日內漲幅達1.08%，成分股中，盛合晶微漲4.00%，傳音控股漲3.70%，柏楚電子漲3.18%，盛美上海漲3.06%。"
+    },
+    {
+      "id": "mkt:01a27795-f0ba-7449-b988-d640c67393e9",
+      "time": "2026-12-15 10:44:04",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China’s STAR 50 Index rose more than 1% intraday."
+    },
+    {
+      "id": "5280879",
+      "time": "2026-12-15 10:43:16",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【CPO概念震盪下挫 太辰光跌超10%】CPO概念盤中震盪下挫，太辰光跌超10%，長芯博創、源傑科技、國芯科技、聯特科技、永鼎股份等跟跌。"
+    },
+    {
+      "id": "mkt:01a27795-2591-7449-b988-c93ed9d74d8e",
+      "time": "2026-12-15 10:43:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "0772.HK"
+      ],
+      "text": "【Qidian says Yuewen pays author royalties on time, with channel royalties disbursed upon receipt】Qidian said on Dec. 15 that royalties for its works on channels including WeRead are settled monthly. Channel payments are settled with Yuewen on an M+3 basis and paid to authors according to their contractual revenue shares once received. After settling past royalties in April 2026, payments for Qidian works on WeRead are now settled monthly, it said. Yuewen does not charge an additional channel fee on contracted works across its platforms."
+    },
+    {
+      "id": "5280878",
+      "time": "2026-12-15 10:43:02",
+      "tags": [
+        "公司"
+      ],
+      "text": "【杭州柯林旗下開普勒機器人與北美頭部機器人企業達成戰略合作】近日，杭州柯林旗下子公司開普勒機器人與北美某頭部工業機器人企業正式簽署MOU。雙方將圍繞機器人執行器（整合關節模組）供應、系統整合及應用場景等領域開展合作，共同探索機器人在北美工業及專業應用市場的發展機遇。據瞭解，該北美企業專注於過載工業機器人的研發、製造、品牌運營及市場銷售。現階段，企業正對中國產的機器人執行器產品開展評估，擬建立長期零部件供應渠道，並圍繞整機整合、產品認證、原產地溯源及跨境貿易海關合規等環節，向開普勒獲取相應的產品技術資料及相關檔案。"
+    },
+    {
+      "id": "mkt:01a27794-cfb3-7449-b988-c00045001790",
+      "time": "2026-12-15 10:42:50",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SZSE Component"
+      ],
+      "text": "【Demand for higher-quality consumer goods continues to grow】China's demand for upgraded consumer goods continued to grow, supported by trade-in subsidies that are encouraging purchases of more energy-efficient, smarter and higher-quality products, National Bureau of Statistics spokesman Wang Guanhua said. Retail sales of communication equipment at major retailers rose 15.1% year on year in the first 11 months, while sales of high-efficiency appliances increased more than 20%. New-energy vehicles accounted for a record more than 70% of retail passenger-car sales in November."
+    },
+    {
+      "id": "5280876",
+      "time": "2026-12-15 10:42:34",
+      "tags": [
+        "宏觀",
+        "其他"
+      ],
+      "text": "【國家統計局：改善型消費需求持續釋放】12月15日，國家統計局新聞發言人、國民經濟綜合統計司副司長王冠華在國新辦新聞釋出會上表示，在商品消費中，改善型消費需求持續釋放，特別是在以舊換新政策帶動下，人們願意為了更高能效、更加智慧、更有品質的產品買單。前11個月，限額以上單位通訊器材類商品零售額同比增長15.1%，高能效等級家電零售額增長超過20%。11月份，新能源乘用車零售滲透率首次突破70%，通俗地講，就是每賣出10輛乘用車就有7輛多是新能源汽車。"
+    },
+    {
+      "id": "5280875",
+      "time": "2026-12-15 10:42:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "【總投資超5億元，昆明獲國家專項資金支援】12月15日，昆明發布官微訊息，近期，國家發展改革委下達雲南省城市更新專項2026年第二批中央預算內投資計劃（主要支援省會城市），支援昆明市7個城鎮老舊小區和城中村配套基礎設施改造專案，專案總投資5.29億元。"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612153955587753",
+      "time": "2026-12-15 10:42:00",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【國家統計局：改善型消費需求持續釋放】12月15日，國家統計局新聞發言人、國民經濟綜合統計司副司長王冠華在國新辦新聞釋出會上表示，在商品消費中，改善型消費需求持續釋放，特別是在以舊換新政策帶動下，人們願意為了更高能效、更加智慧、更有品質的產品買單。前11個月，限額以上單位通訊器材類商品零售額同比增長15.1%，高能效等級家電零售額增長超過20%。11月份，新能源乘用車零售滲透率首次突破70%，通俗地講，就是每賣出10輛乘用車就有7輛多是新能源汽車。"
+    },
+    {
+      "id": "5280874",
+      "time": "2026-12-15 10:41:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "【駐港公司和初創企業數目再創新高 充分彰顯香港國際競爭優勢】香港特區政府今日（15日）公佈“2026年有香港境外母公司的駐港公司按年統計調查”（駐港公司調查）和“2026年初創企業統計調查”（初創企業調查）報告。結果顯示，在2026年，母公司在內地及海外的駐港公司（駐港公司）數目增至11810間，香港的初創企業數目則增至5654間，兩項數字均再創新高。調查結果充分反映香港作為全球最自由經濟體、國際貿易和金融中心的優勢顯著，全球企業對港投資意欲持續增強，對本地的營商前景充滿信心。（大灣區之聲）"
+    },
+    {
+      "id": "mkt:01a27793-e08b-7449-b988-bd8a4a2af8b4",
+      "time": "2026-12-15 10:41:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Hang Seng Index",
+        "Impact bullish"
+      ],
+      "text": "【Hong Kong Hits Records for Non-Local Companies and Startups】The Hong Kong government said the number of companies with mainland Chinese or overseas parents operating in Hong Kong rose to a record 11,810 in 2026, while the number of startups reached a record 5,654. The figures point to sustained investor interest and confidence in Hong Kong’s business outlook."
+    },
+    {
+      "id": "5280873",
+      "time": "2026-12-15 10:41:45",
+      "tags": [
+        "公司"
+      ],
+      "text": "【起點編輯部：閱文的稿酬一直都是及時支付，渠道稿酬也是到賬即付】12月15日，起點編輯部發布關於起點作品在微信讀書等渠道稿費結算情況的說明。起點編輯部表示，因為是渠道原因，給作家朋友們的結算週期會稍長一些，但閱文收到結算後會按照合同分成比例來正常發放結算稿酬。起點方面介紹，在2026年4月結算了過往稿費後，起點作品在微信讀書的稿費結算狀態目前是一月一算。結算到公司的週期為M+3，即當月結算的渠道稿費，將在三個月後的稿費中體現。起點編輯部申明，閱文的稿酬這麼多年一直都是及時支付，渠道稿酬也都是到賬即付。"
+    },
     {
       "id": "5280872",
       "time": "2026-12-15 10:40:42",
@@ -43907,24 +44047,6 @@
         "日本"
       ],
       "text": "【日本三季度GDP按年率計算萎縮0.8%】日本內閣府12月8日釋出的修正資料顯示，日本今年第三季度實際國內生產總值（GDP）環比下降0.2%，按年率計算萎縮0.8%。"
-    },
-    {
-      "id": "em:jjsj_zgsj:202612083949867386",
-      "time": "2026-12-08 10:46:49",
-      "tags": [
-        "經濟數據",
-        "中國"
-      ],
-      "text": "【海關總署：今年前11個月我國機電產品進口9.08萬億元 增長35.8%】海關總署統計資料顯示，今年前11個月，我國進口20.93萬億元，增長24.6%。其中：機電產品進口9.08萬億元，增長35.8%，佔同期進口總值的43.4%；金屬礦及礦砂、銅材等生產原材料，榴蓮、三文魚等農食產品進口均保持兩位數增長。"
-    },
-    {
-      "id": "em:jjsj_zgsj:202612083949866078",
-      "time": "2026-12-08 10:44:50",
-      "tags": [
-        "經濟數據",
-        "中國"
-      ],
-      "text": "【海關總署：今年前11個月我國積體電路、3D印表機出口倍增】海關總署公佈統計資料顯示，今年前11個月，我國出口28.87萬億元，同比增長18.1%。"
     }
   ]
 }
