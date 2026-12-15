@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-16 06:15:35",
+  "updated": "2026-12-16 06:19:15",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
   "count": 425,
   "history_summary": {
-    "cached": 420,
-    "fetched": 5,
+    "cached": 425,
+    "fetched": 0,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -3122,7 +3122,7 @@
                   "previous": "6.3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-16 06:15:32"
             },
             {
@@ -3180,7 +3180,7 @@
                   "previous": "2"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-16 06:15:32"
             },
             {
@@ -4340,7 +4340,7 @@
                   "previous": "2.3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-16 06:15:32"
             },
             {
@@ -5210,7 +5210,7 @@
                   "previous": "9.3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-16 06:15:32"
             }
           ]
@@ -5332,7 +5332,7 @@
                   "previous": "83.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-16 06:15:32"
             },
             {
@@ -27797,7 +27797,7 @@
           "previous": "6.3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-16 06:15:32"
     },
     {
@@ -27855,7 +27855,7 @@
           "previous": "2"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-16 06:15:32"
     },
     {
@@ -29015,7 +29015,7 @@
           "previous": "2.3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-16 06:15:32"
     },
     {
@@ -29885,7 +29885,7 @@
           "previous": "9.3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-16 06:15:32"
     },
     {
@@ -30001,7 +30001,7 @@
           "previous": "83.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-16 06:15:32"
     },
     {
