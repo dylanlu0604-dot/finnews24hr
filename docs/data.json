@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-16 06:55:24",
-  "count": 4799,
+  "updated": "2026-12-16 06:59:00",
+  "count": 4803,
   "items": [
+    {
+      "id": "5283201",
+      "time": "2026-12-16 06:58:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：澤連斯基不想達成協議，因為歐洲給錢。"
+    },
+    {
+      "id": "mkt:01a27bed-714f-7449-b9a9-7910ef2e9c03",
+      "time": "2026-12-16 06:58:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Zelensky cannot keep the war going indefinitely without holding elections."
+    },
+    {
+      "id": "mkt:01a27bed-1bf7-7449-b9a9-748f9cf7dbe9",
+      "time": "2026-12-16 06:57:46",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said Iran is in a very bad position."
+    },
+    {
+      "id": "mkt:01a27bed-0163-7449-b9a9-695c69c6dc74",
+      "time": "2026-12-16 06:57:39",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said Zelensky should hold an election to gauge Ukrainians’ satisfaction with his performance."
+    },
+    {
+      "id": "mkt:01a27bec-81f9-7449-b9a9-620a9c3eb52f",
+      "time": "2026-12-16 06:57:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump said he believes Putin wants a deal, but Zelenskiy is less willing."
+    },
+    {
+      "id": "5283200",
+      "time": "2026-12-16 06:56:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，他相信俄羅斯總統普京希望達成協議，但烏克蘭總統澤連斯基達成協議的意願較低。"
+    },
+    {
+      "id": "mkt:01a27bec-3fcd-7449-b9a9-5cf91a102258",
+      "time": "2026-12-16 06:56:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Iran will never have a nuclear weapon."
+    },
     {
       "id": "5283199",
       "time": "2026-12-16 06:53:27",
@@ -41953,31 +42009,6 @@
         "公司"
       ],
       "text": "三星預計動用現有現金儲備來資助本次收購交易。"
-    },
-    {
-      "id": "5266609",
-      "time": "2026-12-09 06:58:46",
-      "tags": [
-        "公司"
-      ],
-      "text": "三星將以每股267.35美元現金收購Modexus Solutions。"
-    },
-    {
-      "id": "5266608",
-      "time": "2026-12-09 06:58:10",
-      "tags": [
-        "其他"
-      ],
-      "text": "惠譽：受資產質量走弱和盈利能力壓力影響，2027年拉美銀行業狀況將溫和惡化。"
-    },
-    {
-      "id": "5266607",
-      "time": "2026-12-09 06:57:43",
-      "tags": [
-        "其他",
-        "焦點"
-      ],
-      "text": "沙特利雅得標誌性建築王國塔遭葉門武裝力量打擊後升起濃煙。"
     }
   ]
 }
