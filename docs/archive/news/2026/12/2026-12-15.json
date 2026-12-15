@@ -1,7 +1,98 @@
 {
   "date": "2026-12-15",
-  "count": 405,
+  "count": 415,
   "items": [
+    {
+      "id": "mkt:01a277ad-263e-7449-b989-a8ea2516f032",
+      "time": "2026-12-15 11:09:25",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "India will not open its market to U.S. ethanol imports under the agreement, the trade minister said."
+    },
+    {
+      "id": "5281039",
+      "time": "2026-12-15 11:09:14",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【算力需求火熱 甲骨文CFO：因美國監管新規損失的訂單本季度已經補回】美東時間週一盤後，甲骨文首席財務官希拉里·馬克森在財報會上透露：“受美國監管新規影響，部分合同此前從剩餘履約義務（RPO）中移除。但由於市場需求極強，被移除的合同，大部分本季度就以同等甚至更優價格重新簽約。季度結束之後，RPO剩餘缺口也全部補齊，側面印證市場需求火熱。”"
+    },
+    {
+      "id": "5281036",
+      "time": "2026-12-15 11:09:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "戈亞爾：根據協議，印度不會開放從美國進口乙醇。"
+    },
+    {
+      "id": "mkt:01a277ac-879b-7449-b989-a3dc24332548",
+      "time": "2026-12-15 11:08:45",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "India's trade minister: All genetically modified foods have been excluded from the agreement."
+    },
+    {
+      "id": "5281035",
+      "time": "2026-12-15 11:08:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "歐盟據悉尋求限制使用人工智慧解僱員工。"
+    },
+    {
+      "id": "5281034",
+      "time": "2026-12-15 11:08:06",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【國家統計局：前11個月智慧財產權產品投資同比增長9.4%】國務院新聞辦今天舉行新聞釋出會，國家統計局釋出資料顯示，前11個月，我國智慧財產權產品投資快速增長。國家統計局新聞發言人付凌暉在會上介紹，1—11月份，全國固定資產投資（不含農戶）395107億元，同比下降8.9%；扣除房地產開發的固定資產投資下降6.0%。其中，智慧財產權產品投資同比增長9.4%。高技術產業投資同比增長3.6%，其中資訊服務業，航空、航天器及裝置製造業，電子及通訊裝置製造業投資分別增長19.9%、6.6%、6.6%。"
+    },
+    {
+      "id": "5281021",
+      "time": "2026-12-15 11:07:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "【歐盟機構：2026年全球森林火災碳排放量創24年來新低】當地時間12月15日，歐盟氣候監測機構哥白尼氣候變化服務局釋出年度報告稱，截至12月12日，2026年全球森林火災碳排放量約為13.2億噸碳，創該機構24年來監測資料最低紀錄。報告指出，儘管歐洲、北美和亞洲部分地區發生多起強烈火災，但非洲季節性火災減少，推動全球火災排放總量下降。"
+    },
+    {
+      "id": "mkt:01a277aa-df53-7449-b989-989eeebb7497",
+      "time": "2026-12-15 11:06:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Hainiu III sets world record in deep-sea drilling】China’s Hainiu III seabed coring system completed 23 days of sea trials, drilling four test holes at depths of 7,681-7,742.5 meters in the Pacific. It set a world record for deep-sea geological drilling, surpassing the 7,608-meter mark held by Japan’s Chikyu, and recovered hard-rock samples from oceanic crust at 7,733 meters for the first time. The system was developed by Hunan University of Science and Technology and partners with support from a national key R&D program."
+    },
+    {
+      "id": "5281020",
+      "time": "2026-12-15 11:06:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "【特斯拉Model Y L正式登陸沙特】12月15日，特斯拉宣佈，Model Y L正式登陸沙烏地阿拉伯。據介紹，該款車型由特斯拉上海超級工廠生產。"
+    },
+    {
+      "id": "5281019",
+      "time": "2026-12-15 11:06:11",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【“海牛Ⅲ號”重新整理世界紀錄 我國全海深鑽探裝備研製取得新突破】從湖南科技大學獲悉，在國家重點研發計劃“深海和極地關鍵技術與裝備”重點專項支援下，由湖南科技大學牽頭，聯合中天科技海纜股份有限公司和中國船舶集團有限公司第七〇四研究所研發的世界首套全海深海底取芯鑽機系統——“海牛Ⅲ號”圓滿完成海上試驗任務。此次海上試驗歷時23天，“海牛Ⅲ號”在水深7681米至7742.5米的太平洋底完成了4個試驗孔的地質鑽探作業，實現了超深水鑽探重大突破，將世界深海地質鑽探最大作業水深推進至7742.5米，超越了日本“地球號”鑽探船創造的7608米最大作業水深世界紀錄，並且世界首次在水深7733米大洋底鑽獲洋殼硬巖樣品，“海牛Ⅲ號”也成為了世界首臺可在超7000米水深開展過載工程施工的海底遙控作業工程機械裝備，可為全海深海底深淵地質鑽探與相關深淵科學研究提供必要的技術手段和關鍵裝備支撐。"
+    },
     {
       "id": "mkt:01a277a9-1ff3-7449-b989-9149a872912c",
       "time": "2026-12-15 11:05:01",
