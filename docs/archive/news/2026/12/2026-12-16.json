@@ -1,7 +1,40 @@
 {
   "date": "2026-12-16",
-  "count": 308,
+  "count": 311,
   "items": [
+    {
+      "id": "mkt:01a27bcc-2867-7449-b9a8-c9aa54bcc24a",
+      "time": "2026-12-16 06:21:46",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "U.S. President Trump: Crimea is the heart of Ukraine."
+    },
+    {
+      "id": "mkt:01a27bca-effc-7449-b9a8-c4cf807c80b3",
+      "time": "2026-12-16 06:20:26",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "U.S. President Trump: Canada and Mexico may reach a deal, but it will be a fair one."
+    },
+    {
+      "id": "mkt:01a27bc9-e381-7449-b9a8-be351ec159da",
+      "time": "2026-12-16 06:19:18",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "S&P500",
+        "Impact bullish",
+        "DXY"
+      ],
+      "text": "Trump: India will spend at least $500 bln in the U.S. on American products, a major trade commitment."
+    },
     {
       "id": "mkt:01a27bc9-6189-7449-b9a8-b3498229f12c",
       "time": "2026-12-16 06:18:44",
