@@ -1,7 +1,68 @@
 {
-  "updated": "2026-12-16 06:33:39",
-  "count": 4773,
+  "updated": "2026-12-16 06:37:16",
+  "count": 4779,
   "items": [
+    {
+      "id": "mkt:01a27bda-0fd9-7449-b9a9-0024f451d98c",
+      "time": "2026-12-16 06:36:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "NHK reported, citing Japanese government sources, that Prime Minister Sanae Takaichi spoke with U.S. President Donald Trump for about 35 minutes on the sidelines of the G20 summit."
+    },
+    {
+      "id": "mkt:01a27bd9-fbf2-7449-b9a8-fe72d2ca4c00",
+      "time": "2026-12-16 06:36:52",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: I have always been tough on Putin. Without me, Putin would have taken Kyiv."
+    },
+    {
+      "id": "5283182",
+      "time": "2026-12-16 06:36:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：（被問及是否在黃仁勳身上押錯了注）沒有。"
+    },
+    {
+      "id": "5283181",
+      "time": "2026-12-16 06:34:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普重申黃仁勳是晶片領域的天才。"
+    },
+    {
+      "id": "5283180",
+      "time": "2026-12-16 06:34:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：如果沒有我，普京本可以拿下基輔。"
+    },
+    {
+      "id": "mkt:01a27bd7-5020-7449-b9a8-f18752abf65f",
+      "time": "2026-12-16 06:33:57",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "S&P500",
+        "Impact bearish",
+        "Dow"
+      ],
+      "text": "U.S. President Trump: We may reach a deal with Canada and Mexico, but we may not; we need nothing from either country, despite longstanding large trade deficits."
+    },
+    {
+      "id": "5283179",
+      "time": "2026-12-16 06:33:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：我一直對普京很強硬。"
+    },
     {
       "id": "mkt:01a27bd6-b9c9-7449-b9a8-eb46317b19dc",
       "time": "2026-12-16 06:33:19",
@@ -41728,14 +41789,6 @@
         "其他"
       ],
       "text": "市場評論：Lululemon退出鞋類業務是其失勢的最新跡象。"
-    },
-    {
-      "id": "5266599",
-      "time": "2026-12-09 06:33:51",
-      "tags": [
-        "其他"
-      ],
-      "text": "力拓：保留對肯尼科特銅礦的全資所有權及運營控制權，交易預計於12月完成，無需監管審批。"
     }
   ]
 }
