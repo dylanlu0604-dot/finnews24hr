@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-15 11:02:28",
-  "count": 5130,
+  "updated": "2026-12-15 11:06:12",
+  "count": 5138,
   "items": [
+    {
+      "id": "mkt:01a277a9-1ff3-7449-b989-9149a872912c",
+      "time": "2026-12-15 11:05:01",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Japan & APAC",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "【Bank of Korea’s first domestic gold purchase since 1967: supplier identified】LS MnM Inc., the metals-smelting subsidiary of South Korea’s LS Group, supplied 350 kg of domestically produced gold to the Bank of Korea, the company confirmed Tuesday. The central bank announced Monday that it had made its first purchase of Korean-produced gold since 1967, without identifying the supplier. The purchase brings its gold holdings to 104.75 tonnes. In August, the Bank of Korea, LS MnM, Korea Exchange and Korea Securities Depository established a framework to facilitate domestic gold purchases. LS MnM is the only South Korean refiner on the London Bullion Market Association’s Good Delivery List."
+    },
+    {
+      "id": "5281008",
+      "time": "2026-12-15 11:04:24",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【通用股份：泰國、柬埔寨“海外雙基地”產銷兩旺】通用股份在12月15日舉行的2026年第三季度業績說明會上表示，公司泰國、柬埔寨“海外雙基地”產銷兩旺，訂單保持健康水平。公司柬埔寨二期專案已全面達產，泰國二期專案加速產能釋放，隨著專案的全面達產，將進一步滿足市場需求。"
+    },
+    {
+      "id": "5281007",
+      "time": "2026-12-15 11:04:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國家統計局：1—11月份菸酒類零售總額同比增長11.2%】12月15日，國家統計局公佈2026年11月份社會消費品零售總額主要資料，1—11月份，菸酒類零售總額6030億元，同比增長11.2%；11月份，菸酒類零售總額497億元，同比增長6.5%。"
+    },
+    {
+      "id": "5281006",
+      "time": "2026-12-15 11:03:25",
+      "tags": [
+        "市場"
+      ],
+      "text": "隔夜SHIBOR報1.2520%，下降0.10個基點。7天SHIBOR報1.2880%，下降0.07個基點。3個月SHIBOR報1.3799%，上漲0.09個基點。"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612153955598130",
+      "time": "2026-12-15 11:03:00",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【國家統計局：1—11月份菸酒類零售總額同比增長11.2%】12月15日，國家統計局公佈2026年11月份社會消費品零售總額主要資料，1—11月份，菸酒類零售總額6030億元，同比增長11.2%；11月份，菸酒類零售總額497億元，同比增長6.5%。"
+    },
+    {
+      "id": "5280999",
+      "time": "2026-12-15 11:02:57",
+      "tags": [
+        "市場"
+      ],
+      "text": "LME倫銅向下跌破11500美元/噸，最新報11499.6美元/噸，日內下跌1.3%。"
+    },
+    {
+      "id": "mkt:01a277a6-9e60-7449-b989-8fb6c1033f55",
+      "time": "2026-12-15 11:02:17",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "India's trade minister said completing the legal review of the agreement would take two to two-and-a-half months."
+    },
     {
       "id": "mkt:01a277a6-73b0-7449-b989-801721268f1a",
       "time": "2026-12-15 11:02:06",
@@ -9,6 +75,14 @@
         "MKT News"
       ],
       "text": "India's trade minister: The agreement includes safeguards to ensure India's tariffs remain below those of comparable economies."
+    },
+    {
+      "id": "5280984",
+      "time": "2026-12-15 11:02:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "戈亞爾：協議中已設定保障措施，以確保印度關稅始終低於同類經濟體。"
     },
     {
       "id": "mkt:01a277a6-1585-7449-b989-7e8db2df51f7",
