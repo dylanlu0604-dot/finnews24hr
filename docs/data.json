@@ -1,7 +1,53 @@
 {
-  "updated": "2026-12-15 11:47:58",
-  "count": 5196,
+  "updated": "2026-12-15 11:51:45",
+  "count": 5201,
   "items": [
+    {
+      "id": "mkt:01a277d3-1934-7449-b98a-2eb74f1a068e",
+      "time": "2026-12-15 11:50:52",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "QCOM.O",
+        "Impact mixed",
+        "2454.TW"
+      ],
+      "text": "【Counterpoint expects global smartphone SoC shipments to fall 20% YoY in 2026】Rising component costs and memory shortages are slowing the global smartphone market. Phone makers are cutting low-end launches to contain costs and protect margins, with entry-level and midrange SoC shipments each expected to fall about 30% YoY in 2026. Flagship SoC shipments are forecast to decline 3%, as the premium segment also weakens, though less sharply. SoC average selling prices are still rising, particularly at the high end: Qualcomm and MediaTek have raised prices for their latest flagship chips by about 20% from the previous generation, driven by higher wafer costs, greater complexity and the shift to 2nm. In H2 2026, prices for older-generation flagship SoCs are expected to rise 7%-8%, and midrange SoC prices 4%-5%. Higher prices could support chipmakers’ revenue and earnings but add to handset makers’ cost pressures and slow adoption of next-generation flagships."
+    },
+    {
+      "id": "5281191",
+      "time": "2026-12-15 11:50:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廣東：大力推動新型機電一體化發展，促進人工智慧深度融入生產製造全鏈條各環節】12月15日，《中共廣東省委辦公廳 廣東省人民政府辦公廳關於加快推進傳統製造業最佳化升級的意見》（以下簡稱《意見》）釋出。《意見》提出，推動智慧化升級。充分發揮廣東機電技術和人工智慧技術兼備的系統優勢，大力推動新型機電一體化發展，促進人工智慧深度融入生產製造全鏈條各環節。實施“模數共振”行動，促進行業模型開發利用和資料集建設深度融合。支援研發一批適應傳統製造業複雜任務環境、具備跨模態資料處理能力的行業大模型、專用垂直大模型及工業智慧體，更好滿足質量檢測、工藝最佳化、裝置運維等場景需求。推動企業“上網用雲賦智”，深化部署人工智慧模型和工具，支援中小企業加快輕量化數字工具應用，推動模型演算法在研發設計、視覺檢測、引數最佳化、能碳管理、智慧分揀等方面迭代應用，推進數字技術特別是人工智慧技術全域全時全行業高水平應用。鼓勵企業利用人工智慧開展使用者畫像分析、需求預測等，提供定製化的產品和服務。大力推進智慧工廠梯度培育，推動傳統製造業企業按照標準逐級躍升。"
+    },
+    {
+      "id": "5281190",
+      "time": "2026-12-15 11:49:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廣東：深化產業智慧化升級 大力推進智慧工廠梯度培育】12月15日，《中共廣東省委辦公廳 廣東省人民政府辦公廳關於加快推進傳統製造業最佳化升級的意見》（以下簡稱《意見》）釋出。《意見》提出，深化產業智慧化升級，提升柔性敏捷製造能力。推進數字化轉型。實施工業資料築基行動，培育行業資料合作聯合體，推動企業建立覆蓋研發、生產、運營、服務、管理以及產業鏈協同等環節的資料資源管理體系。推動產業園區完善數字基礎設施佈局，推進虛擬園區建設，強化線上綜合服務功能。加快工業網際網路在生產場景的深度覆蓋，構建低時延、高可靠、廣覆蓋的工業網路底座。實施製造業數字化轉型行動，加快推動國家級和省級中小企業數字化轉型城市試點建設，充分發揮製造業數字化轉型促進中心作用，培育專業型、行業型、協作型工業網際網路平臺，增強數字化解決方案的開發和部署能力。"
+    },
+    {
+      "id": "5281189",
+      "time": "2026-12-15 11:48:00",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美印貿易協議達成後，印度海鮮出口商股價上漲6.2%至11%。"
+    },
+    {
+      "id": "5281188",
+      "time": "2026-12-15 11:47:34",
+      "tags": [
+        "市場"
+      ],
+      "text": "臺幣兌美元下跌0.4%至33.173。"
+    },
     {
       "id": "5281187",
       "time": "2026-12-15 11:47:04",
