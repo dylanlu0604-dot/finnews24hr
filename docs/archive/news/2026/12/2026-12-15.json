@@ -1,7 +1,38 @@
 {
   "date": "2026-12-15",
-  "count": 432,
+  "count": 436,
   "items": [
+    {
+      "id": "mkt:01a277b9-e07d-7449-b989-dec4ba651b37",
+      "time": "2026-12-15 11:23:19",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals"
+      ],
+      "text": "Spot palladium breaks above $900/oz, up 1.96% on the day."
+    },
+    {
+      "id": "5281105",
+      "time": "2026-12-15 11:22:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "印尼10月份外債總額為4613億美元。"
+    },
+    {
+      "id": "mkt:01a277b8-913e-7449-b989-d1422fbc948e",
+      "time": "2026-12-15 11:21:54",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "Hang Seng Index"
+      ],
+      "text": "【China’s NBS: Online education, telemedicine and other new service models grew rapidly in Jan-Nov; instant-delivery platform transaction value rose 17.1% YoY】China’s service retail sales rose 4.9% YoY in Jan-Nov, while transaction value on instant-delivery platforms increased 17.1%. Online education, telemedicine and other new service models expanded rapidly, NBS spokesman Fu Linghui said."
+    },
     {
       "id": "5281095",
       "time": "2026-12-15 11:20:51",
@@ -41,6 +72,15 @@
         "國際"
       ],
       "text": "據知情人士透露，沙特阿美正在向包括印度、韓國和日本在內的國家的煉油商提供從霍爾木茲海峽以外裝船的現貨原油。"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612153955605351",
+      "time": "2026-12-15 11:18:00",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【國家統計局：前11月線上教育、遠端醫療等新服務模式加速發展 即時配送平臺交易額同比增長17.1%】12月15日，國家統計局新聞發言人、總經濟師、國民經濟綜合統計司司長付凌暉在國新辦新聞釋出會上表示，隨著居民消費的多樣化、便利化、品質化發展趨勢不斷顯現，生活服務供給逐步最佳化，服務場景的創新，線下線上線下的融合，不斷適應人民群眾多層次的服務需求。前11個月，服務零售額同比增長4.9%。線上教育、遠端醫療等新服務模式加速發展，即時零售的服務效能也在不斷提升。"
     },
     {
       "id": "mkt:01a277b3-b4ca-7449-b989-cd7fe7da2e12",
