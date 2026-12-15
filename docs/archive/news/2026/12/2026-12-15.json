@@ -1,7 +1,123 @@
 {
   "date": "2026-12-15",
-  "count": 343,
+  "count": 355,
   "items": [
+    {
+      "id": "mkt:01a2779b-9519-7449-b988-fc243d0adfd9",
+      "time": "2026-12-15 10:50:14",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "India could buy nearly $50 billion worth of coking coal from the U.S. over the next five years, the trade minister said."
+    },
+    {
+      "id": "5280925",
+      "time": "2026-12-15 10:50:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "戈亞爾：未來5年，印度可從美國購買近500億美元的煉焦煤。"
+    },
+    {
+      "id": "5280923",
+      "time": "2026-12-15 10:49:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "戈亞爾：印度 5000 億美元的採購意向不具法律約束力，交易中不附帶追溯條款。"
+    },
+    {
+      "id": "5280922",
+      "time": "2026-12-15 10:49:34",
+      "tags": [
+        "市場"
+      ],
+      "text": "【港股大模型股拉昇，智譜漲超4%】港股大模型股拉昇，智譜漲超4%，MINIMAX-W漲超1%，此前分別跌超4%、5%。"
+    },
+    {
+      "id": "mkt:01a2779a-bc49-7449-b988-f0fc6ee57bc6",
+      "time": "2026-12-15 10:49:18",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets",
+        "S&P500",
+        "Impact bullish"
+      ],
+      "text": "India's plan to buy $500 billion in U.S. goods will take private-sector considerations into account, but we are confident the target is achievable, the trade minister said."
+    },
+    {
+      "id": "5280918",
+      "time": "2026-12-15 10:48:52",
+      "tags": [
+        "市場"
+      ],
+      "text": "三大股指短線拉昇，滬指率先翻紅，深證成指跌幅收窄至0.3%。"
+    },
+    {
+      "id": "mkt:01a2779a-49ac-7449-b988-e8806a83007e",
+      "time": "2026-12-15 10:48:49",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "SSE Composite",
+        "Impact bullish",
+        "SZSE Component"
+      ],
+      "text": "China’s three major A-share indexes rallied in a short-term move. The Shanghai Composite turned positive, while the Shenzhen Composite Index’s loss narrowed to 0.3%."
+    },
+    {
+      "id": "5280917",
+      "time": "2026-12-15 10:48:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普在G20晚宴上發表講話。"
+    },
+    {
+      "id": "mkt:01a27798-9be6-7449-b988-e0606788f774",
+      "time": "2026-12-15 10:46:59",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "India's trade minister said an interim agreement will cover all bilateral trade in goods, while a subsequent comprehensive agreement will cover other areas, including digital trade."
+    },
+    {
+      "id": "5280905",
+      "time": "2026-12-15 10:46:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "戈亞爾：臨時協議將涵蓋雙邊貨物貿易的全部內容，下一份全面協議將涵蓋包括數字貿易在內的其他方面。"
+    },
+    {
+      "id": "5280904",
+      "time": "2026-12-15 10:46:55",
+      "tags": [
+        "市場"
+      ],
+      "text": "鈀金期貨日內漲1%，現報889.50美元/盎司。"
+    },
+    {
+      "id": "mkt:01a27798-3a6b-7449-b988-d9d9a3ec4733",
+      "time": "2026-12-15 10:46:34",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China",
+        "603019.SS",
+        "Impact bullish"
+      ],
+      "text": "【Sugon launches scaleX supernode series】Sugon launched its scaleX8, scaleX32/64 and scaleX96/192 supernodes, integrating training and inference for models ranging from tens of billions to 10 trillion parameters. The scaleX192 links 192 domestically developed GPUs within a single rack, delivering 0.6 EFLOPS of FP8 and 1.2 EFLOPS of FP4 compute, 55.3 TB of unified-addressable memory and 1.3 PB/s of aggregate bandwidth. It supports training models with up to 10 trillion parameters, with several key performance metrics described as internationally leading."
+    },
     {
       "id": "5280891",
       "time": "2026-12-15 10:46:01",
