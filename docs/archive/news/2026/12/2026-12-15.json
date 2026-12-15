@@ -1,7 +1,170 @@
 {
   "date": "2026-12-15",
-  "count": 379,
+  "count": 397,
   "items": [
+    {
+      "id": "mkt:01a277a6-73b0-7449-b989-801721268f1a",
+      "time": "2026-12-15 11:02:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "India's trade minister: The agreement includes safeguards to ensure India's tariffs remain below those of comparable economies."
+    },
+    {
+      "id": "mkt:01a277a6-1585-7449-b989-7e8db2df51f7",
+      "time": "2026-12-15 11:01:42",
+      "tags": [
+        "MKT News",
+        "601500.SS",
+        "Impact mixed"
+      ],
+      "text": "【General Science strategically stockpiles key raw materials at low prices】At its Q3 2026 earnings briefing on Dec. 15, General Science said prices of natural rubber, synthetic rubber, carbon black and chemical additives rose sharply in the quarter amid the U.S.-Israeli-Iranian conflict and shifts in supply and demand. Drawing on its assessment of raw-material price trends, the company strategically stockpiled key materials when prices were low. It will also explore hedging to mitigate the risk of sharp price swings."
+    },
+    {
+      "id": "mkt:01a277a6-036b-7449-b989-709a4ce75689",
+      "time": "2026-12-15 11:01:38",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's M2 money supply rose 0.1% MoM in October, versus 0.4% previously."
+    },
+    {
+      "id": "mkt:01a277a5-eecd-7449-b989-6f55932d51df",
+      "time": "2026-12-15 11:01:32",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "South Korea | M2 Money Supply (MoM) (Oct) | actual 0.1% | previous 0.40%"
+    },
+    {
+      "id": "mkt:01a277a5-b5ad-7449-b989-640c57b71cdb",
+      "time": "2026-12-15 11:01:18",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea’s L money supply rose 0.3% MoM in October, versus 0.4% previously."
+    },
+    {
+      "id": "mkt:01a277a5-a557-7449-b989-59e159cee73b",
+      "time": "2026-12-15 11:01:14",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "South Korea | L Money Supply (MoM) (Oct) | actual 0.3% | previous 0.40%"
+    },
+    {
+      "id": "5280982",
+      "time": "2026-12-15 11:00:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "【海光資訊正式釋出深算四號 面向前沿大模型訓練等場景】今日，海光資訊在北京舉行的光合組織2026人工智慧創新大會（HAIC 2026）上正式釋出新一代旗艦級加速晶片深算四號（DCU-4G）。該晶片面向前沿大模型訓練、高通量推理及多智慧體協作，在原生支援FP16及FP8計算的基礎上，新增MXFP4和NVFP4計算能力，整體AI計算效能實現大幅提升。據介紹，深算四號採用高效能多芯粒（Chiplet）架構，引入了金剛石均熱層及金剛石複合材料散熱片，搭載288GB大容量視訊記憶體，視訊記憶體頻寬達7.2TB/s。同時，新品採用差異化算力與視訊記憶體配置，形成涵蓋標準加速卡、風冷及液冷計算模組的系列化產品。"
+    },
+    {
+      "id": "5280981",
+      "time": "2026-12-15 11:00:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "戈亞爾：完成該協議的法律審查需要兩到兩個半月的時間。"
+    },
+    {
+      "id": "5280979",
+      "time": "2026-12-15 11:00:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國中煤在四川旺蒼成立能源公司，含AI相關業務】企查查APP顯示，近日，中煤（旺蒼）能源有限公司成立，經營範圍包含：再生資源銷售；人工智慧行業應用系統整合服務；發電技術服務；風力發電技術服務等。企查查股權穿透顯示，該公司由中國中煤能源集團有限公司間接全資持股。"
+    },
+    {
+      "id": "5280978",
+      "time": "2026-12-15 11:00:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國10月經調整後的M2貨幣供應量環比增長0.1%。"
+    },
+    {
+      "id": "mkt:01a277a4-9bb3-7449-b989-56484ef14d33",
+      "time": "2026-12-15 11:00:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's L money supply rose 7.4% YoY in October, up from 7.0% previously."
+    },
+    {
+      "id": "5280977",
+      "time": "2026-12-15 11:00:04",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "滙豐資產管理：任命Kaneko為亞洲及中東地區臨時執行長。"
+    },
+    {
+      "id": "mkt:01a277a4-851c-7449-b989-4895ad4679a8",
+      "time": "2026-12-15 11:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "South Korea | L Money Supply (YoY) (Oct) | actual 7.4% | previous 7%"
+    },
+    {
+      "id": "5280976",
+      "time": "2026-12-15 10:59:33",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【通用股份：對主要原材料在低位時策略性進行儲備】通用股份在12月15日舉行的2026年第三季度業績說明會上表示，受美以伊衝突、市場供需變化等因素影響，2026年第三季度天然膠、合成膠、炭黑及化工助劑價格大幅上漲，公司基於長期以來對原材料價格走勢的瞭解和判斷，根據供需情況，對主要原材料在低位時策略性進行儲備。公司後續將積極嘗試套期保值業務，規避主要原材料價格大幅波動的風險。"
+    },
+    {
+      "id": "5280975",
+      "time": "2026-12-15 10:59:20",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "南向資金淨買入額達40億港元。"
+    },
+    {
+      "id": "5280969",
+      "time": "2026-12-15 10:58:49",
+      "tags": [
+        "公司",
+        "觀點",
+        "國際"
+      ],
+      "text": "【高盛：首予Anthropic目標價164美元，2030年自由現金流有望達360億美元】高盛在最新研報中首次覆蓋Anthropic，給出“買入”評級和164美元的12個月目標價，並預計這家AI公司在經歷數年的現金消耗後，將於2030年實現全年自由現金流轉正，規模約360億美元。該行認為，Anthropic的商業模式存在一個自我強化的迴圈即“算力飛輪”：算力效率提升壓低單價，更低的價格刺激用量擴張，收入隨之繼續增長。包括Eric Sheridan在內的分析師團隊同時給出了68美元的悲觀情景和212美元的樂觀情景。該行同時披露，其與Anthropic存在投資銀行業務關係並持有超過0.5%的股份，投資者應將此視為潛在利益衝突。"
+    },
+    {
+      "id": "mkt:01a277a2-c1d9-7449-b989-407247b2599a",
+      "time": "2026-12-15 10:58:04",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said there was strong unity at the G20 meeting today."
+    },
+    {
+      "id": "5280968",
+      "time": "2026-12-15 10:58:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "【中方呼籲管控烏克蘭局勢外溢影響 維護產供鏈穩定】當地時間14日，聯合國安理會審議烏克蘭局勢，關切冬季到來之際，電力、供暖和供水等基礎設施遭受襲擊對民眾生活造成的影響。中方代表提出，要管控外溢影響，維護產供鏈穩定；國際社會應該共同努力、相向而行，推動危機早日實現政治解決。中國常駐聯合國副代表孫磊表示，歲末之際，烏克蘭危機仍未畫上句號。回顧這一年，重要利益攸關方提出了一些和平倡議，各方開展了多輪對話接觸，和平呼聲比以往任何時候都更加強烈；但與此同時，地面戰事愈演愈烈，新的襲擊不斷髮生，造成大量平民傷亡和設施損毀，令人痛心。孫磊提出三點主張：一要推動局勢降溫，防止戰事升級，呼籲當事方保持冷靜剋制，遵守國際人道法，避免襲擊平民和民用設施，保障能源、供暖等關鍵基礎設施安全，幫助民眾度過寒冬；二要管控外溢影響，維護產供鏈穩定，黑海商船遇襲、俄烏港口設施遭破壞已導致糧食和能源出口受阻，發展中國家首當其衝；三要把握和談契機，積累和平共識，對話談判是唯一可行出路，上月俄美烏三方會談就大規模換俘達成一致，證明只要堅持談下去，就有實現和平的希望。"
+    },
     {
       "id": "5280967",
       "time": "2026-12-15 10:57:49",
