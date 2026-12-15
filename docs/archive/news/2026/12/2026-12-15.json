@@ -1,7 +1,169 @@
 {
   "date": "2026-12-15",
-  "count": 355,
+  "count": 372,
   "items": [
+    {
+      "id": "5280948",
+      "time": "2026-12-15 10:53:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普結束G20晚宴講話。"
+    },
+    {
+      "id": "5280946",
+      "time": "2026-12-15 10:53:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中證500ETF嘉實大幅放量】中證500ETF嘉實大幅放量，當前成交額為15億，較昨日全天成交額放量超580%。"
+    },
+    {
+      "id": "mkt:01a2779e-94e4-7449-b989-2d61bf41a4c3",
+      "time": "2026-12-15 10:53:31",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "Trading in Harvest’s CSI 500 ETF surged, with turnover at 1.5 bln yuan, more than 580% above yesterday’s full-day total."
+    },
+    {
+      "id": "mkt:01a2779e-93f1-7449-b989-27006c1f476b",
+      "time": "2026-12-15 10:53:30",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "Hang Seng Index"
+      ],
+      "text": "【China's consumer prices expected to continue rising modestly】China's consumer prices are expected to continue rising modestly, National Bureau of Statistics spokesman Wang Guanhua said, adding that the underlying trend of moderate gains was unchanged. As supporting policies take effect, household consumption potential is expected to be further unleashed."
+    },
+    {
+      "id": "5280942",
+      "time": "2026-12-15 10:53:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：明天的會議將帶來許多積極成果。"
+    },
+    {
+      "id": "5280941",
+      "time": "2026-12-15 10:53:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【每臺機器人須獨立跑完全程 2027北京亦莊人形機器人半馬難度升級】昨天，2027北京亦莊人形機器人半程馬拉松新聞釋出會舉辦。記者從會上獲悉，2027北京亦莊人形機器人半程馬拉松擬於2027年4月18日舉辦。賽事規則將在2026年基礎上進一步完善，實行“一機到底”新規等，推動賽事從“速度比拼”向“全維度技術能力檢驗”升級。（北京日報）"
+    },
+    {
+      "id": "5280940",
+      "time": "2026-12-15 10:53:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "【國家統計局：消費價格溫和上漲的態勢有望延續】12月15日，國家統計局新聞發言人、國民經濟綜合統計司副司長王冠華在國新辦舉行的新聞釋出會上表示，當前消費價格溫和上漲的基本格局沒有改變。隨著各地區各部門加快落實中央經濟工作會議的部署，各項配套的政策舉措落地見效，居民消費潛力有望不斷釋放，下階段消費價格溫和上漲的態勢有望得到延續。"
+    },
+    {
+      "id": "5280931",
+      "time": "2026-12-15 10:51:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：今天的氣氛非常團結。"
+    },
+    {
+      "id": "5280930",
+      "time": "2026-12-15 10:51:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "【瀕死病豬事件牽出山東寵糧產業鏈？多家企業回應】12月11日，澎湃新聞釋出暗訪調查報道，揭露黑龍江哈爾濱兩家生豬屠宰企業涉嫌宰殺、銷售瀕死病豬的產業黑鏈。調查發現，涉事肉品除了銷往哈爾濱本地及吉林外，還流入山東等外地市場。其中，臨沂一家寵物食品加工企業被曝接收豬胴體。這一供貨關聯迅速引發消費者對寵物食品原料安全的擔憂。作為國內寵物食品生產的重要集聚地，山東彙集了眾多寵物食品企業。事件發酵後，不少消費者開始關注手中寵糧的原料構成及供應商來源。不過，截至目前，涉事肉品的具體用途和最終流向仍在調查，尚無官方結論表明其已進入寵物食品生產環節。記者首先致電了本次涉事企業臨沂寶利，對方表示不方便接聽電話，隨即結束通話。此外，記者還聯絡了中寵股份旗下“頑皮”品牌、乖寶寵物旗下“麥富迪”品牌、路斯股份等多家頭部寵物食品企業的官方客服，以及國內頭部代工企業帥克寵物。受訪企業大多表示，未使用豬肉原料，且供應商均經過資質稽核，原料來源可追溯。（21世紀經濟報道）"
+    },
+    {
+      "id": "5280929",
+      "time": "2026-12-15 10:51:22",
+      "tags": [
+        "市場"
+      ],
+      "text": "【多隻寬基ETF顯著放量成交】科創50ETF易方達（588080）、科創50ETF華夏（588000）、中證1000ETF廣發（560010）、滬深300ETF華泰柏瑞（510300）盤中顯著放量成交，成交額分別為42億、39億、28億、20億。"
+    },
+    {
+      "id": "mkt:01a2779c-1cb7-7449-b989-1be5eb2b8773",
+      "time": "2026-12-15 10:50:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100"
+      ],
+      "text": "India could buy aircraft and data center equipment from the United States, with total purchases potentially exceeding $500 billion over the long term, the trade minister said."
+    },
+    {
+      "id": "5280928",
+      "time": "2026-12-15 10:50:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：就商業和貿易問題進行了討論。"
+    },
+    {
+      "id": "mkt:01a2779b-f3c4-7449-b989-158a2f953b85",
+      "time": "2026-12-15 10:50:38",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China",
+        "02513.HK",
+        "Impact bullish",
+        "00100.HK",
+        "06651.HK"
+      ],
+      "text": "Hong Kong-listed AI application stocks rise; Zhipu (02513.HK) gains more than 4%, MiniMax-W (00100.HK) nearly 2%, with 51WORLD (06651.HK) and NetDragon (00777.HK) also higher."
+    },
+    {
+      "id": "5280927",
+      "time": "2026-12-15 10:50:31",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印尼盾<IDR=>兌美元匯率跌至18,437的歷史新低。"
+    },
+    {
+      "id": "mkt:01a2779b-c7fa-7449-b989-0b1198b829d3",
+      "time": "2026-12-15 10:50:27",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Indonesia's rupiah hit a record low of 18,437 per dollar."
+    },
+    {
+      "id": "mkt:01a2779b-b334-7449-b989-0784aabfaac4",
+      "time": "2026-12-15 10:50:22",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "India’s trade minister says the country’s $500 billion in intended purchases is nonbinding and the agreement contains no clawback clause."
+    },
+    {
+      "id": "5280926",
+      "time": "2026-12-15 10:50:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：今天共同探討了戰爭與和平問題。"
+    },
     {
       "id": "mkt:01a2779b-9519-7449-b988-fc243d0adfd9",
       "time": "2026-12-15 10:50:14",
