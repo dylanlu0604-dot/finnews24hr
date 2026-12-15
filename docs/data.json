@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-16 06:37:16",
-  "count": 4779,
+  "updated": "2026-12-16 06:40:54",
+  "count": 4782,
   "items": [
+    {
+      "id": "5283185",
+      "time": "2026-12-16 06:40:07",
+      "tags": [
+        "央行",
+        "市場"
+      ],
+      "text": "【長債收益率接連破位，跨年行情下機構分歧加劇】12月15日，長債行情繼續突破，DM資料顯示：10年期國債收益率盤中一度下探至1.4990%，收盤報1.4925%，正式跌破1.5%這一市場密切關注的關口；30年期國債收益率同步回落至1.8990%，30年期國債期貨盤中站上120元。年末，銀行、保險配置盤疊加交易資金提前佈局跨年行情，央行持續投放流動性維持資金面寬鬆，支撐本輪長債走牛。不過隨著收益率持續下行，機構分歧逐步顯現，後續行情能否延續，核心要看銀行負債成本能否進一步下行、買盤力量能否持續接力。（上證報）"
+    },
+    {
+      "id": "mkt:01a27bdc-ec3e-7449-b9a9-1141f4bef560",
+      "time": "2026-12-16 06:40:05",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bullish"
+      ],
+      "text": "【Trump reiterates support for Jensen Huang】U.S. President Trump said NVIDIA's board was right to bring Jensen Huang back, adding that Huang is far ahead of everyone else in chips."
+    },
+    {
+      "id": "5283184",
+      "time": "2026-12-16 06:39:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普談英偉達：我們將看看事態如何發展。"
+    },
+    {
+      "id": "mkt:01a27bdb-0a29-7449-b9a9-0a872686119c",
+      "time": "2026-12-16 06:38:01",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Macro & Rates",
+        "US Economy",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "U.S. President Trump: Nvidia-related developments have undoubtedly hurt the economy."
+    },
+    {
+      "id": "5283183",
+      "time": "2026-12-16 06:37:51",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "特朗普談黃仁勳：讓他回去吧，他已經吸取了慘痛的教訓。英偉達事件無疑已對經濟造成損害。"
+    },
     {
       "id": "mkt:01a27bda-0fd9-7449-b9a9-0024f451d98c",
       "time": "2026-12-16 06:36:57",
@@ -41773,22 +41829,6 @@
         "其他"
       ],
       "text": "【OpenAI發現Windows系統一處嚴重漏洞】OpenAI在社交媒體發文表示，微軟剛剛修復了Windows系統.NET Framework中的一處嚴重漏洞。該漏洞由SLCyberSec利用Codex以及OpenAI的Daybreak模型發現，OpenAI負責協調處置響應工作。Searchlight團隊提交該漏洞線索，協助研判漏洞的影響範圍。OpenAI稱，聯合使用Codex追蹤該漏洞在微軟Exchange、SharePoint中的傳播鏈路，在實驗室環境驗證漏洞實際影響，並將相關發現上報給微軟。"
-    },
-    {
-      "id": "5266601",
-      "time": "2026-12-09 06:39:13",
-      "tags": [
-        "其他"
-      ],
-      "text": "【沙特利雅得傳出爆炸聲 王國中心大廈附近升起濃煙】沙烏地阿拉伯首都利雅得9日凌晨傳出數次爆炸聲。據目擊者稱，位於利雅得市中心的王國中心大廈附近升起濃煙。（新華社）"
-    },
-    {
-      "id": "5266600",
-      "time": "2026-12-09 06:37:40",
-      "tags": [
-        "其他"
-      ],
-      "text": "市場評論：Lululemon退出鞋類業務是其失勢的最新跡象。"
     }
   ]
 }
