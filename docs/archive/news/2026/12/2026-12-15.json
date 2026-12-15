@@ -1,7 +1,41 @@
 {
   "date": "2026-12-15",
-  "count": 455,
+  "count": 459,
   "items": [
+    {
+      "id": "5281166",
+      "time": "2026-12-15 11:38:09",
+      "tags": [
+        "公司"
+      ],
+      "text": "【金證股份子公司金微藍中標某券商網上營業廳信創專案】近日，金證股份創新業務子公司金微藍中標某券商網上營業廳信創專案。專案將建設券商APP與H5網上營業廳辦理入口，配套影片坐席與業務稽核平臺，為開戶、賬戶服務和預約辦理提供全鏈路服務。"
+    },
+    {
+      "id": "5281162",
+      "time": "2026-12-15 11:38:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【上海銀行首批參與上海清算所外匯中央對手貨幣對拓展業務】12月14日，上海銀行作為首批參與機構，落地上海清算所外匯中央對手清算貨幣對拓展業務，順利完成美元對新加坡元（USDSGD）、紐西蘭元對美元（NZDUSD）淨額清算首日交易。"
+    },
+    {
+      "id": "5281161",
+      "time": "2026-12-15 11:36:59",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【夏凡捷出任中信建投證券策略聯席首席分析師】12月15日，中信建投證券宣佈，夏凡捷正式擔任中信建投證券策略聯席首席分析師。簡歷顯示，夏凡捷，本碩畢業於武漢大學金融工程專業，曾任安信證券高階策略分析師，長期從事市場策略、專題研究和資產配置方面的工作。"
+    },
+    {
+      "id": "mkt:01a277c6-3bcd-7449-b98a-195081dd6cb2",
+      "time": "2026-12-15 11:36:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "The CSI Convertible Bond Index fell 0.17% at midday. Hongtu Convertible Bond dropped 9.54%, Dongnan Convertible Bond fell 6.87% and Fengyu Convertible Bond lost 2.94%; Fuxin Convertible Bond rose 7.00%, Jingce Convertible Bond 2 gained 5.74% and Shenghui Convertible Bond advanced 4.95%."
+    },
     {
       "id": "5281156",
       "time": "2026-12-15 11:35:43",
