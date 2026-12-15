@@ -1,7 +1,76 @@
 {
-  "updated": "2026-12-16 07:27:34",
-  "count": 4823,
+  "updated": "2026-12-16 07:31:10",
+  "count": 4827,
   "items": [
+    {
+      "id": "mkt:01a27c0b-4506-7449-b9aa-096bcc5d411e",
+      "time": "2026-12-16 07:30:42",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "XAUUSD",
+        "Impact bullish",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Trump defends close ties with Putin, says World War III may have erupted otherwise】Trump defended his relationship with Putin, saying close contact helped prevent Moscow from escalating global tensions and would ultimately end the nearly five-year Russia-Ukraine war. At a news conference in Florida on Tuesday after the G20 summit, Trump said: “Who knows? If it weren’t for me, we might already be in World War III. Putin could completely destroy Kyiv. He has a lot of missiles and could take actions with extremely serious consequences. I won’t even say what else he might do.” Trump suggested he feared Putin could use nuclear weapons, saying: “Some people say Putin would never use nuclear weapons. I hope that’s true.”"
+    },
+    {
+      "id": "5283253",
+      "time": "2026-12-16 07:30:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "聯邦快遞：運營影響（包括可能的延誤）或將於2026年12月15日影響美國境內的聯邦快遞取派件服務。"
+    },
+    {
+      "id": "mkt:01a27c0a-7ec6-7449-b9aa-00ade27e19bd",
+      "time": "2026-12-16 07:29:51",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Japanese Prime Minister Sanae Takaichi said she had informed U.S. President Donald Trump that Japan plans to revise its national security strategy."
+    },
+    {
+      "id": "mkt:01a27c09-f6b1-7449-b9a9-fd0f330843d5",
+      "time": "2026-12-16 07:29:17",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "Japanese Prime Minister Takaichi called on the G20 to mount a coordinated response to restrictions on critical mineral supplies."
+    },
+    {
+      "id": "mkt:01a27c09-b965-7449-b9a9-f5867d0c5937",
+      "time": "2026-12-16 07:29:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Japanese Prime Minister Takaichi called on the EU to treat Japan-made electric vehicles on par with EVs produced within the bloc."
+    },
+    {
+      "id": "5283252",
+      "time": "2026-12-16 07:28:53",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【特朗普：澤連斯基應該經歷選舉】在回答有關問題時，美國總統特朗普表示，烏克蘭總統澤連斯基“應該經歷一場選舉”。特朗普是在二十國集團(G20)新聞釋出會上發表上述言論的。特朗普表示，戰爭不是暫停選舉的好理由。特朗普稱，他相信普京希望達成和平協議，但澤連斯基因為歐洲給烏克蘭的資金而不願達成協議。"
+    },
+    {
+      "id": "5283251",
+      "time": "2026-12-16 07:28:04",
+      "tags": [
+        "公司"
+      ],
+      "text": "碧桂園在港交所公告：截至 2026 年 12 月 10 日，發行人及其子公司較2026 年12 月3 日涉及新增標的金額 5,000 萬元以上的未決訴訟、仲裁案件12 宗，標的金額合計約22.95 億元。根據中國執行資訊公開網，結合第三方平臺資料，截至2026 年12 月10日，發行人本部較 2026 年 12 月 3 日無新增失信被執行人情形。"
+    },
     {
       "id": "mkt:01a27c08-166f-7449-b9a9-ede7c8c4ca62",
       "time": "2026-12-16 07:27:14",
@@ -9,6 +78,14 @@
         "MKT News"
       ],
       "text": "【Chinese President Xi Jinping meets U.S. President Donald Trump】Chinese President Xi Jinping met U.S. President Donald Trump in Miami on the evening of Dec. 15 local time."
+    },
+    {
+      "id": "5283250",
+      "time": "2026-12-16 07:27:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "碧桂園：截至2026年12月10日，未被列為失信被執行人。"
     },
     {
       "id": "5283249",
@@ -42157,41 +42234,6 @@
         "市場"
       ],
       "text": "標普500指數期貨下跌0.3%，納斯達克100指數期貨下跌0.4%。"
-    },
-    {
-      "id": "5266650",
-      "time": "2026-12-09 07:31:04",
-      "tags": [
-        "其他"
-      ],
-      "text": "【北京：加快推動人工智慧賦能科學研究 建設全球科學智慧創新中樞】日前，北京市委副書記、市長殷勇在海淀區調研科學智慧發展工作。他強調，發揮北京教育科技人才資源優勢，加快推動人工智慧賦能科學研究，以人工智慧引領科研正規化變革，促進各領域科學研究加速突破，提升科學研究效能，推動科技創新和產業創新深度融合，努力建設全球科學智慧創新中樞。殷勇在調研時強調，當前，人工智慧賦能科學研究已成為人工智慧影響深遠、前景廣闊的關鍵賽道，能夠對科學研究產生正規化變革。要系統推進全鏈條佈局，強化模型、資料、儀器、實驗室、應用場景等科研要素高效協同，持續深化科學基礎大模型與人工智慧基礎設施建設，推動本市科學智慧取得更多突破性進展。夯實科研硬體底座，加強高階科學儀器產業謀劃佈局，加大人工智慧原生科研儀器攻關力度，促進儀器產業化發展，助力提升科學問題發現效率，產出更多重大原創成果。圍繞藥物發現、合成生物等重點方向，統籌組織各類創新主體打造一批標杆自主實驗室，加強開放共享，不斷積累高質量、可溯源科學資料，儘快形成示範效應。積極拓展高價值應用場景，縮短研發迭代週期，賦能產業提質增效。強化企業服務保障，著力解決應用場景、資料、投融資等方面需求，營造科學智慧良好創新生態。"
-    },
-    {
-      "id": "5266649",
-      "time": "2026-12-09 07:30:19",
-      "tags": [
-        "其他"
-      ],
-      "text": "【新型浮動費率基金突破200只 公募費率改革邁向縱深】自2025年5月首批產品落地以來，新型浮動費率基金在一年半時間內完成了從“試點探索”到“常態供給”的跨越。Wind資料顯示，截至12月8日記者發稿時，全市場新型浮動費率基金數量達到206只，站穩200只“大關”，合計管理規模超1200億元。佈局機構從首批26家擴容至44家，增長近70%，中小型公募亦相繼入場。業內人士表示，新型浮動費率基金的快速擴容，標誌著公募費率改革已從“降費”階段實質性邁入“改機制”階段，推動行業從規模導向轉向投研驅動、從營銷驅動迴歸“受人之託、代人理財”本源，為公募基金高質量發展提供了可複製的制度樣本。（經濟參考報）"
-    },
-    {
-      "id": "5266648",
-      "time": "2026-12-09 07:29:06",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "【主要期限國債利率“1字頭” 機構債券配置需求漸顯】時至年末，30年期國債收益率再次降至2%以下。至此，從1年期到30年期，主要期限國債活躍券收益率均處於“1字頭”區間。隨著跨年資金預期趨穩，同業活期存款利率下調，機構對債券的配置需求逐步顯現。其中，貨幣基金和理財產品更青睞短期品種，保險資金關注長債配置機會，此前減持長債的公募基金也開始回補。（上海證券報）"
-    },
-    {
-      "id": "5266647",
-      "time": "2026-12-09 07:27:47",
-      "tags": [
-        "公司",
-        "央行",
-        "國際"
-      ],
-      "text": "【港股上市公司積極回購 機構建議保持均衡配置】Wind資料顯示，截至12月7日，2026年以來共有393家港股上市公司合計回購了121.81億股，回購金額超1400億港元；騰訊控股、友邦保險、小米集團-W等個股多次進行大手筆回購。分析人士認為，美聯儲議息落地後擾動有望減弱，港股指數下行空間有限，短期或震盪築底，基本面反轉仍需等待。短期配置上可維持相對均衡。（中國證券報）"
     }
   ]
 }

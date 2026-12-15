@@ -1,7 +1,76 @@
 {
   "date": "2026-12-16",
-  "count": 426,
+  "count": 434,
   "items": [
+    {
+      "id": "mkt:01a27c0b-4506-7449-b9aa-096bcc5d411e",
+      "time": "2026-12-16 07:30:42",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "XAUUSD",
+        "Impact bullish",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Trump defends close ties with Putin, says World War III may have erupted otherwise】Trump defended his relationship with Putin, saying close contact helped prevent Moscow from escalating global tensions and would ultimately end the nearly five-year Russia-Ukraine war. At a news conference in Florida on Tuesday after the G20 summit, Trump said: “Who knows? If it weren’t for me, we might already be in World War III. Putin could completely destroy Kyiv. He has a lot of missiles and could take actions with extremely serious consequences. I won’t even say what else he might do.” Trump suggested he feared Putin could use nuclear weapons, saying: “Some people say Putin would never use nuclear weapons. I hope that’s true.”"
+    },
+    {
+      "id": "5283253",
+      "time": "2026-12-16 07:30:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "聯邦快遞：運營影響（包括可能的延誤）或將於2026年12月15日影響美國境內的聯邦快遞取派件服務。"
+    },
+    {
+      "id": "mkt:01a27c0a-7ec6-7449-b9aa-00ade27e19bd",
+      "time": "2026-12-16 07:29:51",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Japanese Prime Minister Sanae Takaichi said she had informed U.S. President Donald Trump that Japan plans to revise its national security strategy."
+    },
+    {
+      "id": "mkt:01a27c09-f6b1-7449-b9a9-fd0f330843d5",
+      "time": "2026-12-16 07:29:17",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "Japanese Prime Minister Takaichi called on the G20 to mount a coordinated response to restrictions on critical mineral supplies."
+    },
+    {
+      "id": "mkt:01a27c09-b965-7449-b9a9-f5867d0c5937",
+      "time": "2026-12-16 07:29:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Japanese Prime Minister Takaichi called on the EU to treat Japan-made electric vehicles on par with EVs produced within the bloc."
+    },
+    {
+      "id": "5283252",
+      "time": "2026-12-16 07:28:53",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【特朗普：澤連斯基應該經歷選舉】在回答有關問題時，美國總統特朗普表示，烏克蘭總統澤連斯基“應該經歷一場選舉”。特朗普是在二十國集團(G20)新聞釋出會上發表上述言論的。特朗普表示，戰爭不是暫停選舉的好理由。特朗普稱，他相信普京希望達成和平協議，但澤連斯基因為歐洲給烏克蘭的資金而不願達成協議。"
+    },
+    {
+      "id": "5283251",
+      "time": "2026-12-16 07:28:04",
+      "tags": [
+        "公司"
+      ],
+      "text": "碧桂園在港交所公告：截至 2026 年 12 月 10 日，發行人及其子公司較2026 年12 月3 日涉及新增標的金額 5,000 萬元以上的未決訴訟、仲裁案件12 宗，標的金額合計約22.95 億元。根據中國執行資訊公開網，結合第三方平臺資料，截至2026 年12 月10日，發行人本部較 2026 年 12 月 3 日無新增失信被執行人情形。"
+    },
     {
       "id": "mkt:01a27c08-166f-7449-b9a9-ede7c8c4ca62",
       "time": "2026-12-16 07:27:14",
@@ -9,6 +78,14 @@
         "MKT News"
       ],
       "text": "【Chinese President Xi Jinping meets U.S. President Donald Trump】Chinese President Xi Jinping met U.S. President Donald Trump in Miami on the evening of Dec. 15 local time."
+    },
+    {
+      "id": "5283250",
+      "time": "2026-12-16 07:27:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "碧桂園：截至2026年12月10日，未被列為失信被執行人。"
     },
     {
       "id": "5283249",
