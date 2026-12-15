@@ -1,7 +1,120 @@
 {
   "date": "2026-12-16",
-  "count": 365,
+  "count": 378,
   "items": [
+    {
+      "id": "5283209",
+      "time": "2026-12-16 07:01:48",
+      "tags": [
+        "市場"
+      ],
+      "text": "澳大利亞標普/ASX 200指數早盤下跌1%，報8750.70點。"
+    },
+    {
+      "id": "mkt:01a27bf0-8e88-7449-b9a9-a462a9f5a246",
+      "time": "2026-12-16 07:01:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump concludes news conference."
+    },
+    {
+      "id": "5283208",
+      "time": "2026-12-16 07:01:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "波蘭總統納夫羅茨基在邁阿密表示，他對在美國於波蘭設立永久軍事基地的前景持樂觀態度。"
+    },
+    {
+      "id": "5283207",
+      "time": "2026-12-16 07:01:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國資料部：11月就業人數同比增加9.4萬人，10月為增加13.9萬人。"
+    },
+    {
+      "id": "5283206",
+      "time": "2026-12-16 07:00:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國11月失業率 2.6%，前值2.50%。"
+    },
+    {
+      "id": "5283205",
+      "time": "2026-12-16 07:00:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "馬斯克：希望本週開始向美國的孩子們分發SpaceX的股票。"
+    },
+    {
+      "id": "5283204",
+      "time": "2026-12-16 07:00:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國11月失業率 2.6%，前值2.50%。"
+    },
+    {
+      "id": "mkt:01a27bef-4032-7449-b9a9-98163ad51f46",
+      "time": "2026-12-16 07:00:06",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's unemployment rate rose to 2.6% in November from 2.5%."
+    },
+    {
+      "id": "mkt:01a27bef-2807-7449-b9a9-932255378dec",
+      "time": "2026-12-16 07:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "South Korea | Unemployment Rate (Nov) | actual 2.6% | previous 2.50%"
+    },
+    {
+      "id": "5283203",
+      "time": "2026-12-16 06:59:56",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國總統特朗普：如有必要，我將打擊伊朗鎬山。"
+    },
+    {
+      "id": "mkt:01a27bee-f4b6-7449-b9a9-88920204149c",
+      "time": "2026-12-16 06:59:47",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "U.S. President Trump: I will strike Iran’s Pickaxe Mountain if necessary."
+    },
+    {
+      "id": "5283202",
+      "time": "2026-12-16 06:59:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：五角大樓正尋求從國會獲得500億美元的人工智慧相關資金。"
+    },
+    {
+      "id": "mkt:01a27bee-715e-7449-b9a9-85f030e6941b",
+      "time": "2026-12-16 06:59:13",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said he believes Zelenskiy is unwilling to strike a deal because he has Europe’s support."
+    },
     {
       "id": "mkt:01a27bed-714f-7449-b9a9-7910ef2e9c03",
       "time": "2026-12-16 06:58:08",
