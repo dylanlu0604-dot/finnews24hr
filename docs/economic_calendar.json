@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-16 07:16:46",
+  "updated": "2026-12-16 07:20:27",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
-  "count": 425,
+  "count": 433,
   "history_summary": {
     "cached": 425,
-    "fetched": 0,
+    "fetched": 8,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -18,7 +18,7 @@
       "interval": "this_week",
       "label": "本週",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-      "count": 300,
+      "count": 308,
       "dates": [
         {
           "date": "2026-12-14",
@@ -5217,7 +5217,7 @@
         },
         {
           "date": "2026-12-16",
-          "count": 94,
+          "count": 102,
           "events": [
             {
               "id": "capital:1190641",
@@ -5568,6 +5568,470 @@
               "history_checked_at": "2026-12-06 00:03:23"
             },
             {
+              "id": "capital:1195541",
+              "fid": "1195541",
+              "interval": "this_week",
+              "date": "2026-12-16",
+              "time": "05:30",
+              "datetime": "2026-12-16 05:30:00",
+              "display_time": "12/16 05:30",
+              "country": "美國",
+              "title": "美國至12月11日當週API原油庫存(萬桶)",
+              "importance": 2,
+              "previous": "223.1",
+              "forecast": "45.3",
+              "actual": "-143.2",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195541",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "12/09",
+                  "actual": "223.1",
+                  "forecast": "115.6",
+                  "previous": "-119.1"
+                },
+                {
+                  "date": "12/02",
+                  "actual": "-119.1",
+                  "forecast": "-41",
+                  "previous": "12.6"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "12.6",
+                  "forecast": "90",
+                  "previous": "527.8"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "527.8",
+                  "forecast": "-50",
+                  "previous": "896.8"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "896.8",
+                  "forecast": "-32.7",
+                  "previous": "-526.7"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "-526.7",
+                  "forecast": "198.7",
+                  "previous": "-203.1"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-16 07:20:22"
+            },
+            {
+              "id": "capital:1195546",
+              "fid": "1195546",
+              "interval": "this_week",
+              "date": "2026-12-16",
+              "time": "05:30",
+              "datetime": "2026-12-16 05:30:00",
+              "display_time": "12/16 05:30",
+              "country": "美國",
+              "title": "美國至12月11日當週API原油進口(萬桶)",
+              "importance": 1,
+              "previous": "119.9",
+              "forecast": "--",
+              "actual": "-98",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195546",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "12/09",
+                  "actual": "119.9",
+                  "forecast": "-",
+                  "previous": "-84.2"
+                },
+                {
+                  "date": "12/02",
+                  "actual": "-84.2",
+                  "forecast": "-",
+                  "previous": "10.1"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "10.1",
+                  "forecast": "-",
+                  "previous": "-17.8"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "-17.8",
+                  "forecast": "-",
+                  "previous": "24.1"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "24.1",
+                  "forecast": "-",
+                  "previous": "46.3"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "46.3",
+                  "forecast": "-",
+                  "previous": "-13.7"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-16 07:20:22"
+            },
+            {
+              "id": "capital:1195545",
+              "fid": "1195545",
+              "interval": "this_week",
+              "date": "2026-12-16",
+              "time": "05:30",
+              "datetime": "2026-12-16 05:30:00",
+              "display_time": "12/16 05:30",
+              "country": "美國",
+              "title": "美國至12月11日當週API取暖油庫存(萬桶)",
+              "importance": 1,
+              "previous": "-64.6",
+              "forecast": "--",
+              "actual": "39.8",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195545",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "12/09",
+                  "actual": "-64.6",
+                  "forecast": "-",
+                  "previous": "10.9"
+                },
+                {
+                  "date": "12/02",
+                  "actual": "10.9",
+                  "forecast": "-",
+                  "previous": "-9"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "-9",
+                  "forecast": "-",
+                  "previous": "-27.3"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "-27.3",
+                  "forecast": "-",
+                  "previous": "43.3"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "43.3",
+                  "forecast": "-",
+                  "previous": "-27"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "-27",
+                  "forecast": "-",
+                  "previous": "38"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-16 07:20:22"
+            },
+            {
+              "id": "capital:1195544",
+              "fid": "1195544",
+              "interval": "this_week",
+              "date": "2026-12-16",
+              "time": "05:30",
+              "datetime": "2026-12-16 05:30:00",
+              "display_time": "12/16 05:30",
+              "country": "美國",
+              "title": "美國至12月11日當週API庫欣原油庫存(萬桶)",
+              "importance": 1,
+              "previous": "-42",
+              "forecast": "--",
+              "actual": "-69.5",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195544",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "12/09",
+                  "actual": "-42",
+                  "forecast": "-",
+                  "previous": "-77.5"
+                },
+                {
+                  "date": "12/02",
+                  "actual": "-77.5",
+                  "forecast": "-",
+                  "previous": "-66.6"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "-66.6",
+                  "forecast": "-",
+                  "previous": "-169.1"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "-169.1",
+                  "forecast": "-",
+                  "previous": "18.2"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "18.2",
+                  "forecast": "-",
+                  "previous": "51.1"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "51.1",
+                  "forecast": "-",
+                  "previous": "-45.3"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-16 07:20:22"
+            },
+            {
+              "id": "capital:1195547",
+              "fid": "1195547",
+              "interval": "this_week",
+              "date": "2026-12-16",
+              "time": "05:30",
+              "datetime": "2026-12-16 05:30:00",
+              "display_time": "12/16 05:30",
+              "country": "美國",
+              "title": "美國至12月11日當週API成品油進口(萬桶/日)",
+              "importance": 1,
+              "previous": "-18.7",
+              "forecast": "--",
+              "actual": "-34.1",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195547",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "12/09",
+                  "actual": "-18.7",
+                  "forecast": "-",
+                  "previous": "6.2"
+                },
+                {
+                  "date": "12/02",
+                  "actual": "6.2",
+                  "forecast": "-",
+                  "previous": "-5.5"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "-5.5",
+                  "forecast": "-",
+                  "previous": "14.7"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "14.7",
+                  "forecast": "-",
+                  "previous": "5"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "5",
+                  "forecast": "-",
+                  "previous": "5.2"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "5.2",
+                  "forecast": "-",
+                  "previous": "-37.9"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-16 07:20:22"
+            },
+            {
+              "id": "capital:1195548",
+              "fid": "1195548",
+              "interval": "this_week",
+              "date": "2026-12-16",
+              "time": "05:30",
+              "datetime": "2026-12-16 05:30:00",
+              "display_time": "12/16 05:30",
+              "country": "美國",
+              "title": "美國至12月11日當週API投產原油量(萬桶/日)",
+              "importance": 1,
+              "previous": "8.2",
+              "forecast": "--",
+              "actual": "-6.7",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195548",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "12/09",
+                  "actual": "8.2",
+                  "forecast": "-",
+                  "previous": "-12.9"
+                },
+                {
+                  "date": "12/02",
+                  "actual": "-12.9",
+                  "forecast": "-",
+                  "previous": "43.6"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "43.6",
+                  "forecast": "-",
+                  "previous": "5.1"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "5.1",
+                  "forecast": "-",
+                  "previous": "24.9"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "24.9",
+                  "forecast": "-",
+                  "previous": "19.5"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "19.5",
+                  "forecast": "-",
+                  "previous": "4.7"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-16 07:20:22"
+            },
+            {
+              "id": "capital:1195542",
+              "fid": "1195542",
+              "interval": "this_week",
+              "date": "2026-12-16",
+              "time": "05:30",
+              "datetime": "2026-12-16 05:30:00",
+              "display_time": "12/16 05:30",
+              "country": "美國",
+              "title": "美國至12月11日當週API汽油庫存(萬桶)",
+              "importance": 1,
+              "previous": "514.6",
+              "forecast": "230",
+              "actual": "49.5",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195542",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "12/09",
+                  "actual": "514.6",
+                  "forecast": "169.4",
+                  "previous": "290.8"
+                },
+                {
+                  "date": "12/02",
+                  "actual": "290.8",
+                  "forecast": "227",
+                  "previous": "-4.7"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "-4.7",
+                  "forecast": "183.3",
+                  "previous": "512.2"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "512.2",
+                  "forecast": "160",
+                  "previous": "0.4"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "0.4",
+                  "forecast": "-14.1",
+                  "previous": "142.7"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "142.7",
+                  "forecast": "4",
+                  "previous": "239"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-16 07:20:22"
+            },
+            {
+              "id": "capital:1195543",
+              "fid": "1195543",
+              "interval": "this_week",
+              "date": "2026-12-16",
+              "time": "05:30",
+              "datetime": "2026-12-16 05:30:00",
+              "display_time": "12/16 05:30",
+              "country": "美國",
+              "title": "美國至12月11日當週API精煉油庫存(萬桶)",
+              "importance": 1,
+              "previous": "506.4",
+              "forecast": "150",
+              "actual": "25.5",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195543",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "12/09",
+                  "actual": "506.4",
+                  "forecast": "162.4",
+                  "previous": "160"
+                },
+                {
+                  "date": "12/02",
+                  "actual": "160",
+                  "forecast": "185",
+                  "previous": "164.7"
+                },
+                {
+                  "date": "11/25",
+                  "actual": "164.7",
+                  "forecast": "135.7",
+                  "previous": "35.1"
+                },
+                {
+                  "date": "11/18",
+                  "actual": "35.1",
+                  "forecast": "107",
+                  "previous": "151.5"
+                },
+                {
+                  "date": "11/11",
+                  "actual": "151.5",
+                  "forecast": "-78",
+                  "previous": "-119.2"
+                },
+                {
+                  "date": "11/04",
+                  "actual": "-119.2",
+                  "forecast": "40",
+                  "previous": "42.6"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-16 07:20:22"
+            },
+            {
               "id": "capital:1179613",
               "fid": "1179613",
               "interval": "this_week",
@@ -5579,9 +6043,9 @@
               "title": "新西蘭第三季度經常帳(億紐元)",
               "importance": 1,
               "previous": "-16.7",
-              "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "forecast": "-95",
+              "actual": "-93.34",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179613",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -5637,8 +6101,8 @@
               "title": "新西蘭第三季度經常帳在GDP佔比年率",
               "importance": 1,
               "previous": "-3.2 %",
-              "forecast": "-- %",
-              "actual": "-- %",
+              "forecast": "-3.7 %",
+              "actual": "-3.7 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179614",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -5696,8 +6160,8 @@
               "importance": 1,
               "previous": "46.3",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "42.4",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179617",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -5754,8 +6218,8 @@
               "importance": 1,
               "previous": "46.3",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "42.4",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179615",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -5812,8 +6276,8 @@
               "importance": 1,
               "previous": "49.1",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "45.7",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179616",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -5870,7 +6334,7 @@
               "importance": 1,
               "previous": "2.5 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "2.6 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179618",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -30237,6 +30701,470 @@
       "history_checked_at": "2026-12-06 00:03:23"
     },
     {
+      "id": "capital:1195541",
+      "fid": "1195541",
+      "interval": "this_week",
+      "date": "2026-12-16",
+      "time": "05:30",
+      "datetime": "2026-12-16 05:30:00",
+      "display_time": "12/16 05:30",
+      "country": "美國",
+      "title": "美國至12月11日當週API原油庫存(萬桶)",
+      "importance": 2,
+      "previous": "223.1",
+      "forecast": "45.3",
+      "actual": "-143.2",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195541",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "12/09",
+          "actual": "223.1",
+          "forecast": "115.6",
+          "previous": "-119.1"
+        },
+        {
+          "date": "12/02",
+          "actual": "-119.1",
+          "forecast": "-41",
+          "previous": "12.6"
+        },
+        {
+          "date": "11/25",
+          "actual": "12.6",
+          "forecast": "90",
+          "previous": "527.8"
+        },
+        {
+          "date": "11/18",
+          "actual": "527.8",
+          "forecast": "-50",
+          "previous": "896.8"
+        },
+        {
+          "date": "11/11",
+          "actual": "896.8",
+          "forecast": "-32.7",
+          "previous": "-526.7"
+        },
+        {
+          "date": "11/04",
+          "actual": "-526.7",
+          "forecast": "198.7",
+          "previous": "-203.1"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-16 07:20:22"
+    },
+    {
+      "id": "capital:1195546",
+      "fid": "1195546",
+      "interval": "this_week",
+      "date": "2026-12-16",
+      "time": "05:30",
+      "datetime": "2026-12-16 05:30:00",
+      "display_time": "12/16 05:30",
+      "country": "美國",
+      "title": "美國至12月11日當週API原油進口(萬桶)",
+      "importance": 1,
+      "previous": "119.9",
+      "forecast": "--",
+      "actual": "-98",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195546",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "12/09",
+          "actual": "119.9",
+          "forecast": "-",
+          "previous": "-84.2"
+        },
+        {
+          "date": "12/02",
+          "actual": "-84.2",
+          "forecast": "-",
+          "previous": "10.1"
+        },
+        {
+          "date": "11/25",
+          "actual": "10.1",
+          "forecast": "-",
+          "previous": "-17.8"
+        },
+        {
+          "date": "11/18",
+          "actual": "-17.8",
+          "forecast": "-",
+          "previous": "24.1"
+        },
+        {
+          "date": "11/11",
+          "actual": "24.1",
+          "forecast": "-",
+          "previous": "46.3"
+        },
+        {
+          "date": "11/04",
+          "actual": "46.3",
+          "forecast": "-",
+          "previous": "-13.7"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-16 07:20:22"
+    },
+    {
+      "id": "capital:1195545",
+      "fid": "1195545",
+      "interval": "this_week",
+      "date": "2026-12-16",
+      "time": "05:30",
+      "datetime": "2026-12-16 05:30:00",
+      "display_time": "12/16 05:30",
+      "country": "美國",
+      "title": "美國至12月11日當週API取暖油庫存(萬桶)",
+      "importance": 1,
+      "previous": "-64.6",
+      "forecast": "--",
+      "actual": "39.8",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195545",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "12/09",
+          "actual": "-64.6",
+          "forecast": "-",
+          "previous": "10.9"
+        },
+        {
+          "date": "12/02",
+          "actual": "10.9",
+          "forecast": "-",
+          "previous": "-9"
+        },
+        {
+          "date": "11/25",
+          "actual": "-9",
+          "forecast": "-",
+          "previous": "-27.3"
+        },
+        {
+          "date": "11/18",
+          "actual": "-27.3",
+          "forecast": "-",
+          "previous": "43.3"
+        },
+        {
+          "date": "11/11",
+          "actual": "43.3",
+          "forecast": "-",
+          "previous": "-27"
+        },
+        {
+          "date": "11/04",
+          "actual": "-27",
+          "forecast": "-",
+          "previous": "38"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-16 07:20:22"
+    },
+    {
+      "id": "capital:1195544",
+      "fid": "1195544",
+      "interval": "this_week",
+      "date": "2026-12-16",
+      "time": "05:30",
+      "datetime": "2026-12-16 05:30:00",
+      "display_time": "12/16 05:30",
+      "country": "美國",
+      "title": "美國至12月11日當週API庫欣原油庫存(萬桶)",
+      "importance": 1,
+      "previous": "-42",
+      "forecast": "--",
+      "actual": "-69.5",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195544",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "12/09",
+          "actual": "-42",
+          "forecast": "-",
+          "previous": "-77.5"
+        },
+        {
+          "date": "12/02",
+          "actual": "-77.5",
+          "forecast": "-",
+          "previous": "-66.6"
+        },
+        {
+          "date": "11/25",
+          "actual": "-66.6",
+          "forecast": "-",
+          "previous": "-169.1"
+        },
+        {
+          "date": "11/18",
+          "actual": "-169.1",
+          "forecast": "-",
+          "previous": "18.2"
+        },
+        {
+          "date": "11/11",
+          "actual": "18.2",
+          "forecast": "-",
+          "previous": "51.1"
+        },
+        {
+          "date": "11/04",
+          "actual": "51.1",
+          "forecast": "-",
+          "previous": "-45.3"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-16 07:20:22"
+    },
+    {
+      "id": "capital:1195547",
+      "fid": "1195547",
+      "interval": "this_week",
+      "date": "2026-12-16",
+      "time": "05:30",
+      "datetime": "2026-12-16 05:30:00",
+      "display_time": "12/16 05:30",
+      "country": "美國",
+      "title": "美國至12月11日當週API成品油進口(萬桶/日)",
+      "importance": 1,
+      "previous": "-18.7",
+      "forecast": "--",
+      "actual": "-34.1",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195547",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "12/09",
+          "actual": "-18.7",
+          "forecast": "-",
+          "previous": "6.2"
+        },
+        {
+          "date": "12/02",
+          "actual": "6.2",
+          "forecast": "-",
+          "previous": "-5.5"
+        },
+        {
+          "date": "11/25",
+          "actual": "-5.5",
+          "forecast": "-",
+          "previous": "14.7"
+        },
+        {
+          "date": "11/18",
+          "actual": "14.7",
+          "forecast": "-",
+          "previous": "5"
+        },
+        {
+          "date": "11/11",
+          "actual": "5",
+          "forecast": "-",
+          "previous": "5.2"
+        },
+        {
+          "date": "11/04",
+          "actual": "5.2",
+          "forecast": "-",
+          "previous": "-37.9"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-16 07:20:22"
+    },
+    {
+      "id": "capital:1195548",
+      "fid": "1195548",
+      "interval": "this_week",
+      "date": "2026-12-16",
+      "time": "05:30",
+      "datetime": "2026-12-16 05:30:00",
+      "display_time": "12/16 05:30",
+      "country": "美國",
+      "title": "美國至12月11日當週API投產原油量(萬桶/日)",
+      "importance": 1,
+      "previous": "8.2",
+      "forecast": "--",
+      "actual": "-6.7",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195548",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "12/09",
+          "actual": "8.2",
+          "forecast": "-",
+          "previous": "-12.9"
+        },
+        {
+          "date": "12/02",
+          "actual": "-12.9",
+          "forecast": "-",
+          "previous": "43.6"
+        },
+        {
+          "date": "11/25",
+          "actual": "43.6",
+          "forecast": "-",
+          "previous": "5.1"
+        },
+        {
+          "date": "11/18",
+          "actual": "5.1",
+          "forecast": "-",
+          "previous": "24.9"
+        },
+        {
+          "date": "11/11",
+          "actual": "24.9",
+          "forecast": "-",
+          "previous": "19.5"
+        },
+        {
+          "date": "11/04",
+          "actual": "19.5",
+          "forecast": "-",
+          "previous": "4.7"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-16 07:20:22"
+    },
+    {
+      "id": "capital:1195542",
+      "fid": "1195542",
+      "interval": "this_week",
+      "date": "2026-12-16",
+      "time": "05:30",
+      "datetime": "2026-12-16 05:30:00",
+      "display_time": "12/16 05:30",
+      "country": "美國",
+      "title": "美國至12月11日當週API汽油庫存(萬桶)",
+      "importance": 1,
+      "previous": "514.6",
+      "forecast": "230",
+      "actual": "49.5",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195542",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "12/09",
+          "actual": "514.6",
+          "forecast": "169.4",
+          "previous": "290.8"
+        },
+        {
+          "date": "12/02",
+          "actual": "290.8",
+          "forecast": "227",
+          "previous": "-4.7"
+        },
+        {
+          "date": "11/25",
+          "actual": "-4.7",
+          "forecast": "183.3",
+          "previous": "512.2"
+        },
+        {
+          "date": "11/18",
+          "actual": "512.2",
+          "forecast": "160",
+          "previous": "0.4"
+        },
+        {
+          "date": "11/11",
+          "actual": "0.4",
+          "forecast": "-14.1",
+          "previous": "142.7"
+        },
+        {
+          "date": "11/04",
+          "actual": "142.7",
+          "forecast": "4",
+          "previous": "239"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-16 07:20:22"
+    },
+    {
+      "id": "capital:1195543",
+      "fid": "1195543",
+      "interval": "this_week",
+      "date": "2026-12-16",
+      "time": "05:30",
+      "datetime": "2026-12-16 05:30:00",
+      "display_time": "12/16 05:30",
+      "country": "美國",
+      "title": "美國至12月11日當週API精煉油庫存(萬桶)",
+      "importance": 1,
+      "previous": "506.4",
+      "forecast": "150",
+      "actual": "25.5",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195543",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "12/09",
+          "actual": "506.4",
+          "forecast": "162.4",
+          "previous": "160"
+        },
+        {
+          "date": "12/02",
+          "actual": "160",
+          "forecast": "185",
+          "previous": "164.7"
+        },
+        {
+          "date": "11/25",
+          "actual": "164.7",
+          "forecast": "135.7",
+          "previous": "35.1"
+        },
+        {
+          "date": "11/18",
+          "actual": "35.1",
+          "forecast": "107",
+          "previous": "151.5"
+        },
+        {
+          "date": "11/11",
+          "actual": "151.5",
+          "forecast": "-78",
+          "previous": "-119.2"
+        },
+        {
+          "date": "11/04",
+          "actual": "-119.2",
+          "forecast": "40",
+          "previous": "42.6"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-16 07:20:22"
+    },
+    {
       "id": "capital:1179613",
       "fid": "1179613",
       "interval": "this_week",
@@ -30248,9 +31176,9 @@
       "title": "新西蘭第三季度經常帳(億紐元)",
       "importance": 1,
       "previous": "-16.7",
-      "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "forecast": "-95",
+      "actual": "-93.34",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179613",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -30306,8 +31234,8 @@
       "title": "新西蘭第三季度經常帳在GDP佔比年率",
       "importance": 1,
       "previous": "-3.2 %",
-      "forecast": "-- %",
-      "actual": "-- %",
+      "forecast": "-3.7 %",
+      "actual": "-3.7 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179614",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -30365,8 +31293,8 @@
       "importance": 1,
       "previous": "46.3",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "42.4",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179617",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -30423,8 +31351,8 @@
       "importance": 1,
       "previous": "46.3",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "42.4",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179615",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -30481,8 +31409,8 @@
       "importance": 1,
       "previous": "49.1",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "45.7",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179616",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -30539,7 +31467,7 @@
       "importance": 1,
       "previous": "2.5 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "2.6 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179618",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",

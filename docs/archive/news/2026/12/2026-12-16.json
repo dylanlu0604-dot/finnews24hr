@@ -1,7 +1,81 @@
 {
   "date": "2026-12-16",
-  "count": 402,
+  "count": 411,
   "items": [
+    {
+      "id": "5283236",
+      "time": "2026-12-16 07:19:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "【Anthropic為Claude Code新增語音對話功能】Anthropic在網頁版和桌面版Claude Code中推出語音對話功能。該語音功能目前以測試版形式向Claude Pro、Max、Ultra和Team套餐使用者開放。"
+    },
+    {
+      "id": "5283235",
+      "time": "2026-12-16 07:18:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "得克薩斯州州長阿博特：臺積電擴建專案代表著226億美元的投資。"
+    },
+    {
+      "id": "5283234",
+      "time": "2026-12-16 07:18:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "得克薩斯州州長阿博特宣佈臺積電在布拉索斯縣擴建。"
+    },
+    {
+      "id": "5283233",
+      "time": "2026-12-16 07:17:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "【多年延誤後波音交付首架737 MAX 7】波音公司當地時間週二在西雅圖向西南航空交付了首架737 MAX 7。兩家公司表示，這標誌著這家飛機製造商最暢銷機型中這款長期延誤的最小機型取得了重大突破。據航空分析與諮詢公司Cirium稱，西南航空迄今為止是MAX 7最大的客戶，已訂購267架該機型飛機。據Cirium稱，波音公司還擁有另外14架該機型的訂單，全部來自身份未公開的客戶。此次交付比最初預期晚了七年。MAX 7於2018年3月首飛，原計劃於2019年交付首架飛機。"
+    },
+    {
+      "id": "mkt:01a27bfe-ffef-7449-b9a9-d0359bbb3e8c",
+      "time": "2026-12-16 07:17:18",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Europe & UK",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's Lee: We agreed to accelerate the entry into force of an upgraded South Korea-UK free trade agreement, enabling companies in both countries to expand trade and investment in each other's markets. We also agreed to build on each other's strengths and deepen practical cooperation in advanced technologies, including AI and quantum technology."
+    },
+    {
+      "id": "mkt:01a27bfe-e345-7449-b9a9-c885f927c1d0",
+      "time": "2026-12-16 07:17:11",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "Japan & APAC"
+      ],
+      "text": "South Korean President Lee Jae-myung said he held his first meeting with British Prime Minister Andy Burnham, discussing ways to deepen longstanding ties and advance their global strategic partnership."
+    },
+    {
+      "id": "mkt:01a27bfe-c689-7449-b9a9-c38b7473ab56",
+      "time": "2026-12-16 07:17:04",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Pentagon seeks $50 bln in AI funding to accelerate military AI adoption】The Trump administration is asking Congress for about $50 bln in additional AI-related funding for the Defense Department, as the U.S. moves to integrate AI into classified military and intelligence networks, the Washington Post reported, citing two current and two former U.S. officials. Computing capacity and funding shortfalls, along with broader security concerns, are major obstacles. The request is part of a wider intelligence-community effort to rapidly apply AI to national security. The U.S. intelligence community had a total budget of $109 bln in the fiscal year ended Sept. 30."
+    },
+    {
+      "id": "5283232",
+      "time": "2026-12-16 07:16:49",
+      "tags": [
+        "市場"
+      ],
+      "text": "【煤炭板塊“七連漲” 機構看好紅利資產配置價值】在近期A股持續震盪的背景下，煤炭與紅利板塊展現出較強韌性，受到資金青睞。Wind資料顯示，截至12月15日收盤，12月以來A股主要指數普遍下跌，而中證煤炭指數累計上漲4.61%，走勢強於大盤，其間中證煤炭指數連續7個交易日上漲；同期紅利板塊也逆勢上漲，中證紅利指數累計上漲2.55%。分析人士表示，近期煤炭與紅利板塊走強，既是供給端持續偏緊對煤價形成支撐的基本面反映，也是低利率環境下資金尋求確定性回報的結果。展望後市，紅利策略重要性繼續凸顯，高股息定價邏輯強化有望提升紅利資產配置價效比。（中國證券報）"
+    },
     {
       "id": "5283231",
       "time": "2026-12-16 07:16:13",
@@ -121,6 +195,15 @@
         "其他"
       ],
       "text": "伊坎企業表示， 卡爾·伊坎之子佈雷特·伊坎將辭去職務。"
+    },
+    {
+      "id": "em:qqyh_zgyh:202612163956174085",
+      "time": "2026-12-16 07:08:54",
+      "tags": [
+        "央行",
+        "中國央行"
+      ],
+      "text": "【定存到期潮沒“搬動”存款 11月居民存款同比多增9900億元】中國人民銀行釋出的最新金融資料顯示：11月居民存款當月新增1.66萬億元，同比多增9900億元；11月當月非銀存款減少7400億元，同比少增8200億元。這給出了一個與年初市場推演不同的年末註腳。國泰海通證券今年2月釋出的報告認為，2026年居民定期存款到期規模約77萬億元，一季度即達32萬億元至34萬億元。低利率與天量到期疊加，一度被市場理解為一場負債端大遷徙的起點。"
     },
     {
       "id": "5283219",
