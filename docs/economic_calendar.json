@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-16 07:20:27",
+  "updated": "2026-12-16 07:24:03",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
   "count": 433,
   "history_summary": {
-    "cached": 425,
-    "fetched": 8,
+    "cached": 433,
+    "fetched": 0,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -5622,7 +5622,7 @@
                   "previous": "-203.1"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-16 07:20:22"
             },
             {
@@ -5680,7 +5680,7 @@
                   "previous": "-13.7"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-16 07:20:22"
             },
             {
@@ -5738,7 +5738,7 @@
                   "previous": "38"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-16 07:20:22"
             },
             {
@@ -5796,7 +5796,7 @@
                   "previous": "-45.3"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-16 07:20:22"
             },
             {
@@ -5854,7 +5854,7 @@
                   "previous": "-37.9"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-16 07:20:22"
             },
             {
@@ -5912,7 +5912,7 @@
                   "previous": "4.7"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-16 07:20:22"
             },
             {
@@ -5970,7 +5970,7 @@
                   "previous": "239"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-16 07:20:22"
             },
             {
@@ -6028,7 +6028,7 @@
                   "previous": "42.6"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-16 07:20:22"
             },
             {
@@ -30755,7 +30755,7 @@
           "previous": "-203.1"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-16 07:20:22"
     },
     {
@@ -30813,7 +30813,7 @@
           "previous": "-13.7"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-16 07:20:22"
     },
     {
@@ -30871,7 +30871,7 @@
           "previous": "38"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-16 07:20:22"
     },
     {
@@ -30929,7 +30929,7 @@
           "previous": "-45.3"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-16 07:20:22"
     },
     {
@@ -30987,7 +30987,7 @@
           "previous": "-37.9"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-16 07:20:22"
     },
     {
@@ -31045,7 +31045,7 @@
           "previous": "4.7"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-16 07:20:22"
     },
     {
@@ -31103,7 +31103,7 @@
           "previous": "239"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-16 07:20:22"
     },
     {
@@ -31161,7 +31161,7 @@
           "previous": "42.6"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-16 07:20:22"
     },
     {
