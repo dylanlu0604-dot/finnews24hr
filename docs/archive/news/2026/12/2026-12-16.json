@@ -1,7 +1,17 @@
 {
   "date": "2026-12-16",
-  "count": 311,
+  "count": 312,
   "items": [
+    {
+      "id": "mkt:01a27bcd-3dfd-7449-b9a8-d32648d8c97e",
+      "time": "2026-12-16 06:22:57",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "U.S. President Trump: Zelensky had sought to retake Crimea and join NATO."
+    },
     {
       "id": "mkt:01a27bcc-2867-7449-b9a8-c9aa54bcc24a",
       "time": "2026-12-16 06:21:46",
