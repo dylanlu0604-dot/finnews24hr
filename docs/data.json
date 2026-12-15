@@ -1,7 +1,54 @@
 {
-  "updated": "2026-12-16 06:48:08",
-  "count": 4792,
+  "updated": "2026-12-16 06:51:47",
+  "count": 4796,
   "items": [
+    {
+      "id": "mkt:01a27be6-efcf-7449-b9a9-3f68b7026b94",
+      "time": "2026-12-16 06:51:01",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "Market Regions",
+        "Wall Street (US)",
+        "Dow",
+        "Impact bearish",
+        "Nasdaq100"
+      ],
+      "text": "【Trump blames election as Dow, Nasdaq erase year-to-date gains】The Dow and Nasdaq erased their year-to-date gains and turned lower on Tuesday. Trump blamed the election, saying: “We created $25 trillion in wealth, added $25 trillion in wealth. Then an election took place, and the whole world didn’t like that election.”"
+    },
+    {
+      "id": "5283196",
+      "time": "2026-12-16 06:50:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普： 澤連斯基應當參加選舉，屆時就能知道民眾是否滿意他在戰爭期間失去 28% 國土，他不是一位合格的總統。"
+    },
+    {
+      "id": "5283195",
+      "time": "2026-12-16 06:49:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：澤連斯基應該透過選舉上臺。"
+    },
+    {
+      "id": "5283194",
+      "time": "2026-12-16 06:49:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：任何處於戰爭狀態且即將舉行選舉的國家，都應如期舉行選舉。"
+    },
+    {
+      "id": "5283193",
+      "time": "2026-12-16 06:48:10",
+      "tags": [
+        "市場"
+      ],
+      "text": "【中證報頭版文章：強化“三大抓手”，健全穩市機制將打出組合拳】中央經濟工作會議強調，完善資本市場穩市機制，促進資本市場平穩健康發展。中國證監會黨委日前在傳達學習貫徹中央經濟工作會議精神時表示，堅持穩字當頭，進一步健全用好穩市機制。專家表示，穩市機制是一套多層次協同的“組合拳”，既要發揮好“國家隊”作用、用好逆週期調節等工具穩定預期，也要完善風險聯防預警。從證監會的相關部署看，穩市機制將更加註重對外部衝擊風險的防範應對，在提供充足流動性保障以及逆週期調節等方面也將進一步發力。"
+    },
     {
       "id": "mkt:01a27be3-8fba-7449-b9a9-368cba06df64",
       "time": "2026-12-16 06:47:20",
@@ -41906,14 +41953,6 @@
         "觀點"
       ],
       "text": "白宮人工智慧特別工作組將與摩根大通、高盛執行長會面。"
-    },
-    {
-      "id": "5266603",
-      "time": "2026-12-09 06:51:35",
-      "tags": [
-        "公司"
-      ],
-      "text": "IBM和聯邦快遞執行長將出席白宮人工智慧會議。"
     }
   ]
 }
