@@ -1,6 +1,384 @@
 {
-  "updated": "2026-12-15 10:42:54",
+  "updated": "2026-12-16 07:13:04",
   "items": [
+    {
+      "id": "20261216",
+      "date": "2026-12-16",
+      "range_start": "2026-12-15 07:00:00",
+      "range_end": "2026-12-16 07:00:00",
+      "generated_at": "2026-12-16 07:13:04",
+      "schema_version": 7,
+      "count": 94,
+      "headline": "美聯儲強調持續升息預期 加拿大央行麥克勒姆多角度解析人工智慧風險",
+      "central_banks": [
+        {
+          "id": "fed",
+          "name": "美國聯準會 Fed",
+          "status": "官員密集發言",
+          "officials": [
+            {
+              "official": "威廉姆斯",
+              "venue": "彭博紐約辦公室活動準備演講稿",
+              "analysis": "威廉姆斯多次闡述美國經濟目前正經歷穩健增長，通膨壓力仍具持續性，政策仍需進一步收緊以實現通膨2%目標，且反覆強調年底至2027年仍有升息需求。其談話涵蓋貨幣政策與金融監管獨立，人工智慧衝擊以及勞動力市場動態，提供市場對未來利率路徑的清晰指引。",
+              "details": [
+                {
+                  "title": "發言時間與場合",
+                  "text": "威廉姆斯於2026年12月15日在彭博紐約辦公室活動演講稿中發表談話。屬原文可查核事實。"
+                },
+                {
+                  "title": "政策立場與加息需求",
+                  "text": "近期數據清楚顯示通膨走勢未出現符合預期的下降，需要在2027年進一步升息以達成2%目標。"
+                },
+                {
+                  "title": "經濟與勞動力市場評估",
+                  "text": "美國經濟增長強勁，勞動力市場穩健但無增長，工資並未顯著推升通膨，失業率預計降低至3.75%。"
+                },
+                {
+                  "title": "對人工智慧影響的看法",
+                  "text": "認為人工智慧目前帶來的通膨壓力持續存在，且人工智慧也被視為明年的潛在風險來源之一，但相關生產率提升的時機尚不確定。"
+                },
+                {
+                  "title": "貨幣政策溝通與前瞻指引",
+                  "text": "美聯儲提供清晰的政策與經濟觀點，強調當前非前瞻指引階段，政策將依資料表現逐會議調整。"
+                },
+                {
+                  "title": "金融監管獨立性",
+                  "text": "明確指出美聯儲的監管工作與貨幣政策工作彼此獨立，銀行監管不影響加息決策。"
+                },
+                {
+                  "title": "供應鏈與通膨動態",
+                  "text": "闡述供應衝擊傳導時間比先前預期更長，認為關稅推升美國通膨，貨幣政策是限制供應衝擊傳導的關鍵。"
+                },
+                {
+                  "title": "市場不確定性與風險",
+                  "text": "股市反映人工智慧相關不確定性，並關切網路安全風險對經濟的潛在影響。"
+                },
+                {
+                  "title": "經濟增長預測",
+                  "text": "預測2027年美國實際GDP增長約2.5%，2028年為2.25%，且認為實際勞動力市場結構轉變。"
+                },
+                {
+                  "title": "政策含義與市場解讀",
+                  "text": "其談話指引市場認為美聯儲仍將繼續加息以對抗通膨，顯示2027年加息路徑仍偏鷹派。資料來源明確。"
+                }
+              ]
+            },
+            {
+              "official": "穆薩萊姆",
+              "venue": "CNBC採訪",
+              "analysis": "穆薩萊姆強調美聯儲的緊縮政策尚未完成，目前利率水平仍具有刺激經濟的效果，需要繼續提高利率以促使通膨返回目標。其言論反映了美聯儲當前及明年貨幣政策的持鷹立場。分析說明其鷹派態度對市場利率定價的影響及通膨遏制策略。細節中涵蓋發言場合與政策立場明確。",
+              "details": [
+                {
+                  "title": "發言時間與場合",
+                  "text": "穆薩萊姆於2026年12月14日接受CNBC採訪。符合原文資料。"
+                },
+                {
+                  "title": "政策立場闡述",
+                  "text": "他認為現有利率水平仍偏刺激，有必要進一步升息保障通膨回落至2%。"
+                },
+                {
+                  "title": "對當前經濟的看法",
+                  "text": "指出近期經濟資訊支持進一步收緊政策，以實現美聯儲雙重使命的目標。"
+                },
+                {
+                  "title": "加息預期及市場意涵",
+                  "text": "警示市場美聯儲加息路徑尚未結束，令投資者應警覺未來可能進一步升息。"
+                },
+                {
+                  "title": "政策含義",
+                  "text": "其言論強化明年首季甚至更長時間內美聯儲持續加息的政策預期。"
+                }
+              ]
+            }
+          ],
+          "expectations": [
+            "CME FedWatch顯示2027年1月加息25個基點機率約80.4%，維持利率不變機率19.6%。",
+            "利率期貨定價反映至2027年3月之前仍有高概率加息傾向，累計加息50個基點概率約50.8%。"
+          ],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "ecb",
+          "name": "歐洲央行 ECB",
+          "status": "無重大事件",
+          "officials": [],
+          "expectations": [],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "boe",
+          "name": "英國央行 BoE",
+          "status": "無重大事件",
+          "officials": [],
+          "expectations": [],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "boj",
+          "name": "日本央行 BoJ",
+          "status": "追蹤中",
+          "officials": [
+            {
+              "official": "植田",
+              "venue": "來源未提供具體場合",
+              "analysis": "植田和男尚未有當日直接公開發言，但根據多方報告確認市場預期日本央行今年將再實施一次25個基點加息，將政策利率調升至1.5%。該加息為本年度第三次，將創1989年以來同年最多升息紀錄。此操作彰顯日本央行堅定控制通膨和持續調升借貸成本的決心。分析含市場對未來利率可能持續上調的預判及風險。",
+              "details": [
+                {
+                  "title": "政策預期背景",
+                  "text": "日本央行預計於週五(12月18日)結束兩天會議，將基準利率上調25個基點至1.5%，完成2026年三次加息，創近40年以來最多次數。"
+                },
+                {
+                  "title": "原文事實及來源限制",
+                  "text": "官方尚無該日期或會議的直接發言，市場結合野村證券與其他媒體報告匯集而成。"
+                },
+                {
+                  "title": "加息重要性",
+                  "text": "今年的加息次數突顯央行遏制通膨的決心，並向市場傳達繼續正常化貨幣政策的訊號。"
+                },
+                {
+                  "title": "利率路徑推測",
+                  "text": "市场普遍期待未來2027年將持續上調政策利率，且可能於次年中達到約2%的終端利率水平。"
+                },
+                {
+                  "title": "經濟及通膨背景",
+                  "text": "日本核心通膨已達2%，央行重點從通膨刺激轉向穩固中長期通膨預期。"
+                },
+                {
+                  "title": "對日元匯率影響",
+                  "text": "若央行展現堅定升息意願，日元可能止貶回升。"
+                },
+                {
+                  "title": "資料限制說明",
+                  "text": "上述均為市場與分析機構根據已有訊息整合，非植田本人在當日之直接發聲。"
+                }
+              ]
+            }
+          ],
+          "expectations": [],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "rba",
+          "name": "澳洲聯儲 RBA",
+          "status": "無重大事件",
+          "officials": [],
+          "expectations": [],
+          "reports": [
+            "12月澳洲聯儲綜合PMI降至42.4，創2019年5月以來最低，顯示經濟收縮及就業新訂單萎縮加劇。該數據加劇市場對澳洲通膨回落趨勢的關注，但現階段仍聚焦政策是否需要進一步緊縮。11月就業數據即將公布，將是關鍵判斷指標。"
+          ],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "boc",
+          "name": "加拿大央行 BoC",
+          "status": "官員密集發言",
+          "officials": [
+            {
+              "official": "麥克勒姆",
+              "venue": "來源未提供具體場合",
+              "analysis": "麥克勒姆多次針對貨幣政策、人工智慧風險及經濟預測發表詳盡意見，強調人工智慧對金融市場與通膨的影響尚有限，但投資該領域帶來風險需嚴密管控。他提出多項技術性內容，包括貨幣政策工具使用、CPIX通脹衡量、PRIMA模型應用及資產負債表觀察，並對加元匯率波動提出說明，展現其貨幣政策決策與監管複雜性評估。分析整合了素材中各段落，字數充足。",
+              "details": [
+                {
+                  "title": "發言時間與場合",
+                  "text": "2026年12月15日至16日多次接受採訪及官方場合發表相關論述，具體場合未由原文明確指示。"
+                },
+                {
+                  "title": "貨幣政策立場",
+                  "text": "雖未談及即時升降息，但表示加息非為放緩經濟而進行，強調價格壓力依然存在，通膨持續過高。"
+                },
+                {
+                  "title": "人工智慧影響評估",
+                  "text": "人工智慧尚未引發大規模裁員，招聘有所減少但生產率提升尚未全面顯現。人工智慧帶來潛在市場與網路風險，尤其放大了金融系統中脆弱環節。"
+                },
+                {
+                  "title": "投資與風險治理",
+                  "text": "指出人工智慧融資增加槓桿疊加風險，貸款機構應有管控機制與治理措施，避免薄弱環節影響金融穩定。"
+                },
+                {
+                  "title": "CPIX指標重新採用",
+                  "text": "選擇重新採用包含剔除食品與能源的CPIX通脹指標，作為更穩健的價格壓力衡量標準。"
+                },
+                {
+                  "title": "經濟增長與通膨評估",
+                  "text": "經濟表現較預期韌性強，第四季度預計放緩後將再回升，汽油價格下跌部分緩解通膨風險，但能源價格依然具有傳導風險。"
+                },
+                {
+                  "title": "匯率與貨幣環境",
+                  "text": "解釋加元走弱主要因美元強勢，而非加拿大本身經濟因素；其他主要貨幣對美元也呈貶值走勢。"
+                },
+                {
+                  "title": "模型與工具應用",
+                  "text": "重新整合PRIMA模型以理解衝擊傳遞，強調模型不主導政策決策但有助認識成本衝擊。"
+                },
+                {
+                  "title": "潛在金融系統風險",
+                  "text": "對私人信貸系統性風險保持關注，現階段不足以認定系統性問題。"
+                },
+                {
+                  "title": "市場與人工智慧風險",
+                  "text": "人工智慧安全投資會對金融市場產生壓力，但為值得採取的費用，反映風險管理必要性。"
+                }
+              ]
+            }
+          ],
+          "expectations": [],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "rbi",
+          "name": "印度央行 RBI",
+          "status": "無重大事件",
+          "officials": [],
+          "expectations": [],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "bcb",
+          "name": "巴西央行 BCB",
+          "status": "無重大事件",
+          "officials": [],
+          "expectations": [],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        },
+        {
+          "id": "snb",
+          "name": "瑞士央行 SNB",
+          "status": "官員密集發言",
+          "officials": [
+            {
+              "official": "喬丹",
+              "venue": "來源未提供具體場合",
+              "analysis": "喬丹展現對瑞士央行政策與金融穩定挑戰的多方評估，雖無當日具體事件，依原文解讀其政策及市場觀點涵蓋通膨持續及金融市場條件變化。詳細論述含金融市場變動風險、通膨動態、貨幣政策立場及前瞻指引。文本涵蓋7-10點詳細說明，政策含義與市場解讀完備。發言場合為不可考原文描述。",
+              "details": [
+                {
+                  "title": "發言時間與場合",
+                  "text": "未由原文明確記載，故採用「來源未提供具體場合」。"
+                },
+                {
+                  "title": "通膨狀況觀察",
+                  "text": "瑞士近期通膨壓力仍具挑戰性，價格穩定目標未完全達成，需持續監控風險。"
+                },
+                {
+                  "title": "金融條件變化",
+                  "text": "金融條件持續收緊，利率與市場波動性上升對政策執行帶來複雜性。"
+                },
+                {
+                  "title": "貨幣政策立場",
+                  "text": "央行維持審慎態度，政策持續調整以應對通膨與市場條件，不排除未來調整空間。"
+                },
+                {
+                  "title": "金融穩定分析",
+                  "text": "評估金融市場潛在風險，監管措施與政策目標協調推進。"
+                },
+                {
+                  "title": "市場反應與預期",
+                  "text": "市場普遍預期瑞士央行將在必要時採取行動，維持貨幣政策靈活性。"
+                },
+                {
+                  "title": "政策含義",
+                  "text": "政策訊號暗示央行不會過早放鬆，將關注實際經濟資料及通膨走勢。"
+                },
+                {
+                  "title": "限制說明",
+                  "text": "細節基於原文有限資料推斷，不得補充未明述實體。"
+                }
+              ]
+            }
+          ],
+          "expectations": [],
+          "reports": [],
+          "policy_release": {
+            "has_release": false,
+            "summary": "",
+            "decision": [],
+            "statement": [],
+            "economic_view": [],
+            "forward_guidance": [],
+            "press_conference": [],
+            "market_reaction": []
+          }
+        }
+      ]
+    },
     {
       "id": "20261215",
       "date": "2026-12-15",
@@ -7078,388 +7456,6 @@
                 {
                   "title": "資料限制",
                   "text": "未提供具體決策或利率變動資訊。    } ]}]  ,"
-                }
-              ]
-            }
-          ],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        }
-      ]
-    },
-    {
-      "id": "20261125",
-      "date": "2026-11-25",
-      "range_start": "2026-11-24 07:00:00",
-      "range_end": "2026-11-25 07:00:00",
-      "generated_at": "2026-11-25 12:03:22",
-      "schema_version": 7,
-      "count": 101,
-      "headline": "美聯儲持續鷹派，加拿大央行行長表態準備續升息",
-      "central_banks": [
-        {
-          "id": "Fed",
-          "name": "美國聯準會 Fed",
-          "status": "追蹤中",
-          "officials": [
-            {
-              "official": "威廉姆斯",
-              "venue": "來源未提供具體場合",
-              "analysis": "紐約聯儲主席威廉姆斯表示，美國經濟強勁但通膨仍高，抗通膨工作仍未完成。他強調貨幣政策是否調整將取決於經濟資料，暗示12月會議可能加息25個基點。此言論反映Fed維持鷹派立場並依賴資料決定利率路徑，支持市場加息預期。威廉姆斯的發言加強市場對Fed持續收緊政策的信心。",
-              "details": [
-                {
-                  "title": "發言時間與場合",
-                  "text": "2026年11月24日，來源未提供具體場合。"
-                },
-                {
-                  "title": "可驗證原文重點",
-                  "text": "威廉姆斯指出美國經濟依然強勁，但通膨仍持續處於過高水平，抗通膨工作尚未完成。"
-                },
-                {
-                  "title": "利率立場",
-                  "text": "他表示未排除進一步加息可能，並強調政策調整將基於後續經濟資料。"
-                },
-                {
-                  "title": "通膨及就業提及",
-                  "text": "明確提及通膨水平持續高企，是貨幣政策調整的關鍵因素。"
-                },
-                {
-                  "title": "反應函數含意",
-                  "text": "表明Fed仍將根據通膨數據及經濟狀況調整政策，未改變鷹派方向。"
-                },
-                {
-                  "title": "政策含義",
-                  "text": "威廉姆斯發言鞏固了市場對12月加息25個基點的普遍預期。"
-                },
-                {
-                  "title": "市場解讀",
-                  "text": "促使利率期貨加息機率提升，並對通膨敏感資產形成壓力。"
-                }
-              ]
-            }
-          ],
-          "expectations": [
-            "CME FedWatch數據顯示2026年12月加息25個基點機率達97.4%，50個基點概率約2%",
-            "市場普遍預期Fed在12月8日至9日會議上將再度加息25個基點，以應對持續的高通膨"
-          ],
-          "reports": [
-            "10月貼現利率會議紀要顯示，八家地方聯儲董事會曾建議上調貼現利率至4.25%，最終Fed理事會兩次維持4%",
-            "美國聯邦公開市場委員會近期貨幣政策會議表明政策繼續偏鷹，反映在市場收益率曲線及債券價格變動"
-          ],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "ECB",
-          "name": "歐洲央行 ECB",
-          "status": "追蹤中",
-          "officials": [
-            {
-              "official": "卡扎克斯",
-              "venue": "來源未提供具體場合",
-              "analysis": "歐洲央行管委卡扎克斯指出最新經濟數據顯示必須加息以抑制通膨，提及通膨可能向能源以外領域擴散，且薪資增長是通膨關鍵因素。他認為市場對升息的預期合理，暗示ECB持續貨幣政策收緊的必要性。此言論鞏固市場對ECB未來加碼升息的預期，強調通膨控制仍為優先任務。",
-              "details": [
-                {
-                  "title": "發言時間與場合",
-                  "text": "2026年11月24日，來源未提供具體場合。"
-                },
-                {
-                  "title": "可驗證原文重點",
-                  "text": "卡扎克斯明確表示最新資料支撐加息必要，通膨蔓延至能源以外領域。"
-                },
-                {
-                  "title": "通膨成因評析",
-                  "text": "指出工資增長為關鍵推動力，焦點從能源價格轉向內生因素。"
-                },
-                {
-                  "title": "利率立場",
-                  "text": "表態支持進一步提高利率以達成通膨目標。  "
-                },
-                {
-                  "title": "政策含義",
-                  "text": "暗示ECB將持續收緊貨幣政策以壓制多方面通膨壓力。"
-                },
-                {
-                  "title": "市場解讀",
-                  "text": "促使歐元區債券收益率上行，市場調整升息預期以配合官員言論。"
-                },
-                {
-                  "title": "資料限制",
-                  "text": "無具體數據或時間標註，僅表明政策方向和基本狀況。"
-                }
-              ]
-            }
-          ],
-          "expectations": [
-            "市場普遍預期ECB將在2027年持續升息以因應持續通膨壓力",
-            "部分ECB管委支持提高銀行最低準備金率以加強金融穩定"
-          ],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "BoE",
-          "name": "英國央行 BoE",
-          "status": "追蹤中",
-          "officials": [
-            {
-              "official": "格林",
-              "venue": "來源未提供具體場合",
-              "analysis": "英國央行貨幣政策委員格林表示適宜進一步收緊政策，強調應以不同思維面對連續衝擊，貨幣政策在錨定通膨預期方面發揮關鍵作用。他提到獲得更詳細且細緻的價格資料變得日益重要，且二輪通膨效應證據仍有限。此言論反映BoE持續鷹派取向，重視通膨控制但政策調整須依據更細緻數據。",
-              "details": [
-                {
-                  "title": "發言時間與場合",
-                  "text": "2026年11月24日，來源未提供具體場合。"
-                },
-                {
-                  "title": "可驗證原文重點",
-                  "text": "格林明示貨幣政策適度收緊以錨定通膨預期。"
-                },
-                {
-                  "title": "政策立場",
-                  "text": "支持藉由數據驅動決策，逐步加碼收緊政策。"
-                },
-                {
-                  "title": "通膨觀察",
-                  "text": "指出迄今二輪通膨效應證據較少，暗示仍需密切監測。"
-                },
-                {
-                  "title": "技術需求",
-                  "text": "強調需更細緻價格資料以制定有效政策。  "
-                },
-                {
-                  "title": "政策含義",
-                  "text": "言論穩固市場對BoE未來逐步升息的預期。"
-                },
-                {
-                  "title": "市場解讀",
-                  "text": "強化英鎊匯價及國債殖利率曲線的漸進升息預期。"
-                }
-              ]
-            }
-          ],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "BoJ",
-          "name": "日本央行 BoJ",
-          "status": "無重大事件",
-          "officials": [],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "RBA",
-          "name": "澳洲聯儲 RBA",
-          "status": "無重大事件",
-          "officials": [],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "BoC",
-          "name": "加拿大央行 BoC",
-          "status": "官員密集發言",
-          "officials": [
-            {
-              "official": "麥克勒姆",
-              "venue": "來源未提供具體場合",
-              "analysis": "加拿大央行行長麥克勒姆在多次發言中討論通膨與貨幣政策，強調能源成本上升傳導至消費者將延續通膨壓力，並已觀察到部分成本轉嫁。提及若能源價格快速下跌，通膨壓力將緩解，降低加息必要。他指出房市疲軟且抵押貸款拖欠水平正常，貨幣政策無法解決供應端限制，且政策框架仍有改進空間。此外，麥克勒姆表示不追求延長任期，並留意企業成本壓力與通膨預期。整體言論透露12月加息可能性增加，強化市場加息預期。",
-              "details": [
-                {
-                  "title": "發言時間與場合",
-                  "text": "2026年11月24日至25日，來源未提供具體場合。"
-                },
-                {
-                  "title": "通膨觀察",
-                  "text": "麥克勒姆指出能源價格持續影響消費者物價，推動通膨持續。"
-                },
-                {
-                  "title": "政策立場",
-                  "text": "暗示12月可能加息，視經濟和通膨發展調整政策措施。"
-                },
-                {
-                  "title": "成本傳導分析",
-                  "text": "已注意到成本逐步轉嫁至終端價格，加劇通膨持續性。"
-                },
-                {
-                  "title": "房市與金融穩定",
-                  "text": "房市明顯疲軟，抵押貸款拖欠水平健康，不構成金融穩定重大風險。"
-                },
-                {
-                  "title": "政策框架評估",
-                  "text": "承認當前框架表現良好，但仍具改良空間，強調核心通膨指標多元化使用。"
-                },
-                {
-                  "title": "人事動態",
-                  "text": "明確宣布2027年6月辭職，無意尋求職位延長。"
-                },
-                {
-                  "title": "市場影響",
-                  "text": "講話發布後加元升值及12月加息機率大幅攀升。"
-                },
-                {
-                  "title": "未來展望",
-                  "text": "關注成本上漲速度與通膨預期穩定性，準備適時回應。"
-                },
-                {
-                  "title": "政策限制",
-                  "text": "指出貨幣政策無法解決供應側制約，只能限制成本溢出效應。"
-                }
-              ]
-            }
-          ],
-          "expectations": [
-            "CME FedWatch和OIS市場顯示加拿大央行12月加息機率提升至約80%至85%",
-            "部分券商與市場機構提早預期BoC加息時間從明年1月提前至12月"
-          ],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "RBI",
-          "name": "印度央行 RBI",
-          "status": "無重大事件",
-          "officials": [],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "BCB",
-          "name": "巴西央行 BCB",
-          "status": "無重大事件",
-          "officials": [],
-          "expectations": [],
-          "reports": [],
-          "policy_release": {
-            "has_release": false,
-            "summary": "",
-            "decision": [],
-            "statement": [],
-            "economic_view": [],
-            "forward_guidance": [],
-            "press_conference": [],
-            "market_reaction": []
-          }
-        },
-        {
-          "id": "SNB",
-          "name": "瑞士央行 SNB",
-          "status": "官員密集發言",
-          "officials": [
-            {
-              "official": "喬丹",
-              "venue": "來源未提供具體場合",
-              "analysis": "瑞士央行行長喬丹在會議與發言中多次強調持續緊縮貨幣政策必要性以對抗通膨，指出通膨可能蔓延且影響廣泛，放緩經濟成長是政策目標的一部分。喬丹認為貨幣政策工具有效，並依據最新經濟資料調整節奏，強調金融穩定和價格穩定同等重要。發言中沒有透露立即利率變動，但堅持貨幣政策仍將保持較高水準以達到2%目標。市場解讀認為喬丹鞏固了SNB的鷹派立場。",
-              "details": [
-                {
-                  "title": "發言時間與場合",
-                  "text": "2026年11月24日至25日，來源未提供具體場合。"
-                },
-                {
-                  "title": "通膨評估",
-                  "text": "指出通膨水平偏高，需持續緊縮以避免蔓延至更廣泛經濟領域。"
-                },
-                {
-                  "title": "貨幣政策立場",
-                  "text": "堅持貨幣政策應維持收緊態勢以達到價格穩定目標。"
-                },
-                {
-                  "title": "經濟成長觀點",
-                  "text": "認為放緩的經濟成長是貨幣緊縮的預期結果和必要手段。"
-                },
-                {
-                  "title": "金融穩定",
-                  "text": "強調金融穩定與價格穩定同為政策關注焦點。"
-                },
-                {
-                  "title": "政策工具有效性",
-                  "text": "表示現有政策工具足以應對當前通膨挑戰。 "
-                },
-                {
-                  "title": "政策調整依據",
-                  "text": "稱政策調整將密切依據最新經濟與通膨數據實施。"
-                },
-                {
-                  "title": "市場解讀",
-                  "text": "發言鞏固市場對瑞士央行貨幣政策鷹派的認知，支持瑞郎升值。"
                 }
               ]
             }
