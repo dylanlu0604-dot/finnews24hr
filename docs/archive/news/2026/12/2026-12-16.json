@@ -1,7 +1,59 @@
 {
   "date": "2026-12-16",
-  "count": 352,
+  "count": 358,
   "items": [
+    {
+      "id": "5283199",
+      "time": "2026-12-16 06:53:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：我沒有腐敗行為，我不是一個腐敗的人。"
+    },
+    {
+      "id": "mkt:01a27be8-ffa4-7449-b9a9-5737063a4c86",
+      "time": "2026-12-16 06:53:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: I have done nothing corrupt. I am not a corrupt person."
+    },
+    {
+      "id": "5283198",
+      "time": "2026-12-16 06:53:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：伊朗希望達成協議，但不確定我是否會同意。"
+    },
+    {
+      "id": "mkt:01a27be8-5557-7449-b9a9-4dac16b37340",
+      "time": "2026-12-16 06:52:33",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "German Chancellor Merz: Germany’s relationship with Turkey has enormous potential in economics and energy, as well as foreign and security policy."
+    },
+    {
+      "id": "mkt:01a27be8-4b99-7449-b9a9-46898d98c2cc",
+      "time": "2026-12-16 06:52:30",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China meets Brazil's Lula】China said it would work with Brazil to use bilateral coordination mechanisms to advance long-term institutional arrangements and deepen cooperation in AI, critical minerals, satellite communications and finance. Lula said he would seek to further consolidate ties during his new term, with closer cooperation in trade, finance, technology, AI and health. The two leaders met on Dec. 15 on the sidelines of the G20 summit in Miami."
+    },
+    {
+      "id": "5283197",
+      "time": "2026-12-16 06:51:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：澤連斯基打算怎麼做，是讓戰爭一直打下去，永遠不舉行選舉嗎？"
+    },
     {
       "id": "mkt:01a27be6-efcf-7449-b9a9-3f68b7026b94",
       "time": "2026-12-16 06:51:01",
