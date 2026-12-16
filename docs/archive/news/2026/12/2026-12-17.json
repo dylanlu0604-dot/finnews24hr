@@ -1,7 +1,62 @@
 {
   "date": "2026-12-17",
-  "count": 216,
+  "count": 222,
   "items": [
+    {
+      "id": "5285275",
+      "time": "2026-12-17 03:54:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國家運輸安全委員會：這架利爾噴氣飛機未搭載飛行資料記錄器；飛機在佛羅里達墜毀前，下降速度達到每分鐘5萬英尺。"
+    },
+    {
+      "id": "5285274",
+      "time": "2026-12-17 03:54:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國家運輸安全委員會（NTSB）釋出佛羅里達州致命噴氣機墜毀事故初步報告。"
+    },
+    {
+      "id": "5285273",
+      "time": "2026-12-17 03:53:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國財長貝森特：絕對認為美元將在25年內成為世界貨幣。"
+    },
+    {
+      "id": "mkt:01a2806a-aba8-7449-b9c9-f7d0c9a74959",
+      "time": "2026-12-17 03:53:23",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "U.S. Treasury Secretary Bessent again criticized AI companies for poor public relations."
+    },
+    {
+      "id": "mkt:01a2806a-33fd-7449-b9c9-efe40ff82acd",
+      "time": "2026-12-17 03:52:53",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy",
+        "DXY",
+        "Impact bullish"
+      ],
+      "text": "U.S. Treasury Secretary Bessent: The dollar will remain the world’s reserve currency 25 years from now."
+    },
+    {
+      "id": "5285270",
+      "time": "2026-12-17 03:51:58",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "美國財長貝森特再次批評人工智慧公司公共關係做得不好。"
+    },
     {
       "id": "5285269",
       "time": "2026-12-17 03:47:49",
