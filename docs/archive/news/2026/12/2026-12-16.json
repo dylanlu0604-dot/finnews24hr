@@ -1,7 +1,46 @@
 {
   "date": "2026-12-16",
-  "count": 936,
+  "count": 940,
   "items": [
+    {
+      "id": "mkt:01a27e80-2cb4-7449-b9ba-159fbf701a94",
+      "time": "2026-12-16 18:57:38",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact mixed"
+      ],
+      "text": "【ECB rate hike may be final move in current cycle, firm says】The ECB is expected to raise rates by 25 bps on Thursday, potentially marking the end of its current tightening cycle, said Neil Scanlon, fixed-income portfolio manager at Mediolanum International Funds. A 2.75% deposit rate would be restrictive, and easing underlying inflation pressures give the ECB reason to pause and assess the impact of previous hikes, he said. But the bank is unlikely to signal the cycle is over, with inflation still above target and geopolitical uncertainty and recent euro weakness posing risks. Policymakers are likely to remain cautious and retain flexibility, he added."
+    },
+    {
+      "id": "5284537",
+      "time": "2026-12-16 18:57:34",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【中密控股：擬回購2億元至3億元公司股份用於減少註冊資本】中密控股公告，公司第六屆董事會第十三次會議審議透過回購公司股份議案，擬以自籌資金及/或自有資金透過集中競價交易方式回購公司股份，回購價格不超過40元/股，回購資金總額不低於2億元且不超過3億元，預計回購股份數量為500萬股至750萬股，佔公司當前總股本2.08億股的比例為2.4047%至3.6071%。本次回購股份用於減少公司註冊資本，將全部登出。該議案尚需提交股東會審議，並需經出席股東會的股東所持表決權的三分之二以上透過。"
+    },
+    {
+      "id": "5284536",
+      "time": "2026-12-16 18:56:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "【歐盟債券綜合交易資料平臺獲監管批准，計劃於2027年3月上線】歐洲債券綜合交易資料提供商fairCT已獲得歐洲證券及市場管理局（ESMA）的運營授權，計劃於2027年3月24日正式上線。該平臺將把歐盟範圍內分散的債券交易資料整合為統一、連續的電子資料流，以提高債券市場交易透明度，促進歐盟資本市場效率提升及一體化發展。"
+    },
+    {
+      "id": "5284535",
+      "time": "2026-12-16 18:54:44",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【長和旗下屈臣氏據悉擬於年底前提交香港和倫敦雙重上市申請】據知情人士透露，長江和記實業旗下零售業務屈臣氏集團力爭在今年年底前提交在香港和倫敦雙重上市的申請。知情人士稱，這家健康及美容產品零售商正努力於本月向兩地交易所提交上市申請，但由於仍在等待監管部門批准推進上市事宜，遞交申請的時間可能推遲。因相關資訊尚未公開，知情人士要求匿名。知情人士表示，由億萬富豪李嘉誠旗下企業集團控股的屈臣氏最初計劃於今年上市，但進展緩慢。1月份報道稱，高盛集團和瑞銀集團已獲選參與此次首次公開募股(IPO)。知情人士稱，滙豐控股和摩根士丹利也在參與這筆交易，後續可能還有其他銀行加入。"
+    },
     {
       "id": "5284534",
       "time": "2026-12-16 18:53:41",
