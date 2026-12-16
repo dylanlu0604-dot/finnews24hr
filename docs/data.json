@@ -1,7 +1,64 @@
 {
-  "updated": "2026-12-16 18:07:33",
-  "count": 4695,
+  "updated": "2026-12-16 18:11:20",
+  "count": 4701,
   "items": [
+    {
+      "id": "5284425",
+      "time": "2026-12-16 18:10:42",
+      "tags": [
+        "公司"
+      ],
+      "text": "【仕佳光子：擬定增募資不超28億元投向光晶片等專案】仕佳光子公告稱，公司擬向特定物件發行A股股票，發行物件不超過35名，發行數量不超過發行前總股本的30%即1.36億股，發行價格不低於定價基準日前20個交易日公司股票交易均價的80%，認購股份限售期為6個月。本次擬募集資金總額不超過28.00億元，扣除發行費用後擬投向高速AWG晶片及光互連元件產能建設、連續波鐳射器晶片及COC產業化、高密度光互連器件產能擴建及補充流動資金專案。"
+    },
+    {
+      "id": "5284424",
+      "time": "2026-12-16 18:10:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【仕佳光子：回覆定增稽核中心意見落實函】仕佳光子公告稱，公司就上交所出具的向特定物件發行股票稽核中心意見落實函進行逐項回覆。截至2026年11月30日，公司三大募投專案在手訂單充足，主要客戶為知名光通訊企業，訂單具備約束效力，新增產能消化無重大不確定性。截至2026年11月29日，公司2025年末、2026年6月末應收賬款期後回款比例分別為98.87%、94.16%，壞賬準備計提充分，回款風險較小。"
+    },
+    {
+      "id": "5284423",
+      "time": "2026-12-16 18:10:26",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印度 NIFTY 50 指數<.NSEI>收跌 0.9%，回吐了盤前 0.96% 的跌幅。"
+    },
+    {
+      "id": "5284422",
+      "time": "2026-12-16 18:09:19",
+      "tags": [
+        "公司"
+      ],
+      "text": "【一拖股份：目前生產經營正常 不存在“半停工”狀態】一拖股份12月16日在互動平臺表示，公司目前生產經營正常，不存在“半停工”狀態。農機行業季節性特徵明顯，四季度為傳統銷售淡季，為了避免產成品積壓和資金佔用，公司會根據市場預測、終端渠道需求等因素合理安排生產節奏。"
+    },
+    {
+      "id": "mkt:01a27e52-6596-7449-b9b9-5dc178850881",
+      "time": "2026-12-16 18:07:38",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets",
+        "300750.SZ",
+        "Impact bullish"
+      ],
+      "text": "【CATL signs Mexico’s first GWh-scale energy storage deal with CIP】CATL has signed an agreement with Copenhagen Infrastructure Partners (CIP) to supply a complete TENER liquid-cooled battery storage system for the La Alegría solar-plus-storage project in Mexico. The project has a rated power of 313 MW and total capacity of about 1.64 GWh, making it Mexico’s first GWh-scale energy storage project."
+    },
+    {
+      "id": "mkt:01a27e52-5b7b-7449-b9b9-513790839eb7",
+      "time": "2026-12-16 18:07:35",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "GBPUSD",
+        "Impact bearish"
+      ],
+      "text": "【UK inflation below forecast, investors trim Bank of England rate-hike expectations】UK November headline inflation was 3.6%, below the 3.7% forecast, while core inflation was 2.8% versus 2.9% expected, prompting investors to scale back rate-hike expectations. LSEG data show markets now price a cumulative 57 bps of Bank of England rate increases over the next year, down from 63 bps before the data. They still see a 78% chance of a 25-bps hike on Thursday."
+    },
     {
       "id": "5284421",
       "time": "2026-12-16 18:06:47",
