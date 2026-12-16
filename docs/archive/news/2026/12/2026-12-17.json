@@ -1,7 +1,53 @@
 {
   "date": "2026-12-17",
-  "count": 264,
+  "count": 269,
   "items": [
+    {
+      "id": "mkt:01a2809c-2862-7449-b9ca-892c9f5faa66",
+      "time": "2026-12-17 04:47:26",
+      "tags": [
+        "MKT News",
+        "UBER.N",
+        "Impact bullish"
+      ],
+      "text": "Uber plans to launch another credit card for loyal members, the Wall Street Journal reports."
+    },
+    {
+      "id": "5285303",
+      "time": "2026-12-17 04:47:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "優步正與銀行洽談推出聯名信用卡。"
+    },
+    {
+      "id": "mkt:01a2809b-b62a-7449-b9ca-8775da2f64bc",
+      "time": "2026-12-17 04:46:57",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7"
+      ],
+      "text": "U.S. Representative Meeks releases transcript of Jensen Huang’s testimony."
+    },
+    {
+      "id": "5285302",
+      "time": "2026-12-17 04:46:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "優步計劃推出一款信用卡，面向其忠實會員。"
+    },
+    {
+      "id": "5285301",
+      "time": "2026-12-17 04:45:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特新一輪對葉門的襲擊已造成20餘人死亡，數十人受傷。"
+    },
     {
       "id": "mkt:01a28098-4743-7449-b9ca-7f85738c95c6",
       "time": "2026-12-17 04:43:12",
