@@ -1,7 +1,50 @@
 {
   "date": "2026-12-17",
-  "count": 248,
+  "count": 253,
   "items": [
+    {
+      "id": "mkt:01a28087-644f-7449-b9ca-5e0da356522a",
+      "time": "2026-12-17 04:24:46",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. Air Force unveiled a new plan for the Sentinel intercontinental ballistic missile program; deployment could be delayed by five years, with costs reaching $185 billion."
+    },
+    {
+      "id": "mkt:01a28086-c615-7449-b9ca-50d7435efe86",
+      "time": "2026-12-17 04:24:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Macron hopes Russia-Ukraine holiday ceasefire can lead to lasting truce】French President Emmanuel Macron said he hoped an upcoming holiday ceasefire between Russia and Ukraine could lead to a lasting truce."
+    },
+    {
+      "id": "5285293",
+      "time": "2026-12-17 04:23:08",
+      "tags": [
+        "市場"
+      ],
+      "text": "諾斯羅普·格魯曼股價下跌，因洲際彈道導彈部署可能推遲。"
+    },
+    {
+      "id": "5285292",
+      "time": "2026-12-17 04:22:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "【馬克龍：希望俄烏節日停火轉化為持久休戰】法國總統馬克龍16日表示，希望俄羅斯和烏克蘭即將實施的節日停火能轉化為“持久的休戰”。 馬克龍當天在巴黎與到訪的烏克蘭總統澤連斯基出席“反彈道導彈聯盟”會議，在會後共同會見記者時作出上述表態。（新華社）"
+    },
+    {
+      "id": "5285291",
+      "time": "2026-12-17 04:21:27",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "納斯達克100指數漲幅擴大至2%。"
+    },
     {
       "id": "5285290",
       "time": "2026-12-17 04:21:11",
