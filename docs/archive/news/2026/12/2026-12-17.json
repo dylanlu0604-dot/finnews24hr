@@ -1,7 +1,39 @@
 {
   "date": "2026-12-17",
-  "count": 222,
+  "count": 225,
   "items": [
+    {
+      "id": "5285277",
+      "time": "2026-12-17 03:58:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國財長貝森特：我打算在拉丁美洲待很長時間。"
+    },
+    {
+      "id": "mkt:01a2806f-214a-7449-b9c9-fd30da8bea92",
+      "time": "2026-12-17 03:58:16",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "US Economy",
+        "US10Y",
+        "Impact bearish",
+        "DXY",
+        "S&P500",
+        "Impact bullish"
+      ],
+      "text": "【Bessent says Fed overweights lagging data, risks curbing growth with tight policy】U.S. Treasury Secretary Scott Bessent said Wednesday the Fed is too focused on lagging data, risking excessive tightening. He said the central bank failed to do its job under President Joe Biden and is still looking too much at past economic performance, risking another policy mistake. Bessent expects U.S. growth of 3% this year and hopes the Fed avoids further rate hikes that could curb growth. On AI, he said infrastructure investment may slow and that a cooling in the sector could be positive, comparing current conditions with the 1990s tech speculation bubble. He said he is not concerned about AI-related financial stability risks or debt."
+    },
+    {
+      "id": "5285276",
+      "time": "2026-12-17 03:56:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "康帕斯集團拿下美軍八個基地的合同。"
+    },
     {
       "id": "5285275",
       "time": "2026-12-17 03:54:45",

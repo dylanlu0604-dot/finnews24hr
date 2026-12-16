@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-17 03:55:46",
-  "count": 5032,
+  "updated": "2026-12-17 03:59:29",
+  "count": 5020,
   "items": [
+    {
+      "id": "5285277",
+      "time": "2026-12-17 03:58:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國財長貝森特：我打算在拉丁美洲待很長時間。"
+    },
+    {
+      "id": "mkt:01a2806f-214a-7449-b9c9-fd30da8bea92",
+      "time": "2026-12-17 03:58:16",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "US Economy",
+        "US10Y",
+        "Impact bearish",
+        "DXY",
+        "S&P500",
+        "Impact bullish"
+      ],
+      "text": "【Bessent says Fed overweights lagging data, risks curbing growth with tight policy】U.S. Treasury Secretary Scott Bessent said Wednesday the Fed is too focused on lagging data, risking excessive tightening. He said the central bank failed to do its job under President Joe Biden and is still looking too much at past economic performance, risking another policy mistake. Bessent expects U.S. growth of 3% this year and hopes the Fed avoids further rate hikes that could curb growth. On AI, he said infrastructure investment may slow and that a cooling in the sector could be positive, comparing current conditions with the 1990s tech speculation bubble. He said he is not concerned about AI-related financial stability risks or debt."
+    },
+    {
+      "id": "5285276",
+      "time": "2026-12-17 03:56:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "康帕斯集團拿下美軍八個基地的合同。"
+    },
     {
       "id": "5285275",
       "time": "2026-12-17 03:54:45",
@@ -43993,142 +44025,6 @@
         "國際"
       ],
       "text": "【沃什回應特朗普施壓美聯儲 稱未收到白宮電郵】美聯儲主席沃什表示，在美聯儲就利率決定進行投票前，他沒有收到特朗普發來的資訊。沃什週三在記者會上表示：“你們聽到這個訊息可能會失望，我沒有收到那些電子郵件中的任何一封。”據知情人士透露，特朗普週六直接致信美聯儲理事會成員，敦促他們降低利率。據稱擁有永久投票權的美聯儲理事收到了由特朗普親信Natalie Harp傳送的電子郵件，其中包含總統的資訊。"
-    },
-    {
-      "id": "em:qqyh_mlc:202612103951591425",
-      "time": "2026-12-10 03:59:24",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "【沃什：正向供給衝擊正在對美國經濟產生長期影響】美聯儲主席沃什表示，正向供給衝擊正在對美國經濟產生長期影響，潛在GDP因此上升，美國經濟增長目前正處於非常強勁的軌道上。"
-    },
-    {
-      "id": "5268762",
-      "time": "2026-12-10 03:59:10",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲主席沃什：美國經濟增長目前正處於非常強勁的軌跡上。"
-    },
-    {
-      "id": "5268761",
-      "time": "2026-12-10 03:58:43",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲主席沃什：通脹形勢並不樂觀，這正是我們關注的重點。"
-    },
-    {
-      "id": "5268760",
-      "time": "2026-12-10 03:58:38",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲主席沃什：美國潛在經濟前景看起來相當不錯。"
-    },
-    {
-      "id": "5268759",
-      "time": "2026-12-10 03:58:14",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲主席沃什：我認為這對未來幾個季度的利率決策沒有太大相關性。"
-    },
-    {
-      "id": "5268758",
-      "time": "2026-12-10 03:58:05",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲主席沃什表示，美國正經歷一場積極的供給衝擊，受此影響，潛在GDP正在上升。"
-    },
-    {
-      "id": "5268757",
-      "time": "2026-12-10 03:57:58",
-      "tags": [
-        "市場",
-        "央行",
-        "國際"
-      ],
-      "text": "美股收窄跌幅，美聯儲主席新聞釋出會期間，標普500指數最新下跌0.4%，納斯達克指數下跌0.2%。"
-    },
-    {
-      "id": "5268756",
-      "time": "2026-12-10 03:57:50",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲主席沃什：美國正面臨影響經濟的積極供給衝擊。"
-    },
-    {
-      "id": "5268755",
-      "time": "2026-12-10 03:57:18",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲主席沃什：預計生產率將繼續提升。"
-    },
-    {
-      "id": "5268754",
-      "time": "2026-12-10 03:56:55",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲主席沃什：通脹是由一系列衝擊和過去的政策決定共同造成的。"
-    },
-    {
-      "id": "em:qqyh_mlc:202612103951591560",
-      "time": "2026-12-10 03:56:32",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "【沃什：將在預測期內早早把通脹降至2%】美聯儲主席沃什被問及核心通脹為何上升時表示，他不認為自己重返美聯儲以來，通脹形勢有所惡化；將在預測期內早早把通脹降至2%。"
-    },
-    {
-      "id": "5268753",
-      "time": "2026-12-10 03:56:15",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲主席沃什：我們已開始降低通脹，真正的考驗在於2027年會發生什麼。"
-    },
-    {
-      "id": "5268752",
-      "time": "2026-12-10 03:56:10",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲主席沃什：當前水平過高。"
-    },
-    {
-      "id": "5268751",
-      "time": "2026-12-10 03:55:59",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲主席沃什：我不認為通脹形勢正在惡化。"
-    },
-    {
-      "id": "5268750",
-      "time": "2026-12-10 03:55:49",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲主席沃什：通脹水平過高，我們的職責是將其降下來。"
     }
   ]
 }
