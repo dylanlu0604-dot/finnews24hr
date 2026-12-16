@@ -1,22 +1,21 @@
 {
-  "updated": "2026-12-16 18:05:55",
+  "updated": "2026-12-16 18:37:25",
   "items": [
     {
       "id": "2026121618",
       "date": "2026-12-16",
       "run_hour": 18,
-      "started_at": "2026-12-16 18:05:34",
-      "finished_at": "2026-12-16 18:05:55",
+      "started_at": "2026-12-16 18:33:08",
+      "finished_at": "2026-12-16 18:37:25",
       "status": "PARTIAL",
       "total_sources": 12,
-      "success_count": 8,
-      "failure_count": 4,
+      "success_count": 7,
+      "failure_count": 5,
       "success_sources": [
         "cnyes",
         "taishin",
         "nomura",
         "jin10",
-        "fx678",
         "investrade",
         "westpac",
         "mizuho"
@@ -25,6 +24,7 @@
         "cathay",
         "edwardjones",
         "factset",
+        "fx678",
         "uob"
       ],
       "sources": [
@@ -100,13 +100,13 @@
         },
         {
           "source": "fx678",
-          "ok": true,
-          "status": "SUCCESS",
-          "reason": "",
+          "ok": false,
+          "status": "NETWORK_ERROR",
+          "reason": "網路或 HTTP 請求失敗：HTTPSConnectionPool(host='news.fx678.com', port=443): Max retries exceeded with url: /column/cjzc (Caused by ConnectTimeoutError(<HTTPSConnection(host='news.fx678.com', port=443) at 0x7108727d2290>, 'Connection to news.fx678.com timed out. (connect timeout=30)'))",
           "title": "",
-          "url": "https://news.fx678.com/202612160637062460.shtml",
+          "url": "",
           "expected_date": "2026-12-16",
-          "actual_date": "2026-12-16"
+          "actual_date": ""
         },
         {
           "source": "investrade",
