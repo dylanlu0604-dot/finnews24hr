@@ -1,7 +1,95 @@
 {
   "date": "2026-12-17",
-  "count": 225,
+  "count": 234,
   "items": [
+    {
+      "id": "mkt:01a28073-2210-7449-b9ca-2c76d4031666",
+      "time": "2026-12-17 04:02:38",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "U.S. Treasury Secretary Bessent said he will devote significant time to Latin America, with Vice President Vance and Secretary of State Rubio also involved, to help countries in the region address fiscal problems."
+    },
+    {
+      "id": "mkt:01a28072-c5e4-7449-b9ca-20dca38e310e",
+      "time": "2026-12-17 04:02:14",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "Alphabet",
+        "GOOG.O",
+        "Impact bullish"
+      ],
+      "text": "Google (GOOG.O) announces the launch of GEMINI Live 1 and GEMINI Live Duplex 1."
+    },
+    {
+      "id": "mkt:01a28072-4725-7449-b9ca-1ed9b11e08ef",
+      "time": "2026-12-17 04:01:42",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "U.S. Treasury Secretary Bessent: The U.S. and Argentina renewed their currency swap line as a show of confidence."
+    },
+    {
+      "id": "5285280",
+      "time": "2026-12-17 04:00:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國財長貝森特：（拉美）最糟糕的情況是中間偏右政府執政失敗。"
+    },
+    {
+      "id": "mkt:01a28071-70a3-7449-b9ca-161d5a2826e7",
+      "time": "2026-12-17 04:00:47",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UKMTO: Crew status remains unconfirmed; no environmental impact has been reported."
+    },
+    {
+      "id": "mkt:01a28071-2d90-7449-b9ca-090f3cfda8e3",
+      "time": "2026-12-17 04:00:30",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "UKMTO: A verified source reports that a tanker was struck by an unknown projectile."
+    },
+    {
+      "id": "mkt:01a28071-21cf-7449-b9ca-00b09b20bff4",
+      "time": "2026-12-17 04:00:27",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "UKMTO received a delayed report of an incident near the Port of Basra."
+    },
+    {
+      "id": "5285279",
+      "time": "2026-12-17 04:00:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國財長貝森特：旨在幫助拉美國家改善其財政狀況軌跡。"
+    },
+    {
+      "id": "5285278",
+      "time": "2026-12-17 03:59:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國財長貝森特：萬斯和魯比奧也將在拉丁美洲停留一段時間。"
+    },
     {
       "id": "5285277",
       "time": "2026-12-17 03:58:59",
