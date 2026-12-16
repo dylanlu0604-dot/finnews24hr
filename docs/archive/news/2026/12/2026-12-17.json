@@ -1,7 +1,27 @@
 {
   "date": "2026-12-17",
-  "count": 234,
+  "count": 236,
   "items": [
+    {
+      "id": "mkt:01a28076-407e-7449-b9ca-35c5b422685b",
+      "time": "2026-12-17 04:06:02",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Alphabet",
+        "Market Themes",
+        "Magnificent 7"
+      ],
+      "text": "Google also launched LiveAV-Bench."
+    },
+    {
+      "id": "5285281",
+      "time": "2026-12-17 04:03:07",
+      "tags": [
+        "公司"
+      ],
+      "text": "谷歌：宣佈推出Gemini Live 1和Gemini Live Duplex 1。"
+    },
     {
       "id": "mkt:01a28073-2210-7449-b9ca-2c76d4031666",
       "time": "2026-12-17 04:02:38",
