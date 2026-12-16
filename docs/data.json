@@ -1,7 +1,259 @@
 {
-  "updated": "2026-12-16 17:59:17",
-  "count": 4654,
+  "updated": "2026-12-16 18:03:47",
+  "count": 4681,
   "items": [
+    {
+      "id": "5284408",
+      "time": "2026-12-16 18:02:31",
+      "tags": [
+        "公司"
+      ],
+      "text": "【道生天合：募投專案達到預定可使用狀態日期延長至2027年12月】道生天合公告，公司第三屆董事會第六次會議審議透過《關於部分募集資金投資專案重新論證繼續實施並延期的議案》，同意在募投專案實施主體、實施方式、實施地點及募集資金用途均不發生變更的情況下，將“年產5.6萬噸新能源及動力電池用等高階膠粘劑、高效能複合材料樹脂系統專案”達到預定可使用狀態日期延長至2027年12月。會議同時審議透過調整公司組織結構的議案。"
+    },
+    {
+      "id": "5284407",
+      "time": "2026-12-16 18:02:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "【東陽光：擬6億元-12億元回購股份用於登出】東陽光公告稱，公司擬以集中競價交易方式回購股份，回購資金總額不低於6億元且不超過12億元，回購價格上限為33.68元/股，按上限測算預計回購股份數量為1781.47萬股至3562.95萬股，佔總股本比例為0.59%至1.18%。本次回購股份將全部用於登出並減少註冊資本，實施期限為股東會審議透過之日起6個月內，資金來源為自有或自籌資金。本次回購方案尚需公司股東會審議透過後方可實施。"
+    },
+    {
+      "id": "mkt:01a27e4c-cf6b-7449-b9b9-457a5d7928a6",
+      "time": "2026-12-16 18:01:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact mixed"
+      ],
+      "text": "【JP Morgan: BOJ meeting, Christmas holiday may offer windows for yen intervention】The yen has entered a range where intervention could be triggered ahead of Friday’s BOJ policy meeting, said Yuxuan Tang, head of Asia rates and FX strategy at JP Morgan Private Bank. Japanese authorities have intervened several times this year to support the currency, mainly when dollar/yen was between 158 and 164, and could step in again at any time if moves are deemed excessive. The BOJ meeting is a key window to watch, followed by the Christmas holiday, when thin liquidity could amplify currency swings. Japanese authorities have previously used periods of low liquidity to maximize the impact of intervention. Disappointing BOJ forward guidance could trigger another leg lower in the yen, Tang said."
+    },
+    {
+      "id": "5284406",
+      "time": "2026-12-16 18:01:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "【寧德時代與CIP簽約，拿下墨西哥首個GWh級儲能大單】近日，寧德時代與全球頂尖綠色能源基礎設施投資機構CIP(哥本哈根基礎設施夥伴)簽約，為墨西哥La Alegría(拉阿萊格里亞)光儲專案提供全套TENER液冷電池儲能系統。該專案額定功率為313MW，總容量約1.64GWh，是墨西哥首個GWh級儲能工程。為保障專案全生命週期的穩定執行，寧德時代在墨西哥城、蒙特雷、瓜達拉哈拉等地設立了5個服務中心，提供從安裝除錯到後期運維的本地化支援。該專案投運後，將用於提升當地電網的靈活調節能力，支撐電網穩定與可再生能源消納。（寧德時代）"
+    },
+    {
+      "id": "mkt:01a27e4c-8869-7449-b9b9-38ccc8961ddd",
+      "time": "2026-12-16 18:01:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish"
+      ],
+      "text": "Italy's October trade deficit with the EU widened to €1.544 billion from €784 million."
+    },
+    {
+      "id": "mkt:01a27e4c-7799-7449-b9b9-34fd8a92b6ee",
+      "time": "2026-12-16 18:01:10",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Italy | Trade Balance with EU (Oct) | actual -1544000000B | previous -784000000B"
+    },
+    {
+      "id": "mkt:01a27e4c-6f51-7449-b9b9-2be81cdb0514",
+      "time": "2026-12-16 18:01:07",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish"
+      ],
+      "text": "Italy's October trade balance was 913 mln euros, down from 2.083 bln euros previously."
+    },
+    {
+      "id": "mkt:01a27e4c-561d-7449-b9b9-2231dbaf8153",
+      "time": "2026-12-16 18:01:01",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Italy | Trade Balance (Oct) | actual 913000000B | previous 2083000000B"
+    },
+    {
+      "id": "5284405",
+      "time": "2026-12-16 18:00:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中化國際：發行股份購買南通星辰100%股權完成，新增股份6.01億股】中化國際公告，公司以發行股份方式向藍星集團購買南通星辰100%股權的交易已實施完畢。本次新增股份發行價格為3.51元/股，發行數量為6.01億股，已於2026年12月14日在中國證券登記結算有限責任公司上海分公司辦理完成登記手續，發行後公司股份總數為41.89億股。標的資產交易作價為21.1億元，評估價值較賬面價值增值45.43%，南通星辰已於2026年12月4日完成過戶工商變更登記。藍星集團所獲股份自發行完成之日起36個月內不得轉讓，並承諾南通星辰2026年度、2027年度、2028年度累計淨利潤分別不低於3.45億元、7.11億元、10.99億元。本次交易構成關聯交易，不構成重大資產重組，不構成重組上市。"
+    },
+    {
+      "id": "5284404",
+      "time": "2026-12-16 18:00:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "墨西哥總統辛鮑姆在最低工資上調後支援率達到任內最高。"
+    },
+    {
+      "id": "mkt:01a27e4b-e83f-7449-b9b9-19d7cc9b4311",
+      "time": "2026-12-16 18:00:33",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish"
+      ],
+      "text": "The euro zone's seasonally adjusted trade balance showed a 20.613 bln euro deficit in October, compared with an 8.7 bln euro deficit previously."
+    },
+    {
+      "id": "5284403",
+      "time": "2026-12-16 18:00:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "馬查多在委內瑞拉選舉情景中領先40個百分點。"
+    },
+    {
+      "id": "5284402",
+      "time": "2026-12-16 18:00:29",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【報道： 屈臣氏計劃年內遞交港股、倫交所雙重上市材料】據知情人士透露，長江和記實業有限公司（長實集團）旗下零售板塊屈臣氏集團，目標在今年年底前提交香港、倫敦雙重上市申請。 知情人士稱，這家健康美妝零售商正推進在本月向兩家交易所遞交上市申請。 訊息人士補充，滙豐、摩根士丹利也參與該專案，後續還可能新增其他投行。 長實集團發言人未回應置評請求；滙豐與摩根士丹利拒絕發表評論。"
+    },
+    {
+      "id": "mkt:01a27e4b-d4a4-7449-b9b9-14ac58fc3a9b",
+      "time": "2026-12-16 18:00:28",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Eurozone | Trade Balance SA (Oct) | actual -20613000000B | previous -8700000000B"
+    },
+    {
+      "id": "5284401",
+      "time": "2026-12-16 18:00:20",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印度Nifty指數初步收盤下跌1%，報25,652.20點。"
+    },
+    {
+      "id": "5284400",
+      "time": "2026-12-16 18:00:14",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印度Sensex指數初步收盤下跌1.1%，報83,530.66點。"
+    },
+    {
+      "id": "5284399",
+      "time": "2026-12-16 18:00:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "歐元區10月季調後貿易帳 -206.13億歐元，前值-87億歐元。歐元區10月未季調貿易帳 -183億歐元，前值由-103億歐元修正為-109億歐元。"
+    },
+    {
+      "id": "mkt:01a27e4b-7a69-7449-b9b9-0de4a4f57ae1",
+      "time": "2026-12-16 18:00:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish"
+      ],
+      "text": "Euro zone October non-seasonally adjusted trade balance: €18.3 bln deficit; prior revised to a €10.9 bln deficit from €10.3 bln."
+    },
+    {
+      "id": "mkt:01a27e4b-6872-7449-b9b9-06b6947eac68",
+      "time": "2026-12-16 18:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Eurozone | Unadjusted Trade Balance (Oct) | actual -18300000000B | previous -10300000000B"
+    },
+    {
+      "id": "5284398",
+      "time": "2026-12-16 17:59:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "歐股股指跌幅擴大，西班牙IBEX35指數、法國CAC40指數日內跌幅達1.00%。"
+    },
+    {
+      "id": "mkt:01a27e4b-127a-7449-b9b8-f816aecca420",
+      "time": "2026-12-16 17:59:38",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Cui Dongshu: Vehicle replacement demand now the auto market’s main support】China’s auto market showed a weak recovery at the start of December, with sales under pressure year on year but stabilizing month on month, CPCA Secretary-General Cui Dongshu said. A high base remains a drag, but trade-ins have become the market’s main support as first-time purchases, particularly among younger consumers, remain constrained. Lower domestic fuel prices and easing global oil prices provided a modest lift to gasoline-car demand, while trade-in and scrappage programs and local subsidies underpinned sales."
+    },
+    {
+      "id": "mkt:01a27e4a-cc81-7449-b9b8-f564808668f0",
+      "time": "2026-12-16 17:59:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "European stocks extended losses, with Spain’s IBEX 35 and France’s CAC 40 down 1.00% intraday."
+    },
+    {
+      "id": "5284396",
+      "time": "2026-12-16 17:59:18",
+      "tags": [
+        "公司"
+      ],
+      "text": "【建研院：瀚啟投資要約收購期限屆滿，預受要約股份佔總股本28.00%，股票12月17日復牌】建研院公告，公司此前披露瀚啟投資擬以5.03元/股的價格要約收購公司49218171股股份（佔公司總股本的9.90%），要約收購期限為2026年11月16日至2026年12月15日。截至2026年12月15日，本次要約收購期限屆滿，預受要約的股東賬戶總數為2949戶，預受要約股份總數為1.39億股，佔公司總股本的28.00%。收購人將按照《要約收購報告書》的約定，以同等比例收購預受要約的股份。本次要約收購完成後，收購人持有公司股份49218171股，佔公司總股本的9.90%，公司股權分佈仍符合上市條件。公司股票將於2026年12月17日開市起復牌。"
+    },
+    {
+      "id": "5284395",
+      "time": "2026-12-16 17:59:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：長和旗下屈臣氏據稱計劃年底前提交IPO申請。"
+    },
+    {
+      "id": "5284394",
+      "time": "2026-12-16 17:58:32",
+      "tags": [
+        "公司"
+      ],
+      "text": "【廈門國貿：子公司3000萬元認購股權投資基金份額】廈門國貿公告稱，公司全資子公司廈門國貿投資有限公司出資3000萬元，認購嘉興經韜睿誠錦輝創業投資合夥企業（有限合夥）份額，以有限合夥人身份出資，出資比例6.59%。該基金規模4.55億元，重點投資半導體、高階裝備、人工智慧等新興產業領域，重點領域投資比例不低於認繳出資總額的70%。本次交易不構成關聯交易及重大資產重組，無需提交董事會、股東會審議。"
+    },
+    {
+      "id": "5284393",
+      "time": "2026-12-16 17:58:25",
+      "tags": [
+        "公司"
+      ],
+      "text": "【建研院：要約收購結果出爐 股票12月17日復牌】建研院公告稱，江蘇瀚啟投資有限公司發起的部分要約收購期限已於2026年12月15日屆滿，要約價格為5.03元/股，預定收購4921.82萬股股份，佔公司總股本的9.90%。截至期限屆滿，預受要約股東共2949戶，預受股份總數1.39億股，佔總股本28.00%，瀚啟投資將按同等比例收購預受股份。收購完成後，瀚啟投資持有公司股份4921.82萬股，佔總股本9.90%，公司股權分佈仍符合上市條件。公司股票將於2026年12月17日開市起復牌。"
+    },
+    {
+      "id": "5284392",
+      "time": "2026-12-16 17:58:18",
+      "tags": [
+        "行業"
+      ],
+      "text": "【崔東樹： 當前車市的核心支撐已轉向置換存量 】乘聯分會崔東樹發文稱，12月開局車市呈現“同比承壓、環比企穩”的弱修復特徵。目前大盤仍處於高基數壓制，但在底部震盪中透露出企穩訊號。核心拖累與支撐：首購受阻，置換託底。國際油價高位回落疊加近期國內油價下降，導致燃油車消費環比稍有改善。同時，受各年齡段消費分化影響，年輕群體首購增量暫時受阻。當前車市的核心支撐已轉向置換存量，以舊換新、報廢更新政策及地方補貼有效托住了基本盤。"
+    },
     {
       "id": "5284391",
       "time": "2026-12-16 17:57:11",
