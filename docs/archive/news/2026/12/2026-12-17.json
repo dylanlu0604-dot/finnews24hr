@@ -1,7 +1,44 @@
 {
   "date": "2026-12-17",
-  "count": 254,
+  "count": 258,
   "items": [
+    {
+      "id": "5285296",
+      "time": "2026-12-17 04:31:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "法國極右翼總統候選人勒龐推動將腐敗案裁決推遲至選舉後的請求未獲批准。"
+    },
+    {
+      "id": "5285295",
+      "time": "2026-12-17 04:29:54",
+      "tags": [
+        "市場"
+      ],
+      "text": "【國際油價16日上漲】截至當天收盤，紐約商品交易所1月交貨的輕質原油期貨價格上漲2.26美元，收於每桶78.34美元，漲幅為2.97%；2月交貨的倫敦布倫特原油期貨價格上漲3.01美元，收於每桶86.18美元，漲幅為3.62%。"
+    },
+    {
+      "id": "mkt:01a2808b-c656-7449-b9ca-68999a9c598e",
+      "time": "2026-12-17 04:29:33",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "【Oil prices rise on the 16th】At settlement, January WTI crude futures rose $2.26 to $78.34 a barrel, up 2.97%. February Brent futures gained $3.01 to $86.18 a barrel, up 3.62%."
+    },
+    {
+      "id": "mkt:01a2808b-7e48-7449-b9ca-65e615e79de0",
+      "time": "2026-12-17 04:29:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian President Pezeshkian said the U.S. recognizes it cannot force Iran to submit militarily and is now seeking to foment division and economic hardship, Press TV reported."
+    },
     {
       "id": "5285294",
       "time": "2026-12-17 04:26:04",
