@@ -1,7 +1,72 @@
 {
-  "updated": "2026-12-17 04:51:36",
-  "count": 5004,
+  "updated": "2026-12-17 04:55:19",
+  "count": 5008,
   "items": [
+    {
+      "id": "mkt:01a280a2-faf2-7449-b9ca-af94ebd16a48",
+      "time": "2026-12-17 04:54:53",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "Market Regions",
+        "Wall Street (US)",
+        "Nasdaq100",
+        "Impact bullish"
+      ],
+      "text": "The Philadelphia Semiconductor Index extended gains to 7% late in the session."
+    },
+    {
+      "id": "mkt:01a280a2-74ba-7449-b9ca-a7b114474516",
+      "time": "2026-12-17 04:54:19",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "2330.TW",
+        "Impact bullish"
+      ],
+      "text": "Sources say SpaceX plans to use a chip made by TSMC."
+    },
+    {
+      "id": "5285306",
+      "time": "2026-12-17 04:54:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "訊息人士透露，SpaceX正與博通合作開發內部人工智慧晶片，並計劃由臺積電負責製造該晶片。"
+    },
+    {
+      "id": "mkt:01a280a2-3abe-7449-b9ca-9b8a524964cb",
+      "time": "2026-12-17 04:54:05",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars"
+      ],
+      "text": "Sources say SpaceX aims to complete the chip design as early as 2028."
+    },
+    {
+      "id": "mkt:01a280a1-ebff-7449-b9ca-9415e4e9db25",
+      "time": "2026-12-17 04:53:44",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Chip Wars",
+        "AVGO.O",
+        "Impact bullish"
+      ],
+      "text": "Sources: SpaceX is working with Broadcom to develop its own AI chip."
+    },
+    {
+      "id": "5285305",
+      "time": "2026-12-17 04:53:37",
+      "tags": [
+        "市場"
+      ],
+      "text": "【費城半導體指數日內漲7%】費城半導體指數日內漲7.00%，現報9459.40點。英偉達漲3.88%，博通漲4.50%，美光漲8.94%，英特爾漲5.37%，AMD漲10.59%，高通漲8.54%，臺積電漲5.68%，阿斯麥漲5.29%。"
+    },
     {
       "id": "5285304",
       "time": "2026-12-17 04:48:15",
@@ -43900,24 +43965,6 @@
         "市場"
       ],
       "text": "紐約期金日內漲2%，現報3873.42美元/盎司。"
-    },
-    {
-      "id": "5268842",
-      "time": "2026-12-10 04:51:48",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "現貨白銀突破47美元/盎司，日內漲4.35%。"
-    },
-    {
-      "id": "5268841",
-      "time": "2026-12-10 04:51:45",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "紐約期金突破3870美元/盎司，日內漲1.93%。"
     }
   ]
 }
