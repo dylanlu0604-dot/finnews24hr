@@ -1,7 +1,88 @@
 {
-  "updated": "2026-12-16 18:58:24",
-  "count": 4834,
+  "updated": "2026-12-16 19:02:19",
+  "count": 4843,
   "items": [
+    {
+      "id": "mkt:01a27e84-0e8d-7449-b9ba-353bb338cdbf",
+      "time": "2026-12-16 19:01:53",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Meta Platforms",
+        "Market Themes",
+        "Magnificent 7",
+        "META.O"
+      ],
+      "text": "Meta Platforms removed 245,000 accounts linked to scam centers in Myanmar."
+    },
+    {
+      "id": "mkt:01a27e83-698b-7449-b9ba-2fd102333f44",
+      "time": "2026-12-16 19:01:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "VOW3.DE"
+      ],
+      "text": "Sources say Volkswagen's management board aims to keep all of its factories in Germany."
+    },
+    {
+      "id": "5284542",
+      "time": "2026-12-16 19:01:07",
+      "tags": [
+        "市場"
+      ],
+      "text": "巴基斯坦KSE-100指數收盤下跌0.2%，報169,811.20點。"
+    },
+    {
+      "id": "5284541",
+      "time": "2026-12-16 19:00:54",
+      "tags": [
+        "市場"
+      ],
+      "text": "巴西IPC-S價格指數在截至12月15日的當月上漲0.76%。"
+    },
+    {
+      "id": "mkt:01a27e82-e39a-7449-b9ba-20f4c2f0c475",
+      "time": "2026-12-16 19:00:36",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israel’s statistics bureau: Third-quarter exports rose 35.3%, private consumption increased 6.1% and investment grew 10.3%, while government spending fell 1.2%."
+    },
+    {
+      "id": "mkt:01a27e82-b84e-7449-b9ba-19de3dfca1b9",
+      "time": "2026-12-16 19:00:25",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "Israel's Central Bureau of Statistics: Q3 GDP growth was revised to 7.4% annualized QoQ in the second estimate, from 8.0% initially."
+    },
+    {
+      "id": "5284540",
+      "time": "2026-12-16 19:00:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "【百川智慧聯手中再壽險釋出個體保險風險預測大模型】在近日由南開大學主辦的“保險與精算四十人論壇2026年會分論壇”上，百川智慧與中再壽險聯合釋出“個體保險風險預測大模型”及“先見-智慧體”應用。基於百川生命世界模型，雙方在保險場景中率先實現從傳統群體風險預測向精細化個體風險預測的跨越，標誌著商業健康險正加速走出“事後理賠”與“嚴苛篩選”的傳統路徑，邁向“個體風險量化+前置健康干預”的主動風險減量新階段。(新京報)"
+    },
+    {
+      "id": "5284539",
+      "time": "2026-12-16 18:59:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "【雲深處科技釋出大型輪足機器人山貓P50】12月16日，雲深處科技釋出大型輪足機器人山貓P50，該產品具備70kg過載能力、40km超長續航以及10m/s+超快速度，可應用場景包括物流運輸、工業運輸、應急消防等。"
+    },
+    {
+      "id": "5284538",
+      "time": "2026-12-16 18:57:55",
+      "tags": [
+        "市場"
+      ],
+      "text": "WTI原油日內漲1%，現報76.45美元/桶。"
+    },
     {
       "id": "mkt:01a27e80-2cb4-7449-b9ba-159fbf701a94",
       "time": "2026-12-16 18:57:38",
