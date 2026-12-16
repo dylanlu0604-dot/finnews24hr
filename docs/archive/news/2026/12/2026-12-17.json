@@ -1,7 +1,41 @@
 {
   "date": "2026-12-17",
-  "count": 258,
+  "count": 262,
   "items": [
+    {
+      "id": "mkt:01a28091-4f01-7449-b9ca-74d1fce4c42f",
+      "time": "2026-12-17 04:35:36",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "The Telegraph reports that the UK has set up a secret intelligence unit, codenamed Operation Legoland, to target Russia."
+    },
+    {
+      "id": "5285299",
+      "time": "2026-12-17 04:33:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "美國參議員華納：計劃開展為期60天的衝刺，以制定實際的AI護欄。"
+    },
+    {
+      "id": "5285298",
+      "time": "2026-12-17 04:33:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國設立秘密情報小組，行動代號“樂高樂園”，針對俄羅斯開展行動。"
+    },
+    {
+      "id": "5285297",
+      "time": "2026-12-17 04:32:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "法國最高法院在一份宣告中拒絕移交案件。"
+    },
     {
       "id": "5285296",
       "time": "2026-12-17 04:31:15",
