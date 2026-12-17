@@ -1,7 +1,68 @@
 {
-  "updated": "2026-12-17 23:34:37",
-  "count": 5850,
+  "updated": "2026-12-17 23:38:24",
+  "count": 5857,
   "items": [
+    {
+      "id": "mkt:01a284a7-0ccc-7449-b9e7-0a36a25662d0",
+      "time": "2026-12-17 23:37:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. House has secured enough votes to override President Trump's veto of the Epstein bill; voting is ongoing."
+    },
+    {
+      "id": "mkt:01a284a6-f449-7449-b9e7-00fd821b1d2a",
+      "time": "2026-12-17 23:37:43",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "The U.S. Senate Banking Committee subpoenaed Under Secretary of Commerce for Industry and Security Kessler and NVIDIA executive Jones to testify."
+    },
+    {
+      "id": "5287817",
+      "time": "2026-12-17 23:37:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "【德國明年發債規模擬創紀錄 為擴大國防和基建支出籌資】德國計劃2027年發行5,960億歐元（6,370億美元）聯邦政府債券，將發債規模推升至歷史新高，為增加國防和基礎設施支出籌措資金。這一規模較2026年的5,250億歐元增加約13%。位於法蘭克福的德國金融署週四釋出宣告稱，計劃透過常規債券拍賣籌集3,655億歐元，並透過發行貨幣市場證券籌集2,050億歐元。"
+    },
+    {
+      "id": "5287816",
+      "time": "2026-12-17 23:36:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "眾議院已掌握足夠票數推翻特朗普對最新愛潑斯坦法案的否決。"
+    },
+    {
+      "id": "mkt:01a284a4-2b5e-7449-b9e6-f97dc8010593",
+      "time": "2026-12-17 23:34:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Putin: Russia is open to dialogue and restoring relations."
+    },
+    {
+      "id": "5287814",
+      "time": "2026-12-17 23:34:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "泰特、凱斯勒及英偉達董事會受邀參加參議院小組委員會聽證會。"
+    },
+    {
+      "id": "5287813",
+      "time": "2026-12-17 23:34:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯總統普京表示，俄羅斯對對話和恢復關係持開放態度。"
+    },
     {
       "id": "5287812",
       "time": "2026-12-17 23:34:00",
