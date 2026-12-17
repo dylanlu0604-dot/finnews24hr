@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-17 10:18:33",
-  "count": 5258,
+  "updated": "2026-12-17 10:22:33",
+  "count": 5263,
   "items": [
+    {
+      "id": "mkt:01a281cd-5d7b-7449-b9cf-63338db41c85",
+      "time": "2026-12-17 10:20:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "600280.SS",
+        "Impact bearish",
+        "601086.SS",
+        "600712.SS"
+      ],
+      "text": "China’s A-share retail sector fell. Central Department Store hit the 10% limit-down, while Guofang Group, Nanning Department Store, Zhongbai Holdings, Zhongxing Commercial and Hualian Shares also declined."
+    },
+    {
+      "id": "5286091",
+      "time": "2026-12-17 10:20:31",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【亞馬遜雲服務：加快後量子密碼技術遷移 90%服務已提供支援】亞馬遜雲服務(AWS)部落格發文稱，12月初，亞馬遜與Anthropic、OpenAI等其他科技企業共同支援美國政府釋出的指導意見，呼籲加快採用後量子密碼技術（PQC）。隨著人工智慧輔助密碼學研究不斷取得進展，相關研究表明，各組織應在條件允許的情況下，轉向安全級別更高的標準化密碼機制，同時加快後量子密碼技術的應用。亞馬遜雲科技（AWS）為這一轉型已準備十餘年。AWS表示，公司是最早採用經美國國家標準與技術研究院（NIST）驗證的後量子密碼技術的企業之一。目前，AWS已有90%的服務在其公共端點支援後量子密碼技術，公司正在加快推進相關遷移計劃，力爭完成全面遷移。目前，新的後量子密碼聯邦資訊處理標準（FIPS）已在整個行業部署，具備大規模應用條件。"
+    },
+    {
+      "id": "5286088",
+      "time": "2026-12-17 10:20:19",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【零售板塊震盪走低，中央商場觸及跌停】零售板塊震盪走低，中央商場觸及跌停，國芳集團、南寧百貨、中百集團、中興商業、華聯股份等跟跌。"
+    },
+    {
+      "id": "mkt:01a281cb-f9c0-7449-b9cf-597acba8340d",
+      "time": "2026-12-17 10:19:17",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Market Regions",
+        "Japan & APAC",
+        "Copper",
+        "Impact bullish"
+      ],
+      "text": "【Thailand approves 50% export tariff on some scrap metals】Thailand’s cabinet approved a 50% export tariff on scrap iron, steel, copper and aluminum to secure raw material supplies for domestic industry, curb scrap exports and support local manufacturers, the customs department said Thursday."
+    },
+    {
+      "id": "5286082",
+      "time": "2026-12-17 10:18:26",
+      "tags": [
+        "市場"
+      ],
+      "text": "【網路安全概念震盪走強，綠盟科技20%漲停】網路安全概念震盪走強，綠盟科技20%漲停，二六三、電科網安、電科數字、中安科等漲停，盛邦安全漲超16%。"
+    },
     {
       "id": "mkt:01a281c9-9727-7449-b9cf-56900576eb7a",
       "time": "2026-12-17 10:16:41",
