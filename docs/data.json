@@ -1,7 +1,134 @@
 {
-  "updated": "2026-12-17 09:32:15",
-  "count": 5147,
+  "updated": "2026-12-17 09:35:59",
+  "count": 5158,
   "items": [
+    {
+      "id": "mkt:01a281a3-f282-7449-b9ce-7f01ebb227d9",
+      "time": "2026-12-17 09:35:34",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "002506.SZ",
+        "Impact bearish",
+        "600438.SS",
+        "002129.SZ"
+      ],
+      "text": "China’s A-share solar equipment stocks fell, with GCL Integration hitting its daily limit. Tongling Corp, Daqo New Energy, Hongyuan Green Energy, Tongwei and TCL Zhonghuan also declined."
+    },
+    {
+      "id": "5285848",
+      "time": "2026-12-17 09:35:28",
+      "tags": [
+        "公司"
+      ],
+      "text": "【OpenAI最新一輪融資遇冷，投資者轉而看好Anthropic】據報道，OpenAI尋求以1.25萬億美元估值融資最多200億美元，但最新一輪融資尚未完成。據投資者透露，公司11月初已完成約110億美元融資，剩餘資金仍在募集，投資者對其高估值日益謹慎。OpenAI第四季度營收表現不及預期、現金消耗較高，以及部分客戶對新模型反響不佳，均影響融資進展。相比之下，已上市的Anthropic憑藉企業客戶業務和收入增長更受投資者青睞。"
+    },
+    {
+      "id": "mkt:01a281a3-a631-7449-b9ce-77c7e6b5acbc",
+      "time": "2026-12-17 09:35:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "002045.SZ",
+        "Impact bullish",
+        "002888.SZ",
+        "301383.SZ"
+      ],
+      "text": "China’s A-share consumer electronics sector rallied in the short term. Guoguang Electric and HiVi Technology hit the 10% limit-up, while Tianjian and Huiwei Intelligent gained more than 10%. Fuliwang, Tonglian Precision, Ying Tong Telecom, Hongxi Technology and Bestar also rose."
+    },
+    {
+      "id": "5285842",
+      "time": "2026-12-17 09:34:49",
+      "tags": [
+        "市場"
+      ],
+      "text": "日經225指數上漲2%，報59199.52點。"
+    },
+    {
+      "id": "mkt:01a281a2-910a-7449-b9ce-6f9e5ef9ec74",
+      "time": "2026-12-17 09:34:04",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Market Regions",
+        "Greater China",
+        "000546.SZ",
+        "Impact bullish",
+        "002460.SZ",
+        "000408.SZ"
+      ],
+      "text": "China's A-share salt-lake lithium extraction stocks rose, with Jinyuan EP hitting the daily limit. Ganfeng Lithium, Tibet Urban Development, Zangge Mining, Shengxin Lithium Energy, Tibet Mineral Development and BGT Group also advanced."
+    },
+    {
+      "id": "5285841",
+      "time": "2026-12-17 09:33:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【三星SDI為三星人形機器人制定雙電池策略】三星SDI正在為其三星電子的人形機器人拓展電池產品線，為早期版本和後期版本分別推出不同的電池型號。後期版本將採用全新的電池製造工藝，以實現更快的充電速度和更高的功率輸出。據業內人士12月16日透露，三星SDI將為三星電子的人形機器人提供兩款電池，這兩款機器人計劃於2027年1月在CES 2027上亮相。首款產品將採用50S型電池，這是一款2170規格的圓柱形電池，直徑21毫米，高度70毫米，單節容量為5000毫安時。50U型電池將於2027年下半年推出。"
+    },
+    {
+      "id": "5285836",
+      "time": "2026-12-17 09:33:43",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "花旗集團：自3月31日起，考斯圖布·庫爾卡尼將擔任南亞區主管。"
+    },
+    {
+      "id": "5285834",
+      "time": "2026-12-17 09:33:21",
+      "tags": [
+        "公司"
+      ],
+      "text": "【理格萬物首輪投資完成工商變更 DeepSeek參投】國家企業信用資訊公示系統顯示，由俞濤創立的通用具身智慧公司理格萬物（Grid Robotics）正式完成工商變更，穿透下來首輪全部投資方浮出——Monolith礪思資本、DeepSeek、紅杉中國、逐際動力。這是DeepSeek標誌性的一次具身投資。（投資界）"
+    },
+    {
+      "id": "5285830",
+      "time": "2026-12-17 09:32:39",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【消費電子板塊延續強勢 國光電器8天4板】早盤消費電子板塊延續昨日強勢，國光電器走出8天4板，天鍵股份、慧為智慧漲超10%，惠威科技、美格智慧、瀛通通訊、格林精密等跟漲。"
+    },
+    {
+      "id": "mkt:01a281a1-1551-7449-b9ce-623bf68873b3",
+      "time": "2026-12-17 09:32:27",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "603009.SS",
+        "Impact bullish",
+        "300638.SZ",
+        "603728.SS"
+      ],
+      "text": "China’s humanoid robotics stocks surged. Beite Technology hit the 10% daily limit, Fibocom rose more than 10%, and Moons’ Electric, Aifenda, ASD, MetaX and Lixing also gained."
+    },
+    {
+      "id": "5285829",
+      "time": "2026-12-17 09:32:11",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【鹽湖提鋰概念走強，金圓股份漲停】鹽湖提鋰概念走強，金圓股份漲停，贛鋒鋰業、西藏城投、藏格礦業、盛新鋰能、西藏礦業、倍杰特等跟漲。"
+    },
+    {
+      "id": "5285825",
+      "time": "2026-12-17 09:32:06",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【人形機器人板塊直線拉昇，北特科技漲停】人形機器人板塊直線拉昇，北特科技漲停，廣和通漲超10%，鳴志電器、艾芬達、愛仕達、沐曦股份、力星股份跟漲。"
+    },
     {
       "id": "mkt:01a281a0-56a4-7449-b9ce-5d0f3db394b8",
       "time": "2026-12-17 09:31:38",
@@ -45325,15 +45452,6 @@
         "歐洲央行"
       ],
       "text": "【歐盟理事會和歐洲議會就數字歐元達成一致】歐盟理事會和歐洲議會就數字歐元達成一致。"
-    },
-    {
-      "id": "em:qqyh_mlc:202612103952087893",
-      "time": "2026-12-10 09:33:41",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "【韓國稱將密切關注美聯儲加息對金融和外匯市場的影響】韓國稱將密切關注美聯儲加息對金融和外匯市場的影響。"
     }
   ]
 }
