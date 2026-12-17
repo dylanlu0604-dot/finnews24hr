@@ -1,7 +1,69 @@
 {
   "date": "2026-12-17",
-  "count": 647,
+  "count": 653,
   "items": [
+    {
+      "id": "5285932",
+      "time": "2026-12-17 09:50:28",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【造紙板塊異動拉昇，安妮股份觸及漲停】造紙板塊異動拉昇，安妮股份觸及漲停，宜賓紙業、青山紙業、景興紙業、森林包裝、林平發展跟漲。"
+    },
+    {
+      "id": "mkt:01a281b1-9353-7449-b9ce-c56586d59eb0",
+      "time": "2026-12-17 09:50:27",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "002235.SZ",
+        "Impact bullish",
+        "600793.SS",
+        "600103.SS"
+      ],
+      "text": "A-share paper stocks surged, with Anne Co. hitting the 10% daily limit. Yibin Paper, Qingshan Paper, Jingxing Paper, Forest Packaging and Linping Development also rose."
+    },
+    {
+      "id": "5285930",
+      "time": "2026-12-17 09:49:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "SANTOS：從道達爾能源收購3.3%權益後，SANTOS在巴布亞液化天然氣專案中的參與權益將達21.02%。"
+    },
+    {
+      "id": "5285928",
+      "time": "2026-12-17 09:49:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "SANTOS LIMITED：宣佈對巴布亞液化天然氣專案做出最終投資決定。"
+    },
+    {
+      "id": "5285916",
+      "time": "2026-12-17 09:48:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【日執政聯盟就修訂安保三檔案達成一致】日本自民黨與日本維新會在今天（12月17日）的事務級磋商中就“安保三檔案”的修訂政府草案達成一致。該草案明確提出，將於2027財年結束前就是否引進核動力潛艇得出結論。（CCTV國際時訊）"
+    },
+    {
+      "id": "mkt:01a281af-caa1-7449-b9ce-bcc6efd5da4c",
+      "time": "2026-12-17 09:48:30",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Market Themes",
+        "AI Revolution",
+        "Copper",
+        "Impact bullish",
+        "Nasdaq100"
+      ],
+      "text": "【ANZ: Tech rebound, tighter supply expectations lift copper】Copper rose in Asian morning trade as a rebound in tech stocks boosted sentiment toward base metals. Reports that AI companies still intend to raise funds for chip purchases and infrastructure spending eased concerns that a recent stock selloff could curb investment and weigh further on copper demand for data-center construction. ANZ said the Democratic Republic of Congo’s suspension of copper exports also supported prices and could tighten supply. LME three-month copper rose as much as 2.0% to $11,874.50/mt."
+    },
     {
       "id": "5285913",
       "time": "2026-12-17 09:46:31",
