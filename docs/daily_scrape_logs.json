@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-17 11:02:03",
+  "updated": "2026-12-17 11:52:56",
   "items": [
     {
       "id": "2026121711",
       "date": "2026-12-17",
       "run_hour": 11,
-      "started_at": "2026-12-17 11:01:39",
-      "finished_at": "2026-12-17 11:02:03",
+      "started_at": "2026-12-17 11:52:34",
+      "finished_at": "2026-12-17 11:52:56",
       "status": "PARTIAL",
       "total_sources": 12,
       "success_count": 8,
