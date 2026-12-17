@@ -1,7 +1,203 @@
 {
-  "updated": "2026-12-17 09:28:20",
-  "count": 5128,
+  "updated": "2026-12-17 09:32:15",
+  "count": 5147,
   "items": [
+    {
+      "id": "mkt:01a281a0-56a4-7449-b9ce-5d0f3db394b8",
+      "time": "2026-12-17 09:31:38",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China",
+        "01956.HK",
+        "Impact bullish",
+        "02431.HK",
+        "00100.HK"
+      ],
+      "text": "Hong Kong-listed AI stocks rose in early trade. Zhongke Wenge (01956.HK) and Youjia Innovation (02431.HK) gained more than 10%, while MiniMax-W (00100.HK) rose more than 4%. Zhipu (02513.HK) and Xunce (03317.HK) also advanced."
+    },
+    {
+      "id": "mkt:01a2819f-e996-7449-b9ce-51d5bc4a300f",
+      "time": "2026-12-17 09:31:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Bond futures open lower】China Bond futures: the most-active 2-year contract fell 0.01%, the 5-year was flat, the 10-year fell 0.01% and the 30-year fell 0.04%."
+    },
+    {
+      "id": "mkt:01a2819f-df54-7449-b9ce-4e59ae5b78e0",
+      "time": "2026-12-17 09:31:07",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish"
+      ],
+      "text": "【Chinese stock index futures open】The most-active CSI 300 futures contract rose 0.16%, the SSE 50 contract fell 0.09%, the CSI 500 contract gained 0.16% and the CSI 1000 contract rose 0.39%."
+    },
+    {
+      "id": "mkt:01a2819f-dbd1-7449-b9ce-44ca00498b1e",
+      "time": "2026-12-17 09:31:06",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "The China Securities Convertible Bond Index opened up 0.22%. Oton Convertible Bond led gainers, rising 3.29%, followed by Kaizhong Convertible Bond (+2.67%), Jingce Convertible Bond 2 (+2.57%), Jinlang Convertible Bond 02 (+2.31%) and Lianrui Convertible Bond (+2.28%). Guiran Convertible Bond led decliners, falling 1.68%, followed by Wei 22 Convertible Bond (-0.91%), Hongtu Convertible Bond (-0.60%), Keshun Convertible Bond (-0.57%) and Juxing Convertible Bond (-0.37%)."
+    },
+    {
+      "id": "5285813",
+      "time": "2026-12-17 09:31:04",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "短纖連續主力合約日內漲4%，現報7720.00元。"
+    },
+    {
+      "id": "5285812",
+      "time": "2026-12-17 09:30:35",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "創業板指漲1.01%，現報2383.070點；上證指數漲0.09%，現報3625.523點；深證成指漲0.61%，現報10872.118點。"
+    },
+    {
+      "id": "5285811",
+      "time": "2026-12-17 09:30:34",
+      "tags": [
+        "市場"
+      ],
+      "text": "中證轉債指數開盤上漲0.22%。歐通轉債、凱眾轉債、精測轉2、錦浪轉02、聯瑞轉債漲幅居前，分別漲3.29%、2.67%、2.57%、2.31%、2.28%。貴燃轉債、偉22轉債、宏圖轉債、科順轉債、巨星轉債跌幅居前，分別跌1.68%、0.91%、0.60%、0.57%、0.37%。"
+    },
+    {
+      "id": "5285810",
+      "time": "2026-12-17 09:30:33",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "北證50日內漲幅達1.00%，成分股中，蘅東光漲3.96%，戈碧迦漲2.37%，科力股份漲2.23%，納科諾爾漲1.83%。"
+    },
+    {
+      "id": "5285809",
+      "time": "2026-12-17 09:30:09",
+      "tags": [
+        "市場"
+      ],
+      "text": "【港股人工智慧股走強 中科聞歌漲超12%】中科聞歌(01956.HK)漲12.38%，愛芯元智(00600.HK)漲4.09%，兆易創新(03986.HK)漲3.95%，劍橋科技(06166.HK)漲3.40%，迅策(03317.HK)漲3.31%。"
+    },
+    {
+      "id": "5285808",
+      "time": "2026-12-17 09:30:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "【股指期貨早盤開盤】 中證1000指數期貨連續漲0.41%， 滬深300指數期貨連續漲0.20%， 中證500指數期貨連續漲0.45%， 上證50指數期貨連續跌0.02%。"
+    },
+    {
+      "id": "5285807",
+      "time": "2026-12-17 09:30:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "【國債期貨開盤】 30年期主力合約跌0.07%， 10年期主力合約跌0.01%， 5年期主力合約基本持平， 2年期主力合約跌0.01%。"
+    },
+    {
+      "id": "mkt:01a2819e-9809-7449-b9ce-3e990096d669",
+      "time": "2026-12-17 09:29:43",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "London tin rose more than 2% intraday to $41,165/mt. Shanghai tin's most-active contract gained 2% to 322,780 yuan/mt."
+    },
+    {
+      "id": "5285806",
+      "time": "2026-12-17 09:29:17",
+      "tags": [
+        "央行",
+        "國際",
+        "原創"
+      ],
+      "text": "【韓國央行各部門負責人呼籲停止遷址討論】韓國央行一份宣告稱，該行總部各部門負責人和地區分行負責人呼籲立即停止有關將央行遷出首爾的突然討論。韓國央行各部門負責人表示，根據《韓國銀行法》第七條的宗旨，央行總部應設在韓國的金融和經濟中心。官員們嚴重關切此次搬遷可能會削弱國內外對韓國中央銀行體系的信心，並對韓國的國際經濟信譽產生不利影響。官員們表示，他們將繼續致力於支援經濟健康發展和金融外匯市場穩定執行的核心職責。"
+    },
+    {
+      "id": "mkt:01a2819e-0830-7449-b9ce-36f83539ec22",
+      "time": "2026-12-17 09:29:07",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "【Oil rises in Asia as Middle East supply risks provide support】Oil rose in Asian trading. ANZ analysts said technical indicators suggest the recent selloff may have been excessive, with buyers returning. Persistent Middle East supply threats could also support prices. A bearish bias had taken hold in recent weeks as oversupply expectations grew, but escalating attacks in the Persian Gulf appear to be shifting sentiment."
+    },
+    {
+      "id": "mkt:01a2819d-7bc3-7449-b9ce-2aedf6c56fb5",
+      "time": "2026-12-17 09:28:31",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "SSE Composite",
+        "Impact bullish",
+        "CSI300"
+      ],
+      "text": "China's Shanghai Composite Index opened up 0.15% at 3,627.66 on Thursday, Dec. 17. The Shenzhen Composite Index rose 0.44% to 10,853.66, the CSI 300 gained 0.21% to 4,003.41, the ChiNext Index advanced 0.67% to 2,375.04 and the STAR 50 Index climbed 0.57% to 1,351.5."
+    },
+    {
+      "id": "mkt:01a2819d-20ca-7449-b9ce-25f5b4a83fe4",
+      "time": "2026-12-17 09:28:07",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "Market Regions",
+        "Greater China",
+        "600877.SS",
+        "Impact bullish",
+        "300456.SZ",
+        "688061.SS"
+      ],
+      "text": "China's A-share semiconductor sector opened higher. CETC Chip hit its daily limit-up for a third straight session, while Sai MicroElectronics, Canrui Technology, Ankai Microelectronics, MetaX and Dapu Microelectronics also advanced."
+    },
+    {
+      "id": "5285805",
+      "time": "2026-12-17 09:27:59",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "聚丙烯連續主力合約日內漲3%，現報8287.00元。"
+    },
+    {
+      "id": "5285804",
+      "time": "2026-12-17 09:27:39",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【半導體板塊高開，電科晶片3連板】半導體板塊高開，電科晶片3連板，賽微電子、燦瑞科技、安凱微、沐曦股份、大普微跟漲。"
+    },
+    {
+      "id": "5285803",
+      "time": "2026-12-17 09:27:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "【湖南省生態環境廳原黨組副書記、副廳長黃宇被“雙開”】三湘風紀12月17日通報，經湖南省委批准，湖南省紀委監委對湖南省生態環境廳原黨組副書記、副廳長黃宇嚴重違紀違法問題進行了立案審查調查。經查，黃宇喪失理想信念，背棄初心使命，對黨不忠誠不老實，與他人串供，偽造證據，對抗組織審查；無視中央八項規定精神，違規收受禮金；私德不修；利用職務便利為他人在行政許可審批、生態環保專案承攬等方面謀取利益，並非法收受鉅額財物。黃宇嚴重違反黨的政治紀律、廉潔紀律和生活紀律，構成嚴重職務違法並涉嫌受賄犯罪，且在黨的十八大後不收斂、不收手，性質嚴重，影響惡劣，應予嚴肅處理。依據《中國共產黨紀律處分條例》《中華人民共和國監察法》《中華人民共和國公職人員政務處分法》等有關規定，經湖南省紀委常委會會議研究並報湖南省委批准，決定給予黃宇開除黨籍處分；由湖南省監委給予其開除公職處分；收繳其違紀違法所得；將其涉嫌犯罪問題移送檢察機關依法審查起訴，所涉財物一併移送。"
+    },
     {
       "id": "5285802",
       "time": "2026-12-17 09:26:51",
