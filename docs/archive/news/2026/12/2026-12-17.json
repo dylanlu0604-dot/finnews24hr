@@ -1,7 +1,83 @@
 {
   "date": "2026-12-17",
-  "count": 666,
+  "count": 674,
   "items": [
+    {
+      "id": "5285991",
+      "time": "2026-12-17 10:02:00",
+      "tags": [
+        "兩會"
+      ],
+      "text": "【未來五年，北京城市副中心保持年千億級投資】12月16日，北京市通州區第八屆人民代表大會第一次會議開幕，區長鄭皓作政府工作報告。報告提出，未來五年城市副中心將保持每年千億級投資規模，重點實現經濟能級、城市功能、治理效能、民生品質四個全面躍升，以及綠色發展、協同發展兩個先行示範。2027年具體任務清單中，北京銀行總部開工、甕城遺址公園完工、張家灣智算中心建成、首兒所通州院區完工等一批專案進入年度安排。"
+    },
+    {
+      "id": "5285990",
+      "time": "2026-12-17 10:01:55",
+      "tags": [
+        "公司"
+      ],
+      "text": "【兆易創新：光模組MCU全球市佔率位居前三】從兆易創新GD32生態開發者峰會獲悉，兆易創新MCU方案覆蓋光模組，初代產品從2020年1季度量產，覆蓋EML 、矽光，NPO、 CPO等技術路線以及400G/800G高速產品和10G PON/25G前傳低速長距產品。目前公司光模組MCU在全球市場佔有率位居前三，未來將持續迭代。"
+    },
+    {
+      "id": "mkt:01a281bc-0890-7449-b9ce-f3636ada1dc9",
+      "time": "2026-12-17 10:01:53",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "The Wall Street Journal: Iran has expanded its attacks to target vessels carrying cargo ranging from natural gas to goats."
+    },
+    {
+      "id": "mkt:01a281bb-ebd0-7449-b9ce-edff9b9b3528",
+      "time": "2026-12-17 10:01:45",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China’s National Space Security Emergency Response and Control Center and National Space Object Surveillance Center have officially begun operations."
+    },
+    {
+      "id": "5285989",
+      "time": "2026-12-17 10:01:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國家太空領域“兩個中心”掛牌執行】近日，我國國家太空安全應急處置控制中心和國家空間目標監視中心正式掛牌執行。據瞭解，國家太空安全應急處置控制中心主要負責我國航天器太空活動安全監管和太空安全事件協調處置等工作。國家空間目標監視中心主要負責空間目標監視有關工作。下一步，國家太空安全應急處置控制中心和國家空間目標監視中心將秉持在外空領域推動構建人類命運共同體的理念，同各國開展航天交流與合作，提高外空危機管控和綜合治理效能，統籌航天器頻軌資源規劃佈局，強化空間態勢感知資源融合，為和平探索和利用外層空間貢獻中國力量。（央視新聞）"
+    },
+    {
+      "id": "5285988",
+      "time": "2026-12-17 10:01:03",
+      "tags": [
+        "市場",
+        "國際",
+        "原創"
+      ],
+      "text": "【東南亞股市勢將邁入熊市】東南亞股市勢將邁入熊市，美元走強以及美國晶片限制措施的不確定性令地區經濟前景蒙上陰影。MSCI東南亞指數週四一度下跌1%，較9月高點的跌幅擴大至20%以上。那些受益於地區資料中心投資增長的股票，在這波跌勢中尤為顯著，例如臺達電子（泰國）、馬來西亞的楊忠禮國際電力以及新加坡的大型銀行等。這波跌勢凸顯了該地區市場面臨的壓力加劇，美國貨幣政策收緊前景和地緣政治風險刺激了資金外流。美國晶片出口的嚴格審查也威脅到該地區資料中心發展熱潮，令人工智慧供應鏈上的企業盈利前景黯淡。資料顯示，今年以來，外國投資者已從東南亞（不包括新加坡）股市淨撤資超過140億美元。"
+    },
+    {
+      "id": "mkt:01a281ba-e0ff-7449-b9ce-e66fde9f7255",
+      "time": "2026-12-17 10:00:37",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "【U.S. media: Harris backs $25 federal minimum wage, 'seriously considering' 2028 presidential run】Harris has publicly backed a $25-an-hour federal minimum wage for the first time, calling it a top priority for Democrats, Politico reported. She said policymakers must raise wages as well as lower costs to address affordability concerns. Harris said she is seriously considering a 2028 presidential run but has not made a final decision."
+    },
+    {
+      "id": "5285983",
+      "time": "2026-12-17 09:59:05",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "PTA連續主力合約日內漲5%，現報5956.00元。"
+    },
     {
       "id": "5285973",
       "time": "2026-12-17 09:58:02",
