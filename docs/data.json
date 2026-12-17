@@ -1,7 +1,32 @@
 {
-  "updated": "2026-12-18 03:50:59",
-  "count": 6226,
+  "updated": "2026-12-18 03:54:40",
+  "count": 6228,
   "items": [
+    {
+      "id": "mkt:01a28590-35f5-7449-b9ec-5df5d4a460a1",
+      "time": "2026-12-18 03:52:30",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars"
+      ],
+      "text": "U.S. President Trump: We must strengthen the relevant laws on chips."
+    },
+    {
+      "id": "mkt:01a2858f-c222-7449-b9ec-55d1bd7752ae",
+      "time": "2026-12-18 03:52:00",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "Meta Platforms",
+        "META.O",
+        "Impact mixed"
+      ],
+      "text": "【Meta plans enterprise AI assistant, third-party agents on WhatsApp】The Information reported that Meta plans to launch its Muse AI assistant for large enterprises in 1H 2027 and let third-party business AI agents operate on WhatsApp, enabling users to book services, shop and make payments. Meta also plans to develop models that rival industry leaders, expand paid Muse subscriptions and AI shopping, boost data-center capacity and broaden its AI wearables lineup. The company aims to grow revenue beyond advertising to fund rising AI infrastructure costs."
+    },
     {
       "id": "5288108",
       "time": "2026-12-18 03:49:59",
