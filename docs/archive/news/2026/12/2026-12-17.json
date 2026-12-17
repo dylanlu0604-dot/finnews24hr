@@ -1,7 +1,148 @@
 {
   "date": "2026-12-17",
-  "count": 1670,
+  "count": 1684,
   "items": [
+    {
+      "id": "5287729",
+      "time": "2026-12-17 22:52:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "【埃克森美孚向巴布亞紐幾內亞投資145億美元，該國瞄準亞洲能源市場】巴布亞紐幾內亞總理詹姆斯·馬拉佩（James Marape）表示，該國計劃將年液化天然氣（LNG）產量從目前的約800萬噸提升至1500萬噸。馬拉佩表示，該專案可創造5000至10000個就業崗位，並幫助巴布亞紐幾內亞成為中高收入國家。埃克森美孚的彼得·克拉克（Peter Clarke）表示，中東地區的供應中斷凸顯了對更多液化天然氣資源的需求。"
+    },
+    {
+      "id": "mkt:01a2847d-09d9-7449-b9e6-06a454720757",
+      "time": "2026-12-17 22:51:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "ECB projections show inf returning to 2% in Q2 2029."
+    },
+    {
+      "id": "5287728",
+      "time": "2026-12-17 22:51:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "歐盟將土耳其Opet列入制裁方案，並給予暫停執行。"
+    },
+    {
+      "id": "mkt:01a2847c-7847-7449-b9e5-f98df047ced9",
+      "time": "2026-12-17 22:51:19",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "U.S. Commerce Minister Lutnick: The U.S. government has provided no funding to U.S. rare-earth companies."
+    },
+    {
+      "id": "mkt:01a2847c-500d-7449-b9e5-f32991a1f135",
+      "time": "2026-12-17 22:51:08",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bullish",
+        "DAX",
+        "Impact bearish"
+      ],
+      "text": "ECB projections show inf peaking at 3.9% in Q1 2027."
+    },
+    {
+      "id": "5287727",
+      "time": "2026-12-17 22:50:56",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "英偉達股價延續漲勢，最新上漲9%。"
+    },
+    {
+      "id": "mkt:01a2847b-e10a-7449-b9e5-e8551e32df54",
+      "time": "2026-12-17 22:50:40",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD"
+      ],
+      "text": "The ECB's moderate scenario projects inf at 2.5% in 2027."
+    },
+    {
+      "id": "5287726",
+      "time": "2026-12-17 22:50:39",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【撥康視雲：CBT-001獲潛在合作方初步合作意向】撥康視雲公告稱，公司已接獲若干潛在合作伙伴表達意願，擬就CBT-001在美、歐、拉美及中東等多個市場開展潛在授權安排及其他形式戰略合作，相關潛在合作伙伴正針對CBT-001進行初步盡職調查，待公司與美國藥管局磋商結果出爐後進一步商討商業條款。目前磋商仍處初步階段，尚未訂立最終協議，無法保證磋商將達成最終協議或商業安排。CBT-001為新型多激酶抑制劑滴眼液，擬用於治療翼狀胬肉，其3期臨床試驗已達主要療效終點。公司股份自2026年9月10日起暫停買賣，將繼續暫停直至另行通知。"
+    },
+    {
+      "id": "mkt:01a2847b-85b6-7449-b9e5-e1d12367d10b",
+      "time": "2026-12-17 22:50:17",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bullish"
+      ],
+      "text": "The ECB's adverse-scenario projections show inf reaching 3.7% in 2027."
+    },
+    {
+      "id": "mkt:01a2847b-56cc-7449-b9e5-dc650e4d02c1",
+      "time": "2026-12-17 22:50:04",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "U.S. November pending home sales index (MoM) due in 10 minutes."
+    },
+    {
+      "id": "mkt:01a2847b-4537-7449-b9e5-d116a5b94169",
+      "time": "2026-12-17 22:50:00",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish"
+      ],
+      "text": "The European Central Bank assumes EUR/USD at 1.15 in 2026 and 1.10 in 2027, 2028 and 2029."
+    },
+    {
+      "id": "5287725",
+      "time": "2026-12-17 22:49:51",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "歐洲央行較溫和情景預計2027年通脹率為2.5%。"
+    },
+    {
+      "id": "5287724",
+      "time": "2026-12-17 22:49:18",
+      "tags": [
+        "央行",
+        "焦點",
+        "國際"
+      ],
+      "text": "歐洲央行預測假設2027年、2028年和2029年匯率為1歐元兌1.10美元。假設2026年匯率為1歐元兌1.15美元。"
+    },
+    {
+      "id": "mkt:01a2847a-5b85-7449-b9e5-cb6c6e50bea7",
+      "time": "2026-12-17 22:49:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Putin says expansion of Russia’s armed forces is linked to NATO enlargement."
+    },
     {
       "id": "mkt:01a2847a-4056-7449-b9e5-c16f84ea4b4d",
       "time": "2026-12-17 22:48:53",
