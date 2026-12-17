@@ -1,7 +1,193 @@
 {
-  "updated": "2026-12-17 10:06:55",
-  "count": 5223,
+  "updated": "2026-12-17 10:10:48",
+  "count": 5243,
   "items": [
+    {
+      "id": "5286040",
+      "time": "2026-12-17 10:10:11",
+      "tags": [
+        "市場"
+      ],
+      "text": "新加坡基準股指一度下跌1.7%，最新報4701點，跌幅為1.1%。"
+    },
+    {
+      "id": "5286036",
+      "time": "2026-12-17 10:10:05",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "深證成指漲1.01%，現報10914.951點；上證指數漲0.15%，現報3627.547點；創業板指漲1.55%，現報2395.669點。"
+    },
+    {
+      "id": "mkt:01a281c3-02e2-7449-b9cf-2b4973eaa0d0",
+      "time": "2026-12-17 10:09:30",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "Amazon Web Services: A new Federal Information Processing Standard for post-quantum cryptography has been deployed across the industry and is ready for broad adoption."
+    },
+    {
+      "id": "mkt:01a281c2-f44c-7449-b9cf-231b29bd5f9f",
+      "time": "2026-12-17 10:09:26",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "PPC.O",
+        "Impact bearish",
+        "JBS.N"
+      ],
+      "text": "【Did $5 mln donation buy tariff exemptions? Democrats probe Trump's biggest inaugural donor】The U.S. House Judiciary Committee plans to investigate whether a $5 mln donation by JBS subsidiary Pilgrim’s Pride to Trump’s second inauguration shielded the company from his trade policies, including through tariff exemptions, and secured access to senior administration officials. Jamie Raskin, the Maryland Democrat set to chair the panel, sent letters Wednesday to JBS’s U.S. business chief and Pilgrim’s Pride’s CEO seeking information on links between the donation and favorable treatment. Pilgrim’s Pride was the inauguration’s largest donor."
+    },
+    {
+      "id": "5286035",
+      "time": "2026-12-17 10:09:25",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【美國ITC正式對手持三維繪圖裝置啟動337調查】12月15日，美國國際貿易委員會（ITC）投票決定對特定手持三維（“3D”）繪圖裝置啟動337調查。2026年11月6日，美國WobbleWorks, Inc. of New York, New York向美國ITC提出337立案調查申請，主張對美出口、在美進口和在美銷售的該產品違反了美國337條款，請求美國ITC釋出有限排除令、禁止令。中國廣東廣州傑邇電子科技有限公司、美國myFirst USA Inc., City of Industry, California、新加坡myFirst Tech Asia Pte. Ltd., Singapore為列名被告。"
+    },
+    {
+      "id": "5286034",
+      "time": "2026-12-17 10:09:21",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【醫療器械板塊震盪反彈 超研股份20cm漲停】醫療器械板塊盤中震盪反彈，超研股份20cm漲停，華大智造漲超12%，澳華內鏡、潔特生物、海爾生物、海泰新光跟漲。"
+    },
+    {
+      "id": "mkt:01a281c2-ceae-7449-b9cf-1cc097936807",
+      "time": "2026-12-17 10:09:17",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "【Iran expands vessel attacks beyond Strait of Hormuz, targeting Persian Gulf】Iran is widening attacks on shipping around the Strait of Hormuz as falling energy prices weaken its negotiating leverage, seeking to disrupt U.S.-backed oil convoys, the Wall Street Journal reported. Four vessels were attacked on Monday, according to maritime tracking data. The attacks have spread to the Gulf of Oman and the Persian Gulf near Iraq, including a tanker struck near Basra more than 500 miles from the strait’s core area. Targets have broadened beyond oil tankers to bulk carriers, vessels involved in ship-to-ship oil transfers, tugboats and a wooden dhow carrying sheep and goats. Eurasia Group analyst Gregory Brew said Iran is seeking to make the U.S. escort system more complex and chaotic as the crisis’s economic impact wanes, until the cost of operating it becomes too high for Washington to bear."
+    },
+    {
+      "id": "5286033",
+      "time": "2026-12-17 10:09:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "泰國海關總署：泰國內閣批准對廢鐵、廢銅、廢鋁徵收50%出口關稅。"
+    },
+    {
+      "id": "mkt:01a281c2-92b3-7449-b9cf-13037678c524",
+      "time": "2026-12-17 10:09:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "001382.SZ",
+        "Impact bullish",
+        "301120.SZ",
+        "688517.SS"
+      ],
+      "text": "China's A-share power-grid equipment stocks jumped, with Xinya Cable hitting the daily limit. Yikun Electric, Xinte Electric, Jinguan Electric, Shuangjie Electric and Sifang also rose."
+    },
+    {
+      "id": "5286032",
+      "time": "2026-12-17 10:08:55",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印尼盾兌美元早盤走弱至18,425。"
+    },
+    {
+      "id": "5286031",
+      "time": "2026-12-17 10:08:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本政府養老金投資基金（GPIF）首席投資官呼籲在偏離25%資產配置比例時保持謹慎。"
+    },
+    {
+      "id": "mkt:01a281c1-d29c-7449-b9cf-080f48d0826b",
+      "time": "2026-12-17 10:08:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China’s Ningbo Maritime Safety Administration warned that military exercises will take place in part of the East China Sea from 11 a.m. to 6 p.m. on Dec. 17, with entry prohibited."
+    },
+    {
+      "id": "5286020",
+      "time": "2026-12-17 10:07:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "【航行警告！東海海域軍事訓練】據中國海事局網站訊息，寧波海事局釋出航行警告，12月17日11時至18時，東海部分水域進行軍事訓練活動，禁止駛入。"
+    },
+    {
+      "id": "5286019",
+      "time": "2026-12-17 10:07:56",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "滬深兩市成交額超5000億元，較上日此時放量445億元。"
+    },
+    {
+      "id": "5286018",
+      "time": "2026-12-17 10:07:52",
+      "tags": [
+        "市場"
+      ],
+      "text": "日經225指數上漲2.5%。"
+    },
+    {
+      "id": "5286017",
+      "time": "2026-12-17 10:07:39",
+      "tags": [
+        "市場"
+      ],
+      "text": "標普500指數期貨漲幅擴大至0.5%，納斯達克指數期貨上漲0.8%。"
+    },
+    {
+      "id": "5286016",
+      "time": "2026-12-17 10:07:24",
+      "tags": [
+        "國際",
+        "原創"
+      ],
+      "text": "【韓國專家組建議到2040年將核電佔比至少30%】根據韓國公眾審議小組的最終建議，如果到 2040 年韓國的電力需求超過 750 太瓦時，核電應占該國發電量的至少 30%，但不超過 50%。這些建議將用於制定韓國第十二個基本電力供應計劃，該計劃將於明年初公佈。專家組建議，在電力需求低於750太瓦時的情況下，核電應占總發電量的30%至40%。根據韓國政府現行的電力供應計劃，預計到2038年，核電將佔發電量的35.2%。"
+    },
+    {
+      "id": "5286015",
+      "time": "2026-12-17 10:07:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "【北京：聚焦人工智慧、生物醫藥、新材料等新興產業，推進“卡脖子”技術攻關】日前，北京市委書記尹力圍繞深化國資國企改革在市屬國企調研。他強調，要深入貫徹落實中央經濟工作會議精神，堅持穩中求進工作總基調，紮實推進新一輪國企改革，推動市屬國企在新時代首都發展中進一步做強做優主責主業, 爭當高質量發展“頂樑柱”“領頭羊”，為首都現代化建設提供更有力的支撐。尹力在調研時指出，要積極推動科技創新和產業創新深度融合，持續加大研發投入力度，聚焦人工智慧、生物醫藥、新材料等新興產業，推進“卡脖子”技術攻關，力爭取得一批顛覆性原創成果。尹力強調，要提升科技成果轉化效能，牽頭組建創新聯合體。加快佈局建設一批概念驗證、中試驗證平臺，加快創新優勢向產業優勢轉化，努力形成一批有行業引領力、國際競爭力的領軍企業。要深化創新體制機制改革，鼓勵大膽探索、銳意創新，促進創新鏈產業鏈資金鍊人才鏈全面貫通。推動人工智慧深度賦能企業發展，提高智慧化、綠色化、融合化發展水平。"
+    },
+    {
+      "id": "5286011",
+      "time": "2026-12-17 10:06:40",
+      "tags": [
+        "市場"
+      ],
+      "text": "現貨白銀日內漲1%，現報42.80美元/盎司。"
+    },
+    {
+      "id": "5286010",
+      "time": "2026-12-17 10:06:38",
+      "tags": [
+        "市場"
+      ],
+      "text": "紐約期銀日內漲3%，現報43.03美元/盎司。"
+    },
     {
       "id": "5286003",
       "time": "2026-12-17 10:05:09",
