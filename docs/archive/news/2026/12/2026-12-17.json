@@ -1,7 +1,150 @@
 {
   "date": "2026-12-17",
-  "count": 1696,
+  "count": 1712,
   "items": [
+    {
+      "id": "5287748",
+      "time": "2026-12-17 23:03:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "約翰遜建議立法者重新審視推翻特朗普否決權的計劃。"
+    },
+    {
+      "id": "5287747",
+      "time": "2026-12-17 23:03:38",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "巴西央行行長皮切蒂：我們關注的是，為何通脹預期正以一種有悖直覺的方式演變，尤其是在較長期限內。"
+    },
+    {
+      "id": "5287746",
+      "time": "2026-12-17 23:02:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "盈透證券推出週末交易，將美股交易時間延長至全天候。"
+    },
+    {
+      "id": "5287745",
+      "time": "2026-12-17 23:02:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "加拿大銀行監管機構按此前承諾，將資本緩衝維持在3%。"
+    },
+    {
+      "id": "5287744",
+      "time": "2026-12-17 23:02:41",
+      "tags": [
+        "市場"
+      ],
+      "text": "市場訊息：OpenAI高管已討論於春季上市，此前Anthropic股價較IPO發行價上漲56%。此次發行將成為不到一年內的第三宗萬億美元級IPO，並凸顯外界對OpenAI虧損問題日益增長的疑問。"
+    },
+    {
+      "id": "mkt:01a28486-8e67-7449-b9e6-57406dd761bd",
+      "time": "2026-12-17 23:02:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Bank of England Governor Bailey: I understand why people are concerned about cyber risks; the Bank of England is strengthening its defenses."
+    },
+    {
+      "id": "5287743",
+      "time": "2026-12-17 23:02:07",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "英國央行行長貝利：我能理解人們為何對網路風險感到緊張，英國央行正在研究防禦措施。"
+    },
+    {
+      "id": "5287742",
+      "time": "2026-12-17 23:02:04",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【德勤：2026年A股IPO融資額增長80%，北交所新股數居首】德勤中國資本市場服務部發布的《中國內地及香港IPO市場2026年回顧與2027年前景展望》報告預計，2026年，A股將有144只新股，合計融資額2371億元，較2025年的116只新股融資1318億元，新股數量上升24% ，融資額激增80%。"
+    },
+    {
+      "id": "5287741",
+      "time": "2026-12-17 23:01:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "格雷傳媒與辛克萊爾就涉及六個市場的電視臺交易達成協議。"
+    },
+    {
+      "id": "mkt:01a28485-a958-7449-b9e6-49521554c70b",
+      "time": "2026-12-17 23:01:21",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Bank of England Governor Bailey: UK Prime Minister Burnham is right that cyber risks could disrupt the UK."
+    },
+    {
+      "id": "5287740",
+      "time": "2026-12-17 23:01:17",
+      "tags": [
+        "市場"
+      ],
+      "text": "納指持續拉昇。"
+    },
+    {
+      "id": "mkt:01a28485-8c6e-7449-b9e6-45e3be6ff0b7",
+      "time": "2026-12-17 23:01:14",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy",
+        "DXY",
+        "Impact bearish",
+        "US10Y"
+      ],
+      "text": "The U.S. pending home sales index fell for a third straight month to a record low."
+    },
+    {
+      "id": "mkt:01a28484-dd15-7449-b9e6-39447cc775ff",
+      "time": "2026-12-17 23:00:29",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "U.S. November unadjusted pending home sales index fell 16.4% YoY, versus a 17.1% decline previously."
+    },
+    {
+      "id": "5287739",
+      "time": "2026-12-17 23:00:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "+現代汽車公司任命蘭迪·帕克為全球銷售主管；特德羅斯·門吉斯特被任命為現代汽車北美公司總裁兼執行長。"
+    },
+    {
+      "id": "mkt:01a28484-bc41-7449-b9e6-32bf4409c0e7",
+      "time": "2026-12-17 23:00:21",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Pending Home Sales Index NSA (YoY) (Nov) | actual -16.4% | previous -17.10%"
+    },
+    {
+      "id": "5287738",
+      "time": "2026-12-17 23:00:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國11月份二手房簽約量同比下降16.4%；美國11月份二手房簽約量環比-0.6%；預估為0.0%。"
+    },
     {
       "id": "mkt:01a28484-84d6-7449-b9e6-292c9d7e51dd",
       "time": "2026-12-17 23:00:06",
