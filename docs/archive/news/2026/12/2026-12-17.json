@@ -1,7 +1,179 @@
 {
   "date": "2026-12-17",
-  "count": 1125,
+  "count": 1144,
   "items": [
+    {
+      "id": "5286612",
+      "time": "2026-12-17 15:46:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "【雲天勵飛與海光資訊簽署戰略合作協議，共築國產推理算力底座】12月15日，雲天勵飛與海光資訊在北京簽署戰略合作協議。雙方將以雲天勵飛自研 AI 推理晶片與海光 CPU 的適配為起點，圍繞系統互連、整機最佳化和行業應用驗證開展合作，共同打造可規模化部署的國產推理算力解決方案。(雲天勵飛官微)"
+    },
+    {
+      "id": "5286611",
+      "time": "2026-12-17 15:46:20",
+      "tags": [
+        "公司"
+      ],
+      "text": "英國交通大臣亞歷山大表示，針對泰晤士水務公司的所有選項仍在考慮之中。"
+    },
+    {
+      "id": "5286610",
+      "time": "2026-12-17 15:46:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：Humain計劃於2027年第一季度啟動大規模人工智慧綜合體。"
+    },
+    {
+      "id": "5286609",
+      "time": "2026-12-17 15:45:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "【馬克龍重申止十五歲以下未成年人使用社交平臺】法國總統馬克龍：歐洲已重申支援，法國國務委員會也表示認可。如今，在憲法委員會作出決定數月之後，政府提交修訂法案，禁止十五歲以下未成年人使用社交平臺。和所有社會變革一樣，這場攻堅並非一帆風順，但我相信依靠政府、議會以及眾多專家的共同決心，能夠回應家長與青少年自身的訴求。"
+    },
+    {
+      "id": "5286608",
+      "time": "2026-12-17 15:45:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "【立方製藥：西諾氨酯片藥品註冊申請獲受理】立方製藥公告稱，公司收到國家藥品監督管理局下發的西諾氨酯片（12.5mg和50mg）藥品註冊上市許可申請的《受理通知書》，該產品適應症為成人癲癇患者部分性發作的治療，屬於化學藥品4類，目前國內僅原研進口產品獲批上市。本次獲受理代表該品種進入註冊審評階段，對公司短期業績不會產生重大影響，若透過審評將豐富公司產品線，註冊結果及獲批時間存在不確定性。"
+    },
+    {
+      "id": "5286607",
+      "time": "2026-12-17 15:45:21",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【中原內配：獲國際客戶鋼活塞專案定點及訂單】中原內配公告稱，下屬孫公司泰國公司收到某國際著名發動機與動力裝置企業某型發動機鋼活塞專案定點，預計2028年1月量產，預計年銷售額約5000萬元；全資子公司中內凱思收到該客戶同型別鋼活塞專案正式採購訂單，2027年交付，銷售額約1700萬元。本次系公司鋼活塞產品首次實現海外主機廠配套突破，不會對當期經營業績產生重大影響，預計將對未來年度經營業績形成積極貢獻。定點意向書所載採購量存在不確定性，敬請投資者注意投資風險。"
+    },
+    {
+      "id": "mkt:01a282f6-4033-7449-b9d5-ad60f863bc38",
+      "time": "2026-12-17 15:45:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bullish"
+      ],
+      "text": "France's December INSEE manufacturing confidence index rose to 105, above expectations and the previous reading of 104."
+    },
+    {
+      "id": "mkt:01a282f6-3fae-7449-b9d5-a34346798ea9",
+      "time": "2026-12-17 15:45:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish"
+      ],
+      "text": "France's December INSEE business confidence index was 95, below the 96 forecast. The previous reading was revised to 94 from 95."
+    },
+    {
+      "id": "mkt:01a282f6-2c3f-7449-b9d5-9d4f9f44cf93",
+      "time": "2026-12-17 15:45:00",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Europe & UK"
+      ],
+      "text": "【MOFCOM Deputy Minister Ling Ji hosts roundtable with EU businesses】MOFCOM Deputy Minister and China’s deputy international trade representative Ling Ji hosted a roundtable with more than 20 EU business chambers and companies in China on Dec. 16. He said outcomes of China-EU trade and investment consultations had provided businesses with greater certainty and called for dialogue to resolve differences. Participants said China was a key global R&D and manufacturing hub and called for stable economic ties and further progress in trade and investment talks."
+    },
+    {
+      "id": "mkt:01a282f6-2a3e-7449-b9d5-9243525a38ef",
+      "time": "2026-12-17 15:45:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "France | INSEE Manufacturing Confidence Index (Dec) | actual 105 | consensus 104 | previous 104"
+    },
+    {
+      "id": "mkt:01a282f6-2a2a-7449-b9d5-8970a3bc94e0",
+      "time": "2026-12-17 15:45:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "France | INSEE Business Confidence (Dec) | actual 95 | consensus 96 | previous 95"
+    },
+    {
+      "id": "5286606",
+      "time": "2026-12-17 15:44:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "【商務部副部長兼中華人民共和國國際貿易談判副代表凌激主持召開歐盟企業圓桌會】12月16日，商務部副部長兼中華人民共和國國際貿易談判副代表凌激主持召開歐盟企業圓桌會。中國歐盟商會、中國丹麥商會、中國德國商會、中國瑞典商會、中國法國工商會、中國義大利商會，賽諾菲、諾基亞、英飛凌、嘉士伯等20餘家歐盟在華商會和企業代表參會。凌激表示，中歐互為重要合作伙伴，產業鏈深度交融，雙方有智慧、有能力透過對話協商解決發展中的分歧。中歐貿易投資磋商成果為雙方企業合作提供了確定性。希望中國歐盟商會和在華歐企致力於中歐經貿合作向上平衡、向前發展。"
+    },
+    {
+      "id": "5286605",
+      "time": "2026-12-17 15:44:49",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司產品有用於PCB電路板，是否屬實？豐林集團回應】有投資者向豐林集團（601996.SH）提問，公司的產品介紹中說，有用於PCB電路板，這是在虛假陳述嗎？12月17日，公司回答表示公司產品介紹及定期報告中提及的電子基材（PCB墊板），是用於PCB製造環節的超薄PCB纖維板，並非PCB電路板本身。"
+    },
+    {
+      "id": "5286604",
+      "time": "2026-12-17 15:44:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "【一拖股份：農機行業季節性特徵明顯 四季度為傳統銷售淡季】有投資者在互動平臺向一拖股份提問，公司是否處於半停工狀態？員工都沒事幹，但是工資要發，公司是怎麼解決這類情況？一拖股份回覆稱，公司目前生產經營正常，不存在“半停工”狀態。農機行業季節性特徵明顯，四季度為傳統銷售淡季，為了避免產成品積壓和資金佔用，公司會根據市場預測、終端渠道需求等因素合理安排生產節奏。"
+    },
+    {
+      "id": "5286603",
+      "time": "2026-12-17 15:44:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "【波蘭要求銀行計提10%利潤作為網路風險準備金】波蘭金融監管機構要求國內銀行至少將10%的利潤用於應對不斷上升的網路風險，這是一項力度罕見的監管舉措，倒逼銀行做好準備，應對快速演變的威脅。波蘭金融監管局（KNF）在宣告中表示：“必須調整防禦策略，配備充足人力、技術與資金資源，持續強化網路安全。”這項新準備金要求將和監管機構對銀行分紅的審批掛鉤。此舉是對近期全球AI驅動網路攻擊激增的回應，網路安全已經成為各大機構重點議題，多家銀行宣佈大幅增加相關投入。近幾周，英國渣打銀行、德國慕尼黑再保險、法國互助信貸銀行等多家金融機構都曝出遭遇“入侵”。"
+    },
+    {
+      "id": "mkt:01a282f5-3b73-7449-b9d5-84a25df94c1a",
+      "time": "2026-12-17 15:43:59",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "4188.T",
+        "Impact bullish"
+      ],
+      "text": "Mitsubishi Chemical Group has developed a 6-inch gallium nitride (GaN) substrate for next-generation power semiconductors and plans to begin mass production in fiscal 2029, targeting applications including data center power supplies."
+    },
+    {
+      "id": "5286602",
+      "time": "2026-12-17 15:43:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "【最高檢釋出典型案例 聚焦未成年人醫美等問題】最高人民檢察院12月17日公開發布7件未成年人保護公益訴訟典型案例。這批典型案例直面校園飲水安全、未成年人醫美、遊樂設施安全、個人資訊保護、未成年人人格權保護、新興業態治理等群眾關注的熱點問題，用法律監督回應民生關切。（新華社）"
+    },
+    {
+      "id": "5286601",
+      "time": "2026-12-17 15:42:43",
+      "tags": [
+        "公司"
+      ],
+      "text": "【遼港股份：2027年公司資金投入將更多聚焦現有港區提質升級】遼港股份今日接受機構調研時表示，2027年公司資金投入將更多聚焦現有港區提質升級，重點圍繞智慧化、綠色化改造、裝置更新維護等領域，聚焦電力供給、新能源流動機械推廣、港區能源結構最佳化、光伏等重點綠電專案，服務於降本增效和作業能力提升。"
+    },
+    {
+      "id": "5286600",
+      "time": "2026-12-17 15:42:31",
+      "tags": [
+        "公司"
+      ],
+      "text": "【華光環能：華光智算目前正處於組建與業務開拓的起步階段】有投資者在互動平臺向華光環能（600475.SH）提問，注意到公司一個月前就在招聘華光智算科技的高管人選，想必貴司也是很重視這塊智算板塊的發展，特別是同時結合綠色微電網、綠電以及國聯綠科清潔節能的算電協同，請問目前是否有具體的發展規劃？算力採購等資訊可以對投資者披露？12月17日，公司回答表示，華光智算目前正處於組建與業務開拓的起步階段，相關工作均在有序推進。後續如有實質性進展，請關注公司釋出的相關公告。"
+    },
     {
       "id": "5286599",
       "time": "2026-12-17 15:42:17",
