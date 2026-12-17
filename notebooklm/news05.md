@@ -1,7 +1,277 @@
 # 24HR 財經快訊 - 第 5 部分（共 5 部分）
 
-_更新時間：2026-12-17 23:49:26_
-_本檔包含 1176 則快訊，約 175181 字_
+_更新時間：2026-12-18 04:27:56_
+_本檔包含 1215 則快訊，約 182751 字_
+
+---
+
+### 2026-12-12 20:03:55  #其他
+
+【西柏坡電力四期工程7號機組透過168小時滿負荷試執行】據建投能源訊息，12月12日16時，西柏坡電力四期工程7號機組完成168小時滿負荷試執行，透過安全、質量、經濟、環保全方位考驗，正式移交生產執行，為地方經濟社會發展以及區域電力供應再添新的能源支撐。
+
+---
+
+### 2026-12-12 20:02:08  #其他
+
+沙烏地阿拉伯釋出法拉桑潛在危險警報。
+
+---
+
+### 2026-12-12 20:00:02  #市場
+
+本週大盤主力資金累計淨流入-232.46億元，半導體、汽車零部件板塊淨流入居前，個股長鑫科技、屹唐股份淨流入最多。
+
+---
+
+### 2026-12-12 19:56:19  #其他
+
+【國家智慧財產權局黨組傳達學習中央經濟工作會議精神】12月11日，國家智慧財產權局黨組召開專題會議，傳達學習中央經濟工作會議精神，研究部署貫徹落實工作。會議強調，明年是黨和國家政治生活中的重要一年，做好經濟工作意義重大。要立足智慧財產權部門的職能定位，更好發揮智慧財產權激勵科技創新、賦能產業發展、助力對外開放的基本保障作用，為促進經濟持續向新向優向好發展貢獻更多力量，以實際行動堅定擁護“兩個確立”、堅決做到“兩個維護”。（國家智慧財產權局）
+
+---
+
+### 2026-12-12 19:50:14  #其他 #國際
+
+據中國駐塞爾維亞大使館12日訊息，受當天凌晨發生在塞爾維亞首都貝爾格萊德郊區的軍工廠爆炸事故波及，目前有14名中國公民留院治療。（新華社）
+
+---
+
+### 2026-12-12 19:47:00  #MKT News
+
+【Explosions heard in Yemen's Aden】Three explosions were heard in Aden, Yemen, on the 12th local time, possibly caused by missiles or drones.
+
+---
+
+### 2026-12-12 19:46:59  #其他
+
+【葉門亞丁傳出爆炸聲】當地時間12日，葉門亞丁市傳出三聲爆炸聲，疑似由導彈或無人機引發。（央視新聞）
+
+---
+
+### 2026-12-12 19:40:15  #國際
+
+以色列國防軍發言人：不久前，一架以色列空軍飛機因技術故障在Dalton地區實施受控降落。隨後，以色列國防軍部隊立即抵達現場並對飛機進行保護。事件未造成損壞，也無人員傷亡。該事件正在調查中。
+
+---
+
+### 2026-12-12 19:39:47  #MKT News #Market Regions #Europe & UK
+
+Ukrainian President Zelenskiy: Russia could readily extend the temporary ceasefire into a permanent, unconditional one. Ending the war requires only political will.
+
+---
+
+### 2026-12-12 19:39:44  #MKT News
+
+Ukrainian President Zelenskiy: Ukraine has always been open to ceasefire proposals that can actually stop the killing.
+
+---
+
+### 2026-12-12 19:39:30  #MKT News
+
+Ukrainian President Zelenskiy: We also discussed the U.S. proposal for a ceasefire over the Christmas and New Year holidays.
+
+---
+
+### 2026-12-12 19:39:12  #MKT News #Market Regions #Europe & UK
+
+Ukrainian President Zelenskiy said he discussed priorities for cooperation with the EU this month with European Council President Costa.
+
+---
+
+### 2026-12-12 19:38:45  #國際
+
+【印尼北蘇拉威西省附近海域發生5.4級地震】據印尼氣象、氣候和地球物理局釋出的報告，雅加達時間12月12日18時20分，印尼北蘇拉威西省塔勞群島縣東南111公里海域發生5.4級地震，震源深度10公里。預計不會有海嘯風險。
+
+---
+
+### 2026-12-12 19:38:04  #公司 #國際
+
+澤連斯基：與科斯塔還討論了美國提出的在聖誕節和新年期間停火的建議；還就二十國集團峰會前的立場進行了協調。
+
+---
+
+### 2026-12-12 19:37:00  #MKT News #Market Regions #Europe & UK #RYAAY.O #Impact bearish #JET2.L
+
+【Cyberattack exposes data of more than 575,000 passengers at two European low-cost airlines】A cyberattack on London-based payment processor Apex exposed personal data belonging to about 500,000 Ryanair passengers, including names, contact details and booking references, but no payment information. Jet2 said about 75,000 passengers were affected, including more than 20 whose payment details were exposed. A third European low-cost carrier also reported a cyberattack on the same day.
+
+---
+
+### 2026-12-12 19:35:46  #其他 #國際
+
+德國社民黨發言人表示，社民黨提名東德州州長曼努埃拉·施韋西格共同領導該黨。
+
+---
+
+### 2026-12-12 19:35:19  #國際
+
+澤連斯基：與科斯塔討論了與歐盟合作的重點領域。
+
+---
+
+### 2026-12-12 19:35:05  #公司 #國際
+
+【網路攻擊致歐洲兩家廉航超50萬乘客資訊洩露】歐洲兩家廉價航空公司11日說，因一家第三方支付處理商遭網路攻擊，這兩家航司共計超過57.5萬名乘客的個人資訊洩露。另一家歐洲廉航同日也報告了網路攻擊事件。據路透社報道，歐洲最大廉價航空運營商愛爾蘭瑞安航空表示，總部設在英國倫敦的支付處理商阿佩克斯公司遭網路攻擊，導致該航司約50萬名乘客個人資料洩露，包括姓名、聯絡方式和預訂編號，但未涉及支付資訊。英國捷特二航空公司表示同樣受到該網路攻擊事件影響，涉及約7.5萬名乘客的個人資訊，包括20餘人的支付資訊。匈牙利威茲航空公司說，該航司10日發現，多名乘客的賬戶遭未經授權訪問，其電子郵箱地址洩露，但密碼和銀行卡資訊未失竊。該航司未披露受影響乘客賬戶的具體數量。阿佩克斯公司尚未就網路攻擊事件作出回應。瑞安航空說，瑞安自身的電腦系統未受影響。 (新華社)
+
+---
+
+### 2026-12-12 19:27:05  #公司
+
+【訊息稱騰訊將取消晉升答辯，官方暫無回應】近日，有市場訊息稱，“騰訊未來晉升無論任何級別，都不再需要答辯。” 據報道，騰訊每年有一次薪資普調，結合績效和職級綜合評估調薪幅度。晉級成功的年份，調薪幅度通常在20%-50%之間。而沒有晉級的年份，調薪空間往往較小甚至沒有。所以，每年到了晉升答辯時間，員工為了答辯需要花費不少時間和精力進行籌備。 對於上述訊息，新浪科技向騰訊官方進行求證，截至發稿暫無回應。
+
+---
+
+### 2026-12-12 19:25:14  #其他
+
+據塞爾維亞廣播電視臺12日報道，當天凌晨在塞爾維亞首都貝爾格萊德郊區發生的軍工廠爆炸事故已造成1000餘人受傷、1名消防員殉職。（新華社）
+
+---
+
+### 2026-12-12 19:24:21  #MKT News #Market Regions #Europe & UK
+
+France, Bulgaria and the EU are willing to provide assistance after an explosion at a Serbian arms factory.
+
+---
+
+### 2026-12-12 19:16:12  #其他 #國際
+
+【武契奇稱軍工廠爆炸事件存疑】當地時間12月12日，塞爾維亞前總統武契奇就巴里奇軍工廠爆炸事件發表講話，表示此次爆炸給塞爾維亞國家及國防工業造成沉重打擊，事件存在諸多疑點，必須查明責任人。 武契奇表示，發生爆炸的“第一火花”軍工廠是塞爾維亞國防工業體系中最重要的基礎性工廠之一，此次爆炸將削弱塞爾維亞軍隊及整個國防工業的比較優勢。 武契奇向遇難者家屬表示慰問，並呼籲執政黨和反對黨共同參與救援及災後重建工作。他表示，將推動所在政黨向受災民眾提供資金援助，並將原計劃用於競選活動的部分資金用於受損房屋重建。（CCTV國際時訊）
+
+---
+
+### 2026-12-12 19:15:38  #國際
+
+【伊朗革命衛隊稱一超級油輪在霍爾木茲海峽觸雷起火】伊朗伊斯蘭革命衛隊海軍12日發表宣告說，11日晚，一艘載有超過200萬桶原油的“違規”超級油輪在霍爾木茲海峽南部觸雷，發生爆炸並起火。 宣告說，該油輪機艙嚴重受損，目前被棄置於霍爾木茲海峽南部沿岸水域。 宣告說，革命衛隊海軍持續監控霍爾木茲海峽通航情況，伊方有關部門將嚴肅處理任何違反已公佈通航規定的行為。宣告還指責美方要求油輪不公佈觸雷事件，以製造霍爾木茲海峽通航正常的假象。（新華社）
+
+---
+
+### 2026-12-12 19:13:22  #MKT News #Market Regions #Greater China #Europe & UK
+
+【17th China-Germany Senior Military Officers’ Security Policy Seminar Held in Germany】The 17th China-Germany Senior Military Officers’ Security Policy Seminar was held in Germany from Dec. 7-12. The sides discussed national security and defense policy, military development, regional issues and bilateral military ties, and said they would continue to build military trust and advance practical defense cooperation.
+
+---
+
+### 2026-12-12 19:11:25  #MKT News #Market Regions #Europe & UK
+
+【Explosion at Serbian arms factory injures more than 1,000】Serbia’s Health Ministry said on Dec. 12 that medical facilities in Belgrade had treated more than 1,000 people injured in an explosion at the Barič arms factory. A total of 122 remained hospitalized for treatment or observation, including 41 children; one child was in intensive care.
+
+---
+
+### 2026-12-12 19:10:55  #公司 #其他
+
+【不止DeepSeek 多家頭部大模型廠商正與昇騰展開合作】12月12日，在2026昇騰開源軟體大會期間，針對昇騰與CUDA生態之間的差距，華為昇騰發言人表示，儘管雙方晶片架構、叢集架構存在天然差異，底層實現方式也有所不同，但經過過去幾年的發展，尤其是近一年來的開源生態建設，雙方在功能與使用效率上已基本相當。他還強調：“我們不是說去替代誰，而是在構建全新的生態體系。”隨著軟體生態的逐步完善，國內算力廠商與大模型廠商的合作也在進一步深化，從過去的模型遷移適配走向底層技術的聯合創新。對於外界關注的昇騰與國內頭部大模型廠商的合作進展，華為昇騰發言人表示，除了DeepSeek，其他大模型廠商也在圍繞運算元、推理、訓練適配及超節點等層面與昇騰開展類似合作，各家進度不一，但預計在不遠的未來將有更多新成果湧現。（每經）
+
+---
+
+### 2026-12-12 19:09:58  #其他
+
+【塞爾維亞軍工廠爆炸事故已致超1000人受傷】當地時間12月12日，塞爾維亞衛生部通報，貝爾格萊德各醫療機構已接診巴里奇軍工廠爆炸事故傷者超過1000人，其中122人留院接受治療和觀察，包括41名兒童，1名兒童正在接受重症監護治療。（央視）
+
+---
+
+### 2026-12-12 19:09:42  #國際
+
+【第17期中德高階軍官安全政策研討班在德國舉行】12月7日至12日，第17期中德高階軍官安全政策研討班在德國舉行，雙方就國家安全與國防政策、軍隊建設發展、地區形勢與熱點問題、雙邊軍事關係等研討交流，表示將持續加強軍事互信，推進防務領域務實合作。 （國防部發布）
+
+---
+
+### 2026-12-12 19:04:39  #其他
+
+市場訊息：知名對沖基金 Coatue 聯席總裁兼私募投資主管彼得·華萊士（Peter Wallace）已正式離職。
+
+---
+
+### 2026-12-12 19:00:55  #公司
+
+【聚焦電網行業應用場景 國儀公司釋出四款量子電流感測器】12月12日下午，在2026量子科技和產業大會量子精密測量論壇上，國儀公司(688828)集中釋出特高壓量子電流感測器、量子洩漏電流感測器、三相交流量子電流互感器、水電站量子大電流測量裝置等四款新產品，面向特高壓直流輸電、裝置洩漏電流、交流電流、水電站大電流等不同電網行業應用場景，標誌著量子精密測量技術在電力行業的規模化應用邁出關鍵一步。據公司量子資訊事業部負責人吳俊峰介紹，該系列產品已完成樣機研製，具備工程化應用條件。其中，量子洩漏電流感測器、三相交流量子電流互感器已在不同變電站完成掛網試執行。
+
+---
+
+### 2026-12-12 18:58:32  #其他
+
+【雲南：大力推動科技創新和產業創新深度融合 加快建設現代化產業體系】據云南釋出訊息，12月12日上午，雲南省委書記莫高義主持召開省委常委會擴大會議，專題傳達學習中央經濟工作會議精神，研究雲南省貫徹落實工作。會議強調，要緊盯傳統性支柱產業、基礎性潛力產業、戰略性新興產業、前瞻性未來產業，大力推動科技創新和產業創新深度融合，加快建設現代化產業體系。要大力培育和激發內需潛力，抓實重大產業專案，加快交通物流、能源、數字資訊大通道建設。要加強民生保障，落實就業優先戰略，辦好教育、醫療、社保、“一老一小”等民生實事，推進鄉村全面振興。要深刻認識雲南生態的底色決定高質量發展的成色，堅持走生態優先、綠色發展之路。要統籌好發展和安全，做好歲末年初安全生產、矛盾化解和重要民生商品保供穩價等各項工作。
+
+---
+
+### 2026-12-12 18:58:19  #其他
+
+英國原子能管理局的事件週五仍在持續。
+
+---
+
+### 2026-12-12 18:57:43  #其他
+
+市場訊息：英國原子能管理局週三發生資料洩露事件。
+
+---
+
+### 2026-12-12 18:52:49  #MKT News #Market Regions #Greater China
+
+China’s National Disaster Prevention, Reduction and Relief Commission and Ministry of Emergency Management activated a Level IV emergency response to low-temperature, rain, snow and ice disasters in Anhui, Henan, Hubei, Hunan and Guizhou.
+
+---
+
+### 2026-12-12 18:52:46  #其他
+
+英國原子能管理局遭遇網路事件。
+
+---
+
+### 2026-12-12 18:52:14  #MKT News #Market Regions #Europe & UK
+
+【Serbia's defense minister says sabotage not ruled out in explosion】Serbia's caretaker Defense Minister Bratislav Gasic said on the 12th that authorities had not ruled out sabotage after an explosion caused serious damage in Baric, southwest of Belgrade. State agencies will investigate the cause and circumstances.
+
+---
+
+### 2026-12-12 18:51:38  #其他
+
+國家防災減災救災委員會、應急管理部針對安徽河南湖北湖南貴州五省啟動國家低溫雨雪冰凍災害四級應急響應。（新華社）
+
+---
+
+### 2026-12-12 18:51:27  #MKT News
+
+【Houthis say Saudi-led coalition airstrike in Yemen’s Saada kills 55】Yemen’s Houthi movement said a Saudi-led coalition airstrike on a detention facility run by the security and intelligence services in the northern city of Saada on Dec. 12 killed 55 people and injured 27. Saudi Arabia also launched airstrikes on the Houthi-controlled capital, Sanaa, that day, according to reports.
+
+---
+
+### 2026-12-12 18:50:42  #其他
+
+【胡塞武裝稱沙特主導聯軍空襲葉門薩達 已致55人死亡】當地時間12月12日，據葉門胡塞武裝方面訊息，沙特主導的多國聯軍對葉門北部城市薩達安全與情報部門所屬的拘留所發動的空襲已致55人死亡，另有27人受傷。還有訊息稱，沙特方面12日當天對胡塞武裝控制的葉門首都薩那發動了空襲。
+
+---
+
+### 2026-12-12 18:49:36  #其他
+
+【塞爾維亞防長稱爆炸事件不排除蓄意破壞可能性】塞爾維亞看守政府國防部長加希奇當地時間12日表示，貝爾格萊德西南郊區巴里奇地區發生的爆炸事件令他深感震驚，事件造成嚴重損失。目前不排除任何一種可能性，包括蓄意破壞的可能。國家有關主管部門將全面調查事件發生原因及相關情況。 (央視新聞)
+
+---
+
+### 2026-12-12 18:49:29  #其他
+
+比利時首相將因預算僵局再次提交辭呈。
+
+---
+
+### 2026-12-12 18:46:26  #MKT News #Market Regions #Europe & UK
+
+【Serbia cancels presidential campaign events】Serbian presidential candidate and Socialist Party leader Ivica Dacic, the caretaker government’s interior minister, said on Dec. 12 he was canceling all campaign events following an explosion at the Baric arms factory that caused heavy casualties. Serbia’s presidential election is scheduled for Dec. 27.
+
+---
+
+### 2026-12-12 18:46:04  #國際
+
+【塞爾維亞取消總統選舉競選活動】今天（12月12日），塞爾維亞總統候選人、社會黨主席、看守政府內務部長達契奇宣佈，鑑於巴里奇軍工廠爆炸事故造成嚴重人員傷亡，取消所有總統選舉競選活動。他呼籲塞爾維亞民眾放下分歧、加強團結，共同幫助受災居民。塞爾維亞總統選舉定於12月27日舉行。目前，貝爾格萊德市長已下令將貝爾格萊德會展中心設為受災居民安置點，並調動全市可用資源開展救災工作。塞爾維亞政府今天將召開緊急會議，討論相關應對措施。 歐盟委員會主席馮德萊恩當天就爆炸事故表示哀悼，並表示歐洲願向塞爾維亞提供一切必要援助。（CCTV國際時訊）
+
+---
+
+### 2026-12-12 18:26:51  #MKT News #Important #Market Regions #Greater China #GM.N #Impact bearish
+
+【MOFCOM spokesperson answers questions on talks with GM and other U.S. automakers】China urges the U.S. to respect market principles, stop overstretching the concept of national security and politicizing or weaponizing trade issues, and create a favorable environment for bilateral economic and trade cooperation. China will closely monitor developments and, if necessary, take measures to protect the legitimate rights and interests of Chinese companies.
+
+---
+
+### 2026-12-12 18:25:33  #宏觀 #公司 #焦點 #國際
+
+【商務部新聞發言人就約談通用汽車等美國車企有關問題答記者問】問：有訊息人士表示，商務部近期約談了通用汽車等美國車企，能否介紹有關情況？答：長期以來，中國政府歡迎美國車企來華投資興業，並致力於提供穩定、公平和可預期的營商環境，使得所有外國企業能夠在華與中國企業、中國產品開展公平、公正的競爭。中方信守承諾、履行世貿組織規則，所付出的行動有目共睹。反觀美國，近年來保護主義大行其道，對中國汽車加徵高額關稅、限制參加政府採購、出臺歧視性補貼政策、限制網聯車軟硬體及整車在美國使用，現在又以所謂安全風險等為由，加快推動《2026年網聯汽車安全法案》，擬限制中國網聯汽車及相關軟硬體在美進口、生產和銷售。中方對此高度關注，堅決反對。部分企業既在中美汽車合作中受益，又作出不利於汽車領域合作的表態。近日，商務部約談了通用汽車等美國車企，瞭解相關法案具體情況，提醒有關企業不要做有損中美經貿關係穩定的事，共同維護全球汽車產業鏈供應鏈穩定。中方敦促美方尊重市場經濟規律，停止泛化國家安全概念，停止將經貿問題政治化、武器化，為中美經貿合作創造良好環境。中方將密切關注事態後續發展，必要時將採取措施堅決維護中國企業正當合法權益。
 
 ---
 
@@ -7077,41 +7347,5 @@ A股三大股指開盤齊跌，上證指數跌0.99%，深證成指跌2.07%，創
 ### 2026-12-11 05:15:50  #經濟數據 #美國
 
 【開市客公司第一財季總營收757.7億美元 高於市場預期】開市客公司第一財季總營收757.7億美元，預估749.2億美元；第一財季每股收益5.66美元，預估4.96美元；第一財季總體同店銷售（含汽油價格、匯率因素）增長11%，分析師預期增長9.72%；第一財季總體同店銷售（剔除汽油價格、匯率因素）增長7.7%，分析師預期增長7.07%。
-
----
-
-### 2026-12-11 02:18:38  #央行 #美聯儲
-
-週四（12月10日），美聯儲隔夜逆回購協議（RRP）使用規模為26.45億美元。
-
----
-
-### 2026-12-11 02:18:38  #經濟數據 #美國
-
-週四（12月10日），美聯儲隔夜逆回購協議（RRP）使用規模為26.45億美元。
-
----
-
-### 2026-12-11 01:21:35  #央行 #美聯儲
-
-【IMF：支援美聯儲收緊貨幣政策】國際貨幣基金組織（IMF）表示，美聯儲適時啟動貨幣政策收緊週期是恰當的，並支援美聯儲將維護物價穩定作為政策重點，認為有必要採取行動抑制通脹。
-
----
-
-### 2026-12-11 01:02:23  #經濟數據 #美國
-
-房地美資料顯示，美國30年期固定利率抵押貸款12月10日當週平均利率為7.23%，三週以來首次升高；前一週為7.21%。
-
----
-
-### 2026-12-11 01:01:44  #經濟數據 #美國
-
-【美國農業部：12月美國2026/2027年度大豆產量預期為45.74億蒲式耳】據美國農業部，12月美國2026/2027年度大豆產量預期為45.74億蒲式耳，11月預期為45.74億蒲式耳。12月美國2026/2027年度大豆期末庫存預期為3億蒲式耳，市場預期為2.99億蒲式耳，11月預期為3億蒲式耳。12月美國2026/2027年度大豆單產預期為53.5蒲式耳/英畝，11月預期為53.3蒲式耳/英畝。
-
----
-
-### 2026-12-11 00:20:57  #央行 #美聯儲
-
-【“新美聯儲通訊社”：單月CPI資料不足以改變美聯儲加息路徑 利率仍面臨進一步上行風險】“新美聯儲通訊社”Nick Timiraos發文稱，相較於最新公佈的CPI資料，美聯儲昨日釋放的政策訊號更為重要。18名美聯儲官員中，有17人預計還將加息兩次或三次，單月通脹資料不足以改變這一判斷。加息兩次還是三次並非關鍵，重要的是美聯儲內部已就寧可多加息、也要避免緊縮力度不足形成廣泛共識。與此同時，美聯儲官員上調通脹預期，也表明利率風險仍偏向上行。
 
 ---
