@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-17 23:15:40",
-  "count": 5806,
+  "updated": "2026-12-17 23:19:24",
+  "count": 5812,
   "items": [
+    {
+      "id": "5287785",
+      "time": "2026-12-17 23:18:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "沃倫在參議院要求英偉達律師及董事會成員出席作證。"
+    },
+    {
+      "id": "5287784",
+      "time": "2026-12-17 23:18:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "加拿大監管機構表示，鑑於當前形勢，穩定緩衝機制仍然適用。"
+    },
+    {
+      "id": "5287783",
+      "time": "2026-12-17 23:17:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度下調柴油和航空燃油出口稅。"
+    },
+    {
+      "id": "5287782",
+      "time": "2026-12-17 23:16:10",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "巴西央行行長加利波洛表示，央行正在評估供給衝擊對通脹的影響。"
+    },
+    {
+      "id": "5287781",
+      "time": "2026-12-17 23:15:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "Qt Group在全球範圍內裁減181個崗位。"
+    },
+    {
+      "id": "mkt:01a28492-9347-7449-b9e6-9680735bea45",
+      "time": "2026-12-17 23:15:27",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "Russia’s crude processing in December remained near its lowest level since the Soviet collapse, at just half of nominal refining capacity, two industry sources said."
+    },
     {
       "id": "5287780",
       "time": "2026-12-17 23:15:05",
