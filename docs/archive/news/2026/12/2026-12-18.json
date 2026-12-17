@@ -1,7 +1,103 @@
 {
   "date": "2026-12-18",
-  "count": 332,
+  "count": 342,
   "items": [
+    {
+      "id": "5288139",
+      "time": "2026-12-18 04:08:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普重申美國對伊朗取得勝利。"
+    },
+    {
+      "id": "mkt:01a2859e-dcaa-7449-b9ec-a85e5b50a0d3",
+      "time": "2026-12-18 04:08:30",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)"
+      ],
+      "text": "U.S. President Trump: They are very political. The Federal Reserve is highly politicized."
+    },
+    {
+      "id": "mkt:01a2859e-66aa-7449-b9ec-a6e2f2232287",
+      "time": "2026-12-18 04:08:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Anduril is expected to be valued at more than $105 bln in an upcoming funding round, Business Insider reported."
+    },
+    {
+      "id": "5288138",
+      "time": "2026-12-18 04:07:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：Anduril 預計在即將到來的融資輪中估值高於 1050 億美元。"
+    },
+    {
+      "id": "mkt:01a2859d-9b69-7449-b9ec-9ad8446e3e1e",
+      "time": "2026-12-18 04:07:07",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "DXY",
+        "Impact bearish",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "President Trump: I’m disappointed with how Warsh has performed as Fed chair so far."
+    },
+    {
+      "id": "mkt:01a2859d-39e5-7449-b9ec-90a93a6416fd",
+      "time": "2026-12-18 04:06:43",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "S&P500",
+        "Impact bullish"
+      ],
+      "text": "U.S. President Trump says he will veto Democrats’ tax hike proposal."
+    },
+    {
+      "id": "5288137",
+      "time": "2026-12-18 04:06:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：將否決民主黨提出的加稅方案。"
+    },
+    {
+      "id": "5288136",
+      "time": "2026-12-18 04:06:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：目前為止很失望，但我們拭目以待。"
+    },
+    {
+      "id": "5288133",
+      "time": "2026-12-18 04:05:49",
+      "tags": [
+        "央行",
+        "焦點",
+        "國際"
+      ],
+      "text": "美國總統特朗普：對沃什擔任美聯儲主席的表現迄今感到失望。"
+    },
+    {
+      "id": "5288132",
+      "time": "2026-12-18 04:05:32",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "美國總統特朗普：美聯儲高度政治化。"
+    },
     {
       "id": "mkt:01a2859b-ef4d-7449-b9ec-88bbea0de5b2",
       "time": "2026-12-18 04:05:18",
