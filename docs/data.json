@@ -1,7 +1,124 @@
 {
-  "updated": "2026-12-17 23:26:55",
-  "count": 5825,
+  "updated": "2026-12-17 23:30:50",
+  "count": 5835,
   "items": [
+    {
+      "id": "mkt:01a284a0-12ca-7449-b9e6-e4f785e2454f",
+      "time": "2026-12-17 23:30:12",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "U.S. natural gas inventories totaled 3,756 bcf in the week ended Dec. 11, down 55 bcf from the previous week. Stocks were 153 bcf (4.2%) above a year earlier and 219 bcf (6.2%) above the five-year average."
+    },
+    {
+      "id": "mkt:01a284a0-075f-7449-b9e6-da8207ecf4e9",
+      "time": "2026-12-17 23:30:09",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "U.S. EIA natural gas inventories fell 55 bln cubic feet in the week ended Dec. 11, versus expectations for a 42 bln-cubic-foot draw and a prior 23 bln-cubic-foot draw."
+    },
+    {
+      "id": "mkt:01a2849f-e6c7-7449-b9e6-d0af6944a4ab",
+      "time": "2026-12-17 23:30:01",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | EIA Weekly Natural Gas Storage Change (Dec.11) | actual -55000000000B | consensus -42000000000B | previous -23000000000B"
+    },
+    {
+      "id": "mkt:01a2849f-c8e0-7449-b9e6-c927f5be919b",
+      "time": "2026-12-17 23:29:53",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Emerging Markets",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "【Russian crude processing remains at lowest level since Soviet collapse】Russian refinery throughput in the first half of December averaged about 450,000 tonnes/day, or 3.3 mln bbl/day—roughly half nominal capacity and the lowest since the Soviet collapse—after Ukrainian drone strikes hit fuel facilities, two industry sources said Thursday. The IEA said Friday that the strikes also drove Russian oil output down nearly 9% in November from October. Russia has been forced to import refined products, and Putin said last week it would continue doing so. About 10 of Russia’s 35 major refineries have halted production, while several others have cut crude processing as units remain offline for maintenance, industry sources estimated."
+    },
+    {
+      "id": "mkt:01a2849e-eef4-7449-b9e6-c185856a5b1e",
+      "time": "2026-12-17 23:28:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Russian Defence Minister Belousov: The Defence Ministry’s total spending in 2026 will amount to 8% of GDP."
+    },
+    {
+      "id": "5287801",
+      "time": "2026-12-17 23:28:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯國防部長別洛烏索夫表示，國防部2026年總支出佔GDP的8%。"
+    },
+    {
+      "id": "mkt:01a2849e-a9c2-7449-b9e6-b84672ee91d9",
+      "time": "2026-12-17 23:28:40",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact mixed"
+      ],
+      "text": "【ECB rate hike in February highly unlikely】ECB sources: Most policymakers see scope for further rate hikes if inf evolves as expected. A February hike is highly unlikely; March would be the first opportunity to act if data confirm the trend."
+    },
+    {
+      "id": "mkt:01a2849e-1fb4-7449-b9e6-b3aabbb04a7c",
+      "time": "2026-12-17 23:28:04",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Chip Wars",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "【Warren seeks Senate testimony from NVIDIA counsel and board members】Senator Elizabeth Warren has asked NVIDIA’s general counsel, four board members and a senior Commerce Department official to testify at a hearing, the Wall Street Journal reported. Those asked to appear include board chair Harvey C. Jones, General Counsel Tim Teter and Commerce official Jeff Kessler; three of the directors sit on NVIDIA’s newly formed national security and export controls oversight committee. Senate Banking Committee Chairman Tim Scott said the witnesses would appear and could be subpoenaed if necessary. Warren wants the testimony completed by the end of January 2027."
+    },
+    {
+      "id": "5287800",
+      "time": "2026-12-17 23:28:02",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "歐洲央行訊息人士：2月份加息的可能性極低，如果資料證實趨勢，3月份將是首次採取行動的機會。"
+    },
+    {
+      "id": "5287799",
+      "time": "2026-12-17 23:27:59",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "歐洲央行訊息人士：如果通脹如預期發展，歐洲央行多數政策制定者認為有進一步加息的空間。"
+    },
+    {
+      "id": "5287798",
+      "time": "2026-12-17 23:27:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【標普信評預測：2027年政府對銀行業支援意願仍將保持較高水平】12月17日，評級機構標普信評釋出2027年行業信用發展趨勢報告。針對中國銀行業，報告預測，2027年銀行業信貸投放上對公貸款仍是增長的主要來源，零售貸款投放將延續弱勢。目前看來，居民借貸需求難改弱勢格局，銀行新增貸款仍將主要依靠對公業務。對於零售業務佔比較高的銀行而言，拓展對公客戶的能力可能影響其貸款增長。（每經）"
+    },
     {
       "id": "5287796",
       "time": "2026-12-17 23:25:53",
@@ -51832,15 +51949,6 @@
         "美聯儲"
       ],
       "text": "【“新美聯儲通訊社”：單月CPI資料不足以改變美聯儲加息路徑 利率仍面臨進一步上行風險】“新美聯儲通訊社”Nick Timiraos發文稱，相較於最新公佈的CPI資料，美聯儲昨日釋放的政策訊號更為重要。18名美聯儲官員中，有17人預計還將加息兩次或三次，單月通脹資料不足以改變這一判斷。加息兩次還是三次並非關鍵，重要的是美聯儲內部已就寧可多加息、也要避免緊縮力度不足形成廣泛共識。與此同時，美聯儲官員上調通脹預期，也表明利率風險仍偏向上行。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612103952719727",
-      "time": "2026-12-10 23:30:29",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "美國上週EIA天然氣庫存減少230億立方英尺，預期減少290億立方英尺，前值減少240億立方英尺。"
     }
   ]
 }
