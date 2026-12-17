@@ -1,7 +1,50 @@
 {
   "date": "2026-12-18",
-  "count": 354,
+  "count": 358,
   "items": [
+    {
+      "id": "mkt:01a285a9-710b-7449-b9ec-f38455f446f6",
+      "time": "2026-12-18 04:20:03",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "WTI",
+        "Impact bearish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Trump: We have completely won the Iran war and fully control the Strait of Hormuz】Trump said the U.S. had won on Iran, oil prices had fallen and it had full control of the Strait of Hormuz. He said Jeffrey Epstein was not his friend, the Justice Department should move on to other matters beyond the Epstein files, and he had nothing to hide."
+    },
+    {
+      "id": "mkt:01a285a7-c363-7449-b9ec-eabc00839992",
+      "time": "2026-12-18 04:18:13",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump concludes remarks."
+    },
+    {
+      "id": "mkt:01a285a7-22d1-7449-b9ec-e420e02c3afd",
+      "time": "2026-12-18 04:17:32",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "U.S. President Trump said the U.S. had won on Iran, oil prices had fallen and it had full control of the Strait of Hormuz."
+    },
+    {
+      "id": "mkt:01a285a6-b1ef-7449-b9ec-d9b2a16fd20f",
+      "time": "2026-12-18 04:17:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump: I will not sign the National Defense Authorization Act unless its contents are acceptable."
+    },
     {
       "id": "mkt:01a285a4-fd6f-7449-b9ec-d527df4c2cb9",
       "time": "2026-12-18 04:15:11",
