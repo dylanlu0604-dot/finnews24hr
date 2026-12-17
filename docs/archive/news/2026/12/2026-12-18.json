@@ -1,7 +1,75 @@
 {
   "date": "2026-12-18",
-  "count": 583,
+  "count": 591,
   "items": [
+    {
+      "id": "5288453",
+      "time": "2026-12-18 07:42:18",
+      "tags": [
+        "市場"
+      ],
+      "text": "日經指數期貨在新加坡交易所高開870點，報60705點。"
+    },
+    {
+      "id": "5288452",
+      "time": "2026-12-18 07:42:09",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【中金：看好液冷和電源新技術、新場景帶來的斜率提升和競爭格局重構】中金展望2027年，認為AI基礎設施需求仍具增長韌性，中長期落地節奏有所波動，能源基建鏈將更加重視結構性增長。看好液冷和電源新技術、新場景帶來的斜率提升和競爭格局重構，核心關注空間擴大、供需格局緊張和盈利預期有望上修的環節。"
+    },
+    {
+      "id": "mkt:01a28662-6b67-7449-b9ef-ef3a0eda2735",
+      "time": "2026-12-18 07:42:06",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "MU.O",
+        "Impact bearish"
+      ],
+      "text": "【Micron sees PC and smartphone market weakness lasting through 2027; shares fall 8% after hours】Micron CEO Sanjay Mehrotra said PC and smartphone shipments are expected to decline YoY in both 2026 and 2027, though both markets could return to YoY growth in H2 next year. Micron’s smartphone business is focused mainly on higher-end products, where demand is more resilient. First-quarter revenue at its mobile and client business unit rose to $13.49 bln from $4.26 bln a year earlier. Micron shares fell about 8% in after-hours trading."
+    },
+    {
+      "id": "5288451",
+      "time": "2026-12-18 07:41:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "布蘭奇：將視訴訟情況在法庭上對該法案提出質疑。"
+    },
+    {
+      "id": "5288450",
+      "time": "2026-12-18 07:40:46",
+      "tags": [
+        "市場"
+      ],
+      "text": "美光股價盤後跌幅擴大至9%。"
+    },
+    {
+      "id": "5288449",
+      "time": "2026-12-18 07:40:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國司法部長布蘭奇：該法案部分內容違憲。"
+    },
+    {
+      "id": "5288448",
+      "time": "2026-12-18 07:40:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國司法部長布蘭奇 ：新法案無法保護愛潑斯坦的受害者。"
+    },
+    {
+      "id": "5288447",
+      "time": "2026-12-18 07:39:21",
+      "tags": [
+        "市場"
+      ],
+      "text": "美光科技股價盤後跌幅擴大至8.6%。"
+    },
     {
       "id": "5288446",
       "time": "2026-12-18 07:38:39",
