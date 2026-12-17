@@ -1,7 +1,121 @@
 {
-  "updated": "2026-12-17 22:45:34",
-  "count": 5714,
+  "updated": "2026-12-17 22:49:21",
+  "count": 5726,
   "items": [
+    {
+      "id": "mkt:01a2847a-4056-7449-b9e5-c16f84ea4b4d",
+      "time": "2026-12-17 22:48:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Baltic Dry Index falls for sixth straight session to more than two-week low】The Baltic Dry Index fell 20 points, or 0.6%, to 3,173 on Thursday, its lowest since Dec. 2, as rates declined across all vessel classes. The Capesize index dropped 21 points, or 0.4%, to 5,012, also its lowest since Dec. 2; average daily earnings fell $187 to $41,953. The Panamax index lost 25 points, or 1.1%, to 2,308, its lowest since Nov. 26, with average daily earnings down $225 at $20,771. The Supramax index fell 16 points, or 0.82%, to 1,930, its lowest since Dec. 9."
+    },
+    {
+      "id": "mkt:01a2847a-031c-7449-b9e5-bbabbffb1a8f",
+      "time": "2026-12-17 22:48:38",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Brent"
+      ],
+      "text": "The ECB's forecast assumes an oil price of $71.2/bbl in 2029."
+    },
+    {
+      "id": "mkt:01a28479-ef68-7449-b9e5-b58d9944bdde",
+      "time": "2026-12-17 22:48:32",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "The ECB's projections assume oil prices of $96/bbl in 2026, $83/bbl in 2027 and $73.80/bbl in 2028."
+    },
+    {
+      "id": "5287723",
+      "time": "2026-12-17 22:48:27",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "道指漲1.00%，現報48395.648點；納指漲2.68%，現報24076.716點；標普500指數漲1.95%，現報7109.990點。"
+    },
+    {
+      "id": "5287722",
+      "time": "2026-12-17 22:48:26",
+      "tags": [
+        "央行",
+        "焦點",
+        "國際"
+      ],
+      "text": "歐洲央行預測假設2028年油價為每桶73.8美元。"
+    },
+    {
+      "id": "5287721",
+      "time": "2026-12-17 22:48:18",
+      "tags": [
+        "央行",
+        "焦點",
+        "國際"
+      ],
+      "text": "歐洲央行預測假設2027年油價為每桶83美元。"
+    },
+    {
+      "id": "5287720",
+      "time": "2026-12-17 22:48:08",
+      "tags": [
+        "央行",
+        "焦點",
+        "國際"
+      ],
+      "text": "歐洲央行預測假設2026年油價為每桶96美元。"
+    },
+    {
+      "id": "5287719",
+      "time": "2026-12-17 22:47:19",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "巴西央行董事表示，巴西地理與統計研究所自身的調整不會對通脹資料產生顯著影響。"
+    },
+    {
+      "id": "5287718",
+      "time": "2026-12-17 22:46:52",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "巴西央行董事皮凱蒂表示，巴西統計機構IBGE即將進行的方法調整旨在提高資料質量。"
+    },
+    {
+      "id": "5287717",
+      "time": "2026-12-17 22:46:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "西班牙國家證券市場委員會暫停Acciona在證券交易所的交易。"
+    },
+    {
+      "id": "5287716",
+      "time": "2026-12-17 22:46:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "Scout Motors將在南卡羅來納州為美國市場生產新款奧迪汽車。"
+    },
+    {
+      "id": "5287715",
+      "time": "2026-12-17 22:45:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "大眾旗下奧迪計劃在南卡羅來納州考察工廠，以生產一款堅固耐用的SUV。"
+    },
     {
       "id": "5287714",
       "time": "2026-12-17 22:43:56",
