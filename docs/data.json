@@ -1,7 +1,89 @@
 {
-  "updated": "2026-12-17 23:38:24",
-  "count": 5857,
+  "updated": "2026-12-17 23:42:09",
+  "count": 5866,
   "items": [
+    {
+      "id": "5287824",
+      "time": "2026-12-17 23:41:38",
+      "tags": [
+        "市場"
+      ],
+      "text": "惠譽評級：2027年油價將下跌，但地緣政治風險溢價仍將維持。"
+    },
+    {
+      "id": "mkt:01a284aa-72a6-7449-b9e7-25ff42230b1a",
+      "time": "2026-12-17 23:41:32",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "FITCH Ratings: Oil prices will fall in 2027."
+    },
+    {
+      "id": "mkt:01a284a9-743b-7449-b9e7-1dba803fd093",
+      "time": "2026-12-17 23:40:27",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "ILZSG: Global lead mine production fell 4.5% in the first 10 months of 2026."
+    },
+    {
+      "id": "5287823",
+      "time": "2026-12-17 23:40:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際鉛鋅研究小組：2026年前十個月全球鋅礦產量下降4.5%。"
+    },
+    {
+      "id": "5287822",
+      "time": "2026-12-17 23:40:01",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "市場訊息：烏克蘭央行副行長將辭職。"
+    },
+    {
+      "id": "5287821",
+      "time": "2026-12-17 23:39:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際鉛鋅研究小組：2026年前十個月全球鉛礦產量下降4.5%。"
+    },
+    {
+      "id": "5287820",
+      "time": "2026-12-17 23:39:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際鉛鋅研究小組（ILZSG）：2026年前十個月全球精煉鋅市場供應過剩8.3萬噸，報告庫存總量增加11萬噸。"
+    },
+    {
+      "id": "mkt:01a284a7-6474-7449-b9e7-1473ecc3321e",
+      "time": "2026-12-17 23:38:12",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "ILZSG: The global refined lead market recorded a 42,000-mt surplus in the first 10 months of 2026, while reported inventories fell by 52,000 mt."
+    },
+    {
+      "id": "5287819",
+      "time": "2026-12-17 23:38:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際鉛鋅研究小組：2026年前十個月，全球精煉鉛市場供應過剩4.2萬噸，報告總庫存減少5.2萬噸。"
+    },
     {
       "id": "mkt:01a284a7-0ccc-7449-b9e7-0a36a25662d0",
       "time": "2026-12-17 23:37:49",
