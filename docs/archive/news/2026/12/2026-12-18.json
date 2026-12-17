@@ -1,7 +1,33 @@
 {
   "date": "2026-12-18",
-  "count": 351,
+  "count": 354,
   "items": [
+    {
+      "id": "mkt:01a285a4-fd6f-7449-b9ec-d527df4c2cb9",
+      "time": "2026-12-18 04:15:11",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "【Iran will not yield to economic pressure, foreign minister says】Iran will not yield to economic pressure, Foreign Minister Abbas Araghchi said on the 17th. He said a U.S. attempt to close Iran’s land borders had failed and Tehran was monitoring neighboring countries and coordinating with them to address economic pressure. The conflict will end only when the United States acknowledges defeat, Araghchi said, adding that Iran would negotiate only when it was convinced hostilities had ended. Each additional U.S. sanction would raise the threshold for talks, and any escalation would make Iran’s terms tougher, he said."
+    },
+    {
+      "id": "mkt:01a285a4-518f-7449-b9ec-cebd78d9bd61",
+      "time": "2026-12-18 04:14:27",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "Market Regions",
+        "Wall Street (US)",
+        "Nasdaq100",
+        "Impact bullish"
+      ],
+      "text": "The Philadelphia Semiconductor Index extends gains to 8%."
+    },
     {
       "id": "mkt:01a285a2-6345-7449-b9ec-c77f4c7be963",
       "time": "2026-12-18 04:12:21",
@@ -169,6 +195,15 @@
         "國際"
       ],
       "text": "美國總統特朗普：對沃什擔任美聯儲主席的表現迄今感到失望。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612183958324278",
+      "time": "2026-12-18 04:05:44",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【特朗普重申美聯儲應降低利率】美國總統特朗普表示，美國應該擁有最低的利率；如果美聯儲開始降息，美國將迅速開始償還債務。並表示，對美聯儲非常失望，對美聯儲主席沃什擔任美聯儲主席的表現迄今感到失望；美聯儲高度政治化。"
     },
     {
       "id": "5288132",
