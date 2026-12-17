@@ -1,7 +1,124 @@
 {
   "date": "2026-12-17",
-  "count": 1155,
+  "count": 1168,
   "items": [
+    {
+      "id": "5286629",
+      "time": "2026-12-17 15:54:41",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司與特斯拉是否有競爭關係？中科創達回應】12月17日，公司回答表示，特斯拉是整車廠，公司是面向全球汽車廠商的產品和技術解決方案提供商。公司的定位不僅在於生成式HMI本身，更在於以AIOS為系統底座，將生成式HMI、3D圖形引擎、端側AI、艙駕融合和智慧體任務執行進行系統級整合，並透過開放、跨平臺的技術架構，為全球汽車廠商提供差異化的自主智慧汽車產品及解決方案。公司基於Kanzi 3D引擎打造的AquaDrive AIOS 1.0 HMI平臺榮獲2026德國IF設計大獎，獲獎類別為使用者體驗（UX）·車輛與出行。滴水AIOS 3.0則是在公司長期技術和產品積累基礎上的進一步創新與演進。關於具體的客戶定點、量產進展及效能指標，請以公司公開披露的資訊為準。"
+    },
+    {
+      "id": "5286628",
+      "time": "2026-12-17 15:54:19",
+      "tags": [
+        "公司"
+      ],
+      "text": "【江鹽集團：聘任李仕文為董事會秘書 任雁飛辭職】江鹽集團公告稱，公司董事會收到副總經理、董事會秘書任雁飛的書面辭職報告，因工作調整，任雁飛申請辭去公司副總經理、董事會秘書職務，辭職後不在公司及下屬公司擔任任何職務，辭職不會對公司日常運營產生不利影響，相關工作已妥善交接。2026年12月17日公司召開第三屆董事會第六次會議，審議透過聘任法務總監李仕文為公司董事會秘書，任期自董事會審議透過之日起至第三屆董事會屆滿之日止。李仕文已取得上交所董事會秘書任職培訓證明，任職資格符合相關規定，未持有公司股份。"
+    },
+    {
+      "id": "5286627",
+      "time": "2026-12-17 15:54:07",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "【霍爾木茲海峽一油輪遭不明投射物擊中】英國海上貿易行動辦公室當地時間12月17日通報，霍爾木茲海峽發生一起海上安全事件，一艘油輪在駛出海峽時遭不明投射物擊中。目前，所有船員均已確認安全，暫未發現環境汙染情況。相關部門正在調查這一事件。英國海上貿易行動辦公室提醒過往船舶提高警惕、謹慎航行，並及時報告任何可疑活動。（央視新聞）"
+    },
+    {
+      "id": "5286626",
+      "time": "2026-12-17 15:53:50",
+      "tags": [
+        "公司"
+      ],
+      "text": "【天津港：擬簽訂金融服務框架協議及提高分紅比例】天津港公告稱，公司擬與控股股東天津港（集團）有限公司及其控股子公司天津港財務有限公司簽訂《金融服務框架協議》，本次交易構成關聯交易，協議期限為2027年1月1日至2029年12月31日，公司在財務公司單日存款、貸款餘額上限均為80億元，其他金融業務年費用不超過2000萬元。此外，公司擬提高現金分紅比例，若發行股份購買資產交易實施完成，自完成當年起連續三個會計年度現金分紅比例不低於當年歸母淨利潤的50%。上述事項尚需股東會審議。"
+    },
+    {
+      "id": "mkt:01a282fe-3df9-7449-b9d5-e680623b476a",
+      "time": "2026-12-17 15:53:49",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China Securities Index Co. to Launch Technology and AI Indices With ICBC Wealth Management】China Securities Index Co. will launch the CSI ICBC Wealth Management Technology Select Index and CSI ICBC Wealth Management Artificial Intelligence 50 Index on Dec. 18, 2026. The technology index will track listed companies in the sector. The AI index will select 50 representative listed companies spanning the AI infrastructure, technology and applications layers, based on R&D, growth, quality and valuation factors."
+    },
+    {
+      "id": "mkt:01a282fe-1040-7449-b9d5-dabdeb727da0",
+      "time": "2026-12-17 15:53:37",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Shandong targets six priority areas to build a leading modern marine economy hub】Shandong is drafting a marine economy plan for the 15th Five-Year Plan period, targeting the development of a leading modern marine economy hub. The plan sets out 21 measures across six areas: developing a modern marine industry system, strengthening technology and innovation, expanding marine economic activity, promoting green and low-carbon development, deepening international cooperation and improving integrated marine governance."
+    },
+    {
+      "id": "mkt:01a282fd-eb9d-7449-b9d5-d5bdc5c017c2",
+      "time": "2026-12-17 15:53:28",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bullish"
+      ],
+      "text": "【Euro zone bond yields rise as markets focus on ECB rate guidance】Euro zone bond yields rose ahead of Thursday’s decision, with the ECB widely expected to raise rates by 25 bps. Markets will focus on guidance for the rate path and updated growth and inflation forecasts. Tradeweb data showed Germany’s 10-year bond yield up 3.5 bps at 3.134%, while yields in more fiscally stretched countries such as France and Belgium rose less."
+    },
+    {
+      "id": "5286625",
+      "time": "2026-12-17 15:53:26",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國脈科技：認繳2000萬元投資的私募基金完成備案】國脈科技公告稱，公司作為有限合夥人以自有資金認繳出資2000萬元，投資無錫沃衍鴻昇股權投資基金合夥企業（有限合夥）。近日公司收到基金管理人通知，各合夥人均已足額完成認繳出資額的實繳，該合夥企業已完成資金募集並於2026年12月16日在中國證券投資基金業協會完成備案，取得《私募投資基金備案證明》，基金管理人為北京沃衍資本管理中心（有限合夥），託管人為招商銀行股份有限公司，備案編碼SGR260。本次投資回報及退出存在不確定性，公司將及時披露後續進展。"
+    },
+    {
+      "id": "5286624",
+      "time": "2026-12-17 15:52:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中證指數公司：釋出中證工銀理財科技優選指數和中證工銀理財人工智慧50指數】中證指數有限公司將於2026年12月18日正式釋出中證工銀理財科技優選指數和中證工銀理財人工智慧50指數，為市場提供更豐富的投資標的。 中證工銀理財科技優選指數選取科技領域的上市公司證券作為指數樣本，反映科技主題領域上市公司證券的整體表現。 中證工銀理財人工智慧50指數從業務涉及人工智慧基礎層、技術層、應用層的上市公司中，結合研發、成長、質量、估值等維度，選取50只最具代表性的上市公司證券作為指數樣本，反映人工智慧主題上市公司證券的整體表現。"
+    },
+    {
+      "id": "5286623",
+      "time": "2026-12-17 15:52:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "【山東聚焦6個重點領域 加快打造現代海洋經濟發展高地】據山東釋出訊息，今天下午，山東省人民政府新聞辦公室舉行“開局起步‘十五五’”主題系列新聞釋出會，邀請省發展改革委主要負責同志等介紹“十五五”時期山東加快推動海洋經濟高質量發展情況。立足山東資源稟賦和特色優勢，省發展改革委和省海洋局深入研判分析未來一個時期海洋經濟發展面臨的新形勢、新任務，進一步明晰突破路徑、細化攻堅抓手，研究編制了全省“十五五”海洋經濟發展專項規劃。總體謀劃上，該專項規劃與國家海洋專項規劃、省“十五五”規劃《綱要》緊密結合，錨定“加快打造現代海洋經濟發展高地”這個目標定位，聚焦建設現代海洋產業體系、強化科技創新引領、拓展海洋經濟發展空間、推動綠色低碳發展、深化海洋開放合作、加強海洋綜合治理等6個重點領域，系統謀篇佈局，提出21項任務舉措，清晰勾勒出“十五五”全省海洋經濟高質量發展的任務書和路線圖。"
+    },
+    {
+      "id": "5286622",
+      "time": "2026-12-17 15:51:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "【德勤：建議港交所優先增設夜間交易時段 明年新股集資預計回落至3300億港元】港交所正就延長交易時段展開市場討論。德勤中國華南區主管合夥人歐振興認為，可優先考慮增設夜間交易時段，對接北美及歐洲投資者交易需求，提升港股吸引力。他同時指出，吸引海外發行人赴港上市，仍取決於企業所屬板塊成長潛力、是否覆蓋亞洲等多元市場，這些因素將影響投資者對公司的關注及估值。"
+    },
+    {
+      "id": "5286621",
+      "time": "2026-12-17 15:51:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "【飛鹿股份：向特定物件發行股票申請獲深交所受理】飛鹿股份公告，公司於2026年12月16日收到深交所出具的《關於受理株洲飛鹿高新材料技術股份有限公司向特定物件發行股票申請檔案的通知》，深交所對公司報送的向特定物件發行股票的申請檔案進行了核對，認為申請檔案齊備，決定予以受理。本次向特定物件發行股票事項尚需透過深交所稽核，並獲得中國證監會同意註冊的批覆後方可實施，最終能否透過稽核及獲得批覆的時間尚存在不確定性。"
+    },
+    {
+      "id": "5286620",
+      "time": "2026-12-17 15:51:01",
+      "tags": [
+        "市場",
+        "觀點",
+        "國際"
+      ],
+      "text": "【晶片業明年大考？華爾街老將：AI熱潮恐重蹈網際網路泡沫覆轍】美國資管公司Niles Investment Management的創始人、華爾街科技老將Dan Niles警告稱，人工智慧（AI）支出放緩和融資壓力不斷增加，可能會在2027年給晶片行業帶來重大不利影響，而AI熱潮最終可能重蹈網際網路泡沫破裂的覆轍。Niles還提到了中期選舉：11月3日當天，全美10個州共41項涉及資料中心的地方公投中，40項透過，方向為限制、暫停或禁止建設。‌‌"
+    },
     {
       "id": "mkt:01a282fa-7ac9-7449-b9d5-ce2bc1755eaa",
       "time": "2026-12-17 15:49:42",
