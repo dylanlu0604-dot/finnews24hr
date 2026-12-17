@@ -1,7 +1,19 @@
 {
   "date": "2026-12-18",
-  "count": 285,
+  "count": 286,
   "items": [
+    {
+      "id": "mkt:01a28577-8fdb-7449-b9eb-d4c6901d2100",
+      "time": "2026-12-18 03:25:34",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "【Araghchi: US and Iran exchanging messages, but no serious negotiations】Iranian Foreign Minister Abbas Araghchi said the US had lost the upper hand in the conflict over the Strait of Hormuz. He said negotiations would make no progress until seven conditions were met, including lifting the blockade and sanctions. The two sides are exchanging messages, but there is no serious negotiating process with Washington. He said the conflict has no military or economic solution."
+    },
     {
       "id": "mkt:01a28575-6b83-7449-b9eb-cf5543105470",
       "time": "2026-12-18 03:23:14",
