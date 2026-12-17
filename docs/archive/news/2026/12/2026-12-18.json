@@ -1,7 +1,1376 @@
 {
   "date": "2026-12-18",
-  "count": 368,
+  "count": 517,
   "items": [
+    {
+      "id": "5288394",
+      "time": "2026-12-18 07:01:18",
+      "tags": [
+        "市場"
+      ],
+      "text": "美光科技盤後下跌，標普500指數期貨下跌0.2%，納斯達克期貨下跌0.5%。"
+    },
+    {
+      "id": "5288393",
+      "time": "2026-12-18 07:01:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "【11月份證券類App月活止跌回升】易觀千帆最新資料顯示，11月份，證券類App月活躍使用者數（簡稱“月活”）達1.76億，同比增長2.31%，環比增長2.38%，結束了此前8月份到10月份連續3個月的下滑態勢。在月活回升的同時，證券類App日均活躍使用者達到6838.82萬，環比增長14.2%，活躍度顯著提升。（證券日報）"
+    },
+    {
+      "id": "mkt:01a2863c-59a2-7449-b9ef-7019baa39d27",
+      "time": "2026-12-18 07:00:31",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "DXY",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【U.S. military conducting high-level planning for possible action against Cuba: CNN】The U.S. is conducting high-level military planning for possible action against Cuba, but the objectives and timing remain unclear, CNN reported, citing three current U.S. officials and a former official familiar with the discussions. Pentagon chief of staff Ricky Buria chaired a meeting this week on the possibility, attended by Southern Command chief Gen. Frank Donovan and Joint Special Operations Command chief Lt. Gen. Jonathan Braga. Discussions are highly classified and planning so far has favored using special operations forces, though that could change as the mission’s objectives evolve, the sources said."
+    },
+    {
+      "id": "5288392",
+      "time": "2026-12-18 06:59:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "【年內銀行二永債發行規模突破2.2萬億元】近期，已有多家中小銀行陸續披露二級資本債、永續債（簡稱“二永債”）發行相關公告。萬得資料顯示，截至12月17日，年內商業銀行二永債合計發行規模約2.27萬億元，發行總量已超過去年全年的1.76萬億元，銀行資本補充節奏持續加快。具體來看，今年以來商業銀行累計發行二永債129只。其中二級資本債63只，發行規模約1.36萬億元，同比增長54.86%；永續債66只，發行規模9056億元，同比增長10.2%。從發行節奏來看，年內供給呈現“前低後高”特徵。一季度發行相對平淡，二季度起供給快速放量，下半年延續發行熱度。不少銀行搶抓市場低利率視窗、年末時間視窗推進發行，提前完成年度資本儲備安排。（證券日報）"
+    },
+    {
+      "id": "5288391",
+      "time": "2026-12-18 06:58:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國海軍第三次延長“布什”號航母在中東的任務期限】美國MSNOW電視臺援引指揮部致軍人家屬的信報道，美國海軍第三次延長位於中東的“喬治·布什”號航母的部署期限。報道稱：“‘喬治·布什’號航母的部署期限再次延長……這是今年第三次通知家屬，航母回國時間被推遲。”報道說，在12月17日以航母艦長賈斯汀·伊斯勒上校名義發出的信中稱，艦員已收到關於再次延長在任務區停留期限的正式通知，因此該艦返回母港再次推遲。"
+    },
+    {
+      "id": "5288390",
+      "time": "2026-12-18 06:57:16",
+      "tags": [
+        "公司"
+      ],
+      "text": "【併購貸款成上市公司產業整合重要融資選項】自2025年12月31日國家金融監督管理總局釋出《商業銀行併購貸款管理辦法》以來，“併購貸款”便頻頻出現在上市公司的公告中。不完全統計發現，截至12月17日，月內已有10餘家A股公司披露併購貸款相關公告。蘇商銀行特約研究員薛洪言表示，併購貸款新規施行以來，上市公司併購貸款公告增多，資金用途從控制權收購延伸到參股型併購，交易結構也更靈活。從近期公告看，新交易授信、提前還款和條款最佳化等情形均有出現，企業在資金成本、期限匹配和交易節奏上的選擇更多元。（證券日報）"
+    },
+    {
+      "id": "5288389",
+      "time": "2026-12-18 06:56:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "【報道：美軍正籌劃對古巴採取軍事行動 或主要動用特種部隊】媒體援引三名現任及一名前任美國官員報道，美國正為可能對古巴採取的軍事行動擬定計劃，但行動目標及時間仍不明朗。報道稱美國國防部長赫格塞思的幕僚長本週主持了一場會議，討論可能對古巴採取的軍事行動，美軍南方司令部及聯合特種作戰司令部的首長均出席了會議。相關軍事行動計劃主要著眼於動用特種作戰部隊。"
+    },
+    {
+      "id": "mkt:01a28635-474f-7449-b9ef-68b955456ae0",
+      "time": "2026-12-18 06:52:48",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【U.S. Navy extends USS George H.W. Bush deployment in Middle East for third time】MSNOW, citing a command letter to service members’ families, reported that the U.S. Navy has extended the USS George H.W. Bush’s Middle East deployment for a third time. A Dec. 17 letter signed by the carrier’s commander, Capt. Justin Isler, said the crew had been formally notified of another extension, delaying the ship’s return to its home port."
+    },
+    {
+      "id": "5288388",
+      "time": "2026-12-18 06:52:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際貨幣基金組織：完成對玻利維亞36個月中期貸款工具的首次審查，可立即發放約2.14億美元資金。"
+    },
+    {
+      "id": "5288387",
+      "time": "2026-12-18 06:52:09",
+      "tags": [
+        "公司",
+        "市場",
+        "央行",
+        "焦點",
+        "國際"
+      ],
+      "text": "【12月18日隔夜要聞一覽】\n1、美國國會議員要求英偉達多名董事及該公司總法律顧問Tim Teter在未來六週內出席國會公開聽證會。\n2、美國總統特朗普表示，他對美聯儲非常失望。\n3、繼眾議院之後，美國參議院也以壓倒性多數票推翻了特朗普對旨在公開愛潑斯坦案檔案的法案的否決。\n4、美國11月進口價格意外上漲，反映資本品價格單月漲幅創紀錄，凸顯人工智慧（AI）基礎設施建設帶來的通脹壓力。\n5、截至7月1日的一年內，美國人口增長大幅放緩，原因是在總統特朗普的嚴厲移民管控措施下，移民人數72年來首次出現下降。\n6、在儲存晶片需求持續暴漲的背景下，美光財報的盈利與營收均超出市場預期，將股票回購計劃規模擴大360億美元。該股盤後交易時段走低。\n7、據一份Meta首席產品官克里斯·考克斯（Chris Cox）的內部備忘錄披露，Meta計劃在2027年上半年面向大型企業推出企業版Muse AI助手。\n8、耐克公佈季度財報，盈利與營收均小幅不及預期，各大主要市場銷售額全線下滑。\n9、克利夫蘭聯儲行長哈馬克表示，她預計決策者明年需要再加息數次，以遏制持續高企的通脹。"
+    },
+    {
+      "id": "5288386",
+      "time": "2026-12-18 06:51:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際貨幣基金組織：執董會完成對玻利維亞36個月擴充套件基金安排的首次審查。"
+    },
+    {
+      "id": "mkt:01a28633-1b3a-7449-b9ef-60d3f5e96612",
+      "time": "2026-12-18 06:50:25",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Alphabet",
+        "Market Themes",
+        "Magnificent 7",
+        "GOOGL.O"
+      ],
+      "text": "Google: The Google Finance app has launched on iOS, offering real-time market data, investment tracking and insights."
+    },
+    {
+      "id": "mkt:01a2862d-27ff-7449-b9ef-5d0c9378bba9",
+      "time": "2026-12-18 06:43:55",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite",
+        "SZSE Component"
+      ],
+      "text": "【People’s Daily commentator: Get the “four operations” right on investment】Investment trends have drawn close attention this year. Investment in new growth drivers is strong, macro policy is taking effect and spending on people has increased, but slowing investment growth has raised concerns. A systematic approach should boost effective investment, cut ineffective and low-return investment, maximize the multiplier effect of government investment and remove barriers to help stabilize investment."
+    },
+    {
+      "id": "5288385",
+      "time": "2026-12-18 06:43:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【人民日報金社平：做好投資工作的“加減乘除”】文章指出，今年以來，投資形勢備受關注。一方面新動能投資強勁，宏觀政策效力顯現，“投資於人”力度加大；一方面增速下滑，也引起一些擔憂。進一步做好投資工作，要有系統思維。概括起來講，就是做好“加減乘除”：在有效投資上做加法，在無效低效投資上做減法，更好發揮政府投資的乘數效應，持續破除投資壁壘，推動投資止跌回穩。"
+    },
+    {
+      "id": "5288384",
+      "time": "2026-12-18 06:43:00",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【12月18日美股成交前20：英偉達收漲11.75% 成交額518.09億美元】第2名英偉達收漲11.75%，成交額518.09億美元。 據報道， 英偉達開始就一種新商業模式提出定價條款及其他細節。根據這一模式，英偉達將保留美國境外資料中心伺服器的所有權，並與雲服務商進行收入分成。 第3名美光收漲7.24%，成交額406.92億美元。 美光宣佈將投資250億美元在紐約州馬西建設其首個美國先進封裝工廠，用於生產高頻寬記憶體。 第5名蘋果收漲0.66%，成交額202.73億美元。 第6名Anthropic收漲4.64%，成交額182.45億美元。 Anthropic週四釋出一份包含數百條由AI識別的生物序列索引，稱這些序列有望推動醫學與科學取得新突破，並拿出1億美元資金資助開展跟進研究的科研人員。 第7名SpaceX收漲3.53%，成交額170.88億美元。 埃隆·馬斯克已獲得對其SpaceX股票禁售協議的豁免，這將使他可以向美國兒童贈與股份。 第8名博通收漲7.87%，成交額157.53億美元。"
+    },
+    {
+      "id": "5288383",
+      "time": "2026-12-18 06:40:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：美軍正在為可能實施的古巴行動制定軍事方案。對古巴行動的目標及時間安排仍不明朗。"
+    },
+    {
+      "id": "5288382",
+      "time": "2026-12-18 06:39:04",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【輸油管道企業力推美國合同規則大修】六家美國最大的油氣及成品油管道運營商致信立法者表示，他們希望聯邦監管機構修改規則，取消禁止在現有基礎設施上使用長期運輸合同的限制，並稱此舉將鼓勵對老化原油管道的投資。包括Energy Transfer LP、Enbridge Inc.和Kinder Morgan Inc.在內的這些公司在提交的一封信中表示，他們希望美國聯邦能源監管委員會（FERC）啟動規則制定程式，允許運營商透過競爭性招標（即“開放季”）為現有的原油和成品油管道容量提供長期協議。美國燃料零售商和營銷商已警告稱，此舉將把定價權交到少數幾家管道公司手中，並最終推高消費者的成本。"
+    },
+    {
+      "id": "5288381",
+      "time": "2026-12-18 06:39:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "【原材料成本高企，碳纖維、焦炭產品漲價】受原材料採購成本被動上升影響，碳纖維龍頭企業今年以來多次上調產品售價。同樣受到原材料成本擠壓的還有焦化企業，在利潤被壓至極低、庫存又處於低位的背景下，焦炭價格在經歷“三連跌”後迎來了首輪漲價。此外，碳酸鋰價格近期止跌回升，主要是受供給收縮預期升溫推動，能否站穩仍要回到供需關係與庫存變化。（上證報）"
+    },
+    {
+      "id": "5288380",
+      "time": "2026-12-18 06:33:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "Claude的資料認證查詢與實時共享功能現已全面開放。"
+    },
+    {
+      "id": "5288379",
+      "time": "2026-12-18 06:32:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "美光科技：其他公司已彌補了相關缺口。"
+    },
+    {
+      "id": "5288378",
+      "time": "2026-12-18 06:32:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：來自東南亞雲客戶的訂單需求受到影響。"
+    },
+    {
+      "id": "5288377",
+      "time": "2026-12-18 06:30:19",
+      "tags": [
+        "資料",
+        "央行",
+        "國際"
+      ],
+      "text": "【週五重要財經資訊提醒（以下均為北京時間）】\n① 07:30 日本11月CPI；\n② 時間待定 第九屆全球人工智慧與機器人大會（GAIR）在深圳舉行，全球人工智慧開發與應用大會（AICon）北京站舉行；\n③ 時間待定 日本央行公佈利率決議；\n④ 14:30 日本央行行長植田和男召開貨幣政策新聞釋出會；\n⑤ 15:00 英國11月零售銷售；\n⑥ 16:30 歐洲央行管委Kocher在維也納新聞釋出會上介紹（12月17日的）利率決定；\n⑦ 18:00 德國央行釋出最新經濟預期，歐洲央行管委Ante Zigman在克羅埃西亞央行舉辦年度新聞釋出會；\n⑧ 18:30 俄羅斯央行公佈利利率決定；\n⑨ 19:00 歐洲央行管委Moulin、Simkus在法國央行講話；\n⑩ 20:00 歐洲央行管委Wunsch在布魯塞爾舉行新聞釋出會；\n21:30 美國三季度經常帳，加拿大10月零售銷售；時間待定 美國參議院休會，MATCH晶片法案表決視窗關閉；\n23:00 美國12月密歇根大學消費者信心指數終值，11月諮商會領先指標；\n次日00:00 美聯儲理事兼負責金融監管事務的副主席鮑曼談論監督管理；\n週六 第十屆中國汽車產業數智峰會在北京舉行，蔚來2026 NIO Day釋出全新ET5T。"
+    },
+    {
+      "id": "mkt:01a28620-ac9b-7449-b9ef-534d694cae5f",
+      "time": "2026-12-18 06:30:17",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "MU.O",
+        "Impact bullish"
+      ],
+      "text": "Micron CEO: 2027 HBM pricing will be significantly higher than in 2026, and full-year capacity is sold out."
+    },
+    {
+      "id": "mkt:01a2861f-dce2-7449-b9ef-4eca4df8236b",
+      "time": "2026-12-18 06:29:24",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "MU.O",
+        "Impact bearish"
+      ],
+      "text": "Micron CEO: Export controls, data center regulations and weak consumer demand are expected to reduce the industry's total addressable market by a single-digit percentage in 2027-28."
+    },
+    {
+      "id": "mkt:01a2861f-0d92-7449-b9ef-47387c537ec0",
+      "time": "2026-12-18 06:28:31",
+      "tags": [
+        "MKT News",
+        "NVO.N",
+        "Impact mixed"
+      ],
+      "text": "Novo Nordisk: GLEMWAY promotional pricing starts at $149 for a one-time fill of either the 0.25 mg/0.25 mg or 0.5 mg/0.5 mg dose; all subsequent doses cost $299."
+    },
+    {
+      "id": "5288376",
+      "time": "2026-12-18 06:28:26",
+      "tags": [
+        "公司"
+      ],
+      "text": "美光科技執行長： 出口管制、資料中心監管規則以及消費端需求走弱，將造成 2027 年、2028 年行業整體潛在市場規模需求出現個位數比例的縮減。"
+    },
+    {
+      "id": "mkt:01a2861e-9842-7449-b9ef-3e726c43c866",
+      "time": "2026-12-18 06:28:01",
+      "tags": [
+        "MKT News",
+        "NVO.N",
+        "Impact bullish",
+        "LLY.N",
+        "Impact bearish"
+      ],
+      "text": "【FDA approves Novo Nordisk’s next-generation weight-loss injection Glemway】Novo Nordisk (NVO.N) won U.S. FDA approval to market Glemway, its next-generation weight-loss injection, offering patients seeking greater weight loss than with blockbuster Wegovy a new option. The approval, announced Thursday, advances a key business launch for the coming year. Novo Nordisk will compete with Lilly’s Zepbound while seeking to limit cannibalization of Wegovy sales."
+    },
+    {
+      "id": "5288375",
+      "time": "2026-12-18 06:27:47",
+      "tags": [
+        "公司"
+      ],
+      "text": "【市場震盪不改中長期價值，部分頭部私募持倉不動】近日，萬華化學回購相關公告顯示，截至12月14日，高毅曉峰鴻遠集合資金信託計劃位列該公司第十大流通股股東，持股數量相較於三季度末保持不變。同樣，思特威回購公告也顯示，截至12月11日，裘國根執掌的重陽戰略投資旗下產品持有該公司755.4萬股，相較於10月12日持股數量不變。在部分業內人士看來，儘管地緣政治擾動、海外流動性收緊與交易結構再平衡帶來短期波動，但不少企業的盈利修復仍在逐步兌現，疊加政策積極訊號的持續釋放，A股結構性機會豐富。（上證報）"
+    },
+    {
+      "id": "5288374",
+      "time": "2026-12-18 06:27:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "諾和諾德就 Glemway 推出優惠方案：0.25 mg/0.25 mg 或 0.5 mg/0.5 mg 規格首針售價 149 美元，之後所有規格定價為 299 美元。"
+    },
+    {
+      "id": "5288373",
+      "time": "2026-12-18 06:26:57",
+      "tags": [
+        "公司"
+      ],
+      "text": "美光科技執行長預計，晶片短缺將持續至2028年。"
+    },
+    {
+      "id": "5288372",
+      "time": "2026-12-18 06:26:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：目前尚無法判斷DRAM供應何時能追上需求。"
+    },
+    {
+      "id": "5288371",
+      "time": "2026-12-18 06:25:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "耐克首席財務官表示，實現可持續增長的路徑需要在產品組合、市場渠道及成本結構方面持續保持嚴格的執行力。"
+    },
+    {
+      "id": "mkt:01a2861b-63ca-7449-b9ef-337b0e07a10b",
+      "time": "2026-12-18 06:24:31",
+      "tags": [
+        "MKT News",
+        "NVO.N",
+        "Impact bullish"
+      ],
+      "text": "Novo Nordisk (NVO.N) received U.S. approval for its next-generation weight-loss injection Glemway and plans to launch it in early January 2027."
+    },
+    {
+      "id": "5288370",
+      "time": "2026-12-18 06:23:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "【首入指數樣本，商業不動產REITs踏出“重要一步”】近日，3只商業不動產REITs被調入中證REITs全收益指數樣本，這是自今年6月首批商業不動產REITs上市以來，該品類首次躋身指數樣本。部分業內人士認為，這標誌著商業不動產REITs邁出了“重要一步”，為後續資金開展指數化佈局開啟空間。（上證報）"
+    },
+    {
+      "id": "5288369",
+      "time": "2026-12-18 06:23:01",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【最佳化國有經濟佈局結構，地方國資國企改革密集落子】新一輪國資國企改革正在地方層面進入密集“施工期”。近一個月內，京東方A等地方國資委實控上市公司國有股權接連劃轉，天津津貿集團、遼寧黃金集團及多地資料集團等新設平臺相繼揭牌，地方國有資產重組整合同步提速。從股權歸集、專業化整合到壓減層級、出清低效資產，各地國資委動作密集，佈局最佳化調整成為改革主線。（上證報）"
+    },
+    {
+      "id": "5288368",
+      "time": "2026-12-18 06:21:37",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "美國參議員致函 Anthropic、OpenAI等五家科技公司問詢隱私保護措施。"
+    },
+    {
+      "id": "5288367",
+      "time": "2026-12-18 06:18:57",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【諾和諾德下一代強效減重注射劑Glemway獲美國批准】諾和諾德（Novo Nordisk A/S）已獲准在美國銷售其下一代減重注射劑Glemway，這為那些希望獲得比其重磅產品Wegovy通常所能達到的更顯著減重效果的患者提供了新的治療選擇。美國食品藥品監督管理局（FDA）於週四宣佈的這一批准，推動了這家丹麥製藥商在未來一年內最為關鍵的戰略舉措之一。諾和諾德必須利用這款新產品與當前該領域的市場領導者——禮來公司的Zepbound展開競爭，同時又不能蠶食Wegovy的現有銷售額。"
+    },
+    {
+      "id": "mkt:01a28614-3eaf-7449-b9ef-2cb5ad6cfaec",
+      "time": "2026-12-18 06:16:43",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "【Vučić elected leader of Serbia's ruling party】Serbia's Serbian Progressive Party unanimously elected Aleksandar Vučić as its new leader at a congress in Belgrade on the 17th. The party-led coalition won 103 of 250 seats in the Oct. 25 snap parliamentary election, falling short of a majority. On Dec. 3, the party said it would not take part in the presidential election scheduled for Dec. 27."
+    },
+    {
+      "id": "5288366",
+      "time": "2026-12-18 06:16:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "諾和諾德稱，計劃 2027 年 1 月初在美國推出 Glemway®，透過 NovoCare®、遠端醫療服務商以及零售藥房渠道上市，產品屆時即可供應。"
+    },
+    {
+      "id": "5288365",
+      "time": "2026-12-18 06:08:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "黑莓預計全年調整後EBITDA 1.71億美元至1.79億美元。預計全年經調整基本每股收益0.25美元至0.26美元，預估0.19美元。第三季度經調整毛利率81.1％，預估78.4％。"
+    },
+    {
+      "id": "mkt:01a2860c-5e1b-7449-b9ef-27b03307f218",
+      "time": "2026-12-18 06:08:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi Civil Defense says the threat in Najran province has passed."
+    },
+    {
+      "id": "5288364",
+      "time": "2026-12-18 06:08:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "黑莓第三季度營收1.637億美元，預估1.516億美元。"
+    },
+    {
+      "id": "mkt:01a28609-7335-7449-b9ef-1ef8b0be968d",
+      "time": "2026-12-18 06:04:55",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "【Trump administration proposes repealing nuclear radiation-protection rule】The DOE on Thursday proposed phasing out a 1994 rule requiring radiation exposure to be kept as low as reasonably achievable, which protects workers on nuclear energy and weapons projects. The move is part of the Trump administration’s broader push to ease regulation and expand nuclear power. Energy Minister Chris Wright said the rule created policy uncertainty and unclear standards for nuclear development, weapons programs and Cold War-era sites. He told Refinitiv the industry had been hampered for 40 years by uncertainty over approvals and regulatory requirements."
+    },
+    {
+      "id": "em:qqyh_mlc:202612183958350048",
+      "time": "2026-12-18 06:03:49",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【週五你需要知道的隔夜全球要聞：美股大漲 英偉達單日市值增加3520億美元 美光科技將回購計劃擴大360億美元 特朗普重申美聯儲應該降息】1、美聯儲哈馬克表示，2027年還需再加息幾次，以遏制持續高企的通脹；2、美聯儲古爾斯比表示，加息步伐取決於通脹降溫速度，預計明年可能至少再加息兩次；3、特朗普重申美聯儲應降低利率表示，美國應該擁有最低的利率。"
+    },
+    {
+      "id": "mkt:01a28608-1cad-7449-b9ef-1699dabc3168",
+      "time": "2026-12-18 06:03:28",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi Civil Defense issues alert over potential danger in the Najran region."
+    },
+    {
+      "id": "5288363",
+      "time": "2026-12-18 06:03:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特民防部門釋出納季蘭地區潛在危險預警。"
+    },
+    {
+      "id": "5288361",
+      "time": "2026-12-18 06:02:38",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【美聯儲明年1月加息25個基點的機率為87.3%】據CME“美聯儲觀察”：美聯儲明年1月維持利率不變的機率為12.7%，加息25個基點的機率為87.3%。美聯儲到明年3月維持利率不變的機率為3.6%，累計加息25個基點的機率為33.6%，累計加息50個基點的機率為62.8%。"
+    },
+    {
+      "id": "5288360",
+      "time": "2026-12-18 06:01:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "澳大利亞審慎監管局（APRA）釋出2026年銀行業壓力測試報告：澳大利亞銀行業系統仍然具有韌性。"
+    },
+    {
+      "id": "5288353",
+      "time": "2026-12-18 05:59:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "週四（12月17日）紐約尾盤，現貨黃金漲1.04%，報3694.69美元/盎司。現貨白銀漲2.31%，報43.4150美元/盎司。COMEX銅期貨漲3.6%，報5.4835美元/磅。"
+    },
+    {
+      "id": "mkt:01a28602-8fa7-7449-b9ef-09ac54ad7c78",
+      "time": "2026-12-18 05:57:24",
+      "tags": [
+        "MKT News",
+        "NFLX.O",
+        "Impact mixed"
+      ],
+      "text": "Netflix has secured exclusive U.S. broadcast rights to the 2030 and 2034 FIFA World Cups."
+    },
+    {
+      "id": "5288350",
+      "time": "2026-12-18 05:56:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "Netflix表示，已獲得世界盃西班牙語轉播權。"
+    },
+    {
+      "id": "em:qqyh_rbyh:202612183958347942",
+      "time": "2026-12-18 05:55:43",
+      "tags": [
+        "央行",
+        "日本央行"
+      ],
+      "text": "【週五（12月18日）重點關注財經事件和經濟資料】①待定日本央行公佈利率決議；②07:30 日本11月核心CPI年率；③08:01 英國12月Gfk消費者信心指數。"
+    },
+    {
+      "id": "5288343",
+      "time": "2026-12-18 05:51:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光已向阿斯麥支付先進光刻裝置的預付款。"
+    },
+    {
+      "id": "mkt:01a285fc-975e-7449-b9ef-01aca40c02d0",
+      "time": "2026-12-18 05:50:53",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "The U.S. energy chief said the ALARA principle requires radiation levels to be kept as low as reasonably achievable, and the adjustment will provide greater certainty for nuclear power development."
+    },
+    {
+      "id": "5288340",
+      "time": "2026-12-18 05:50:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：美國能源部提議逐步取消 ALARA 規則，該規則用於保護核從業者免受輻射傷害。美國能源部負責人稱，ALARA原則要求將輻射水平控制在“合理可行的最低限度”，相關調整將為核電發展提供更多確定性。"
+    },
+    {
+      "id": "mkt:01a285fc-7a12-7449-b9ee-f91133cf1f7e",
+      "time": "2026-12-18 05:50:45",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The DOE proposed phasing out the ALARA rule, which protects nuclear industry workers from radiation exposure."
+    },
+    {
+      "id": "mkt:01a285f8-d7bf-7449-b9ee-f7fc66ab8bc0",
+      "time": "2026-12-18 05:46:47",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "New Zealand's food price index rose 3.2% YoY in November, up from 2.3% previously."
+    },
+    {
+      "id": "mkt:01a285f8-c373-7449-b9ee-e9f23bc45f4b",
+      "time": "2026-12-18 05:46:42",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "New Zealand | Food Price Index (YoY) (Nov) | actual 3.2% | previous 2.3%"
+    },
+    {
+      "id": "5288330",
+      "time": "2026-12-18 05:45:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "紐西蘭11月12個月貿易帳 -85.61億紐元，前值 -75.19億紐元。\n紐西蘭11月進口 87億紐元，前值 97.2億紐元。\n紐西蘭11月貿易帳 -13.41億紐元，前值 -27.72億紐元。\n紐西蘭11月出口 73.6億紐元，前值 69.5億紐元。"
+    },
+    {
+      "id": "mkt:01a285f7-5a38-7449-b9ee-e3d20eb5e90a",
+      "time": "2026-12-18 05:45:09",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "New Zealand imports totaled NZ$8.7 bln in November, versus NZ$9.71 bln previously, revised down from NZ$9.72 bln."
+    },
+    {
+      "id": "mkt:01a285f7-55eb-7449-b9ee-dbb5138ccede",
+      "time": "2026-12-18 05:45:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "New Zealand's food price index rose 0.5% MoM in November, versus a 0.4% decline previously."
+    },
+    {
+      "id": "mkt:01a285f7-54f0-7449-b9ee-d3898bc73bd4",
+      "time": "2026-12-18 05:45:07",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "New Zealand’s November exports totaled NZ$7.36 bln, versus a prior NZ$6.87 bln, revised down from NZ$6.95 bln."
+    },
+    {
+      "id": "mkt:01a285f7-5425-7449-b9ee-cada21a13aa7",
+      "time": "2026-12-18 05:45:07",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "New Zealand's November trade balance was in a NZ$1.341 bln deficit; the prior reading was revised to a NZ$2.84 bln deficit from NZ$2.772 bln."
+    },
+    {
+      "id": "mkt:01a285f7-5311-7449-b9ee-c28f0a10004b",
+      "time": "2026-12-18 05:45:07",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "New Zealand's 12-month trade balance to November was a NZ$8.56 bln deficit, versus a revised NZ$7.54 bln deficit (previously NZ$7.519 bln)."
+    },
+    {
+      "id": "mkt:01a285f7-36d8-7449-b9ee-bf05adae9a2a",
+      "time": "2026-12-18 05:45:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "New Zealand | Exports (Nov) | actual 7359999999.999999B | previous 6950000000B"
+    },
+    {
+      "id": "mkt:01a285f7-3683-7449-b9ee-b23ce3058d28",
+      "time": "2026-12-18 05:45:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "New Zealand | 12-Month Trade Balance (Nov) | actual -8559999999.999999B | previous -7519000000B"
+    },
+    {
+      "id": "mkt:01a285f7-3669-7449-b9ee-ad4d74c6707e",
+      "time": "2026-12-18 05:45:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "New Zealand | Imports (Nov) | actual 8700000000B | previous 9720000000B"
+    },
+    {
+      "id": "mkt:01a285f7-3653-7449-b9ee-a42e7a0e8abd",
+      "time": "2026-12-18 05:45:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "New Zealand | Food Price Index (MoM) (Nov) | actual 0.5% | previous -0.40%"
+    },
+    {
+      "id": "mkt:01a285f7-363f-7449-b9ee-9f14d157dcf2",
+      "time": "2026-12-18 05:45:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "New Zealand | Trade Balance (Nov) | actual -1341000000B | previous -2772000000B"
+    },
+    {
+      "id": "5288319",
+      "time": "2026-12-18 05:42:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "標普：穩定的展望反映了衣索比亞外匯儲備的改善以及正在進行的財政、經濟和貨幣改革。"
+    },
+    {
+      "id": "5288318",
+      "time": "2026-12-18 05:42:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "標普將衣索比亞外幣評級從“SD/SD”上調至“CCC+/C”，展望穩定，此舉系因該國完成債券置換。"
+    },
+    {
+      "id": "5288314",
+      "time": "2026-12-18 05:40:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "穆迪就哥倫比亞評級發表觀點：短期內，持續的高利率可能繼續抑制投資，而經濟增速放緩將制約財政收入增長。"
+    },
+    {
+      "id": "5288312",
+      "time": "2026-12-18 05:39:52",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【摩根士丹利：AI融資熱潮2027年或見頂】據摩根士丹利預計，AI領域的借貸熱潮將在2027年達到新的高峰，但此後這一融資狂潮可能逐漸降溫。摩根士丹利全球債務資本市場主管阿尼什·沙阿表示：“我確實認為，2027年可能非常接近本輪投資週期的峰值。未來仍將有大量投資和融資活動，但到了2028年及以後，我認為市場將不會再以同樣的速度增長。”沙阿表示：“債券發行規模自然會逐漸回落。”他進一步指出：“到了2028年，這些投資將開始產生現金流，因此，企業自身的現金儲備和經營現金流將在整個AI生態系統的融資結構中佔據更大比重。”"
+    },
+    {
+      "id": "mkt:01a285f2-369d-7449-b9ee-96776040c554",
+      "time": "2026-12-18 05:39:32",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "【Morgan Stanley: AI borrowing boom may peak in 2027】Morgan Stanley expects AI borrowing to reach a new peak in 2027 before the financing boom gradually cools. Anish Shah, the bank’s global head of debt capital markets, said 2027 could be near the peak of the investment cycle. Investment and financing activity will remain substantial, but growth is unlikely to continue at the same pace from 2028 onward, with bond issuance gradually declining. As investments begin generating cash flow in 2028, corporate cash reserves and operating cash flow are expected to play a larger role in financing the AI ecosystem."
+    },
+    {
+      "id": "mkt:01a285f2-30f7-7449-b9ee-8908b9f77e47",
+      "time": "2026-12-18 05:39:31",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "MOODY'S: Colombia's fiscal consolidation may be insufficient to significantly slow debt accumulation; risks warrant attention."
+    },
+    {
+      "id": "mkt:01a285f2-0874-7449-b9ee-8748821d474e",
+      "time": "2026-12-18 05:39:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Moody's changed Colombia's outlook to negative from stable and affirmed its Baa3 rating."
+    },
+    {
+      "id": "5288307",
+      "time": "2026-12-18 05:36:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "穆迪：借貸成本上升正進一步限制奈米比亞削減赤字的政策空間。"
+    },
+    {
+      "id": "5288302",
+      "time": "2026-12-18 05:35:09",
+      "tags": [
+        "市場"
+      ],
+      "text": "納斯達克100指數ETF QQQ盤後下跌0.5%。"
+    },
+    {
+      "id": "5288301",
+      "time": "2026-12-18 05:34:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "穆迪將奈米比亞評級展望從正面調整為穩定，並維持其B1評級。"
+    },
+    {
+      "id": "5288300",
+      "time": "2026-12-18 05:34:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "穆迪將哥倫比亞評級展望從穩定下調至負面，並維持其Baa3評級。"
+    },
+    {
+      "id": "mkt:01a285ed-5b0e-7449-b9ee-79e467b3f30a",
+      "time": "2026-12-18 05:34:14",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Alphabet",
+        "Market Themes",
+        "Magnificent 7",
+        "RDDT.N",
+        "Impact bullish"
+      ],
+      "text": "Reddit: Google will continue making payments to the company during the final 120 days of the agreement."
+    },
+    {
+      "id": "5288299",
+      "time": "2026-12-18 05:33:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "Reddit：在協議最後120天期間，谷歌將繼續向該公司付款。"
+    },
+    {
+      "id": "5288298",
+      "time": "2026-12-18 05:33:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "穆迪：維持評級反映了哥倫比亞相對龐大且多元化的經濟、成熟的市場準入渠道以及有利的債務到期結構。"
+    },
+    {
+      "id": "mkt:01a285ec-f60c-7449-b9ee-767bba5724e2",
+      "time": "2026-12-18 05:33:48",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Alphabet",
+        "Market Themes",
+        "Magnificent 7",
+        "RDDT.N",
+        "Impact bearish"
+      ],
+      "text": "Reddit: Its data licensing agreement with Google enters its final 120 days."
+    },
+    {
+      "id": "5288294",
+      "time": "2026-12-18 05:33:25",
+      "tags": [
+        "公司"
+      ],
+      "text": "Reddit：與谷歌的資料許可協議進入最後120天期限。"
+    },
+    {
+      "id": "mkt:01a285ea-1074-7449-b9ee-6efa374cb5b0",
+      "time": "2026-12-18 05:30:38",
+      "tags": [
+        "MKT News",
+        "US10Y",
+        "Impact bearish"
+      ],
+      "text": "Foreign central bank holdings of U.S. Treasury bonds rose $28.767 bln in the week ended Dec. 11, versus a $5.647 bln decline previously."
+    },
+    {
+      "id": "mkt:01a285e9-fb01-7449-b9ee-64b3d5c333b4",
+      "time": "2026-12-18 05:30:33",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | US Treasuries held by Foreign Central Banks (Dec.11) | actual 28767000000B | previous -5647000000B"
+    },
+    {
+      "id": "5288287",
+      "time": "2026-12-18 05:30:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以媒：以色列與德國簽署價值約50億美元防務交易】據以色列媒體報道，以色列國防部17日發表宣告說，以色列與德國簽署了一項總價約50億美元的防務交易，以方將向德國提供精確制導導彈。以方稱，這是以色列“史上規模最大的國防出口交易之一”。報道說，此次防務交易包括兩部分，分別是一項價值約9.55億美元的政府間協議，和一項價值約40億美元的商業合同。報道還說，根據雙方簽署的協議，以色列將向德國提供精確制導地對地導彈和訓練彈，並在德國本土合作建立一條導彈生產線。（新華社）"
+    },
+    {
+      "id": "mkt:01a285e7-b879-7449-b9ee-5ed4f4998c4f",
+      "time": "2026-12-18 05:28:05",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "MU.O",
+        "Impact bearish",
+        "Nasdaq100"
+      ],
+      "text": "【Micron's revenue guidance fails to impress investors; shares fall about 4% after hours】Micron Technology, the largest U.S. memory-chip maker, forecast fiscal second-quarter revenue of about $68 billion, above the $67.3 billion analyst consensus but below some estimates topping $70 billion. Adjusted EPS is expected to reach about $43.50, versus analysts' $42.03 estimate. The guidance failed to satisfy investors after Micron shares tripled this year, as the company faces high expectations to sustain growth amid strong data-center demand and a cyclical memory-chip market. Shares fell as much as 4% after hours."
+    },
+    {
+      "id": "5288281",
+      "time": "2026-12-18 05:25:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：短期內受到影響的是NAND快閃記憶體 而非DRAM。"
+    },
+    {
+      "id": "mkt:01a285e5-5568-7449-b9ee-5689582065a2",
+      "time": "2026-12-18 05:25:28",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Two sources say U.S. immigration authorities plan to step up enforcement in Texas over Christmas, focusing on Houston."
+    },
+    {
+      "id": "5288278",
+      "time": "2026-12-18 05:24:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "【武契奇重任塞爾維亞前進黨主席】塞爾維亞前總統武契奇17日當選塞爾維亞前進黨主席，重掌這一前執政黨。他表示自己對該黨選舉失利擔責，並承諾推進黨內改革。當天，前進黨在塞首都貝爾格萊德召開黨代表大會，以公開表決的方式選舉武契奇接替塞爾維亞前總理武切維奇出任黨主席。武契奇提名武切維奇擔任黨副主席。（新華社）"
+    },
+    {
+      "id": "mkt:01a285e4-b46e-7449-b9ee-4a6c065efba3",
+      "time": "2026-12-18 05:24:47",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "TWO SOURCES SAY: U.S. Immigration and Customs Enforcement plans to step up enforcement in Texas before Democrats take office in January."
+    },
+    {
+      "id": "5288276",
+      "time": "2026-12-18 05:23:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：業績展望受到出口管制及資料中心需求的影響。"
+    },
+    {
+      "id": "mkt:01a285e3-04dc-7449-b9ee-420d43a32ecf",
+      "time": "2026-12-18 05:22:57",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "MU.O",
+        "Impact bullish"
+      ],
+      "text": "Micron Technology expects global NAND flash bit shipments to grow in the low-to-mid-20% range in 2027 and 2028."
+    },
+    {
+      "id": "mkt:01a285e2-4569-7449-b9ee-3c84796fa937",
+      "time": "2026-12-18 05:22:08",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "MU.O",
+        "Impact bearish"
+      ],
+      "text": "Micron Technology (MU.O) expects its NAND bit shipments to grow below the industry average in 2027."
+    },
+    {
+      "id": "mkt:01a285e2-41d4-7449-b9ee-30bba9cb46f1",
+      "time": "2026-12-18 05:22:07",
+      "tags": [
+        "MKT News",
+        "MU.O",
+        "Impact bearish"
+      ],
+      "text": "Micron Technology (MU.O): Demand in the PC and consumer markets has declined."
+    },
+    {
+      "id": "mkt:01a285e1-eb01-7449-b9ee-2b0fcdfa9999",
+      "time": "2026-12-18 05:21:44",
+      "tags": [
+        "MKT News",
+        "MU.O",
+        "Impact bullish"
+      ],
+      "text": "Micron Technology: Total remaining performance obligations were about $172 bln at the end of fiscal Q1."
+    },
+    {
+      "id": "5288271",
+      "time": "2026-12-18 05:21:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "兩名訊息人士透露，美國移民和海關執法局（ICE）計劃在1月民主黨人就職前大幅加強在得克薩斯州的執法力度。"
+    },
+    {
+      "id": "5288270",
+      "time": "2026-12-18 05:21:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "兩名訊息人士透露，美國移民執法部門計劃在聖誕節期間於得克薩斯州加大執法力度，重點針對休斯頓。"
+    },
+    {
+      "id": "mkt:01a285e0-c644-7449-b9ee-243fdaf555c5",
+      "time": "2026-12-18 05:20:29",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "MU.O",
+        "Impact bullish"
+      ],
+      "text": "Micron Technology (MU.O) announced its first custom HBM5 program with a major customer."
+    },
+    {
+      "id": "5288261",
+      "time": "2026-12-18 05:20:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱兩艘油輪在霍爾木茲海峽附近海域發生爆炸】伊朗伊斯蘭革命衛隊海軍當地時間17日表示，在過去幾個小時內，兩艘違規作業的油輪在霍爾木茲海峽以東、海塞卜港以北海域觸雷爆炸。至此，當天在霍爾木茲海峽附近海域遭遇爆炸的油輪總數已達四艘。伊朗伊斯蘭革命衛隊表示，這兩艘油輪由美軍戰鬥機提供掩護，試圖秘密穿越霍爾木茲海峽，然而美軍的空中護航未能阻止其陷入該航道所潛藏的危險之中。（央視新聞）"
+    },
+    {
+      "id": "5288260",
+      "time": "2026-12-18 05:19:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：PC及消費市場需求正在下滑。"
+    },
+    {
+      "id": "5288258",
+      "time": "2026-12-18 05:19:31",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "美光科技：截至第一財季末，剩餘履約義務（RPO）總額約為1720億美元。"
+    },
+    {
+      "id": "mkt:01a285df-d80d-7449-b9ee-1d0900b2455c",
+      "time": "2026-12-18 05:19:28",
+      "tags": [
+        "MKT News",
+        "MU.O",
+        "Impact bearish"
+      ],
+      "text": "Micron Technology (MU.O) extended after-hours losses to 4%."
+    },
+    {
+      "id": "mkt:01a285df-a9f5-7449-b9ee-12054c832402",
+      "time": "2026-12-18 05:19:17",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "MU.O",
+        "Impact bullish"
+      ],
+      "text": "Micron: All calendar 2027 HBM capacity is sold out, with pricing and volumes finalized; HBM4 bit shipments are expected to exceed HBM3E in early 2027."
+    },
+    {
+      "id": "mkt:01a285df-170d-7449-b9ee-0dcbf795e4c8",
+      "time": "2026-12-18 05:18:39",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "MU.O",
+        "Impact bullish"
+      ],
+      "text": "Micron Technology (MU.O) announced its first custom HBM5 project with a major customer."
+    },
+    {
+      "id": "5288256",
+      "time": "2026-12-18 05:18:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：宣佈與一家大型客戶啟動首個定製HBM5專案。"
+    },
+    {
+      "id": "5288255",
+      "time": "2026-12-18 05:18:33",
+      "tags": [
+        "公司",
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "美光科技：2027 自然年 HBM 產品已全部售罄，定價與供貨規模均已確定；預計 HBM4 位元出貨量將在 2027 年初超過 HBM3E。"
+    },
+    {
+      "id": "mkt:01a285de-9566-7449-b9ee-02aa0a9900ab",
+      "time": "2026-12-18 05:18:06",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "MU.O",
+        "Impact bullish",
+        "Nasdaq100"
+      ],
+      "text": "Micron Technology expects the HBM industry's total addressable market to grow twofold YoY in calendar 2027, approaching $200 bln."
+    },
+    {
+      "id": "5288254",
+      "time": "2026-12-18 05:17:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：預計2027財年人工智慧支出將實現數倍增長，並帶來強勁回報。"
+    },
+    {
+      "id": "mkt:01a285dd-b248-7449-b9ed-fe3609f6938a",
+      "time": "2026-12-18 05:17:08",
+      "tags": [
+        "MKT News",
+        "MU.O",
+        "Impact bullish"
+      ],
+      "text": "Micron Technology (MU.O): Board approves a $36 bln increase in its share repurchase program."
+    },
+    {
+      "id": "5288251",
+      "time": "2026-12-18 05:16:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：在HBM領域，預計2027日曆年行業總潛在市場規模（TAM）將同比增長兩倍，接近2000億美元。"
+    },
+    {
+      "id": "5288250",
+      "time": "2026-12-18 05:16:48",
+      "tags": [
+        "市場"
+      ],
+      "text": "【富國銀行下調美光科技評級 缺乏後續利好因素】富國銀行認為，儲存晶片板塊在今年上半年經歷一輪歷史性景氣大漲之後，行業週期性正在迴歸，晶片廠商美光後續利好催化因素已經不多。該行週四將美光評級從增持下調至中性，目標價從 1400 美元大幅下調至 860 美元。美光週三股價報 801.79 美元。按照富國銀行的測算，美光每股盈利峰值將在 2028 年前後達到約 190 美元，新目標價對應市盈率約 4.5 倍。富國銀行分析師喬・夸特羅奇（Joe Quatrochi）在週四研報中表示：“儘管我們認為儲存晶片仍將是計算架構的核心，但它本質上屬於大宗商品類產品，供需格局持續變化，週期屬性會一直存在。”"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612183958338060",
+      "time": "2026-12-18 05:16:41",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【耐克第二季度營收110.2億美元 同比下降11%】耐克第二季度營收110.2億美元，同比下降11%，預估111.1億美元。鞋類收入67.4億美元，同比下降12%，預估67.5億美元；服裝收入35.6億美元，同比下降8.8%，預估35.6億美元；毛利率40.8％，上年同期40.6％；每股收益0.37美元，上年同期0.53美元；庫存74.7億美元，同比下降3.3%，預估74.3億美元；現金及現金等價物56.2億美元，同比下降19%，預估75.6億美元。"
+    },
+    {
+      "id": "mkt:01a285dd-4059-7449-b9ed-f65ae96b0a95",
+      "time": "2026-12-18 05:16:38",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "MU.O"
+      ],
+      "text": "Micron expects its DRAM bit shipments to grow roughly in line with the industry in calendar 2027."
+    },
+    {
+      "id": "mkt:01a285dc-dfe5-7449-b9ed-e81534011f63",
+      "time": "2026-12-18 05:16:14",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "MU.O",
+        "Impact bullish"
+      ],
+      "text": "Micron Technology (MU.O) expects global DRAM industry bit shipments to grow about 27%-29% in 2026 and 21%-23% in both 2027 and 2028."
+    },
+    {
+      "id": "5288249",
+      "time": "2026-12-18 05:16:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "美光科技：預計 2027 自然年公司 NAND 位元出貨量增速低於行業均值。"
+    },
+    {
+      "id": "5288248",
+      "time": "2026-12-18 05:15:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：預計 2027 年及 2028 年，NAND 行業年度位元出貨量增速將落在 20% 偏低至中等區間。"
+    },
+    {
+      "id": "5288247",
+      "time": "2026-12-18 05:15:19",
+      "tags": [
+        "市場"
+      ],
+      "text": "富時A50期指連續夜盤收漲0.57%，報12761點。"
+    },
+    {
+      "id": "5288246",
+      "time": "2026-12-18 05:15:11",
+      "tags": [
+        "公司",
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "【耐克第二季度營收110.2億美元 同比下降11%】耐克第二季度營收110.2億美元，同比下降11%，預估111.1億美元。\n鞋類收入67.4億美元，同比下降12%，預估67.5億美元；\n服裝收入35.6億美元，同比下降8.8%，預估35.6億美元；\n毛利率40.8％，上年同期40.6％；\n每股收益0.37美元，上年同期0.53美元；\n庫存74.7億美元，同比下降3.3%，預估74.3億美元；\n現金及現金等價物56.2億美元，同比下降19%，預估75.6億美元。"
+    },
+    {
+      "id": "5288244",
+      "time": "2026-12-18 05:14:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "美光科技：預計2027 自然年公司 DRAM 位元出貨量增速將和行業水平大體持平。"
+    },
+    {
+      "id": "5288243",
+      "time": "2026-12-18 05:14:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：DRAM 行業位元出貨量 2026 自然年增速處於高 20% 區間，預計 2027 年和 2028 年增速為低 20% 區間。"
+    },
+    {
+      "id": "5288242",
+      "time": "2026-12-18 05:13:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：第一財季資料中心固態硬碟營收接近130億美元，環比增長約30%。"
+    },
+    {
+      "id": "5288241",
+      "time": "2026-12-18 05:13:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：資料中心行業對DRAM的需求預測已高於此前對2027年和2028年的預期。NAND快閃記憶體資料中心需求預測在2028年之前基本保持不變。"
+    },
+    {
+      "id": "5288238",
+      "time": "2026-12-18 05:12:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：預計在 2026 及 2027 自然年，伺服器產品出貨量同比將實現高雙位數百分比增長，同時 DRAM 和 NAND 的儲存容量需求將保持強勁增長。"
+    },
+    {
+      "id": "5288237",
+      "time": "2026-12-18 05:12:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：持續監測出口管制許可、資料中心法規及融資情況，以及影響需求前景的消費市場疲軟狀況。"
+    },
+    {
+      "id": "5288234",
+      "time": "2026-12-18 05:11:39",
+      "tags": [
+        "公司",
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "美光科技：仍預計2027年和2028年供需條件將保持緊張，其中DRAM供應比2026年更緊，NAND供應與2026年相當。"
+    },
+    {
+      "id": "5288233",
+      "time": "2026-12-18 05:11:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：預計上半年資本支出約為240億美元。"
+    },
+    {
+      "id": "5288231",
+      "time": "2026-12-18 05:10:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：預計2027財年下半年的資本支出將高於上半年。"
+    },
+    {
+      "id": "5288230",
+      "time": "2026-12-18 05:09:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：預計第二財季資本支出將與第一財季持平。"
+    },
+    {
+      "id": "5288227",
+      "time": "2026-12-18 05:02:53",
+      "tags": [
+        "公司",
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "美光科技預計第二季度經調整毛利率大約87％，預估85.9％。\n預計第二季度調整後每股收益42.50美元至44.50美元。"
+    },
+    {
+      "id": "5288226",
+      "time": "2026-12-18 05:02:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "美光科技：批准將其股票回購計劃授權額度增加360億美元。"
+    },
+    {
+      "id": "5288225",
+      "time": "2026-12-18 05:02:01",
+      "tags": [
+        "公司",
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "美光預計第二季調整後營收665億至695億美元，市場預估672.6億美元。"
+    },
+    {
+      "id": "5288224",
+      "time": "2026-12-18 05:01:42",
+      "tags": [
+        "公司",
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "美光科技第一季度調整後運營收益531.8億美元，預估516.1億美元。\n第一季度調整後每股收益39.93美元，預估38.38美元。\n第一季度經調整營收636.1億美元，預估621.6億美元。\n第一季度經調整毛利率87％，預估86.4％。"
+    },
+    {
+      "id": "5288223",
+      "time": "2026-12-18 05:01:12",
+      "tags": [
+        "公司",
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "美光科技第一季度營業現金流482.5億美元，預估409.9億美元。"
+    },
+    {
+      "id": "5288222",
+      "time": "2026-12-18 05:00:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "英偉達股價飆升12%，市值增加3520億美元。"
+    },
+    {
+      "id": "5288221",
+      "time": "2026-12-18 05:00:48",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【美股收盤：三大股指集體收漲】道指漲2.21%，標普500指數漲3.19%，納指漲4.16%。Astera Labs Inc漲14.61%，Arm Holdings Plc漲12.77%，羅賓漢漲12.24%，超威半導體漲11.60%。“七姐妹”方面：英偉達漲11.80%，谷歌漲5.07%，微軟漲4.01%，Meta Platforms漲3.81%，亞馬遜漲3.65%，特斯拉漲3.43%，蘋果漲0.57%。"
+    },
+    {
+      "id": "5288220",
+      "time": "2026-12-18 05:00:40",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國2年期國債收益率延續漲勢，當日上行10個基點。"
+    },
+    {
+      "id": "5288219",
+      "time": "2026-12-18 05:00:28",
+      "tags": [
+        "資料"
+      ],
+      "text": "紐西蘭12月消費者信心指數降至95.1。"
+    },
+    {
+      "id": "5288218",
+      "time": "2026-12-18 05:00:03",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【納斯達克中國金龍指數收漲0.35%】AIFU漲13.26%，虎虎科技漲15.57%，萬國資料漲10.48%，世紀互聯漲10.15%，禾賽科技漲9.21%。"
+    },
+    {
+      "id": "5288217",
+      "time": "2026-12-18 04:59:45",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "美國財政部：截至12月16日，美國政府距離41.1萬億美元的借款上限還有4416億美元。"
+    },
+    {
+      "id": "5288216",
+      "time": "2026-12-18 04:57:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國眾議員布萊恩・馬斯特、弗倫奇・希爾向 YouTube 發函，針對平臺美化幫派的內容提出關切。"
+    },
+    {
+      "id": "5288215",
+      "time": "2026-12-18 04:56:19",
+      "tags": [
+        "央行",
+        "市場"
+      ],
+      "text": "【英國央行Mann警告企業提價和員工加薪訴求或加劇通脹】英國央行決策者Catherine Mann表示，明年企業可能上調價格、員工可能要求更大幅度加薪，這一風險將使收緊貨幣政策具備合理性。Mann是四名主張加息的反對者之一。“與2022年相比，企業現在將能源價格上漲等成本增加的更大份額消化在利潤率之中。因此在2027年，企業重建利潤率的程度，將是維持通脹前景的一個重要因素，而這一前景偏向上行。”"
+    },
+    {
+      "id": "5288210",
+      "time": "2026-12-18 04:49:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國會推翻特朗普對“愛潑斯坦檔案”法案的否決】12月17日，美國參議院以壓倒性多數推翻美總統特朗普對一項要求強制公開更多與愛潑斯坦案相關檔案的法案的否決，使法案正式生效。據悉，該法案要求美國政府公佈更多與美國已故富商傑弗裡·愛潑斯坦案有關的檔案。當天稍早前，眾議院以415票贊成、5票反對的結果推翻了特朗普的否決，而參議院以98票贊成、1票反對的結果透過了同樣的決定。隨後，特朗普表示，國會推翻針對“愛潑斯坦檔案”法案的否決，這並不令人意外。（央視）"
+    },
+    {
+      "id": "5288206",
+      "time": "2026-12-18 04:48:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "【為提前大選鋪路 比利時看守政府開始討論修憲宣告】據比利時通訊社17日報道，比利時看守政府首相巴爾特·德韋弗當天表示，政府已開始討論修憲宣告，為可能提前舉行大選鋪路。德韋弗當天在比利時聯邦議會眾議院發言時說，若要打破當前僵局，比利時面臨兩種選擇，要麼組建一個在議會佔多數席位的新政府，要麼重新舉行選舉。他表示，近期各政黨公開發表的言論並未給組建新政府這一選擇增添信心：“如果目前的議席分配無法形成一個能夠繼續執政並採取必要措施的多數派，那麼最終就應由民眾再次作出選擇。”（新華社）"
+    },
+    {
+      "id": "5288190",
+      "time": "2026-12-18 04:40:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海事貿易行動辦公室（UKMTO）：涉事船隻仍在燃燒，4名船員下落不明。"
+    },
+    {
+      "id": "5288189",
+      "time": "2026-12-18 04:40:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海事貿易行動辦公室（UKMTO）：12月16日在吉布提附近遭襲的油輪尚未沉沒。"
+    },
+    {
+      "id": "5288184",
+      "time": "2026-12-18 04:35:45",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美元指數17日下跌】衡量美元對六種主要貨幣的美元指數當天下跌0.54%，在匯市尾市收於106.045。截至紐約匯市尾市，1歐元兌換1.0727美元，高於前一交易日的1.0665美元；1英鎊兌換1.2794美元，高於前一交易日的1.2747美元。1美元兌換161.45日元，低於前一交易日的162.24日元；1美元兌換0.8670瑞士法郎，低於前一交易日的0.8736瑞士法郎；1美元兌換1.4441加元，低於前一交易日的1.4481加元；1美元兌換10.5449瑞典克朗，低於前一交易日的10.6623瑞典克朗。"
+    },
     {
       "id": "5288180",
       "time": "2026-12-18 04:34:21",

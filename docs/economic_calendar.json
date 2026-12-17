@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-18 04:35:28",
+  "updated": "2026-12-18 07:07:34",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
-  "count": 442,
+  "count": 443,
   "history_summary": {
     "cached": 442,
-    "fetched": 0,
+    "fetched": 1,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -18,7 +18,7 @@
       "interval": "this_week",
       "label": "本週",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-      "count": 317,
+      "count": 318,
       "dates": [
         {
           "date": "2026-12-14",
@@ -15315,7 +15315,7 @@
         },
         {
           "date": "2026-12-18",
-          "count": 50,
+          "count": 51,
           "events": [
             {
               "id": "capital:1185420",
@@ -16014,6 +16014,64 @@
               "history_checked_at": "2026-12-06 00:13:43"
             },
             {
+              "id": "capital:1195487",
+              "fid": "1195487",
+              "interval": "this_week",
+              "date": "2026-12-18",
+              "time": "05:30",
+              "datetime": "2026-12-18 05:30:00",
+              "display_time": "12/18 05:30",
+              "country": "美國",
+              "title": "美國至12月11日當週外國央行持有美國國債(億美元)",
+              "importance": 1,
+              "previous": "-56.47",
+              "forecast": "--",
+              "actual": "287.67",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195487",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "12/11",
+                  "actual": "-56.47",
+                  "forecast": "-",
+                  "previous": "-154.74"
+                },
+                {
+                  "date": "12/04",
+                  "actual": "-154.74",
+                  "forecast": "-",
+                  "previous": "-470"
+                },
+                {
+                  "date": "11/28",
+                  "actual": "-470",
+                  "forecast": "-",
+                  "previous": "198.22"
+                },
+                {
+                  "date": "11/20",
+                  "actual": "198.22",
+                  "forecast": "-",
+                  "previous": "-195.11"
+                },
+                {
+                  "date": "11/13",
+                  "actual": "-195.11",
+                  "forecast": "-",
+                  "previous": "-248.97"
+                },
+                {
+                  "date": "11/06",
+                  "actual": "-248.97",
+                  "forecast": "-",
+                  "previous": "-42.5"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-18 07:07:32"
+            },
+            {
               "id": "capital:1179726",
               "fid": "1179726",
               "interval": "this_week",
@@ -16026,8 +16084,8 @@
               "importance": 1,
               "previous": "-75.19",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "-85.6",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179726",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -16084,8 +16142,8 @@
               "importance": 1,
               "previous": "69.5",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "73.6",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179723",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -16142,8 +16200,8 @@
               "importance": 1,
               "previous": "-27.72",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "-13.41",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179725",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -16200,8 +16258,8 @@
               "importance": 1,
               "previous": "97.2",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "87",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179724",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -16258,7 +16316,7 @@
               "importance": 1,
               "previous": "2.3 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "3.2 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190791",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -16316,7 +16374,7 @@
               "importance": 1,
               "previous": "-0.4 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "0.5 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179722",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -41657,6 +41715,64 @@
       "history_checked_at": "2026-12-06 00:13:43"
     },
     {
+      "id": "capital:1195487",
+      "fid": "1195487",
+      "interval": "this_week",
+      "date": "2026-12-18",
+      "time": "05:30",
+      "datetime": "2026-12-18 05:30:00",
+      "display_time": "12/18 05:30",
+      "country": "美國",
+      "title": "美國至12月11日當週外國央行持有美國國債(億美元)",
+      "importance": 1,
+      "previous": "-56.47",
+      "forecast": "--",
+      "actual": "287.67",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195487",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "12/11",
+          "actual": "-56.47",
+          "forecast": "-",
+          "previous": "-154.74"
+        },
+        {
+          "date": "12/04",
+          "actual": "-154.74",
+          "forecast": "-",
+          "previous": "-470"
+        },
+        {
+          "date": "11/28",
+          "actual": "-470",
+          "forecast": "-",
+          "previous": "198.22"
+        },
+        {
+          "date": "11/20",
+          "actual": "198.22",
+          "forecast": "-",
+          "previous": "-195.11"
+        },
+        {
+          "date": "11/13",
+          "actual": "-195.11",
+          "forecast": "-",
+          "previous": "-248.97"
+        },
+        {
+          "date": "11/06",
+          "actual": "-248.97",
+          "forecast": "-",
+          "previous": "-42.5"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-18 07:07:32"
+    },
+    {
       "id": "capital:1179726",
       "fid": "1179726",
       "interval": "this_week",
@@ -41669,8 +41785,8 @@
       "importance": 1,
       "previous": "-75.19",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "-85.6",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179726",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -41727,8 +41843,8 @@
       "importance": 1,
       "previous": "69.5",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "73.6",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179723",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -41785,8 +41901,8 @@
       "importance": 1,
       "previous": "-27.72",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "-13.41",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179725",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -41843,8 +41959,8 @@
       "importance": 1,
       "previous": "97.2",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "87",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179724",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -41901,7 +42017,7 @@
       "importance": 1,
       "previous": "2.3 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "3.2 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190791",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -41959,7 +42075,7 @@
       "importance": 1,
       "previous": "-0.4 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "0.5 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179722",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
