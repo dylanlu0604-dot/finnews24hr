@@ -1,7 +1,34 @@
 {
   "date": "2026-12-17",
-  "count": 714,
+  "count": 717,
   "items": [
+    {
+      "id": "mkt:01a281c9-9727-7449-b9cf-56900576eb7a",
+      "time": "2026-12-17 10:16:41",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Two films set for 2027 Lunar New Year release】As of Dec. 17, two films have been scheduled for release during China’s 2027 Lunar New Year holiday, according to Lighthouse Pro: The Wandering Earth 3 (Part One) and A Happy Encounter."
+    },
+    {
+      "id": "5286073",
+      "time": "2026-12-17 10:15:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2部影片定檔2027春節檔】據燈塔專業版，截至12月17日，已有2部影片定檔2027年春節檔，分別為《流浪地球3（上）》《人逢喜事》。"
+    },
+    {
+      "id": "5286072",
+      "time": "2026-12-17 10:14:11",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "歐洲斯托克50指數期貨上漲1.0%，德國DAX指數期貨上漲1.0%，英國富時指數期貨上漲0.3%。"
+    },
     {
       "id": "5286066",
       "time": "2026-12-17 10:14:04",
