@@ -1,7 +1,88 @@
 {
   "date": "2026-12-18",
-  "count": 342,
+  "count": 351,
   "items": [
+    {
+      "id": "mkt:01a285a2-6345-7449-b9ec-c77f4c7be963",
+      "time": "2026-12-18 04:12:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said it would be great if Secretary of State Rubio and Vice President Vance ran as a ticket."
+    },
+    {
+      "id": "mkt:01a285a2-5d5e-7449-b9ec-bd1e6112d67c",
+      "time": "2026-12-18 04:12:19",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "DXY",
+        "Impact bearish",
+        "XAUUSD",
+        "Impact bullish",
+        "US10Y"
+      ],
+      "text": "【Trump says he is disappointed with Warsh's performance so far】The U.S. should have the lowest interest rates, Trump said. If the Fed starts cutting rates, the U.S. will quickly begin paying down its debt, though he said he was unsure whether the Fed could do so. He said he was disappointed with Warsh's performance as Fed chair so far, calling the central bank highly politicized."
+    },
+    {
+      "id": "5288147",
+      "time": "2026-12-18 04:11:48",
+      "tags": [
+        "市場"
+      ],
+      "text": "【費城半導體指數日內漲8%】費城半導體指數日內漲8.01%，現報10120.02點。英偉達漲12.25%，博通漲7.39%，美光漲5.55%，英特爾漲8.30%，AMD漲10.77%，高通漲5.67%，臺積電漲6.88%，阿斯麥漲4.81%。"
+    },
+    {
+      "id": "5288146",
+      "time": "2026-12-18 04:11:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：，如果美國國務卿魯比奧和美國副總統萬斯搭檔參選，那將非常棒。"
+    },
+    {
+      "id": "5288145",
+      "time": "2026-12-18 04:11:12",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "美國投資公司協會（ICI）資料顯示，美國貨幣市場基金資產降至8.07萬億美元。"
+    },
+    {
+      "id": "5288143",
+      "time": "2026-12-18 04:10:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：共和黨沒有站出來支援盧特尼克。"
+    },
+    {
+      "id": "5288141",
+      "time": "2026-12-18 04:09:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：從我聽到的訊息來看，美國商務部長盧特尼克今天表現非常出色。"
+    },
+    {
+      "id": "mkt:01a2859f-ddd3-7449-b9ec-b34aabefcb47",
+      "time": "2026-12-18 04:09:36",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: I don't think Lutnick needs to be pardoned."
+    },
+    {
+      "id": "5288140",
+      "time": "2026-12-18 04:09:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，他認為自己不必赦免盧特尼克。"
+    },
     {
       "id": "5288139",
       "time": "2026-12-18 04:08:51",
