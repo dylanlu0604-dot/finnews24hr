@@ -1,7 +1,108 @@
 {
-  "updated": "2026-12-17 10:26:23",
-  "count": 5269,
+  "updated": "2026-12-17 10:30:21",
+  "count": 5280,
   "items": [
+    {
+      "id": "5286151",
+      "time": "2026-12-17 10:29:43",
+      "tags": [
+        "市場"
+      ],
+      "text": "軟銀股價一度上漲5.6%，此前訊息稱OpenAI高管考慮明年春季IPO。"
+    },
+    {
+      "id": "mkt:01a281d5-84a6-7449-b9cf-9767e1dc7b3e",
+      "time": "2026-12-17 10:29:43",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "600468.SS",
+        "Impact bullish",
+        "688776.SS",
+        "002935.SZ"
+      ],
+      "text": "China’s A-share controlled nuclear fusion stocks rallied, with Baili Electric limit-up. Guoguang Electric, Sun Create Electronics, Shenzhen Sanda A, Focuslight Technology and Jingye Intelligent also rose."
+    },
+    {
+      "id": "5286150",
+      "time": "2026-12-17 10:29:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "【商務部辦公廳關於公佈綠色消費試點單位名單的通知】為深入貫徹黨的二十大和二十屆歷次全會精神，落實《商務部等9部門關於實施綠色消費推進行動的通知》和《商務部辦公廳關於開展綠色消費試點工作的通知》，在各地推薦的基礎上，經專家評審並向社會公示，確定綠色消費試點單位36個。開展綠色消費試點是推動發展方式和消費模式綠色轉型、促進綠色消費的重要舉措。各試點單位要緊扣綠色消費推進行動部署，聚焦豐富綠色產品供給、提升綠色服務消費、創新綠色消費模式、推動綠色迴圈回收、最佳化綠色消費環境、夯實綠色消費基礎等重點任務，因地制宜探索政策創新、制度創新和模式創新，形成一批小切口、易操作、可複製、可推廣的實踐經驗，健全綠色消費激勵機制，促進綠色消費。（商務部）"
+    },
+    {
+      "id": "mkt:01a281d5-03ab-7449-b9cf-8f3f378e7794",
+      "time": "2026-12-17 10:29:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【MOFCOM Announces 36 Green Consumption Pilot Units】MOFCOM has designated 36 green consumption pilot units following expert review and public consultation. The pilots will explore policy, institutional and business-model innovations to expand green product and service offerings, promote recycling and strengthen incentives for green consumption."
+    },
+    {
+      "id": "5286149",
+      "time": "2026-12-17 10:28:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "【燦芯股份推出高速PSRAM介面控制器IP】12月17日，燦芯股份宣佈推出xSPI PSRAM控制器IP。該IP全面支援8位/16位Xccela、Hyperbus規範的PSRAM，亦可以相容xSPI介面NOR Flash/ NAND Flash/EEPROM，為可穿戴裝置、物聯網、機器視覺裝置、端側AI、智慧家居、智慧醫療及智慧工廠等應用場景的SoC晶片，提供高效能、低功耗、高價效比、低引腳數的記憶體介面解決方案。"
+    },
+    {
+      "id": "mkt:01a281d3-b300-7449-b9cf-842f64b85fc8",
+      "time": "2026-12-17 10:27:44",
+      "tags": [
+        "MKT News",
+        "300750.SZ",
+        "Impact bullish"
+      ],
+      "text": "On Dec. 17, Sodium Innovation Energy said it and CATL had jointly won a tender for a 100-MW/200-MWh grid-side energy storage project."
+    },
+    {
+      "id": "5286142",
+      "time": "2026-12-17 10:27:36",
+      "tags": [
+        "市場"
+      ],
+      "text": "【可控核聚變板塊短線拉昇，百利電氣漲停】可控核聚變板塊短線拉昇，百利電氣漲停，國光電氣、四創電子、深桑達A、炬光科技、景業智慧跟漲。"
+    },
+    {
+      "id": "5286141",
+      "time": "2026-12-17 10:26:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "【阿里Qoder獲評Forrester AI Coding報告領導者，斬獲11項最高分】12月17日，國際研究與諮詢機構Forrester釋出AI Coding領域行業報告《The Forrester Wave™：Agentic Development Platforms，Q4 2026》。憑藉智慧體平臺Qoder領先的產品能力，阿里進入全球領導者陣營，是唯一進入該陣營的中國廠商。"
+    },
+    {
+      "id": "5286139",
+      "time": "2026-12-17 10:26:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "【鈉創新能源聯合寧德時代中標100MW/200MWh電網側新型儲能專案】據鈉創新能源訊息，近日，鈉創新能源聯合寧德時代中標100MW/200MWh電網側新型儲能專案。"
+    },
+    {
+      "id": "5286134",
+      "time": "2026-12-17 10:26:26",
+      "tags": [
+        "行業",
+        "其他"
+      ],
+      "text": "【2名主播用直播打賞洗錢上千萬，雙雙獲刑】12月17日，最高人民法院釋出依法懲處洗錢犯罪典型案例。其中，網路主播李某某、王某，明知於某（另案處理）充值至平臺用於網路直播打賞或轉賬至二人銀行賬戶的資金，系非法集資所得，仍分別接受於某打賞2900餘萬元及轉賬40餘萬元、打賞1400餘萬元及轉賬20萬元，並透過銀行轉賬、微信紅包等形式分別向於某迴流資金900餘萬元、500餘萬元。法院認定被告人李某某犯洗錢罪，判處有期徒刑四年六個月，並處罰金人民幣十五萬元；被告人王某犯洗錢罪，判處有期徒刑三年一個月，並處罰金人民幣十萬元。"
+    },
+    {
+      "id": "mkt:01a281d2-7e66-7449-b9cf-79350389eee4",
+      "time": "2026-12-17 10:26:25",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【X Square Robot launches XRZero-G1】X Square Robot launched XRZero-G1 on Dec. 17, a system spanning embodiment-agnostic data collection, automated data quality management, task-specific post-training and cross-embodiment deployment. Built around the portable QUANXTA Zero-G1 data-collection kit, an automated Data Agent and the WALL-OSS-1.0 embodied foundation model, it links human demonstrations to closed-loop execution on physical robots. In tests covering 18 real-world tasks and 740 physical-robot trials, average success rates were 80% for tactile-contact tasks and 63.75% for eight continuous whole-body mobility tasks; desktop tasks across three heterogeneous robot platforms achieved a peak average success rate of 93.3%."
+    },
     {
       "id": "5286122",
       "time": "2026-12-17 10:25:38",
