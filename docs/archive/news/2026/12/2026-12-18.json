@@ -1,7 +1,71 @@
 {
   "date": "2026-12-18",
-  "count": 293,
+  "count": 300,
   "items": [
+    {
+      "id": "5288102",
+      "time": "2026-12-18 03:39:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：國會推翻其對愛潑斯坦檔案法案的否決並不令人意外。"
+    },
+    {
+      "id": "5288101",
+      "time": "2026-12-18 03:39:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽撤銷Air Baltic Corporation的評級。"
+    },
+    {
+      "id": "mkt:01a28583-e62d-7449-b9ec-0a6ab4c9196b",
+      "time": "2026-12-18 03:39:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said Congress’s override of his veto of the Epstein files bill was not surprising."
+    },
+    {
+      "id": "mkt:01a28583-ce99-7449-b9ec-00693ccf7db3",
+      "time": "2026-12-18 03:38:57",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "Companies building products on Claude can now offer zero data retention to eligible customers."
+    },
+    {
+      "id": "5288100",
+      "time": "2026-12-18 03:38:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "Claude：推出企業級前沿安全防護措施，目前處於測試階段，並支援零資料保留。"
+    },
+    {
+      "id": "5288099",
+      "time": "2026-12-18 03:38:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "Claude：基於Claude構建產品的企業現可向符合條件的客戶提供零資料保留選項。"
+    },
+    {
+      "id": "mkt:01a28581-9db0-7449-b9eb-fb5245ef8802",
+      "time": "2026-12-18 03:36:33",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Amazon",
+        "Market Themes",
+        "Magnificent 7",
+        "AMZN.O",
+        "Impact bullish"
+      ],
+      "text": "Amazon (AMZN.O) overturned a $525 million patent infringement verdict on appeal."
+    },
     {
       "id": "5288097",
       "time": "2026-12-18 03:34:49",
