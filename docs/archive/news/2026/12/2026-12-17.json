@@ -1,7 +1,97 @@
 {
   "date": "2026-12-17",
-  "count": 1687,
+  "count": 1696,
   "items": [
+    {
+      "id": "mkt:01a28484-84d6-7449-b9e6-292c9d7e51dd",
+      "time": "2026-12-17 23:00:06",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "U.S. November pending home sales fell 0.6% MoM, versus expectations for a 0.1% decline. October's reading was revised to -4.5% from -4.7%."
+    },
+    {
+      "id": "mkt:01a28484-80a5-7449-b9e6-255a5a260734",
+      "time": "2026-12-17 23:00:05",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "The U.S. pending home sales index was 62.7 in November; the prior reading was revised to 63.1 from 63.0."
+    },
+    {
+      "id": "5287737",
+      "time": "2026-12-17 23:00:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "【夜盤期貨收盤】液化石油氣連續漲4.58%，甲醇連續漲3.16%，苯乙烯連續漲2.95%，PTA連續漲2.91%，乙二醇連續漲2.91%，短纖連續漲2.65%，聚丙烯連續漲2.60%。"
+    },
+    {
+      "id": "mkt:01a28484-6afd-7449-b9e6-1d51b762b0aa",
+      "time": "2026-12-17 23:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Pending Home Sales Index (Nov) | actual 62.7 | previous 63"
+    },
+    {
+      "id": "mkt:01a28484-6ad6-7449-b9e6-131f9dd87037",
+      "time": "2026-12-17 23:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Pending Home Sales Index (MoM) (Nov) | actual -0.6% | consensus -0.1% | previous -4.70%"
+    },
+    {
+      "id": "5287736",
+      "time": "2026-12-17 22:58:41",
+      "tags": [
+        "資料",
+        "央行",
+        "國際"
+      ],
+      "text": "【歐洲央行12月決議要點彙總】\n ①決議結果：歐洲央行加息25個基點，符合預期。歐洲央行幾乎沒有就未來利率路徑提供指引，重申將在每次會議上逐次作出決策。\n\n②關於政策方針：歐洲央行行長拉加德稱歐洲央行目前應繼續採取審慎穩健的政策方針，不應承諾任何特定路徑。難以確定中性利率。\n\n③關於CPI：歐洲央行上調2026年、2027年、2028年CPI預測，預計2029年CPI增長2%。\n\n④關於GDP：歐洲央行上調2026年GDP增速預期，維持2027年GDP增速預期不變，下調2028年GDP增速預期，預計2029年GDP增長1.4%。\n\n⑤關於AI：拉加德稱與人工智慧相關的製造業和服務業正在擴張。消費、人工智慧和公共支出將推動增長。\n\n⑥關於匯率：拉加德稱央行不執著於任何特定匯率。"
+    },
+    {
+      "id": "mkt:01a28482-c4d9-7449-b9e6-0fa2abde263c",
+      "time": "2026-12-17 22:58:11",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100"
+      ],
+      "text": "The S&P 500 extends gains to 2%, while the Nasdaq rises 2.7%."
+    },
+    {
+      "id": "5287735",
+      "time": "2026-12-17 22:56:58",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【馬克龍澤連斯基反駁特朗普涉烏表態】圍繞俄烏停火及和談，美歐一直存在分歧。美國總統特朗普12月15日在二十國集團領導人邁阿密峰會結束後稱，俄羅斯總統希望結束戰爭，但烏克蘭總統不願達成協議。對此，烏克蘭總統澤連斯基和法國總統馬克龍16日分別作出回應。澤連斯基說，特朗普的表態證明他站到了普京總統一邊。馬克龍則表示，如果說有哪個國家渴望和平那就是烏克蘭。(CCTV國際時訊)"
+    },
+    {
+      "id": "5287734",
+      "time": "2026-12-17 22:56:22",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣升破46000美元，日內漲4.66%。"
+    },
     {
       "id": "5287733",
       "time": "2026-12-17 22:55:58",
