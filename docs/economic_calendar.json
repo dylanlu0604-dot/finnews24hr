@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-17 23:49:31",
+  "updated": "2026-12-18 03:25:20",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
-  "count": 441,
+  "count": 442,
   "history_summary": {
     "cached": 441,
-    "fetched": 0,
+    "fetched": 1,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -18,7 +18,7 @@
       "interval": "this_week",
       "label": "本週",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-      "count": 316,
+      "count": 317,
       "dates": [
         {
           "date": "2026-12-14",
@@ -15264,10 +15264,10 @@
               "country": "美國",
               "title": "美國至12月11日當週EIA天然氣庫存(億立方英尺)",
               "importance": 2,
-              "previous": "--",
-              "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "previous": "-230",
+              "forecast": "-420",
+              "actual": "-550",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179719",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -15315,7 +15315,7 @@
         },
         {
           "date": "2026-12-18",
-          "count": 49,
+          "count": 50,
           "events": [
             {
               "id": "capital:1185420",
@@ -15504,8 +15504,8 @@
               "importance": 1,
               "previous": "23",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "20",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195202",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -15561,9 +15561,9 @@
               "title": "美國12月堪薩斯聯儲製造業綜合指數",
               "importance": 1,
               "previous": "18",
-              "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "forecast": "14",
+              "actual": "14",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179720",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -15618,9 +15618,9 @@
               "country": "美國",
               "title": "美國至12月17日4周國債競拍-得標利率",
               "importance": 1,
-              "previous": "-- %",
+              "previous": "4.11 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "4.135 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190658",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -15676,9 +15676,9 @@
               "country": "美國",
               "title": "美國至12月17日4周國債競拍-得標利率配置百分比",
               "importance": 1,
-              "previous": "97.61 %",
+              "previous": "67.44 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "11.97 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195203",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -15734,10 +15734,10 @@
               "country": "美國",
               "title": "美國至12月17日4周國債競拍-投標倍數",
               "importance": 1,
-              "previous": "--",
+              "previous": "2.92",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "2.94",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190659",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -15792,9 +15792,9 @@
               "country": "美國",
               "title": "美國至12月17日8周國債競拍-得標利率",
               "importance": 1,
-              "previous": "-- %",
+              "previous": "4.2 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "4.245 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190661",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -15840,6 +15840,64 @@
               "history_checked_at": "2026-12-06 00:13:43"
             },
             {
+              "id": "capital:1195486",
+              "fid": "1195486",
+              "interval": "this_week",
+              "date": "2026-12-18",
+              "time": "00:30",
+              "datetime": "2026-12-18 00:30:00",
+              "display_time": "12/18 00:30",
+              "country": "美國",
+              "title": "美國至12月17日8周國債競拍-得標利率配置百分比",
+              "importance": 1,
+              "previous": "3.15 %",
+              "forecast": "-- %",
+              "actual": "55.45 %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195486",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "12/11",
+                  "actual": "3.15",
+                  "forecast": "-",
+                  "previous": "17.4"
+                },
+                {
+                  "date": "12/04",
+                  "actual": "17.4",
+                  "forecast": "-",
+                  "previous": "6.12"
+                },
+                {
+                  "date": "11/26",
+                  "actual": "6.12",
+                  "forecast": "-",
+                  "previous": "77.14"
+                },
+                {
+                  "date": "11/20",
+                  "actual": "77.14",
+                  "forecast": "-",
+                  "previous": "6.78"
+                },
+                {
+                  "date": "11/13",
+                  "actual": "6.78",
+                  "forecast": "-",
+                  "previous": "93.38"
+                },
+                {
+                  "date": "11/06",
+                  "actual": "93.38",
+                  "forecast": "-",
+                  "previous": "66.2"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-18 03:25:18"
+            },
+            {
               "id": "capital:1190660",
               "fid": "1190660",
               "interval": "this_week",
@@ -15850,10 +15908,10 @@
               "country": "美國",
               "title": "美國至12月17日8周國債競拍-投標倍數",
               "importance": 1,
-              "previous": "--",
+              "previous": "2.53",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "2.81",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190660",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -40855,10 +40913,10 @@
       "country": "美國",
       "title": "美國至12月11日當週EIA天然氣庫存(億立方英尺)",
       "importance": 2,
-      "previous": "--",
-      "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "previous": "-230",
+      "forecast": "-420",
+      "actual": "-550",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179719",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -41089,8 +41147,8 @@
       "importance": 1,
       "previous": "23",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "20",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195202",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -41146,9 +41204,9 @@
       "title": "美國12月堪薩斯聯儲製造業綜合指數",
       "importance": 1,
       "previous": "18",
-      "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "forecast": "14",
+      "actual": "14",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179720",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -41203,9 +41261,9 @@
       "country": "美國",
       "title": "美國至12月17日4周國債競拍-得標利率",
       "importance": 1,
-      "previous": "-- %",
+      "previous": "4.11 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "4.135 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190658",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -41261,9 +41319,9 @@
       "country": "美國",
       "title": "美國至12月17日4周國債競拍-得標利率配置百分比",
       "importance": 1,
-      "previous": "97.61 %",
+      "previous": "67.44 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "11.97 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195203",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -41319,10 +41377,10 @@
       "country": "美國",
       "title": "美國至12月17日4周國債競拍-投標倍數",
       "importance": 1,
-      "previous": "--",
+      "previous": "2.92",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "2.94",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190659",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -41377,9 +41435,9 @@
       "country": "美國",
       "title": "美國至12月17日8周國債競拍-得標利率",
       "importance": 1,
-      "previous": "-- %",
+      "previous": "4.2 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "4.245 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190661",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -41425,6 +41483,64 @@
       "history_checked_at": "2026-12-06 00:13:43"
     },
     {
+      "id": "capital:1195486",
+      "fid": "1195486",
+      "interval": "this_week",
+      "date": "2026-12-18",
+      "time": "00:30",
+      "datetime": "2026-12-18 00:30:00",
+      "display_time": "12/18 00:30",
+      "country": "美國",
+      "title": "美國至12月17日8周國債競拍-得標利率配置百分比",
+      "importance": 1,
+      "previous": "3.15 %",
+      "forecast": "-- %",
+      "actual": "55.45 %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195486",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "12/11",
+          "actual": "3.15",
+          "forecast": "-",
+          "previous": "17.4"
+        },
+        {
+          "date": "12/04",
+          "actual": "17.4",
+          "forecast": "-",
+          "previous": "6.12"
+        },
+        {
+          "date": "11/26",
+          "actual": "6.12",
+          "forecast": "-",
+          "previous": "77.14"
+        },
+        {
+          "date": "11/20",
+          "actual": "77.14",
+          "forecast": "-",
+          "previous": "6.78"
+        },
+        {
+          "date": "11/13",
+          "actual": "6.78",
+          "forecast": "-",
+          "previous": "93.38"
+        },
+        {
+          "date": "11/06",
+          "actual": "93.38",
+          "forecast": "-",
+          "previous": "66.2"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-18 03:25:18"
+    },
+    {
       "id": "capital:1190660",
       "fid": "1190660",
       "interval": "this_week",
@@ -41435,10 +41551,10 @@
       "country": "美國",
       "title": "美國至12月17日8周國債競拍-投標倍數",
       "importance": 1,
-      "previous": "--",
+      "previous": "2.53",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "2.81",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190660",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
