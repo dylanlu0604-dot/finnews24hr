@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-18 03:54:40",
-  "count": 6228,
+  "updated": "2026-12-18 03:58:20",
+  "count": 6230,
   "items": [
+    {
+      "id": "mkt:01a28593-32fc-7449-b9ec-69e85e68e4a9",
+      "time": "2026-12-18 03:55:45",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "U.S. President Trump said AI guardrails will prevent violations of rules and regulations."
+    },
+    {
+      "id": "mkt:01a28592-ab37-7449-b9ec-63d522ca350a",
+      "time": "2026-12-18 03:55:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Trump to meet Israel's new prime minister Eisenkot in Florida next Tuesday】U.S. President Trump is expected to meet Israel's new Prime Minister Eisenkot at Mar-a-Lago in Florida on Dec. 22, The Hill reported, in their first face-to-face meeting. The brief introductory and working visit is expected to cover Iran, Gaza and Trump's 20-point peace plan, Israel's conflict with Hezbollah, settler violence in the West Bank and Houthi threats. Eisenkot's appointment could offer an opportunity to repair strained U.S.-Israeli ties. Unlike Netanyahu, who has advocated resuming military strikes on Iran as soon as possible, Eisenkot considers Iran a major security concern but says it does not pose an imminent threat."
+    },
     {
       "id": "mkt:01a28590-35f5-7449-b9ec-5df5d4a460a1",
       "time": "2026-12-18 03:52:30",
