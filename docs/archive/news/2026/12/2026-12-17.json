@@ -1,7 +1,72 @@
 {
   "date": "2026-12-17",
-  "count": 722,
+  "count": 729,
   "items": [
+    {
+      "id": "5286122",
+      "time": "2026-12-17 10:25:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "【自變數機器人正式釋出XRZero-G1】12月17日，自變數機器人正式釋出XRZero-G1——一套覆蓋無本體資料採集、自動化質量治理、目標任務後訓練與跨本體部署的完整系統。自變數團隊以行動式QUANXTA Zero-G1採集套件、自動化Data Agent與統一具身基礎模型WALL-OSS-1.0為核心，跑通了從人類日常演示到真機閉環執行的完整鏈路，並在18項真實任務、740次真機評測中給出驗證：觸覺接觸任務平均成功率達80%，三款異構本體桌面任務峰值平均成功率達93.3%，八項連續全身移動任務平均成功率達63.75%。"
+    },
+    {
+      "id": "5286121",
+      "time": "2026-12-17 10:25:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "貝萊德的亞洲私募信貸基金據悉未能在投資延長期間完成任何新交易。"
+    },
+    {
+      "id": "5286118",
+      "time": "2026-12-17 10:24:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "【韓國海關擴大虛擬資產追蹤範圍 將調查替欠稅者代持加密資產的第三方】韓國關稅廳與數字資產交易所聯合協議會（DAXA）舉行會議，討論加強虛擬資產領域非法活動監管及追繳隱匿欠稅資產。韓國關稅廳計劃將虛擬資產追蹤範圍從欠稅者本人擴大至涉嫌協助其透過親屬、熟人等第三方名義隱藏資產的人員，以打擊利用加密資產逃避稅款的行為。"
+    },
+    {
+      "id": "mkt:01a281d0-4e14-7449-b9cf-72cdfe3c048b",
+      "time": "2026-12-17 10:24:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【Japan GPIF CIO says caution on deviations from target asset mix is reasonable】Yusuke Yoshizawa, chief investment officer of Japan’s Government Pension Investment Fund, said it was reasonable to be cautious about deviating from its target allocation of 25% each to domestic and foreign stocks and bonds, signaling opposition to active departures from the mix, Nikkei reported."
+    },
+    {
+      "id": "5286107",
+      "time": "2026-12-17 10:23:52",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "WTI原油突破79美元/桶，日內漲1.36%。"
+    },
+    {
+      "id": "mkt:01a281cf-47cd-7449-b9cf-6a1c1d8b19df",
+      "time": "2026-12-17 10:22:54",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Japan & APAC",
+        "XOM.N",
+        "Impact bullish"
+      ],
+      "text": "【ExxonMobil-led partners approve $14 bln Papua LNG project】ExxonMobil and its partners made a final investment decision on the $13.85 bln Papua LNG project in Papua New Guinea, ending years of delays and paving the way to expand gas supplies to Asia. The project is expected to start production in 2031, producing about 6 million tonnes of LNG a year from two onshore gas fields and using some existing capacity, including infrastructure at ExxonMobil-operated PNG LNG."
+    },
+    {
+      "id": "5286106",
+      "time": "2026-12-17 10:22:46",
+      "tags": [
+        "市場"
+      ],
+      "text": "恒生科技指數扭轉跌勢；最新上漲0.7%至3582.18點。"
+    },
     {
       "id": "mkt:01a281cd-5d7b-7449-b9cf-63338db41c85",
       "time": "2026-12-17 10:20:49",
