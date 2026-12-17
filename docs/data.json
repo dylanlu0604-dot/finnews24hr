@@ -1,7 +1,105 @@
 {
-  "updated": "2026-12-17 10:34:18",
-  "count": 5300,
+  "updated": "2026-12-17 10:38:07",
+  "count": 5310,
   "items": [
+    {
+      "id": "5286179",
+      "time": "2026-12-17 10:36:31",
+      "tags": [
+        "市場"
+      ],
+      "text": "納斯達克100指數期貨漲超1%，標普500指數期貨漲0.59%，道瓊斯指數期貨漲0.31%。"
+    },
+    {
+      "id": "mkt:01a281db-780b-7449-b9cf-c66b90b01e3a",
+      "time": "2026-12-17 10:36:13",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Thailand's industrial confidence index rose to 91.4 in November from 89.9 in October, the Federation of Thai Industries said."
+    },
+    {
+      "id": "5286178",
+      "time": "2026-12-17 10:36:11",
+      "tags": [
+        "資料",
+        "國際"
+      ],
+      "text": "泰國工業聯合會：11月泰國工業信心指數為91.4，10月為89.9。"
+    },
+    {
+      "id": "5286177",
+      "time": "2026-12-17 10:36:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯對烏克蘭東南部發動襲擊，造成20多人受傷。"
+    },
+    {
+      "id": "mkt:01a281db-37a0-7449-b9cf-be0c84ef2e66",
+      "time": "2026-12-17 10:35:57",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bearish"
+      ],
+      "text": "Nikkei: Japan is considering a new annual tax of 27,000 to 87,000 yen on electric and hybrid vehicles."
+    },
+    {
+      "id": "5286176",
+      "time": "2026-12-17 10:35:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本正考慮對電動汽車和混合動力汽車徵收新稅，年稅額在2.7萬日元至8.7萬日元之間。"
+    },
+    {
+      "id": "mkt:01a281db-0840-7449-b9cf-b6bc0b971be6",
+      "time": "2026-12-17 10:35:44",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "ONGC.NS",
+        "RELIANCE.NS",
+        "REP.MC"
+      ],
+      "text": "ONGC: Subsidiary ONGC Videsh signed a contract with Reliance Industries and Repsol for Venezuela’s Carabobo 1 Centro Norte block."
+    },
+    {
+      "id": "mkt:01a281da-3bae-7449-b9cf-ac855a987887",
+      "time": "2026-12-17 10:34:52",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "ONGC.NS",
+        "Impact bullish"
+      ],
+      "text": "ONGC: Partners plan to raise production from 7,000 to 210,000 barrels per day."
+    },
+    {
+      "id": "5286175",
+      "time": "2026-12-17 10:34:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦航空管理局（FAA）提示，美國多個機場可能出現航班停飛或延誤。"
+    },
+    {
+      "id": "5286174",
+      "time": "2026-12-17 10:34:06",
+      "tags": [
+        "公司",
+        "其他",
+        "國際"
+      ],
+      "text": "馬斯克否認有關SpaceX與博通合作自研晶片的報道。"
+    },
     {
       "id": "5286173",
       "time": "2026-12-17 10:33:28",
