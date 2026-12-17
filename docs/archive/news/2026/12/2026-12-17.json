@@ -1,7 +1,162 @@
 {
   "date": "2026-12-17",
-  "count": 613,
+  "count": 631,
   "items": [
+    {
+      "id": "mkt:01a281a7-6e8c-7449-b9ce-905f4a76053e",
+      "time": "2026-12-17 09:39:23",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Australia opposition plans to summon Woolworths executives over cyberattack】Australia’s opposition coalition plans to summon executives from supermarket chain Woolworths to a parliamentary hearing after a major cyberattack disrupted operations and caused shelf shortages during the Christmas shopping period. Liberal senator James Paterson said executives were highly likely to be called to testify, with a hearing expected early next year; no date has been set. Paterson also urged the government to explain why Australian businesses have limited access to advanced AI models from Anthropic and OpenAI, which he said offer tools to identify and fix cybersecurity vulnerabilities."
+    },
+    {
+      "id": "5285875",
+      "time": "2026-12-17 09:38:54",
+      "tags": [
+        "市場"
+      ],
+      "text": "【旅遊及酒店板塊延續調整，西安飲食、峨眉山A 均觸及跌停】旅遊及酒店板塊延續調整，西安飲食、峨眉山A 均觸及跌停，嶺南控股、華僑城A、雲南旅遊跟跌。"
+    },
+    {
+      "id": "5285874",
+      "time": "2026-12-17 09:38:44",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "瀝青連續主力合約日內漲4%，現報4164.00元。"
+    },
+    {
+      "id": "5285873",
+      "time": "2026-12-17 09:38:43",
+      "tags": [
+        "市場"
+      ],
+      "text": "【包裝印刷概念短線拉昇，嘉美包裝漲停】包裝印刷概念短線拉昇，嘉美包裝漲停，上海艾錄、福萊新材、金富科技、佳合科技、柏星龍、宏裕包材等跟漲。"
+    },
+    {
+      "id": "5285872",
+      "time": "2026-12-17 09:38:34",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【液冷伺服器概念震盪走高 淳中科技漲停】早盤液冷伺服器概念震盪走高，淳中科技漲停，日海智慧、同星科技、震安科技、金帝股份、思泉新材跟漲。"
+    },
+    {
+      "id": "5285871",
+      "time": "2026-12-17 09:38:04",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "塑膠連續主力合約日內漲4%，現報7958.00元。"
+    },
+    {
+      "id": "mkt:01a281a6-1315-7449-b9ce-8a3e2cfce623",
+      "time": "2026-12-17 09:37:54",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "688183.SS",
+        "Impact bullish",
+        "688519.SS",
+        "603920.SS"
+      ],
+      "text": "A-share component stocks rose, with Shengyi Electronics up more than 10%. Nan Ya New Material, Shiyun Circuit, Huazheng New Material, Dongshan Precision and Xingsen Technology also gained."
+    },
+    {
+      "id": "5285870",
+      "time": "2026-12-17 09:37:33",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "液化石油氣連續主力合約日內漲5%，現報5585.00元。"
+    },
+    {
+      "id": "mkt:01a281a5-a18c-7449-b9ce-8752108ae45f",
+      "time": "2026-12-17 09:37:25",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bullish"
+      ],
+      "text": "Japan's Nikkei index rose 2.00% intraday."
+    },
+    {
+      "id": "5285865",
+      "time": "2026-12-17 09:37:17",
+      "tags": [
+        "公司"
+      ],
+      "text": "【協鑫整合等在合肥成立新能源公司】企查查APP顯示，近日，合肥煜辰新能源有限公司成立，經營範圍包含：太陽能熱發電裝備銷售；智慧輸配電及控制裝置銷售；光伏裝置及元器件銷售；電力電子元器件銷售等。企查查股權穿透顯示，該公司由協鑫整合旗下協鑫綠能系統科技有限公司等共同持股。"
+    },
+    {
+      "id": "5285861",
+      "time": "2026-12-17 09:36:54",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "PCB概念股集體拉昇，生益電子漲超10%，南亞新材、協和電子、滬電股份、德福科技、廣合科技漲超5%。"
+    },
+    {
+      "id": "5285860",
+      "time": "2026-12-17 09:36:53",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣升破45000美元，日內漲2.42%。"
+    },
+    {
+      "id": "5285859",
+      "time": "2026-12-17 09:36:48",
+      "tags": [
+        "市場"
+      ],
+      "text": "【港股大模型股拉昇，MINIMAX-W漲超6%】港股大模型股拉昇，MINIMAX-W漲超6%，智譜漲超4%。"
+    },
+    {
+      "id": "5285858",
+      "time": "2026-12-17 09:36:46",
+      "tags": [
+        "市場"
+      ],
+      "text": "LME倫銅日內漲超2.00%，現報11873.500美元/噸。"
+    },
+    {
+      "id": "5285857",
+      "time": "2026-12-17 09:36:33",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【易方達香港推出首對港交所科技100指數每日槓桿(2x)及每日反向(-2x)產品】12月17日，易方達資產管理（香港）有限公司於香港交易所上市兩隻槓桿及反向產品（L&I Products）：易方達（香港）香港交易所科技100指數每日槓桿(2x)產品（程式碼：7225）與易方達（香港）香港交易所科技100指數每日反向(-2x)產品（程式碼：7525）。兩隻產品同日掛牌，為市場首對追蹤香港交易所科技100指數每日表現兩倍的槓桿及反向產品。"
+    },
+    {
+      "id": "5285856",
+      "time": "2026-12-17 09:36:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "【DeepSeek入股具身智慧公司理格萬物】企查查APP顯示，近日，理格萬物（北京）科技有限公司發生工商變更，新增DeepSeek關聯公司杭州深度求索人工智慧基礎技術研究有限公司等為股東，同時註冊資本增至109.09萬元。企查查資訊顯示，該公司成立於2026年9月，經營範圍包含：企業管理諮詢；企業管理；資訊諮詢服務（不含許可類資訊諮詢服務）等。公開資訊顯示，該公司由逐際動力前人形機器人基礎模型負責人俞濤創辦，官方定位“大語言模型＋具身智慧”。"
+    },
+    {
+      "id": "5285855",
+      "time": "2026-12-17 09:35:47",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "瓶片連續主力合約日內漲4%，現報7676.00元。"
+    },
     {
       "id": "mkt:01a281a3-f282-7449-b9ce-7f01ebb227d9",
       "time": "2026-12-17 09:35:34",
@@ -16,6 +171,15 @@
         "002129.SZ"
       ],
       "text": "China’s A-share solar equipment stocks fell, with GCL Integration hitting its daily limit. Tongling Corp, Daqo New Energy, Hongyuan Green Energy, Tongwei and TCL Zhonghuan also declined."
+    },
+    {
+      "id": "5285850",
+      "time": "2026-12-17 09:35:34",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【光伏裝置板塊走低，協鑫整合觸及跌停】光伏裝置板塊走低，協鑫整合觸及跌停，通靈股份、大全能源、弘元綠能、通威股份、TCL中環跟跌。"
     },
     {
       "id": "5285848",
