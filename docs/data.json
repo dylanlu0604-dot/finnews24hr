@@ -1,7 +1,131 @@
 {
-  "updated": "2026-12-17 23:11:57",
-  "count": 5791,
+  "updated": "2026-12-17 23:15:40",
+  "count": 5806,
   "items": [
+    {
+      "id": "5287780",
+      "time": "2026-12-17 23:15:05",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "巴西央行行長加利波洛表示，央行的職責是實現通脹目標。"
+    },
+    {
+      "id": "5287778",
+      "time": "2026-12-17 23:14:29",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【股價兩連板 國光電器回應】Wind資料顯示，截至12月17日收盤，國光電器漲停，股價報12.24元/股，連續2個交易日漲停。對於近期股價大漲，國光電器方面回應稱，近期，以含銅元器件為代表的部分原材料價格回落，有利於降低成本。公司業務主要是2B類的品牌方，主要對接聲學品類的中高階客戶，訂單價格是之前談好的。三四季度是傳統旺季，海外需求整體比較旺盛。（中證金牛座）"
+    },
+    {
+      "id": "5287777",
+      "time": "2026-12-17 23:14:14",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "巴西央行行長加利波洛：央行對財政政策的反應並非機械式的。"
+    },
+    {
+      "id": "mkt:01a28491-49cd-7449-b9e6-8e6591edc383",
+      "time": "2026-12-17 23:14:03",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "002045.SZ",
+        "Impact bullish"
+      ],
+      "text": "【Guoguang Electric responds after two consecutive limit-ups】Guoguang Electric closed at the 10% daily limit for a second straight session on Dec. 17, at 12.24 yuan per share. The company said lower prices for some raw materials, including copper-containing components, are helping reduce costs. It mainly serves mid- to high-end audio clients through brand customers, with order prices agreed in advance. The third and fourth quarters are traditionally peak season, and overseas demand is relatively strong."
+    },
+    {
+      "id": "5287776",
+      "time": "2026-12-17 23:13:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國司法部長布蘭奇和沙夫致信眾議院議長約翰遜，警告愛潑斯坦法案存在“危害”。"
+    },
+    {
+      "id": "mkt:01a28490-6acf-7449-b9e6-8256c662e24c",
+      "time": "2026-12-17 23:13:06",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "The number of U.S. states with declining populations is the highest since 1945."
+    },
+    {
+      "id": "5287775",
+      "time": "2026-12-17 23:12:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "【受高利率影響，美國成屋簽約銷售降至歷史新低】由於高企的抵押貸款利率持續抑制住房需求，美國11月成屋簽約銷售降至歷史新低。美國全國房地產經紀人協會（NAR）週四公佈的資料顯示，11月成屋簽約銷售指數環比下降0.6%，至62.7，為2001年有記錄以來的最低水平。彭博調查的預期中值為簽約銷售基本持平。週四公佈的資料進一步印證了此前一系列資料所反映的情況，即在高融資成本和高房價的雙重壓力下，美國房地產市場陷入僵局。美國全國房地產經紀人協會首席經濟學家勞倫斯·尹在一份宣告中表示：“處於歷史低位的住房可負擔性仍是購房者面臨的主要障礙。近期股市財富縮水也可能抑制部分購房者的購買意願。”"
+    },
+    {
+      "id": "5287774",
+      "time": "2026-12-17 23:12:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國人口減少的州數量創1945年以來最高。"
+    },
+    {
+      "id": "5287773",
+      "time": "2026-12-17 23:12:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "聯合國安理會在以色列致命襲擊事件發生前預定的會議上，一致同意延長戈蘭維和部隊的任務期限。"
+    },
+    {
+      "id": "5287772",
+      "time": "2026-12-17 23:12:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "嘉信理財：預計最早於今日開始恢復對Thinkorswim桌面平臺的訪問。"
+    },
+    {
+      "id": "5287771",
+      "time": "2026-12-17 23:12:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "嘉信理財：作為常規安全監控的一部分，發現了需要進一步審查的活動；在團隊進行評估期間，暫時將 thinkorswim 桌面版下線。"
+    },
+    {
+      "id": "mkt:01a2848f-ecdd-7449-b9e6-79ad9f09e6cc",
+      "time": "2026-12-17 23:12:34",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "【U.S. pending home sales fall to record low as high rates weigh】U.S. pending home sales fell 0.6% MoM in November to 62.7, the lowest since records began in 2001, as high mortgage rates continued to weigh on demand. The median Bloomberg estimate was for sales to be little changed. The data underscore a housing market stalled by high financing costs and home prices. NAR Chief Economist Lawrence Yun said record-low affordability remained the main hurdle for buyers, while recent declines in stock-market wealth may also be discouraging some."
+    },
+    {
+      "id": "5287770",
+      "time": "2026-12-17 23:12:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國地質調查局：印度尼西亞魯滕以北80公里處發生5.1級地震。"
+    },
+    {
+      "id": "5287769",
+      "time": "2026-12-17 23:11:29",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "巴西央行行長：我們不應透過貨幣政策來應對供給衝擊，我們已經非常明確地表示，我們會解決第二輪效應。"
+    },
     {
       "id": "5287768",
       "time": "2026-12-17 23:11:21",
@@ -481,6 +605,16 @@
         "其他"
       ],
       "text": "挪威銀行以4.5%的平均利率分配220億挪威克朗的F類存款。"
+    },
+    {
+      "id": "5287730",
+      "time": "2026-12-17 22:52:56",
+      "tags": [
+        "市場",
+        "央行",
+        "國際"
+      ],
+      "text": "【日本央行利率決議前日元大漲 交易員密切關注匯市干預風險】日元兌美元大幅走強，在日本央行預計將加息之際，交易員神經緊繃，密切關注匯市干預風險。週四紐約早盤，日元兌美元一度上漲0.7%至161.05日元兌1美元，創近一個月來最大盤中漲幅。日本央行即將召開貨幣政策會議，交易員將從中尋找有關2027年進一步加息可能性的線索。據知情人士透露，截至紐約時間上午8時30分，尚無跡象顯示日本當局直接買入日元或進行匯率詢價，即官員致電銀行詢問日元匯率報價。“鑑於當前匯率水平及其對通脹的影響，市場越來越認為日本央行除了鷹派加息之外別無選擇，”TJM駐倫敦外匯銷售及交易董事總經理Neil Jones表示。因此，“紐約早盤出現了一些日元空頭平倉操作。我沒有聽說當局目前採取了任何行動。”"
     },
     {
       "id": "5287729",
