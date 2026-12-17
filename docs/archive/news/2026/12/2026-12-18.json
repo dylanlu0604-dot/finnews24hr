@@ -1,7 +1,102 @@
 {
   "date": "2026-12-18",
-  "count": 561,
+  "count": 570,
   "items": [
+    {
+      "id": "mkt:01a28659-07a2-7449-b9ef-d84a208fe4b5",
+      "time": "2026-12-18 07:31:51",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bullish",
+        "Nikkei 225"
+      ],
+      "text": "Japan's national unadjusted CPI rose 0.5% MoM in November, down from 0.8% in October."
+    },
+    {
+      "id": "mkt:01a28658-f5ec-7449-b9ef-d777fabc3641",
+      "time": "2026-12-18 07:31:46",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Japan | National CPI NSA (MoM) (Nov) | actual 0.5% | previous 0.8%"
+    },
+    {
+      "id": "5288435",
+      "time": "2026-12-18 07:30:54",
+      "tags": [
+        "資料",
+        "國際"
+      ],
+      "text": "日本核心CPI創2025年11月以來最快增速。"
+    },
+    {
+      "id": "5288434",
+      "time": "2026-12-18 07:30:32",
+      "tags": [
+        "資料",
+        "國際"
+      ],
+      "text": "日本11月全國整體消費者物價指數(CPI)較上年同期上升2.5%。日本11月全國核心消費者物價指數(CPI)較上年同期上升2.6%。"
+    },
+    {
+      "id": "mkt:01a28657-79cd-7449-b9ef-cab1174829d4",
+      "time": "2026-12-18 07:30:09",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish"
+      ],
+      "text": "Japan's November core CPI rose 2.6% YoY, in line with expectations and up from 2.2% previously."
+    },
+    {
+      "id": "mkt:01a28657-778a-7449-b9ef-c4aec1e5f10b",
+      "time": "2026-12-18 07:30:08",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish",
+        "Nikkei 225"
+      ],
+      "text": "Japan's national CPI rose 2.5% YoY in November, matching expectations and up from 2.3% previously."
+    },
+    {
+      "id": "mkt:01a28657-5ef6-7449-b9ef-b9dc87ec7da2",
+      "time": "2026-12-18 07:30:02",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Japan | CPI (YoY) (Nov) | actual 2.5% | consensus 2.50% | previous 2.30%"
+    },
+    {
+      "id": "mkt:01a28657-5edf-7449-b9ef-b0874617a877",
+      "time": "2026-12-18 07:30:02",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Japan | Core CPI (YoY) (Nov) | actual 2.6% | consensus 2.60% | previous 2.20%"
+    },
+    {
+      "id": "5288433",
+      "time": "2026-12-18 07:28:43",
+      "tags": [
+        "公司"
+      ],
+      "text": "【瑞思普利C輪累計融資1.5億元】12月17日晚，瑞思普利宣佈完成C3輪融資，融資金額超過6000萬元人民幣，參與投資方為深度智耀、廣州科金和深圳果合。至此，公司已完成C輪累計1.5億元人民幣的融資。"
+    },
     {
       "id": "5288432",
       "time": "2026-12-18 07:27:18",
