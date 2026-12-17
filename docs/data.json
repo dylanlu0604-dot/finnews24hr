@@ -1,7 +1,112 @@
 {
-  "updated": "2026-12-18 04:02:10",
-  "count": 6232,
+  "updated": "2026-12-18 04:05:52",
+  "count": 6243,
   "items": [
+    {
+      "id": "mkt:01a2859b-ef4d-7449-b9ec-88bbea0de5b2",
+      "time": "2026-12-18 04:05:18",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)"
+      ],
+      "text": "U.S. President Trump: I don't know whether the Fed is capable of doing that."
+    },
+    {
+      "id": "5288131",
+      "time": "2026-12-18 04:05:10",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "美國總統特朗普：我對美聯儲非常失望。"
+    },
+    {
+      "id": "5288130",
+      "time": "2026-12-18 04:04:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：受局勢動盪影響醫療器械業務開展，奧林巴斯將退出伊朗市場。"
+    },
+    {
+      "id": "mkt:01a2859b-36a4-7449-b9ec-84f73d845228",
+      "time": "2026-12-18 04:04:31",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "Macro & Rates",
+        "The Fed (FOMC)"
+      ],
+      "text": "U.S. President Trump: If the Fed starts cutting rates, we will quickly begin paying down the debt."
+    },
+    {
+      "id": "5288129",
+      "time": "2026-12-18 04:04:27",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "美國總統特朗普：如果美聯儲開始降息，我們將迅速開始償還債務。"
+    },
+    {
+      "id": "5288128",
+      "time": "2026-12-18 04:03:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：我們應該擁有最低的利率。"
+    },
+    {
+      "id": "mkt:01a2859a-7f0d-7449-b9ec-7ac511b0382a",
+      "time": "2026-12-18 04:03:44",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "The Trump Trade",
+        "DXY",
+        "Impact bearish",
+        "XAUUSD",
+        "Impact bullish",
+        "US10Y"
+      ],
+      "text": "U.S. President Trump: We should have the lowest interest rates."
+    },
+    {
+      "id": "5288127",
+      "time": "2026-12-18 04:03:38",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "美國總統特朗普重申美聯儲應降低利率。"
+    },
+    {
+      "id": "5288126",
+      "time": "2026-12-18 04:03:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普在被問及民主黨控制的國會時表示，他擁有否決權。"
+    },
+    {
+      "id": "mkt:01a28599-d04e-7449-b9ec-74a54b2a0196",
+      "time": "2026-12-18 04:02:59",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Musk: SpaceX shares will be allocated a few days before Christmas."
+    },
+    {
+      "id": "5288123",
+      "time": "2026-12-18 04:02:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "馬斯克：SpaceX股份將在聖誕節前幾天進行分配。"
+    },
     {
       "id": "5288122",
       "time": "2026-12-18 04:01:26",
