@@ -1,7 +1,39 @@
 {
   "date": "2026-12-18",
-  "count": 286,
+  "count": 289,
   "items": [
+    {
+      "id": "mkt:01a2857c-7f2f-7449-b9eb-e58ab1279413",
+      "time": "2026-12-18 03:30:58",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish"
+      ],
+      "text": "WTI crude futures settled at $81.51/bbl, up $3.17, or 4.05%."
+    },
+    {
+      "id": "5288095",
+      "time": "2026-12-18 03:30:58",
+      "tags": [
+        "市場"
+      ],
+      "text": "WTI 1月原油期貨收報81.51美元/桶。NYMEX 1月天然氣期貨收報3.6070美元/百萬英熱單位。NYMEX 1月汽油期貨收報2.4621美元/加侖，NYMEX 1月取暖油期貨收報3.3443美元/加侖。"
+    },
+    {
+      "id": "mkt:01a2857b-d7c2-7449-b9eb-dca8a7b650d3",
+      "time": "2026-12-18 03:30:15",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Yemen’s Houthi forces said Saudi aircraft carried out 144 airstrikes and missile attacks over the past 24 hours in the capital Sanaa and the provinces of Taiz, Lahij, Marib, Saada, Al Bayda, Hodeidah, Al Jawf and Amran. The Saudi-U.S. coalition has launched 8,168 airstrikes and missile attacks since the escalation against Yemen began, they said."
+    },
     {
       "id": "mkt:01a28577-8fdb-7449-b9eb-d4c6901d2100",
       "time": "2026-12-18 03:25:34",
