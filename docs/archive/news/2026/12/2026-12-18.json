@@ -1,7 +1,48 @@
 {
   "date": "2026-12-18",
-  "count": 956,
+  "count": 960,
   "items": [
+    {
+      "id": "5288716",
+      "time": "2026-12-18 10:49:59",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【量子科技概念震盪回升 東信和平漲停】量子科技概念盤中震盪回升，東信和平漲停，必創科技漲超10%，電科網安、三未信安、恆寶股份、神州資訊、長虹美菱跟漲。"
+    },
+    {
+      "id": "5288715",
+      "time": "2026-12-18 10:49:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "【媒體：開源普惠是中國科技發展始終如一的理念】在這場時代浪潮中，中國始終堅持發展和安全並重，踐行“以人為本、向上向善”的理念。提出《全球人工智慧治理倡議》，釋出《人工智慧能力建設普惠計劃》《“人工智慧+”國際合作倡議》，支援世界資料組織在北京成立，向東南亞、非洲多國提供低成本智慧基建……一系列紮實行動，助力全球人工智慧治理新秩序從願景走向現實。放眼技術前沿，DeepSeek、通義千問、月之暗面Kimi等多款國產開源模型，使全球創作者和開發者都能迅速進行技術部署和應用開發；縱觀市場圖景，中國生成式人工智慧使用者規模超7億人，催生出豐富多樣的智慧應用場景，讓創新成果成為惠及多方的公共資源。中國不僅實現了自身在人工智慧領域的高質量發展，更回應了世界的期待。中國用行動證明，前沿技術不是某個國家的“專利”，而應更好造福人類社會；現代化不應是少數國家的“獨角戲”，而應是各國共同發展的“大合唱”。（北京日報）"
+    },
+    {
+      "id": "mkt:01a2870c-8186-7449-b9f3-35c601c8fc42",
+      "time": "2026-12-18 10:47:53",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "002017.SZ",
+        "Impact bullish",
+        "002268.SZ",
+        "002368.SZ"
+      ],
+      "text": "China's A-share digital currency stocks rose sharply. Dongxin Heping hit the daily limit, while CETC Cybersecurity, Taiji Computer, Cuiwei, Newtouch Software and Sanwei Sign Security advanced."
+    },
+    {
+      "id": "mkt:01a2870c-5e09-7449-b9f3-2e9f0df0ddf3",
+      "time": "2026-12-18 10:47:44",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Annual Macao single-plate vehicle crossings at Hengqin Port top 3 mln】More than 3 mln crossings by Macao single-plate vehicles were recorded at Hengqin Port through Dec. 17 this year, up 36.4% YoY, the Hengqin border inspection station said. This is the first time annual traffic has exceeded 3 mln since the port opened."
+    },
     {
       "id": "5288714",
       "time": "2026-12-18 10:46:38",
