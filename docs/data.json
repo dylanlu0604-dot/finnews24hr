@@ -1,7 +1,65 @@
 {
-  "updated": "2026-12-19 03:31:07",
-  "count": 7486,
+  "updated": "2026-12-19 03:34:56",
+  "count": 7485,
   "items": [
+    {
+      "id": "5290516",
+      "time": "2026-12-19 03:34:03",
+      "tags": [
+        "市場",
+        "央行",
+        "國際"
+      ],
+      "text": "【美元勢創逾兩年來最長周連漲紀錄】美元週五上漲，勢將連續第八週錄得周漲幅，創逾兩年來最長連漲紀錄。日元基本持平，此前日本央行如預期所料加息25個基點至1.5%，為1995年以來最高水平。Macro Hive策略師Viresh Kanabar表示：“臨近年底，我們仍然看漲美元。現階段沒有理由認為走勢會發生逆轉。”"
+    },
+    {
+      "id": "mkt:01a28aa3-0432-7449-ba0b-52b5e8709132",
+      "time": "2026-12-19 03:31:08",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish"
+      ],
+      "text": "WTI crude futures settled at $81.25/bbl, down 26 cents, or 0.32%."
+    },
+    {
+      "id": "5290515",
+      "time": "2026-12-19 03:30:52",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國原油期貨結算價為每桶81.25美元，下跌26美分，跌幅0.32%。"
+    },
+    {
+      "id": "5290514",
+      "time": "2026-12-19 03:30:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國航空管理部門新AI工具遭舉報 被指增加飛機相撞風險】一名舉報人稱，美國聯邦航空管理局(FAA)匆忙推出一款旨在減少航班延誤的新型人工智慧工具，正在令空中交通管制員感到困惑，並危及航空旅客的安全。據空中交通管理專家Michael Rejent稱，這款名為SMART的工具曾多次出現問題，包括推薦的航線違反氣象警告，或者未遵循適當通訊規程的情況。“直言不諱地說，如果任由SMART系統繼續給空中交通管理流程製造混亂，並迫使空中交通管制員澄清或糾正其指令，從而增加他們的工作量，飛機相撞的風險將大幅上升，” 代表Rejent的Government Accountability Project的律師週五在向美國國會提交的舉報材料中表示。"
+    },
+    {
+      "id": "mkt:01a28aa1-f7c4-7449-ba0b-4a63554ae9db",
+      "time": "2026-12-19 03:30:00",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact mixed",
+        "WTI"
+      ],
+      "text": "【Eight foreign ministers urge efforts to prevent further escalation in Gulf】The foreign ministers of Egypt, Pakistan, Saudi Arabia, Türkiye, France, Germany, Italy and the United Kingdom expressed concern over the conflict involving the United States, Israel and Iran and reaffirmed support for diplomatic efforts to prevent further escalation in the Gulf. They said freedom, continuity and safety of navigation through the Strait of Hormuz and the Bab el-Mandeb Strait, in accordance with international law, are vital."
+    },
+    {
+      "id": "5290513",
+      "time": "2026-12-19 03:29:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際貨幣基金組織根據擴充套件信貸安排向甘比亞撥付約2760萬美元，相關評估由韌性與可持續性信託進行。"
+    },
     {
       "id": "mkt:01a28aa1-3798-7449-ba0b-4523ea092eae",
       "time": "2026-12-19 03:29:10",
@@ -66942,76 +67000,6 @@
         "國際"
       ],
       "text": "沃勒：選舉結果與他預期的“大相徑庭”，未來可能會對美聯儲的任命產生影響。"
-    },
-    {
-      "id": "5275392",
-      "time": "2026-12-12 03:34:40",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事沃勒表示，新資本規則體現了常識性方法。"
-    },
-    {
-      "id": "mkt:01a26699-b503-7aad-9960-2b187ccdd3de",
-      "time": "2026-12-12 03:34:38",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Themes",
-        "The Trump Trade",
-        "Brent",
-        "Impact bullish",
-        "WTI",
-        "XAUUSD"
-      ],
-      "text": "【Report: U.S. bid to restart Iran talks with humanitarian aid rejected by IRGC】The Trump administration recently offered Iran humanitarian aid via the UAE, including $200 mln-$300 mln in U.S.-made medicines funded by Gulf states and additional gasoline, Axios reported, citing two U.S. officials and a regional source familiar with the discussions. The White House hoped the offer would build trust and lead to broader talks on ending the war, but Iran’s Islamic Revolutionary Guard Corps rejected it as insulting, saying Iran could produce its own medicines. The proposal also included a 72-hour pause in Iranian attacks on ships transiting the Strait of Hormuz, while the U.S. would streamline procedures for humanitarian cargo ships entering Iranian ports. The war and U.S. pressure measures have disrupted Iran’s medicine supply chains, with prices for some domestically produced drugs rising fivefold, Axios reported."
-    },
-    {
-      "id": "5275391",
-      "time": "2026-12-12 03:34:28",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事沃勒：透過巴塞爾III資本規則是一個關鍵轉折點。"
-    },
-    {
-      "id": "5275390",
-      "time": "2026-12-12 03:34:06",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總統幕僚長表示，烏克蘭總統澤連斯基與美國總統特朗普的通話已結束。"
-    },
-    {
-      "id": "5275389",
-      "time": "2026-12-12 03:33:59",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "【多個利空刺激國際油價11日早盤大幅下跌 】受市場對伊朗局勢擔憂減弱，國際市場風險資產遭拋售、美元顯著走強和石油需求不振等多重因素影響，國際原油期貨價格在11日早盤大幅下跌，最大跌幅超7%。 資料顯示，紐約商品交易所1月交貨的輕質原油期貨價格一度跌至每桶75.68美元，跌幅達7.6%。2月交貨的倫敦布倫特原油期貨價格最低跌至每桶83.74美元，跌幅為7.14%。 國際能源署11日釋出的月度石油市場報告預計，今年四季度和全年全球日均石油需求將收縮270萬桶，主要市場繼續表現疲軟，石油消費與樂觀的經濟增長預測出現巨大分化。"
-    },
-    {
-      "id": "mkt:01a26697-9a67-7aad-9960-26b4648eeb9a",
-      "time": "2026-12-12 03:32:21",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish"
-      ],
-      "text": "WTI crude futures settled at $77.20/bbl, down $4.71, or 5.75%."
-    },
-    {
-      "id": "5275388",
-      "time": "2026-12-12 03:31:22",
-      "tags": [
-        "市場"
-      ],
-      "text": "WTI 1月原油期貨收報77.20美元/桶。NYMEX 1月天然氣期貨收報3.9710美元/百萬英熱單位。NYMEX 1月汽油期貨收報2.3563美元/加侖，NYMEX 1月取暖油期貨收報3.2193美元/加侖。"
     }
   ]
 }
