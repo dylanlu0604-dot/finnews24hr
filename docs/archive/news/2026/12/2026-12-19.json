@@ -1,7 +1,41 @@
 {
   "date": "2026-12-19",
-  "count": 240,
+  "count": 244,
   "items": [
+    {
+      "id": "5290540",
+      "time": "2026-12-19 03:52:15",
+      "tags": [
+        "市場"
+      ],
+      "text": "【機構：2026 年手機系統晶片漲價，旗艦機型高價或將常態化】Counterpoint Research表示，2026 年智慧手機系統晶片價格走高，旗艦機型更高售價或成常態。全球智慧手機系統晶片出貨量預計 2026 年同比下滑 20%，但晶片價格持續上漲，廠商策略由追求規模轉向優先保障盈利。入門級、中端系統晶片出貨量預計今年各同比下滑約 30%；旗艦晶片出貨量僅下降 3%，出貨佔比升至 39%。"
+    },
+    {
+      "id": "mkt:01a28ab6-113e-7449-ba0b-794f574d5bec",
+      "time": "2026-12-19 03:51:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "South Korea's Lee: Independence is not grounds for an exemption from relocation."
+    },
+    {
+      "id": "5290538",
+      "time": "2026-12-19 03:50:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "劍橋大學表示，已就有關校長克里斯·史密斯行為不當的指控展開調查。"
+    },
+    {
+      "id": "mkt:01a28ab4-ac1e-7449-ba0b-7646b2913be1",
+      "time": "2026-12-19 03:50:25",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's Lee: Will safeguard the Bank of Korea's independence in setting interest rates."
+    },
     {
       "id": "5290536",
       "time": "2026-12-19 03:49:06",

@@ -1,7 +1,41 @@
 {
-  "updated": "2026-12-19 03:49:49",
-  "count": 7453,
+  "updated": "2026-12-19 03:53:34",
+  "count": 7451,
   "items": [
+    {
+      "id": "5290540",
+      "time": "2026-12-19 03:52:15",
+      "tags": [
+        "市場"
+      ],
+      "text": "【機構：2026 年手機系統晶片漲價，旗艦機型高價或將常態化】Counterpoint Research表示，2026 年智慧手機系統晶片價格走高，旗艦機型更高售價或成常態。全球智慧手機系統晶片出貨量預計 2026 年同比下滑 20%，但晶片價格持續上漲，廠商策略由追求規模轉向優先保障盈利。入門級、中端系統晶片出貨量預計今年各同比下滑約 30%；旗艦晶片出貨量僅下降 3%，出貨佔比升至 39%。"
+    },
+    {
+      "id": "mkt:01a28ab6-113e-7449-ba0b-794f574d5bec",
+      "time": "2026-12-19 03:51:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "South Korea's Lee: Independence is not grounds for an exemption from relocation."
+    },
+    {
+      "id": "5290538",
+      "time": "2026-12-19 03:50:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "劍橋大學表示，已就有關校長克里斯·史密斯行為不當的指控展開調查。"
+    },
+    {
+      "id": "mkt:01a28ab4-ac1e-7449-ba0b-7646b2913be1",
+      "time": "2026-12-19 03:50:25",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's Lee: Will safeguard the Bank of Korea's independence in setting interest rates."
+    },
     {
       "id": "5290536",
       "time": "2026-12-19 03:49:06",
@@ -66635,58 +66669,6 @@
         "Impact bearish"
       ],
       "text": "【Iranian Revolutionary Guard says it forced down three U.S. Red Dragon drones】Iran’s Revolutionary Guard said its electronic warfare units used electronic warfare systems to take control of and force down three U.S. Red Dragon one-way attack drones in southern Iran. It warned that violations of Iranian airspace would cross a red line and said it reserved the right to respond."
-    },
-    {
-      "id": "mkt:01a266aa-ce26-7aad-9960-f0bdf7d1f304",
-      "time": "2026-12-12 03:53:19",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bearish"
-      ],
-      "text": "Brent crude futures settled at $84.77 a barrel, down $5.41, or 6%."
-    },
-    {
-      "id": "5275419",
-      "time": "2026-12-12 03:52:51",
-      "tags": [
-        "市場"
-      ],
-      "text": "布倫特原油期貨結算價為每桶84.77美元，下跌5.41美元，跌幅6%。"
-    },
-    {
-      "id": "5275418",
-      "time": "2026-12-12 03:52:45",
-      "tags": [
-        "其他"
-      ],
-      "text": "【英國首相伯納姆否認曾與曼城足球俱樂部所有者會面54次】英國首相伯納姆在社交平臺上發文稱，出於透明度考慮，他已主動公開相關會面記錄，但有關其曾與曼城足球俱樂部所有者會面54次的說法並不準確。此次公開的資訊涉及範圍廣泛，涵蓋其此前擔任大曼徹斯特市長期間履行日常職責所參加的各類會議，遠不限於與曼城俱樂部所有者的接觸。伯納姆呼籲公眾不要僅憑新聞標題作出判斷。"
-    },
-    {
-      "id": "mkt:01a266a9-b0d0-7aad-9960-eb1e4a3c3498",
-      "time": "2026-12-12 03:52:06",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "UK Prime Minister Burnham said claims that he held 54 meetings with Manchester City were “not accurate.”"
-    },
-    {
-      "id": "5275417",
-      "time": "2026-12-12 03:51:36",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國首相伯納姆：有關其與曼城舉行54次會議的說法“並不準確”。"
-    },
-    {
-      "id": "5275416",
-      "time": "2026-12-12 03:50:48",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美國財長貝森特炮轟《紐約時報》，指責其為伊朗政權進行宣傳】美國財長貝森特在社交平臺上發文稱，《紐約時報》正在替伊朗政權開展宣傳活動，卻拒絕報道伊朗伊斯蘭革命衛隊重導彈、輕醫療的政策。幾十年來，伊朗統治階層耗費數十億美元支援恐怖主義活動及發展核計劃，卻忽視民眾的基本生活需求。貝森特強調，儘管美國長期對伊朗實施制裁，但數十年來一直透過廣泛的制裁豁免授權，允許向伊朗出售食品、藥品及醫療器械。伊朗民眾的困境源於該國政府自身的政策取向，而非缺乏人道主義物資供應渠道。貝森特還敦促《紐約時報》更好地利用其龐大的調查報道資源，而非充當伊朗政權的傳聲筒。"
     }
   ]
 }
