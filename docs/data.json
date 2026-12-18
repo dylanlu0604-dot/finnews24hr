@@ -1,7 +1,114 @@
 {
-  "updated": "2026-12-18 08:01:54",
-  "count": 6539,
+  "updated": "2026-12-18 08:05:36",
+  "count": 6550,
   "items": [
+    {
+      "id": "mkt:01a28676-1917-7449-b9f0-750e3a970a35",
+      "time": "2026-12-18 08:03:36",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "The Central Bank of Ireland said risks to the inf outlook are skewed to the upside, primarily due to the ongoing Middle East conflict."
+    },
+    {
+      "id": "mkt:01a28675-f8e4-7449-b9f0-6e67633c73c8",
+      "time": "2026-12-18 08:03:27",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bullish"
+      ],
+      "text": "Ireland’s central bank forecasts GDP growth of 0.2% in 2026, versus a 1.4% contraction forecast in September, and growth of 5.1% in 2027, up from 4.3%. It projects growth of 4.8% in 2028 and 4.7% in 2029."
+    },
+    {
+      "id": "5288486",
+      "time": "2026-12-18 08:03:15",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【中信建投：重新認識射頻電源成長空間】中信建投證券指出，市場已經關注到射頻電源（RF Generator）的國產替代，中信建投證券認為還有兩點預期差：（1）市場關注點目前更多集中於半導體裝置新增投資及新機配套需求，而對射頻電源較強的耗材屬性、持續產生的維修替換需求關注不足；（2）國內相關企業業務進一步向更多型別產品如ESC電源、RPS、DC/Pulsed DC等產品延伸，國產企業未來有望從單品供應商成長為平臺型電源企業。據測算國內半導體制程電源（能量控制系統，含RF）市場規模有望由2025年的約118億元增長至2030年的約342億元、2035年的約617億元。目前國內相關企業單家半導體業務收入仍處於數億元規模，行業仍然有較高的成長天花板。"
+    },
+    {
+      "id": "5288485",
+      "time": "2026-12-18 08:03:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "富力地產：廣州市中級人民法院對公司持有的專案公司股權進行凍結。"
+    },
+    {
+      "id": "5288484",
+      "time": "2026-12-18 08:03:07",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣升破45000美元，日內漲2.43%。"
+    },
+    {
+      "id": "5288483",
+      "time": "2026-12-18 08:02:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "日經225指數、日本東證指數漲幅擴大至1%。"
+    },
+    {
+      "id": "mkt:01a28675-4b8a-7449-b9f0-636921ac3eee",
+      "time": "2026-12-18 08:02:43",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bullish"
+      ],
+      "text": "The Central Bank of Ireland forecasts HICP inflation at 3.4% in 2026, unchanged from September, 3.8% in 2027 versus 3.1% previously, 2.3% in 2028 and 1.9% in 2029."
+    },
+    {
+      "id": "5288482",
+      "time": "2026-12-18 08:02:06",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "日本東證指數早盤上漲1%。"
+    },
+    {
+      "id": "5288481",
+      "time": "2026-12-18 08:01:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國外交大臣米利班德將於週五訪問柏林進行伊朗會談。"
+    },
+    {
+      "id": "mkt:01a28674-8454-7449-b9f0-5d363d5cd4ff",
+      "time": "2026-12-18 08:01:52",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "The UK government said Foreign Secretary Miliband would seek a diplomatic resolution to the Iran conflict and restore safe passage through the Strait of Hormuz."
+    },
+    {
+      "id": "5288480",
+      "time": "2026-12-18 08:01:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國政府：英國米利班德將尋求透過外交途徑解決伊朗衝突，並恢復霍爾木茲海峽的安全航行。"
+    },
     {
       "id": "mkt:01a28674-3671-7449-b9f0-505cb6c27ecc",
       "time": "2026-12-18 08:01:32",
