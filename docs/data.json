@@ -1,7 +1,77 @@
 {
-  "updated": "2026-12-18 08:09:20",
-  "count": 6556,
+  "updated": "2026-12-18 08:13:03",
+  "count": 6563,
   "items": [
+    {
+      "id": "mkt:01a2867e-6d89-7449-b9f0-9a41f6006ecf",
+      "time": "2026-12-18 08:12:42",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "The IMF completed Jordan’s sixth review under its Extended Fund Facility and third review under its Resilience and Sustainability Facility, making about $130 million available under the EFF and $158 million under the RSF."
+    },
+    {
+      "id": "5288492",
+      "time": "2026-12-18 08:11:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際貨幣基金組織：完成對約旦的擴充套件基金安排下的第六次審查以及韌性與可持續性安排下的第三次審查。"
+    },
+    {
+      "id": "5288491",
+      "time": "2026-12-18 08:11:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國人口增速放緩 72年來首次出現移民淨流出】據美國統計局當地時間週四釋出的資料，美國72年來首次出現移民淨流出，即遷出美國的人數超過遷入的人數，導致美國整體人口增長率放緩。長期以來，移民一直有助於抵消生育率下降的影響，但美國總統特朗普過去兩年收緊移民政策，導致被驅逐出境人數增加，也令潛在移民對前往美國望而卻步。美國統計局估算資料顯示，2025年年中至2026年年中，美國人口僅增長了0.15%，移民淨流出28,344人。相比之下，前一年美國人口增長0.52%，當時美國移民淨流入人數達130萬。最新資料顯示，2026年有17個州和哥倫比亞特區出現人口減少。"
+    },
+    {
+      "id": "mkt:01a2867c-de84-7449-b9f0-92b24b36c24a",
+      "time": "2026-12-18 08:10:59",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "002859.SZ",
+        "Impact bullish",
+        "605376.SS",
+        "300285.SZ"
+      ],
+      "text": "【Guojin Securities: Higher-capacitance MLCCs to boost domestic capacitor-materials earnings】Expansion of high-capacitance MLCC capacity by Japanese and South Korean manufacturers creates an opportunity for Chinese materials suppliers to enter premium models, while consumer-grade orders shifting to domestic suppliers could lift volumes of established products, Guojin Securities said. As Chinese capacitor makers take on more mid- to high-capacitance consumer orders, they can reuse validated formulations and increase material purchases as production schedules ramp up. In MLCC materials, the brokerage sees potential for higher sales to overseas customers of Jiemei Technology’s ultra-thin release films, Boqian New Materials’ fine-particle nickel powder and Sinocera’s premium dielectric powders."
+    },
+    {
+      "id": "mkt:01a2867b-d62e-7449-b9f0-8e5e684f2e7a",
+      "time": "2026-12-18 08:09:52",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China Securities: Glufosinate technical market shifts toward sellers, with stronger price upside ahead】China Securities said the 15th Five-Year Plan bars new production permits for pesticides in the restricted category, which includes glufosinate production facilities under the 2024 Industrial Structure Adjustment Guidance Catalogue, constraining new capacity. Demand is growing on adoption of glufosinate-tolerant crops, substitution for herbicides such as glyphosate amid rising resistance, and glufosinate’s cost competitiveness; Brazilian sales of glufosinate-ammonium grew at a 49.2% CAGR in 2021-25. China’s glufosinate operating rate averaged 83.8% in the first 10 months of 2026, while domestic plant inventories have been depleted, shifting the technical market gradually from buyers to sellers and supporting greater price upside."
+    },
+    {
+      "id": "mkt:01a2867b-bc14-7449-b9f0-87e68e4938d4",
+      "time": "2026-12-18 08:09:45",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bullish"
+      ],
+      "text": "Japan's Nikkei index is up 1.00% intraday."
+    },
+    {
+      "id": "em:qqyh_rbyh:202612183958565441",
+      "time": "2026-12-18 08:08:24",
+      "tags": [
+        "央行",
+        "日本央行"
+      ],
+      "text": "【日本央行料將把利率上調至31年來新高 並暗示進一步升息】12月18日路透社報道，日本央行週五料將把指標利率上調至31年來最高水平，並強調繼續推高借貸成本的決心，因日元再次下跌使其面臨跟上美國鷹派步伐的壓力。"
+    },
     {
       "id": "5288490",
       "time": "2026-12-18 08:07:55",
