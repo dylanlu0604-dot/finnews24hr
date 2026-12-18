@@ -1,7 +1,93 @@
 {
-  "updated": "2026-12-18 10:59:05",
-  "count": 6733,
+  "updated": "2026-12-18 11:02:54",
+  "count": 6729,
   "items": [
+    {
+      "id": "mkt:01a28718-5cc6-7449-b9f4-15d5c94da6a5",
+      "time": "2026-12-18 11:00:50",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish",
+        "Nikkei 225"
+      ],
+      "text": "【Bank of Japan raises rates 25 bps as expected, to 31-year high】The Bank of Japan raised its policy rate by 25 bps to 1.5%, the highest in 31 years, in a 7-2 vote at the end of its two-day policy meeting on Friday. The move was in line with expectations and aimed to guard against inflation overshooting its 2% target. The BOJ said it would continue raising rates depending on economic, price and financial developments. Governor Kazuo Ueda is due to hold a news conference at 2:30 p.m. Beijing time."
+    },
+    {
+      "id": "5288748",
+      "time": "2026-12-18 11:00:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本瑞薩電子將收購Aras，收購價22.5億美元。"
+    },
+    {
+      "id": "5288747",
+      "time": "2026-12-18 11:00:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "Boundless Bio獲得納斯達克批准，將與Serapha進行合併。"
+    },
+    {
+      "id": "mkt:01a28717-89ed-7449-b9f4-0c407130925f",
+      "time": "2026-12-18 10:59:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bullish",
+        "Nikkei 225"
+      ],
+      "text": "The Bank of Japan expects financial conditions to remain accommodative even after rate hikes."
+    },
+    {
+      "id": "5288746",
+      "time": "2026-12-18 10:59:54",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【五糧液董事長鄧敏披露產品佈局：堅持第八代五糧液核心定位，加力培育一見傾心】12月18日，五糧液第三十屆12·18共識共建共享大會舉行。五糧液集團(股份)公司黨委書記、董事長鄧敏首次在經銷商大會公開亮相。談及未來的產品佈局策略，鄧敏表示:“目前，我們已經基本形成了五糧液品牌、濃香酒品牌、仙林生態品牌相互補充、協調發展的品牌矩陣。五糧液品牌側重在高度和精度上下功夫，堅持第八代五糧液的核心定位，發揮1618協同互補的產品屬性，加快提升39度的市場份額。”鄧敏還表示:“以經典五糧液、紫氣東來拉昇品牌價值，同時加力培育五糧液·一見傾心。濃香酒品牌側重在廣度和深度上下功夫，重點打造五糧春和尖莊兩個全國性戰略品牌，配齊建強一線營銷隊伍，實施網格化市場深耕，全力推動市場下沉。仙林生態品牌側重向新突破，錨定輕飲、輕養兩條主線，聚焦果酒、露酒兩個賽道，加快拓展新酒飲市場。”（新浪科技）"
+    },
+    {
+      "id": "5288745",
+      "time": "2026-12-18 10:59:34",
+      "tags": [
+        "公司",
+        "其他",
+        "國際"
+      ],
+      "text": "【明治宣佈自2027年2月起上調100種產品出貨價格】12月17日，明治宣佈，自2027年2月起上調100種產品的出貨價格。其中，明治保加利亞原味酸奶LB81、明治益生菌酸奶R-1飲料型等75種酸奶及飲料產品漲幅約為4%至15%；SAVAS乳清蛋白粉、青少年蛋白粉等19種產品漲幅約為6%至29%；速攻元氣果凍系列6種產品漲幅約為3%至5%。"
+    },
+    {
+      "id": "mkt:01a28716-b25e-7449-b9f4-04e0b7c39f06",
+      "time": "2026-12-18 10:59:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish"
+      ],
+      "text": "The Bank of Japan said yen depreciation could push up prices, mainly by raising prices for durable goods."
+    },
+    {
+      "id": "mkt:01a28716-7d84-7449-b9f3-fb0f73eb0a9a",
+      "time": "2026-12-18 10:58:47",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China's most-active coke futures contract fell 2.00% to 2,153 yuan/mt."
+    },
     {
       "id": "5288744",
       "time": "2026-12-18 10:58:04",
@@ -60167,109 +60253,6 @@
         "公司"
       ],
       "text": "【擎天租釋出“三網兩力一機制”機器人生產力服務網路】近日，人形機器人場景應用年會在杭州舉行。擎天租CEO鄧豐在年會上正式釋出“三網兩力一機制”機器人生產力服務網路，連線機器人供給、場景應用與持續運營。其中，“三網”分別為資產網路、履約網路和內容生態網路。鄧豐表示，在三張網路基礎上，擎天租還將面向企業客戶，逐步建設機器人叢集管理與機器人用工管理兩項能力，圍繞多裝置任務協同、執行管理及崗位工作臺賬，為規模化應用提供管理工具。"
-    },
-    {
-      "id": "5273006",
-      "time": "2026-12-11 11:02:18",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "【《“雙百企業”和“科改示範企業”超額利潤分享機制操作指引》印發】國務院國有企業改革領導小組辦公室印發《“雙百企業”和“科改示範企業”超額利潤分享機制操作指引》。《操作指引》的出臺，進一步豐富了國有企業中長期激勵的“政策包”和“工具箱”，有利於指導推動國有企業強化正向激勵、健全市場化經營機制，有利於鼓勵引導國有企業透過做大“蛋糕”、創造增量價值，完善內部分配、實現有效激勵，有利於將激勵資源向企業關鍵崗位、核心人才，特別是科技研發人員傾斜，充分調動其積極性、主動性和創造性，進一步提升國有企業活力和效率，更好實現高質量發展。（國資監）"
-    },
-    {
-      "id": "mkt:01a2630d-24c6-7999-811a-1850381e55c5",
-      "time": "2026-12-11 11:02:15",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【China issues excess-profit-sharing guidelines for 'Double Hundred' and sci-tech reform pilot SOEs】The State Council's leading group office for SOE reform issued operational guidelines on excess-profit-sharing mechanisms for 'Double Hundred' and sci-tech reform demonstration enterprises, expanding the toolkit for medium- and long-term incentives. The guidelines encourage SOEs to strengthen market-based operations and reward value creation, with incentives directed toward key roles and core talent, particularly R&D staff."
-    },
-    {
-      "id": "5273005",
-      "time": "2026-12-11 11:02:08",
-      "tags": [
-        "觀點"
-      ],
-      "text": "【萬聯證券酈彬：統籌近中遠期戰略 制度紅利托舉經濟與市場向新躍升】近日，中央經濟工作會議在北京舉行，系統總結2026年經濟工作，全面部署2027年經濟工作。萬聯證券研究所所長酈彬認為，從12月7日中央政治局會議保持宏觀政策基本穩定的定調，到本次會議進一步形成財政、貨幣、就業、政策協調四條清晰主線，積極有為的政策導向在工具使用與政策協同方式的變化上得到充分體現。會議一體貫通落實年度計劃、五年規劃和長期戰略，全面客觀研判了我國經濟基礎穩、韌性強、後勁足的綜合優勢，為2027年高質量發展指明瞭務實路徑，市場預期有望穩步回暖。就資本市場而言，頂層穩市部署一脈相承，制度紅利持續釋放。酈彬梳理表示，11月27日國務院常務會議提出實施好存量政策、謀劃出臺增量政策，最佳化中央匯金類“平準基金”功能，完善中長期資金入市支援引導政策；12月7日中央政治局會議明確完善資本市場穩市機制，促進資本市場平穩健康發展；本次中央經濟工作會議沿用同一表述，並將資本市場議題納入防風險子項，說明監管高度關注市場平穩執行。預計穩市資金將從階段性託底轉向制度常態，2027年重心將進一步落在類“平準基金”功能最佳化、中長期資金入市與分紅回購約束的制度化落實上。"
-    },
-    {
-      "id": "5273004",
-      "time": "2026-12-11 11:01:56",
-      "tags": [
-        "公司"
-      ],
-      "text": "【阿里巴巴氫離子與中國臨床腫瘤學會達成長期學術合作】近日，阿里巴巴旗下醫學AI平臺“氫離子”宣佈與中國臨床腫瘤學會（CSCO）正式達成長期學術合作。CSCO是中國臨床腫瘤學領域最具權威性的全國性專業學術團體之一，長期致力於推動腫瘤學科發展、促進學術交流、規範臨床診療行為、提升腫瘤防治水平，在醫學內容生產、學術傳播與繼續教育方面具有豐富的專業資源與行業影響力。"
-    },
-    {
-      "id": "mkt:01a2630c-d4b7-7999-811a-14deda140ce0",
-      "time": "2026-12-11 11:01:54",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "The Bank of Korea said foreign investors made a net $370 mln withdrawal from South Korean bonds in November, compared with net investment of $5.61 bln in October."
-    },
-    {
-      "id": "mkt:01a2630c-19fd-7999-811a-0bd881f57658",
-      "time": "2026-12-11 11:01:07",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "The Bank of Korea said foreign investors recorded net outflows of $14.89 bln from South Korean equities in November, versus $19.31 bln in October."
-    },
-    {
-      "id": "5273003",
-      "time": "2026-12-11 11:00:59",
-      "tags": [
-        "其他"
-      ],
-      "text": "【我國新承擔三個國際標準組織技術機構秘書處】從國家標準委瞭解到，我國在國際標準化組織（ISO）和國際電工委員會（IEC）智慧和可持續城市和社群聯合技術委員會框架下，近期成功推動設立資訊通訊技術與數字化、智慧和可持續城市和社群系統、社群方面3個分技術委員會，並由我國承擔秘書處工作；2名中國專家當選分技術委員會主席。這是我國為國際標準組織貢獻中國力量、推動全球智慧城市標準體系建設的重要成果，也意味著中國將在全球智慧城市規則制定中發揮更大作用。"
-    },
-    {
-      "id": "5273002",
-      "time": "2026-12-11 11:00:28",
-      "tags": [
-        "市場"
-      ],
-      "text": "現貨黃金日內跌1%，現報3645.24美元/盎司。"
-    },
-    {
-      "id": "5273001",
-      "time": "2026-12-11 11:00:22",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "韓國央行：11月外國投資者淨賣出韓國股票148.9億美元，10月為淨賣出193.1億美元。"
-    },
-    {
-      "id": "5273000",
-      "time": "2026-12-11 11:00:21",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "PTA連續主力合約日內跌2%，現報5992.00元。"
-    },
-    {
-      "id": "5272999",
-      "time": "2026-12-11 11:00:14",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "泰國SET指數開盤下跌1.1%，報1439.17點。"
-    },
-    {
-      "id": "5272998",
-      "time": "2026-12-11 10:59:39",
-      "tags": [
-        "其他"
-      ],
-      "text": "【環球富盛：給予MINIMAX買入評級 目標價278.0港元】環球富盛釋出關於MINIMAX（00100.HK）的研報，首次覆蓋給予“買入”評級，目標價278港元。開放平臺驅動收入高增，M4模型迭代強化生態。DCF估值支撐目標價，預計2029年盈利轉正，但需關注虧損及稀釋風險。"
     }
   ]
 }
