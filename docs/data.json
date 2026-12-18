@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-19 03:34:56",
-  "count": 7485,
+  "updated": "2026-12-19 03:38:38",
+  "count": 7474,
   "items": [
+    {
+      "id": "5290518",
+      "time": "2026-12-19 03:38:08",
+      "tags": [
+        "觀點"
+      ],
+      "text": "高盛：預計到2027年底，布倫特原油價格將降至每桶70多美元的高位。"
+    },
+    {
+      "id": "5290517",
+      "time": "2026-12-19 03:36:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦通訊委員會審查外國衛星系統在美運營框架。"
+    },
     {
       "id": "5290516",
       "time": "2026-12-19 03:34:03",
@@ -66885,121 +66901,6 @@
         "國際"
       ],
       "text": "惠譽：受人工智慧影響的槓桿貸款集中在面臨近期到期的美國和歐洲槓桿融資借款人中。"
-    },
-    {
-      "id": "mkt:01a2669c-e8ca-7aad-9960-6406b2c8b991",
-      "time": "2026-12-12 03:38:08",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "The U.S. Department of Labor said federal network infrastructure was not breached."
-    },
-    {
-      "id": "mkt:01a2669c-82e5-7aad-9960-58b9078df9e7",
-      "time": "2026-12-12 03:37:42",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "An aide to Ukrainian President Volodymyr Zelenskiy said a call between Zelenskiy and U.S. President Donald Trump has ended."
-    },
-    {
-      "id": "mkt:01a2669c-2752-7aad-9960-57ee1f0d1a65",
-      "time": "2026-12-12 03:37:19",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "Federal Reserve Governor Waller: The Fed’s internal effort to centralize functions is progressing smoothly."
-    },
-    {
-      "id": "mkt:01a2669b-7e0d-7aad-9960-48972121a71e",
-      "time": "2026-12-12 03:36:35",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "Fed Governor Waller: Regional bank reforms are progressing well; most should be completed by the end of 2027."
-    },
-    {
-      "id": "5275398",
-      "time": "2026-12-12 03:36:30",
-      "tags": [
-        "國際"
-      ],
-      "text": "德勤：已向執法部門報告德勤美國網路安全事件，並向監管機構提供通知。"
-    },
-    {
-      "id": "5275397",
-      "time": "2026-12-12 03:36:26",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事沃勒：美聯儲內部職能集中化工作進展順利。"
-    },
-    {
-      "id": "mkt:01a2669b-2ce6-7aad-9960-479e85ced7bf",
-      "time": "2026-12-12 03:36:15",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Fed Governor Waller: When different political forces share control of government, any appointments that can win confirmation must come from the middle of the political spectrum."
-    },
-    {
-      "id": "mkt:01a2669a-e891-7aad-9960-3cffbc0cc598",
-      "time": "2026-12-12 03:35:57",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "Fed Governor Waller: The election result was “very different” from what I expected and could affect future Fed appointments."
-    },
-    {
-      "id": "5275396",
-      "time": "2026-12-12 03:35:46",
-      "tags": [
-        "其他"
-      ],
-      "text": "德勤：網路安全事件未影響任何客戶或客戶系統。"
-    },
-    {
-      "id": "5275395",
-      "time": "2026-12-12 03:35:29",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事沃勒表示，政府內部意見分歧意味著任何獲得透過的任命都必須來自政治光譜的中間派。"
-    },
-    {
-      "id": "mkt:01a2669a-713c-7aad-9960-3548e6f30758",
-      "time": "2026-12-12 03:35:27",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "Federal Reserve Governor Waller: Passage of the Basel III capital rules marks a key turning point. The new rules reflect a common-sense approach."
-    },
-    {
-      "id": "5275394",
-      "time": "2026-12-12 03:35:19",
-      "tags": [
-        "國際"
-      ],
-      "text": "德勤：德勤美國近期發生網路安全事件，涉及內部人員工資記錄的某些個人資訊。"
-    },
-    {
-      "id": "5275393",
-      "time": "2026-12-12 03:35:10",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "沃勒：選舉結果與他預期的“大相徑庭”，未來可能會對美聯儲的任命產生影響。"
     }
   ]
 }
