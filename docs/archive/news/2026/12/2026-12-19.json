@@ -1,7 +1,27 @@
 {
   "date": "2026-12-19",
-  "count": 233,
+  "count": 235,
   "items": [
+    {
+      "id": "5290528",
+      "time": "2026-12-19 03:43:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴西針對BRB的計劃包括由Caixa提供30億雷亞爾貸款。"
+    },
+    {
+      "id": "mkt:01a28aae-2a95-7449-ba0b-6b13e3bc2f75",
+      "time": "2026-12-19 03:43:19",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "Brent crude futures settled at $90.02 a barrel, up 36 cents, or 0.4%."
+    },
     {
       "id": "5290527",
       "time": "2026-12-19 03:41:32",

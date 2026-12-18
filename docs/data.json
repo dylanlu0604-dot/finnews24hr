@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-19 03:42:21",
-  "count": 7461,
+  "updated": "2026-12-19 03:46:05",
+  "count": 7456,
   "items": [
+    {
+      "id": "5290528",
+      "time": "2026-12-19 03:43:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴西針對BRB的計劃包括由Caixa提供30億雷亞爾貸款。"
+    },
+    {
+      "id": "mkt:01a28aae-2a95-7449-ba0b-6b13e3bc2f75",
+      "time": "2026-12-19 03:43:19",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "Brent crude futures settled at $90.02 a barrel, up 36 cents, or 0.4%."
+    },
     {
       "id": "5290527",
       "time": "2026-12-19 03:41:32",
@@ -66698,71 +66718,6 @@
         "The Fed (FOMC)"
       ],
       "text": "Fed Governor Cook: Markets are functioning normally across a broad range of indicators."
-    },
-    {
-      "id": "5275412",
-      "time": "2026-12-12 03:45:55",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事庫克表示，市場正基於廣泛指標正常執行。"
-    },
-    {
-      "id": "5275411",
-      "time": "2026-12-12 03:45:26",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "阿根廷央行今日外匯儲備為496.8億美元。"
-    },
-    {
-      "id": "mkt:01a266a2-869f-7aad-9960-bc1facfb6afb",
-      "time": "2026-12-12 03:44:16",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "Fed Governor Cook: The labor market appears “fairly stable.”"
-    },
-    {
-      "id": "mkt:01a266a2-70f3-7aad-9960-b288c4d3541a",
-      "time": "2026-12-12 03:44:11",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "US Economy"
-      ],
-      "text": "Fed Governor Cook said employment data signals are difficult to interpret and that she is currently focused primarily on the unemployment rate."
-    },
-    {
-      "id": "5275410",
-      "time": "2026-12-12 03:43:29",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事庫克：勞動力市場似乎“相當穩定”。"
-    },
-    {
-      "id": "5275409",
-      "time": "2026-12-12 03:43:26",
-      "tags": [
-        "國際"
-      ],
-      "text": "澤連斯基助手：美國國務卿魯比奧、美國中東問題特使威特科夫和特朗普女婿庫什納參與了通話。"
-    },
-    {
-      "id": "5275408",
-      "time": "2026-12-12 03:43:13",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事庫克：就業資料訊號難以解讀，目前主要關注失業率。"
     }
   ]
 }
