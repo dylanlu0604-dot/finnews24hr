@@ -1,7 +1,175 @@
 # 24HR 財經快訊 - 第 5 部分（共 5 部分）
 
-_更新時間：2026-12-18 17:22:37_
-_本檔包含 1319 則快訊，約 212590 字_
+_更新時間：2026-12-18 22:58:53_
+_本檔包含 1337 則快訊，約 219819 字_
+
+---
+
+### 2026-12-13 21:50:14  #其他
+
+【凍雨＋暴雪！湖南進入低溫雨雪冰凍天氣模式】湖南省氣象臺預計，未來三天，湖南將出現雨雪天氣過程，其中14日晚至16日白天省內大部分地區有凍雨，湘西北局地暴雪；北風加大，局地陣風7～9級。“本次低溫雨雪冰凍天氣過程為13日晚至19日白天，除郴州外，全省13個地市州將先後出現凍雨，整體影響範圍廣、持續時間久、災害強度大。”湖南省氣象臺首席預報員張海介紹。
+
+---
+
+### 2026-12-13 21:49:27  #MKT News
+
+【Foreign press group urges Israel to allow journalists into Gaza】The Foreign Press Association on Monday urged Israel’s new government to honor its commitment to allow full, unrestricted media access to Gaza. The group represents hundreds of journalists based in Israel who work for foreign media.
+
+---
+
+### 2026-12-13 21:45:28  #其他
+
+【哥倫比亞東北部發生無人機襲擊事件 致6名軍人死亡】當地時間12月13日凌晨，哥倫比亞軍方透過社交媒體證實，該國東北部北桑坦德省阿布雷戈市發生一起無人機襲擊事件，造成6名軍人死亡、4名軍人受傷。軍方表示，遇襲軍人當時正在執行保護當地居民安全的軍事任務，傷員已被送醫救治。軍方譴責此次襲擊嚴重侵犯人權、違反國際人道主義法。目前，相關軍事行動仍在進行，軍方正加強當地安全保障，並呼籲民眾透過舉報熱線提供相關線索。（央視新聞）
+
+---
+
+### 2026-12-13 21:45:20  #其他
+
+【黃淮江漢江淮等地有低溫雨雪冰凍 多條高速公路路段受影響】13日，中國氣象局與交通運輸部聯合釋出全國主要公路氣象預報，從12月13日20時至14日20時，甘肅、陝西、四川、湖北、安徽以及青海、西藏、雲南等地部分地區有大到暴雪。受大到暴雪影響的主要路段有京昆高速陝西戶縣—四川廣元段；連霍高速陝西段；滬陝高速皖豫省界境內路段；恩廣高速四川旺蒼境內路段；二廣高速湖北宜城境內路段；包茂高速陝西段；福銀高速鄂陝省界段、陝西段以及寧甘省界段。（央視新聞）
+
+---
+
+### 2026-12-13 21:37:16  #MKT News #Market Regions #Greater China #CSI300 #Impact mixed #SZSE Component #Impact bearish
+
+【China Securities: Market has exited liquidity crisis, but rebound faces test】China Securities (CSC Financial) said the market has moved past the liquidity crisis, but the rebound is entering a validation phase, with range-bound trading likely. Institutional selling pressure remains high on large-cap growth stocks, keeping the style weak. Overseas risks remain the main market threat: U.S. price pressures have yet to ease, data-center investment is shifting from expectations to execution, and AI valuation drivers are changing. For structural opportunities, the firm favors lagging consumer sectors, including services and dividend-yield plays, alongside dividend stocks in utilities, transportation and banks. In technology, it favors domestic computing power and thematic opportunities such as cybersecurity.
+
+---
+
+### 2026-12-13 21:36:37  #MKT News #Market Regions #Emerging Markets
+
+【Wall Street banks see further upside for emerging-market bonds】Emerging-market bonds are poised to outperform developed-market peers for a sixth straight year, with major Wall Street banks forecasting double-digit returns for local-currency debt in 2027. Goldman Sachs expects about 10% returns, while BofA forecasts 11%. Through Friday, emerging-market bonds had returned 3.6% in 2026, versus a 3.4% decline in a comparable developed-market index, according to Bloomberg data. Invesco said resilient growth, contained core inflation, sound external balances and high real policy rates give emerging markets a buffer against external shocks. The sustained outperformance signals a shift in global fixed-income investors’ positioning.
+
+---
+
+### 2026-12-13 21:36:21  #觀點 #國際
+
+【中信建投：市場已經從流動性危機中走出，但反彈進入驗證期】中信建投研報稱，市場已經從流動性危機中走出，但反彈進入驗證期，當前以窄幅震盪為主。機構重倉的大盤成長風格則仍然面臨較大的減倉壓力，總體弱勢。海外擾動仍是當前市場主要風險：美國價格壓力仍未緩解，市場對資料中心建設從預期轉為實際，AI定價邏輯轉變。結構性行情中配置以低位消費（服務消費、消費紅利）和紅利（公用事業、交運、銀行）為核心，科技方向聚焦國產算力，同時關注網路安全等主題性機會。重點關注行業：美容、社服、零售、食品飲料、家電、紡服、水務、燃氣、交運、銀行，主題：華為昇騰鏈、網路安全、量子科技。
+
+---
+
+### 2026-12-13 21:35:50  #國際
+
+【媒體組織呼籲以色列允許記者進入加沙】以色列外國記者協會13日呼籲以色列新一屆政府允許媒體記者自由進入巴勒斯坦加沙地帶採訪。以色列外國記者協會代表數百名駐以色列、為外國媒體工作的記者。該協會13日呼籲以色列新政府兌現承諾，“迅速採取行動，允許媒體全面、不受限制地進入加沙地帶”。（新華社）
+
+---
+
+### 2026-12-13 21:31:12  #MKT News #Market Regions #Europe & UK #DAX #Impact bearish #EURUSD
+
+【German politician: Merz government is making Germany increasingly a party to the Ukraine conflict】BSW founder Sahra Wagenknecht said Chancellor Merz’s government was making Germany increasingly a party to the Ukraine conflict, citing a WDR investigation that said the BND planned to provide Kyiv with coordinates for targets inside Russia and deploy a unit in Ukraine to work with Ukrainian drone and cyberwarfare forces. She said the plans would endanger German citizens.
+
+---
+
+### 2026-12-13 21:25:06  #公司
+
+【工銀安盛人壽董事長王都富：金融資源將有序分流至資本市場與保險市場】記者近日獲悉，在上海舉行的2026首屆復旦大學中國保險創新與投資CEO論壇上，工銀安盛人壽黨委書記、董事長王都富表示，我國金融資產結構長期以銀行體系為主，當下正迎來結構性大調整，金融資源將有序分流至資本市場與保險市場，形成雙向支撐的金融三角結構。保險行業尤其是壽險行業，在補齊養老保障缺口、承接居民財富傳承與穩健增值需求中承擔了重要作用。（上證報）
+
+---
+
+### 2026-12-13 21:24:37  #公司
+
+【中國銀行保險資產管理業協會王毅：行業要持續最佳化資產配置框架 完善投研體系與全流程風控機制】記者近日獲悉，在上海舉行的2026首屆復旦大學中國保險創新與投資CEO論壇上，中國銀行保險資產管理業協會黨委書記、會長王毅表示，行業要持續最佳化資產配置框架，完善投研體系與全流程風控機制，穩步培育長期耐心資本，充分發揮中長期資金穩定資本市場、服務實體經濟的功能。（上證報）
+
+---
+
+### 2026-12-13 21:22:35  #國際
+
+【法國綠黨支援極左翼梅朗雄參選總統】法國綠黨週日宣佈，其黨員投票決定支援極左翼領袖讓-呂克·梅朗雄參加明年總統選舉，法國兩大左翼主要政治力量由此聯手，角逐馬克龍的繼任者。 綠黨黨魁馬琳·通德利耶在投票結果公佈的發言中表示，她將退出競選。 “我退出愛麗捨宮的競選，但不會退出總統議題辯論。”通德利耶說。 梅朗雄所屬的“不屈法國”黨對這份支援表示歡迎。該黨在宣告中稱：“支援梅朗雄參選的聯盟聲勢持續壯大。”
+
+---
+
+### 2026-12-13 21:21:30  #MKT News #Market Regions #Europe & UK #EURUSD #Impact bearish
+
+【French Greens back far-left leader Mélenchon for president】France’s Greens voted on Sunday to back Jean-Luc Mélenchon in next year’s presidential election, bringing together two major left-wing forces. Green leader Marine Tondelier said she would withdraw her own presidential bid. Far-right leader Marine Le Pen leads opinion polls, followed by Mélenchon, center-left candidate Raphaël Glucksmann and center-right candidate David Lisnard, the mayor of Cannes.
+
+---
+
+### 2026-12-13 21:12:12  #公司
+
+【華普微創業板IPO稽核狀態變更為“提交註冊”】深圳市華普微電子股份有限公司創業板IPO稽核狀態變更為“提交註冊”，保薦機構為國泰海通。
+
+---
+
+### 2026-12-13 21:10:32  #國際
+
+以色列尋求法院裁定，阻止 WhatsApp 實施人工智慧相關限制。
+
+---
+
+### 2026-12-13 21:07:58  #MKT News #Market Regions #Greater China
+
+【Yellow River freeze-up begins nine days later than average】The Yellow River’s Inner Mongolia section began freezing on Dec. 13, nine days later than the average date. The freeze-up flow was 635 cubic meters per second, close to the 650-cubic-meter target in this year’s ice-flood control plan. Ice conditions remain generally stable.
+
+---
+
+### 2026-12-13 20:57:57  #其他
+
+【國家糧食和物資儲備局向河南、湖北、湖南調運1.5萬件中央救災物資】12月13日，針對本輪低溫雨雪天氣影響，根據地方救災救助工作需要，按照應急管理部調令，國家糧食和物資儲備局向河南、湖北、湖南調運棉被、棉大衣、溫暖包等1.5萬件中央救災物資，支援當地妥善做好低溫雨雪冰凍災害處置工作，確保災區群眾安全溫暖過冬。（介面新聞）
+
+---
+
+### 2026-12-13 20:55:32  #其他
+
+【農業農村部部署推進應對超強厄爾尼諾奪農業豐收行動】在前期制定印發農業防範應對超強厄爾尼諾預案和工作方案基礎上，農業農村部啟動實施奮戰300天應對超強厄爾尼諾奪農業豐收行動，指導各地以超常規措施做好防範應對準備，以工作的主動性應對災害的不確定性，深入排查隱患，強化監測預警，做好抗災準備，最大程度減輕災害損失。近期，農業農村部分行業制定釋出10個防災減災技術意見，聯合中國氣象局釋出3期凍害和雪災預警資訊，派出14個工作組和科技小分隊一線指導，舉辦“三秋”大講堂、網路培訓班等系列活動，推動落實促壯苗防災害關鍵措施，夯實明年夏季糧油生產基礎，確保“菜籃子”產品穩產保供。
+
+---
+
+### 2026-12-13 20:49:25  #其他
+
+【中國機器狗“上崗”成為雅典警察新夥伴】三隻來自中國的機器狗近日成為希臘首都雅典警察的新夥伴。它們穿行於山坡林地，協助開展山火隱患巡查等工作。這是雅典市政府將中國智慧裝備應用於城市民防工作的一項新嘗試。雅典市政府負責市政警察事務的副市長埃萊妮·宗蒂魯日前接受新華社記者採訪時說，這三隻機器狗購於今年夏季，目前已投入巡邏工作，協助市政警察監測山火易發區域。（環球網）
+
+---
+
+### 2026-12-13 20:45:14  #MKT News #Market Regions #Greater China #CSI300 #Impact bullish #Hang Seng Index
+
+【Huafu Securities' Chen Xing: Central Economic Work Conference signals focus on domestic demand and employment】China’s macro policy will maintain necessary support next year, with greater emphasis on where funds are deployed, policy coordination and results, Huafu Securities chief macro analyst Chen Xing said in a research note. The conference put expanding domestic demand, stabilizing employment and improving livelihoods at the forefront. Its six key signals: maintain a supportive macro policy stance while improving effectiveness; boost household incomes and stabilize investment to support demand; elevate employment priorities and strengthen social protections; accelerate industrial upgrading and rely more on market mechanisms to curb cut-throat competition; focus on absorbing existing housing inventory and orderly risk resolution; and pursue more proactive opening-up while improving the structure and balance of trade.
+
+---
+
+### 2026-12-13 20:44:51  #公司
+
+【昇騰攜手聯盟機構與產業夥伴釋出AI開源開放生態共建倡議，已與90多個主流開源社群深度融合】2026昇騰開源軟體大會近日舉辦，昇騰攜手聯盟機構與產業夥伴舉辦AI開源開放生態共建倡議儀式，聯合產業共同釋出開放智算生態發展報告，並舉行2026昇騰開源啟明獎頒獎儀式。華為副總裁、計算產品線總裁張熙偉在致辭中表示，昇騰將加速原生創新，進一步提升軟體生態易用性，圍繞融合運算元、並行加速、系統穩定性等方面持續構築能力，支撐下一代10T級模型預訓練。同時，昇騰全面擁抱Triton、PyTorch、vLLM、SGLang、verl等三方開源社群，原生共建支撐開發者自主創新。面向未來Agentic AI、Physical AI、自動駕駛等前沿領域持續投入，攜手夥伴抓住新機遇。華為昇騰計算基礎軟體業務總經理李守平在大會現場分享昇騰生態的最新進展與未來規劃。經過一年發展，CANN社群已開源3500多萬行程式碼，外部貢獻佔比超50%，Mind系列積極向主流社群貢獻新技術。昇騰與90多個主流開源社群深度融合，推動生態合作從遷移適配走向原生共建，全面覆蓋從運算元、框架、訓推加速引擎到大模型的軟體生態。（新浪科技）
+
+---
+
+### 2026-12-13 20:40:09  #其他
+
+【超55萬人觀展 第十六屆中國航展落幕】第十六屆中國國際航空航天博覽會13日在廣東珠海落幕，本屆中國航展簽訂總值約2980億元人民幣合作協議，主展區吸引55.4萬人參觀。第十六屆中國航展執委會提供的資料顯示，在為期七天的展覽中，共有來自50個國家和地區的1146家企業參展，參展飛機超250架，現役艦艇及先進船舶實裝約10艘，地面武器裝備超100輛（套），舉辦各類會議論壇活動254場。本屆中國航展緊扣低空經濟、商業航天、可持續航空等前沿方向，同步舉辦論壇研討、新聞釋出、專案簽約、商務洽談等系列專業活動，搭建技術交流與經貿合作的專業化平臺。珠海市依託航展平臺持續開展產業招商推介，累計舉辦各類專題招商活動14場，34個產業專案簽約、總投資額約182.95億元人民幣。（新華社）
+
+---
+
+### 2026-12-13 20:38:38  #公司 #國際
+
+中東製藥工業公司獲得1.33億里亞爾融資。
+
+---
+
+### 2026-12-13 20:35:04  #公司
+
+【優邦科技：披露創業板IPO網下發行初步配售結果】優邦科技公告稱，公司首次公開發行股票並在創業板上市，發行價28.08元/股，發行總量2666.67萬股。戰略配售最終獲配266.67萬股，佔發行總量10%，由員工資管計劃認購，限售期36個月。啟動回撥後，網下最終發行1239.95萬股，佔扣除戰略配售後發行總量的51.66%；網上最終發行1160.05萬股，佔比48.34%，網上中籤率0.0166%。網下有效申購共768.67億股，A類投資者配售比例0.0185%，B類為0.0122%。網下獲配投資者需於2026年12月14日足額繳款，網下獲配股份10%限售6個月。
+
+---
+
+### 2026-12-13 20:33:44  #其他
+
+【全國林機服務中心西南社會化服務平臺正式啟用】全國林機服務中心西南社會化服務平臺13日在四川投入執行，透過在地形複雜的西南山區先行先試，探索丘陵山區林草機械裝備服務新模式。（央視新聞）
+
+---
+
+### 2026-12-13 20:27:32  #MKT News #Market Regions #Greater China
+
+【2026 New Year film season box office tops 700 mln yuan】The 2026 New Year film season, running Nov. 27-Dec. 31, has grossed more than 700 mln yuan as of Dec. 13, according to Maoyan Professional Edition. Avengers 5, Clayface and Karry Wang’s “When the Tide Overflows” concert rank as the season’s top three earners.
+
+---
+
+### 2026-12-13 20:20:02  #市場
+
+本週兩融餘額增幅最大：華電能源兩融餘額：0.42億元，餘額增幅：177.52%，融資買入額：0.39億元，融券賣出量：3萬；大唐電信兩融餘額：1.57億元，餘額增幅：114.55%，融資買入額：1.1億元，融券賣出量：0
+
+---
+
+### 2026-12-13 20:19:44  #MKT News #Brent #Impact bearish #WTI
+
+【Israel to implement Gaza ceasefire plan, foreign minister says】Israel will implement U.S. President Trump’s 20-point plan for Gaza, proposed in September 2025, Foreign Minister Lapid said on Dec. 13, according to The Times of Israel. He called the conditions facing about 1.4 million people living in tents without water, electricity or sewage facilities a humanitarian tragedy that does nothing to advance Israel’s security, saying human suffering is not a weapon. But he said it was inconceivable for Hamas to continue controlling Gaza and retaining its weapons.
 
 ---
 
@@ -7928,65 +8096,5 @@ StoneX維持對英偉達的買入評級，將英偉達的目標價從270.00美�
 ### 2026-12-11 23:11:21  #央行 #美聯儲
 
 芝加哥聯儲行長奧斯坦·古爾斯比表示，過去一年已經看到通脹並未消退，未來可能需要採取更激進的行動。
-
----
-
-### 2026-12-11 22:48:25  #央行 #美聯儲
-
-芝加哥聯儲行長奧斯坦·古爾斯比表示，美國經濟增長一直相當穩健，通脹充其量只是持平，多項通脹指標的走向錯誤。
-
----
-
-### 2026-12-11 20:37:02  #央行 #美聯儲
-
-【美銀：待美聯儲轉向降息、資金大幅流出後 再買入風險資產】美銀建議待美聯儲轉向降息、資金大幅流出美股市場後再買入風險資產。市場仍低估了美國經濟硬著陸的風險。美國銀行團隊認為，只有在未來一兩個月內約1000億美元資金流出股市、500億美元資金流出投資級債券市場後，市場才會觸底。
-
----
-
-### 2026-12-11 19:33:25  #央行 #中國央行
-
-【央行：綜合運用降準降息等多種貨幣政策工具 保持流動性充裕】中國人民銀行黨委召開會議傳達學習貫徹中央經濟工作會議精神。會議強調，實施好適度寬鬆的貨幣政策，加強對實體經濟的金融支援。綜合運用降準降息等多種貨幣政策工具，保持流動性充裕，使社會融資規模、貨幣供應量增長同經濟增長、價格總水平預期目標相匹配。繼續做好利率政策執行和監管，保持社會綜合融資成本低位執行。堅持市場在匯率形成中發揮決定性作用，防範匯率短期超調風險，保持人民幣匯率在合理均衡水平上的基本穩定。持續評估完善貨幣政策框架。
-
----
-
-### 2026-12-11 19:32:50  #央行 #中國央行
-
-【央行：深化金融供給側結構性改革 提升金融服務實體經濟的適配性】中國人民銀行黨委書記、行長潘功勝主持召開黨委會議，傳達學習中央經濟工作會議精神，落實國務院常務會議和全國金融系統工作會議要求，研究部署貫徹落實舉措。會議強調，深化金融供給側結構性改革，提升金融服務實體經濟的適配性。
-
----
-
-### 2026-12-11 19:31:41  #央行 #中國央行
-
-【央行：堅定維護貨幣、債券、股票、外匯等金融市場穩定執行】中國人民銀行黨委書記、行長潘功勝11日主持召開黨委會議。會議強調，防範處置重點領域金融風險，守住不發生系統性金融風險的底線。持續開展金融市場監測評估，發揮支援資本市場的兩項貨幣政策工具作用，支援中央匯金公司發揮“類平準基金”功能，實施好應對非銀機構債券市場大額贖回的流動性支援工具，堅定維護貨幣、債券、股票、外匯等金融市場穩定執行。
-
----
-
-### 2026-12-11 19:31:17  #央行 #中國央行
-
-【央行：支援中央匯金公司發揮“類平準基金”功能 堅定維護貨幣、債券、股票、外匯等金融市場穩定執行】中國人民銀行黨委召開會議傳達學習貫徹中央經濟工作會議精神。會議強調，堅持穩中求進工作總基調，完整準確全面貫徹新發展理念，實施適度寬鬆的貨幣政策，把實施擴大內需戰略和就業優先戰略擺在突出位置，主動適應引領新一輪科技革命和產業革命，暢通經濟迴圈，持續防範化解重點領域金融風險，為經濟穩定增長、高質量發展和金融市場平穩執行營造良好的貨幣金融環境。
-
----
-
-### 2026-12-11 19:31:01  #央行 #中國央行
-
-【央行：把實施擴大內需戰略和就業優先戰略擺在突出位置 主動適應引領新一輪科技革命和產業革命】中國人民銀行黨委召開會議傳達學習貫徹中央經濟工作會議精神。會議強調，堅持穩中求進工作總基調，完整準確全面貫徹新發展理念，實施適度寬鬆的貨幣政策，把實施擴大內需戰略和就業優先戰略擺在突出位置，主動適應引領新一輪科技革命和產業革命，暢通經濟迴圈，持續防範化解重點領域金融風險，為經濟穩定增長、高質量發展和金融市場平穩執行營造良好的貨幣金融環境。
-
----
-
-### 2026-12-11 18:09:20  #央行 #日本央行
-
-【日本央行據悉認為12月加息後仍有進一步加息空間】12月11日，據報道，日本央行官員認為，在預計下週將政策利率上調至1.5%後，金融環境仍將允許央行進一步加息。部分官員認為，鑑於此前加息對經濟活動的負面影響有限，且通脹持續高於2%的目標，政策利率最終可能升至2%，高於目前的1.25%。
-
----
-
-### 2026-12-11 17:55:42  #央行 #中國央行
-
-中國央行1000億元人民幣1個月國庫現金定期存款定於12月16日招投標。
-
----
-
-### 2026-12-11 17:31:26  #經濟數據 #英國
-
-英國11月通脹預期為3.5%。
 
 ---
