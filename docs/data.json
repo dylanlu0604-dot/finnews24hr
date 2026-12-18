@@ -1,7 +1,45 @@
 {
-  "updated": "2026-12-19 07:46:17",
-  "count": 7564,
+  "updated": "2026-12-19 07:49:59",
+  "count": 7565,
   "items": [
+    {
+      "id": "5290852",
+      "time": "2026-12-19 07:49:34",
+      "tags": [
+        "觀點",
+        "其他"
+      ],
+      "text": "【經濟日報：西方語境陷阱困不住“中國製造”】《經濟日報》刊文稱，近年來，部分西方媒體、政客和學者持續丟擲“中國衝擊2.0”論調，將中國在新能源、電動汽車、動力電池、人工智慧等高新技術產業上的發展，渲染為對全球產業發展的威脅。與“中國崩潰”“中國威脅”相關論調相比，此類議題通常借用經濟資料，以政策討論的形式傳播，表面上看似更學理化，但系統梳理其深層背景與動機，將有助於釐清中國製造業現階段面臨的西方語境挑戰，識破其中的話語陷阱。"
+    },
+    {
+      "id": "5290851",
+      "time": "2026-12-19 07:47:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "一名現任和一名前任美國官員透露，美國總統特朗普政府正積極研究迫使古巴政權更迭的各種選項，包括可能由美國情報部門主導的行動，以及美國事後支援該國的途徑。"
+    },
+    {
+      "id": "mkt:01a28b8d-5325-7449-ba0d-b4074ffb78bf",
+      "time": "2026-12-19 07:47:04",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bearish",
+        "WTI",
+        "DAX",
+        "Impact bullish"
+      ],
+      "text": "【Ukraine's Zelenskiy says he discussed extending ceasefire with U.S.】Ukrainian President Volodymyr Zelenskiy said on the 18th that Kyiv had discussed with U.S. President Donald Trump and U.S. negotiators the possibility of extending ceasefires beyond three planned arrangements. Russia and Ukraine recently agreed to ceasefires around year-end and early 2027. Russia’s Defence Ministry said on the 14th that three two-day ceasefires would take place along the entire front line from Dec. 24 to Jan. 8, 2027."
+    },
+    {
+      "id": "mkt:01a28b8c-f8d6-7449-ba0d-a9d63cd73358",
+      "time": "2026-12-19 07:46:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. is considering an intelligence-led operation against Cuba, according to market sources."
+    },
     {
       "id": "5290850",
       "time": "2026-12-19 07:45:28",
@@ -67490,31 +67528,6 @@
         "國際"
       ],
       "text": "美國民主黨眾議員拉賈·克里希納莫蒂（Raja Krishnamoorthi）：黃仁勳既不夠坦率，也不可信。"
-    },
-    {
-      "id": "5275567",
-      "time": "2026-12-12 07:49:50",
-      "tags": [
-        "其他"
-      ],
-      "text": "【週末北京雲量較多高海拔山區或飄雪 週日最低溫僅-10℃】週末兩天（12月12日至13日），北京雲量較多，陽光“缺席”，高海拔山區或飄雪。今天北京一整天氣溫將在冰點之下，明天最低氣溫將跌至-10℃，早晚時段寒意加重，防寒保暖工作不能放鬆。（央視新聞）"
-    },
-    {
-      "id": "5275566",
-      "time": "2026-12-12 07:48:02",
-      "tags": [
-        "市場",
-        "其他"
-      ],
-      "text": "【北交所年內73只新股上市 合計募資249.13億元創新高】北交所新股供給與稽核穩步推進。12月11日，邦澤創科正式上市，成為2026年北交所第73只上市新股；同日，華脈泰科IPO稽核獲透過。至此，今年北交所新股發行已接近收官。Wind統計顯示，2026年以來總共73家企業登陸北交所，合計募資249.13億元，分別為2025年全年的2.8倍和3.3倍，年內募資規模創出開市以來年度新高；73只新股上市首日全部收漲，平均漲幅207.47%。"
-    },
-    {
-      "id": "5275565",
-      "time": "2026-12-12 07:47:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "威茲航空：12月10日，威茲發現未經授權的第三方訪問了與賬戶關聯的電子郵件地址和一個密碼雜湊值，而非密碼本身。所有必要的系統更新均已完成，目前正密切監控系統執行狀態。"
     }
   ]
 }
