@@ -1,7 +1,94 @@
 {
-  "updated": "2026-12-18 17:10:43",
-  "count": 7092,
+  "updated": "2026-12-18 17:14:39",
+  "count": 7102,
   "items": [
+    {
+      "id": "5289472",
+      "time": "2026-12-18 17:13:58",
+      "tags": [
+        "市場"
+      ],
+      "text": "iShares半導體ETF和VanEck半導體ETF均下跌2%。"
+    },
+    {
+      "id": "5289471",
+      "time": "2026-12-18 17:13:42",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美光業績公佈後，美國晶片股在盤前交易中下跌。英特爾下跌3%，Cerebras下跌3.2%，AMD下跌2.5%，英偉達下跌2%。"
+    },
+    {
+      "id": "5289470",
+      "time": "2026-12-18 17:12:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯計劃今天恢復克里米亞大橋通車。"
+    },
+    {
+      "id": "5289469",
+      "time": "2026-12-18 17:12:32",
+      "tags": [
+        "公司"
+      ],
+      "text": "【星帥爾：完成回購股份 累計耗資1.11億元】星帥爾公告稱，公司回購股份方案已實施完成，實際回購時間為2026年11月23日至2026年12月18日。累計透過集中競價方式回購股份819.38萬股，佔公司總股本的2.33%，最高成交價14.62元/股，最低成交價11.67元/股，成交總金額1.11億元（不含交易費用）。本次回購股份將用於維護公司價值及股東權益，存放於回購專用賬戶，12個月後將採用集中競價方式全部出售，若36個月內未實施前述用途，未使用部分將依法登出。"
+    },
+    {
+      "id": "5289468",
+      "time": "2026-12-18 17:11:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國家金融監督管理總局：推動消費投訴處理從“被動響應”向“主動防控”轉變】國家金融監督管理總局有關司局負責人就《銀行保險機構金融消費投訴處理管理辦法》答記者問。為提升消費投訴處理工作質效，推動消費投訴處理從“被動響應”向“主動防控”轉變，《辦法》細化銀行保險機構消費投訴全流程管理要求，建立健全消費投訴風險排查、投訴分析與溯源整改等制度機制；完善公司治理，加強董事會和高管層的管理責任；強化資源保障、系統建設、人員管理和培訓等要求。同時，《辦法》設定專門條款，要求銀行保險機構為老年人、殘障人士等群體提供便利化投訴服務，以回應各方對無障礙金融服務的關切。"
+    },
+    {
+      "id": "mkt:01a2886b-d1fe-7449-b9fd-ce9e542aa258",
+      "time": "2026-12-18 17:11:36",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Russia’s Transport Ministry said rail traffic on the Crimean Bridge is expected to resume within hours."
+    },
+    {
+      "id": "mkt:01a2886b-79ab-7449-b9fd-c085bc08c208",
+      "time": "2026-12-18 17:11:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish"
+      ],
+      "text": "【TD Securities sees yen strengthening in 2027 even if BOJ slows rate hikes】The yen could strengthen against the dollar in 2027 even if an AI-linked stock selloff prompts the Bank of Japan to slow its pace of rate hikes, TD Securities strategist Prashant Newnaha said. TD Securities expects the BOJ to raise rates by 25 bps in April, July and October next year, lifting the policy rate from 1.50% to 2.25%. The two officials who voted to hold rates at the December meeting wanted more time to assess the impact of previous hikes. Strong corporate confidence and signs that companies are passing higher costs on to consumers support further tightening. A global equity selloff driven by AI concerns could lengthen the intervals between hikes, but may also spur safe-haven demand for the yen."
+    },
+    {
+      "id": "5289467",
+      "time": "2026-12-18 17:10:59",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【保利發展：擬變更回購股份用途並登出 減少註冊資本】保利發展公告稱，公司擬將回購專用證券賬戶中1.05億股回購股份用途由“維護公司價值及股東權益”變更為“用於登出並減少註冊資本”，該部分股份佔公司總股本的0.88%，回購均價9.53元/股，對應回購資金總額10.01億元。本次登出完成後，公司總股本將由119.70億股減少至118.65億股，註冊資本相應減少，同時公司將修訂《公司章程》對應條款。該事項尚需提交公司股東會審議。"
+    },
+    {
+      "id": "em:qqyh_ygyh:202612183959079286",
+      "time": "2026-12-18 17:10:46",
+      "tags": [
+        "央行",
+        "英國央行"
+      ],
+      "text": "【瑞銀預計英國央行將於2027年2月加息25個基點】瑞銀預計英國央行將於2027年2月加息25個基點，此前預測為維持利率不變。"
+    },
+    {
+      "id": "5289466",
+      "time": "2026-12-18 17:10:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國能寧夏電力六盤山電廠全容量投運】12月18日，國能寧夏電力六盤山電廠2號機組順利透過168小時滿負荷試執行，標誌著專案實現全容量投運，這也是國內百萬千瓦“兩個聯營”的典型示範專案。“兩個聯營”是指煤電與煤炭、煤電與新能源同時聯合運營。該廠位於寧夏南部六盤山革命老區，建設2臺100萬千瓦高效超超臨界間接空冷機組，同步建成年產400萬噸南灣煤礦及靈武採煤沉陷區400萬千瓦光伏專案。專案全容量投產後將補齊寧夏能源佈局“北重南輕”短板，成為寧夏南部骨幹支撐電源，對“十五五”時期加快新型能源體系建設、助力“雙碳”目標實現具有重要意義。（央視新聞）"
+    },
     {
       "id": "5289465",
       "time": "2026-12-18 17:10:10",
