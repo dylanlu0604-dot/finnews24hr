@@ -1,7 +1,2240 @@
 {
   "date": "2026-12-19",
-  "count": 244,
+  "count": 503,
   "items": [
+    {
+      "id": "5290831",
+      "time": "2026-12-19 07:02:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "【今年我國高標準農田建設任務已開工約九成】今年，農業農村部會同有關部門分5批次下達7400多萬畝高標準農田建設任務，目前開工面積已達九成左右，74%的建設任務安排在糧食主產區，建設佈局進一步最佳化。（央視新聞）"
+    },
+    {
+      "id": "5290830",
+      "time": "2026-12-19 07:00:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國證券交易委員會著手撤銷針對NMS股票的交易穿透規則。"
+    },
+    {
+      "id": "5290829",
+      "time": "2026-12-19 06:54:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國士兵押注馬杜羅被捕獲利40萬美元 被裁定犯電信欺詐罪】美國特種部隊士兵Gannon Van Dyke因被控利用有關抓捕尼古拉斯·馬杜羅行動的情報在Polymarket贏得40萬美元，於週五被裁定犯有電信欺詐罪，陪審團作出部分有罪、部分無罪的裁決。不過，陪審團裁定Van Dyke利用機密資訊謀取私利以及另外三項指控不成立。"
+    },
+    {
+      "id": "5290828",
+      "time": "2026-12-19 06:52:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國地質調查局：阿根廷埃爾阿吉拉爾以西100公里處發生5.1級地震。"
+    },
+    {
+      "id": "5290827",
+      "time": "2026-12-19 06:51:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "秘魯Poderosa礦報告十天內遭遇第二次襲擊。"
+    },
+    {
+      "id": "5290826",
+      "time": "2026-12-19 06:47:11",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【特朗普重申想解僱美聯儲理事庫克】特朗普當地時間週五表示，他“想”解僱美聯儲理事庫克。數日前，白宮一個委員會就針對她的抵押貸款欺詐指控舉行了閉門聽證會，她拒絕出席。當被問及庫克做了什麼才該被解僱時，特朗普說：“第一，我認為她不稱職；第二，我認為她不誠實，她不該擔任那個職位。而且美聯儲應該降低利率。”"
+    },
+    {
+      "id": "5290825",
+      "time": "2026-12-19 06:46:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "麥當勞將測試新的深夜經營策略，以提振美國銷售。"
+    },
+    {
+      "id": "5290824",
+      "time": "2026-12-19 06:45:53",
+      "tags": [
+        "市場"
+      ],
+      "text": "美股標普500半導體及其裝置指數收漲0.59%，報8976.49點，本週累計上漲10.92%，12月17日顯著高開。週五當天，成分股德州儀器收漲3.1%，思佳訊漲2.96%，英偉達漲2.5%表現第三，泰瑞達跌3.81%跌幅第二大，美光科技跌6.22%。"
+    },
+    {
+      "id": "5290823",
+      "time": "2026-12-19 06:45:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "聯合國預計將任命蓋亞那外交官為臨時秘書長。"
+    },
+    {
+      "id": "5290822",
+      "time": "2026-12-19 06:44:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：北馬里亞納群島塞班島以北244公里處發生5.6級地震。"
+    },
+    {
+      "id": "5290821",
+      "time": "2026-12-19 06:42:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際貨幣基金組織（IMF）就宏都拉斯發表宣告：將撥付約1.2億美元貸款。"
+    },
+    {
+      "id": "5290820",
+      "time": "2026-12-19 06:42:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際貨幣基金組織（IMF）：完成2026年第四條款磋商，完成對宏都拉斯的中期貸款安排和中期信貸安排下的第六次審查。"
+    },
+    {
+      "id": "5290819",
+      "time": "2026-12-19 06:37:54",
+      "tags": [
+        "市場"
+      ],
+      "text": "週五（12月18日），美股儲存晶片與硬體供應鏈指數跌3.33%，報141.06點，本週累計上漲9.95%，12月14-15日持續下挫、16-17日持續上漲。週五當天，成分股美光科技收跌6.22%表現最差，閃迪跌4.38%、西部資料跌3.93%、泰瑞達跌3.81%、SK海力士ADR跌3.33%緊隨其後，Rambus漲2.01%。"
+    },
+    {
+      "id": "5290818",
+      "time": "2026-12-19 06:36:47",
+      "tags": [
+        "公司"
+      ],
+      "text": "【Waymo遊說紐約重啟自動駕駛計程車落地計劃】據兩名知情人士透露，在紐約州州長凱西·霍楚爾撤回允許自動駕駛計程車上路運營的提案近一年後，Waymo一直在與州長辦公室及州議員會面，敦促他們重啟該計劃。Waymo是谷歌母公司Alphabet的子公司，已在洛杉磯、鳳凰城、舊金山和邁阿密等15個城市運營所謂的自動駕駛計程車，並迫切希望將其引入紐約。霍楚爾最初的提案遭到代表計程車和網約車司機的團體的強烈反對。州長發言人肖恩·巴特勒並未否認相關討論正在進行，但表示尚未達成協議。他在一份宣告中表示，霍楚爾州長將於1月公佈讓紐約更經濟實惠、更安全的計劃，任何暗示她已承諾某些政策的說法都是不正確的。"
+    },
+    {
+      "id": "5290817",
+      "time": "2026-12-19 06:36:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "馬斯克：配備內建電池的Starlink Mini V2非常適合在世界各地旅行或徒步時使用。"
+    },
+    {
+      "id": "5290816",
+      "time": "2026-12-19 06:34:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "波音公司獲得2.55億美元合同修訂，用於再製造阿帕奇攻擊直升機。"
+    },
+    {
+      "id": "5290815",
+      "time": "2026-12-19 06:34:41",
+      "tags": [
+        "公司"
+      ],
+      "text": "【Luigi Mangione槍殺聯合健康保險CEO獲刑35年】Luigi Mangione因槍殺聯合健康保險執行長Brian Thompson被判處35年監禁。 Mangione承認自己在2024年跟蹤並殺害了Thompson。 週五，聯邦法庭對Mangione宣判。兩年前，他在曼哈頓中城的街道上槍擊殺害了聯合健康集團執行長Brian Thompson。 這場宣判是Mangione團隊兩年法律博弈的結果，他同時面臨聯邦與紐約州兩級起訴。 Mangione的律師曾試圖依靠認罪，促使州檢方撤銷指控，但紐約法官上週駁回了其一罪不二審的主張。 Mangione定於明年2月9日接受州級謀殺庭審。"
+    },
+    {
+      "id": "5290814",
+      "time": "2026-12-19 06:33:20",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "谷歌獲得3.959億美元合同修訂，為美國陸軍提供雲端計算服務。"
+    },
+    {
+      "id": "5290813",
+      "time": "2026-12-19 06:30:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "【中方對聯合國安理會不延長駐黎巴嫩部隊授權深表遺憾】中國常駐聯合國副代表孫磊18日在安理會表決聯合國駐黎巴嫩臨時部隊（聯黎部隊）過渡安排決議草案後作解釋性發言，對安理會不能就延長該部隊授權達成一致深表遺憾。 孫磊說，中方對剛剛付諸表決的決議草案投了棄權票。這體現了中方在黎巴嫩問題上的一貫立場和負責任態度。多年來，聯黎部隊為黎巴嫩南部和平穩定作出了重要貢獻。去年，安理會透過第2790號決議，決定最後一次延長聯黎部隊授權至今年底。此後，黎南部局勢發生重大變化，黎政府明確要求延長聯黎部隊授權。這是當前形勢下維護局勢穩定最可行、最有效的選項。這一請求正當合理，得到了包括中方在內的許多安理會成員的支援，但安理會最終無法達成一致，中方對此深表遺憾。（新華社）"
+    },
+    {
+      "id": "5290812",
+      "time": "2026-12-19 06:28:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "Waymo與紐約州州長辦公室及州議員會面。"
+    },
+    {
+      "id": "5290811",
+      "time": "2026-12-19 06:27:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "【15年內禁止引入中國汽車，美保護主義禁令被廣泛批評，美國網民直言：美國人更想買中國車了】美國參眾兩院透過針對中國電動汽車的法案，禁止中國汽車進入美國到至少2042年。制定法案的美議員聲稱，中國汽車進入美國，可能會在美國市場贏得很大份額，迫使美國國內工廠關閉。此外，“國家安全”也成為這些議員攻擊中國汽車、推進禁令的藉口。這項反市場的保護主義禁令引發美國輿論廣泛批評。這些聲音認為，禁令將讓美國消費者失去更多選擇，實際保護的是美國汽車巨頭的利益。從長期來看，這將削弱美國汽車產業的競爭力，甚至損害美國在國際貿易中的信譽。輿論還聯想到美國歷史上曾限制日本汽車進口，這沒能重振美國汽車產業，而是讓它們繼續躺在過度保護的環境裡，日漸喪失競爭力。在路透社爭議報道“美國禁止中國汽車令其汽車市場成為全球羨慕的物件”的評論區，有網民戳破真相：“嫉妒促使美國禁止中國汽車。”還有網民直言，“美國人更想買中國車了”。（環球網）"
+    },
+    {
+      "id": "5290810",
+      "time": "2026-12-19 06:27:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "Waymo再次推動紐約Robotaxi合法化。"
+    },
+    {
+      "id": "5290809",
+      "time": "2026-12-19 06:25:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國一名士兵因在 Polymarket 平臺押注委內瑞拉馬杜羅下臺，在內幕交易審判中被判有罪。"
+    },
+    {
+      "id": "5290808",
+      "time": "2026-12-19 06:24:51",
+      "tags": [
+        "公司",
+        "觀點",
+        "國際"
+      ],
+      "text": "高盛私募信貸公司提交給美國證券交易委員會的檔案顯示，截至2026年11月30日，該公司I類、S類和D類每股淨資產價值均為24.43美元，淨資產約為96億美元。"
+    },
+    {
+      "id": "5290807",
+      "time": "2026-12-19 06:22:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以媒稱艾森科特將給哈馬斯四個月時間解除武裝】據以色列第12頻道電視臺18日報道，以總理艾森科特當天表示，以方計劃給巴勒斯坦伊斯蘭抵抗運動（哈馬斯）四個月的時間解除武裝，否則，以色列國防軍將發起一場大規模軍事行動，其中可能包括重新佔領加沙城。"
+    },
+    {
+      "id": "5290806",
+      "time": "2026-12-19 06:13:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "參議員沃倫：司法部的反壟斷律師本應打擊非法抬高價格的巨型企業。但特朗普卻讓他們做什麼？在法庭上為他大規模拘留移民辯護。"
+    },
+    {
+      "id": "5290805",
+      "time": "2026-12-19 06:10:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "Hims & Hers將諾和諾德的Glemway納入其減重平臺。"
+    },
+    {
+      "id": "5290804",
+      "time": "2026-12-19 06:10:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "【新興市場股市連漲三天，創月內最長連漲天數】明晟公司MSCI新興市場股票指數漲0.5%，發展中國家外匯指數大致持平。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612193959504648",
+      "time": "2026-12-19 06:10:13",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【週六你需要知道的隔夜全球要聞：美國眾議院民主黨領袖公佈新一屆國會議程 CBO預計美聯儲2027年繼續加息 歐美股市全線上漲 Anthropic總市值突破2萬億美元】1、美國眾議院民主黨領袖公佈新一屆國會議程，包括結束對伊朗戰事以及廢除美政府實施的關稅措施等；2、美國國會預算辦公室（CBO）上調增長和通脹預期，並預計美聯儲2027年繼續加息；3、美聯儲威廉姆斯稱利率可能需要進一步上調，以保持經濟平衡。"
+    },
+    {
+      "id": "5290803",
+      "time": "2026-12-19 06:08:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國上訴法院駁回特朗普政府的請求，該請求旨在推翻一項禁止其阻止國際學生進入哈佛大學的裁決。"
+    },
+    {
+      "id": "5290802",
+      "time": "2026-12-19 06:08:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "週五（12月18日）紐約尾盤，標普500股指期貨最終漲1.49%，道指期貨漲1.3%，納斯達克100股指期貨漲1.54%。羅素2000股指期貨漲0.8%。"
+    },
+    {
+      "id": "5290801",
+      "time": "2026-12-19 06:07:28",
+      "tags": [
+        "市場"
+      ],
+      "text": "週五（12月18日）紐約尾盤（週六北京時間05:59），離岸人民幣（CNH）兌美元報6.7129元，較週四紐約尾盤漲5點，連續第二個交易日反彈，日內整體交投於6.7146-6.7043元區間。"
+    },
+    {
+      "id": "5290800",
+      "time": "2026-12-19 06:06:35",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "Rezolve AI向美國證券交易委員會提交的檔案顯示，該公司將1.037億美元的Monroe Capital定期貸款額度延長至2027年12月31日。"
+    },
+    {
+      "id": "5290799",
+      "time": "2026-12-19 06:05:32",
+      "tags": [
+        "公司"
+      ],
+      "text": "AM Best下調了Mark Walter支援的Group 1001旗下子公司的評級。"
+    },
+    {
+      "id": "5290798",
+      "time": "2026-12-19 06:05:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "【“全球治理之友小組”呼籲聯合國改革要重視發展中國家關切】中國常駐聯合國代表傅聰18日代表“全球治理之友小組”在“聯合國80週年改革倡議”聯大通報會上作共同發言，呼籲重視解決廣大發展中國家關切。傅聰說，當前國際形勢變亂交織，治理赤字不斷擴大，聯合國和多邊體系面臨的壓力與日俱增。國際社會普遍呼籲捍衛和踐行多邊主義，迫切期待進一步加強聯合國在國際事務中的核心作用。“聯合國80週年改革倡議”是聯合國在新形勢下自我革新、重振權威的重要實踐。加強聯合國作用、改革完善全球治理是人心所向、大勢所趨。（央視新聞）"
+    },
+    {
+      "id": "5290797",
+      "time": "2026-12-19 06:04:17",
+      "tags": [
+        "公司"
+      ],
+      "text": "Leafwell表示，9月10日，公司發現一名未經授權的行為者利用了Leafwell所使用的第三方應用Metabase中的一個漏洞。"
+    },
+    {
+      "id": "5290796",
+      "time": "2026-12-19 06:04:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽確認莫三比克評級為“CC”。"
+    },
+    {
+      "id": "5290795",
+      "time": "2026-12-19 06:02:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際貨幣基金組織：董事會完成了對剛果民主共和國的擴充套件信貸安排（ECF）和中期信貸安排（RSF）的審查，並批准增加融資額度以應對該國埃博拉疫情。"
+    },
+    {
+      "id": "5290794",
+      "time": "2026-12-19 06:02:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際貨幣基金組織批准向剛果民主共和國發放7.55億美元款項。"
+    },
+    {
+      "id": "5290793",
+      "time": "2026-12-19 06:02:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中央氣象臺12月19日06時繼續釋出冰凍黃色預警】預計，12月19日08時至20日08時，貴州東南部、湖南南部、江西中部、浙江南部、福建西北部等地的部分地區有凍雨或冰粒。上述大部地區凍雨量2～5毫米，局地可達8毫米以上。"
+    },
+    {
+      "id": "mkt:01a28b2d-68ac-7449-ba0d-a003cab26485",
+      "time": "2026-12-19 06:02:18",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "【Trump says Lutnick, Bessent have resolved differences after hearing clashes】Trump said Commerce Secretary Lutnick and Treasury Secretary Bessent met on Friday and had largely resolved their differences. He said they have very different personalities but get along well. Lutnick had repeatedly blamed Bessent during congressional hearings."
+    },
+    {
+      "id": "5290792",
+      "time": "2026-12-19 06:01:54",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【中央氣象臺12月19日06時繼續釋出暴雪橙色預警】預計12月19日08時至20日08時，安徽中南部、湖北東部、湖南中部和東部、江西中北部、浙江中西部等地部分地區有大到暴雪，其中，安徽南部、浙江西北部等地部分地區有大暴雪(20～25毫米)。上述部分地區新增積雪深度5～12釐米，局地可達20釐米以上。"
+    },
+    {
+      "id": "5290791",
+      "time": "2026-12-19 06:01:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中央氣象臺12月19日06時繼續釋出低溫黃色預警】受連續冷空氣和雨雪天氣共同影響，預計12月19日08時至22日08時，新疆北部、西北地區、東北地區北部和東部、西南地區東部、江漢、江淮、江南、華南等地部分地區的日最低氣溫較歷史同期偏低5℃以上，其中，新疆北部、青海北部、甘肅南部、川西高原北部、湖北西部、安徽中南部、雲南西北部、貴州東部、湖南大部、江西南部、廣西東部、廣東北部和西部、福建南部等地部分地區偏低7℃以上；最低氣溫0℃線將位於雲南北部、貴州南部、廣西北部至廣東北部、福建南部一帶。"
+    },
+    {
+      "id": "5290790",
+      "time": "2026-12-19 06:01:15",
+      "tags": [
+        "市場"
+      ],
+      "text": "【國際金價週五跌約1%，本週累跌約2%】週五（12月18日）紐約尾盤，現貨黃金跌0.97%，報3657.35美元/盎司，本週累計下跌1.99%，12月14日亞太盤初轉跌，之後維持下跌狀態，12月17日北京時間00:30曾跌至3613.67美元。COMEX黃金期貨累跌1.89%，報3673.10美元/盎司，12月14-17日呈現出W形走勢，18日回撤。現貨白銀跌1.23%，報42.8820美元/盎司，本週累跌2.14%。COMEX白銀期貨累跌1.37%，報43.085美元/盎司。本週，COMEX銅期貨大致持平，報5.4640美元/磅，12月14日顯著下跌、15日22:00曾跌至5.2455美元。現貨鉑金累漲1.33%，報1327.23美元/盎司；現貨鈀金累漲0.98%，報925.25美元/盎司。在美股時段交易的費城金銀指數累跌2.21%，原材料指數累跌1.32%，金屬與礦業指數累漲1.73%。在全球市場全天交易的紐約證交所ARCA金礦開採商指數累跌2.33%，報2210.83點，12月14日美股開盤前15分鐘顯著跳水、12月16日和18日的同一時刻又顯著下跌。"
+    },
+    {
+      "id": "5290789",
+      "time": "2026-12-19 05:59:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "標普將64項CLO評級列入負面信用觀察名單。"
+    },
+    {
+      "id": "5290788",
+      "time": "2026-12-19 05:58:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "Stellantis將在美國全部產品線提價。"
+    },
+    {
+      "id": "5290787",
+      "time": "2026-12-19 05:58:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "Stellantis計劃於1月份將美國汽車價格至少上調2%。"
+    },
+    {
+      "id": "5290786",
+      "time": "2026-12-19 05:57:17",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【特朗普：貝森特與盧特尼克會面後達成“團結”】美國總統特朗普表示，財政部長斯科特·貝森特與商務部長霍華德·盧特尼克週五會面時達成了“團結一致”。被問及對盧特尼克週四在國會聽證會上多次歸咎貝森特有何感受，特朗普作出上述回應。特朗普談及盧特尼克與貝森特時說：“我認為這件事已經基本解決了。”"
+    },
+    {
+      "id": "5290785",
+      "time": "2026-12-19 05:55:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門內政部週五表示，在胡塞武裝切斷電信和網際網路服務後，葉門政府將承擔塔伊茲省為期三個月的星鏈衛星網際網路訂閱費用，為居民提供免費上網服務。"
+    },
+    {
+      "id": "5290784",
+      "time": "2026-12-19 05:55:13",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣升破46000美元，日內漲2.83%。"
+    },
+    {
+      "id": "5290783",
+      "time": "2026-12-19 05:55:13",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣升破46000美元，日內漲2.83%。"
+    },
+    {
+      "id": "5290782",
+      "time": "2026-12-19 05:54:53",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美元指數18日上漲】1美元兌換161.67日元，高於前一交易日的161.45日元；1美元兌換0.8681瑞士法郎，高於前一交易日的0.8670瑞士法郎；1美元兌換1.4419加元，低於前一交易日的1.4441加元；1美元兌換10.5289瑞典克朗，低於前一交易日的10.5449瑞典克朗。"
+    },
+    {
+      "id": "5290781",
+      "time": "2026-12-19 05:48:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普與韓國總統李在明在佛羅里達州向記者發表講話結束。"
+    },
+    {
+      "id": "5290780",
+      "time": "2026-12-19 05:48:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：仔細想想，韓國人承擔的軍費非常少。因此，他們相比其他國家有很大優勢。他們必須付錢。"
+    },
+    {
+      "id": "mkt:01a28b1f-f065-7449-ba0d-9b3936e65d87",
+      "time": "2026-12-19 05:47:35",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: I’m the most popular I’ve ever been. When I endorse a Republican, that candidate always wins."
+    },
+    {
+      "id": "mkt:01a28b1f-8dba-7449-ba0d-942388da2e50",
+      "time": "2026-12-19 05:47:10",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "U.S. President Trump: We want to help South Korea, but it has to be a fair deal."
+    },
+    {
+      "id": "5290779",
+      "time": "2026-12-19 05:47:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "DOORDASH：認為採用稅務員的方法將“懲罰”舊金山的就業增長和投資。"
+    },
+    {
+      "id": "mkt:01a28b1f-66db-7449-ba0d-89d87467dd9c",
+      "time": "2026-12-19 05:47:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump: We’re paying South Korea to protect it. We can’t do that; it makes no economic sense."
+    },
+    {
+      "id": "5290778",
+      "time": "2026-12-19 05:45:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，美國希望幫助韓國，但這必須是一項公平的協議。"
+    },
+    {
+      "id": "mkt:01a28b1e-61bf-7449-ba0d-83592d5e0ab4",
+      "time": "2026-12-19 05:45:53",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "Saudi Energy Ministry: Power has been restored after an attack in Jizan disrupted electricity supply to some residents."
+    },
+    {
+      "id": "5290777",
+      "time": "2026-12-19 05:45:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：我的支援率處於歷來最高水平。我支援的共和黨人總能獲勝。共和黨人總能獲勝。"
+    },
+    {
+      "id": "5290776",
+      "time": "2026-12-19 05:45:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "DOORDASH：已在舊金山提起訴訟，質疑稅務部門如何徵收該市的總營收稅。"
+    },
+    {
+      "id": "mkt:01a28b1d-eaea-7449-ba0d-7eae61073d43",
+      "time": "2026-12-19 05:45:23",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's Lee: South Korea aims to raise defense spending to 3.5% of GDP."
+    },
+    {
+      "id": "mkt:01a28b1d-9aff-7449-ba0d-74e522a79917",
+      "time": "2026-12-19 05:45:02",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Panama’s ambassador to the United Nations said that if no agreement is reached on a successor to the secretary-general by year-end, a decision will be made to appoint an interim secretary-general."
+    },
+    {
+      "id": "mkt:01a28b1d-52a0-7449-ba0d-6af11cbc53a3",
+      "time": "2026-12-19 05:44:44",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's Lee: All countries must take responsibility for their own defense."
+    },
+    {
+      "id": "mkt:01a28b1d-3640-7449-ba0d-62875c323af8",
+      "time": "2026-12-19 05:44:36",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "Nikkei 225",
+        "Impact bearish",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "【Trump again threatens to withdraw U.S. forces from South Korea】Trump said U.S.-South Korea trade is unfair and the bilateral deficit must be addressed, or Washington may have to withdraw from South Korea. He said the United States has long borne heavy costs related to South Korea’s military and cannot protect a wealthy country for free. The two sides are working on a deal to keep U.S. forces stationed in South Korea. Trump plans to discuss the trade deficit, U.S. troop presence and the broader military situation with South Korea’s Lee, who said they would explore closer economic and security cooperation."
+    },
+    {
+      "id": "5290775",
+      "time": "2026-12-19 05:44:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國總統李在明：所有國家都必須為自身防務承擔責任。"
+    },
+    {
+      "id": "5290774",
+      "time": "2026-12-19 05:44:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，一些共和黨議員就推翻他對愛潑斯坦法案的否決向他道歉。"
+    },
+    {
+      "id": "5290773",
+      "time": "2026-12-19 05:43:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "李在明：韓國計劃將國防開支提高到GDP的3.5%。"
+    },
+    {
+      "id": "5290772",
+      "time": "2026-12-19 05:43:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特能源部表示，吉贊襲擊導致部分民眾供電中斷。"
+    },
+    {
+      "id": "5290771",
+      "time": "2026-12-19 05:43:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特能源部：電力已恢復。"
+    },
+    {
+      "id": "mkt:01a28b1c-0a76-7449-ba0d-58eec5eb251e",
+      "time": "2026-12-19 05:43:20",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump is considering about 10 candidates for U.S. permanent representative to the United Nations."
+    },
+    {
+      "id": "5290770",
+      "time": "2026-12-19 05:42:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：我們基本上一直在為（韓國）他們的軍隊買單，而且金額巨大。"
+    },
+    {
+      "id": "5290769",
+      "time": "2026-12-19 05:42:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，我們不能白白保護一個富裕國家。"
+    },
+    {
+      "id": "mkt:01a28b1a-24ae-7449-ba0d-529fb084b596",
+      "time": "2026-12-19 05:41:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said he has not considered nominating FHFA Director Pulte as U.S. permanent representative to the United Nations."
+    },
+    {
+      "id": "5290768",
+      "time": "2026-12-19 05:41:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，正在考慮約10人擔任美國常駐聯合國代表。"
+    },
+    {
+      "id": "5290767",
+      "time": "2026-12-19 05:41:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，尚未考慮讓Pulte出任美國駐聯合國大使。"
+    },
+    {
+      "id": "mkt:01a28b19-84ff-7449-ba0d-4fe34314f7a5",
+      "time": "2026-12-19 05:40:34",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "U.S. President Trump: We must address the trade deficit with South Korea. If we cannot reach a deal, we will have to leave South Korea."
+    },
+    {
+      "id": "5290766",
+      "time": "2026-12-19 05:40:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：我們愚蠢地支付出去的所有利息，本應用於償還債務，這樣我們的債務就能還清。"
+    },
+    {
+      "id": "mkt:01a28b19-10e7-7449-ba0d-44a9b473f02b",
+      "time": "2026-12-19 05:40:05",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "Trump: All the money we spend on stupid interest should go toward paying down the debt, and then we could pay it off."
+    },
+    {
+      "id": "5290765",
+      "time": "2026-12-19 05:39:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普提及美國在韓國的軍事存在。"
+    },
+    {
+      "id": "5290764",
+      "time": "2026-12-19 05:39:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，如果無法談成，我們將不得不離開韓國。"
+    },
+    {
+      "id": "5290763",
+      "time": "2026-12-19 05:39:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "PIMCO封閉式基金宣佈補充年末分配。"
+    },
+    {
+      "id": "mkt:01a28b18-0b17-7449-ba0d-3efa368dc81a",
+      "time": "2026-12-19 05:38:58",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "DXY",
+        "Impact bearish",
+        "US10Y",
+        "Impact bullish"
+      ],
+      "text": "U.S. President Trump says Fed Governor Cook is unfit to remain in her current position."
+    },
+    {
+      "id": "5290762",
+      "time": "2026-12-19 05:38:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，必須理順與韓國的貿易逆差。"
+    },
+    {
+      "id": "5290761",
+      "time": "2026-12-19 05:38:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，不解決逆差問題就無法開展業務。"
+    },
+    {
+      "id": "mkt:01a28b17-a870-7449-ba0d-339177218661",
+      "time": "2026-12-19 05:38:33",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said the work begun in Iran would face no difficulties."
+    },
+    {
+      "id": "5290758",
+      "time": "2026-12-19 05:38:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，美韓關係非常好，但存在鉅額貿易逆差。"
+    },
+    {
+      "id": "mkt:01a28b17-78e2-7449-ba0d-2c78f135fc09",
+      "time": "2026-12-19 05:38:20",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "U.S. President Trump: The relationship with South Korea is unfair to the United States."
+    },
+    {
+      "id": "mkt:01a28b16-a20e-7449-ba0d-27a9717b9240",
+      "time": "2026-12-19 05:37:25",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "U.S. President Trump: Iran will have no oil in two weeks."
+    },
+    {
+      "id": "5290753",
+      "time": "2026-12-19 05:36:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：透過代表與黃仁勳溝通。"
+    },
+    {
+      "id": "5290752",
+      "time": "2026-12-19 05:36:44",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "美國總統特朗普：美聯儲理事庫克不應擔任該職位。"
+    },
+    {
+      "id": "mkt:01a28b15-e902-7449-ba0d-1e3a810b43b9",
+      "time": "2026-12-19 05:36:38",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "Trump: I spoke with Nvidia CEO Jensen Huang through a representative."
+    },
+    {
+      "id": "mkt:01a28b15-6d64-7449-ba0d-17d267e4568d",
+      "time": "2026-12-19 05:36:06",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "OpenAI reverses planned summer restructuring of its safety team; safety chief to report to chief research officer, the Wall Street Journal reports."
+    },
+    {
+      "id": "5290751",
+      "time": "2026-12-19 05:35:45",
+      "tags": [
+        "公司"
+      ],
+      "text": "【OpenAI調整架構：首席研究官重新直管安全團隊】OpenAI 研究負責人重新直接主管公司安全團隊。這家 ChatGPT 開發商正面臨外界對其如何應對強人工智慧系統帶來新型風險越來越多的審查，這是其最新一輪高管調整。近幾周，公司安排安全負責人薩奇·賈恩向首席研究官馬克·陳彙報，推翻了今年夏天早些時候的安排。此前公司將研究與安全部門交由米婭·格萊斯主管，這位資歷相對淺的高管在公司內部晉升速度很快。格萊斯將繼續負責其他研究部門，包括對齊研究（確保模型按照開發者預期執行）以及後訓練部門（負責訓練模型遵循指令）。執行長薩姆·奧爾特曼表示：“米婭已經領導、也將繼續領導 OpenAI 許多最重要的團隊。她對安全工作的投入，以及她對我們已上線產品帶來的影響，怎麼強調都不為過。她是公司內部一股堅定且有力的安全保障力量。”"
+    },
+    {
+      "id": "mkt:01a28b14-b02f-7449-ba0d-0acc08645322",
+      "time": "2026-12-19 05:35:18",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "President Trump said differences between Bessent and Lutnick have largely been resolved."
+    },
+    {
+      "id": "mkt:01a28b13-9292-7449-ba0d-04e03ee8267d",
+      "time": "2026-12-19 05:34:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said he thinks some dramatic positive developments could happen in Cuba."
+    },
+    {
+      "id": "5290749",
+      "time": "2026-12-19 05:33:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "穆迪評級確認斯洛伐克的A3評級。"
+    },
+    {
+      "id": "mkt:01a28b13-22d7-7449-ba0c-ff815e241e45",
+      "time": "2026-12-19 05:33:36",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump on Cuba: You will see results, not talk."
+    },
+    {
+      "id": "5290748",
+      "time": "2026-12-19 05:33:05",
+      "tags": [
+        "市場"
+      ],
+      "text": "芝加哥期權交易所波動率指數下跌14.7%，收於11月4日以來最低水平。"
+    },
+    {
+      "id": "mkt:01a28b12-8f38-7449-ba0c-f1ae87c0c331",
+      "time": "2026-12-19 05:32:58",
+      "tags": [
+        "MKT News",
+        "Important",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100"
+      ],
+      "text": "The VIX fell 14.7%, closing at its lowest level since Nov. 4."
+    },
+    {
+      "id": "5290747",
+      "time": "2026-12-19 05:32:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "牙買加中央銀行維持貸款利率在6.5%不變。"
+    },
+    {
+      "id": "mkt:01a28b11-eabd-7449-ba0c-ecdfe121c557",
+      "time": "2026-12-19 05:32:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said he did not want to discuss the possibility of military action against Cuba."
+    },
+    {
+      "id": "5290745",
+      "time": "2026-12-19 05:32:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：現在不想談論推翻政權的問題。"
+    },
+    {
+      "id": "5290744",
+      "time": "2026-12-19 05:31:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：古巴可能在未來兩年內發生重大變化。"
+    },
+    {
+      "id": "5290740",
+      "time": "2026-12-19 05:31:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普認為，古巴在兩年內將發生重大變化。"
+    },
+    {
+      "id": "mkt:01a28b11-447d-7449-ba0c-e25520950ce5",
+      "time": "2026-12-19 05:31:33",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Wall Street (US)"
+      ],
+      "text": "【Anthropic to join Nasdaq 100 as shares hit record high】Anthropic shares rose 12.78% Friday to a record closing high of $155.07, up more than 85% from their November IPO price. The company will join the Nasdaq 100 before the market opens on Dec. 21, prompting index-tracking funds, including Invesco QQQ, to buy shares; pre-positioning helped drive the rally. Shares gained more than 27% this week, versus a 5.8% rise in the Nasdaq 100. The stock advanced for a sixth straight session and rose in 15 of the past 17 trading days. Preliminary volume was 429 million shares, the highest since its first day of trading."
+    },
+    {
+      "id": "5290738",
+      "time": "2026-12-19 05:30:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普談古巴問題：你們將看到的是結果，而不是空談。"
+    },
+    {
+      "id": "5290736",
+      "time": "2026-12-19 05:30:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普被問及可能對古巴採取行動時表示，不想討論此事。"
+    },
+    {
+      "id": "5290734",
+      "time": "2026-12-19 05:29:49",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【法航一架由巴黎飛往美國邁阿密的客機緊急備降冰島】當地時間12月18日晚，法國航空公司稱，該公司一架由巴黎飛往美國邁阿密的波音777客機因技術原因緊急備降冰島。該客機航班號為AF92，於當天16時15分左右從巴黎戴高樂機場起飛，在飛越大西洋期間宣佈進入緊急狀態，並於巴黎時間21時15分左右在冰島降落。（央視）"
+    },
+    {
+      "id": "5290733",
+      "time": "2026-12-19 05:29:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴西起訴Meta指控其從博彩廣告中獲利。"
+    },
+    {
+      "id": "5290732",
+      "time": "2026-12-19 05:29:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普談伊朗問題：我們想徹底了結此事，而且不會遇到麻煩。"
+    },
+    {
+      "id": "5290731",
+      "time": "2026-12-19 05:29:06",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "特朗普：再過兩週，伊朗將沒有石油。"
+    },
+    {
+      "id": "5290730",
+      "time": "2026-12-19 05:28:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普談貝森特與盧特尼克的分歧：已基本理順。"
+    },
+    {
+      "id": "5290729",
+      "time": "2026-12-19 05:28:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，我們需要一項國防法案，讓我們能夠完成對伊朗的任務。"
+    },
+    {
+      "id": "5290728",
+      "time": "2026-12-19 05:28:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，不對話始終是危險的。"
+    },
+    {
+      "id": "5290727",
+      "time": "2026-12-19 05:28:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "Kroger將聘請沃爾瑪前高管Andrea Albright。"
+    },
+    {
+      "id": "5290725",
+      "time": "2026-12-19 05:28:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，貝森特與盧特尼克會晤後達成了團結，他當時在場。"
+    },
+    {
+      "id": "5290724",
+      "time": "2026-12-19 05:28:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "OpenAI研究主管將重新負責監督安全團隊。"
+    },
+    {
+      "id": "5290723",
+      "time": "2026-12-19 05:28:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：貝森特和盧特尼克進行了一次良好的會面，團結得以體現。"
+    },
+    {
+      "id": "5290722",
+      "time": "2026-12-19 05:27:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，他沒有看到盧特尼克將責任歸咎於貿易團隊。"
+    },
+    {
+      "id": "mkt:01a28b0c-aafb-7449-ba0c-dd788141319a",
+      "time": "2026-12-19 05:26:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Trump: We are working on a deal to keep the U.S. military in South Korea."
+    },
+    {
+      "id": "5290719",
+      "time": "2026-12-19 05:26:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，美國在韓國駐軍沒有從韓國得到任何回報。"
+    },
+    {
+      "id": "5290718",
+      "time": "2026-12-19 05:26:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，正與韓國就一項協議進行磋商，該協議將允許美軍繼續駐留。"
+    },
+    {
+      "id": "mkt:01a28b0c-7e68-7449-ba0c-d3920ac6a176",
+      "time": "2026-12-19 05:26:21",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's Lee: We will explore ways to cooperate with the United States on economic and security issues."
+    },
+    {
+      "id": "5290717",
+      "time": "2026-12-19 05:26:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，正在推動一項讓美軍繼續駐紮的協議。"
+    },
+    {
+      "id": "5290716",
+      "time": "2026-12-19 05:26:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：我們基本上是在免費向韓國提供軍事支援。"
+    },
+    {
+      "id": "5290715",
+      "time": "2026-12-19 05:25:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國總統李在明：將探討如何在經濟和安全領域與美國開展合作。"
+    },
+    {
+      "id": "5290714",
+      "time": "2026-12-19 05:25:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，他希望在適當的時候訪問韓國。"
+    },
+    {
+      "id": "mkt:01a28b0b-d75a-7449-ba0c-ca93422ea49c",
+      "time": "2026-12-19 05:25:38",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "Trump: I will discuss the overall military situation with South Korean President Lee Jae-myung."
+    },
+    {
+      "id": "5290712",
+      "time": "2026-12-19 05:25:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "曼吉奧內因殺害醫療保險公司執行長被判處35年監禁。"
+    },
+    {
+      "id": "mkt:01a28b0b-26f9-7449-ba0c-c0750297a57f",
+      "time": "2026-12-19 05:24:53",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "U.S. President Trump: Will discuss U.S. forces in South Korea with South Korean President Lee Jae-myung."
+    },
+    {
+      "id": "mkt:01a28b0a-94fe-7449-ba0c-b97adbaf7ae8",
+      "time": "2026-12-19 05:24:15",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "U.S. President Trump (on AI guardrails): The Justice Department is our automatic guardrail."
+    },
+    {
+      "id": "5290711",
+      "time": "2026-12-19 05:24:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，他與李在明將討論整個軍事局勢。"
+    },
+    {
+      "id": "5290710",
+      "time": "2026-12-19 05:23:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，美國對韓國的貿易逆差非常大。"
+    },
+    {
+      "id": "5290709",
+      "time": "2026-12-19 05:23:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，將與李在明討論美國在韓駐軍問題。"
+    },
+    {
+      "id": "5290707",
+      "time": "2026-12-19 05:23:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：我們將討論駐韓美軍問題。"
+    },
+    {
+      "id": "5290706",
+      "time": "2026-12-19 05:23:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "【OpenAI：我們的研究人員往往無法判斷其AI工具做出了什麼決定】OpenAI表示，其研究人員往往無法判斷自己的AI工具在代表他們執行實驗時做出了什麼決定，即使是在研究人員認為最重要的選擇上。在針對他們認為最重要的決策問題時，研究人員在嘗試作答的情況下，回答準確率為51%，而隨機猜測的準確率僅為33%。OpenAI指出，重要的結果會經過額外的檢查。事後，研究人員對Codex約6%的決定提出了異議。OpenAI警告稱，異議如此之少可能僅僅意味著研究人員並不知道Codex到底做了什麼。這些發現指出了該行業可能存在的一個日益嚴重的問題。隨著自主代理（autonomous agents）在構建AI的工作中承擔更多工，機器最終可能會在有關該技術的關鍵決策中佔據更大比重。"
+    },
+    {
+      "id": "mkt:01a28b09-dd45-7449-ba0c-b1b2eb24a991",
+      "time": "2026-12-19 05:23:28",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's Lee says Seoul will explore ways to cooperate with the United States on economic and security issues."
+    },
+    {
+      "id": "5290705",
+      "time": "2026-12-19 05:23:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普談人工智慧護欄：司法部就是我們的自動護欄。"
+    },
+    {
+      "id": "mkt:01a28b09-90b4-7449-ba0c-aba782a53b1d",
+      "time": "2026-12-19 05:23:09",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "U.S. President Trump: We will advance AI guardrails on a bipartisan basis."
+    },
+    {
+      "id": "5290704",
+      "time": "2026-12-19 05:22:31",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國總統特朗普談人工智慧護欄：我們將以兩黨合作的方式推進。"
+    },
+    {
+      "id": "mkt:01a28b08-8ff6-7449-ba0c-a754831bf315",
+      "time": "2026-12-19 05:22:03",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "U.S. President Donald Trump: We don't want to run a trade deficit with any country."
+    },
+    {
+      "id": "mkt:01a28b08-7c01-7449-ba0c-9bf0737c878b",
+      "time": "2026-12-19 05:21:58",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "U.S. President Trump: Will discuss trade and the deficit with South Korean President Lee."
+    },
+    {
+      "id": "5290699",
+      "time": "2026-12-19 05:19:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，我們不希望與任何國家出現逆差。"
+    },
+    {
+      "id": "5290698",
+      "time": "2026-12-19 05:19:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，他和李在明將討論貿易和逆差問題。"
+    },
+    {
+      "id": "5290697",
+      "time": "2026-12-19 05:19:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：我們與韓國的關係非常好。"
+    },
+    {
+      "id": "5290696",
+      "time": "2026-12-19 05:19:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "LifeMD：諾和諾德自費方案為Glemway首月149美元，此後每月299美元。"
+    },
+    {
+      "id": "5290694",
+      "time": "2026-12-19 05:18:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "LifeMD擴大與諾和諾德的合作，提供新獲批的Glemway®。"
+    },
+    {
+      "id": "mkt:01a28b04-43aa-7449-ba0c-9637285f54ed",
+      "time": "2026-12-19 05:17:21",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "U.S. President Trump: I want to talk business with South Korean President Lee."
+    },
+    {
+      "id": "5290693",
+      "time": "2026-12-19 05:16:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，希望與韓國總統李在明談生意。"
+    },
+    {
+      "id": "5290692",
+      "time": "2026-12-19 05:15:59",
+      "tags": [
+        "市場"
+      ],
+      "text": "【Anthropic在納入納斯達克100指數前一交易日大漲】人工智慧企業Anthropic PBC股價週五上揚，在即將納入重要指數之前延續近期上漲行情。 該股收盤上漲13%，連續第六個交易日收漲。ANT在這六輪上漲中累計漲幅超30%，自上月上市以來漲幅接近90%。 Anthropic將在納斯達克100指數年度調編中被納入該指數，調整於12月21日開盤前生效。 在其他AI個股劇烈波動、遭遇拋售壓力的市場環境中，該股走勢格外亮眼。除指數納入利好之外，市場對其下一代人工智慧模型的樂觀預期也支撐股價。"
+    },
+    {
+      "id": "5290691",
+      "time": "2026-12-19 05:15:28",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "貝恩資本私人信貸：根據美國證券交易委員會檔案，在11月要約收購中，1.5957萬股I類股份被提交收購，佔截至2026年9月30日已發行股份的0.04%。"
+    },
+    {
+      "id": "5290690",
+      "time": "2026-12-19 05:15:15",
+      "tags": [
+        "市場"
+      ],
+      "text": "富時A50期指連續夜盤收漲0.21%，報12803點。"
+    },
+    {
+      "id": "mkt:01a28b01-dfc4-7449-ba0c-8b43f044cd50",
+      "time": "2026-12-19 05:14:45",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "U.S. Senator Scott urged agencies to preserve records related to NVIDIA (NVDA.O)."
+    },
+    {
+      "id": "5290687",
+      "time": "2026-12-19 05:14:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "週五（12月18日），美股行業ETF普遍收漲，能源業ETF漲2.32%，網路股指數ETF、可選消費ETF漲2%，科技行業ETF漲1.69%，半導體ETF漲0.5%表現靠後。"
+    },
+    {
+      "id": "mkt:01a28b00-50c0-7449-ba0c-82f9e6fa3513",
+      "time": "2026-12-19 05:13:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "U.S. President Trump: I have a good relationship with South Korean President Lee."
+    },
+    {
+      "id": "em:qqyh_mlc:202612193959486229",
+      "time": "2026-12-19 05:12:58",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "美國總統特朗普表示，想解僱美聯儲理事庫克。"
+    },
+    {
+      "id": "5290686",
+      "time": "2026-12-19 05:12:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "斯科特參議員要求各機構儲存英偉達的記錄。"
+    },
+    {
+      "id": "mkt:01a28aff-e2df-7449-ba0c-7aef9d52ec51",
+      "time": "2026-12-19 05:12:35",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Negotiations with Canada still have some way to go."
+    },
+    {
+      "id": "5290684",
+      "time": "2026-12-19 05:12:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "法拉第未來（FFAI）旗下機器人子公司FF Robotics (FFR) 因股價連續30個交易日低於1美元，收到納斯達克最低買盤價不合規通知。與常規情況不同，由於FFR在今年7月剛完成150合1的反向拆股，根據納斯達克新規，其不再享有常規的180天合規寬限期，面臨直接退市風險。公司表示將繼續推進業務執行以恢復合規。"
+    },
+    {
+      "id": "mkt:01a28aff-cbc8-7449-ba0c-76c71c69f63b",
+      "time": "2026-12-19 05:12:29",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "DXY",
+        "Impact bearish",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "U.S. President Trump says he wants to fire Fed Governor Cook."
+    },
+    {
+      "id": "mkt:01a28aff-93fe-7449-ba0c-6c626a62d0d4",
+      "time": "2026-12-19 05:12:14",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "U.S. President Trump: Canada has nothing we need."
+    },
+    {
+      "id": "5290683",
+      "time": "2026-12-19 05:12:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普談加拿大：我們被坑了，我們想扯平。"
+    },
+    {
+      "id": "5290682",
+      "time": "2026-12-19 05:11:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，美國可以與加拿大達成協議，但必須是一份合適的協議。"
+    },
+    {
+      "id": "5290681",
+      "time": "2026-12-19 05:11:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，與加拿大的談判仍有一段路要走。"
+    },
+    {
+      "id": "5290679",
+      "time": "2026-12-19 05:11:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：加拿大沒有任何我們需要的東西。"
+    },
+    {
+      "id": "mkt:01a28afe-8982-7449-ba0c-65e48da0869f",
+      "time": "2026-12-19 05:11:06",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "【Oil prices mixed on the 18th】U.S. crude futures for January delivery fell 26 cents to $81.25 a barrel, down 0.32%. Brent futures for February delivery rose 36 cents to $90.02 a barrel, up 0.4%."
+    },
+    {
+      "id": "mkt:01a28afe-5924-7449-ba0c-5e948d7fe107",
+      "time": "2026-12-19 05:10:54",
+      "tags": [
+        "MKT News",
+        "DXY",
+        "Impact bullish",
+        "EURUSD",
+        "Impact bearish",
+        "USDJPY"
+      ],
+      "text": "【Dollar index rises 0.23% on the 18th】The dollar index rose 0.23% to 106.292 at the New York close. EUR/USD fell to 1.0685 from 1.0727, GBP/USD to 1.2786 from 1.2794, and USD/JPY rose to 161.67 from 161.45. USD/CHF gained to 0.8681 from 0.8670, while USD/CAD fell to 1.4419 from 1.4441 and USD/SEK to 10.5289 from 10.5449."
+    },
+    {
+      "id": "5290678",
+      "time": "2026-12-19 05:10:42",
+      "tags": [
+        "市場"
+      ],
+      "text": "歐元兌美元EUR/USD日內跌超0.50%，現報1.0670。"
+    },
+    {
+      "id": "5290677",
+      "time": "2026-12-19 05:10:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：想解僱麗莎·庫克。"
+    },
+    {
+      "id": "mkt:01a28afd-e82a-7449-ba0c-527ba13f4353",
+      "time": "2026-12-19 05:10:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【House Democrats unveil agenda for next Congress】House Democratic leader Hakeem Jeffries on Dec. 18 outlined priorities for the first 100 hours of the next Congress, including reversing Republican cuts to Medicaid, ending the war with Iran and repealing U.S. tariffs. Jeffries is expected to become House speaker when the new Congress convenes on Jan. 3, 2027. Democrats also plan to restore Affordable Care Act premium tax credits and advance an AI Bill of Rights in the first month, and to raise the federal minimum wage, expand the child tax credit and reverse Republican cuts to food assistance within the first 100 days."
+    },
+    {
+      "id": "5290676",
+      "time": "2026-12-19 05:10:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：與李在明保持良好關係。"
+    },
+    {
+      "id": "5290674",
+      "time": "2026-12-19 05:09:59",
+      "tags": [
+        "市場"
+      ],
+      "text": "週五（12月18日），彭博電動汽車價格回報指數漲0.41%，報2695.80點，本週累計上漲2.82%，期內維持上漲狀態，12月14日美股盤初顯著上漲，17日再次擴大漲幅。"
+    },
+    {
+      "id": "mkt:01a28afd-6308-7449-ba0c-499e3e8dbba6",
+      "time": "2026-12-19 05:09:51",
+      "tags": [
+        "MKT News",
+        "EURUSD",
+        "Impact bearish"
+      ],
+      "text": "EUR/USD is down more than 0.50% intraday at 1.0670."
+    },
+    {
+      "id": "mkt:01a28afa-f31e-7449-ba0c-42b063625207",
+      "time": "2026-12-19 05:07:11",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Wall Street (US)",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100",
+        "Dow"
+      ],
+      "text": "【U.S. stocks rebound, with S&P and Nasdaq posting biggest three-day gains in over a year】The S&P 500 rose 5.9% over three sessions, its biggest three-day gain since April 2025. The Nasdaq gained 7.7% over the same period, also its biggest three-day advance since April 2025. For the week, the S&P 500 rose 3.3%, the Dow added 1.2% and the Nasdaq gained 5.5%."
+    },
+    {
+      "id": "5290662",
+      "time": "2026-12-19 05:06:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "Gap獲得10億紐西蘭元信貸額度。"
+    },
+    {
+      "id": "mkt:01a28af8-aa8d-7449-ba0c-3bf58776051b",
+      "time": "2026-12-19 05:04:41",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "Dow",
+        "Impact bullish",
+        "S&P500",
+        "Nasdaq100"
+      ],
+      "text": "The Dow Jones Industrial Average rose 601.13 points, or 1.23%, to 49,574.92 on Friday, Dec. 18. The S&P 500 gained 104.94 points, or 1.46%, to 7,301.54, while the Nasdaq Composite added 468 points, or 1.92%, to 24,888.18."
+    },
+    {
+      "id": "5290660",
+      "time": "2026-12-19 05:04:20",
+      "tags": [
+        "公司"
+      ],
+      "text": "巴西石油公司在一起針對少數股東的仲裁案中勝訴。"
+    },
+    {
+      "id": "5290659",
+      "time": "2026-12-19 05:04:07",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "納斯達克指數三天內上漲 7.7%，創下自 2025 年 4 月以來最大的三日漲幅。標普500指數三天內上漲5.9%，創下2025年4月以來最大的三日漲幅。"
+    },
+    {
+      "id": "5290658",
+      "time": "2026-12-19 05:04:00",
+      "tags": [
+        "市場"
+      ],
+      "text": "本週，標普500指數上漲3.3%，道瓊斯指數上漲1.2%，納斯達克指數上漲5.5%。"
+    },
+    {
+      "id": "mkt:01a28af7-fdd5-7449-ba0c-379bd92b0242",
+      "time": "2026-12-19 05:03:57",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution",
+        "ANT.O"
+      ],
+      "text": "ANTHROPIC (ANT.O) had a market capitalization above $2 tln at Friday’s close."
+    },
+    {
+      "id": "mkt:01a28af6-b7e1-7449-ba0c-2dccd06e057c",
+      "time": "2026-12-19 05:02:33",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Wall Street (US)",
+        "Star Stocks",
+        "Tesla",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100",
+        "Dow"
+      ],
+      "text": "【U.S. stocks close higher; Anthropic rises more than 12%】U.S. stocks closed higher Friday, with the Dow up 1.23%, the S&P 500 up 1.46% and the Nasdaq up 1.92%, according to preliminary data. Anthropic surged 12.78%, its biggest one-day gain since Dec. 3. Tesla rose 4.6% and NVIDIA gained 2.5%, while Micron fell 6.22% and Sandisk dropped 4.38%. The Nasdaq Golden Dragon China Index rose more than 0.6%; iQIYI gained 3.25% and NetEase rose 0.98%."
+    },
+    {
+      "id": "5290657",
+      "time": "2026-12-19 05:02:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "Quest Diagnostics表示，保險覆蓋了部分資料洩露相關費用。"
+    },
+    {
+      "id": "5290656",
+      "time": "2026-12-19 05:02:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "Quest Diagnostics表示，此次資料洩露未對運營造成實質性影響。"
+    },
+    {
+      "id": "5290655",
+      "time": "2026-12-19 05:01:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "Quest Diagnostics表示，約245萬名患者受到資料洩露影響。"
+    },
+    {
+      "id": "5290654",
+      "time": "2026-12-19 05:01:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦通訊委員會取消調幅和調頻廣播的子上限。"
+    },
+    {
+      "id": "5290651",
+      "time": "2026-12-19 05:01:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "ADVISORSHARES大麻ETF暴跌25%，創一年來最大單日跌幅。"
+    },
+    {
+      "id": "5290650",
+      "time": "2026-12-19 05:01:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "耐克股價收跌6.7%，創2013年8月以來最低水平。"
+    },
+    {
+      "id": "5290649",
+      "time": "2026-12-19 05:00:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦通訊委員會修訂地方廣播所有權規則。"
+    },
+    {
+      "id": "5290648",
+      "time": "2026-12-19 05:00:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "Volaris完成最高2億美元信貸融資。"
+    },
+    {
+      "id": "5290647",
+      "time": "2026-12-19 05:00:48",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【美股收盤：三大股指集體收漲】道指漲1.23%，標普500指數漲1.46%，納指漲1.90%。APP AppLovin漲9.25%，CoreWeave漲7.52%，Reddit漲7.28%，挪威郵輪漲6.91%，嘉年華漲6.42%，Axon Enterprise漲6.38%。“七姐妹”方面：特斯拉漲4.51%，微軟漲3.00%，蘋果漲2.72%，英偉達漲2.55%，亞馬遜漲1.89%，谷歌漲1.29%，Meta Platforms漲1.25%。"
+    },
+    {
+      "id": "5290645",
+      "time": "2026-12-19 05:00:03",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【納斯達克中國金龍指數收漲0.55%】億航漲17.61%，AIFU漲9.70%，文遠知行漲6.62%，小鵬汽車漲6.24%，蔚來漲5.34%。"
+    },
+    {
+      "id": "5290644",
+      "time": "2026-12-19 04:59:44",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "美國財政部：截至12月17日，美國政府距離41.1萬億美元的借款上限還差4487億美元。"
+    },
+    {
+      "id": "5290643",
+      "time": "2026-12-19 04:59:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國眾議院民主黨領袖公佈新一屆國會議程】央視記者當地時間12月18日獲悉，美國國會眾議院民主黨領袖傑弗里斯公佈了新一屆國會開始運作後首個100小時的議程，包括撤銷共和黨對醫療補助計劃的削減措施、結束對伊朗戰事以及廢除美政府實施的關稅措施等。傑弗里斯預計將於2027年1月3日新一屆國會開啟後出任眾議院議長。他表示，民主黨掌控眾議院後首月的工作重點還包括恢復《平價醫療法案》下的醫保稅收抵免、推進人工智慧“權利法案”等。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a28af2-e269-7449-ba0c-20fedd182fde",
+      "time": "2026-12-19 04:58:23",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Secretary of State Rubio: Sanctions imposed on five individuals and 11 entities in Cuba’s financial services, manufacturing and energy sectors."
+    },
+    {
+      "id": "5290641",
+      "time": "2026-12-19 04:58:14",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【美股Anthropic盤中漲超10% 市值突破2萬億美元】美股Anthropic盤中漲超12.2%，現報154.28美元，總市值為2.06萬億美元。Anthropic將於2026年12月21日（週一）美股開盤前正式納入納斯達克100指數，機構測算有望帶來120億至187億美元的被動配置資金需求。"
+    },
+    {
+      "id": "5290640",
+      "time": "2026-12-19 04:57:21",
+      "tags": [
+        "公司",
+        "市場",
+        "央行",
+        "國際"
+      ],
+      "text": "【熱門美債交易押注10年期收益率即將跌破4%】一項瞄準10年期美債收益率在1月美聯儲政策會議前跌破4%的看漲交易，本週躍升為市場最熱門的頭寸之一。芝加哥商品交易所集團（CME Group Inc.）的未平倉合約資料顯示，市場對2027年2月到期的三個10年期美債期貨期權的需求激增，這些期權將在1月27日美聯儲利率決議公佈前一週到期。截至週四，這三個看漲期權是持倉量最大的合約，其行權價大致對應10年期美債收益率較當前近5%的水平下降約110個基點。據列出這些合約的CME稱，市場對這三個行權價頭寸的需求，推動了10年期美債期貨期權未平倉合約出現自2007年有記錄以來的最大單日增幅。"
+    },
+    {
+      "id": "5290639",
+      "time": "2026-12-19 04:57:13",
+      "tags": [
+        "市場"
+      ],
+      "text": "ANTHROPIC 股價迅速延續漲勢，上漲 13%。"
+    },
+    {
+      "id": "5290638",
+      "time": "2026-12-19 04:57:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "Chatgpt：Windows和Mac平臺上的Plus和Business Standard使用者每週可免費體驗Skydive最多一小時（使用量已包含在內），活動持續至1月2日。"
+    },
+    {
+      "id": "5290637",
+      "time": "2026-12-19 04:55:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國務卿魯比奧：今天，我對古巴金融服務、製造業和能源行業的5名個人和11個實體實施制裁。"
+    },
+    {
+      "id": "5290636",
+      "time": "2026-12-19 04:54:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "穆迪評級在哥倫比亞主權評級行動後對八家哥倫比亞金融機構採取評級行動。"
+    },
+    {
+      "id": "5290633",
+      "time": "2026-12-19 04:51:53",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）：12月15日當週，投機者所持墨西哥比索多頭頭寸創2025年7月份以來新低。"
+    },
+    {
+      "id": "5290630",
+      "time": "2026-12-19 04:51:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國眾議院議長約翰遜表示，尚未決定是否完成2027年1月開始的新一屆兩年任期，不排除提前離開國會。"
+    },
+    {
+      "id": "5290627",
+      "time": "2026-12-19 04:49:35",
+      "tags": [
+        "市場"
+      ],
+      "text": "週五（12月18日）紐約尾盤，歐元兌美元跌0.43%，報1.0678，本週累計下跌1.02%。英鎊兌美元跌0.11%，報1.2778，本週累跌1.12%。美元兌瑞郎漲0.18%，報0.8687，本週累漲0.68%。"
+    },
+    {
+      "id": "mkt:01a28aea-cd8b-7449-ba0c-1adcc6c6fdf6",
+      "time": "2026-12-19 04:49:33",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Johnson undecided on future after leaving House speakership, may exit Congress early】House Speaker Mike Johnson has not decided whether to serve the full two-year term beginning in January 2027 and may leave Congress early, CBS reported. He will step down as speaker on Jan. 3, with his immediate priority helping Republicans transition to the House minority. Johnson declined to rule out a 2028 presidential run, saying he is weighing whether he can make a greater contribution in Congress or elsewhere."
+    },
+    {
+      "id": "5290626",
+      "time": "2026-12-19 04:49:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國食品藥品監督管理局（FDA）訊息：貝朗醫療（B. Braun Medical）在FDA釋出早期警報後召回低容量血液管路。"
+    },
+    {
+      "id": "5290625",
+      "time": "2026-12-19 04:48:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "Vinci預計，法國交通稅將在2026年帶來約4.6億歐元費用。"
+    },
+    {
+      "id": "5290624",
+      "time": "2026-12-19 04:47:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "Vinci仍表示，2026年自由現金流可能達到60億歐元。"
+    },
+    {
+      "id": "5290623",
+      "time": "2026-12-19 04:47:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "Vinci預計2026年淨利潤和營業利潤將下降，此前曾預計增長。"
+    },
+    {
+      "id": "5290622",
+      "time": "2026-12-19 04:45:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "Vinci因法國稅負調整2026年盈利指引。"
+    },
+    {
+      "id": "5290621",
+      "time": "2026-12-19 04:45:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國家航空航天局支援的一項任務將在軌測試低溫流體管理技術。"
+    },
+    {
+      "id": "5290620",
+      "time": "2026-12-19 04:44:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "魯比奧就進一步制裁古巴發表宣告。"
+    },
+    {
+      "id": "5290619",
+      "time": "2026-12-19 04:44:14",
+      "tags": [
+        "公司"
+      ],
+      "text": "SB能源公司：公司在得克薩斯州的資料中心專案獲得ERCOT的6.1吉瓦零批次分類。"
+    },
+    {
+      "id": "5290618",
+      "time": "2026-12-19 04:44:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿爾諾家族將於2027年1月對Christian Dior股票發起現金收購要約。"
+    },
+    {
+      "id": "5290617",
+      "time": "2026-12-19 04:43:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "Christian Dior：關於Agache合併的股東大會定於2026年12月30日舉行。"
+    },
+    {
+      "id": "5290616",
+      "time": "2026-12-19 04:43:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "Christian Dior和Arnault家族獲得法國金融市場管理局（AMF）對Agache合併的豁免。Christian Dior和Arnault家族將持有Agache 98.04%的股本和97.87%的投票權。要約收購預計將於2027年第一季度啟動。"
+    },
+    {
+      "id": "5290615",
+      "time": "2026-12-19 04:43:21",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【美國法官否決放寬大麻監管，大麻股應聲暴跌】在美國緝毒局（DEA）一名法官建議將非醫用大麻保留在限制最嚴格的毒品類別中後，大麻股遭遇重挫，這一決定對總統特朗普構成了駁斥。法官Derek Julius的這項建議現已提交給DEA局長Terrance Cole，由其決定是接受還是拒絕法院的這一觀點。特朗普此前一直支援重新分類，長期以來，將所有型別的大麻產品重新分類被視為釋放大麻市場增長潛力的關鍵。在有關法院表示非醫用大麻應保留為附表I物質、從而否決了政府將其列為附表III（Schedule III）提議的報道傳出後，Trulieve Cannabis Corp.、Curaleaf Holdings Inc.、Green Thumb Industries Inc. 和 Verano Holdings Corp. 的股價均下跌超過20%。"
+    },
+    {
+      "id": "5290614",
+      "time": "2026-12-19 04:41:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱又一艘油輪在霍爾木茲海峽以東海域觸雷】當地時間18日晚，伊朗海軍表示，不久前，又一艘油輪在霍爾木茲海峽以東的限制區域內航行時觸雷，隨後被迫停航。這是當晚在霍爾木茲海峽以東海域，第二艘因觸雷起火的油輪。（央視新聞）"
+    },
+    {
+      "id": "5290613",
+      "time": "2026-12-19 04:40:41",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國駐英國大使鄭澤光訪問英國葛蘭素史克集團】2026年12月17日，中國駐英國大使鄭澤光訪問英國知名製藥企業葛蘭素史克集團，與集團主席司明麒等公司高層座談交流。鄭澤光重點介紹中國“十五五”規劃實施情況以及支援生物醫藥產業高質量發展、擴大高水平對外開放政策舉措，歡迎葛蘭素史克進一步擴大在華投資合作，更好實現互利共贏。（中國駐英國大使館）"
+    },
+    {
+      "id": "5290612",
+      "time": "2026-12-19 04:40:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "路易吉·曼焦內表示，他對槍殺布萊恩·湯普森感到抱歉。"
+    },
+    {
+      "id": "5290611",
+      "time": "2026-12-19 04:40:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "曼吉奧內表示，除了他自己，沒有人可以責怪。"
+    },
+    {
+      "id": "5290610",
+      "time": "2026-12-19 04:39:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "微軟：Muse Wonder、Muse Spark 1.3和Muse Ember 1.1三款模型現已透過Microsoft Foundry提供公開預覽。"
+    },
+    {
+      "id": "5290607",
+      "time": "2026-12-19 04:32:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "【法國政府連續化解多項不信任動議 兩項重要預演算法案終獲透過】當地時間12月18日晚，法國國民議會先後否決了左翼黨派提出的四項針對政府的不信任動議。至此，法國2027年國家預演算法案和社會保障預演算法案均獲最終透過。其中，針對社會保障預演算法案提出的兩項不信任動議分別獲得119票和149票贊成，均未達到透過所需的288票。隨後，針對國家預演算法案提出的兩項不信任動議也遭否決，其中由社會黨議員團提出的最後一項不信任動議獲得142票贊成。16日晚，法國總理勒科爾尼在國民議會最終審議上述兩項預演算法案時，兩次動用法國憲法第49條第3款，繞過議會投票推動法案透過。法國左翼政黨“不屈的法蘭西”、生態黨等黨派議員隨後共提交四項針對政府的不信任動議。（央視新聞）"
+    },
+    {
+      "id": "5290606",
+      "time": "2026-12-19 04:32:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽評級：國家級網路攻擊擾亂運營；信貸影響有限。"
+    },
+    {
+      "id": "5290605",
+      "time": "2026-12-19 04:32:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "CFTC：截至12月16日當週，WTI原油投機者將WTI原油淨多頭頭寸削減1,318手，至39,173手。"
+    },
+    {
+      "id": "5290604",
+      "time": "2026-12-19 04:31:40",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【美國10年期國債收益率本週漲超8個基點】週五（12月18日）紐約尾盤，美國10年期國債收益率跌1.42個基點，報4.9752%，本週累計上漲8.41個基點，12月6-17日持續上揚。兩年期美債收益率跌0.16個基點，報4.8131%，本週累漲5.20個基點；30年期美債收益率累漲9.49個基點，報5.3683%。2/10年期美債收益率利差累漲2.990個基點，報+16.193個基點。10年期通脹保值國債（TIPS）收益率累漲4.38個基點，至2.8240%；兩年期TIPS收益率累漲4個基點，至2.8316%；30年期TIPS收益率漲5.17個基點，至3.2341%。"
+    },
+    {
+      "id": "5290603",
+      "time": "2026-12-19 04:31:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特官方媒體援引能源部訊息人士的話報道，吉贊一處配電站發生火災，未報告人員傷亡。"
+    },
+    {
+      "id": "5290601",
+      "time": "2026-12-19 04:30:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "CFTC：COMEX銅投機者在截至12月16日的一週內將淨多頭頭寸削減1,241手至22,703手。"
+    },
+    {
+      "id": "5290600",
+      "time": "2026-12-19 04:30:22",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會(CFTC)：COMEX黃金投機者截至12月16日當週將淨多頭頭寸減少993手，至108,566手。"
+    },
+    {
+      "id": "5290598",
+      "time": "2026-12-19 04:30:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "CFTC：截至12月16日當週，NYMEX和ICE四大市場的天然氣投機者將淨空頭頭寸增加493手，至272,244手。"
+    },
+    {
+      "id": "5290597",
+      "time": "2026-12-19 04:30:00",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）：截至12月16日當週，COMEX白銀投機者將淨空頭頭寸減少1199份，至4468份。"
+    },
+    {
+      "id": "5290596",
+      "time": "2026-12-19 04:29:52",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月16日當週，洲際交易所（ICE）原糖投機者淨多頭頭寸減少7660手，至43498手。"
+    },
+    {
+      "id": "5290594",
+      "time": "2026-12-19 04:29:39",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會：截至12月16日當週，洲際交易所可可期貨投機者將淨空頭頭寸增加1,281手，至24,380手。"
+    },
+    {
+      "id": "5290593",
+      "time": "2026-12-19 04:28:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "【法國議會表決透過2027年預算案，總理勒科爾尼挺過不信任投票】法國議會透過2027年預算最終版本。總理塞巴斯蒂安·勒科爾尼在當地時間週五晚間接連迎來不信任動議表決，最終順利過關，為這場持續數月、圍繞政府控債方案的不確定性畫上句號。左翼議員針對財政法案提出的最後四項不信任動議均未獲透過。勒龐領導的極右翼政黨國民聯盟選擇投棄權票，保障勒科爾尼得以留任，預算案順利走完審批流程。"
+    },
+    {
+      "id": "5290588",
+      "time": "2026-12-19 04:26:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "得克薩斯州州長阿博特表示，特斯拉的擴建代表80億美元的資本投資。"
+    },
+    {
+      "id": "5290587",
+      "time": "2026-12-19 04:25:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "得克薩斯州州長阿博特表示，特斯拉的擴建將創造500個就業崗位。"
+    },
+    {
+      "id": "5290584",
+      "time": "2026-12-19 04:21:44",
+      "tags": [
+        "公司",
+        "其他",
+        "焦點"
+      ],
+      "text": "得克薩斯州向特斯拉提供4000萬美元半導體創新基金撥款。"
+    },
+    {
+      "id": "5290582",
+      "time": "2026-12-19 04:20:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "法國2027年預算案獲得透過。"
+    },
+    {
+      "id": "5290581",
+      "time": "2026-12-19 04:19:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參議院銀行委員會就出口管制問題傳喚證人。"
+    },
+    {
+      "id": "5290580",
+      "time": "2026-12-19 04:18:09",
+      "tags": [
+        "市場"
+      ],
+      "text": "週五（12月18日）紐約尾盤，美元兌日元漲0.1%，報161.68日元，本週累計上漲0.19%，交投區間為162.26-160.78日元，12月17日北京時間20:30顯著跳水。本週，歐元兌日元累跌0.73%，英鎊兌日元累跌0.87%，日元兌離岸人民幣累漲0.18%。"
+    },
+    {
+      "id": "5290579",
+      "time": "2026-12-19 04:17:14",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【韓國總統：政策獨立性不能作為央行豁免搬遷的理由】韓國總統李在明在X平臺發帖稱，包括利率決策在內的韓國央行政策獨立性，不能成為其豁免執行政府的公共機構搬遷政策的理由。他表示，韓國央行的獨立性將得到充分保障。李在明呼籲配合政府政策。韓國央行官員稱，若總部遷出首爾，恐削弱貨幣和外匯政策公信力。"
+    },
+    {
+      "id": "5290576",
+      "time": "2026-12-19 04:13:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴西政府與BRB銀行的協議包括Caixa銀行提供的30億雷亞爾貸款。"
+    },
+    {
+      "id": "5290575",
+      "time": "2026-12-19 04:13:08",
+      "tags": [
+        "市場"
+      ],
+      "text": "週五（12月18日）紐約尾盤，ICE美元指數漲0.23%，報106.293點，本週累漲0.75%，交投區間為105.450-106.650點。彭博美元指數漲0.23%，報1269.30點，本週累漲0.68%，日內交投區間為1260.01-1272.87點。"
+    },
+    {
+      "id": "5290572",
+      "time": "2026-12-19 04:09:26",
+      "tags": [
+        "市場"
+      ],
+      "text": "【芝加哥小麥期貨本週跌超1.5%，大豆油漲超3.1%】週五（12月18日）紐約尾盤，彭博穀物分類指數漲0.3%，報29.0123點，本週累計下跌0.45%。CBOT玉米期貨累跌0.45%，報4.42美元/蒲式耳。CBOT小麥期貨累跌1.52%，報5.5175美元/蒲式耳。CBOT大豆期貨累漲0.67%，報12.6975美元/蒲式耳，豆粕期貨累跌0.38%，豆油期貨累漲3.16%。"
+    },
+    {
+      "id": "5290571",
+      "time": "2026-12-19 04:08:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿聯酋航空將波音777X從2027年航班計劃中移除。"
+    },
+    {
+      "id": "5290567",
+      "time": "2026-12-19 04:04:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴西最高法院批准BRB資產拆分協議。"
+    },
+    {
+      "id": "5290566",
+      "time": "2026-12-19 04:03:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國地質調查局：中大西洋海嶺發生5.5級地震。"
+    },
+    {
+      "id": "5290565",
+      "time": "2026-12-19 04:03:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽評級：2027年拉美紙漿和造紙行業展望保持中性。"
+    },
+    {
+      "id": "5290562",
+      "time": "2026-12-19 04:03:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴克萊銀行：維持2027年布倫特原油每桶88美元的價格預測面臨的風險偏向上行。"
+    },
+    {
+      "id": "5290559",
+      "time": "2026-12-19 04:02:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "eBay：卡森城資料中心將於2027年初開工建設，2029年初投入運營。"
+    },
+    {
+      "id": "5290558",
+      "time": "2026-12-19 04:02:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "eBay：卡森城資料中心初始容量將為24.9兆瓦。eBay將為卡森城開發專案出資建設一座300萬加侖的儲水罐。"
+    },
+    {
+      "id": "5290557",
+      "time": "2026-12-19 04:02:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "eBay與Bagwell市長宣佈在卡森城建設無水設計資料中心。"
+    },
+    {
+      "id": "5290555",
+      "time": "2026-12-19 04:02:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "eBay的資料中心將支援最多1000個建築崗位和45個全職崗位。"
+    },
+    {
+      "id": "5290553",
+      "time": "2026-12-19 04:00:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國農業部：美國11月肉牛存欄量同比增長95.0%（市場預估為102.5%）。"
+    },
+    {
+      "id": "5290552",
+      "time": "2026-12-19 04:00:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國農業部：美國11月牛銷售量為99.0%（市場預估為99.3%）。"
+    },
+    {
+      "id": "5290551",
+      "time": "2026-12-19 04:00:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗外交部發言人：歐洲無法透過指責伊朗獲得安全，也不能依靠順從美國來重塑自身地位】伊朗外交部發言人表示，卡婭・卡拉斯指責伊朗 “輸出動盪”，但歐洲也必須為自身不當行徑與共謀行為承擔責任。歐盟這種不負責任的做法，恰恰助長了歐洲口中想要反對的動盪。歐洲無法透過指責伊朗獲得安全，也不能依靠順從美國來重塑自身地位。這些政策本身就是問題所在，而非解決辦法。"
+    },
+    {
+      "id": "5290545",
+      "time": "2026-12-19 03:57:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "羅馬尼亞預計2027年預算赤字目標為佔GDP的5.3%。"
+    },
+    {
+      "id": "5290542",
+      "time": "2026-12-19 03:55:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "玻利維亞頒佈旨在吸引外資的投資法。"
+    },
     {
       "id": "5290540",
       "time": "2026-12-19 03:52:15",
