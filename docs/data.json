@@ -1,7 +1,53 @@
 {
-  "updated": "2026-12-18 11:06:40",
-  "count": 6724,
+  "updated": "2026-12-18 11:10:29",
+  "count": 6725,
   "items": [
+    {
+      "id": "5288757",
+      "time": "2026-12-18 11:09:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【地平線計劃明年推征程7P】12月18日，在2026地平線技術生態大會上，地平線創始人兼CEO餘凱正式釋出征程7P，稱其為邁向L4級自動駕駛的超級計算平臺。據悉，征程7P搭載原生BPU黎曼計算架構、原生CV ISP ，將於2027年推向市場。餘凱表示，BPU黎曼是國內首個物理AI原生智慧計算架構，支援2-32bit全精度覆蓋，有望將開發效率提升5倍。另據介紹，地平線目前產品矩陣涵蓋征程2、征程3等入門產品，征程5等普惠產品，以及征程6H、征程6P、星空6P等旗艦產品。商業模式方面，包含晶片IP授權、HSD Together在內的Android+ARM 模式等合作方式。"
+    },
+    {
+      "id": "5288756",
+      "time": "2026-12-18 11:09:36",
+      "tags": [
+        "公司"
+      ],
+      "text": "【西部高階摩托車產業基地在大渡口區揭牌】據重慶市經濟和資訊化委員會公眾號，12月16日，西部高階摩托車產業基地在大渡口區正式揭牌。高階摩托車產業是大渡口重點培育的主導產業之一。目前全區已彙集錢江摩托、春風動力、虯龍科技、魔邁科技、金浪科技5家整車企業和350餘家零部件企業，其中規上企業42家，產品出口150多個國家和地區，整車本地配套率超85%。今年，全區整車產量將突破25萬臺、產業規模超100億元，還成功入選國家中小企業特色產業叢集。值得一提的是，揭牌儀式上，錢江摩托——重慶錢江機車工業有限公司首臺車順利下線。該專案自去年6月簽約落戶大渡口，僅一年多時間，7.4萬平方米廠房就完成建設並搭建生產線，目前已進入量產階段。"
+    },
+    {
+      "id": "mkt:01a28720-1f13-7449-b9f4-29cda52a1279",
+      "time": "2026-12-18 11:09:18",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bullish",
+        "DXY"
+      ],
+      "text": "【Yen pares gains after Bank of Japan hike; focus shifts to Ueda briefing】The yen pared gains against the dollar after the Bank of Japan raised rates, with two board members dissenting. The decision was widely expected. The yen had earlier gained as much as 0.3%, with the dollar trading around 161 yen. The currency’s recent slide past 160 yen per dollar has kept markets alert to possible intervention. Japanese officials have said the pace and disorderliness of exchange-rate moves, rather than any specific level, determine whether intervention is warranted. Earlier joint U.S.-Japan intervention briefly supported the yen, but it resumed its decline amid a wide rate differential and persistent inflation risks. Markets will look to Governor Kazuo Ueda’s news conference for clues on the pace and extent of further tightening; a less hawkish tone than expected could weaken the yen again. Federal Reserve signals of further rate hikes have already supported the dollar."
+    },
+    {
+      "id": "5288755",
+      "time": "2026-12-18 11:07:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "瑞薩電子：交易完成後，Aras將成為瑞薩電子的間接子公司。"
+    },
+    {
+      "id": "5288754",
+      "time": "2026-12-18 11:06:37",
+      "tags": [
+        "公司"
+      ],
+      "text": "【新世界發展與華潤置地合作的香港元朗南二期住宅專案動工】12月18日，新世界發展宣佈，集團與華潤置地（海外）有限公司（下稱華潤置地（海外））合作的香港北部都會區元朗南二期住宅專案已動工。該二期專案將興建兩棟住宅，預計提供約1100套單位，最快於2028年推售。"
+    },
     {
       "id": "mkt:01a2871d-4916-7449-b9f4-25109d475a0e",
       "time": "2026-12-18 11:06:12",
@@ -47,6 +93,15 @@
         "其他"
       ],
       "text": "比亞迪汽車：6分50秒964！ 量產電車紐北圈速第一，在世界最嚴苛的賽道上騰勢Z重新整理了全球超跑的新紀錄。"
+    },
+    {
+      "id": "em:qqyh_rbyh:202612183958879589",
+      "time": "2026-12-18 11:03:17",
+      "tags": [
+        "央行",
+        "日本央行"
+      ],
+      "text": "日本央行表示，CPI漲幅可能加速至明顯高於2%的水平。"
     },
     {
       "id": "5288749",
@@ -60181,47 +60236,6 @@
         "MKT News"
       ],
       "text": "Gaza Peace Council: We look forward to continued implementation of Trump’s comprehensive peace plan and to advancing follow-up work based on progress already made."
-    },
-    {
-      "id": "5273019",
-      "time": "2026-12-11 11:10:09",
-      "tags": [
-        "其他"
-      ],
-      "text": "巴西國會批准盧拉增稅法案。"
-    },
-    {
-      "id": "5273018",
-      "time": "2026-12-11 11:07:54",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【韓媒：韓企組團探秘杭州“六小龍”】韓國《金融新聞》12月8日文章，原題：韓國成長金融投資運營公司執行長為何到訪培育了DeepSeek和宇樹科技的中國杭州？ 韓國成長金融投資運營公司（K-Growth）執行長張相益（音）在即將投放6000億韓元風險資本之際，走訪了有著“中國矽谷”之稱的杭州。此行旨在實地考察孕育了人工智慧（AI）公司DeepSeek和人形機器人製造商宇樹科技的中國科創實力，並深入瞭解中國創新企業賴以成長的風險投資生態。 在他看來，中國不應僅被視作科技領域的競爭對手，同時也是市場與供應鏈上的合作伙伴。他希望藉助本次考察，為韓國中小企業挖掘投資機遇、尋找新的增長突破口。（環球時報）"
-    },
-    {
-      "id": "mkt:01a26311-bc03-7999-811a-529780f95f45",
-      "time": "2026-12-11 11:07:16",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "The RBNZ encourages practical precautionary measures to guard against disruptions to banking services, including those caused by cyberattacks."
-    },
-    {
-      "id": "mkt:01a26311-9934-7999-811a-4a503c8b13af",
-      "time": "2026-12-11 11:07:07",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "RBNZ: We encourage New Zealanders to consider opening accounts with at least two different deposit-taking institutions."
-    },
-    {
-      "id": "mkt:01a26311-3954-7999-811a-410b65182217",
-      "time": "2026-12-11 11:06:42",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "RBNZ has set up a temporary website to publish urgent information in the interim."
     }
   ]
 }
