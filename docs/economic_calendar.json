@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 11:10:35",
+  "updated": "2026-12-18 11:14:25",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
@@ -15434,64 +15434,6 @@
               "history_checked_at": "2026-12-06 00:08:29"
             },
             {
-              "id": "capital:1179752",
-              "fid": "1179752",
-              "interval": "this_week",
-              "date": "2026-12-18",
-              "time": "00:00",
-              "datetime": "2026-12-18 00:00:00",
-              "display_time": "12/18 00:00",
-              "country": "日本",
-              "title": "日本至12月18日央行目標利率",
-              "importance": 2,
-              "previous": "1.25 %",
-              "forecast": "-- %",
-              "actual": "-- %",
-              "actual_released": true,
-              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179752",
-              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-              "history": [
-                {
-                  "date": "10/30",
-                  "actual": "1.25",
-                  "forecast": "1.25",
-                  "previous": "1.25"
-                },
-                {
-                  "date": "09/18",
-                  "actual": "1.25",
-                  "forecast": "1.25",
-                  "previous": "1"
-                },
-                {
-                  "date": "07/31",
-                  "actual": "1",
-                  "forecast": "1",
-                  "previous": "1"
-                },
-                {
-                  "date": "06/16",
-                  "actual": "1",
-                  "forecast": "1",
-                  "previous": "0.75"
-                },
-                {
-                  "date": "04/28",
-                  "actual": "0.75",
-                  "forecast": "0.75",
-                  "previous": "0.75"
-                },
-                {
-                  "date": "03/19",
-                  "actual": "0.75",
-                  "forecast": "0.75",
-                  "previous": "0.75"
-                }
-              ],
-              "history_status": "cached",
-              "history_checked_at": "2026-12-06 00:13:43"
-            },
-            {
               "id": "capital:1195202",
               "fid": "1195202",
               "interval": "this_week",
@@ -16646,6 +16588,64 @@
                   "actual": "-23",
                   "forecast": "-24",
                   "previous": "-23"
+                }
+              ],
+              "history_status": "cached",
+              "history_checked_at": "2026-12-06 00:13:43"
+            },
+            {
+              "id": "capital:1179752",
+              "fid": "1179752",
+              "interval": "this_week",
+              "date": "2026-12-18",
+              "time": "10:00",
+              "datetime": "2026-12-18 10:00:00",
+              "display_time": "12/18 10:00",
+              "country": "日本",
+              "title": "日本至12月18日央行目標利率",
+              "importance": 2,
+              "previous": "1.25 %",
+              "forecast": "1.5 %",
+              "actual": "1.5 %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179752",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "10/30",
+                  "actual": "1.25",
+                  "forecast": "1.25",
+                  "previous": "1.25"
+                },
+                {
+                  "date": "09/18",
+                  "actual": "1.25",
+                  "forecast": "1.25",
+                  "previous": "1"
+                },
+                {
+                  "date": "07/31",
+                  "actual": "1",
+                  "forecast": "1",
+                  "previous": "1"
+                },
+                {
+                  "date": "06/16",
+                  "actual": "1",
+                  "forecast": "1",
+                  "previous": "0.75"
+                },
+                {
+                  "date": "04/28",
+                  "actual": "0.75",
+                  "forecast": "0.75",
+                  "previous": "0.75"
+                },
+                {
+                  "date": "03/19",
+                  "actual": "0.75",
+                  "forecast": "0.75",
+                  "previous": "0.75"
                 }
               ],
               "history_status": "cached",
@@ -41135,64 +41135,6 @@
       "history_checked_at": "2026-12-06 00:08:29"
     },
     {
-      "id": "capital:1179752",
-      "fid": "1179752",
-      "interval": "this_week",
-      "date": "2026-12-18",
-      "time": "00:00",
-      "datetime": "2026-12-18 00:00:00",
-      "display_time": "12/18 00:00",
-      "country": "日本",
-      "title": "日本至12月18日央行目標利率",
-      "importance": 2,
-      "previous": "1.25 %",
-      "forecast": "-- %",
-      "actual": "-- %",
-      "actual_released": true,
-      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179752",
-      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-      "history": [
-        {
-          "date": "10/30",
-          "actual": "1.25",
-          "forecast": "1.25",
-          "previous": "1.25"
-        },
-        {
-          "date": "09/18",
-          "actual": "1.25",
-          "forecast": "1.25",
-          "previous": "1"
-        },
-        {
-          "date": "07/31",
-          "actual": "1",
-          "forecast": "1",
-          "previous": "1"
-        },
-        {
-          "date": "06/16",
-          "actual": "1",
-          "forecast": "1",
-          "previous": "0.75"
-        },
-        {
-          "date": "04/28",
-          "actual": "0.75",
-          "forecast": "0.75",
-          "previous": "0.75"
-        },
-        {
-          "date": "03/19",
-          "actual": "0.75",
-          "forecast": "0.75",
-          "previous": "0.75"
-        }
-      ],
-      "history_status": "cached",
-      "history_checked_at": "2026-12-06 00:13:43"
-    },
-    {
       "id": "capital:1195202",
       "fid": "1195202",
       "interval": "this_week",
@@ -42347,6 +42289,64 @@
           "actual": "-23",
           "forecast": "-24",
           "previous": "-23"
+        }
+      ],
+      "history_status": "cached",
+      "history_checked_at": "2026-12-06 00:13:43"
+    },
+    {
+      "id": "capital:1179752",
+      "fid": "1179752",
+      "interval": "this_week",
+      "date": "2026-12-18",
+      "time": "10:00",
+      "datetime": "2026-12-18 10:00:00",
+      "display_time": "12/18 10:00",
+      "country": "日本",
+      "title": "日本至12月18日央行目標利率",
+      "importance": 2,
+      "previous": "1.25 %",
+      "forecast": "1.5 %",
+      "actual": "1.5 %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179752",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "10/30",
+          "actual": "1.25",
+          "forecast": "1.25",
+          "previous": "1.25"
+        },
+        {
+          "date": "09/18",
+          "actual": "1.25",
+          "forecast": "1.25",
+          "previous": "1"
+        },
+        {
+          "date": "07/31",
+          "actual": "1",
+          "forecast": "1",
+          "previous": "1"
+        },
+        {
+          "date": "06/16",
+          "actual": "1",
+          "forecast": "1",
+          "previous": "0.75"
+        },
+        {
+          "date": "04/28",
+          "actual": "0.75",
+          "forecast": "0.75",
+          "previous": "0.75"
+        },
+        {
+          "date": "03/19",
+          "actual": "0.75",
+          "forecast": "0.75",
+          "previous": "0.75"
         }
       ],
       "history_status": "cached",
