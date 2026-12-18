@@ -1,7 +1,90 @@
 {
-  "updated": "2026-12-18 08:16:45",
-  "count": 6565,
+  "updated": "2026-12-18 08:20:27",
+  "count": 6574,
   "items": [
+    {
+      "id": "mkt:01a28684-e623-7449-b9f0-b27d6e6143f9",
+      "time": "2026-12-18 08:19:46",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China International Capital Co: Strong consumer demand may sustain 3D-printing materials price increases】China’s consumer 3D-printing sector has remained strong since 2026 began, with equipment prices and sales volumes rising and materials price increases increasingly passed through the supply chain, China International Capital Co said. China’s consumer 3D-printer exports rose 95% YoY in Jan-Oct 2026. As of Dec. 7, benchmark prices for L-lactic acid, lactide and domestic PLA were up 25%, 27% and 31%, respectively, from the start of the year. The brokerage expects the sector’s strength to persist and recommends focusing on consumer 3D-printer makers and upstream lactic acid producers."
+    },
+    {
+      "id": "5288500",
+      "time": "2026-12-18 08:19:35",
+      "tags": [
+        "宏觀",
+        "市場",
+        "觀點"
+      ],
+      "text": "【中信證券：從“託”底到“築”底：積極穩市成效幾何？】中信證券指出，10月中旬以來，穩市資金持續增持寬基ETF，本輪增持的力度、規模和覆蓋範圍均為歷次之最。11月27日國常會提出加力發揮“國家隊”穩市作用，此後中央政治局會議、中央經濟工作會議和各金融管理部門的部署層層遞進，“國家隊”穩市作用在各層面部署中得到明確。本輪增持方式由集中投放轉為平穩持續，市場底部逐步抬高，受輸入性風險的影響大幅減弱，波動明顯收斂。我們認為，11月27日國常會後“政策底”已經明確，市場對底部區域的共識正在凝聚，穩市資金的作用有望由短期托住底部逐步轉化為市場自身的內在穩定。當前股指期貨貼水處於歷史高位，而歷史上的深度貼水多在市場企穩回升的過程中消解，建議關注IF、IC、IM期指的超額收益機會。"
+    },
+    {
+      "id": "mkt:01a28684-b798-7449-b9f0-adeef1fed512",
+      "time": "2026-12-18 08:19:34",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【CITIC Securities: FY2027 NDAA hits another procedural snag; timing of MATCH provisions remains uncertain, domestic substitution thesis intact】CITIC Securities said rules for considering the U.S. FY2027 National Defense Authorization Act (NDAA) failed again, and the House and Senate have yet to approve identical text, increasing uncertainty over whether MATCH-related provisions will take effect this year. Key factors to watch are negotiations between the chambers, whether the provisions are retained and when the bill becomes law. Any delay to new restrictions would give Chinese wafer fabs more time to procure equipment and spare parts and validate domestic tools, while prior supply-chain preparations could cushion near-term impact. Over the longer term, supply-chain self-reliance is expected to support adoption of domestic equipment and components, with broader volume production helping key tools advance from basic usability to higher performance. CITIC Securities favors key equipment and component suppliers with customer validation, volume shipments and domestic service capabilities."
+    },
+    {
+      "id": "5288499",
+      "time": "2026-12-18 08:17:47",
+      "tags": [
+        "觀點",
+        "國際"
+      ],
+      "text": "【中信證券：NDAA推進再遇阻，MATCH落地時點待觀察，國產替代邏輯延續】中信證券指出，美國2027財年國防授權法案（NDAA）審議規則再次未獲透過，兩院尚未就同一文字完成批准，MATCH相關條款年內落地的不確定性上升。中信證券認為，後續需重點關注兩院文字協調、相關條款保留情況及實際成法時點。若新增限制落地延後，國內晶圓廠有望獲得更多裝置採購、備件準備及國產裝置驗證時間，前期供應鏈準備亦有望緩衝短期影響。中長期看，供應鏈自主可控需求仍有望推動國產裝置及零部件匯入，更多量產應用有助於關鍵裝置從“能用”向“好用”升級。建議重點關注具備客戶驗證、批次供貨及本土服務能力的關鍵裝置及核心零部件企業。"
+    },
+    {
+      "id": "5288498",
+      "time": "2026-12-18 08:17:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "【諾和諾德體重管理療法Glemway獲美國FDA批准】當地時間12月17日，諾和諾德宣佈，美國食品藥品監督管理局（FDA）已批准Glemway®（每週一次CagriSema皮下注射），用於減少過多體重並長期維持減重效果。諾和介紹，Glemway是目前唯一獲批的、將GLP-1與胰澱素類似物相結合的體重管理療法。Glemway為每週一次皮下注射的固定劑量複方製劑，含最高劑量司美格魯肽2.4 mg與cagrilintide 2.4 mg。諾和諾德預計於2027年1月初在美國上市Glemway。"
+    },
+    {
+      "id": "mkt:01a28682-b131-7449-b9f0-a030e5555bb1",
+      "time": "2026-12-18 08:17:21",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Navigation warning issued for military drills in South China Sea】Sanya Maritime Safety Administration issued a navigation warning banning entry to parts of the South China Sea from Dec. 23 to 31 for military drills, according to the China Maritime Safety Administration website."
+    },
+    {
+      "id": "5288497",
+      "time": "2026-12-18 08:17:06",
+      "tags": [
+        "公司"
+      ],
+      "text": "【長敘事能力集中落地 國產影片模型進入商用競速期】12月份國產影片模型賽道的競爭節奏明顯加快。12月16日，火山引擎釋出Seedance 2.6，稱其在指令遵循、長時序一致性與動態表現上進一步提升；12月15日，愛詩科技推出PixVerse V7，開放最長60秒連續音影片生成Beta（測試版）模式；12月8日，阿里雲釋出HappyWan，支援單次原生生成最長45秒有聲影片，並支援多組影象、影片和音訊參考素材輸入。與此同時，可靈4.5 Preview也將單次生成時長提升至45秒。 不足一個月，頭部廠商接連推進產品迭代。與上半年側重單幀畫質和動態效果不同，本輪競爭開始向成品穩定性、生成時長和創作可控性延伸。邁睿資產管理有限公司執行長王浩宇表示，從行業發展看，模型能力趨同、價格競爭加劇、實際成片率不穩定等問題仍然存在。對於廠商而言，真正的競爭在於能否持續、穩定、合規地交付可用內容。國產影片模型的商用競速，正在從技術引數比拼走向綜合經營能力的較量。（證券日報）"
+    },
+    {
+      "id": "5288496",
+      "time": "2026-12-18 08:16:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國貿促會會長任鴻斌率團訪問衣索比亞】12月16日至18日，應埃塞商業和行業協會商會邀請，中國貿促會組織企業家代表團訪問衣索比亞，以中非開啟外交關係70週年為契機，加強雙方工商界溝通往來，深化貿易、投資等領域合作。訪問期間，中國貿促會會長任鴻斌率團與埃塞貿易和區域一體化部部長雅思敏、埃塞投資委員會主任哈娜、埃塞商業和行業協會商會主席塞卜賽比等政商界人士廣泛交流，會見非洲聯盟（非盟）委員會副主席哈達迪，重點宣介中國高舉開放合作旗幟，與世界各國共享機遇、共同發展的有關情況，強調中國貿促會將支援中國工商界與非洲各國工商界加強務實合作，高質量共建“一帶一路”，推動新時代全天候中非命運共同體建設。"
+    },
+    {
+      "id": "5288495",
+      "time": "2026-12-18 08:16:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "【航行警告 南海海域軍事訓練】據中國海事局網站訊息，三亞海事局釋出航行警告，12月23日至12月31日，南海部分海域進行軍事訓練，禁止駛入。"
+    },
     {
       "id": "5288494",
       "time": "2026-12-18 08:14:04",
