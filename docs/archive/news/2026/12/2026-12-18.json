@@ -1,7 +1,83 @@
 {
   "date": "2026-12-18",
-  "count": 935,
+  "count": 943,
   "items": [
+    {
+      "id": "5288708",
+      "time": "2026-12-18 10:39:21",
+      "tags": [
+        "市場"
+      ],
+      "text": "紐約期金日內跌1%，現報3696.68美元/盎司。"
+    },
+    {
+      "id": "5288707",
+      "time": "2026-12-18 10:39:08",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金失守3680美元/盎司，日內跌0.41%。"
+    },
+    {
+      "id": "5288706",
+      "time": "2026-12-18 10:39:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "紐約期銀日內跌2%，現報42.84美元/盎司。"
+    },
+    {
+      "id": "5288705",
+      "time": "2026-12-18 10:38:46",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【量化巨頭Two Sigma創始人醞釀股權出售，尋求遠超200億美元公司估值】據報道，量化交易公司Two Sigma Investments兩位創始人正推進一項股權出售交易，對公司的估值遠超200億美元。知情人士透露，John Overdeck和David Siegel於2024年收到一家中東買家的報價，後者有意收購該公司一半的股權，這筆交易對這家對沖基金的估值將超過200億美元。該公司當時的資產管理規模為600億美元，此後已增長約40%。"
+    },
+    {
+      "id": "mkt:01a28702-bf83-7449-b9f2-efb257ea5e9a",
+      "time": "2026-12-18 10:37:13",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "SZSE Component",
+        "Impact bearish",
+        "SSE Composite",
+        "Impact mixed"
+      ],
+      "text": "China's three major A-share indexes fell intraday. The Shenzhen Composite and ChiNext indexes turned lower, while the Shanghai Composite's gain narrowed to 0.28%."
+    },
+    {
+      "id": "mkt:01a28702-75bf-7449-b9f2-e6a82282c039",
+      "time": "2026-12-18 10:36:54",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【People Power Party opposes moving Bank of Korea headquarters from Seoul, calls Lee Jae Myung government a dictatorship】Ahead of the government’s planned June 23 announcement on a second round of public-sector relocations, the opposition People Power Party said moving the Bank of Korea headquarters would undermine central bank independence, threaten financial stability and burden the public. Party policy chief Lim Lee-ja said the headquarters’ location is set by law and a move without consultation would damage the bank’s independence. A rushed relocation would send a negative signal to markets, she said, citing the governor’s warning that it could erode the bank’s credibility and shake foreign investor confidence, triggering volatility in the won and interest rates. She called for clear principles and thorough discussion before any decision."
+    },
+    {
+      "id": "em:qqyh_mlc:202612183958858894",
+      "time": "2026-12-18 10:36:29",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【“美聯儲傳聲筒”：美聯儲退休規則或使紐約聯儲主席威廉姆斯明夏提前卸任 沃什尚未介入規則爭議】“美聯儲傳聲筒”NickTimiraos撰文指出，美聯儲退休規則尚存爭議，紐約聯儲主席威廉姆斯可能於2027年6月年滿65歲時卸任，較預期提前一年，引發關鍵政策職位的接班競爭。"
+    },
+    {
+      "id": "5288704",
+      "time": "2026-12-18 10:36:29",
+      "tags": [
+        "市場"
+      ],
+      "text": "納斯達克指數期貨跌1.00%，現報27390.960點；道瓊斯指數期貨跌0.21%，現報49263.560點；標普500指數期貨跌0.54%，現報7221.320點。"
+    },
     {
       "id": "5288703",
       "time": "2026-12-18 10:35:27",

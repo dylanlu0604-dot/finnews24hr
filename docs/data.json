@@ -1,7 +1,83 @@
 {
-  "updated": "2026-12-18 10:36:15",
-  "count": 6690,
+  "updated": "2026-12-18 10:40:00",
+  "count": 6693,
   "items": [
+    {
+      "id": "5288708",
+      "time": "2026-12-18 10:39:21",
+      "tags": [
+        "市場"
+      ],
+      "text": "紐約期金日內跌1%，現報3696.68美元/盎司。"
+    },
+    {
+      "id": "5288707",
+      "time": "2026-12-18 10:39:08",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金失守3680美元/盎司，日內跌0.41%。"
+    },
+    {
+      "id": "5288706",
+      "time": "2026-12-18 10:39:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "紐約期銀日內跌2%，現報42.84美元/盎司。"
+    },
+    {
+      "id": "5288705",
+      "time": "2026-12-18 10:38:46",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【量化巨頭Two Sigma創始人醞釀股權出售，尋求遠超200億美元公司估值】據報道，量化交易公司Two Sigma Investments兩位創始人正推進一項股權出售交易，對公司的估值遠超200億美元。知情人士透露，John Overdeck和David Siegel於2024年收到一家中東買家的報價，後者有意收購該公司一半的股權，這筆交易對這家對沖基金的估值將超過200億美元。該公司當時的資產管理規模為600億美元，此後已增長約40%。"
+    },
+    {
+      "id": "mkt:01a28702-bf83-7449-b9f2-efb257ea5e9a",
+      "time": "2026-12-18 10:37:13",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "SZSE Component",
+        "Impact bearish",
+        "SSE Composite",
+        "Impact mixed"
+      ],
+      "text": "China's three major A-share indexes fell intraday. The Shenzhen Composite and ChiNext indexes turned lower, while the Shanghai Composite's gain narrowed to 0.28%."
+    },
+    {
+      "id": "mkt:01a28702-75bf-7449-b9f2-e6a82282c039",
+      "time": "2026-12-18 10:36:54",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【People Power Party opposes moving Bank of Korea headquarters from Seoul, calls Lee Jae Myung government a dictatorship】Ahead of the government’s planned June 23 announcement on a second round of public-sector relocations, the opposition People Power Party said moving the Bank of Korea headquarters would undermine central bank independence, threaten financial stability and burden the public. Party policy chief Lim Lee-ja said the headquarters’ location is set by law and a move without consultation would damage the bank’s independence. A rushed relocation would send a negative signal to markets, she said, citing the governor’s warning that it could erode the bank’s credibility and shake foreign investor confidence, triggering volatility in the won and interest rates. She called for clear principles and thorough discussion before any decision."
+    },
+    {
+      "id": "5288704",
+      "time": "2026-12-18 10:36:29",
+      "tags": [
+        "市場"
+      ],
+      "text": "納斯達克指數期貨跌1.00%，現報27390.960點；道瓊斯指數期貨跌0.21%，現報49263.560點；標普500指數期貨跌0.54%，現報7221.320點。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612183958858894",
+      "time": "2026-12-18 10:36:29",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【“美聯儲傳聲筒”：美聯儲退休規則或使紐約聯儲主席威廉姆斯明夏提前卸任 沃什尚未介入規則爭議】“美聯儲傳聲筒”NickTimiraos撰文指出，美聯儲退休規則尚存爭議，紐約聯儲主席威廉姆斯可能於2027年6月年滿65歲時卸任，較預期提前一年，引發關鍵政策職位的接班競爭。"
+    },
     {
       "id": "5288703",
       "time": "2026-12-18 10:35:27",
@@ -59734,49 +59810,6 @@
         "市場"
       ],
       "text": "【主力資金：四川長虹淨賣出超10億】截至目前，今日主力資金淨流出313.78億；淨流入公用事業、電力、電力改革等板塊，其中公用事業板塊淨流入9.23億；淨流出轉融券標的、融資融券、TMT等板塊，其中轉融券標的板塊淨流出309.09億。\n  \n個股方面，金健米業淨買入4.48億元位居首位，紅太陽、九安醫療、雲鼎科技主力資金淨流入居前；四川長虹淨賣出10.44億元位居首位，新易盛、華勝天成、拓維資訊淨流出額居前。"
-    },
-    {
-      "id": "5272974",
-      "time": "2026-12-11 10:39:27",
-      "tags": [
-        "國際"
-      ],
-      "text": "【加拿大發布首份國家情報戰略 擬加強海外情報收集】加拿大總理卡尼10日釋出該國首份《國家情報戰略》，將透過立法擴大加拿大安全情報局的職權範圍，使其具備在海外收集全面人力情報的能力。據媒體報道，加拿大此舉意在減少對美國情報機構的依賴。根據該戰略，加政府正增加派往海外的安全情報局官員數量，並計劃於明年提出立法，擴大安全情報局的法定授權，包括擴大在外交、經濟和地緣政治等領域的海外情報收集範圍。政府還將增加對情報專業人才的培養與投入，以提升情報機構預判和應對新興威脅的能力。加拿大內閣國家安全與情報秘書多米尼克·羅雄此前接受媒體採訪時表示，卡尼希望獲取獨立的外國情報以輔助決策，政府一直積極探索如何提升海外情報收集能力，部分原因在於擔憂加拿大過度依賴美國情報機構。另據加拿大《環球郵報》報道，加拿大可能會建成一個類似美國中央情報局或英國軍情六處的獨立海外情報機構。根據11月5日公佈的加拿大聯邦預算案，未來10年將給加拿大安全情報局增加60億加元（約合42.5億美元）額外撥款，其中部分資金將用於收集外國情報。（新華社）"
-    },
-    {
-      "id": "5272973",
-      "time": "2026-12-11 10:38:14",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "氫氧化鋰連續主力合約日內跌4%，現報71600.00元。"
-    },
-    {
-      "id": "mkt:01a262f6-3d01-7999-8119-bea1f5e61ba1",
-      "time": "2026-12-11 10:37:14",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Henan issues three-year plan to advance next-generation smart manufacturing】Henan has issued an action plan for 2026-28 targeting an industrial large-model matrix covering key industries and processes, 100 industrial AI agents, 50 high-quality industrial datasets and 150 AI-plus-manufacturing applications by 2028. It also aims to secure national recognition for 50 smart factories at the excellence or leader level and raise digital production equipment penetration among large industrial firms to 65%."
-    },
-    {
-      "id": "5272972",
-      "time": "2026-12-11 10:37:00",
-      "tags": [
-        "公司"
-      ],
-      "text": "【東風汽車在阿克蘇成立新銷售服務公司 註冊資本1000萬】天眼查App顯示，近日，東風（阿克蘇）汽車銷售服務有限公司成立，法定代表人為郭磊，註冊資本1000萬人民幣，經營範圍包括汽車零配件批發、汽車銷售、新能源汽車整車銷售等，由東風汽車旗下東風暢行科技股份有限公司全資持股。"
-    },
-    {
-      "id": "5272971",
-      "time": "2026-12-11 10:36:36",
-      "tags": [
-        "其他"
-      ],
-      "text": "【國投證券、深證資訊聯合釋出國內首個生物製造產業證券市場指數】國投證券聯合深證資訊於第七屆生物製造產業大會，釋出國內首個生物製造產業證券市場指數——國證生物製造產業發展指數（980111），國投創新院、國創中心提供支援。指數基日為2018年6月29日，基點1000點，在滬深北交易所篩選50只標的，覆蓋生物製藥、生物農業食品、生物化工材料三大方向，從賽道潛力、創新能力、企業實力、盈利水平四維遴選樣本。"
     }
   ]
 }
