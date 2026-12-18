@@ -1,7 +1,91 @@
 {
-  "updated": "2026-12-18 11:02:54",
-  "count": 6729,
+  "updated": "2026-12-18 11:06:40",
+  "count": 6724,
   "items": [
+    {
+      "id": "mkt:01a2871d-4916-7449-b9f4-25109d475a0e",
+      "time": "2026-12-18 11:06:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish"
+      ],
+      "text": "【Analyst: Rate hike not hawkish, but still signals further increases】The Bank of Japan appears to be stressing that financial conditions remain accommodative, with forward guidance little changed from last month, analyst Gearoid Reidy said. The hike may not be hawkish, but after Governor Ueda signaled months ago that policy was entering a “new phase” of faster rate increases, the BOJ appears to be signaling it will stay on that path."
+    },
+    {
+      "id": "5288753",
+      "time": "2026-12-18 11:06:09",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印尼基準股指上漲2%，報5162.28點。"
+    },
+    {
+      "id": "5288752",
+      "time": "2026-12-18 11:05:20",
+      "tags": [
+        "國際",
+        "原創"
+      ],
+      "text": "【韓國批准向美國匯款76億美元，用於德州AI資料中心供電專案】韓國產業通商資源部週五表示，韓國政府已批准向美國匯款76億美元，用於在德克薩斯州建設一座發電廠的專案。該部在一份宣告中表示，此次批准匯款是應美國商務部10月15日提出的要求。宣告稱，韓國為監督總額達3500億美元的對美投資計劃而設立的韓美戰略投資指導委員會已批准了這一請求。該委員會計劃於12月22日前完成匯款。這筆資金將是用於在德克薩斯州建設一座大型燃氣發電廠的第二筆款項，該電廠將為人工智慧(AI)資料中心供電。韓國已於9月首度匯款24億美元。"
+    },
+    {
+      "id": "5288751",
+      "time": "2026-12-18 11:03:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "【弗迪電池與眉山市展通公交客運有限公司簽署戰略合作協議】12月16日，弗迪電池與眉山市展通公交客運有限公司在重慶璧山正式簽署戰略合作協議。未來，雙方將圍繞動力電池及新能源車輛銷售與售後、綜合能源補能、電池回收、商用車快充補能網路等領域推進各項合作。"
+    },
+    {
+      "id": "5288750",
+      "time": "2026-12-18 11:03:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "比亞迪汽車：6分50秒964！ 量產電車紐北圈速第一，在世界最嚴苛的賽道上騰勢Z重新整理了全球超跑的新紀錄。"
+    },
+    {
+      "id": "5288749",
+      "time": "2026-12-18 11:03:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "三井物產將股票回購計劃規模擴大至3000億日元。"
+    },
+    {
+      "id": "mkt:01a2871a-2b2f-7449-b9f4-1aaa0d8699b3",
+      "time": "2026-12-18 11:02:48",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish"
+      ],
+      "text": "The Bank of Japan said CPI has continued to rise, partly due to higher import prices, and has recently been around 2.5%."
+    },
+    {
+      "id": "em:qqyh_rbyh:202612183958877150",
+      "time": "2026-12-18 11:01:20",
+      "tags": [
+        "央行",
+        "日本央行"
+      ],
+      "text": "【日本央行：日本核心通脹率預計逐步接近2%】日本央行表示，隨著工資上漲逐步向銷售價格傳導，加上能源及原材料價格上漲影響，消費者物價漲幅預計將逐步接近2%的物價穩定目標。中長期通脹預期也有所上升。"
+    },
+    {
+      "id": "em:qqyh_rbyh:202612183958877384",
+      "time": "2026-12-18 11:01:15",
+      "tags": [
+        "央行",
+        "日本央行"
+      ],
+      "text": "【日本央行：若經濟和物價走勢符合預期 將繼續上調政策利率】日本央行表示，若經濟和物價走勢符合預期，將繼續上調政策利率，並調整貨幣寬鬆程度。央行將根據經濟、物價和金融形勢，評估經濟及物價前景實現的確定性和相關風險，決定後續調整的時機與步伐。"
+    },
     {
       "id": "mkt:01a28718-5cc6-7449-b9f4-15d5c94da6a5",
       "time": "2026-12-18 11:00:50",
@@ -23,6 +107,15 @@
         "國際"
       ],
       "text": "日本瑞薩電子將收購Aras，收購價22.5億美元。"
+    },
+    {
+      "id": "em:qqyh_rbyh:202612183958877250",
+      "time": "2026-12-18 11:00:36",
+      "tags": [
+        "央行",
+        "日本央行"
+      ],
+      "text": "【日本央行：日本經濟溫和復甦 AI相關需求持續增長】日本央行表示，日本經濟受到中東局勢影響，部分領域表現疲軟，但整體正在溫和復甦。全球AI相關需求持續增長，加上政府各項政策支援，預計日本經濟將繼續溫和增長。"
     },
     {
       "id": "5288747",
@@ -60129,130 +60222,6 @@
         "MKT News"
       ],
       "text": "RBNZ has set up a temporary website to publish urgent information in the interim."
-    },
-    {
-      "id": "5273017",
-      "time": "2026-12-11 11:06:28",
-      "tags": [
-        "央行"
-      ],
-      "text": "紐西蘭聯儲：鼓勵紐西蘭人考慮在至少兩家不同的存款機構開設賬戶。鼓勵採取切實預防措施，防範銀行服務中斷，包括網路攻擊造成的中斷。"
-    },
-    {
-      "id": "mkt:01a26310-ce78-7999-811a-3b2c7ebaddd8",
-      "time": "2026-12-11 11:06:15",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "RBNZ spokesperson: The website is expected to remain offline during maintenance."
-    },
-    {
-      "id": "5273016",
-      "time": "2026-12-11 11:05:43",
-      "tags": [
-        "市場"
-      ],
-      "text": "【TrendForce：DDR5 16Gb (2Gx8) 4800/5600現貨均價較上日下跌1.49%】TrendForce資料顯示，12月11日記憶體顆粒DDR5 16Gb (2Gx8) 4800/5600現貨均價較上日下跌1.49%，DDR4 16Gb (2Gx8) 3200現貨均價較上日下跌1.40%，DDR4 8Gb (1Gx8) 3200現貨均價較上日下跌0.70%。"
-    },
-    {
-      "id": "mkt:01a26310-4151-7999-811a-32df7a2bfa2d",
-      "time": "2026-12-11 11:05:39",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact bullish",
-        "WTI",
-        "XAUUSD"
-      ],
-      "text": "The Saudi-led coalition said it intercepted and destroyed two Houthi drones heading toward Riyadh and southern Saudi Arabia."
-    },
-    {
-      "id": "5273015",
-      "time": "2026-12-11 11:05:29",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特領導的聯軍稱，攔截並摧毀了兩架飛向沙特首都利雅得和沙特南部的胡塞武裝無人機。"
-    },
-    {
-      "id": "5273014",
-      "time": "2026-12-11 11:05:17",
-      "tags": [
-        "央行"
-      ],
-      "text": "紐西蘭聯儲網站預計在維護工作進行期間將保持離線狀態。"
-    },
-    {
-      "id": "5273013",
-      "time": "2026-12-11 11:05:07",
-      "tags": [
-        "央行"
-      ],
-      "text": "紐西蘭聯儲：已設立臨時網站，用於釋出緊急資訊。"
-    },
-    {
-      "id": "5273012",
-      "time": "2026-12-11 11:05:02",
-      "tags": [
-        "市場"
-      ],
-      "text": "富時中國A50指數期貨下跌1%。"
-    },
-    {
-      "id": "5273011",
-      "time": "2026-12-11 11:04:34",
-      "tags": [
-        "市場"
-      ],
-      "text": "布倫特原油日內跌2%，現報88.37美元/桶。"
-    },
-    {
-      "id": "5273010",
-      "time": "2026-12-11 11:04:31",
-      "tags": [
-        "公司"
-      ],
-      "text": "【半導體板塊持續下挫，盛合晶微跌超10%】半導體板塊持續下挫，盛合晶微跌超10%，傑華特、大唐電信、燦芯股份、龍圖光罩、矽電股份跟跌。"
-    },
-    {
-      "id": "5273009",
-      "time": "2026-12-11 11:04:24",
-      "tags": [
-        "其他"
-      ],
-      "text": "【中科曙光與清程極智在scaleX40超節點適配獲新突破】中科曙光與清程極智完成赤兔推理引擎在scaleX40超節點上的適配與效能最佳化，在萬億引數大模型長上下文推理實測中取得新突破。此次合作以單臺曙光超節點承擔長文字輸入處理，在相同響應時間要求下，整機輸入處理吞吐高於參測的國際主流旗艦系統，為國產算力承接複雜大模型推理任務提供了新的選擇。在Kimi K3.1 Pro模型、輸入長度約為8.5萬個Token、且TTFT SLA相同的測試條件下，搭載赤兔推理引擎的scaleX40實現每分鐘2026萬Token的整機輸入處理吞吐，較參測系統高約19%。"
-    },
-    {
-      "id": "mkt:01a2630e-f667-7999-811a-2c39dceb8132",
-      "time": "2026-12-11 11:04:14",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Qingtianzhu Launches Robot Productivity Service Network】Qingtianzhu CEO Deng Feng launched a robot productivity service network at an industry conference in Hangzhou, linking robot supply, deployment and ongoing operations. The model comprises asset, fulfillment and content ecosystem networks, with plans to add fleet and workforce management tools for enterprise customers, including multi-robot task coordination, operations management and job records."
-    },
-    {
-      "id": "5273008",
-      "time": "2026-12-11 11:04:12",
-      "tags": [
-        "公司"
-      ],
-      "text": "【柯力感測等成立環境技術公司 含AI及物聯網業務】企查查APP顯示，近日，禹水智科（成都）環境技術有限公司成立，經營範圍包含：人工智慧通用應用系統；智慧水務系統開發；人工智慧硬體銷售；物聯網技術研發等。企查查股權穿透顯示，該公司由柯力感測旗下寧波柯力雲鯨科技有限公司等共同持股。"
-    },
-    {
-      "id": "mkt:01a2630e-b578-7999-811a-2672d8545807",
-      "time": "2026-12-11 11:03:57",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Australian Prime Minister Albanese said the government would continue working closely with experts and businesses to protect Australians from cyberattacks."
-    },
-    {
-      "id": "5273007",
-      "time": "2026-12-11 11:03:20",
-      "tags": [
-        "公司"
-      ],
-      "text": "【擎天租釋出“三網兩力一機制”機器人生產力服務網路】近日，人形機器人場景應用年會在杭州舉行。擎天租CEO鄧豐在年會上正式釋出“三網兩力一機制”機器人生產力服務網路，連線機器人供給、場景應用與持續運營。其中，“三網”分別為資產網路、履約網路和內容生態網路。鄧豐表示，在三張網路基礎上，擎天租還將面向企業客戶，逐步建設機器人叢集管理與機器人用工管理兩項能力，圍繞多裝置任務協同、執行管理及崗位工作臺賬，為規模化應用提供管理工具。"
     }
   ]
 }
