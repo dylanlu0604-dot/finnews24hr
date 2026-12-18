@@ -1,7 +1,73 @@
 {
   "date": "2026-12-18",
-  "count": 1484,
+  "count": 1491,
   "items": [
+    {
+      "id": "5289371",
+      "time": "2026-12-18 16:42:34",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "歐洲央行官員科赫爾表示，大多數人會認同，目前中性利率（R*）處於中性或限制性區間。"
+    },
+    {
+      "id": "mkt:01a28850-a8ee-7449-b9fc-9be023c5ce1f",
+      "time": "2026-12-18 16:41:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Wall Street (US)"
+      ],
+      "text": "【Hang Seng HK/US Mega-Cap Index to be renamed Hang Seng Hong Kong Local Dividend and U.S. Leaders Index】The index will have a fixed 55 constituents. Methodology changes cover the index objective, eligible universe, liquidity requirements, constituent selection, review frequency, buffers, fast entry, replacement of temporarily removed constituents, weighting and weight caps. New criteria include regional eligibility, volatility, dividend payments and share-price performance, along with temporary index adjustments and quarterly reviews of Southbound Stock Connect eligibility. The new methodology was applied in the review as of Sept. 30, 2026. The renaming and related constituent changes take effect Dec. 29, 2026. The index code will remain unchanged."
+    },
+    {
+      "id": "mkt:01a28850-3cff-7449-b9fc-97a569823b47",
+      "time": "2026-12-18 16:41:29",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "EURUSD",
+        "Impact bullish"
+      ],
+      "text": "ECB Governing Council member Kocher: The longer the energy price shock persists, the more likely indirect and second-round effects are to emerge. We have not yet seen broad-based second-round effects from energy prices."
+    },
+    {
+      "id": "5289370",
+      "time": "2026-12-18 16:40:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "【黃河以南新一輪降雪18日晚進入最強時段】黃河以南地區正經歷大範圍雨雪冰凍天氣。據氣象部門預報，最強降雪時段為18日夜間至19日白天。中央氣象臺18日釋出冰凍黃色預警以及今冬首個暴雪橙色預警。具體來看，陝西南部、黃淮西部和南部、江漢、江淮、江南北部、貴州北部、重慶東部等地部分地區有大到暴雪，安徽大別山、湖北南部、湖南東北部局地有大暴雪或特大暴雪；湖北南部、湖南、貴州中東部等地部分地區有凍雨或冰粒；江南、華南等地部分地區有中到大雨，局地暴雨。氣象專家提醒，本次雨雪冰凍天氣過程與前次過程重疊度高，湖南、江西、安徽、江蘇、浙江、貴州等地將經歷雨雪相態轉換，且部分地區累計降雪量大，可能給生產生活、交通、城市執行等帶來不利影響。氣象專家建議公眾外出時避開結冰、積雪等危險路段，防範積雪、冰掛等墜落傷人。預計20日雨雪天氣基本結束。（新華社）"
+    },
+    {
+      "id": "5289369",
+      "time": "2026-12-18 16:39:53",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "歐洲央行管委科赫爾表示，能源價格衝擊持續的時間越長，間接效應和第二輪效應出現的可能性就越大。"
+    },
+    {
+      "id": "5289368",
+      "time": "2026-12-18 16:39:44",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "歐洲央行官員科赫爾：正在尋找能源價格引發第二輪效應的跡象。"
+    },
+    {
+      "id": "5289367",
+      "time": "2026-12-18 16:39:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "國泰航空11月旅客週轉量同比增長3%。"
+    },
     {
       "id": "mkt:01a2884d-8544-7449-b9fc-88ff5f790bea",
       "time": "2026-12-18 16:38:31",
