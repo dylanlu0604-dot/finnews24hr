@@ -1,7 +1,131 @@
 {
   "date": "2026-12-18",
-  "count": 618,
+  "count": 631,
   "items": [
+    {
+      "id": "mkt:01a28674-3671-7449-b9f0-505cb6c27ecc",
+      "time": "2026-12-18 08:01:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "The UK government said Foreign Secretary Miliband will visit Berlin on Friday for talks with E4 foreign ministers and ministers from Saudi Arabia, Pakistan, Egypt and Turkey."
+    },
+    {
+      "id": "mkt:01a28673-fdc7-7449-b9f0-4e30072f5f2c",
+      "time": "2026-12-18 08:01:17",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bullish"
+      ],
+      "text": "Japan's Nikkei index opened 1.04% higher at 60,388, up 622.04 points, on Friday, Dec. 18."
+    },
+    {
+      "id": "5288479",
+      "time": "2026-12-18 08:01:15",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【中信建投：重新認識射頻電源成長空間】中信建投證券指出，市場已經關注到射頻電源（RF Generator）的國產替代，中信建投證券認為還有兩點預期差：（1）市場關注點目前更多集中於半導體裝置新增投資及新機配套需求，而對射頻電源較強的耗材屬性、持續產生的維修替換需求關注不足；（2）國內相關企業業務進一步向更多型別產品如ESC電源、RPS、DC/Pulsed DC等產品延伸，國產企業未來有望從單品供應商成長為平臺型電源企業。據測算國內半導體制程電源（能量控制系統，含RF）市場規模有望由2025年的約118億元增長至2030年的約342億元、2035年的約617億元。目前國內相關企業單家半導體業務收入仍處於數億元規模，行業仍然有較高的成長天花板。"
+    },
+    {
+      "id": "mkt:01a28673-dd5a-7449-b9f0-467b5286de64",
+      "time": "2026-12-18 08:01:09",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's KOSPI opened down 18.43 points, or 0.36%, at 5,135.23 on Friday, Dec. 18."
+    },
+    {
+      "id": "mkt:01a28673-ce1e-7449-b9f0-3b220caaa4ec",
+      "time": "2026-12-18 08:01:05",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Europe & UK",
+        "GBPUSD",
+        "Impact bearish"
+      ],
+      "text": "UK GfK consumer confidence index was -22 in December, versus -21 expected and -22 previously."
+    },
+    {
+      "id": "mkt:01a28673-b90a-7449-b9f0-34540e5ffc63",
+      "time": "2026-12-18 08:01:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United Kingdom | GfK Consumer Confidence Index (Dec) | actual -22 | consensus -21 | previous -22"
+    },
+    {
+      "id": "5288478",
+      "time": "2026-12-18 08:00:41",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "韓國綜合股價指數（KOSPI）開盤下跌0.2%，至5145.57點。"
+    },
+    {
+      "id": "mkt:01a28673-4db0-7449-b9f0-2936037d3e06",
+      "time": "2026-12-18 08:00:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Japan's Economic and Fiscal Policy Minister Kiuchi said he had decided to send his deputy to today's Bank of Japan meeting."
+    },
+    {
+      "id": "5288477",
+      "time": "2026-12-18 08:00:26",
+      "tags": [
+        "市場"
+      ],
+      "text": "日經225指數上午開盤報60168.13點，漲幅0.67%。"
+    },
+    {
+      "id": "5288476",
+      "time": "2026-12-18 08:00:13",
+      "tags": [
+        "資料"
+      ],
+      "text": "澳新銀行調查顯示，紐西蘭12月商業信心指數為54.3%，此前調查為57%。"
+    },
+    {
+      "id": "5288475",
+      "time": "2026-12-18 08:00:01",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【國金證券：高容化帶動國產電容材料盈利擴張】國金證券研報指出，日韓電容廠擴產高容MLCC，為國產材料進入高階型號創造機會，消費級訂單轉向國內則有望帶動成熟產品放量。國內電容廠承接中高容消費級訂單後，則可沿用已驗證的配方，隨排產增加材料採購。MLCC材料方面，建議關注潔美科技超薄離型膜、博遷新材細粒徑鎳粉和國瓷材料高階介質粉體在海外客戶中的放量機會。鋁電解電容材料方面，建議關注海星股份憑藉腐蝕工藝優勢擴大AI伺服器用高比容電極箔供貨的機會。超級電容材料方面，建議跟蹤高倍率電容炭在機架儲能中的驗證進展。鉭電容材料方面，建議跟蹤東方鉭業高比容鉭粉在伺服器用鉭電容中的匯入進度和新宙邦導電聚合物在鉭電容廠的驗證機會。"
+    },
+    {
+      "id": "5288474",
+      "time": "2026-12-18 07:59:29",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本經濟再生大臣：已決定由我的副手出席今天的日本央行會議。"
+    },
+    {
+      "id": "5288473",
+      "time": "2026-12-18 07:58:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "【歐盟將援助塞爾維亞開展軍工廠爆炸事故恢復工作】在塞爾維亞訪問的歐盟委員會主席馮德萊恩17日說，歐盟將調動6000萬歐元資金，幫助塞爾維亞開展巴里奇軍工廠爆炸事故的災後恢復工作，包括清理受災區域、重建受損基礎設施以及幫扶受災家庭。馮德萊恩當天與負責擴大事務的歐盟委員瑪爾塔·科斯一同會見塞爾維亞議會領導層。她在會後的記者會上說，這筆對塞援助獨立於歐盟常規援助之外，將與透過歐盟民事保護機制展開的緊急響應形成互補。共同出席記者會的塞爾維亞國民議會議長阿萊克桑達爾·丘皮奇表示，歐盟的援助將兼顧當前應急需求與長期重建工作。當地時間12月12日凌晨，位于貝爾格萊德西南郊巴里奇地區的“第一火花”軍工廠發生爆炸。據塞爾維亞官方公佈的資料，爆炸造成14人遇難、超過1700人受傷，周邊居民被迫疏散。塞爾維亞內務部16日發表宣告說，現場明火已被撲滅，搜救仍在繼續。（新華社）"
+    },
     {
       "id": "mkt:01a28670-78db-7449-b9f0-260a51d64579",
       "time": "2026-12-18 07:57:27",
