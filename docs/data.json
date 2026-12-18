@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-19 03:38:38",
-  "count": 7474,
+  "updated": "2026-12-19 03:42:21",
+  "count": 7461,
   "items": [
+    {
+      "id": "5290527",
+      "time": "2026-12-19 03:41:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "【參議院高票透過五年農業法案 暫緩糧食救助計劃新規兩年】美國參議院週五以壓倒性票數透過一項為期五年的農業法案。法案旨在鞏固面向農戶的聯邦保障體系，同時將去年共和黨重大稅改法案中涉及全國營養救助專案、即將落地的調整延後兩年實施。這份農業法案在參眾兩院均獲得跨黨派廣泛支援。不過部分共和黨人反對推遲各州分擔補充營養援助計劃福利成本的要求——該附加條件是，各州必須把出錯率控制在標準以內。但延期安排是爭取民主黨支援、拿到至少60名參議員票數推進法案的關鍵。法案最終以88票贊成、9票反對獲得透過，現已送交特朗普總統簽署生效。"
+    },
+    {
+      "id": "mkt:01a28aac-2f76-7449-ba0b-6531f4581a7e",
+      "time": "2026-12-19 03:41:09",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "Goldman Sachs still sees some net upside risk to Brent prices in 1H 2027."
+    },
+    {
+      "id": "mkt:01a28aab-dfc6-7449-ba0b-5b1a5b728984",
+      "time": "2026-12-19 03:40:49",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bearish"
+      ],
+      "text": "Goldman Sachs expects Brent crude to fall to the upper end of the $70s per barrel, around $77-$79, by end-2027."
+    },
+    {
+      "id": "5290520",
+      "time": "2026-12-19 03:39:27",
+      "tags": [
+        "觀點"
+      ],
+      "text": "高盛對布倫特原油的看法：仍認為2027年上半年市場價格存在一些淨上行風險。"
+    },
+    {
+      "id": "5290519",
+      "time": "2026-12-19 03:38:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦通訊委員會提議修訂衛星市場準入規則。"
+    },
     {
       "id": "5290518",
       "time": "2026-12-19 03:38:08",
@@ -66715,192 +66763,6 @@
         "國際"
       ],
       "text": "美聯儲理事庫克：就業資料訊號難以解讀，目前主要關注失業率。"
-    },
-    {
-      "id": "mkt:01a266a0-52c0-7aad-9960-ae2d1f9a69e2",
-      "time": "2026-12-12 03:41:52",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "Fed Governor Cook: The Fed’s primary focus is inf, which drives interest-rate decisions."
-    },
-    {
-      "id": "5275407",
-      "time": "2026-12-12 03:41:40",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事庫克：美聯儲的主要關注點是通脹，這推動了利率決策。"
-    },
-    {
-      "id": "5275406",
-      "time": "2026-12-12 03:41:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "【Tibo：OpenAI付費使用者使用額度增至此前的3倍】OpenAI Codex負責人Tibo在社交平臺上發文稱，OpenAI正式推出GPT-6.3 Astra模型，付費使用者的使用額度為此前Astra系列模型的3倍，更新桌面應用或命令列工具（CLI）即可使用。新模型還引入了持續執行模式（Persistent Mode），能夠進行更深入的探索和分析，甚至可連續執行數天以完成高難度任務。"
-    },
-    {
-      "id": "mkt:01a2669f-ac3a-7aad-9960-a0a959a5848e",
-      "time": "2026-12-12 03:41:09",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "US Economy",
-        "DXY",
-        "Impact bullish",
-        "US10Y"
-      ],
-      "text": "Fed Governor Cook: The labor market is broadly in balance."
-    },
-    {
-      "id": "mkt:01a2669f-a35a-7aad-9960-9e2c7466ff68",
-      "time": "2026-12-12 03:41:07",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "DXY",
-        "Impact bullish",
-        "US10Y",
-        "S&P500",
-        "Impact bearish"
-      ],
-      "text": "Fed Governor Cook: Inf has become more broad-based."
-    },
-    {
-      "id": "mkt:01a2669f-91ab-7aad-9960-9559fecca2f5",
-      "time": "2026-12-12 03:41:03",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "Fed Governor Cook: The Fed must get inf under control."
-    },
-    {
-      "id": "5275405",
-      "time": "2026-12-12 03:40:56",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事庫克：美聯儲必須控制住通脹。"
-    },
-    {
-      "id": "5275404",
-      "time": "2026-12-12 03:40:50",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事沃勒表示，美國必須依靠生產率提升來實現增長。"
-    },
-    {
-      "id": "mkt:01a2669e-b8da-7aad-9960-8bf51057473c",
-      "time": "2026-12-12 03:40:07",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "US Economy"
-      ],
-      "text": "Fed Governor Waller: U.S. fourth-quarter growth could be around 2.5%."
-    },
-    {
-      "id": "mkt:01a2669e-9343-7aad-9960-8475b90477b8",
-      "time": "2026-12-12 03:39:58",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "US Economy",
-        "DXY",
-        "Impact bullish",
-        "US10Y"
-      ],
-      "text": "Fed Governor Waller: Monthly job growth of 0-50,000 may be the “new normal.”"
-    },
-    {
-      "id": "5275403",
-      "time": "2026-12-12 03:39:44",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事沃勒表示，每月新增就業人數在0至5萬人之間可能成為“新常態”。"
-    },
-    {
-      "id": "mkt:01a2669e-3df7-7aad-9960-7bb7dfb8f6cf",
-      "time": "2026-12-12 03:39:36",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "Fed Governor Waller said he is concerned about insufficient labor market mobility, but monetary policy cannot address the issue."
-    },
-    {
-      "id": "mkt:01a2669e-1096-7aad-9960-77d0af2af8f9",
-      "time": "2026-12-12 03:39:24",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "【Fed's Cook: Financial stability conference set for May 21, 2027】Fed Governor Lisa Cook said the Fed will hold a financial stability conference on May 21, 2027, focusing on structural changes in household participation in financial markets, increased risk-taking and financial stability risks from AI, particularly investment in AI infrastructure, Wall Street applications and cybersecurity. The U.S. financial system remains resilient, she said, but the Fed must continue assessing whether its analytical frameworks are adequate to support policy decisions."
-    },
-    {
-      "id": "5275402",
-      "time": "2026-12-12 03:39:23",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事沃勒：擔心勞動力市場流動性不足，但這並非貨幣政策能夠解決的問題。"
-    },
-    {
-      "id": "5275401",
-      "time": "2026-12-12 03:38:59",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事沃勒：如果不在人工智慧領域，商業環境聽起來相當不錯。"
-    },
-    {
-      "id": "mkt:01a2669d-a96a-7aad-9960-69acb892e7c8",
-      "time": "2026-12-12 03:38:58",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "US Economy",
-        "DXY",
-        "Impact bearish"
-      ],
-      "text": "Fed Governor Waller: The unemployment rate has been “remarkably stable,” but that does not necessarily mean it is healthy."
-    },
-    {
-      "id": "5275400",
-      "time": "2026-12-12 03:38:52",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事沃勒：第四季度經濟增長率可能在2.5%左右。"
-    },
-    {
-      "id": "5275399",
-      "time": "2026-12-12 03:38:40",
-      "tags": [
-        "國際"
-      ],
-      "text": "惠譽：受人工智慧影響的槓桿貸款集中在面臨近期到期的美國和歐洲槓桿融資借款人中。"
     }
   ]
 }
