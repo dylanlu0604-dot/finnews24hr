@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-18 17:22:44",
+  "updated": "2026-12-18 22:59:03",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
-  "count": 443,
+  "count": 445,
   "history_summary": {
     "cached": 443,
-    "fetched": 0,
+    "fetched": 2,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -18,7 +18,7 @@
       "interval": "this_week",
       "label": "本週",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-      "count": 318,
+      "count": 320,
       "dates": [
         {
           "date": "2026-12-14",
@@ -15315,7 +15315,7 @@
         },
         {
           "date": "2026-12-18",
-          "count": 51,
+          "count": 53,
           "events": [
             {
               "id": "capital:1185420",
@@ -17418,7 +17418,7 @@
               "importance": 1,
               "previous": "-1.5 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "-2.9 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179741",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -17476,7 +17476,7 @@
               "importance": 1,
               "previous": "0.1 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "-0.4 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179740",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -17533,8 +17533,8 @@
               "title": "俄羅斯至12月18日央行利率決定",
               "importance": 1,
               "previous": "14 %",
-              "forecast": "-- %",
-              "actual": "-- %",
+              "forecast": "14 %",
+              "actual": "14 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179742",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -17580,6 +17580,122 @@
               "history_checked_at": "2026-12-06 00:13:43"
             },
             {
+              "id": "capital:1195497",
+              "fid": "1195497",
+              "interval": "this_week",
+              "date": "2026-12-18",
+              "time": "19:00",
+              "datetime": "2026-12-18 19:00:00",
+              "display_time": "12/18 19:00",
+              "country": "英國",
+              "title": "英國12月CBI工業物價預期差值",
+              "importance": 1,
+              "previous": "20",
+              "forecast": "--",
+              "actual": "34",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195497",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "11/19",
+                  "actual": "20",
+                  "forecast": "-",
+                  "previous": "24"
+                },
+                {
+                  "date": "10/22",
+                  "actual": "24",
+                  "forecast": "-",
+                  "previous": "12"
+                },
+                {
+                  "date": "09/22",
+                  "actual": "12",
+                  "forecast": "-",
+                  "previous": "22"
+                },
+                {
+                  "date": "08/20",
+                  "actual": "22",
+                  "forecast": "14",
+                  "previous": "11"
+                },
+                {
+                  "date": "07/23",
+                  "actual": "11",
+                  "forecast": "-",
+                  "previous": "22"
+                },
+                {
+                  "date": "06/23",
+                  "actual": "22",
+                  "forecast": "-",
+                  "previous": "38"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-18 22:59:00"
+            },
+            {
+              "id": "capital:1195496",
+              "fid": "1195496",
+              "interval": "this_week",
+              "date": "2026-12-18",
+              "time": "19:00",
+              "datetime": "2026-12-18 19:00:00",
+              "display_time": "12/18 19:00",
+              "country": "英國",
+              "title": "英國12月CBI工業訂單差值",
+              "importance": 2,
+              "previous": "-12",
+              "forecast": "-13",
+              "actual": "-15",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195496",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "11/19",
+                  "actual": "-12",
+                  "forecast": "-",
+                  "previous": "-32"
+                },
+                {
+                  "date": "10/22",
+                  "actual": "-32",
+                  "forecast": "-20",
+                  "previous": "-9"
+                },
+                {
+                  "date": "09/22",
+                  "actual": "-9",
+                  "forecast": "-",
+                  "previous": "-25"
+                },
+                {
+                  "date": "08/20",
+                  "actual": "-25",
+                  "forecast": "-40",
+                  "previous": "-45"
+                },
+                {
+                  "date": "07/23",
+                  "actual": "-45",
+                  "forecast": "-",
+                  "previous": "-45"
+                },
+                {
+                  "date": "06/23",
+                  "actual": "-45",
+                  "forecast": "-",
+                  "previous": "-41"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-18 22:59:00"
+            },
+            {
               "id": "capital:1179744",
               "fid": "1179744",
               "interval": "this_week",
@@ -17591,8 +17707,8 @@
               "title": "加拿大10月核心零售銷售月率",
               "importance": 1,
               "previous": "1 %",
-              "forecast": "-- %",
-              "actual": "-- %",
+              "forecast": "-0.9 %",
+              "actual": "-0.4 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179744",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -17649,8 +17765,8 @@
               "title": "加拿大10月零售銷售月率",
               "importance": 2,
               "previous": "0.8 %",
-              "forecast": "-- %",
-              "actual": "-- %",
+              "forecast": "-1.5 %",
+              "actual": "-1 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179743",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -17707,9 +17823,9 @@
               "title": "美國第三季度經常帳(億美元)",
               "importance": 2,
               "previous": "-2460",
-              "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "forecast": "-3200",
+              "actual": "-3614",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179745",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -43119,7 +43235,7 @@
       "importance": 1,
       "previous": "-1.5 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "-2.9 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179741",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -43177,7 +43293,7 @@
       "importance": 1,
       "previous": "0.1 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "-0.4 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179740",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -43234,8 +43350,8 @@
       "title": "俄羅斯至12月18日央行利率決定",
       "importance": 1,
       "previous": "14 %",
-      "forecast": "-- %",
-      "actual": "-- %",
+      "forecast": "14 %",
+      "actual": "14 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179742",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -43281,6 +43397,122 @@
       "history_checked_at": "2026-12-06 00:13:43"
     },
     {
+      "id": "capital:1195497",
+      "fid": "1195497",
+      "interval": "this_week",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "datetime": "2026-12-18 19:00:00",
+      "display_time": "12/18 19:00",
+      "country": "英國",
+      "title": "英國12月CBI工業物價預期差值",
+      "importance": 1,
+      "previous": "20",
+      "forecast": "--",
+      "actual": "34",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195497",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "11/19",
+          "actual": "20",
+          "forecast": "-",
+          "previous": "24"
+        },
+        {
+          "date": "10/22",
+          "actual": "24",
+          "forecast": "-",
+          "previous": "12"
+        },
+        {
+          "date": "09/22",
+          "actual": "12",
+          "forecast": "-",
+          "previous": "22"
+        },
+        {
+          "date": "08/20",
+          "actual": "22",
+          "forecast": "14",
+          "previous": "11"
+        },
+        {
+          "date": "07/23",
+          "actual": "11",
+          "forecast": "-",
+          "previous": "22"
+        },
+        {
+          "date": "06/23",
+          "actual": "22",
+          "forecast": "-",
+          "previous": "38"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-18 22:59:00"
+    },
+    {
+      "id": "capital:1195496",
+      "fid": "1195496",
+      "interval": "this_week",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "datetime": "2026-12-18 19:00:00",
+      "display_time": "12/18 19:00",
+      "country": "英國",
+      "title": "英國12月CBI工業訂單差值",
+      "importance": 2,
+      "previous": "-12",
+      "forecast": "-13",
+      "actual": "-15",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195496",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "11/19",
+          "actual": "-12",
+          "forecast": "-",
+          "previous": "-32"
+        },
+        {
+          "date": "10/22",
+          "actual": "-32",
+          "forecast": "-20",
+          "previous": "-9"
+        },
+        {
+          "date": "09/22",
+          "actual": "-9",
+          "forecast": "-",
+          "previous": "-25"
+        },
+        {
+          "date": "08/20",
+          "actual": "-25",
+          "forecast": "-40",
+          "previous": "-45"
+        },
+        {
+          "date": "07/23",
+          "actual": "-45",
+          "forecast": "-",
+          "previous": "-45"
+        },
+        {
+          "date": "06/23",
+          "actual": "-45",
+          "forecast": "-",
+          "previous": "-41"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-18 22:59:00"
+    },
+    {
       "id": "capital:1179744",
       "fid": "1179744",
       "interval": "this_week",
@@ -43292,8 +43524,8 @@
       "title": "加拿大10月核心零售銷售月率",
       "importance": 1,
       "previous": "1 %",
-      "forecast": "-- %",
-      "actual": "-- %",
+      "forecast": "-0.9 %",
+      "actual": "-0.4 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179744",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -43350,8 +43582,8 @@
       "title": "加拿大10月零售銷售月率",
       "importance": 2,
       "previous": "0.8 %",
-      "forecast": "-- %",
-      "actual": "-- %",
+      "forecast": "-1.5 %",
+      "actual": "-1 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179743",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -43408,9 +43640,9 @@
       "title": "美國第三季度經常帳(億美元)",
       "importance": 2,
       "previous": "-2460",
-      "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "forecast": "-3200",
+      "actual": "-3614",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179745",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
