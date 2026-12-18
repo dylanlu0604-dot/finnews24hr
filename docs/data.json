@@ -1,7 +1,344 @@
 {
-  "updated": "2026-12-18 16:59:16",
-  "count": 7016,
+  "updated": "2026-12-18 17:03:03",
+  "count": 7052,
   "items": [
+    {
+      "id": "5289434",
+      "time": "2026-12-18 17:02:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "【世盟股份：部分募投專案新增三家全資子公司為實施主體】世盟股份公告稱，公司首次公開發行股票募投專案“世盟供應鏈運營拓展專案”擬新增全資子公司華瀚長弘、瑞捷恆通、信誠通達為實施主體，新增後該專案實施主體共5家。公司擬以借款形式分別向上述三家子公司提供募集資金各不超過2000萬元，專項用於該募投專案實施，借款期限至專案實施完成之日止。本次新增實施主體不改變募投專案投資總額、建設內容，不屬於變更募集資金用途，無需提交股東會審議。公司將為新增實施主體開立募集資金專戶並簽訂四方監管協議，保薦機構對該事項無異議。"
+    },
+    {
+      "id": "mkt:01a28863-08f4-7449-b9fd-7454dbdccd1c",
+      "time": "2026-12-18 17:02:01",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Star Stocks",
+        "Meituan",
+        "Market Regions",
+        "Greater China",
+        "3690.HK",
+        "Impact mixed"
+      ],
+      "text": "China’s State Administration for Market Regulation approved Meituan’s acquisition of a stake in Beijing Maiyatian Network Technology Co., Ltd., subject to additional restrictive conditions."
+    },
+    {
+      "id": "5289433",
+      "time": "2026-12-18 17:02:00",
+      "tags": [
+        "宏觀",
+        "公司",
+        "焦點"
+      ],
+      "text": "市場監管總局：附加限制性條件批准美團收購北京麥芽田網路科技有限公司股權案反壟斷審查決定。"
+    },
+    {
+      "id": "mkt:01a28862-9f7d-7449-b9fd-6bbc396a01e3",
+      "time": "2026-12-18 17:01:33",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Copper",
+        "Impact bearish"
+      ],
+      "text": "LME inventories: aluminium rose 325 tonnes, copper 4,200 tonnes and tin 45 tonnes; zinc fell 850 tonnes, lead 1,025 tonnes and nickel 2,814 tonnes."
+    },
+    {
+      "id": "mkt:01a28862-8e4a-7449-b9fd-65ba6b1df737",
+      "time": "2026-12-18 17:01:29",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish"
+      ],
+      "text": "Euro zone seasonally adjusted current account surplus was €2.594 bln in October, down from €12.5 bln previously."
+    },
+    {
+      "id": "mkt:01a28862-7aee-7449-b9fd-5b725a100c35",
+      "time": "2026-12-18 17:01:24",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Eurozone | Current Account SA (Oct) | actual 2594000000B | previous 12500000000B"
+    },
+    {
+      "id": "5289432",
+      "time": "2026-12-18 17:01:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "【安徽省委巡視組原副廳級巡視專員劉雲接受審查調查】據安徽省紀委監委訊息：安徽省委巡視組原副廳級巡視專員劉雲涉嫌嚴重違紀違法，目前正接受安徽省紀委監委紀律審查和監察調查。"
+    },
+    {
+      "id": "5289431",
+      "time": "2026-12-18 17:01:20",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金失守3660美元/盎司，日內跌0.94%。"
+    },
+    {
+      "id": "mkt:01a28862-4a02-7449-b9fd-502f235903c1",
+      "time": "2026-12-18 17:01:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bullish"
+      ],
+      "text": "Italy’s adjusted industrial sales rose 6.7% YoY in October, versus 5.6% previously."
+    },
+    {
+      "id": "mkt:01a28862-42ac-7449-b9fd-4b97f507c3e7",
+      "time": "2026-12-18 17:01:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China’s SAMR issues consumer advisory on health foods】China’s SAMR advised consumers to check for the “Blue Hat” health-food mark and verify registration or filing details when buying coenzyme Q10 products. Product names, registration or filing numbers and other details can be checked on SAMR’s special food information platform."
+    },
+    {
+      "id": "mkt:01a28862-41ce-7449-b9fd-42b791b8b247",
+      "time": "2026-12-18 17:01:10",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United Kingdom | LME copper inventory change (Dec.18) | actual 4200 | previous -750"
+    },
+    {
+      "id": "mkt:01a28862-3e61-7449-b9fd-3898a42be76a",
+      "time": "2026-12-18 17:01:09",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Italy's seasonally adjusted industrial sales rose 0.5% MoM in October, versus 3.0% previously."
+    },
+    {
+      "id": "mkt:01a28862-3810-7449-b9fd-373f11027ecc",
+      "time": "2026-12-18 17:01:07",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Italy | Calendar Adjusted Industrial Sales (YoY) (Oct) | actual 6.7% | previous 5.60%"
+    },
+    {
+      "id": "5289430",
+      "time": "2026-12-18 17:01:03",
+      "tags": [
+        "公司"
+      ],
+      "text": "【萊爾新材：調整回購股份方案 資金總額上限提至3000萬元】萊爾新材公告稱，公司第四屆董事會第八次會議審議透過調整以集中競價交易方式回購股份方案的議案，將回購資金總額由“不低於1000萬元（含）、不超過2000萬元（含）”調整為“不低於1500萬元（含）、不超過3000萬元（含）”，回購股份數量及佔公司總股本的比例相應調整，本次回購方案其他內容未發生變化。"
+    },
+    {
+      "id": "mkt:01a28862-2354-7449-b9fd-2fbd243accde",
+      "time": "2026-12-18 17:01:02",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Italy | Seasonally Adjusted Industrial Sales (MoM) (Oct) | actual 0.5% | previous 3.00%"
+    },
+    {
+      "id": "mkt:01a28862-203d-7449-b9fd-23eb47806047",
+      "time": "2026-12-18 17:01:01",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United Kingdom | LME aluminum inventory change (Dec.18) | actual 325 | previous -375"
+    },
+    {
+      "id": "5289429",
+      "time": "2026-12-18 17:00:59",
+      "tags": [
+        "公司"
+      ],
+      "text": "【傲拓科技：擬用不超4.80億元閒置募集資金進行現金管理】傲拓科技公告稱，公司於2026年12月18日召開第四屆董事會第十三次會議，審議透過使用合計不超過4.80億元（含本數）的閒置募集資金（含超募資金）進行現金管理，使用期限自董事會審議透過之日起12個月內有效，資金可迴圈滾動使用，投資產品為期限不超12個月、安全性高、流動性好的保本型產品。同時擬將募集資金專戶存款餘額以協定存款方式存放，不佔用前述現金管理額度，期限同樣為12個月。保薦人華泰聯合證券對該事項出具無異議核查意見，該事項無需提交股東會審議。"
+    },
+    {
+      "id": "mkt:01a28861-fbe2-7449-b9fd-1887f180114b",
+      "time": "2026-12-18 17:00:52",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United Kingdom | LME nickel inventory change (Dec.18) | actual -2814 | previous -1134"
+    },
+    {
+      "id": "5289428",
+      "time": "2026-12-18 17:00:51",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美股算力雲相關股票盤前普跌】甲骨文跌1.77%，CoreWeave跌3.12%，Nebius跌3.18%，IREN跌3.26%，Applied Digital跌2.85%。"
+    },
+    {
+      "id": "5289427",
+      "time": "2026-12-18 17:00:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美股光通訊股盤前漲跌不一】Lumentum持平，康寧持平，Coherent跌3.66%，應用光電跌4.43%，Ciena持平，博通跌1.19%，邁威爾科技跌3.27%。"
+    },
+    {
+      "id": "5289426",
+      "time": "2026-12-18 17:00:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美股太空概念股盤前普跌】SpaceX跌0.72%，Rocket Lab跌2.01%，Planet Labs跌1.81%，AST SpaceMobile跌3.08%，Intuitive Machines跌0.83%。"
+    },
+    {
+      "id": "5289425",
+      "time": "2026-12-18 17:00:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美股生物科技板塊盤前漲跌不一】禮來持平，強生漲0.81%，Moderna漲2.87%，諾和諾德漲0.70%，艾伯維持平，默沙東持平。"
+    },
+    {
+      "id": "5289424",
+      "time": "2026-12-18 17:00:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美股盤前：“七姐妹”漲跌不一】英偉達跌2.05%，蘋果漲0.47%，微軟漲0.77%，谷歌跌0.97%，亞馬遜漲%，Meta跌0.03%，特斯拉跌0.34%。"
+    },
+    {
+      "id": "5289423",
+      "time": "2026-12-18 17:00:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美股儲存板塊盤前普跌】美光跌5.91%，閃迪跌5.73%，SK海力士跌5.76%，西部資料跌3.07%，希捷科技持平。"
+    },
+    {
+      "id": "5289422",
+      "time": "2026-12-18 17:00:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "歐元區10月季調後經常帳 25.94億歐元，前值125億歐元。"
+    },
+    {
+      "id": "mkt:01a28861-d85d-7449-b9fd-13b9957537b3",
+      "time": "2026-12-18 17:00:43",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United Kingdom | LME zinc inventory change (Dec.18) | actual -850 | previous 0"
+    },
+    {
+      "id": "5289421",
+      "time": "2026-12-18 17:00:42",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期金失守3680美元/盎司，日內跌1.46%。"
+    },
+    {
+      "id": "5289420",
+      "time": "2026-12-18 17:00:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "Orlen Unipetrol Slovakia表示，自週四遭遇網路攻擊以來，該公司在斯洛伐克的所有加油站仍處於關閉狀態。"
+    },
+    {
+      "id": "mkt:01a28861-b809-7449-b9fd-0b37e69ec2c5",
+      "time": "2026-12-18 17:00:35",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United Kingdom | LME tin inventory change (Dec.18) | actual 45 | previous -15"
+    },
+    {
+      "id": "5289419",
+      "time": "2026-12-18 17:00:26",
+      "tags": [
+        "市場"
+      ],
+      "text": "布倫特原油日內跌1%，現報86.83美元/桶。"
+    },
+    {
+      "id": "mkt:01a28861-971b-7449-b9fd-059210548a4f",
+      "time": "2026-12-18 17:00:26",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United Kingdom | LME lead inventory change (Dec.18) | actual -1025 | previous -1875"
+    },
+    {
+      "id": "mkt:01a28861-7c29-7449-b9fc-fea302b6c72e",
+      "time": "2026-12-18 17:00:19",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bullish"
+      ],
+      "text": "The Bank of Finland forecasts GDP growth of 1.6% in 2027, up from its June forecast of 1.2%."
+    },
+    {
+      "id": "mkt:01a28861-7a37-7449-b9fc-f77299794cbe",
+      "time": "2026-12-18 17:00:19",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United Kingdom | LME aluminum alloy inventory change (Dec.18) | actual 0 | previous 0"
+    },
+    {
+      "id": "5289418",
+      "time": "2026-12-18 16:59:22",
+      "tags": [
+        "公司"
+      ],
+      "text": "【戴維醫療：全資子公司兩起專利訴訟獲法院裁定】戴維醫療公告稱，公司全資子公司維爾凱迪作為被告的兩起侵害發明專利權訴訟有新進展，兩案涉案金額合計1.61億元。南京市中級人民法院裁定，(2025)蘇01民初1355號案駁回原告西拉格國際有限公司起訴，該裁定尚未生效，原告可在送達之日起十日內上訴；(2025)蘇01民初1356號案准許原告撤訴。兩起案件不會對公司日常經營及本期、期後利潤產生重大不利影響。"
+    },
+    {
+      "id": "5289417",
+      "time": "2026-12-18 16:59:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【東鵬飲料：子公司認購1046萬美元理財產品】東鵬飲料公告稱，2026年12月17日，公司全資子公司東鵬新加坡向中信國際認購1046萬美元3個月期保本固定收益美元結構性存款，預期年化收益率4.60%，資金來自集團閒置資金。本次認購與先前公司子公司向中信銀行及其子公司認購的理財產品合計後，最高適用百分比率超5%但低於25%，構成港交所上市規則項下須予披露交易，豁免股東批准。"
+    },
+    {
+      "id": "5289416",
+      "time": "2026-12-18 16:58:48",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印度Nifty 50指數最新上漲0.5%。"
+    },
     {
       "id": "5289415",
       "time": "2026-12-18 16:58:04",
