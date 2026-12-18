@@ -1,7 +1,267 @@
 {
   "date": "2026-12-18",
-  "count": 960,
+  "count": 985,
   "items": [
+    {
+      "id": "5288729",
+      "time": "2026-12-18 10:54:32",
+      "tags": [
+        "市場",
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行決議後，日元兌美元漲幅收窄。"
+    },
+    {
+      "id": "5288728",
+      "time": "2026-12-18 10:54:25",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行：價格走勢存在偏離目標線的風險。"
+    },
+    {
+      "id": "mkt:01a28712-74ae-7449-b9f3-95434b4d13ed",
+      "time": "2026-12-18 10:54:23",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Bank of Japan: Stabilizing underlying inflation around 2% is important to prevent the risk of an inflation overshoot from materializing."
+    },
+    {
+      "id": "5288727",
+      "time": "2026-12-18 10:54:18",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行：日本實際利率處於低位。"
+    },
+    {
+      "id": "mkt:01a28712-4e1c-7449-b9f3-898c1b1d082d",
+      "time": "2026-12-18 10:54:13",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Nikkei 225"
+      ],
+      "text": "The Bank of Japan will consider the timing and pace of policy adjustments while assessing the likelihood of its baseline scenario materializing and risks to the outlook."
+    },
+    {
+      "id": "mkt:01a28712-45d1-7449-b9f3-835abfa55360",
+      "time": "2026-12-18 10:54:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Bank of Japan: Japan’s economic activity and prices are broadly tracking the baseline scenario."
+    },
+    {
+      "id": "5288726",
+      "time": "2026-12-18 10:54:10",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行：將潛在通脹穩定在2%左右至關重要。"
+    },
+    {
+      "id": "mkt:01a28712-26c3-7449-b9f3-7d2a738c3c78",
+      "time": "2026-12-18 10:54:03",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "The Bank of Japan said Japan's economy is likely to continue growing moderately."
+    },
+    {
+      "id": "5288725",
+      "time": "2026-12-18 10:54:03",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行：監測中東局勢、人工智慧需求和外匯的影響。"
+    },
+    {
+      "id": "mkt:01a28712-2187-7449-b9f3-75c2fc69f014",
+      "time": "2026-12-18 10:54:01",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bullish"
+      ],
+      "text": "USD/JPY rose nearly 30 pips shortly after the Bank of Japan’s rate decision, trading at 161.25."
+    },
+    {
+      "id": "mkt:01a28712-0bd4-7449-b9f3-6e638b722b0e",
+      "time": "2026-12-18 10:53:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bullish",
+        "Nikkei 225"
+      ],
+      "text": "Bank of Japan: Real interest rates remain low, particularly at the short end."
+    },
+    {
+      "id": "5288724",
+      "time": "2026-12-18 10:53:55",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行：實際利率一直處於低位，主要在短期區間。"
+    },
+    {
+      "id": "5288723",
+      "time": "2026-12-18 10:53:48",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行：企業資金需求增加，金融機構放貸態度保持積極。"
+    },
+    {
+      "id": "mkt:01a28711-ebd1-7449-b9f3-671b3e5ab74d",
+      "time": "2026-12-18 10:53:47",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish",
+        "Nikkei 225"
+      ],
+      "text": "The Bank of Japan expects to continue raising interest rates depending on developments in the economy, prices and financial conditions."
+    },
+    {
+      "id": "5288722",
+      "time": "2026-12-18 10:53:44",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行：日本經濟可能繼續溫和增長。"
+    },
+    {
+      "id": "mkt:01a28711-c02f-7449-b9f3-5cd045ec2ce8",
+      "time": "2026-12-18 10:53:36",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY"
+      ],
+      "text": "Bank of Japan: Rate decision passed by a 7-2 vote."
+    },
+    {
+      "id": "5288721",
+      "time": "2026-12-18 10:53:33",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行：金融環境將保持寬鬆。"
+    },
+    {
+      "id": "5288720",
+      "time": "2026-12-18 10:53:24",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行：審議委員淺田統一郎、日本央行審議委員佐藤綾野投票反對利率決議。"
+    },
+    {
+      "id": "mkt:01a28711-748d-7449-b9f3-55cf2768f521",
+      "time": "2026-12-18 10:53:17",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish",
+        "Nikkei 225"
+      ],
+      "text": "【Bank of Japan raises rates 25 bps, as expected】The Bank of Japan raised rates 25 bps to 1.5%, as expected, marking its first three rate hikes in a single year in nearly 40 years."
+    },
+    {
+      "id": "5288719",
+      "time": "2026-12-18 10:53:13",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行將隔夜拆借利率上調至1.50%。"
+    },
+    {
+      "id": "mkt:01a28711-54ec-7449-b9f3-4c5fdca179d5",
+      "time": "2026-12-18 10:53:09",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish",
+        "Nikkei 225"
+      ],
+      "text": "Japan's central bank target rate as of Dec. 18: 1.5%; forecast 1.50%, previous 1.25%."
+    },
+    {
+      "id": "mkt:01a28711-3f86-7449-b9f3-44e25e7406e9",
+      "time": "2026-12-18 10:53:04",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Japan | BoJ Overnight Call Rate (Dec.18) | actual 1.5% | consensus 1.50% | previous 1.25%"
+    },
+    {
+      "id": "mkt:01a28710-ba07-7449-b9f3-3a90bd8fb16e",
+      "time": "2026-12-18 10:52:29",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish"
+      ],
+      "text": "USD/JPY fell below 161, down 0.32% on the day."
+    },
+    {
+      "id": "5288718",
+      "time": "2026-12-18 10:52:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "【蘋果收緊Apple賬戶限制】12月17日，蘋果官方對Apple賬戶規則進行了更新，新增針對中國大陸地區的90天換區等待期限制。蘋果表示，如果使用者想將國家或地區更改為中國大陸，其Apple賬戶必須關聯一個+86電話號碼，且驗證碼將傳送至該號碼。而在成功切換後，使用者必須等待90天才能再次更改賬戶所在區域，Apple支援無法縮短或跳過等待期。"
+    },
+    {
+      "id": "5288717",
+      "time": "2026-12-18 10:51:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "【網傳阿維塔開始啟動裁員，官方暫無回應】近日，社交媒體上有阿維塔員工表示，阿維塔開始啟動裁員。針對此事，截至發稿前，阿維塔官方暫無回應。 有員工表示，“名單已下發”，還有員工稱比例15%，涉及數百人。賠償方案則有不同說法，有的稱N+1，有的則稱N+3。（新浪科技）"
+    },
     {
       "id": "5288716",
       "time": "2026-12-18 10:49:59",
