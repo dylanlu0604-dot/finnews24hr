@@ -1,7 +1,89 @@
 {
-  "updated": "2026-12-18 10:43:45",
+  "updated": "2026-12-18 10:47:31",
   "count": 6691,
   "items": [
+    {
+      "id": "5288714",
+      "time": "2026-12-18 10:46:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "【首次！橫琴口岸澳門單牌車年通行量突破300萬輛次】從珠海邊檢總站橫琴邊檢站獲悉，今年以來截至12月17日，經橫琴口岸出入境的澳門單牌車已超過300萬輛次，同比增長36.4%。這是橫琴口岸開通以來，澳門單牌車在自然年內通行量首次突破300萬輛次。"
+    },
+    {
+      "id": "5288713",
+      "time": "2026-12-18 10:45:57",
+      "tags": [
+        "公司",
+        "觀點",
+        "國際"
+      ],
+      "text": "【Baillie Gifford增持Anthropic股份 仍看好英偉達前景】Anthropic上市後，其早期投資者Baillie Gifford又增持了這家AI公司的股份，認為企業對人工智慧的採用尚處於起步階段，算力基礎設施的資本支出熱潮還將持續下去。這家總部位於愛丁堡的資產管理公司管理著1900億英鎊（約合2420億美元）的資產。該公司合夥人兼機構銷售主管Stuart Dunbar表示，黃仁勳相關醜聞暴露出英偉達繼任規劃方面的弱點後，Baillie Gifford已將其股份減持，但仍然看好英偉達的前景。Dunbar表示，英偉達在GPU製造領域的領先地位短期內不太可能面臨嚴峻挑戰。"
+    },
+    {
+      "id": "mkt:01a2870a-9736-7449-b9f3-264041b6383d",
+      "time": "2026-12-18 10:45:47",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "DAX",
+        "FTSE100",
+        "Impact bullish"
+      ],
+      "text": "EUROSTOXX 50 futures fell 0.2%, DAX futures were flat and FTSE futures rose 0.1%."
+    },
+    {
+      "id": "mkt:01a2870a-59e2-7449-b9f3-1bf13cba450a",
+      "time": "2026-12-18 10:45:31",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "Nasdaq100",
+        "Impact bearish",
+        "S&P500"
+      ],
+      "text": "Nasdaq 100 futures extend losses to 1.0%; S&P 500 futures fall 0.6%."
+    },
+    {
+      "id": "mkt:01a2870a-2442-7449-b9f3-12d3dbe13870",
+      "time": "2026-12-18 10:45:18",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "NVIDIA",
+        "MU.O",
+        "Impact bearish",
+        "NVDA.O",
+        "Impact bullish",
+        "INTC.O"
+      ],
+      "text": "【Dan Bin on Micron selling: Dongfang Harbor shifts toward AI applications, with NVIDIA and Intel its hardware exceptions】Asked whether Dongfang Harbor had cut its Micron stake, founder Dan Bin said on social media on the 18th that the firm had shifted to a heavy focus on AI applications, retaining NVIDIA and Intel in hardware. He said 2027 would likely be a major year for AI applications, while cautioning that this was his personal view and could be wrong."
+    },
+    {
+      "id": "mkt:01a2870a-131c-7449-b9f3-08d2c41bfb56",
+      "time": "2026-12-18 10:45:13",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bearish"
+      ],
+      "text": "【Japan plans phased corporate tax hikes by FY2031 to help fund defense buildup】Japan plans to raise corporate income tax in stages by FY2031 to help fund a major defense spending increase and limit new government borrowing, according to a draft tax reform outline. Prime Minister Takaichi said last week that defense spending would rise to 66.3 tln yen ($410.6 bln) over the five years from FY2027, up from 43 tln yen under the current plan, with higher corporate taxes contributing to the funding. Failure to secure reliable funding could push up long-term yields amid investor concerns over Japan’s strained public finances, while higher taxes could weigh on corporate investment. The draft guidelines propose raising 900 bln yen through new tax measures toward an expected 4.6 tln yen in additional annual defense spending by FY2031."
+    },
+    {
+      "id": "5288712",
+      "time": "2026-12-18 10:44:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "【從“推測”走向“觀測” 我國科學家在原子尺度“看清”分子篩吸附過程】近日，中國科學院大連化學物理研究所科研團隊發展了基於三維電子衍射的氣體吸附晶體學方法，以自主研發的活化-吸附-冷凍-轉移整合系統為核心，聯用三維電子衍射與等溫吸附測試。藉助該方法，團隊把觀察的尺度推進到原子層面，不僅在原子尺度上揭示了V型吸附等溫線的形成機制以及特定吸附壓力下的晶間兩相共存行為，還闡明瞭宏觀吸附趨同而微觀結構響應差異化的內在機制。相關成果於北京時間12月18日發表在國際學術期刊《科學》。科研團隊表示，這項研究在原子尺度直接觀測分子篩吸附結構演變，不僅是一次表徵方法的突破，更推動分子篩研究從“推測”走向“觀測”。這種在原子尺度上的“看見”，意味著材料設計能夠少走彎路、少試錯，也讓設計更高效、更綠色、更可控的分子篩材料成為可能。"
+    },
     {
       "id": "mkt:01a28707-d4bd-7449-b9f3-01e01ca5e1b3",
       "time": "2026-12-18 10:42:46",
@@ -59743,65 +59825,6 @@
         "MKT News"
       ],
       "text": "【Bestore: 7.0 fresh-food stores remain in pilot phase; expansion pace to be set cautiously】Bestore said at its 2026 third-quarter earnings briefing that its next-generation 7.0 store format is being rolled out, with a greater focus on freshly baked and prepared foods, chilled ready-to-eat items and daily fresh products with short shelf lives. The format is still being refined through pilot stores, and the company will monitor customer feedback and operating performance before deciding on the pace of further expansion."
-    },
-    {
-      "id": "5272986",
-      "time": "2026-12-11 10:47:00",
-      "tags": [
-        "公司"
-      ],
-      "text": "【良品鋪子：7.0新鮮健康食品門店尚處於試點打磨階段，審慎確定後續拓店節奏】良品鋪子在2026年第三季度業績說明會上表示，7.0新鮮健康食品門店是公司迭代升級的新一代店型，重點加大現烤現制、冷鏈冷滷、日配短保類產品供給，向早餐、代餐、下午茶、宵夜等場景延伸。該店型目前已進入實施階段，尚處於試點打磨階段，公司會持續跟蹤試點門店的消費者反饋與運營表現，審慎確定後續拓店節奏。"
-    },
-    {
-      "id": "5272985",
-      "time": "2026-12-11 10:46:46",
-      "tags": [
-        "其他"
-      ],
-      "text": "【“千問大小姐”正式入駐千問APP】12月11日，由社群創作者和網友共同塑造的IP形象“千問大小姐”正式上線千問APP。使用者開啟APP側邊欄，點選上方“扇子”標誌切換至“千問大小姐”主題，即可與她聊天互動。“千問大小姐”也成為千問首個由網友共創、獲官方認領併入駐的IP形象。"
-    },
-    {
-      "id": "5272984",
-      "time": "2026-12-11 10:46:02",
-      "tags": [
-        "行業",
-        "其他"
-      ],
-      "text": "【滑雪航線機票低至1折 機票價格跳水了】12月，民航市場進入傳統出行淡季，冰雪遊卻讓滑雪航線熱度不減。旅客提前鎖定雪季行程，航司忙著加密運力、打包產品。價格有多實惠？資料顯示，12月12日至19日，從北京出發的國內機票價格（不含稅）環比回撥約6%。截至目前，北京飛往呼倫貝爾、烏魯木齊、長春等熱門滑雪目的地，仍有低至1折左右的機票；飛往大連、瀋陽、哈爾濱、佳木斯、黑河等地，也有200至300元的票價。業內人士表示，截至12月9日，熱門航線機票裸票均價同比下降超過四成。（央視財經）"
-    },
-    {
-      "id": "5272983",
-      "time": "2026-12-11 10:45:57",
-      "tags": [
-        "公司"
-      ],
-      "text": "【TCL中環在上海成立馭智科技公司】企查查APP顯示，近日，瀚惟馭智科技（上海）有限責任公司成立，經營範圍包含：風力發電技術服務；儲能技術服務；節能管理服務；新興能源技術研發等。企查查股權穿透顯示，該公司由TCL中環全資持股。"
-    },
-    {
-      "id": "5272982",
-      "time": "2026-12-11 10:45:16",
-      "tags": [
-        "其他"
-      ],
-      "text": "【我國首個海上注碳增氣平臺今天離港啟運】今天（11日），我國首個海上注碳增氣技術示範應用工程東方1-1氣田中心平臺在山東青島離港啟運，將由大型駁船長距離拖航至海南鶯歌海海域，進行海上安裝作業。平臺重量近1.7萬噸，甲板總面積超1萬平方米，高度超過28層樓。專案投產後，每年可在海底地層封存二氧化碳超100萬噸。"
-    },
-    {
-      "id": "5272981",
-      "time": "2026-12-11 10:44:09",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "南向資金淨買入額達30億港元。"
-    },
-    {
-      "id": "5272980",
-      "time": "2026-12-11 10:43:45",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "韓國煉油與石化巨頭S-OIL：與沙特阿美新加坡貿易公司簽署28.5萬億韓元合同。"
     }
   ]
 }
