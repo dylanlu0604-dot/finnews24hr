@@ -1,7 +1,32 @@
 {
   "date": "2026-12-20",
-  "count": 60,
+  "count": 63,
   "items": [
+    {
+      "id": "mkt:01a28fb1-6aca-7449-ba13-413606598293",
+      "time": "2026-12-20 03:04:58",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Southern Command said a joint task force under its command struck a vessel on a known drug-trafficking route in the eastern Pacific on Dec. 18. Verified intelligence indicated the vessel was actively involved in drug smuggling. Three narco-terrorists survived the strike. Southern Command immediately notified the U.S. Coast Guard to begin search-and-rescue operations for the survivors."
+    },
+    {
+      "id": "mkt:01a28faf-0157-7449-ba13-3b2e9d4eb7ac",
+      "time": "2026-12-20 03:02:20",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "【U.S. intelligence reportedly blames Russian military intelligence for Serbian explosives factory blast】U.S. intelligence has assessed that Russia’s military intelligence agency, the GRU, was responsible for a major explosion at Serbia’s Prva Iskra explosives factory, the New York Times reported, citing U.S. officials and an allied intelligence official familiar with the investigation. The blast killed at least 14 people and injured more than 1,700. Serbian authorities have not publicly determined the cause but have not ruled out sabotage. If confirmed, Russian responsibility would mean Moscow attacked a nominal ally that has sought to balance ties between Russia and Ukraine during the war."
+    },
+    {
+      "id": "5291843",
+      "time": "2026-12-20 03:01:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "法國內政部：全國共有7.3萬名示威者上街，其中巴黎5500人；全國共逮捕370人，其中巴黎44人。"
+    },
     {
       "id": "mkt:01a28fa9-1c6c-7449-ba13-36382ed889b3",
       "time": "2026-12-20 02:55:54",
