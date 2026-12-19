@@ -1,7 +1,37 @@
 {
   "date": "2026-12-19",
-  "count": 961,
+  "count": 964,
   "items": [
+    {
+      "id": "5291696",
+      "time": "2026-12-19 21:55:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "駭客組織聲稱從義大利律所Chiomenti竊取了資料。"
+    },
+    {
+      "id": "5291695",
+      "time": "2026-12-19 21:52:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "李斌：蔚來全新ET5T釋出，整車購買27.88萬元起，電池租用17.08萬元起，現已開啟預訂。"
+    },
+    {
+      "id": "mkt:01a28e93-72de-7449-ba11-d6a1bd6bd172",
+      "time": "2026-12-19 21:52:37",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "NIO.N",
+        "Impact bullish"
+      ],
+      "text": "NIO CEO William Li: The new ET5T has launched, with prices starting at 278,800 yuan for outright purchase or 170,800 yuan with battery rental. Preorders are open."
+    },
     {
       "id": "mkt:01a28e8d-26ac-7449-ba11-ccfcd92a32ea",
       "time": "2026-12-19 21:45:44",
