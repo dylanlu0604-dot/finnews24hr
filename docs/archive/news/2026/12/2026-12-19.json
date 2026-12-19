@@ -1,7 +1,15 @@
 {
   "date": "2026-12-19",
-  "count": 643,
+  "count": 644,
   "items": [
+    {
+      "id": "mkt:01a28c36-893c-7449-ba0e-95ed762ac281",
+      "time": "2026-12-19 10:51:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Canadian law paves way for defence investment agency to become state-owned company】Canada’s Strengthening Canada’s Defence Sector Act took effect on the 18th, establishing the legal basis for the Defence Investment Agency to transition from a government body to a state-owned company, Prime Minister Mark Carney said. The agency will remain under the Department of National Defence, retain operational flexibility and be overseen by an independent board. The law also streamlines procurement, authorizes loans, guarantees and investments to support domestic defence firms, expands their authority to procure and stockpile critical supplies, and deepens joint production and procurement with partners."
+    },
     {
       "id": "5291316",
       "time": "2026-12-19 10:51:18",

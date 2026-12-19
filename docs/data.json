@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-19 10:52:00",
-  "count": 7593,
+  "updated": "2026-12-19 10:55:43",
+  "count": 7590,
   "items": [
+    {
+      "id": "mkt:01a28c36-893c-7449-ba0e-95ed762ac281",
+      "time": "2026-12-19 10:51:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Canadian law paves way for defence investment agency to become state-owned company】Canada’s Strengthening Canada’s Defence Sector Act took effect on the 18th, establishing the legal basis for the Defence Investment Agency to transition from a government body to a state-owned company, Prime Minister Mark Carney said. The agency will remain under the Department of National Defence, retain operational flexibility and be overseen by an independent board. The law also streamlines procurement, authorizes loans, guarantees and investments to support domestic defence firms, expands their authority to procure and stockpile critical supplies, and deepens joint production and procurement with partners."
+    },
     {
       "id": "5291316",
       "time": "2026-12-19 10:51:18",
@@ -67784,42 +67792,6 @@
         "國際"
       ],
       "text": "沙特領導的聯盟表示，已攔截並摧毀葉門胡塞武裝向利雅得和西部地區發射的兩架無人機。"
-    },
-    {
-      "id": "5275663",
-      "time": "2026-12-12 10:54:59",
-      "tags": [
-        "公司"
-      ],
-      "text": "馬斯克：旗下隧道公司Boring Company在拉斯維加斯新增兩座車站。"
-    },
-    {
-      "id": "5275662",
-      "time": "2026-12-12 10:54:26",
-      "tags": [
-        "公司",
-        "其他"
-      ],
-      "text": "【Kimi與華為昇騰完成K3.1Pro超節點訓推適配】從2026昇騰開源軟體大會上獲悉，目前Kimi已經與華為昇騰合作，完成K3.1Pro大模型的超節點訓推適配與協同最佳化，包括0 Day 推理適配以及128卡昇騰Atlas 950 SuperPOD LORA 的訓練微調驗證，基於昇騰打通了訓練、推理與系統最佳化的完整鏈路。"
-    },
-    {
-      "id": "5275661",
-      "time": "2026-12-12 10:53:41",
-      "tags": [
-        "宏觀",
-        "市場",
-        "觀點"
-      ],
-      "text": "【中信證券首席經濟學家明明：未來或透過多種貨幣政策工具配合 降低社會融資成本】在“《財經》年會2027：預測與戰略暨2026財富管理論壇”上，中信證券首席經濟學家明明談及財政政策時表示，明年在總體公共預算保持相對穩定的情況下，可以透過調結構提高效率。明明表示，政策性金融工具今年發揮了較大作用，特別是與“六張網”相結合，這方面明年可能有所增長；此外，特別國債和地方專項債也可進一步改善，以提高使用效率。12月9日至10日舉行的中央經濟工作會議提出，綜合運用降準降息等多種貨幣政策工具，保持流動性充裕。明明認為，“綜合”意味著貨幣政策不會僅侷限於降準降息等傳統總量政策，未來還可能透過多種貨幣政策工具配合，降低社會融資成本。"
-    },
-    {
-      "id": "em:qqyh_zgyh:202612123954182364",
-      "time": "2026-12-12 10:52:00",
-      "tags": [
-        "央行",
-        "中國央行"
-      ],
-      "text": "【中信證券首席經濟學家明明：未來或透過多種貨幣政策工具配合 降低社會融資成本】在“《財經》年會2027：預測與戰略暨2026財富管理論壇”上，中信證券首席經濟學家明明談及財政政策時表示，明年在總體公共預算保持相對穩定的情況下，可以透過調結構提高效率。"
     }
   ]
 }
