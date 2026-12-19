@@ -1,7 +1,23 @@
 {
   "date": "2026-12-20",
-  "count": 97,
+  "count": 99,
   "items": [
+    {
+      "id": "mkt:01a29038-2738-7449-ba13-c8970ef514a1",
+      "time": "2026-12-20 05:32:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Israeli prime minister is committed to further strengthening ties with the UAE and expanding security and civilian cooperation, including in investment, energy, water and technology, his office said."
+    },
+    {
+      "id": "mkt:01a29037-a2de-7449-ba13-c12046c904eb",
+      "time": "2026-12-20 05:31:34",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israel’s prime minister spoke with the UAE president tonight, thanking him for his congratulations on taking office. They discussed bilateral ties and ways to deepen cooperation."
+    },
     {
       "id": "mkt:01a2902b-81c2-7449-ba13-b9907593a09f",
       "time": "2026-12-20 05:18:19",
