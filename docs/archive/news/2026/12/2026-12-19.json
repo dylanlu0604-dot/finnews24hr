@@ -1,7 +1,25 @@
 {
   "date": "2026-12-19",
-  "count": 825,
+  "count": 827,
   "items": [
+    {
+      "id": "5291609",
+      "time": "2026-12-19 17:02:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "馬來西亞銀行業協會表示，馬來西亞各銀行於週六採取預防措施，將部分數字支付的限額暫時設定為10,000林吉特（約合2,400美元）；此前，政府曾宣佈將提高國家網路安全威脅等級。"
+    },
+    {
+      "id": "mkt:01a28d89-6657-7449-ba10-338dbb027fcd",
+      "time": "2026-12-19 17:02:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "The Association of Banks in Malaysia said banks on Saturday temporarily capped some digital payments at 10,000 Ringgit ($2,400) as a precaution after the government raised the national cyber threat level."
+    },
     {
       "id": "5291608",
       "time": "2026-12-19 16:57:04",
