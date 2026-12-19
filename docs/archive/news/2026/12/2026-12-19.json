@@ -1,7 +1,38 @@
 {
   "date": "2026-12-19",
-  "count": 620,
+  "count": 623,
   "items": [
+    {
+      "id": "mkt:01a28c17-0e3c-7449-ba0e-6724cf6f985c",
+      "time": "2026-12-19 10:17:30",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Greater China",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "【China builds world's largest oil reserve system】China maintained ample refined oil supplies at stable prices. Domestic oil and gas output hit a record, and total energy production reached 5.2 bln tonnes of coal equivalent. China has built the world's largest oil reserve system."
+    },
+    {
+      "id": "5291179",
+      "time": "2026-12-19 10:16:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "【我國建成全球規模最大石油儲備體系】記者從全國能源工作會議瞭解到，我國始終保持成品油量足價穩，國內油氣產量再創歷史新高，能源生產總量達到52億噸標準煤，能源家底更加殷實，已建成全球規模最大的石油儲備體系。（央視財經）"
+    },
+    {
+      "id": "5291178",
+      "time": "2026-12-19 10:16:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "【義大利一艘移民船觸礁已致15人死亡 搜救工作仍在繼續】據義大利方面18日訊息，一艘載有49名移民的橡皮艇於當地時間17日至18日夜間在義大利蘭佩杜薩島附近海域撞上礁石，截至目前已造成15人死亡。據義大利紅十字會確認，遇難者為8名婦女和7名兒童。另據國際移民組織訊息，目前已有32人獲救，另有2人失蹤，海上搜救工作仍在繼續。據悉，船上人員來自衣索比亞、迦納、奈及利亞等國。（央視新聞）"
+    },
     {
       "id": "mkt:01a28c13-7390-7449-ba0e-5e4919f44ad9",
       "time": "2026-12-19 10:13:34",
