@@ -1,7 +1,277 @@
 # 24HR 財經快訊 - 第 1 部分（共 5 部分）
 
-_更新時間：2026-12-20 03:20:02_
-_本檔包含 1517 則快訊，約 230554 字_
+_更新時間：2026-12-20 06:21:01_
+_本檔包含 1532 則快訊，約 230506 字_
+
+---
+
+### 2026-12-20 06:20:27  #其他
+
+【法國多地爆發新一輪示威活動 數百人被捕】當地時間12月19日，法國多地爆發新一輪示威活動，部分示威者與警方發生衝突。當晚，法國內政部長努內茲表示，當天該國共有662人在示威活動中被警方逮捕。努內茲表示，當天多個大城市發生暴力事件，部分人員試圖闖入市中心，與執法人員發生激烈衝突。儘管安保形勢複雜，但並未發生重大安全事件。據法國內政部統計，當天全國共有約7.3萬人參加示威活動，抗議生活成本高企，其中巴黎約5500人。法國一工會組織則稱，全國參加示威的人數超過10萬人。（央視新聞）
+
+---
+
+### 2026-12-20 06:09:21  #其他
+
+【義大利羅馬一莊園多件藝術品遭破壞 預估損失超1100萬歐元】當地時間12月19日，調查人員稱，義大利首都羅馬的阿爾巴尼-托爾洛尼亞莊園內多件雕塑及其他藝術品遭到人為破壞，初步估計損失超過1100萬歐元。一名男性嫌疑人已被警方逮捕。據悉，該男子於18日晚進入莊園花園，損毀並塗汙多件雕塑，隨後試圖撬窗進入莊園建築內部。其作案動機尚不明確。（央視新聞）
+
+---
+
+### 2026-12-20 06:06:04  #其他
+
+中國地震臺網正式測定：12月20日05時36分在土耳其（北緯38.95度，東經43.75度）發生5.5級地震，震源深度10千米。
+
+---
+
+### 2026-12-20 06:05:25  #MKT News #Market Regions
+
+China Earthquake Networks Center (CENC): A magnitude 5.5 earthquake struck Turkey at 05:36 on Dec. 20 (38.95°N, 43.75°E), at a depth of 10 km.
+
+---
+
+### 2026-12-20 06:04:41  #MKT News #Market Regions #Emerging Markets
+
+【Drone strikes in western Sudan cause dozens of civilian casualties】A large-scale drone attack hit Nyala, capital of Sudan’s South Darfur state, on Dec. 19, killing and injuring dozens of civilians. Witnesses said a displacement camp and a market were struck. The camp attack killed 10 civilians and wounded six, while the market strike caused dozens of casualties.
+
+---
+
+### 2026-12-20 06:04:13  #其他
+
+【蘇丹西部遭無人機襲擊 造成數十人傷亡】當地時間12月19日，蘇丹西部南達爾富爾州首府尼亞拉市遭遇大規模無人機襲擊，造成數十名平民傷亡。（央視新聞）
+
+---
+
+### 2026-12-20 06:00:34  #其他
+
+中央氣象臺12月20日06時繼續釋出低溫黃色預警。
+
+---
+
+### 2026-12-20 05:56:09  #MKT News
+
+Israel's Channel 13 reports that 10 police officers were injured during protests on Ayalon Street in Tel Aviv.
+
+---
+
+### 2026-12-20 05:53:57  #國際
+
+【美軍在東太平洋打擊一艘所謂“販毒船”】據美國《華爾街日報》19日報道，美軍18日晚在東太平洋打擊一艘所謂“販毒船”，船上三名倖存者被附近一艘商船救起。 美軍南方司令部19日在社交媒體釋出訊息說，美軍“西半球聯合特遣部隊”18日對一艘在東太平洋“既定販毒路線上”的船隻實施打擊，三名“毒品恐怖分子”在打擊中倖存。美軍南方司令部隨後通知美國海岸警衛隊搜救倖存者。（新華社）
+
+---
+
+### 2026-12-20 05:42:06  #MKT News #Market Regions #Emerging Markets
+
+EMSC reports a magnitude 5.7 earthquake in Armenia.
+
+---
+
+### 2026-12-20 05:33:29  #國際
+
+內塔尼亞胡呼籲推翻艾森科特政府，特拉維夫抗議活動再次演變為暴力衝突。以色列前國家安全部長本-格維爾被一名女警察的水炮擊倒在地。
+
+---
+
+### 2026-12-20 05:32:08  #MKT News
+
+The Israeli prime minister is committed to further strengthening ties with the UAE and expanding security and civilian cooperation, including in investment, energy, water and technology, his office said.
+
+---
+
+### 2026-12-20 05:31:34  #MKT News
+
+Israel’s prime minister spoke with the UAE president tonight, thanking him for his congratulations on taking office. They discussed bilateral ties and ways to deepen cooperation.
+
+---
+
+### 2026-12-20 05:18:19  #MKT News
+
+U.S. Vice President Vance: There will be no amnesty for people living in the U.S. illegally, and no Republican administration will grant them legal status.
+
+---
+
+### 2026-12-20 04:58:29  #MKT News
+
+【Trump says White House transparency task force found more sensitive files, will accelerate declassification and release】Trump said a White House transparency task force had found more evidence that U.S. intelligence and law enforcement agencies were illegally weaponized against him and his supporters, as well as records concerning threats to U.S. elections, alleged cover-ups related to the pandemic, and government waste, fraud and abuse. The task force recently found highly sensitive files that should be made public, he said. A request pending at the National Archives concerns Obama’s role in what Trump called the “Russia hoax.” Trump said his legal team, led by Will Scharf, would work through the holidays to declassify the files and prepare them for release in the coming weeks. He also asked John Solomon and his team to continue working through Jan. 28, 2027, to complete their work.
+
+---
+
+### 2026-12-20 04:57:59  #國際
+
+【特朗普稱白宮透明度工作組發現“極其敏感”檔案，要求所羅門留任至2027年1月】美國總統特朗普表示，白宮政府透明度特別工作組持續揭露證據，證明情報與執法機構對他本人及其支持者實施了非法“武器化”，並涉及對選舉的威脅、新冠掩蓋以及政府內部的浪費、欺詐與濫用。他稱，該工作組最近找到了一些極其敏感、必須公之於眾的檔案。特朗普還稱，國家檔案館有一項重要請求待處理，涉及前總統奧巴馬在“通俄門騙局”中的作用。他表示，由其法律團隊負責人威爾·沙夫牽頭的團隊將在假期期間推進解密，爭取在未來幾周內準備釋出。為此，特朗普稱已要求約翰·所羅門及其團隊留任至2027年1月28日，以妥善完成相關工作。
+
+---
+
+### 2026-12-20 04:56:43  #國際
+
+美國總統特朗普：法律團隊正努力爭取公佈“敏感”檔案。
+
+---
+
+### 2026-12-20 04:55:45  #MKT News
+
+Trump said he has asked John Solomon and his team to remain in their roles through Jan. 28, 2027.
+
+---
+
+### 2026-12-20 04:55:37  #國際
+
+特朗普：已要求約翰·所羅門及其團隊留任至2027年1月28日。
+
+---
+
+### 2026-12-20 04:55:12  #公司
+
+【葉門胡塞武裝對沙特吉達港等地發出襲擊警告】當地時間19日晚，葉門胡塞武裝發表宣告稱，沙特吉達港以及沙特在紅海沿岸的所有港口都將成為胡塞武裝的打擊目標，以回應沙特方面對葉門拉斯伊薩港的襲擊。宣告警告上述港口的工作人員、僱員以及附近人員立即撤離，並遠離相關區域。同時，呼籲所有航運公司立即將船舶撤出上述港口。（央視新聞）
+
+---
+
+### 2026-12-20 04:52:58  #MKT News #Commodities #Industrial Metals #Copper #AAL.L
+
+Anglo American will assess the impact on copper production and costs at Los Bronces.
+
+---
+
+### 2026-12-20 04:52:34  #MKT News #Commodities #Industrial Metals #AAL.L #Impact bearish
+
+Anglo American is deploying additional resources to contain emissions issues at its Los Bronces mine.
+
+---
+
+### 2026-12-20 04:52:18  #MKT News #Commodities #Industrial Metals #Market Regions #Emerging Markets #Copper #Impact bullish #AAL.L #Impact bearish
+
+Anglo American has suspended operations at Chile’s Los Bronces copper mine for 10 days amid severe operating conditions caused by record snowfall and water levels.
+
+---
+
+### 2026-12-20 04:51:53  #國際
+
+土耳其外長：（就歐盟“歐洲製造”規則）我們已表達立場，認為土耳其不應受到歐洲這些新保護主義法律法規的影響。這實際上可能引發地緣戰略斷裂。
+
+---
+
+### 2026-12-20 04:41:55  #MKT News #Brent #Impact bullish #WTI #XAUUSD
+
+【Saudi-led coalition says it struck Houthi-controlled port in Yemen】The Saudi-led coalition struck Yemen’s Houthi-controlled Ras Isa port and acted against three ships it said were smuggling critical resources to the port, coalition spokesman Turki al-Maliki said. The vessels entered Yemeni territorial waters without authorization, violating the UN Verification and Inspection Mechanism, he said, adding that the coalition would act against any unauthorized vessels entering Yemeni ports. Saudi-Houthi attacks and fighting between Houthi forces and Saudi-backed Yemeni government troops have recently intensified.
+
+---
+
+### 2026-12-20 04:40:09  #MKT News
+
+Saudi broadcaster Al Hadath reported that Israeli police used water cannon and stun grenades to disperse protesters blocking Tel Aviv’s Ayalon Highway. Six police officers were injured.
+
+---
+
+### 2026-12-20 04:20:41  #MKT News
+
+UAE President congratulated Eisenkot on becoming Israel’s new prime minister during a phone call, the Emirates News Agency reported.
+
+---
+
+### 2026-12-20 04:19:35  #國際
+
+阿聯酋總統祝賀艾森科特出任以色列新任總理。
+
+---
+
+### 2026-12-20 04:18:39  #國際
+
+阿聯酋總統與以色列總理在電話中討論雙邊關係。
+
+---
+
+### 2026-12-20 04:18:30  #MKT News
+
+The UAE president and Israeli prime minister discussed bilateral ties in a phone call, the UAE state news agency reported.
+
+---
+
+### 2026-12-20 04:18:03  #MKT News
+
+UAE President speaks by phone with Israel’s new Prime Minister Eisenkot, the Emirates News Agency reports.
+
+---
+
+### 2026-12-20 04:17:52  #國際
+
+阿聯酋總統與以色列新任總理艾森科特通電話。
+
+---
+
+### 2026-12-20 04:16:13  #其他
+
+訊息人士：巴西燃料分銷商Raízen將於下週初公佈負責其分銷部門出售業務的銀行。
+
+---
+
+### 2026-12-20 04:15:48  #公司 #觀點
+
+訊息人士：巴西燃料分銷商Raizen擬聘請Moelis和花旗集團負責其燃料分銷部門的出售事宜。
+
+---
+
+### 2026-12-20 04:09:18  #國際
+
+俄羅斯別爾哥羅德州行動指揮部：一架FPV無人機襲擊該州一輛汽車，造成一名平民死亡。
+
+---
+
+### 2026-12-20 04:06:52  #公司
+
+英美資源集團：此次停產涉及Los Bronces銅礦的運營。
+
+---
+
+### 2026-12-20 04:05:06  #公司
+
+英美資源集團：暫停智利銅礦的運營10天，與環境監管機構保持一致，致力於確保各項安全措施有效實施，將評估對銅產量和成本的影響。
+
+---
+
+### 2026-12-20 04:01:33  #其他
+
+約旦政府通訊大臣表示，約旦教堂致命襲擊案的兇手將於今晚被處決。
+
+---
+
+### 2026-12-20 04:00:24  #MKT News #Market Themes #The Trump Trade
+
+【Trump's 50% auto tariff threat pressures Canada's industry as deadline nears】The White House has remained largely silent on whether it will implement Trump's threat to impose 50% tariffs on Canadian cars and trucks, as the United States and Canada approach a possible new escalation on Jan. 1. Talks to ease trade tensions came close to a deal in August but collapsed shortly before a U.S.-set deadline, after which both sides raised tariffs. Trump later threatened to double the nominal tariff rate on Canadian-made vehicles to 50%, effective Jan. 1. Months of negotiations have yet to produce an agreement, and it remains unclear whether a deal can be reached in the next two weeks. Canadian Prime Minister Mark Carney said this week the sides were very close to an agreement and he expected to keep working through the holidays, though officials have made similar remarks before. U.S. Ambassador to Canada Pete Hoekstra urged Canada to take Trump's threat very seriously. U.S. Trade Representative Greer declined to clarify whether the tariffs would take effect on schedule.
+
+---
+
+### 2026-12-20 03:59:09  #國際
+
+美國副總統萬斯：共和黨人不能再對企業界如此輕易妥協。
+
+---
+
+### 2026-12-20 03:44:02  #其他
+
+沙特領導的聯軍：防空部隊攔截並摧毀了一架胡塞民兵向利雅得地區發射的無人機。
+
+---
+
+### 2026-12-20 03:43:18  #國際
+
+美國副總統萬斯：如果想想美國總統特朗普當選美國總統時所代表的意義，那不僅僅是政府的更迭，而是政權的更替。
+
+---
+
+### 2026-12-20 03:42:04  #MKT News
+
+The Saudi-led coalition said it intercepted and destroyed cruise missiles and drones launched by Yemen’s Houthi militia toward the Riyadh region.
+
+---
+
+### 2026-12-20 03:41:43  #其他
+
+沙特領導的聯軍：攔截並摧毀了葉門胡塞武裝向利雅得地區發射的巡航導彈。
+
+---
+
+### 2026-12-20 03:36:48  #MKT News
+
+Iraq's cabinet postponed a vote on the Kurdistan Region's budget allocation until Saturday.
 
 ---
 
@@ -8975,185 +9245,5 @@ iShares半導體ETF和VanEck半導體ETF均下跌2%。
 ### 2026-12-18 17:12:32  #公司
 
 【星帥爾：完成回購股份 累計耗資1.11億元】星帥爾公告稱，公司回購股份方案已實施完成，實際回購時間為2026年11月23日至2026年12月18日。累計透過集中競價方式回購股份819.38萬股，佔公司總股本的2.33%，最高成交價14.62元/股，最低成交價11.67元/股，成交總金額1.11億元（不含交易費用）。本次回購股份將用於維護公司價值及股東權益，存放於回購專用賬戶，12個月後將採用集中競價方式全部出售，若36個月內未實施前述用途，未使用部分將依法登出。
-
----
-
-### 2026-12-18 17:11:50  #其他
-
-【國家金融監督管理總局：推動消費投訴處理從“被動響應”向“主動防控”轉變】國家金融監督管理總局有關司局負責人就《銀行保險機構金融消費投訴處理管理辦法》答記者問。為提升消費投訴處理工作質效，推動消費投訴處理從“被動響應”向“主動防控”轉變，《辦法》細化銀行保險機構消費投訴全流程管理要求，建立健全消費投訴風險排查、投訴分析與溯源整改等制度機制；完善公司治理，加強董事會和高管層的管理責任；強化資源保障、系統建設、人員管理和培訓等要求。同時，《辦法》設定專門條款，要求銀行保險機構為老年人、殘障人士等群體提供便利化投訴服務，以回應各方對無障礙金融服務的關切。
-
----
-
-### 2026-12-18 17:11:36  #MKT News
-
-Russia’s Transport Ministry said rail traffic on the Crimean Bridge is expected to resume within hours.
-
----
-
-### 2026-12-18 17:11:14  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bearish
-
-【TD Securities sees yen strengthening in 2027 even if BOJ slows rate hikes】The yen could strengthen against the dollar in 2027 even if an AI-linked stock selloff prompts the Bank of Japan to slow its pace of rate hikes, TD Securities strategist Prashant Newnaha said. TD Securities expects the BOJ to raise rates by 25 bps in April, July and October next year, lifting the policy rate from 1.50% to 2.25%. The two officials who voted to hold rates at the December meeting wanted more time to assess the impact of previous hikes. Strong corporate confidence and signs that companies are passing higher costs on to consumers support further tightening. A global equity selloff driven by AI concerns could lengthen the intervals between hikes, but may also spur safe-haven demand for the yen.
-
----
-
-### 2026-12-18 17:10:59  #公司 #焦點
-
-【保利發展：擬變更回購股份用途並登出 減少註冊資本】保利發展公告稱，公司擬將回購專用證券賬戶中1.05億股回購股份用途由“維護公司價值及股東權益”變更為“用於登出並減少註冊資本”，該部分股份佔公司總股本的0.88%，回購均價9.53元/股，對應回購資金總額10.01億元。本次登出完成後，公司總股本將由119.70億股減少至118.65億股，註冊資本相應減少，同時公司將修訂《公司章程》對應條款。該事項尚需提交公司股東會審議。
-
----
-
-### 2026-12-18 17:10:46  #央行 #英國央行
-
-【瑞銀預計英國央行將於2027年2月加息25個基點】瑞銀預計英國央行將於2027年2月加息25個基點，此前預測為維持利率不變。
-
----
-
-### 2026-12-18 17:10:17  #其他
-
-【國能寧夏電力六盤山電廠全容量投運】12月18日，國能寧夏電力六盤山電廠2號機組順利透過168小時滿負荷試執行，標誌著專案實現全容量投運，這也是國內百萬千瓦“兩個聯營”的典型示範專案。“兩個聯營”是指煤電與煤炭、煤電與新能源同時聯合運營。該廠位於寧夏南部六盤山革命老區，建設2臺100萬千瓦高效超超臨界間接空冷機組，同步建成年產400萬噸南灣煤礦及靈武採煤沉陷區400萬千瓦光伏專案。專案全容量投產後將補齊寧夏能源佈局“北重南輕”短板，成為寧夏南部骨幹支撐電源，對“十五五”時期加快新型能源體系建設、助力“雙碳”目標實現具有重要意義。（央視新聞）
-
----
-
-### 2026-12-18 17:10:10  #其他
-
-【《銀行保險機構金融消費投訴處理管理辦法》印發】國家金融監督管理總局印發《銀行保險機構金融消費投訴處理管理辦法》。辦法指出，金融消費者與銀行保險機構發生消費糾紛，首先向銀行保險機構反映，鼓勵雙方當事人依法平等協商，自行和解。銀行保險機構與金融消費者訂立合同時，可以約定優先採用調解方式化解糾紛。消費投訴處理過程中協商不成的，可以引導投訴人透過調解方式解決消費糾紛。投訴人同意調解，或者申請以調解方式解決消費糾紛的，銀行保險機構應當積極參與調解，配合調解組織查明事實。無正當理由，銀行保險機構不得拒不配合調解或者不履行已達成的調解協議。依法成立的金融糾紛調解組織出具的調解協議等，銀行保險機構可以作為投訴處理的依據。
-
----
-
-### 2026-12-18 17:10:08  #MKT News #Macro & Rates #Market Regions #Europe & UK #GBPUSD #Impact bullish
-
-UBS expects the Bank of England to raise rates by 25 bps in February 2027, revising its previous forecast for no change.
-
----
-
-### 2026-12-18 17:10:03  #公司
-
-【三峽新材：發行股份及支付現金購買資產事項推進中】三峽新材公告稱，公司擬透過發行股份及支付現金方式購買戴曉兵等21名交易對方合計持有的珠海市賽緯電子材料股份有限公司100%股份，並向不超過35名符合條件的特定投資者發行股份募集配套資金，本次交易預計構成重大資產重組，不構成重組上市。截至本公告披露日，本次交易涉及的審計、評估工作尚未完成，標的公司估值及定價尚未確定，公司及各方正積極推進相關工作，後續將在相關工作完成後再次召開董事會審議相關議案。本次交易尚需多項審批，能否透過及透過時間存在不確定性。
-
----
-
-### 2026-12-18 17:09:46  #MKT News #Market Themes #Chip Wars #005930.KS #Impact bullish #000660.KS #Impact bearish #MU.O
-
-【Counterpoint expects Samsung Electronics to lead global DRAM market this year】Counterpoint Research forecasts Samsung Electronics will capture 38% of global DRAM revenue this year, ahead of SK Hynix at 28% and Micron at 22%. SK Hynix led last year with 35%, versus Samsung’s 34%. The global memory semiconductor market, including DRAM and NAND, is forecast to reach about $1.03 trillion this year, with DRAM sales near $700 billion and NAND sales above $300 billion. DRAM revenue alone is forecast to exceed $1.2 trillion next year. Despite U.S. semiconductor export restrictions, weaker consumer electronics demand and uncertainty over data-center investment, global memory shortages and price increases are expected to persist, except in some consumer segments.
-
----
-
-### 2026-12-18 17:09:36  #公司
-
-【寧波聯合：子公司完成出售嵊泗長灘公司100%股權】寧波聯合公告稱，公司全資子公司寧波聯合建設開發有限公司透過公開掛牌方式，以123.26萬元的價格將持有的嵊泗遠東長灘旅遊開發有限公司100%股權轉讓給浙江三觀文旅集團有限公司。本次交易不構成關聯交易及重大資產重組，無需提交股東會審議。截至公告日，受讓方已支付全部交易款項，股權變更登記手續已辦理完成，標的公司不再納入合併報表範圍。經測算，本次交易預計可實現稅前利潤約1750萬元，對公司當期損益產生積極影響。
-
----
-
-### 2026-12-18 17:09:30  #公司
-
-【中國銀行：2027年與中信金融資產系關聯交易上限765億元】中國銀行公告稱，公司董事會審議透過2027年1月1日至12月31日與中國中信金融資產管理股份有限公司及中國中信金融資產國際控股有限公司日常關聯交易合併金額上限為765億元，含授信類674.10億元、服務類0.60億元、存款類0.30億元、其他類90.00億元。關聯董事李子民迴避表決，獨立董事審議透過該議案。截至2026年11月末，2026年度相關關聯交易實際發生額合計528.83億元，執行平穩。本次交易為日常經營業務，按市場價格定價，對公司經營及財務無重大影響。
-
----
-
-### 2026-12-18 17:08:59  #公司
-
-【昆船智慧：前三季度營收同比下滑31.49%】昆船智慧公告稱，公司於2026年12月18日接受多家機構調研，針對前三季度營收同比下滑31.49%的情況作出回應，下滑主要系行業競爭加劇、客戶預算收緊疊加專案驗收節奏延後，當期達到收入確認條件的專案金額同比減少所致。公司正積極推進專案交付與市場開拓，努力改善經營業績。
-
----
-
-### 2026-12-18 17:08:52  #其他
-
-【2027濟南鐳射產業大會將於2027年2月26日在濟南開幕】2026年12月18日，濟南市政府新聞辦召開新聞釋出會，2027濟南鐳射產業大會將於2027年2月26日至28日在濟南舉辦，以“激遇濟南・光鏈未來”為主題。大會同期將舉辦2027濟南鐳射產業鏈博覽會，預計匯聚近千家鐳射產業鏈相關企業參展，覆蓋汽車製造、航空航天、醫療器械、電子資訊等100餘個終端應用領域，為鐳射產業供需兩端搭建精準對接的橋樑。
-
----
-
-### 2026-12-18 17:08:39  #公司 #市場 #國際
-
-【機構：預計三星電子今年登頂全球DRAM市場】市場研究機構 Counterpoint Research 18 日表示，預計今年全球 DRAM 銷售額份額為：三星電子 38%、SK 海力士 28%、美國美光 22%。去年，SK 海力士以 35% 的份額領先三星電子（34%）1 個百分點；但今年三星電子預計將領先 10 個百分點。今年全球儲存半導體市場規模預計達到約 1.03 萬億美元，涵蓋 DRAM 和 NAND 快閃記憶體。其中，DRAM 銷售額預計接近 7000 億美元，NAND 銷售額預計超過 3000 億美元。明年，僅 DRAM 銷售額預計就將突破 1.2 萬億美元。Counterpoint Research 研究總監預測，儘管美國對的半導體出口限制、消費電子產品需求放緩以及資料中心投資存在不確定性，但除部分面消費類產品外，全球儲存晶片供應短缺和價格上漲仍將持續。
-
----
-
-### 2026-12-18 17:08:38  #MKT News #Market Regions #Wall Street (US) #NKE.N #Impact bearish
-
-Nike shares fell 2.8% premarket after second-quarter revenue missed expectations.
-
----
-
-### 2026-12-18 17:08:16  #其他
-
-新加坡與不丹的雙重徵稅協定自12月18日起生效。
-
----
-
-### 2026-12-18 17:08:09  #公司
-
-【北交所：繼續免收債券交易經手費】北京證券交易所公告稱，為充分發揮資本市場服務實體經濟功能，進一步降低市場成本，增強市場發展活力，經研究，北京證券交易所（以下簡稱本所）決定繼續免收2027年度、2028年度債券現券（不含可轉換公司債券）交易經手費。其他債券交易相關費用暫免措施繼續按照本所《關於釋出〈北京證券交易所債券交易規則〉的公告》（北證公告〔2023〕82號）執行。
-
----
-
-### 2026-12-18 17:08:05  #MKT News #Market Regions #Greater China
-
-The Beijing Stock Exchange will continue to waive transaction handling fees on cash bond trades, excluding convertible bonds, in 2027 and 2028.
-
----
-
-### 2026-12-18 17:07:55  #公司
-
-【冠中生態：簽訂1.04億元工程總承包合同】冠中生態公告稱，公司作為聯合體牽頭人，聯合湖北鼎亞建設集團有限公司、淄博市水利勘測設計院有限公司，與山東山潤工程建設有限責任公司簽訂博山區城鎮生活汙水收集處理和資源化利用專案（博山區孝婦河綜合治理工程二期）工程總承包合同，合同含稅價款1.04億元。公司負責專案全部施工工作量的80%，計劃工期270日曆天。若合同順利履行，預計對本年度經營成果無重大影響，將對未來經營成果產生積極影響，合同履行存在一定不確定性。
-
----
-
-### 2026-12-18 17:07:47  #公司
-
-【冠中生態：簽訂1.04億元工程總承包合同】冠中生態公告稱，公司作為聯合體牽頭人，聯合湖北鼎亞建設集團有限公司、淄博市水利勘測設計院有限公司，與山東山潤工程建設有限責任公司簽訂博山區城鎮生活汙水收集處理和資源化利用專案（博山區孝婦河綜合治理工程二期）工程總承包合同，合同含稅價款1.04億元。公司負責專案全部施工工作量的80%，計劃工期270日曆天。若合同順利履行，預計對本年度經營成果無重大影響，將對未來經營成果產生積極影響，合同履行存在一定不確定性。
-
----
-
-### 2026-12-18 17:07:42  #公司
-
-博世有限公司的送股發行獲得交易所原則性批准。
-
----
-
-### 2026-12-18 17:06:48  #MKT News #Market Regions #Europe & UK #EURUSD #Impact bullish #DAX #Impact bearish
-
-【ECB's Kocher: Another rate hike may be needed next year, but caution warranted】If the ECB's current economic projections are borne out, another rate hike may be needed next year, Governing Council member Martin Kocher said Friday, depending largely on energy prices and their pass-through to other goods and services. Model projections show room for further hikes at some point over the next year, he said. The ECB has not pre-set a rate path; second-round inf effects have emerged but are not yet widespread.
-
----
-
-### 2026-12-18 17:06:47  #市場 #焦點
-
-美光公佈業績後，SK海力士美股盤前下跌5.7%。
-
----
-
-### 2026-12-18 17:06:15  #公司
-
-【ST雪發：持股5%以上股東孟學減持觸及1%整數倍】ST雪發公告稱，公司持股5%以上股東孟學及其一致行動人劉平、熊承英，於2026年7月1日至7月6日透過深交所交易系統累計減持公司股份144萬股，佔公司總股本的0.2647%。本次減持後，孟學及其一致行動人持股比例由6.0018%降至5.7371%，權益變動觸及1%整數倍。本次減持違反相關信披規定，山東證監局已對相關事項採取出具警示函的監管措施。本次權益變動不會導致公司控股股東及實控人變更，不會對公司治理及持續經營產生重大影響。
-
----
-
-### 2026-12-18 17:06:03  #公司
-
-【奧雅股份：股票交易異常波動 無應披露未披露重大事項】奧雅股份公告稱，公司股票近期波動較大，最近60個交易日內漲幅約63.30%，觸及3次漲幅異動，截至2026年12月17日公司市淨率為6.81倍，顯著高於同行業2.13倍的平均水平，屬於股票交易異常波動情形。經核查，公司主營業務未發生變化，不存在應披露而未披露的重大事項。2026年前三季度公司營收2.71億元，同比下降15.65%；歸母淨虧損1983.54萬元，同比減虧30.88%；扣非歸母淨虧損2533.71萬元，同比減虧28.73%。公司擬實施債務重組、新增訴訟仲裁事項影響存在不確定性，敬請投資者注意風險。
-
----
-
-### 2026-12-18 17:05:47  #MKT News #Market Regions #Wall Street (US) #MU.O #Impact bearish
-
-Micron Technology (MU.O) fell more than 5% premarket.
-
----
-
-### 2026-12-18 17:05:45  #市場 #焦點
-
-紐約期金失守3670美元/盎司，日內跌1.73%。
-
----
-
-### 2026-12-18 17:05:31  #公司
-
-【奧雅股份：股票交易異常波動 無應披露未披露重大事項】奧雅股份公告稱，公司股票近期波動較大，最近60個交易日內漲幅約63.30%，觸及3次漲幅異動，截至2026年12月17日公司市淨率為6.81倍，顯著高於同行業2.13倍的平均水平，屬於股票交易異常波動情形。經核查，公司主營業務未發生變化，不存在應披露而未披露的重大事項。2026年前三季度公司營收2.71億元，同比下降15.65%；歸母淨虧損1983.54萬元，同比減虧30.88%；扣非歸母淨虧損2533.71萬元，同比減虧28.73%。公司擬實施債務重組、新增訴訟仲裁事項影響存在不確定性，敬請投資者注意風險。
-
----
-
-### 2026-12-18 17:05:25  #公司
-
-【易聯眾：股東蓮花水業增持至持股5%】易聯眾公告稱，公司股東蓮花健康水業(深圳)有限公司於2026年12月8日至12月17日透過集中競價交易方式增持公司股份406.01萬股，佔公司總股本的0.94%。本次權益變動前，蓮花水業持有公司股份1743.98萬股，佔總股本的4.06%；變動後持有2149.99萬股，佔總股本的5.00%。本次權益變動不觸及要約收購，不會導致公司控股股東、實際控制人發生變化。
 
 ---

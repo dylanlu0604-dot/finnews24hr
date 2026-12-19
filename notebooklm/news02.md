@@ -1,7 +1,187 @@
 # 24HR 財經快訊 - 第 2 部分（共 5 部分）
 
-_更新時間：2026-12-20 03:20:02_
-_本檔包含 1439 則快訊，約 230178 字_
+_更新時間：2026-12-20 06:21:01_
+_本檔包含 1410 則快訊，約 230672 字_
+
+---
+
+### 2026-12-18 17:11:50  #其他
+
+【國家金融監督管理總局：推動消費投訴處理從“被動響應”向“主動防控”轉變】國家金融監督管理總局有關司局負責人就《銀行保險機構金融消費投訴處理管理辦法》答記者問。為提升消費投訴處理工作質效，推動消費投訴處理從“被動響應”向“主動防控”轉變，《辦法》細化銀行保險機構消費投訴全流程管理要求，建立健全消費投訴風險排查、投訴分析與溯源整改等制度機制；完善公司治理，加強董事會和高管層的管理責任；強化資源保障、系統建設、人員管理和培訓等要求。同時，《辦法》設定專門條款，要求銀行保險機構為老年人、殘障人士等群體提供便利化投訴服務，以回應各方對無障礙金融服務的關切。
+
+---
+
+### 2026-12-18 17:11:36  #MKT News
+
+Russia’s Transport Ministry said rail traffic on the Crimean Bridge is expected to resume within hours.
+
+---
+
+### 2026-12-18 17:11:14  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bearish
+
+【TD Securities sees yen strengthening in 2027 even if BOJ slows rate hikes】The yen could strengthen against the dollar in 2027 even if an AI-linked stock selloff prompts the Bank of Japan to slow its pace of rate hikes, TD Securities strategist Prashant Newnaha said. TD Securities expects the BOJ to raise rates by 25 bps in April, July and October next year, lifting the policy rate from 1.50% to 2.25%. The two officials who voted to hold rates at the December meeting wanted more time to assess the impact of previous hikes. Strong corporate confidence and signs that companies are passing higher costs on to consumers support further tightening. A global equity selloff driven by AI concerns could lengthen the intervals between hikes, but may also spur safe-haven demand for the yen.
+
+---
+
+### 2026-12-18 17:10:59  #公司 #焦點
+
+【保利發展：擬變更回購股份用途並登出 減少註冊資本】保利發展公告稱，公司擬將回購專用證券賬戶中1.05億股回購股份用途由“維護公司價值及股東權益”變更為“用於登出並減少註冊資本”，該部分股份佔公司總股本的0.88%，回購均價9.53元/股，對應回購資金總額10.01億元。本次登出完成後，公司總股本將由119.70億股減少至118.65億股，註冊資本相應減少，同時公司將修訂《公司章程》對應條款。該事項尚需提交公司股東會審議。
+
+---
+
+### 2026-12-18 17:10:46  #央行 #英國央行
+
+【瑞銀預計英國央行將於2027年2月加息25個基點】瑞銀預計英國央行將於2027年2月加息25個基點，此前預測為維持利率不變。
+
+---
+
+### 2026-12-18 17:10:17  #其他
+
+【國能寧夏電力六盤山電廠全容量投運】12月18日，國能寧夏電力六盤山電廠2號機組順利透過168小時滿負荷試執行，標誌著專案實現全容量投運，這也是國內百萬千瓦“兩個聯營”的典型示範專案。“兩個聯營”是指煤電與煤炭、煤電與新能源同時聯合運營。該廠位於寧夏南部六盤山革命老區，建設2臺100萬千瓦高效超超臨界間接空冷機組，同步建成年產400萬噸南灣煤礦及靈武採煤沉陷區400萬千瓦光伏專案。專案全容量投產後將補齊寧夏能源佈局“北重南輕”短板，成為寧夏南部骨幹支撐電源，對“十五五”時期加快新型能源體系建設、助力“雙碳”目標實現具有重要意義。（央視新聞）
+
+---
+
+### 2026-12-18 17:10:10  #其他
+
+【《銀行保險機構金融消費投訴處理管理辦法》印發】國家金融監督管理總局印發《銀行保險機構金融消費投訴處理管理辦法》。辦法指出，金融消費者與銀行保險機構發生消費糾紛，首先向銀行保險機構反映，鼓勵雙方當事人依法平等協商，自行和解。銀行保險機構與金融消費者訂立合同時，可以約定優先採用調解方式化解糾紛。消費投訴處理過程中協商不成的，可以引導投訴人透過調解方式解決消費糾紛。投訴人同意調解，或者申請以調解方式解決消費糾紛的，銀行保險機構應當積極參與調解，配合調解組織查明事實。無正當理由，銀行保險機構不得拒不配合調解或者不履行已達成的調解協議。依法成立的金融糾紛調解組織出具的調解協議等，銀行保險機構可以作為投訴處理的依據。
+
+---
+
+### 2026-12-18 17:10:08  #MKT News #Macro & Rates #Market Regions #Europe & UK #GBPUSD #Impact bullish
+
+UBS expects the Bank of England to raise rates by 25 bps in February 2027, revising its previous forecast for no change.
+
+---
+
+### 2026-12-18 17:10:03  #公司
+
+【三峽新材：發行股份及支付現金購買資產事項推進中】三峽新材公告稱，公司擬透過發行股份及支付現金方式購買戴曉兵等21名交易對方合計持有的珠海市賽緯電子材料股份有限公司100%股份，並向不超過35名符合條件的特定投資者發行股份募集配套資金，本次交易預計構成重大資產重組，不構成重組上市。截至本公告披露日，本次交易涉及的審計、評估工作尚未完成，標的公司估值及定價尚未確定，公司及各方正積極推進相關工作，後續將在相關工作完成後再次召開董事會審議相關議案。本次交易尚需多項審批，能否透過及透過時間存在不確定性。
+
+---
+
+### 2026-12-18 17:09:46  #MKT News #Market Themes #Chip Wars #005930.KS #Impact bullish #000660.KS #Impact bearish #MU.O
+
+【Counterpoint expects Samsung Electronics to lead global DRAM market this year】Counterpoint Research forecasts Samsung Electronics will capture 38% of global DRAM revenue this year, ahead of SK Hynix at 28% and Micron at 22%. SK Hynix led last year with 35%, versus Samsung’s 34%. The global memory semiconductor market, including DRAM and NAND, is forecast to reach about $1.03 trillion this year, with DRAM sales near $700 billion and NAND sales above $300 billion. DRAM revenue alone is forecast to exceed $1.2 trillion next year. Despite U.S. semiconductor export restrictions, weaker consumer electronics demand and uncertainty over data-center investment, global memory shortages and price increases are expected to persist, except in some consumer segments.
+
+---
+
+### 2026-12-18 17:09:36  #公司
+
+【寧波聯合：子公司完成出售嵊泗長灘公司100%股權】寧波聯合公告稱，公司全資子公司寧波聯合建設開發有限公司透過公開掛牌方式，以123.26萬元的價格將持有的嵊泗遠東長灘旅遊開發有限公司100%股權轉讓給浙江三觀文旅集團有限公司。本次交易不構成關聯交易及重大資產重組，無需提交股東會審議。截至公告日，受讓方已支付全部交易款項，股權變更登記手續已辦理完成，標的公司不再納入合併報表範圍。經測算，本次交易預計可實現稅前利潤約1750萬元，對公司當期損益產生積極影響。
+
+---
+
+### 2026-12-18 17:09:30  #公司
+
+【中國銀行：2027年與中信金融資產系關聯交易上限765億元】中國銀行公告稱，公司董事會審議透過2027年1月1日至12月31日與中國中信金融資產管理股份有限公司及中國中信金融資產國際控股有限公司日常關聯交易合併金額上限為765億元，含授信類674.10億元、服務類0.60億元、存款類0.30億元、其他類90.00億元。關聯董事李子民迴避表決，獨立董事審議透過該議案。截至2026年11月末，2026年度相關關聯交易實際發生額合計528.83億元，執行平穩。本次交易為日常經營業務，按市場價格定價，對公司經營及財務無重大影響。
+
+---
+
+### 2026-12-18 17:08:59  #公司
+
+【昆船智慧：前三季度營收同比下滑31.49%】昆船智慧公告稱，公司於2026年12月18日接受多家機構調研，針對前三季度營收同比下滑31.49%的情況作出回應，下滑主要系行業競爭加劇、客戶預算收緊疊加專案驗收節奏延後，當期達到收入確認條件的專案金額同比減少所致。公司正積極推進專案交付與市場開拓，努力改善經營業績。
+
+---
+
+### 2026-12-18 17:08:52  #其他
+
+【2027濟南鐳射產業大會將於2027年2月26日在濟南開幕】2026年12月18日，濟南市政府新聞辦召開新聞釋出會，2027濟南鐳射產業大會將於2027年2月26日至28日在濟南舉辦，以“激遇濟南・光鏈未來”為主題。大會同期將舉辦2027濟南鐳射產業鏈博覽會，預計匯聚近千家鐳射產業鏈相關企業參展，覆蓋汽車製造、航空航天、醫療器械、電子資訊等100餘個終端應用領域，為鐳射產業供需兩端搭建精準對接的橋樑。
+
+---
+
+### 2026-12-18 17:08:39  #公司 #市場 #國際
+
+【機構：預計三星電子今年登頂全球DRAM市場】市場研究機構 Counterpoint Research 18 日表示，預計今年全球 DRAM 銷售額份額為：三星電子 38%、SK 海力士 28%、美國美光 22%。去年，SK 海力士以 35% 的份額領先三星電子（34%）1 個百分點；但今年三星電子預計將領先 10 個百分點。今年全球儲存半導體市場規模預計達到約 1.03 萬億美元，涵蓋 DRAM 和 NAND 快閃記憶體。其中，DRAM 銷售額預計接近 7000 億美元，NAND 銷售額預計超過 3000 億美元。明年，僅 DRAM 銷售額預計就將突破 1.2 萬億美元。Counterpoint Research 研究總監預測，儘管美國對的半導體出口限制、消費電子產品需求放緩以及資料中心投資存在不確定性，但除部分面消費類產品外，全球儲存晶片供應短缺和價格上漲仍將持續。
+
+---
+
+### 2026-12-18 17:08:38  #MKT News #Market Regions #Wall Street (US) #NKE.N #Impact bearish
+
+Nike shares fell 2.8% premarket after second-quarter revenue missed expectations.
+
+---
+
+### 2026-12-18 17:08:16  #其他
+
+新加坡與不丹的雙重徵稅協定自12月18日起生效。
+
+---
+
+### 2026-12-18 17:08:09  #公司
+
+【北交所：繼續免收債券交易經手費】北京證券交易所公告稱，為充分發揮資本市場服務實體經濟功能，進一步降低市場成本，增強市場發展活力，經研究，北京證券交易所（以下簡稱本所）決定繼續免收2027年度、2028年度債券現券（不含可轉換公司債券）交易經手費。其他債券交易相關費用暫免措施繼續按照本所《關於釋出〈北京證券交易所債券交易規則〉的公告》（北證公告〔2023〕82號）執行。
+
+---
+
+### 2026-12-18 17:08:05  #MKT News #Market Regions #Greater China
+
+The Beijing Stock Exchange will continue to waive transaction handling fees on cash bond trades, excluding convertible bonds, in 2027 and 2028.
+
+---
+
+### 2026-12-18 17:07:55  #公司
+
+【冠中生態：簽訂1.04億元工程總承包合同】冠中生態公告稱，公司作為聯合體牽頭人，聯合湖北鼎亞建設集團有限公司、淄博市水利勘測設計院有限公司，與山東山潤工程建設有限責任公司簽訂博山區城鎮生活汙水收集處理和資源化利用專案（博山區孝婦河綜合治理工程二期）工程總承包合同，合同含稅價款1.04億元。公司負責專案全部施工工作量的80%，計劃工期270日曆天。若合同順利履行，預計對本年度經營成果無重大影響，將對未來經營成果產生積極影響，合同履行存在一定不確定性。
+
+---
+
+### 2026-12-18 17:07:47  #公司
+
+【冠中生態：簽訂1.04億元工程總承包合同】冠中生態公告稱，公司作為聯合體牽頭人，聯合湖北鼎亞建設集團有限公司、淄博市水利勘測設計院有限公司，與山東山潤工程建設有限責任公司簽訂博山區城鎮生活汙水收集處理和資源化利用專案（博山區孝婦河綜合治理工程二期）工程總承包合同，合同含稅價款1.04億元。公司負責專案全部施工工作量的80%，計劃工期270日曆天。若合同順利履行，預計對本年度經營成果無重大影響，將對未來經營成果產生積極影響，合同履行存在一定不確定性。
+
+---
+
+### 2026-12-18 17:07:42  #公司
+
+博世有限公司的送股發行獲得交易所原則性批准。
+
+---
+
+### 2026-12-18 17:06:48  #MKT News #Market Regions #Europe & UK #EURUSD #Impact bullish #DAX #Impact bearish
+
+【ECB's Kocher: Another rate hike may be needed next year, but caution warranted】If the ECB's current economic projections are borne out, another rate hike may be needed next year, Governing Council member Martin Kocher said Friday, depending largely on energy prices and their pass-through to other goods and services. Model projections show room for further hikes at some point over the next year, he said. The ECB has not pre-set a rate path; second-round inf effects have emerged but are not yet widespread.
+
+---
+
+### 2026-12-18 17:06:47  #市場 #焦點
+
+美光公佈業績後，SK海力士美股盤前下跌5.7%。
+
+---
+
+### 2026-12-18 17:06:15  #公司
+
+【ST雪發：持股5%以上股東孟學減持觸及1%整數倍】ST雪發公告稱，公司持股5%以上股東孟學及其一致行動人劉平、熊承英，於2026年7月1日至7月6日透過深交所交易系統累計減持公司股份144萬股，佔公司總股本的0.2647%。本次減持後，孟學及其一致行動人持股比例由6.0018%降至5.7371%，權益變動觸及1%整數倍。本次減持違反相關信披規定，山東證監局已對相關事項採取出具警示函的監管措施。本次權益變動不會導致公司控股股東及實控人變更，不會對公司治理及持續經營產生重大影響。
+
+---
+
+### 2026-12-18 17:06:03  #公司
+
+【奧雅股份：股票交易異常波動 無應披露未披露重大事項】奧雅股份公告稱，公司股票近期波動較大，最近60個交易日內漲幅約63.30%，觸及3次漲幅異動，截至2026年12月17日公司市淨率為6.81倍，顯著高於同行業2.13倍的平均水平，屬於股票交易異常波動情形。經核查，公司主營業務未發生變化，不存在應披露而未披露的重大事項。2026年前三季度公司營收2.71億元，同比下降15.65%；歸母淨虧損1983.54萬元，同比減虧30.88%；扣非歸母淨虧損2533.71萬元，同比減虧28.73%。公司擬實施債務重組、新增訴訟仲裁事項影響存在不確定性，敬請投資者注意風險。
+
+---
+
+### 2026-12-18 17:05:47  #MKT News #Market Regions #Wall Street (US) #MU.O #Impact bearish
+
+Micron Technology (MU.O) fell more than 5% premarket.
+
+---
+
+### 2026-12-18 17:05:45  #市場 #焦點
+
+紐約期金失守3670美元/盎司，日內跌1.73%。
+
+---
+
+### 2026-12-18 17:05:31  #公司
+
+【奧雅股份：股票交易異常波動 無應披露未披露重大事項】奧雅股份公告稱，公司股票近期波動較大，最近60個交易日內漲幅約63.30%，觸及3次漲幅異動，截至2026年12月17日公司市淨率為6.81倍，顯著高於同行業2.13倍的平均水平，屬於股票交易異常波動情形。經核查，公司主營業務未發生變化，不存在應披露而未披露的重大事項。2026年前三季度公司營收2.71億元，同比下降15.65%；歸母淨虧損1983.54萬元，同比減虧30.88%；扣非歸母淨虧損2533.71萬元，同比減虧28.73%。公司擬實施債務重組、新增訴訟仲裁事項影響存在不確定性，敬請投資者注意風險。
+
+---
+
+### 2026-12-18 17:05:25  #公司
+
+【易聯眾：股東蓮花水業增持至持股5%】易聯眾公告稱，公司股東蓮花健康水業(深圳)有限公司於2026年12月8日至12月17日透過集中競價交易方式增持公司股份406.01萬股，佔公司總股本的0.94%。本次權益變動前，蓮花水業持有公司股份1743.98萬股，佔總股本的4.06%；變動後持有2149.99萬股，佔總股本的5.00%。本次權益變動不觸及要約收購，不會導致公司控股股東、實際控制人發生變化。
 
 ---
 
@@ -8454,359 +8634,5 @@ Iranian Foreign Minister Abbas Araghchi said, according to Tasnim, that the U.S.
 ### 2026-12-18 02:46:29  #MKT News #Important #Star Stocks #NVIDIA #Market Themes #Magnificent 7 #NVDA.O #Impact bullish
 
 【Report: NVIDIA plans to share new-chip revenue with cloud providers while retaining ownership of overseas servers】NVIDIA is proposing a new partnership model under which it would retain ownership of servers at data centers outside the United States and share revenue with cloud providers, according to media reports citing people familiar with the matter. Providers would commit to using NVIDIA’s latest Vera Rubin 200 chips for multiple years, with the revenue split linked to the GPU rental rates they charge customers.
-
----
-
-### 2026-12-18 02:45:48  #國際
-
-伊朗外長阿拉格齊：伊朗的敵人在軍事上失敗後轉向經濟封鎖，但未能得逞。經過47年的非法制裁，伊朗已學會如何繞過針對該國的限制。
-
----
-
-### 2026-12-18 02:45:24  #其他
-
-南非與古巴簽署科技創新協議。
-
----
-
-### 2026-12-18 02:42:50  #MKT News #Star Stocks #NVIDIA #Market Themes #Magnificent 7 #NVDA.O #Impact mixed
-
-NVIDIA (NVDA.O) proposed sharing revenue from its new chips with cloud companies.
-
----
-
-### 2026-12-18 02:42:34  #MKT News #Important #Star Stocks #NVIDIA #Market Themes #Magnificent 7 #NVDA.O
-
-NVIDIA (NVDA.O) detailed the business model shift announced on Dec. 10, saying it will retain ownership of chips overseas under the new plan.
-
----
-
-### 2026-12-18 02:41:54  #公司 #焦點 #國際
-
-【報道：英偉達就 Vera Rubin 2000 晶片推出海外分成租賃方案】英偉達已開始推出一種新商業模式的報價方案及相關細節：在美國境外，由英偉達保留資料中心伺服器所有權，並與雲服務商分成收益。知情人士透露，這家晶片廠商正爭取雲端計算企業作出多年承諾，在該新模式下使用其最新的 Vera Rubin 200 晶片。收益分成比例取決於雲服務商向客戶收取的費用，一般按照底層圖形處理器的每小時租用價格核算。不願具名的知情人士稱，按照英偉達的方案，每小時收益裡，英偉達優先收取約5美元；超出該金額、最高至每小時8美元的部分歸雲服務商所有。如果單價繼續高於這一檔，多出的收入將由英偉達和雲服務商共同分成。
-
----
-
-### 2026-12-18 02:41:44  #MKT News
-
-The U.S. Senate has secured enough votes to override President Trump’s veto of the Epstein files bill; voting is ongoing.
-
----
-
-### 2026-12-18 02:40:58  #公司 #焦點
-
-英偉達提議與雲公司就新晶片的收入進行分成。
-
----
-
-### 2026-12-18 02:40:53  #其他
-
-英偉達公佈12月10日宣佈的業務模式轉變細節，在新方案下將保留海外晶片的所有權。
-
----
-
-### 2026-12-18 02:40:28  #國際
-
-參議院已掌握足夠票數推翻特朗普對愛潑斯坦法案的否決。
-
----
-
-### 2026-12-18 02:37:55  #其他
-
-洛杉磯港11月集裝箱吞吐量增長25%，創下歷年11月最高紀錄。
-
----
-
-### 2026-12-18 02:36:33  #MKT News #Commodities #Energy #WTI #Impact bullish #Brent
-
-Iran's Strait of Hormuz traffic control commander said the waterway would not reopen in the near term and could open only on the order of the commander-in-chief, the Iranian Students' News Agency reported.
-
----
-
-### 2026-12-18 02:34:08  #MKT News #Important #Star Stocks #NVIDIA #Market Regions #Wall Street (US) #Market Themes #Magnificent 7 #Nasdaq100 #Impact bullish #S&P500 #Dow
-
-【All three major U.S. stock indexes rise; Nasdaq gains widen to 4%】The Nasdaq Composite’s intraday gain widened to 4%, while the S&P 500 rose more than 3% and the Dow gained more than 2%, climbing over 1,000 points. The Philadelphia Semiconductor Index rose 7.69%, and NVIDIA gained nearly 12%.
-
----
-
-### 2026-12-18 02:33:24  #市場 #焦點
-
-納指漲4.00%，現報24387.002點；道指漲2.10%，現報48921.121點；標普500指數漲3.03%，現報7185.380點。
-
----
-
-### 2026-12-18 02:33:02  #其他
-
-英偉達持續漲勢，漲超12%。
-
----
-
-### 2026-12-18 02:31:46  #MKT News #Commodities #Precious Metals #Energy #XAUUSD #Impact bullish #WTI
-
-【Night-session main contracts close higher】As of 2:30 a.m., the most-active Shanghai gold contract rose 1.67% to 804 yuan per gram, silver gained 3.65% to 10,457 yuan per kg and the SC crude oil contract advanced 3.59% to 583 yuan per barrel.
-
----
-
-### 2026-12-18 02:31:45  #其他
-
-Anthropic在其他應用中新增Claude快速書寫聽寫功能。
-
----
-
-### 2026-12-18 02:30:27  #MKT News #Commodities #Precious Metals #Market Regions #Greater China #XAUUSD #Impact bullish
-
-Gold T+D on the Shanghai Gold Exchange rose 1.21% to 801.56 yuan/gram at the evening close on Thursday, Dec. 17. Silver T+D gained 2.62% to 10,450 yuan/kg.
-
----
-
-### 2026-12-18 02:30:03  #市場
-
-上期所原油期貨夜盤收漲3.59%，報582.80元人民幣/桶。滬金夜盤收漲1.67%，滬銀收漲3.65%。
-
----
-
-### 2026-12-18 02:29:12  #其他
-
-Mistral AI與英偉達推出Mistral 5 Nano和Flash。
-
----
-
-### 2026-12-18 02:29:05  #國際
-
-伊朗霍爾木茲海上交通管制指揮官：霍爾木茲海峽在可預見的未來將繼續關閉，只有接到最高領袖的命令才會重新開放。
-
----
-
-### 2026-12-18 02:28:25  #其他
-
-【一名中國公民在智利首都遭持槍搶劫身亡】中國駐智利大使館17日證實，一名中國公民當天在智利首都聖地亞哥遭遇持槍搶劫身亡。（新華社）
-
----
-
-### 2026-12-18 02:27:52  #國際
-
-伊朗霍爾木茲海上交通管制指揮官：霍爾木茲海峽深處有大量水雷。
-
----
-
-### 2026-12-18 02:24:35  #市場 #焦點
-
-標普500指數漲3.00%，現報7183.580點；道指漲2.05%，現報48900.211點；納指漲3.93%，現報24370.203點。
-
----
-
-### 2026-12-18 02:24:24  #MKT News #Market Regions #Wall Street (US) #S&P500 #Impact bullish
-
-The S&P 500 extends gains to 3%.
-
----
-
-### 2026-12-18 02:23:50  #市場 #焦點
-
-標普500指數漲幅擴大至3%，創盤中新高。納斯達克100指數上漲4%。
-
----
-
-### 2026-12-18 02:23:09  #國際
-
-美國國家航空航天局表示，波音星際客機測試任務最早於1月19日進行。
-
----
-
-### 2026-12-18 02:20:15  #市場
-
-多倫多股票指數<.GSPTSE>擴大漲幅，上漲1%。
-
----
-
-### 2026-12-18 02:19:56  #觀點
-
-【摩根士丹利：2027年晶片結構化、擔保融資供給將增加】由維什瓦斯・帕特卡牽頭的摩根士丹利策略師在研報中寫道，隨著 2027 年 AI 融資需求上升，信貸市場將迎來更高、但可預期性更強的供給峰值。帕特卡稱，新發債券將偏向用於期限較短、能夠更快產生現金流的資產。策略師同時表示，即便 2027 年增長放緩，整體經濟環境仍有望為企業基本面提供有利支撐。策略師預計，結構化及擔保型晶片融資的供給將增加，這類融資將在投資級、高收益等多個市場爭奪資金。在AI領域，融資結構預計從資料中心建設轉向晶片與算力方向，前端資金爭奪將加劇。摩根士丹利估算，晶片結構化融資總髮行規模可達3500億美元，其中1000億美元或進入公開投資級債券市場，200億美元進入槓桿貸款市場。
-
----
-
-### 2026-12-18 02:19:37  #MKT News #Market Themes #AI Revolution
-
-Anthropic (ANT.O) launched a beta of Quick Write on Claude desktop for free, Pro, Max and Ultra users, and a beta of live translation on iPhone and Android for Pro, Max and Ultra subscribers.
-
----
-
-### 2026-12-18 02:19:03  #國際
-
-加沙和平委員會行政委員會發表宣告稱，已與埃及簽署協議，培訓加沙新民警部隊。
-
----
-
-### 2026-12-18 02:18:59  #MKT News
-
-The Board of Peace, Gaza’s National Committee for the Administration of Gaza (NCAG) and Egypt signed an agreement to train a new civilian police force in Gaza, according to a statement.
-
----
-
-### 2026-12-18 02:17:49  #MKT News #Macro & Rates #The Fed (FOMC)
-
-The Fed accepted $19.502 bln from four counterparties in its fixed-rate reverse repo operation.
-
----
-
-### 2026-12-18 02:17:19  #MKT News
-
-The U.S. Senate has begun voting on whether to override President Trump's veto of the Epstein files bill.
-
----
-
-### 2026-12-18 02:17:17  #MKT News
-
-FITCH: North American private credit conditions weakened slightly in Q3 2026.
-
----
-
-### 2026-12-18 02:16:39  #國際
-
-美國參議院開始就推翻特朗普對愛潑斯坦檔案法案的否決權進行投票。
-
----
-
-### 2026-12-18 02:16:26  #央行 #美聯儲
-
-週四（12月17日），美聯儲隔夜逆回購協議（RRP）使用規模為195.02億美元。
-
----
-
-### 2026-12-18 02:16:26  #經濟數據 #美國
-
-週四（12月17日），美聯儲隔夜逆回購協議（RRP）使用規模為195.02億美元。
-
----
-
-### 2026-12-18 02:16:20  #央行 #國際
-
-週四（12月17日），美聯儲隔夜逆回購協議（RRP）使用規模為195.02億美元（交易對手4家），上個交易日報98.71億美元（交易對手23家）。
-
----
-
-### 2026-12-18 02:15:31  #其他
-
-惠譽評級：北美私人信貸狀況在2026年第三季度略有惡化。
-
----
-
-### 2026-12-18 02:10:36  #國際
-
-澤連斯基： 強大的國家應當開展合作，尤其是在安全領域。  我邀請以色列總理在他方便的任何時候訪問烏克蘭。
-
----
-
-### 2026-12-18 02:10:22  #MKT News #Brent #Impact bullish #WTI
-
-Iran's Revolutionary Guards said a vessel struck a mine and caught fire in the eastern Strait of Hormuz, IRNA reported.
-
----
-
-### 2026-12-18 02:07:41  #國際
-
-美國環保署（EPA）：美國11月生產12.5億加侖乙醇（D6）摻混配額，10月為12.6億加侖。
-
----
-
-### 2026-12-18 02:07:38  #國際
-
-美國環保署：美國11月產生7.25億生物柴油(D4)混合信用額度，10月為7.58億。
-
----
-
-### 2026-12-18 02:07:34  #國際
-
-伊朗稱一艘船隻在霍爾木茲海峽東部觸雷起火。
-
----
-
-### 2026-12-18 02:07:30  #市場 #央行 #國際
-
-【兩年期德債收益率漲13個基點，歐洲央行行長拉加德主持任期內最後一場加息會議】週四（12月17日）歐市尾盤，德國10年期國債收益率漲9.2個基點，報3.195%，整體交投區間為3.128%-3.199%，歐洲央行宣佈加息之前漲勢平緩、之後持續擴大漲幅。兩年期德債收益率上漲13.0個基點，報3.042%，打亂12月2日以來的下行通道，北京時間15:30以來高開高走，日內漲勢持續而穩固；30年期德債收益率漲4.8個基點，報3.637%。2/10年期德債收益率利差跌3.916個基點，報+15.371個基點。
-
----
-
-### 2026-12-18 02:07:26  #其他
-
-Alexandr Wang：我們將Muse實時語音模型——即驅動Muse語音功能的模型——開放至API。該模型是一款處於帕累託前沿的對話式語音模型，可呼叫推理與智慧體文字後端，以提供頂級效能。
-
----
-
-### 2026-12-18 02:06:29  #MKT News
-
-Ukraine's President Zelenskiy said he had a good first exchange with Israeli Prime Minister Eisenkot and invited him to visit Ukraine.
-
----
-
-### 2026-12-18 02:04:04  #公司 #國際
-
-【億萬富翁德拉希將於破產中失去Optimum控制權】隨著這家美國寬頻和影片服務提供商於週三深夜申請破產保護以推進180億美元的債務重組，億萬富翁德拉希（Patrick Drahi）即將失去對Optimum Communications的控制權。Optimum在得克薩斯州休斯敦申請了《破產法》第11章保護，其融資債務超過250億美元，這使其成為過去十年中規模最大的破產案件之一。該公司的重組計劃獲得了三分之二債權人的支援，將使總債務減少179億美元，降至74億美元。
-
----
-
-### 2026-12-18 02:04:01  #MKT News #T.N #Impact bearish
-
-AT&T reached a $59 million settlement with several U.S. states over a data breach.
-
----
-
-### 2026-12-18 02:03:03  #MKT News #Star Stocks #Microsoft #Market Themes #AI Revolution #Magnificent 7 #MSFT.O #Impact bearish
-
-【Microsoft Copilot paid-seat growth reportedly slows sharply; latest figure not disclosed】Microsoft had about 38 mln paid Microsoft 365 Copilot seats at end-September, up about 15% from 33 mln at end-June, the slowest quarterly growth since it began reporting the figure in January, The Information reported. The company omitted updated seat data in its October earnings report after disclosing it for three consecutive quarters. CFO Amy Hood privately blamed the slowdown on the sales team, according to people familiar with the matter. Microsoft had offered large customers discounts as steep as $1 per user per month, versus a usual $30 list price, but scaled back deep discounts after June. The company is shifting toward usage-based pricing to lift revenue per user and has set a target for the business to grow at least 20% YoY by early 2027. Despite slower paid-seat growth, usage is rising: weekly Copilot users, including free users, reached 80 mln, double the level a year earlier.
-
----
-
-### 2026-12-18 02:02:23  #其他
-
-SPOTIFY 跌幅擴大至 5%，創 8 月初以來最大跌幅。
-
----
-
-### 2026-12-18 02:01:06  #其他
-
-【哥倫比亞西南部軍方巡邏隊遭襲致1死3傷】哥倫比亞軍方17日發表宣告說，該國西南部考卡山谷省雲博市當天發生一起針對軍方巡邏隊的襲擊事件，造成1名軍人死亡、3名軍人受傷。（新華社）
-
----
-
-### 2026-12-18 02:00:43  #其他
-
-納斯達克100指數漲幅擴大至4%。
-
----
-
-### 2026-12-18 02:00:29  #央行 #國際
-
-美聯儲：12月16日當週，美國未經季節性調整的未償商業票據增加129億美元。
-
----
-
-### 2026-12-18 02:00:14  #公司 #國際
-
-【量化巨頭Two Sigma創始人醞釀股權出售 尋求遠超200億美元的公司估值】量化交易公司Two Sigma Investments兩位關係不睦的創始人正在推進一項可能帶來重大變革的股權出售交易，對公司的估值遠超200億美元。據知情人士透露，John Overdeck和David Siegel於2024年收到一家中東買家的報價，後者有意收購該公司一半的股權，這筆交易對這家對沖基金的估值將超過200億美元。該公司當時的資產管理規模為600億美元，此後已增長約40%。因涉及非公開談判而要求匿名的知情人士表示，各自持有Two Sigma約一半股權的Overdeck和Siegel如今正尋求高得多的估值，並已聘請投資銀行Evercore和PJT Partners為談判提供顧問服務。
-
----
-
-### 2026-12-18 01:58:26  #國際
-
-【英國首相公佈“英國希望”十年發展計劃】英國首相伯納姆17日公佈名為“英國希望”的十年發展計劃，提出擴大公共住房建設、加強公共服務領域監管等措施，以改善民生、促進經濟增長。 伯納姆當天向公眾釋出該計劃時說，英國近年來經歷“脫歐”、新冠疫情和烏克蘭危機等多重衝擊，長期面臨去工業化、政治權力集中化、經濟私有化、經濟發展乏力等問題，部分城鎮商業街區日漸衰落，民眾對國家發展方向缺乏信心。（新華社）
-
----
-
-### 2026-12-18 01:57:13  #國際
-
-【盧卡申科：西方企圖在俄加里寧格勒地區開闢“第二戰線”】白俄羅斯總統盧卡申科17日說，西方企圖在俄羅斯加里寧格勒地區開闢“第二戰線”，反過來指責白俄羅斯和俄羅斯準備對其發起進攻。（新華社）
-
----
-
-### 2026-12-18 01:56:12  #市場 #焦點
-
-紐約期金突破3730美元/盎司，日內漲2.53%。
-
----
-
-### 2026-12-18 01:53:36  #市場 #焦點
-
-現貨黃金突破3710美元/盎司，日內漲1.42%。
 
 ---

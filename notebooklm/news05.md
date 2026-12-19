@@ -1,7 +1,109 @@
 # 24HR 財經快訊 - 第 5 部分（共 5 部分）
 
-_更新時間：2026-12-20 03:20:02_
-_本檔包含 1284 則快訊，約 230211 字_
+_更新時間：2026-12-20 06:21:01_
+_本檔包含 1249 則快訊，約 230339 字_
+
+---
+
+### 2026-12-15 10:03:35  #其他
+
+【國家統計局：11月規上工業發電量8079億千瓦時，同比增長2.5%，10月份為下降2.1%】國家統計局釋出2026年11月份能源生產情況，規上工業電力生產由降轉增。11月份，規上工業發電量8079億千瓦時，同比增長2.5%，10月份為下降2.1%；日均發電269.3億千瓦時。1—11月份，規上工業發電量91107億千瓦時，同比增長2.0%。分品種看，11月份，規上工業火電由降轉增，水電降幅收窄，核電、風電、太陽能發電增速放緩。其中，規上工業火電同比增長2.9%，10月份為下降7.3%；規上工業水電下降11.7%，降幅收窄7.2個百分點；規上工業核電增長9.2%，增速放緩8.3個百分點；規上工業風電增長6.4%，增速放緩27.3個百分點；規上工業太陽能發電增長13.4%，增速放緩17.6個百分點。
+
+---
+
+### 2026-12-15 10:03:33  #MKT News #Market Regions #Greater China #CSI300 #Impact bearish #CNH #Copper
+
+【China fixed-asset investment falls 8.9% in Jan-Nov; intellectual property product investment rises 9.4%】China's fixed-asset investment excluding rural households fell 8.9% YoY to 39.51 tln yuan in January-November, or 6.0% excluding property development. Intellectual property product investment rose 9.4%, while high-tech investment increased 3.6%, including gains of 19.9% in information services and 6.6% each in aerospace equipment and electronic and communications equipment manufacturing. Investment fell 7.8% in primary industries, 4.4% in secondary industries and 11.7% in tertiary industries. Infrastructure investment declined 6.0%, manufacturing investment 3.7% and property development investment 22.1%. Private investment fell 12.1%, or 8.4% excluding property development. New home sales area dropped 14.6% to 663.77 mln square meters and sales value fell 14.7% to 6.35 tln yuan. Existing-home transactions registered online rose 11.7% to 746.89 mln square meters. Fixed-asset investment fell 0.57% MoM in November.
+
+---
+
+### 2026-12-15 10:03:32  #其他
+
+【國家統計局：1—11月份固定資產投資下降，智慧財產權產品投資快速增長】1—11月份，全國固定資產投資（不含農戶）395107億元，同比下降8.9%；扣除房地產開發的固定資產投資下降6.0%。其中，智慧財產權產品投資同比增長9.4%。高技術產業投資同比增長3.6%，其中資訊服務業，航空、航天器及裝置製造業，電子及通訊裝置製造業投資分別增長19.9%、6.6%、6.6%。分產業看，第一產業投資同比下降7.8%，第二產業投資下降4.4%，第三產業投資下降11.7%。分領域看，基礎設施投資同比下降6.0%，製造業投資下降3.7%，房地產開發投資下降22.1%。民間投資同比下降12.1%；扣除房地產開發的民間投資下降8.4%。全國新建商品房銷售面積66377萬平方米，同比下降14.6%；新建商品房銷售額63479億元，下降14.7%。全國二手房交易網籤面積74689萬平方米，同比增長11.7%。11月份，固定資產投資（不含農戶）環比下降0.57%。
+
+---
+
+### 2026-12-15 10:03:32  #經濟數據 #中國
+
+【國家統計局：11月規上工業發電量8079億千瓦時 同比增長2.5%】國家統計局資料顯示，11月份，規上工業發電量8079億千瓦時，同比增長2.5%，10月份為下降2.1%；日均發電269.3億千瓦時。1—11月份，規上工業發電量91107億千瓦時，同比增長2.0%。
+
+---
+
+### 2026-12-15 10:03:29  #MKT News #Commodities #Energy #Market Regions #Greater China #CSI300 #Impact bullish #Copper
+
+【China's industrial power generation rises 2.5% YoY in November to 807.9 bln kWh, after falling 2.1% in October】China's industrial power generation rose 2.5% YoY in November to 807.9 bln kWh, reversing October's 2.1% decline, the National Bureau of Statistics said. Average daily output was 26.93 bln kWh. Generation rose 2.0% to 9.11 tln kWh in January-November. Thermal power output increased 2.9% YoY after falling 7.3% in October. Hydropower fell 11.7%, with the decline narrowing by 7.2 percentage points. Nuclear, wind and solar power output rose 9.2%, 6.4% and 13.4%, respectively, with growth slowing by 8.3, 27.3 and 17.6 percentage points.
+
+---
+
+### 2026-12-15 10:03:26  #市場 #國際
+
+印尼盾兌美元在早盤交易中小幅下滑至18,420。
+
+---
+
+### 2026-12-15 10:03:01  #其他
+
+【國家統計局：市場銷售規模擴大，服務零售增長較快】1—11月份，社會消費商品和服務零售總額同比增長2.5%，其中服務零售額增長4.9%，商品零售額增長0.8%。在服務零售額中，通訊資訊服務類、旅遊諮詢租賃服務類、文體休閒服務類零售額較快增長。1—11月份，社會消費品零售總額460560億元，同比增長1.0%。1—11月份，全國網上商品和服務零售額187038億元，同比增長3.4%。其中，網上商品零售額118710億元，增長2.5%；網上服務零售額68328億元，增長4.9%。11月份，社會消費品零售總額44096億元，同比增長0.5%。按經營單位所在地分，城鎮消費品零售額37778億元，同比增長0.3%；鄉村消費品零售額6318億元，增長1.7%。按消費型別分，商品零售額37991億元，同比增長0.4%；餐飲收入6105億元，增長0.8%。基本生活類和部分升級類商品銷售平穩增長，限額以上單位糧油食品類、通訊器材類、體育娛樂用品類商品零售額同比分別增長2.8%、3.7%、3.2%。
+
+---
+
+### 2026-12-15 10:02:59  #MKT News #Market Regions #Greater China #CSI300 #Impact mixed #Hang Seng Index
+
+【NBS: China retail sales expand, with services growing faster】Retail sales of goods and services rose 2.5% YoY in January-November, with services up 4.9% and goods 0.8%, the National Bureau of Statistics said. Retail sales of consumer goods alone increased 1.0% to 46.06 tln yuan. Online retail sales of goods and services rose 3.4% to 18.70 tln yuan; online goods sales gained 2.5% and services 4.9%. November consumer goods retail sales increased 0.5% YoY to 4.41 tln yuan, with goods sales up 0.4% and catering revenue up 0.8%. Sales of food, communications equipment and sports and entertainment goods at designated large retailers rose 2.8%, 3.7% and 3.2%, respectively.
+
+---
+
+### 2026-12-15 10:02:58  #資料 #市場 #焦點
+
+【國家統計局：1—11月份，全國居民消費價格同比上漲0.9%】11月份，全國居民消費價格（CPI）同比上漲0.6%，環比下降0.2%。分類別看，食品菸酒及在外餐飲價格同比下降2.1%，衣著價格上漲1.1%，居住價格下降0.3%，生活用品及服務價格上漲0.3%，交通通訊價格上漲6.1%，教育文化娛樂價格上漲1.6%，醫療保健價格上漲2.9%，其他用品及服務價格下降1.0%。在食品菸酒及在外餐飲價格中，鮮菜價格下降23.6%，豬肉價格下降9.0%，鮮果價格下降4.3%，糧食價格下降0.6%。扣除食品和能源價格後的核心CPI同比上漲0.8%。1—11月份，全國居民消費價格同比上漲0.9%。 11月份，全國工業生產者出廠價格同比上漲5.3%，環比下降0.3%。全國工業生產者購進價格同比上漲8.4%，環比上漲0.4%。1—11月份，全國工業生產者出廠價格和購進價格同比分別上漲2.9%、4.4%。
+
+---
+
+### 2026-12-15 10:02:57  #其他
+
+【國家統計局：11月規模以上工業原煤生產同比下降，原油生產穩定增長】國家統計局釋出2026年11月份能源生產情況，11月份，規模以上工業原煤生產同比下降，原油生產穩定增長，天然氣生產增速加快，電力生產由降轉增。原煤生產同比下降。11月份，規上工業原煤產量4.0億噸，同比下降7.7%；日均產量1321萬噸。1—11月份，規上工業原煤產量42.2億噸，同比下降4.2%。原油生產穩定增長。11月份，規上工業原油產量1789萬噸，同比增長1.3%；日均產量59.6萬噸。1—11月份，規上工業原油產量20093萬噸，同比增長1.2%。原油加工降幅收窄。11月份，規上工業原油加工量5899萬噸，同比下降3.1%，降幅比10月份收窄5.0個百分點；日均加工量196.6萬噸。1—11月份，規上工業原油加工量63071萬噸，同比下降6.6%。
+
+---
+
+### 2026-12-15 10:02:48  #公司
+
+【賓士在華合資供應鏈公司登記成立，註冊資本1.2億元】企查查APP顯示，近日，北京梅賽德斯一賓士供應鏈有限公司成立，註冊資本1.2億元，經營範圍包含：供應鏈管理服務；汽車零配件批發；汽車零配件零售；機械裝置銷售等。企查查股權穿透顯示，該公司由梅賽德斯一賓士（中國）投資有限公司、北京賓士汽車有限公司分別持股70%、30%。據悉，新公司主要從事乘用車零部件採購業務，並向北京賓士內部供應。
+
+---
+
+### 2026-12-15 10:02:43  #其他
+
+【國家統計局：1—11月份全國房地產開發投資60761億元 同比下降22.1%】國家統計局資料顯示，1—11月份，全國房地產開發投資60761億元，同比下降22.1%（按可比口徑計算）；其中，住宅投資46812億元，下降21.9%。1—11月份，新建商品房銷售面積66377萬平方米，同比下降14.6%；其中住宅銷售面積下降15.0%。新建商品房銷售額63479億元，下降14.7%；其中住宅銷售額下降14.3%。根據住房城鄉建設部資料，1—11月份，二手房交易網籤面積74689萬平方米，同比增長11.7%。
+
+---
+
+### 2026-12-15 10:02:43  #MKT News #Market Regions #Greater China #CSI300 #Impact bullish #SSE Composite
+
+【NBS: Services sector grows steadily, with modern services performing well】China’s services production index rose 4.3% YoY in November and 4.6% in January-November. November growth was led by leasing and business services (+9.4%), information transmission, software and IT services (+9.2%), accommodation and catering (+5.3%) and financial services (+4.1%). The services business activity index was 49.7%, while the business activity expectations index stood at 54.9%. Postal services, telecoms, broadcasting and satellite transmission, and monetary and financial services were among sectors with activity indexes above 55.0%. Revenue at large services firms rose 5.5% YoY in January-October.
+
+---
+
+### 2026-12-15 10:02:40  #MKT News #Important #Commodities #Energy #Market Regions #Greater China #WTI #Impact bearish #Brent
+
+【China's industrial coal output falls 7.7% YoY in November; crude oil production rises】China's National Bureau of Statistics said November coal output at industrial firms above designated size fell 7.7% year on year to 400 million tonnes, while crude oil output rose 1.3% to 17.89 million tonnes. Natural gas output growth accelerated and power generation returned to growth. January-November coal output fell 4.2% to 4.22 billion tonnes, while crude oil output increased 1.2% to 200.93 million tonnes. Crude processing fell 3.1% in November to 58.99 million tonnes, narrowing the decline by 5 percentage points from October; January-November processing was down 6.6% to 630.71 million tonnes.
+
+---
+
+### 2026-12-15 10:02:32  #公司
+
+【國家統計局：工業生產穩定增長，裝備製造業和高技術製造業支撐明顯】11月份，全國規模以上工業增加值同比增長4.6%，環比增長0.31%。分三大門類看，採礦業增加值同比增長0.3%，製造業增長4.8%，電力、熱力、燃氣及水生產和供應業增長7.3%。裝備製造業增加值同比增長10.2%，高技術製造業增加值增長18.3%，分別快於全部規模以上工業增加值5.6和13.7個百分點。分經濟型別看，國有控股企業增加值同比增長3.6%；股份制企業增長5.1%，外商及港澳臺投資企業增長2.3%；私營企業增長2.5%。分產品看，3D列印裝置、鋰離子電池、工業機器人產品產量同比分別增長75.3%、27.7%、17.2%。1—11月份，全國規模以上工業增加值同比增長5.2%。11月份，製造業採購經理指數為49.4%，企業生產經營活動預期指數為52.6%。1—10月份，全國規模以上工業企業實現利潤總額67374億元，同比增長16.0%。
+
+---
+
+### 2026-12-15 10:02:30  #MKT News #Market Regions #Greater China #CSI300 #Impact bullish #CNH
+
+China's urban fixed-asset investment fell 0.57% MoM in November, versus a 2.93% decline previously.
+
+---
+
+### 2026-12-15 10:02:30  #經濟數據 #中國
+
+【國家統計局：1—11月份社會消費品零售總額增長1.0%】國家統計局資料顯示，1—11月份，社會消費品零售總額460560億元，同比增長1.0%。其中，除汽車以外的消費品零售額424553億元，增長2.8%。11月份，社會消費品零售總額44096億元，同比增長0.5%。其中，除汽車以外的消費品零售額40625億元，增長2.8%。
 
 ---
 
@@ -7461,317 +7563,5 @@ Canadian Prime Minister Carney: Canada and India concluded negotiations on a new
 ### 2026-12-13 06:34:42  #國際
 
 美國副總統萬斯在佛羅里達州一場活動上呼籲所有企業加入特朗普賬戶。
-
----
-
-### 2026-12-13 06:11:58  #國際
-
-印度政府：加拿大與印度全面經濟夥伴關係協定涵蓋商品、服務、數字貿易和外國直接投資，目標是在2027年簽署。
-
----
-
-### 2026-12-13 06:09:44  #國際
-
-加拿大與印度完成《全面經濟夥伴關係協定》（CEPA）貿易談判，雙方目標是到2030年雙邊貿易規模達到700億加元。
-
----
-
-### 2026-12-13 05:59:05  #國際
-
-美國副總統萬斯：（開玩笑說）除非你們簽署一份血誓承諾，保證將其稱為超級智慧而非人工智慧，否則誰都不許離開。達里奧知道我在說什麼。他就在後面。
-
----
-
-### 2026-12-13 05:58:15  #公司
-
-OpenAI CEO奧特曼：6.3版Astra能夠構建複雜軟體系統、發現新的數學成果、自動化大量枯燥工作、控制機器人，甚至能為你點一份龍蝦沙拉。
-
----
-
-### 2026-12-13 05:55:50  #MKT News #Market Regions #Europe & UK
-
-Market sources: UK Prime Minister Burnham will authorize certain entities to impose higher taxes on vacant shops.
-
----
-
-### 2026-12-13 05:53:40  #其他 #焦點
-
-英國首相伯納姆將授權部分主體對空置商鋪加稅。
-
----
-
-### 2026-12-13 05:47:24  #MKT News #Brent #Impact bullish
-
-【Yemen coast guard says Houthi attack on its headquarters caused casualties】Yemen’s coast guard said the Houthis attacked its headquarters and patrol boat dock in Aden’s Tawahi district on the afternoon of the 12th, causing casualties and “extensive property damage.” The coast guard had previously intercepted and seized a vessel suspected of links to a smuggling network allegedly supplying the Houthis with fuel, weapons, military equipment and missile components. A Yemeni government source said four soldiers were killed, seven wounded and two missing. A local security source said the Houthis also launched ballistic missiles at Aden’s presidential palace and coast guard headquarters.
-
----
-
-### 2026-12-13 05:47:20  #國際
-
-加拿大總理卡尼：加拿大與印度已結束全面自由貿易協定談判，超過95%的加印貿易商品關稅將下調或取消。
-
----
-
-### 2026-12-13 05:46:37  #MKT News
-
-Carney: Tariffs on more than 95% of Canada-India trade will be reduced or eliminated.
-
----
-
-### 2026-12-13 05:46:34  #MKT News #Market Regions
-
-Canadian Prime Minister Carney: Canada and India have concluded negotiations on a comprehensive free trade agreement.
-
----
-
-### 2026-12-13 05:43:56  #國際
-
-【以色列總理任命新任駐美大使】當地時間12月12日，據美國方面訊息，以色列總理埃森科特當天任命現任以色列駐德國大使羅恩·普羅索爾為新任駐美國大使。以色列官員表示，這項任命由埃森科特和新任外交部長拉皮德共同決定。據悉，普羅索爾現年68歲，是一名資深職業外交官，曾擔任以色列外交部總司長、以色列常駐聯合國代表及駐英國大使。（央視新聞）
-
----
-
-### 2026-12-13 05:32:13  #其他
-
-【葉門海岸警衛隊：胡塞武裝襲擊其總部造成人員傷亡】葉門海岸警衛隊12日發表宣告說，胡塞武裝當天下午襲擊其位於亞丁市塔瓦希區的總部及巡邏艇碼頭，造成人員傷亡和“嚴重財產損失”。 宣告說，葉門海岸警衛隊此前攔截並扣押一艘涉嫌關聯走私網路的船隻。該走私網路涉嫌向胡塞武裝走私燃料、武器、軍事裝備和導彈零部件。（新華社）
-
----
-
-### 2026-12-13 05:24:05  #市場 #國際
-
-【美國的銀行股重挫並跌入熊市 為金融市場和經濟釋放出危險訊號】美國的銀行業在金融體系中佔據獨特地位，與消費者、企業和華盛頓的政策制定部門均有聯絡。因此，當銀行股大幅下跌時，往往會給市場和整體經濟帶來令人擔憂的訊號。本週，隨著KBW銀行指數和KBW地區銀行指數較夏季觸及的歷史高點下跌逾20%、雙雙跌入熊市，這些擔憂開始浮現。這輪拋售導致專門追蹤銀行股的最大交易所交易基金(ETF)景順KBW銀行ETF今年以來下跌7.6%，勢將創下2022年以來最糟糕年度表現。與此同時，標普500指數今年以來上漲3.2%。“當銀行股下跌時，股市不可能表現強勁，”22V Research分析師John Roque表示。“歷史研究顯示，當銀行股呈現類似的價格走勢或技術面特徵時，我們應該預期還會有相當大的下跌空間。”
-
----
-
-### 2026-12-13 05:23:28  #MKT News #XAUUSD #Impact bullish #Brent
-
-Former Israeli Prime Minister Netanyahu said the government would not preserve the status quo in Israel’s “security zones” in Gaza, Syria and Lebanon, and would erase all the major “achievements” Israel had made.
-
----
-
-### 2026-12-13 05:21:55  #MKT News
-
-Former Israeli Prime Minister Benjamin Netanyahu said history would remember that, for the first time in Israel’s history, a government had been formed without a majority of Jews and Zionists.
-
----
-
-### 2026-12-13 05:15:32  #MKT News #WTI #Impact bullish #XAUUSD
-
-Former Israeli Defense Minister Katz said the threat from Iran is emerging and poses an extremely serious risk to Israel's national security.
-
----
-
-### 2026-12-13 05:09:26  #MKT News #Market Regions
-
-Israel's new foreign minister told the UK foreign secretary that bilateral relations must be repaired.
-
----
-
-### 2026-12-13 04:51:06  #宏觀 #國際
-
-美國社會保障管理局切斷與部分州的計算機鏈路；該舉措出臺之際，多個州計算機系統正遭遇網路攻擊。
-
----
-
-### 2026-12-13 04:50:22  #MKT News
-
-The Israeli military said naval forces killed two militants in southern Gaza earlier today after identifying them as having violated the naval blockade and approaching in a manner that posed an immediate threat. Israeli forces deployed in the area under the ceasefire agreement will continue to act against any threats.
-
----
-
-### 2026-12-13 04:50:15  #公司
-
-【臨港集團“基金+基地”加碼生物醫藥 力爭2030年產業投資達150億元】近日，在上海漕河涇舉行的“產融共生，同心共拓——生物醫藥與前沿產業創新發展對接會暨2026年臨港藍灣基金LP大會”上，臨港藍灣基金與賽煒科技、紐瑞特、佳量腦科學、商湯醫療、奈米維景、金珵科技、星翼芯能、沛塬電子、弓望感測、士澤生物、霖鼎光學共11家創新企業簽約，專案涵蓋生物醫藥、腦機智慧等前沿賽道。
-
----
-
-### 2026-12-13 04:40:25  #其他
-
-沙特方面未立即確認胡塞武裝的宣告。
-
----
-
-### 2026-12-13 04:39:47  #MKT News
-
-The second round of talks between Iraq’s federal government and the Kurdistan Regional Government ended after about five hours, Al Arabiya reported.
-
----
-
-### 2026-12-13 04:38:03  #國際
-
-加拿大外長阿南德與印度外長蘇傑生在渥太華會面。
-
----
-
-### 2026-12-13 04:37:56  #國際
-
-加拿大與印度簽署技能合作諒解備忘錄。
-
----
-
-### 2026-12-13 04:37:48  #國際
-
-加拿大和印度簽署人才戰略聯合宣告。
-
----
-
-### 2026-12-13 04:37:32  #國際
-
-加拿大與印度簽署涉密資訊交換協議。
-
----
-
-### 2026-12-13 04:37:27  #國際
-
-加拿大與印度簽署防務合作安排。
-
----
-
-### 2026-12-13 04:35:12  #其他
-
-比利時外交大臣：應作出最後努力以達成預算協議，希望避免比利時提前舉行選舉。
-
----
-
-### 2026-12-13 04:34:10  #MKT News #Commodities #Energy #Brent #Impact bullish #WTI #XAUUSD
-
-【Houthis claim five strikes in Saudi Arabia, including attacks on oil facilities】Yemen’s Houthi movement said it carried out five strikes in Saudi Arabia, hitting pump station No. 9 on the East-West oil pipeline, Jeddah port, a Gazco gas facility supplying Riyadh, the Abdullah Financial Center in Riyadh and a border forces headquarters and barracks on Ramin Island. It said the attacks caused fires, damage and casualties, and threatened further strikes inside Saudi Arabia until the conflict ends and the blockade on Yemen is lifted.
-
----
-
-### 2026-12-13 04:33:44  #其他
-
-【胡塞武裝對沙特實施五次精準打擊，報復沙特在葉門的襲擊行動】胡塞武裝表示，作為對沙特打擊葉門的回應，報復沙特方面襲擊薩那及解放省份港口、島嶼、工廠等民用設施並造成數十名平民傷亡的行為，發起五次精準軍事行動。首次行動打擊東西輸油管道9號泵站，命中目標並引發火災。第二次行動打擊吉達港，精準命中，造成設施損毀。第三次行動打擊為利雅得供氣的Gazco供氣站，精準命中並起火。第四次行動打擊利雅得阿卜杜拉金融中心，直接命中目標。第五次行動打擊拉明島邊境警衛隊總部及生活區，命中目標，造成沙特官兵傷亡、設施受損。
-
----
-
-### 2026-12-13 04:22:05  #MKT News
-
-Iranian Foreign Minister Abbas Araghchi has arrived in Tripoli with a delegation including the deputy foreign minister for economic diplomacy and private-sector and chamber of commerce representatives to explore ways to expand economic cooperation.
-
----
-
-### 2026-12-13 04:21:50  #MKT News #Market Regions
-
-Canadian Prime Minister Carney said the Canada-India partnership will cover trade, defense, culture and technology, with both countries laying the groundwork for deeper ties.
-
----
-
-### 2026-12-13 04:21:24  #其他
-
-加拿大總理卡尼：加印夥伴關係將涵蓋貿易、國防、文化和科技領域。
-
----
-
-### 2026-12-13 04:20:51  #國際
-
-加拿大總理卡尼與印度總理莫迪在渥太華髮表講話。
-
----
-
-### 2026-12-13 04:20:45  #國際
-
-加拿大總理卡尼：加拿大和印度正在為深化夥伴關係“奠定基礎”。
-
----
-
-### 2026-12-13 04:20:36  #國際
-
-加拿大總理卡尼：加拿大與印度團隊六個月前已開始工作。
-
----
-
-### 2026-12-13 04:20:08  #國際
-
-【美國副總統萬斯將向商界領袖宣告 “全球主義時代已經結束”】根據事先準備好的演講稿，美國副總統JD·萬斯計劃對美國大型企業領導人表示，全球主義時代已經結束，美國人需要企業領導者專注於創造就業崗位，並提供足以維持生計的薪資。萬斯在為週六於邁阿密郊外舉行的美國商業圓桌會議活動準備的演講稿中表示，民主黨人正在效仿特朗普，越來越支援更具保護主義色彩的貿易政策、更嚴格的邊境管控、收緊針對外國勞工的移民制度以及扶持美國本土產業等主張。“特朗普贏得了這場爭論，”萬斯在演講稿中表示。“所以，今天我要響亮而明確地說：全球主義時代已經結束。”
-
----
-
-### 2026-12-13 04:15:51  #MKT News
-
-Israeli police arrested three protesters for blocking Ayalon Street in Tel Aviv.
-
----
-
-### 2026-12-13 04:12:34  #MKT News
-
-Israel’s interior minister said the government would take firm action against any incitement to violence, regardless of party affiliation.
-
----
-
-### 2026-12-13 04:12:29  #MKT News #Market Regions #Europe & UK #XAUUSD #Impact bullish #DAX #Impact bearish
-
-Poland scrambled fighter jets and activated air defense assets after Russian long-range aviation operated over Ukraine, the Polish Armed Forces Operational Command said.
-
----
-
-### 2026-12-13 04:04:43  #公司 #市場
-
-【百事董事會正考慮撤換CEO】百事公司董事會正在考慮為執行長拉蒙·拉瓜爾塔物色接替者，同時醞釀其他戰略調整，根源在於市場對公司財務表現的不滿情緒日益升溫。董事會計劃評估內部高管候選人。拉瓜爾塔同時兼任董事長。這家零食飲料巨頭的北美核心市場旗艦品牌需求低迷，他面臨提振營收與利潤的壓力。雖然百事10月釋出財報顯示利潤與營收雙雙走高、轉型仍在推進，但公司股價較2023年高點已經下跌約32%。董事會於11月例行會議上，探討潛在業務架構改革，其中包括剝離部分飲料灌裝、配送業務職責。這套方案即灌裝業務再特許經營，將把更多灌裝業務所有權移交本地獨立灌裝合作商。百事公司回應稱，董事會開會時，“按照長期既定治理慣例，公司戰略與管理層繼任本就是每年多次例行討論議題。”
-
----
-
-### 2026-12-13 04:02:29  #MKT News #PEP.O #Impact mixed
-
-PepsiCo’s board is considering strategic changes and plans to evaluate internal candidates for CEO.
-
----
-
-### 2026-12-13 03:58:15  #公司
-
-百事公司董事會正在考慮戰略調整。
-
----
-
-### 2026-12-13 03:57:53  #公司
-
-百事公司董事會計劃評估（執行長）內部候選人。
-
----
-
-### 2026-12-13 03:57:35  #公司
-
-百事公司董事會考慮將裝瓶業務重新特許經營。
-
----
-
-### 2026-12-13 03:57:24  #公司 #焦點
-
-百事公司董事會考慮撤換執行長拉瓜爾塔。
-
----
-
-### 2026-12-13 03:49:13  #MKT News #Commodities #Energy
-
-【Iranian public to be allowed to buy oil, economy ministry says】Iran will initially offer 5% of its crude oil on the energy exchange, a deputy economy minister said. The ministry is working with the Oil Ministry to finalize documents for a public offering and plans to allow ordinary citizens to buy oil bonds.
-
----
-
-### 2026-12-13 03:48:16  #MKT News #Commodities #Energy
-
-【Iran introduces 30% gas bill discount for users who cut consumption】Iranian users who reduce natural gas consumption by at least 10% from a year earlier will receive a 30% discount on their bills, a National Iranian Gas Company spokesman said.
-
----
-
-### 2026-12-13 03:42:02  #MKT News #Market Regions #Emerging Markets
-
-Peru’s Senate backs ending permits for informal miners, with a one-year grace period.
-
----
-
-### 2026-12-13 03:40:29  #其他
-
-秘魯參議院支援終止非正規礦工許可，並給予一年寬限期。
-
----
-
-### 2026-12-13 03:39:52  #MKT News
-
-The USGS reported a magnitude 4.3 earthquake 287 km west-northwest of Homa, Tonga.
-
----
-
-### 2026-12-13 03:23:13  #MKT News
-
-Former Israeli Prime Minister Netanyahu: Heartfelt thanks to the thousands of right-wing demonstrators at Kaplan tonight. We fight together. We are just getting started.
 
 ---
