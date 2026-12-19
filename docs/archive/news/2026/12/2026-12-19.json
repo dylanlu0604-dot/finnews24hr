@@ -1,7 +1,28 @@
 {
   "date": "2026-12-19",
-  "count": 987,
+  "count": 989,
   "items": [
+    {
+      "id": "mkt:01a28ebf-f9a3-7449-ba12-21edcc3e7942",
+      "time": "2026-12-19 22:41:15",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Iran has banned all vessel traffic through the Strait of Hormuz until Sunday morning due to strong winds and rough seas, Iranian state media reported."
+    },
+    {
+      "id": "5291711",
+      "time": "2026-12-19 22:41:02",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗：因強風和暴風雨天氣，禁止所有船隻透過霍爾木茲海峽，直至週日早晨。"
+    },
     {
       "id": "mkt:01a28eb9-1f95-7449-ba12-1ca3e376fe3b",
       "time": "2026-12-19 22:33:46",
