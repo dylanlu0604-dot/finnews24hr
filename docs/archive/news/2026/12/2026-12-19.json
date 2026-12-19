@@ -1,7 +1,26 @@
 {
   "date": "2026-12-19",
-  "count": 812,
+  "count": 814,
   "items": [
+    {
+      "id": "mkt:01a28d65-30f2-7449-ba10-0ab0595a3fb0",
+      "time": "2026-12-19 16:22:28",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "【Bush carrier deployment extended again】The U.S. Bush carrier strike group's deployment has been extended for a third time, with sailors' families notified it will last at least nine months, up from the planned six to seven months, The Hill reported on Dec. 18, citing Defense Department officials. The group departed Virginia on March 31 and arrived in the Middle East in April. The Navy declined to disclose its movements or schedule for operational security reasons."
+    },
+    {
+      "id": "5291601",
+      "time": "2026-12-19 16:22:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "【澳門特區政府公佈2026年度授勳名單】澳門特區政府19日公佈2026年度授勳名單，表彰相關人士、實體在個人成就、社會貢獻或服務澳門特區方面的傑出表現。 賀定一獲授予金蓮花榮譽勳章，司徒民正、鄺子軒、澳門工會聯合總會、澳門婦女聯合總會獲授予銀蓮花榮譽勳章。】澳門發展及質量研究所獲授予專業功績勳章，澳門生產力暨科技轉移中心、澳門啤酒獲授予工商功績勳章，費狄龍、天巢法國餐廳、譽瓏軒獲授予旅遊功績勳章，尹一橋、張國祥、李寶田、勞校中學獲授予教育功績勳章，陸波、林廣志獲授予文化功績勳章，衛生局社群醫療衛生範疇團隊獲授予仁愛功績勳章，宋子君、蘇楚雯、方文浩、方文慧、第二十屆亞洲運動會空手道男子團體型隊伍獲授予體育功績勳章。】李棟樑、審計署審計局審計二廳獲授予勞績獎章，澳門婦聯青年協會、澳門中華學生聯合總會、澳門工人武術健身會獲授予社會服務獎章。傑出服務獎章分為英勇獎章、勞績獎章和社會服務獎章，是用以表揚在執行職務、參與應對公共事件或社會服務方面有突出表現的人士或實體。 另有多人和多個團隊獲得獎狀。 2026年度勳章、獎章和獎狀的頒授儀式，將於2027年1月22日於澳門文化中心綜合劇院舉行。（新華社）"
+    },
     {
       "id": "5291600",
       "time": "2026-12-19 16:18:41",
