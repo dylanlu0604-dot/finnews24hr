@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-19 16:07:06",
+  "updated": "2026-12-19 16:11:10",
   "count": 7642,
   "items": [
+    {
+      "id": "5291597",
+      "time": "2026-12-19 16:06:49",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【本田在美國召回1634輛摩托車】美國國家公路交通安全管理局（NHTSA）：本田正在美國召回 1634 輛摩托車。此次召回涉及部分 2024-2026 款 NC750X 摩托車，交流發電機（ACG）定子中的線束聯結器因壓接不當，可能導致過熱並引發電氣短路。短路可能引發火災，從而增加人員受傷或發生碰撞事故的風險。"
+    },
     {
       "id": "5291596",
       "time": "2026-12-19 16:03:32",
@@ -68262,14 +68271,6 @@
         "Europe & UK"
       ],
       "text": "【Serbia explosion injures 700, kills several】An explosion at a military-industrial company in Barič, southwest of Belgrade, injured 700 people and killed several others, the head of Serbia’s Interior Ministry emergency department said on Dec. 12. The blast occurred at about 3:30 a.m. local time, damaging nearby buildings and shattering windows. Police, firefighters and emergency medical teams were dispatched to the scene."
-    },
-    {
-      "id": "5275754",
-      "time": "2026-12-12 16:08:59",
-      "tags": [
-        "其他"
-      ],
-      "text": "【塞爾維亞爆炸被曝多人死亡】路透社今天（12月12日）援引塞爾維亞內政部緊急情況部門負責人的話報道，首都貝爾格萊德西南郊區巴里奇地區的爆炸造成700人受傷，另有多人死亡。（CCTV國際時訊）"
     }
   ]
 }
