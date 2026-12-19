@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-20 05:54:52",
-  "count": 7647,
+  "updated": "2026-12-20 05:58:33",
+  "count": 7646,
   "items": [
+    {
+      "id": "mkt:01a2904e-2225-7449-ba13-dcf16a296758",
+      "time": "2026-12-20 05:56:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israel's Channel 13 reports that 10 police officers were injured during protests on Ayalon Street in Tel Aviv."
+    },
     {
       "id": "5291864",
       "time": "2026-12-20 05:53:57",
@@ -68402,24 +68410,6 @@
         "國際"
       ],
       "text": "美國副總統萬斯：（開玩笑說）除非你們簽署一份血誓承諾，保證將其稱為超級智慧而非人工智慧，否則誰都不許離開。達里奧知道我在說什麼。他就在後面。"
-    },
-    {
-      "id": "5276166",
-      "time": "2026-12-13 05:58:15",
-      "tags": [
-        "公司"
-      ],
-      "text": "OpenAI CEO奧特曼：6.3版Astra能夠構建複雜軟體系統、發現新的數學成果、自動化大量枯燥工作、控制機器人，甚至能為你點一份龍蝦沙拉。"
-    },
-    {
-      "id": "mkt:01a26c41-5433-7aad-9969-ba3dcb363cef",
-      "time": "2026-12-13 05:55:50",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "Market sources: UK Prime Minister Burnham will authorize certain entities to impose higher taxes on vacant shops."
     }
   ]
 }

@@ -1,7 +1,15 @@
 {
   "date": "2026-12-20",
-  "count": 102,
+  "count": 103,
   "items": [
+    {
+      "id": "mkt:01a2904e-2225-7449-ba13-dcf16a296758",
+      "time": "2026-12-20 05:56:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israel's Channel 13 reports that 10 police officers were injured during protests on Ayalon Street in Tel Aviv."
+    },
     {
       "id": "5291864",
       "time": "2026-12-20 05:53:57",
