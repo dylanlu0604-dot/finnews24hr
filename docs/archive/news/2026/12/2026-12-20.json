@@ -1,7 +1,34 @@
 {
   "date": "2026-12-20",
-  "count": 104,
+  "count": 107,
   "items": [
+    {
+      "id": "mkt:01a29056-a179-7449-ba13-eb1e35cc1e00",
+      "time": "2026-12-20 06:05:25",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "China Earthquake Networks Center (CENC): A magnitude 5.5 earthquake struck Turkey at 05:36 on Dec. 20 (38.95°N, 43.75°E), at a depth of 10 km."
+    },
+    {
+      "id": "mkt:01a29055-f27b-7449-ba13-e7b06cf016bd",
+      "time": "2026-12-20 06:04:41",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Drone strikes in western Sudan cause dozens of civilian casualties】A large-scale drone attack hit Nyala, capital of Sudan’s South Darfur state, on Dec. 19, killing and injuring dozens of civilians. Witnesses said a displacement camp and a market were struck. The camp attack killed 10 civilians and wounded six, while the market strike caused dozens of casualties."
+    },
+    {
+      "id": "5291866",
+      "time": "2026-12-20 06:04:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "【蘇丹西部遭無人機襲擊 造成數十人傷亡】當地時間12月19日，蘇丹西部南達爾富爾州首府尼亞拉市遭遇大規模無人機襲擊，造成數十名平民傷亡。（央視新聞）"
+    },
     {
       "id": "5291865",
       "time": "2026-12-20 06:00:34",
