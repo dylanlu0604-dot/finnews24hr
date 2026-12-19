@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-19 16:37:56",
-  "count": 7637,
+  "updated": "2026-12-19 16:41:43",
+  "count": 7638,
   "items": [
+    {
+      "id": "5291605",
+      "time": "2026-12-19 16:41:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "據伊朗海關資料，儘管面臨美國海上封鎖，伊朗在過去六個月內仍進口了65公噸黃金，價值58億美元。2023年3月至2026年1月期間，伊朗進口了超過158公噸黃金，價值逾180億美元。"
+    },
+    {
+      "id": "mkt:01a28d73-92a3-7449-ba10-1d5661b550a6",
+      "time": "2026-12-19 16:38:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Zaluzhnyi’s resignation as Ukraine’s UK ambassador reportedly caught Zelensky off guard, reviving speculation over their relationship】Valerii Zaluzhnyi has submitted his resignation as Ukraine’s ambassador to the UK and is awaiting President Volodymyr Zelensky’s decision, an adviser said on the 18th. A Ukrainian Foreign Ministry official said Zaluzhnyi had not discussed the move with Zelensky in advance, and the ministry and presidential office learned of it from media reports. Zaluzhnyi has not given a reason. The move has renewed speculation about relations between the two; Zelensky dismissed him as commander-in-chief of Ukraine’s armed forces in February 2024, drawing strong criticism at the time."
+    },
     {
       "id": "mkt:01a28d71-35fd-7449-ba10-153facbde373",
       "time": "2026-12-19 16:35:36",
@@ -68206,14 +68222,6 @@
         "MKT News"
       ],
       "text": "RIA reports that Russian forces used Geran drones to strike a data center serving the Ukrainian military."
-    },
-    {
-      "id": "5275764",
-      "time": "2026-12-12 16:40:55",
-      "tags": [
-        "其他"
-      ],
-      "text": "【國家醫保局：醫療機構醫療服務收入佔比持續提升】記者從今天（12日）召開的2026年全國醫療保障工作會議上獲悉，近年來，我國持續最佳化調整醫療服務價格，全國醫療服務價格持續合理增長，醫療機構醫療服務收入佔比持續提升。手術、護理、康復、中醫、兒科、老年科等技術勞務為主的專案價格漲幅明顯，檢查檢驗專案價格有所下調，醫療服務收入佔比提升至33.5%。全國醫療服務價格調整呈現穩中有進的整體趨勢，在確保群眾負擔總體穩定、醫保基金可承受的前提下，有力支援了公立醫療機構健康可持續發展。（央視新聞）"
     }
   ]
 }
