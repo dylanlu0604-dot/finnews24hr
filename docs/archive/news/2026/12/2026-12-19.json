@@ -1,7 +1,15 @@
 {
   "date": "2026-12-19",
-  "count": 807,
+  "count": 808,
   "items": [
+    {
+      "id": "mkt:01a28d5d-3e97-7449-ba0f-faef2ecbf2b9",
+      "time": "2026-12-19 16:13:47",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Market sources say the Trump administration is moving ahead with nearly $7 bln in arms sales to Israel despite congressional opposition."
+    },
     {
       "id": "5291597",
       "time": "2026-12-19 16:06:49",
