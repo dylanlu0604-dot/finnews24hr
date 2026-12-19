@@ -1,7 +1,19 @@
 {
   "date": "2026-12-19",
-  "count": 823,
+  "count": 824,
   "items": [
+    {
+      "id": "mkt:01a28d7b-d348-7449-ba10-2f19b526dcaa",
+      "time": "2026-12-19 16:47:12",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "000100.SZ",
+        "Impact bullish"
+      ],
+      "text": "【TCL says AI applications generated more than 2.5 bln yuan in cumulative benefits over three years; deployed more than 10,000 AI agents】TCL said on Dec. 18 that it had deployed more than 10,000 AI agents, with AI penetration across end-to-end processes above 30%, trained about 2,000 AI professionals and token usage in 2026 set to exceed 140 tln. AI applications generated more than 2.5 bln yuan in cumulative benefits from 2023 to 2025; full-year 2026 benefits are expected to reach 2 bln yuan."
+    },
     {
       "id": "5291607",
       "time": "2026-12-19 16:43:41",

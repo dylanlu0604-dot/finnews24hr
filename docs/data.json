@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-19 16:45:39",
+  "updated": "2026-12-19 16:49:27",
   "count": 7640,
   "items": [
+    {
+      "id": "mkt:01a28d7b-d348-7449-ba10-2f19b526dcaa",
+      "time": "2026-12-19 16:47:12",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "000100.SZ",
+        "Impact bullish"
+      ],
+      "text": "【TCL says AI applications generated more than 2.5 bln yuan in cumulative benefits over three years; deployed more than 10,000 AI agents】TCL said on Dec. 18 that it had deployed more than 10,000 AI agents, with AI penetration across end-to-end processes above 30%, trained about 2,000 AI professionals and token usage in 2026 set to exceed 140 tln. AI applications generated more than 2.5 bln yuan in cumulative benefits from 2023 to 2025; full-year 2026 benefits are expected to reach 2 bln yuan."
+    },
     {
       "id": "5291607",
       "time": "2026-12-19 16:43:41",
@@ -68230,16 +68242,6 @@
         "其他"
       ],
       "text": "【安徽釋出暴雪藍色預警】安徽省氣象臺12月12日17時00分發布暴雪藍色預警。預計今天晚上到明天白天，阜陽、亳州、淮北市、宿州和蚌埠北部等地降雪量將超過5毫米，區域性超過10毫米。"
-    },
-    {
-      "id": "mkt:01a2696e-d394-7aad-9965-8a64a3d5205e",
-      "time": "2026-12-12 16:46:40",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【China's NHSA: Medical-service revenue share at healthcare institutions continues to rise】China has continued to adjust medical-service prices in recent years, with the sector's revenue share at healthcare institutions rising to 33.5%. Prices increased notably for labor-intensive services including surgery, nursing, rehabilitation, traditional Chinese medicine, pediatrics and geriatrics, while diagnostic and laboratory test prices were cut. The adjustments supported sustainable development at public hospitals while keeping the overall burden on patients stable and within the capacity of the national medical insurance fund."
     }
   ]
 }
