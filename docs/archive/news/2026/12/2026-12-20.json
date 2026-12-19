@@ -1,7 +1,17 @@
 {
   "date": "2026-12-20",
-  "count": 63,
+  "count": 64,
   "items": [
+    {
+      "id": "mkt:01a28fba-08c2-7449-ba13-4ded1ad5eda3",
+      "time": "2026-12-20 03:14:23",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【French media: Vehicle carrying presidential security detail members suspected of fatally striking pedestrian】A government vehicle carrying two members of French President Emmanuel Macron’s security detail allegedly struck and killed a pedestrian in Yvelines, west of Paris, on the evening of the 18th, French media reported on the 19th. Prosecutors have opened an investigation."
+    },
     {
       "id": "mkt:01a28fb1-6aca-7449-ba13-413606598293",
       "time": "2026-12-20 03:04:58",
