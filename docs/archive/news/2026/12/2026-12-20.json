@@ -1,7 +1,15 @@
 {
   "date": "2026-12-20",
-  "count": 47,
+  "count": 48,
   "items": [
+    {
+      "id": "mkt:01a28f8a-64c1-7449-ba13-0c3b8718c14b",
+      "time": "2026-12-20 02:22:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "French foreign minister arrives in Israel, market sources say."
+    },
     {
       "id": "mkt:01a28f85-461e-7449-ba13-06ffd7a1e59c",
       "time": "2026-12-20 02:16:45",

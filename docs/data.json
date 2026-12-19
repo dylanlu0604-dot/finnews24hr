@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-20 02:20:39",
+  "updated": "2026-12-20 02:24:21",
   "count": 7654,
   "items": [
+    {
+      "id": "mkt:01a28f8a-64c1-7449-ba13-0c3b8718c14b",
+      "time": "2026-12-20 02:22:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "French foreign minister arrives in Israel, market sources say."
+    },
     {
       "id": "mkt:01a28f85-461e-7449-ba13-06ffd7a1e59c",
       "time": "2026-12-20 02:16:45",
@@ -68476,14 +68484,6 @@
         "MKT News"
       ],
       "text": "U.S. ambassador to Israel: I don’t expect a fundamental shift in U.S. policy toward Gaza, Hezbollah or Iran. Israel must defend itself."
-    },
-    {
-      "id": "5276108",
-      "time": "2026-12-13 02:20:42",
-      "tags": [
-        "其他"
-      ],
-      "text": "微軟：在受影響使用者監測並確認後，我們已確認Microsoft 365桌面客戶端的登入問題已解決。"
     }
   ]
 }
