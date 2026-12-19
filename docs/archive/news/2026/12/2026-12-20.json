@@ -1,7 +1,278 @@
 {
   "date": "2026-12-20",
-  "count": 65,
+  "count": 96,
   "items": [
+    {
+      "id": "mkt:01a29019-59d0-7449-ba13-b19f05151c1e",
+      "time": "2026-12-20 04:58:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Trump says White House transparency task force found more sensitive files, will accelerate declassification and release】Trump said a White House transparency task force had found more evidence that U.S. intelligence and law enforcement agencies were illegally weaponized against him and his supporters, as well as records concerning threats to U.S. elections, alleged cover-ups related to the pandemic, and government waste, fraud and abuse. The task force recently found highly sensitive files that should be made public, he said. A request pending at the National Archives concerns Obama’s role in what Trump called the “Russia hoax.” Trump said his legal team, led by Will Scharf, would work through the holidays to declassify the files and prepare them for release in the coming weeks. He also asked John Solomon and his team to continue working through Jan. 28, 2027, to complete their work."
+    },
+    {
+      "id": "5291862",
+      "time": "2026-12-20 04:57:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普稱白宮透明度工作組發現“極其敏感”檔案，要求所羅門留任至2027年1月】美國總統特朗普表示，白宮政府透明度特別工作組持續揭露證據，證明情報與執法機構對他本人及其支持者實施了非法“武器化”，並涉及對選舉的威脅、新冠掩蓋以及政府內部的浪費、欺詐與濫用。他稱，該工作組最近找到了一些極其敏感、必須公之於眾的檔案。特朗普還稱，國家檔案館有一項重要請求待處理，涉及前總統奧巴馬在“通俄門騙局”中的作用。他表示，由其法律團隊負責人威爾·沙夫牽頭的團隊將在假期期間推進解密，爭取在未來幾周內準備釋出。為此，特朗普稱已要求約翰·所羅門及其團隊留任至2027年1月28日，以妥善完成相關工作。"
+    },
+    {
+      "id": "5291861",
+      "time": "2026-12-20 04:56:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：法律團隊正努力爭取公佈“敏感”檔案。"
+    },
+    {
+      "id": "mkt:01a29016-d6d1-7449-ba13-ac8eb6bcdd2f",
+      "time": "2026-12-20 04:55:45",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump said he has asked John Solomon and his team to remain in their roles through Jan. 28, 2027."
+    },
+    {
+      "id": "5291860",
+      "time": "2026-12-20 04:55:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：已要求約翰·所羅門及其團隊留任至2027年1月28日。"
+    },
+    {
+      "id": "5291859",
+      "time": "2026-12-20 04:55:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "【葉門胡塞武裝對沙特吉達港等地發出襲擊警告】當地時間19日晚，葉門胡塞武裝發表宣告稱，沙特吉達港以及沙特在紅海沿岸的所有港口都將成為胡塞武裝的打擊目標，以回應沙特方面對葉門拉斯伊薩港的襲擊。宣告警告上述港口的工作人員、僱員以及附近人員立即撤離，並遠離相關區域。同時，呼籲所有航運公司立即將船舶撤出上述港口。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a29014-4a9a-7449-ba13-a5689321e9fe",
+      "time": "2026-12-20 04:52:58",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Copper",
+        "AAL.L"
+      ],
+      "text": "Anglo American will assess the impact on copper production and costs at Los Bronces."
+    },
+    {
+      "id": "mkt:01a29013-ee17-7449-ba13-987f36eadbe9",
+      "time": "2026-12-20 04:52:34",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "AAL.L",
+        "Impact bearish"
+      ],
+      "text": "Anglo American is deploying additional resources to contain emissions issues at its Los Bronces mine."
+    },
+    {
+      "id": "mkt:01a29013-adbc-7449-ba13-912a164e3749",
+      "time": "2026-12-20 04:52:18",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Market Regions",
+        "Emerging Markets",
+        "Copper",
+        "Impact bullish",
+        "AAL.L",
+        "Impact bearish"
+      ],
+      "text": "Anglo American has suspended operations at Chile’s Los Bronces copper mine for 10 days amid severe operating conditions caused by record snowfall and water levels."
+    },
+    {
+      "id": "5291858",
+      "time": "2026-12-20 04:51:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "土耳其外長：（就歐盟“歐洲製造”規則）我們已表達立場，認為土耳其不應受到歐洲這些新保護主義法律法規的影響。這實際上可能引發地緣戰略斷裂。"
+    },
+    {
+      "id": "mkt:01a2900a-2ecf-7449-ba13-8bc905bd7789",
+      "time": "2026-12-20 04:41:55",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "【Saudi-led coalition says it struck Houthi-controlled port in Yemen】The Saudi-led coalition struck Yemen’s Houthi-controlled Ras Isa port and acted against three ships it said were smuggling critical resources to the port, coalition spokesman Turki al-Maliki said. The vessels entered Yemeni territorial waters without authorization, violating the UN Verification and Inspection Mechanism, he said, adding that the coalition would act against any unauthorized vessels entering Yemeni ports. Saudi-Houthi attacks and fighting between Houthi forces and Saudi-backed Yemeni government troops have recently intensified."
+    },
+    {
+      "id": "mkt:01a29008-90c3-7449-ba13-803dfad3c3ff",
+      "time": "2026-12-20 04:40:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi broadcaster Al Hadath reported that Israeli police used water cannon and stun grenades to disperse protesters blocking Tel Aviv’s Ayalon Highway. Six police officers were injured."
+    },
+    {
+      "id": "mkt:01a28ff6-bc78-7449-ba13-7ff61317cc14",
+      "time": "2026-12-20 04:20:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UAE President congratulated Eisenkot on becoming Israel’s new prime minister during a phone call, the Emirates News Agency reported."
+    },
+    {
+      "id": "5291857",
+      "time": "2026-12-20 04:19:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿聯酋總統祝賀艾森科特出任以色列新任總理。"
+    },
+    {
+      "id": "5291856",
+      "time": "2026-12-20 04:18:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿聯酋總統與以色列總理在電話中討論雙邊關係。"
+    },
+    {
+      "id": "mkt:01a28ff4-bd47-7449-ba13-71baa3032a06",
+      "time": "2026-12-20 04:18:30",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The UAE president and Israeli prime minister discussed bilateral ties in a phone call, the UAE state news agency reported."
+    },
+    {
+      "id": "mkt:01a28ff4-5279-7449-ba13-6983bc1c60ba",
+      "time": "2026-12-20 04:18:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UAE President speaks by phone with Israel’s new Prime Minister Eisenkot, the Emirates News Agency reports."
+    },
+    {
+      "id": "5291855",
+      "time": "2026-12-20 04:17:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿聯酋總統與以色列新任總理艾森科特通電話。"
+    },
+    {
+      "id": "5291854",
+      "time": "2026-12-20 04:16:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "訊息人士：巴西燃料分銷商Raízen將於下週初公佈負責其分銷部門出售業務的銀行。"
+    },
+    {
+      "id": "5291853",
+      "time": "2026-12-20 04:15:48",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "訊息人士：巴西燃料分銷商Raizen擬聘請Moelis和花旗集團負責其燃料分銷部門的出售事宜。"
+    },
+    {
+      "id": "5291852",
+      "time": "2026-12-20 04:09:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯別爾哥羅德州行動指揮部：一架FPV無人機襲擊該州一輛汽車，造成一名平民死亡。"
+    },
+    {
+      "id": "5291851",
+      "time": "2026-12-20 04:06:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "英美資源集團：此次停產涉及Los Bronces銅礦的運營。"
+    },
+    {
+      "id": "5291850",
+      "time": "2026-12-20 04:05:06",
+      "tags": [
+        "公司"
+      ],
+      "text": "英美資源集團：暫停智利銅礦的運營10天，與環境監管機構保持一致，致力於確保各項安全措施有效實施，將評估對銅產量和成本的影響。"
+    },
+    {
+      "id": "5291849",
+      "time": "2026-12-20 04:01:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "約旦政府通訊大臣表示，約旦教堂致命襲擊案的兇手將於今晚被處決。"
+    },
+    {
+      "id": "mkt:01a28fe4-2dea-7449-ba13-61dd97c51ce4",
+      "time": "2026-12-20 04:00:24",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "【Trump's 50% auto tariff threat pressures Canada's industry as deadline nears】The White House has remained largely silent on whether it will implement Trump's threat to impose 50% tariffs on Canadian cars and trucks, as the United States and Canada approach a possible new escalation on Jan. 1. Talks to ease trade tensions came close to a deal in August but collapsed shortly before a U.S.-set deadline, after which both sides raised tariffs. Trump later threatened to double the nominal tariff rate on Canadian-made vehicles to 50%, effective Jan. 1. Months of negotiations have yet to produce an agreement, and it remains unclear whether a deal can be reached in the next two weeks. Canadian Prime Minister Mark Carney said this week the sides were very close to an agreement and he expected to keep working through the holidays, though officials have made similar remarks before. U.S. Ambassador to Canada Pete Hoekstra urged Canada to take Trump's threat very seriously. U.S. Trade Representative Greer declined to clarify whether the tariffs would take effect on schedule."
+    },
+    {
+      "id": "5291848",
+      "time": "2026-12-20 03:59:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國副總統萬斯：共和黨人不能再對企業界如此輕易妥協。"
+    },
+    {
+      "id": "5291847",
+      "time": "2026-12-20 03:44:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍：防空部隊攔截並摧毀了一架胡塞民兵向利雅得地區發射的無人機。"
+    },
+    {
+      "id": "5291846",
+      "time": "2026-12-20 03:43:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國副總統萬斯：如果想想美國總統特朗普當選美國總統時所代表的意義，那不僅僅是政府的更迭，而是政權的更替。"
+    },
+    {
+      "id": "mkt:01a28fd3-61b2-7449-ba13-5bd845456d3f",
+      "time": "2026-12-20 03:42:04",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Saudi-led coalition said it intercepted and destroyed cruise missiles and drones launched by Yemen’s Houthi militia toward the Riyadh region."
+    },
+    {
+      "id": "5291845",
+      "time": "2026-12-20 03:41:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍：攔截並摧毀了葉門胡塞武裝向利雅得地區發射的巡航導彈。"
+    },
+    {
+      "id": "mkt:01a28fce-900d-7449-ba13-57e5020860ee",
+      "time": "2026-12-20 03:36:48",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraq's cabinet postponed a vote on the Kurdistan Region's budget allocation until Saturday."
+    },
     {
       "id": "5291844",
       "time": "2026-12-20 03:16:15",
