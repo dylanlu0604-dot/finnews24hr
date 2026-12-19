@@ -1,7 +1,17 @@
 {
   "date": "2026-12-20",
-  "count": 100,
+  "count": 101,
   "items": [
+    {
+      "id": "mkt:01a29041-4709-7449-ba13-d7bc97b4da6f",
+      "time": "2026-12-20 05:42:06",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "EMSC reports a magnitude 5.7 earthquake in Armenia."
+    },
     {
       "id": "5291863",
       "time": "2026-12-20 05:33:29",
