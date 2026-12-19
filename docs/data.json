@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-19 16:34:09",
-  "count": 7640,
+  "updated": "2026-12-19 16:37:56",
+  "count": 7637,
   "items": [
+    {
+      "id": "mkt:01a28d71-35fd-7449-ba10-153facbde373",
+      "time": "2026-12-19 16:35:36",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Hangzhou issues blue snowstorm alert for urban districts】Hangzhou’s meteorological observatory issued a blue snowstorm alert for the city’s main urban districts at 4:10 p.m. on Dec. 19, 2026. Cold air is expected to bring sleet or snow to all subdistricts in Xihu, Gongshu, Binjiang and Shangcheng districts from this evening through tonight. Snow depth could reach 3-5 cm in the Xihu scenic area and mountainous parts of Xihu district, and about 1 cm elsewhere. Lows are forecast at 0 to -2°C, with icy conditions possible after the snow."
+    },
+    {
+      "id": "5291604",
+      "time": "2026-12-19 16:35:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "【杭州釋出主城區暴雪藍色預警】杭州市氣象臺2026年12月19日16時10分發布主城區暴雪藍色預警訊號：受冷空氣影響，預計今天傍晚到夜裡西湖區、拱墅區、濱江區、上城區全部街道有雨夾雪或雪，西湖景區、西湖區山區最大積雪深度3-5釐米，其他地區1釐米左右，最低氣溫0到-2℃，雪後有冰凍，請各有關方面做好防雪防凍準備工作。"
+    },
+    {
+      "id": "5291603",
+      "time": "2026-12-19 16:33:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "【日本建議改稱65至74歲人群為“成熟一代”】針對此前被劃為“前期高齡者”的65至74歲人群，日本厚生勞動大臣的諮詢機構社會保障審議會醫療保險工作小組於17日提出建議，可將這一群體改稱“持續活躍一代”或“成熟一代”等。此舉旨在讓人們“以更積極的態度看待高齡期”。 該建議指出，過去20年間，“高齡者”的形象已發生巨大變化。因此，不應僅憑年齡一概而論地將其劃定為“步入老年的起點”，而應重新審視其定位。 該建議強調：“不應僅關注年齡，而應著眼於每個人的具體特徵與狀況，重新審視相關制度。”（參考訊息）"
+    },
     {
       "id": "5291602",
       "time": "2026-12-19 16:31:03",
@@ -68188,65 +68214,6 @@
         "其他"
       ],
       "text": "【國家醫保局：醫療機構醫療服務收入佔比持續提升】記者從今天（12日）召開的2026年全國醫療保障工作會議上獲悉，近年來，我國持續最佳化調整醫療服務價格，全國醫療服務價格持續合理增長，醫療機構醫療服務收入佔比持續提升。手術、護理、康復、中醫、兒科、老年科等技術勞務為主的專案價格漲幅明顯，檢查檢驗專案價格有所下調，醫療服務收入佔比提升至33.5%。全國醫療服務價格調整呈現穩中有進的整體趨勢，在確保群眾負擔總體穩定、醫保基金可承受的前提下，有力支援了公立醫療機構健康可持續發展。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a26966-66af-7aad-9965-787ee9f86a5f",
-      "time": "2026-12-12 16:37:28",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "【Power and water cut in Serbian area hit by explosion】The Barič area on the outskirts of Belgrade is without power and water following an explosion on Dec. 12. Serbia’s gas company has suspended supplies to the blast site and surrounding areas as a safety precaution."
-    },
-    {
-      "id": "5275763",
-      "time": "2026-12-12 16:36:45",
-      "tags": [
-        "公司"
-      ],
-      "text": "【塞爾維亞爆炸地區已斷電停水】受今天（12月12日）發生的爆炸事故影響，目前塞爾維亞首都貝爾格萊德郊區巴里奇地區已斷電停水。塞爾維亞天然氣公司出於安全考慮，已暫停向爆炸及周邊區域供應天然氣。（CCTV國際時訊）"
-    },
-    {
-      "id": "mkt:01a26965-2f31-7aad-9965-72a52d61d82c",
-      "time": "2026-12-12 16:36:08",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "【Chuantou Energy subsidiary's power monitoring system supports Malaysia rail line launch】Malaysia's East Coast Rail Link Phase 1 began commercial operations on Dec. 12. A power monitoring system developed by Chuantou Energy subsidiary Jiaotong Guangmang will support power dispatch and safety across the line."
-    },
-    {
-      "id": "5275762",
-      "time": "2026-12-12 16:34:46",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【全日空因系統故障暫停部分服務，正在調查是否遭遇網路攻擊】全日空12日表示，因系統故障，自當天上午起暫停了與會員資訊相關的線上機票預訂等部分服務，目前正在調查是否存在網路攻擊。ANA里程俱樂部的會員專用頁面無法使用。登入狀態下的新機票預訂、預訂變更與確認、值機等服務已暫停。未登入狀態下的預訂等仍可進行。與會員資訊相關的特典機票等新預訂的電話接收也已停止。報道指出，該航空公司運營方面沒有受到重大影響，恢復的時間尚未確定。"
-    },
-    {
-      "id": "mkt:01a26963-6c6b-7aad-9965-6951f288fd34",
-      "time": "2026-12-12 16:34:13",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "9202.T",
-        "Impact bearish"
-      ],
-      "text": "【ANA suspends some services after system failure, probes possible cyberattack】ANA suspended some services tied to member information from the morning of the 12th after a system failure and is investigating a possible cyberattack, Nikkei reported. The ANA Mileage Club members-only site is unavailable, and logged-in users cannot make or change bookings, check reservations or check in. Bookings without logging in remain available. ANA has also stopped taking phone bookings for new award tickets linked to member accounts. Operations have not been materially affected; the timing of service restoration is unknown."
-    },
-    {
-      "id": "5275761",
-      "time": "2026-12-12 16:34:12",
-      "tags": [
-        "其他"
-      ],
-      "text": "【2026中國國際旅遊交易會在海南舉辦】由文化和旅遊部主辦的2026中國國際旅遊交易會12月12日在海南國際會展中心舉辦，吸引來自60餘個國家和地區的700餘名旅行商參加。 本屆交易會以“你好！中國”為主題，展覽面積約6.5萬平方米，設定入境旅遊展區、旅遊資源展區、境內展區、陽光海南展區、境外展區，重點展示入境旅遊便利化最新成果、特色文化旅遊創意產品和全球優質旅遊目的地資源等。 交易會將持續至12月14日。其間，還將配套舉辦入境旅遊主題研討和專題推介會等活動。（新華社）"
     }
   ]
 }
