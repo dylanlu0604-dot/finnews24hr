@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-20 02:13:14",
-  "count": 7652,
+  "updated": "2026-12-20 02:16:56",
+  "count": 7654,
   "items": [
+    {
+      "id": "mkt:01a28f84-b4fc-7449-ba12-ff84ea566b72",
+      "time": "2026-12-20 02:16:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "A Saudi-led coalition spokesman said three vessels carrying strategic resources to Houthi-controlled Ras Isa port were intercepted after entering Yemeni territorial waters without authorization, in violation of the UN Verification and Inspection Mechanism."
+    },
+    {
+      "id": "5291795",
+      "time": "2026-12-20 02:15:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍：處置了三艘船隻，這些船隻正向處於胡塞武裝控制下的拉斯伊薩港運輸重要資源。這三艘船未經入境許可進入葉門領海，違反了聯合國核查與檢查機制。"
+    },
+    {
+      "id": "5291794",
+      "time": "2026-12-20 02:14:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍：襲擊了胡塞武裝使用的葉門拉薩伊薩港。"
+    },
     {
       "id": "5291791",
       "time": "2026-12-20 02:11:53",
@@ -68458,14 +68482,6 @@
         "國際"
       ],
       "text": "記者：你看到昨天俄羅斯在烏克蘭襲擊民用巴士的報道了嗎？\n\n特朗普：我看到了，是的。我們希望這一切都結束。俄烏衝突必須停止。"
-    },
-    {
-      "id": "5276104",
-      "time": "2026-12-13 02:14:35",
-      "tags": [
-        "其他"
-      ],
-      "text": "OpenAI核心產品負責人：我們確實從未見過一款模型的採用速度如此迅猛；流量本該到峰值回落，卻仍在持續走高。GPT‑6.3 Astra 在各訂閱方案的預設模式與高速模式下響應速度均略有下降，我們正在快速調配大量算力進行修復。API 端暫無異常。"
     }
   ]
 }
