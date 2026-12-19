@@ -1,7 +1,15 @@
 {
   "date": "2026-12-20",
-  "count": 51,
+  "count": 52,
   "items": [
+    {
+      "id": "mkt:01a28f9c-6f1a-7449-ba13-1eab5e103378",
+      "time": "2026-12-20 02:42:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Wall Street Journal reports that the U.S. military struck a suspected drug-smuggling vessel off the coast of South America late Friday, with three people surviving."
+    },
     {
       "id": "5291814",
       "time": "2026-12-20 02:34:58",
