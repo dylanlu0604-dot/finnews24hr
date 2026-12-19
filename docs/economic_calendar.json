@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 11:21:51",
+  "updated": "2026-12-19 15:55:33",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
@@ -22,7 +22,7 @@
       "dates": [
         {
           "date": "2026-12-14",
-          "count": 33,
+          "count": 31,
           "events": [
             {
               "id": "capital:1195428",
@@ -313,122 +313,6 @@
               ],
               "history_status": "cached",
               "history_checked_at": "2026-12-15 10:43:00"
-            },
-            {
-              "id": "capital:1185430",
-              "fid": "1185430",
-              "interval": "this_week",
-              "date": "2026-12-14",
-              "time": "00:00",
-              "datetime": "2026-12-14 00:00:00",
-              "display_time": "12/14 00:00",
-              "country": "中國",
-              "title": "中國11月全社會用電量(億千瓦時)",
-              "importance": 2,
-              "previous": "8709",
-              "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
-              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1185430",
-              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-              "history": [
-                {
-                  "date": "11/23",
-                  "actual": "8709",
-                  "forecast": "-",
-                  "previous": "8997"
-                },
-                {
-                  "date": "10/21",
-                  "actual": "8997",
-                  "forecast": "-",
-                  "previous": "10332"
-                },
-                {
-                  "date": "09/20",
-                  "actual": "10332",
-                  "forecast": "-",
-                  "previous": "10400"
-                },
-                {
-                  "date": "08/21",
-                  "actual": "10400",
-                  "forecast": "-",
-                  "previous": "8981"
-                },
-                {
-                  "date": "07/15",
-                  "actual": "8981",
-                  "forecast": "-",
-                  "previous": "8671"
-                },
-                {
-                  "date": "06/18",
-                  "actual": "8671",
-                  "forecast": "-",
-                  "previous": "8205"
-                }
-              ],
-              "history_status": "cached",
-              "history_checked_at": "2026-12-06 00:03:23"
-            },
-            {
-              "id": "capital:1185431",
-              "fid": "1185431",
-              "interval": "this_week",
-              "date": "2026-12-14",
-              "time": "00:00",
-              "datetime": "2026-12-14 00:00:00",
-              "display_time": "12/14 00:00",
-              "country": "中國",
-              "title": "中國11月全社會用電量同比",
-              "importance": 3,
-              "previous": "1.6 %",
-              "forecast": "-- %",
-              "actual": "-- %",
-              "actual_released": true,
-              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1185431",
-              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-              "history": [
-                {
-                  "date": "11/23",
-                  "actual": "1.6",
-                  "forecast": "-",
-                  "previous": "1.2"
-                },
-                {
-                  "date": "10/21",
-                  "actual": "1.2",
-                  "forecast": "-",
-                  "previous": "1.7"
-                },
-                {
-                  "date": "09/20",
-                  "actual": "1.7",
-                  "forecast": "-",
-                  "previous": "1.7"
-                },
-                {
-                  "date": "08/21",
-                  "actual": "1.7",
-                  "forecast": "-",
-                  "previous": "3.7"
-                },
-                {
-                  "date": "07/15",
-                  "actual": "3.7",
-                  "forecast": "-",
-                  "previous": "6.9"
-                },
-                {
-                  "date": "06/18",
-                  "actual": "6.9",
-                  "forecast": "-",
-                  "previous": "6"
-                }
-              ],
-              "history_status": "cached",
-              "history_checked_at": "2026-12-06 00:03:23"
             },
             {
               "id": "capital:1179560",
@@ -18395,8 +18279,124 @@
         },
         {
           "date": "2026-12-19",
-          "count": 3,
+          "count": 5,
           "events": [
+            {
+              "id": "capital:1185430",
+              "fid": "1185430",
+              "interval": "this_week",
+              "date": "2026-12-19",
+              "time": "00:00",
+              "datetime": "2026-12-19 00:00:00",
+              "display_time": "12/19 00:00",
+              "country": "中國",
+              "title": "中國11月全社會用電量(億千瓦時)",
+              "importance": 2,
+              "previous": "8709",
+              "forecast": "--",
+              "actual": "8720",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1185430",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "11/23",
+                  "actual": "8709",
+                  "forecast": "-",
+                  "previous": "8997"
+                },
+                {
+                  "date": "10/21",
+                  "actual": "8997",
+                  "forecast": "-",
+                  "previous": "10332"
+                },
+                {
+                  "date": "09/20",
+                  "actual": "10332",
+                  "forecast": "-",
+                  "previous": "10400"
+                },
+                {
+                  "date": "08/21",
+                  "actual": "10400",
+                  "forecast": "-",
+                  "previous": "8981"
+                },
+                {
+                  "date": "07/15",
+                  "actual": "8981",
+                  "forecast": "-",
+                  "previous": "8671"
+                },
+                {
+                  "date": "06/18",
+                  "actual": "8671",
+                  "forecast": "-",
+                  "previous": "8205"
+                }
+              ],
+              "history_status": "cached",
+              "history_checked_at": "2026-12-06 00:03:23"
+            },
+            {
+              "id": "capital:1185431",
+              "fid": "1185431",
+              "interval": "this_week",
+              "date": "2026-12-19",
+              "time": "00:00",
+              "datetime": "2026-12-19 00:00:00",
+              "display_time": "12/19 00:00",
+              "country": "中國",
+              "title": "中國11月全社會用電量同比",
+              "importance": 3,
+              "previous": "1.6 %",
+              "forecast": "-- %",
+              "actual": "4.3 %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1185431",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "11/23",
+                  "actual": "1.6",
+                  "forecast": "-",
+                  "previous": "1.2"
+                },
+                {
+                  "date": "10/21",
+                  "actual": "1.2",
+                  "forecast": "-",
+                  "previous": "1.7"
+                },
+                {
+                  "date": "09/20",
+                  "actual": "1.7",
+                  "forecast": "-",
+                  "previous": "1.7"
+                },
+                {
+                  "date": "08/21",
+                  "actual": "1.7",
+                  "forecast": "-",
+                  "previous": "3.7"
+                },
+                {
+                  "date": "07/15",
+                  "actual": "3.7",
+                  "forecast": "-",
+                  "previous": "6.9"
+                },
+                {
+                  "date": "06/18",
+                  "actual": "6.9",
+                  "forecast": "-",
+                  "previous": "6"
+                }
+              ],
+              "history_status": "cached",
+              "history_checked_at": "2026-12-06 00:03:23"
+            },
             {
               "id": "capital:1179754",
               "fid": "1179754",
@@ -26154,122 +26154,6 @@
       ],
       "history_status": "cached",
       "history_checked_at": "2026-12-15 10:43:00"
-    },
-    {
-      "id": "capital:1185430",
-      "fid": "1185430",
-      "interval": "this_week",
-      "date": "2026-12-14",
-      "time": "00:00",
-      "datetime": "2026-12-14 00:00:00",
-      "display_time": "12/14 00:00",
-      "country": "中國",
-      "title": "中國11月全社會用電量(億千瓦時)",
-      "importance": 2,
-      "previous": "8709",
-      "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
-      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1185430",
-      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-      "history": [
-        {
-          "date": "11/23",
-          "actual": "8709",
-          "forecast": "-",
-          "previous": "8997"
-        },
-        {
-          "date": "10/21",
-          "actual": "8997",
-          "forecast": "-",
-          "previous": "10332"
-        },
-        {
-          "date": "09/20",
-          "actual": "10332",
-          "forecast": "-",
-          "previous": "10400"
-        },
-        {
-          "date": "08/21",
-          "actual": "10400",
-          "forecast": "-",
-          "previous": "8981"
-        },
-        {
-          "date": "07/15",
-          "actual": "8981",
-          "forecast": "-",
-          "previous": "8671"
-        },
-        {
-          "date": "06/18",
-          "actual": "8671",
-          "forecast": "-",
-          "previous": "8205"
-        }
-      ],
-      "history_status": "cached",
-      "history_checked_at": "2026-12-06 00:03:23"
-    },
-    {
-      "id": "capital:1185431",
-      "fid": "1185431",
-      "interval": "this_week",
-      "date": "2026-12-14",
-      "time": "00:00",
-      "datetime": "2026-12-14 00:00:00",
-      "display_time": "12/14 00:00",
-      "country": "中國",
-      "title": "中國11月全社會用電量同比",
-      "importance": 3,
-      "previous": "1.6 %",
-      "forecast": "-- %",
-      "actual": "-- %",
-      "actual_released": true,
-      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1185431",
-      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-      "history": [
-        {
-          "date": "11/23",
-          "actual": "1.6",
-          "forecast": "-",
-          "previous": "1.2"
-        },
-        {
-          "date": "10/21",
-          "actual": "1.2",
-          "forecast": "-",
-          "previous": "1.7"
-        },
-        {
-          "date": "09/20",
-          "actual": "1.7",
-          "forecast": "-",
-          "previous": "1.7"
-        },
-        {
-          "date": "08/21",
-          "actual": "1.7",
-          "forecast": "-",
-          "previous": "3.7"
-        },
-        {
-          "date": "07/15",
-          "actual": "3.7",
-          "forecast": "-",
-          "previous": "6.9"
-        },
-        {
-          "date": "06/18",
-          "actual": "6.9",
-          "forecast": "-",
-          "previous": "6"
-        }
-      ],
-      "history_status": "cached",
-      "history_checked_at": "2026-12-06 00:03:23"
     },
     {
       "id": "capital:1179560",
@@ -44207,6 +44091,122 @@
       ],
       "history_status": "cached",
       "history_checked_at": "2026-12-06 00:13:43"
+    },
+    {
+      "id": "capital:1185430",
+      "fid": "1185430",
+      "interval": "this_week",
+      "date": "2026-12-19",
+      "time": "00:00",
+      "datetime": "2026-12-19 00:00:00",
+      "display_time": "12/19 00:00",
+      "country": "中國",
+      "title": "中國11月全社會用電量(億千瓦時)",
+      "importance": 2,
+      "previous": "8709",
+      "forecast": "--",
+      "actual": "8720",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1185430",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "11/23",
+          "actual": "8709",
+          "forecast": "-",
+          "previous": "8997"
+        },
+        {
+          "date": "10/21",
+          "actual": "8997",
+          "forecast": "-",
+          "previous": "10332"
+        },
+        {
+          "date": "09/20",
+          "actual": "10332",
+          "forecast": "-",
+          "previous": "10400"
+        },
+        {
+          "date": "08/21",
+          "actual": "10400",
+          "forecast": "-",
+          "previous": "8981"
+        },
+        {
+          "date": "07/15",
+          "actual": "8981",
+          "forecast": "-",
+          "previous": "8671"
+        },
+        {
+          "date": "06/18",
+          "actual": "8671",
+          "forecast": "-",
+          "previous": "8205"
+        }
+      ],
+      "history_status": "cached",
+      "history_checked_at": "2026-12-06 00:03:23"
+    },
+    {
+      "id": "capital:1185431",
+      "fid": "1185431",
+      "interval": "this_week",
+      "date": "2026-12-19",
+      "time": "00:00",
+      "datetime": "2026-12-19 00:00:00",
+      "display_time": "12/19 00:00",
+      "country": "中國",
+      "title": "中國11月全社會用電量同比",
+      "importance": 3,
+      "previous": "1.6 %",
+      "forecast": "-- %",
+      "actual": "4.3 %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1185431",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "11/23",
+          "actual": "1.6",
+          "forecast": "-",
+          "previous": "1.2"
+        },
+        {
+          "date": "10/21",
+          "actual": "1.2",
+          "forecast": "-",
+          "previous": "1.7"
+        },
+        {
+          "date": "09/20",
+          "actual": "1.7",
+          "forecast": "-",
+          "previous": "1.7"
+        },
+        {
+          "date": "08/21",
+          "actual": "1.7",
+          "forecast": "-",
+          "previous": "3.7"
+        },
+        {
+          "date": "07/15",
+          "actual": "3.7",
+          "forecast": "-",
+          "previous": "6.9"
+        },
+        {
+          "date": "06/18",
+          "actual": "6.9",
+          "forecast": "-",
+          "previous": "6"
+        }
+      ],
+      "history_status": "cached",
+      "history_checked_at": "2026-12-06 00:03:23"
     },
     {
       "id": "capital:1179754",
