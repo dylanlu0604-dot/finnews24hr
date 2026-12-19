@@ -1,7 +1,27 @@
 {
   "date": "2026-12-19",
-  "count": 964,
+  "count": 966,
   "items": [
+    {
+      "id": "mkt:01a28e98-ad58-7449-ba11-dfa9c9f64cc8",
+      "time": "2026-12-19 21:58:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Yemen’s Houthi movement said it had attacked the Al Madaya power plant in Saudi Arabia’s Jizan region for a second time. Saudi Arabia has not confirmed the claim."
+    },
+    {
+      "id": "5291697",
+      "time": "2026-12-19 21:58:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門胡塞武裝稱，第二次襲擊了沙特吉贊地區的 Al Madaya 發電站；沙特方面尚未證實。"
+    },
     {
       "id": "5291696",
       "time": "2026-12-19 21:55:24",
