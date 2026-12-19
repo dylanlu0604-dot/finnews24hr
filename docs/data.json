@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-19 22:30:38",
-  "count": 7640,
+  "updated": "2026-12-19 22:34:21",
+  "count": 7641,
   "items": [
+    {
+      "id": "mkt:01a28eb9-1f95-7449-ba12-1ca3e376fe3b",
+      "time": "2026-12-19 22:33:46",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【SPIC's Dec. 18 power generation hits record 2.43 bln kWh】State Power Investment Corp. (SPIC) said its coal-fired units' operating and load rates reached 90.69% and 70.37%, respectively, on Dec. 16, with daily generation at a record 1.401 bln kWh. Group-wide daily generation hit a record 2.43 bln kWh on Dec. 18. Cumulative heat supply since the start of the winter peak-demand period reached a record 58.67 mln GJ."
+    },
+    {
+      "id": "mkt:01a28eb8-2888-7449-ba12-11049ca99f16",
+      "time": "2026-12-19 22:32:43",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Dreame withdraws from 2027 CES over difficulty adjusting exhibit space】Dreame confirmed on Dec. 19 that it would withdraw from 2027 CES, saying it only needed to showcase cleaning products but could not adjust its exhibit space, leaving cancellation as the only option."
+    },
+    {
+      "id": "5291710",
+      "time": "2026-12-19 22:32:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國家電投集團：12月18日集團全口徑日發電量達24.30億千瓦時 創歷史新高】國家電投集團訊息，國家電投集團全力保障迎峰度冬能源電力供應。12月16日，集團火電板塊煤電機組開機率、負荷率分別達90.69%和70.37%，日發電量達14.01億千瓦時，創歷史新高；12月18日，集團全口徑日發電量達24.30億千瓦時，創歷史新高；迎峰度冬以來，集團累計供熱量5867萬吉焦，再創歷史新高。"
+    },
     {
       "id": "5291709",
       "time": "2026-12-19 22:27:44",
@@ -68308,22 +68336,6 @@
         "國際"
       ],
       "text": "俄羅斯外交部：在貝爾格萊德附近設施發生爆炸後，俄羅斯準備向塞爾維亞提供必要援助。"
-    },
-    {
-      "id": "5275904",
-      "time": "2026-12-12 22:32:33",
-      "tags": [
-        "公司"
-      ],
-      "text": "【中國電信柯瑞文：量子通訊使用者達900萬 將加速“量子+”落地】12月12日，2026量子科技和產業大會在安徽舉辦。中國電信董事長柯瑞文介紹公司在量子領域取得的成果時表示，中國電信釋出了全球首個融合QKD與PQC的分散式密碼體系；打造首個具備超導、光量子雙技術路線優越性的“天衍”量子計算智慧雲平臺；建成了40餘張量子都會網路；量子通訊使用者規模已達900萬。在安徽，中國電信已經建成了覆蓋全省16個城市的江淮量子網。"
-    },
-    {
-      "id": "5275902",
-      "time": "2026-12-12 22:31:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總統澤連斯基：我們需要歐洲人提供更多支援。我們需要他們提供更多，因為美國開始減少援助。我們需要他們提供更多，因為這關係到我們的生存，也關係到他們的生存。"
     }
   ]
 }

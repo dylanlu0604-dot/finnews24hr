@@ -1,7 +1,35 @@
 {
   "date": "2026-12-19",
-  "count": 984,
+  "count": 987,
   "items": [
+    {
+      "id": "mkt:01a28eb9-1f95-7449-ba12-1ca3e376fe3b",
+      "time": "2026-12-19 22:33:46",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【SPIC's Dec. 18 power generation hits record 2.43 bln kWh】State Power Investment Corp. (SPIC) said its coal-fired units' operating and load rates reached 90.69% and 70.37%, respectively, on Dec. 16, with daily generation at a record 1.401 bln kWh. Group-wide daily generation hit a record 2.43 bln kWh on Dec. 18. Cumulative heat supply since the start of the winter peak-demand period reached a record 58.67 mln GJ."
+    },
+    {
+      "id": "mkt:01a28eb8-2888-7449-ba12-11049ca99f16",
+      "time": "2026-12-19 22:32:43",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Dreame withdraws from 2027 CES over difficulty adjusting exhibit space】Dreame confirmed on Dec. 19 that it would withdraw from 2027 CES, saying it only needed to showcase cleaning products but could not adjust its exhibit space, leaving cancellation as the only option."
+    },
+    {
+      "id": "5291710",
+      "time": "2026-12-19 22:32:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國家電投集團：12月18日集團全口徑日發電量達24.30億千瓦時 創歷史新高】國家電投集團訊息，國家電投集團全力保障迎峰度冬能源電力供應。12月16日，集團火電板塊煤電機組開機率、負荷率分別達90.69%和70.37%，日發電量達14.01億千瓦時，創歷史新高；12月18日，集團全口徑日發電量達24.30億千瓦時，創歷史新高；迎峰度冬以來，集團累計供熱量5867萬吉焦，再創歷史新高。"
+    },
     {
       "id": "5291709",
       "time": "2026-12-19 22:27:44",
