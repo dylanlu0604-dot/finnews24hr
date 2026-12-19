@@ -1,7 +1,17 @@
 {
   "date": "2026-12-20",
-  "count": 46,
+  "count": 47,
   "items": [
+    {
+      "id": "mkt:01a28f85-461e-7449-ba13-06ffd7a1e59c",
+      "time": "2026-12-20 02:16:45",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "A Saudi-led coalition spokesman said any vessel attempting to breach the UN Verification and Inspection Mechanism or deliberately enter Yemeni ports without authorization would face action."
+    },
     {
       "id": "mkt:01a28f84-b4fc-7449-ba12-ff84ea566b72",
       "time": "2026-12-20 02:16:08",

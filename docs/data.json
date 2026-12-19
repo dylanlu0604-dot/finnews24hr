@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-20 02:16:56",
+  "updated": "2026-12-20 02:20:39",
   "count": 7654,
   "items": [
+    {
+      "id": "mkt:01a28f85-461e-7449-ba13-06ffd7a1e59c",
+      "time": "2026-12-20 02:16:45",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "A Saudi-led coalition spokesman said any vessel attempting to breach the UN Verification and Inspection Mechanism or deliberately enter Yemeni ports without authorization would face action."
+    },
     {
       "id": "mkt:01a28f84-b4fc-7449-ba12-ff84ea566b72",
       "time": "2026-12-20 02:16:08",
@@ -68474,14 +68484,6 @@
         "其他"
       ],
       "text": "微軟：在受影響使用者監測並確認後，我們已確認Microsoft 365桌面客戶端的登入問題已解決。"
-    },
-    {
-      "id": "5276107",
-      "time": "2026-12-13 02:18:12",
-      "tags": [
-        "國際"
-      ],
-      "text": "記者：你看到昨天俄羅斯在烏克蘭襲擊民用巴士的報道了嗎？\n\n特朗普：我看到了，是的。我們希望這一切都結束。俄烏衝突必須停止。"
     }
   ]
 }
