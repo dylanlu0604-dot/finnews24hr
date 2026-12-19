@@ -1,7 +1,41 @@
 {
   "date": "2026-12-19",
-  "count": 652,
+  "count": 656,
   "items": [
+    {
+      "id": "5291433",
+      "time": "2026-12-19 11:17:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國官員：特朗普與韓國總統李在明重申兩國對造船合作的承諾。"
+    },
+    {
+      "id": "mkt:01a28c4c-ddfa-7449-ba0e-a6ea85e65213",
+      "time": "2026-12-19 11:16:17",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "A South Korean official said President Lee asked Trump to advance discussions on nuclear-powered submarines, nuclear energy and other issues."
+    },
+    {
+      "id": "5291429",
+      "time": "2026-12-19 11:15:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "一名韓國官員表示，韓國總統李在明向美國總統特朗普提出，希望在核動力潛艇、核能等問題上取得進展。"
+    },
+    {
+      "id": "mkt:01a28c4b-7646-7449-ba0e-985e7a0ed43e",
+      "time": "2026-12-19 11:14:45",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "The Netherlands is drawing up a plan to provide maintenance support for Ukraine’s F-16 fleet on Dutch soil, with Woensdrecht Air Base under consideration as a maintenance hub."
+    },
     {
       "id": "5291394",
       "time": "2026-12-19 11:10:46",
