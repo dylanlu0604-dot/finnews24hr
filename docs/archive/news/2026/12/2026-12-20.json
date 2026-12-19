@@ -1,7 +1,25 @@
 {
   "date": "2026-12-20",
-  "count": 58,
+  "count": 60,
   "items": [
+    {
+      "id": "mkt:01a28fa9-1c6c-7449-ba13-36382ed889b3",
+      "time": "2026-12-20 02:55:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "French Prime Minister Sébastien Lecornu said the Rioters Pay bill will be submitted to parliament in February next year. Public funds are limited and should support public services, not pay endlessly for damage caused by rioters; they should bear the costs themselves."
+    },
+    {
+      "id": "mkt:01a28fa8-c937-7449-ba13-2a3119707d6c",
+      "time": "2026-12-20 02:55:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "French Prime Minister Sébastien Lecornu thanked police and gendarmes for protecting the public, saying they had clear instructions to prevent violence, arrest offenders and bring them before the courts. He said businesses must be able to operate and shoppers feel safe, particularly in the final days before Christmas."
+    },
     {
       "id": "mkt:01a28fa5-fa94-7449-ba13-21842ee5d331",
       "time": "2026-12-20 02:52:28",
