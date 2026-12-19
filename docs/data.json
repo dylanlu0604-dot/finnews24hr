@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-19 15:59:19",
+  "updated": "2026-12-19 16:03:10",
   "count": 7643,
   "items": [
+    {
+      "id": "5291595",
+      "time": "2026-12-19 16:01:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國今年麻疹確診病例已超9200例】美國疾病控制和預防中心18日公佈的最新資料顯示，截至17日，美國今年累計報告麻疹確診病例9210例，過去一週新增病例超過1300例，今年病例數已超過去年全年病例數的4倍。 資料顯示，今年以來，美國47個州和地區共報告9191例麻疹病例，另有19例為赴美國際訪客。目前，已有930名患者住院治療。約97%的確診病例未接種過麻疹疫苗或接種情況不明。 2025年全美共報告麻疹病例2289例。今年麻疹相關死亡病例已增至22例，而去年全年為3例。（新華社）"
+    },
+    {
+      "id": "mkt:01a28d50-0cc2-7449-ba0f-f3fef5612e6c",
+      "time": "2026-12-19 15:59:22",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Israeli military raises alert, reinforces West Bank deployment】The Israeli military raised its alert level and reinforced its forces in the West Bank overnight on Dec. 18, citing the Central Command’s latest assessment. The move followed an unusual security alert, a military source said. Some residents of Israeli settlements were told to remain in their communities. The military has not disclosed the incident or nature of the alert and has issued no specific public defense instructions."
+    },
+    {
+      "id": "5291594",
+      "time": "2026-12-19 15:59:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以軍提高約旦河西岸戰備狀態並增派部隊】當地時間12月19日，以色列國防軍發表宣告，證實以軍已於18日夜間提高戰備狀態並向約旦河西岸地區增派部隊。宣告說，以軍中央司令部根據最新局勢評估，作出上述部署。目前，以色列安全部隊正在約旦河西岸開展軍事行動，以軍同時與當地以色列猶太人定居點的安全官員保持溝通。宣告表示，軍方尚未向公眾釋出具體防禦指令，並呼籲民眾不要傳播未經證實的非官方訊息。另據一名以色列軍方訊息人士透露，以軍此前曾收到異常安全警報，之後在約旦河西岸擴大部署部隊，部分以色列猶太人定居點居民已接到不要離開所在社群的指示。但截至目前，以軍尚未披露引發此次警報的具體事件或警報性質。"
+    },
     {
       "id": "5291593",
       "time": "2026-12-19 15:57:17",
@@ -68255,38 +68279,6 @@
         "其他"
       ],
       "text": "【受雨雪降溫影響，秦嶺峪口實施封閉管理，多景區臨時閉園】新一輪雨雪降溫天氣來襲，陝西西安長安、臨潼、鄠邑、藍田等區縣12月11日晚啟動封山控峪，管控期限持續至本輪天氣過程結束。除公務、救護、搶險等應急人員和車輛外，其他無關人員、車輛禁止進入山區。受天氣影響，太平國家森林公園、終南山南五臺、翠華山等山嶽景區釋出臨時閉園通知，從12月12日起暫停開放，已購票遊客可在原渠道全額退票。陝西省氣象臺訊息，12月12日至15日，陝西全省大部將迎來新一輪雨雪降溫天氣，最強時段為14日。"
-    },
-    {
-      "id": "mkt:01a26944-ebfe-7aad-9965-41a8ed6aa955",
-      "time": "2026-12-12 16:00:54",
-      "tags": [
-        "MKT News",
-        "Star Stocks",
-        "Tesla",
-        "Market Regions",
-        "Emerging Markets",
-        "Market Themes",
-        "Magnificent 7",
-        "TSLA.O",
-        "Impact bullish"
-      ],
-      "text": "Tesla’s supervised FSD is coming to South America, with launches planned soon in Chile, Colombia, Uruguay and Argentina."
-    },
-    {
-      "id": "5275751",
-      "time": "2026-12-12 16:00:12",
-      "tags": [
-        "公司"
-      ],
-      "text": "【長春經銀川至芒市航線開通 搭建東北通往滇西空中走廊】12月12日，長龍航空GJ8019航班搭載150餘名旅客從銀川河東國際機場起飛奔赴雲南省德宏傣族景頗族自治州首府芒市，標誌著長春-銀川-芒市往返航線正式首航。寧夏機場公司攜手長龍航空舉辦首航儀式，為順利通航保駕護航，寧夏聯通東北與滇西地區再添便捷空中走廊。（中國新聞網）"
-    },
-    {
-      "id": "5275750",
-      "time": "2026-12-12 15:59:47",
-      "tags": [
-        "其他"
-      ],
-      "text": "特斯拉：特斯拉FSD監督版登陸南美洲，該功能將很快在智利、哥倫比亞、烏拉圭和阿根廷推出。"
     }
   ]
 }
