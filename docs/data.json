@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-19 22:23:09",
-  "count": 7636,
+  "updated": "2026-12-19 22:26:54",
+  "count": 7638,
   "items": [
+    {
+      "id": "5291707",
+      "time": "2026-12-19 22:26:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國建成世界最大規模強流質子超導直線加速器】從中國科學院近代物理研究所獲悉，由該所承擔建設的國家重大科技基礎設施——加速器驅動嬗變研究裝置(CiADS)近日迎來里程碑節點，其超導直線加速器順利實現4K液氦低溫下真空全線貫通，標誌著世界上最大規模的強流質子超導直線加速器建成。CiADS超導直線加速器本次全線真空貫通，加速器所有超導加速單元、束流管道、配套泵組與測量裝置完成精準對接，整體達到超高真空低溫執行指標，是中國在大型超導加速器研製領域自主創新的又一標誌性成果。（中新網）"
+    },
+    {
+      "id": "mkt:01a28eb1-ffc9-7449-ba12-02d389a7c64b",
+      "time": "2026-12-19 22:25:59",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China completes world's largest high-intensity proton superconducting linear accelerator】The Chinese Academy of Sciences' Institute of Modern Physics said the superconducting linear accelerator at the Accelerator-Driven Transmutation Research Facility (CiADS), a major national science project, has achieved full-line vacuum integrity at 4K using liquid helium, marking its completion. The facility is the world's largest high-intensity proton superconducting linear accelerator."
+    },
+    {
+      "id": "5291706",
+      "time": "2026-12-19 22:23:27",
+      "tags": [
+        "行業",
+        "公司",
+        "觀點"
+      ],
+      "text": "【北京人形稱對Astra沒那麼焦慮，明年有望實現具身智慧GPT時刻】臨近年底，OpenAI釋出的GPT-6.3 Astra再次在機器人領域引起激烈討論：通用大模型的能力最終是否會“吃掉”具身智慧。 這距離上一次GPT-6帶來的震動，僅僅過去三個多月。Astra的衝擊，也成為今年多家企業生態大會上的熱門話題。 12月19日，在北京人形機器人創新中心有限公司（下稱“北京人形”）全球生態夥伴大會上，該公司總經理熊友軍在接受採訪時表示，Astra展現了自主規劃和決策的能力，代表了一種新正規化，但部分指標測評效果也不太好，具身智慧企業要抓住資料、運動控制等優勢。 也因此，熊友軍稱：“沒有那麼焦慮。” 北京人形CTO唐劍則表示，雖然Astra給行業帶來了很大的壓力，但同時他們看到了具身智慧GPT時刻的曙光。他認為，2027年有望實現具身智慧的GPT時刻。（一財）"
+    },
     {
       "id": "5291705",
       "time": "2026-12-19 22:21:07",
@@ -68279,14 +68307,6 @@
         "國際"
       ],
       "text": "印度表示，從1月1日起，像WhatsApp這樣的即時通訊應用只有在與手機SIM卡繫結的情況下，才能新增賬戶。"
-    },
-    {
-      "id": "5275896",
-      "time": "2026-12-12 22:23:40",
-      "tags": [
-        "其他"
-      ],
-      "text": "維珍大西洋航空稱約100名客戶受到支付資料洩露事件影響。"
     }
   ]
 }
