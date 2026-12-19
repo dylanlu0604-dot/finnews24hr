@@ -1,7 +1,34 @@
 {
-  "updated": "2026-12-19 22:11:42",
+  "updated": "2026-12-19 22:15:25",
   "count": 7636,
   "items": [
+    {
+      "id": "mkt:01a28ea6-8f80-7449-ba11-f3e32305f4f2",
+      "time": "2026-12-19 22:13:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Yemen’s Houthis say they have uncovered a spy network working for Saudi Arabia."
+    },
+    {
+      "id": "5291704",
+      "time": "2026-12-19 22:12:44",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【美國財政部解除對六家公司及九艘油輪的制裁】美國財政部已解除對六家公司和九艘油輪的制裁。這些實體此前被指與一個走私網路有關，該網路涉嫌將伊朗石油偽裝成伊拉克原油進行走私。根據當地時間週五宣佈的決定，總部位於迪拜的“巴比倫航運公司”（Babylon Navigation DMCC）以及五家在馬紹爾群島註冊的公司，已被從美國財政部海外資產控制辦公室（OFAC）的制裁名單中移除。美國財政部並未就將這些實體和船隻移出制裁名單的具體原因作出解釋。這些制裁最初於2025年9月實施。此次最新決定將與巴比倫航運公司相關的全部九艘船隻從美國製裁名單中移除，標誌著華盛頓針對該網路所採取的限制措施發生了變化。"
+    },
+    {
+      "id": "mkt:01a28ea5-bdae-7449-ba11-eb5fe1fd0819",
+      "time": "2026-12-19 22:12:36",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "【Trump administration approves $6 bln arms sale to Israel despite Democratic opposition】The Trump administration approved a plan to sell about $6 bln in weapons to Israel despite efforts by congressional Democrats to block it, the Washington Post reported. Congress was formally notified on Friday. The package includes 60,000-pound-class heavy bombs and small-diameter bombs. Senator Jeanne Shaheen and Representative Gregory Meeks had previously used their authority to hold up the sales over Israel’s military operations in Gaza, Syria and Lebanon. The State Department said the purchases were needed to replenish Israeli stocks after years of operations across the Middle East and reaffirmed the United States’ “ironclad and unwavering” commitment to Israel’s security."
+    },
     {
       "id": "5291703",
       "time": "2026-12-19 22:04:26",
@@ -68258,32 +68285,6 @@
         "觀點"
       ],
       "text": "【洪灝：加強資本市場制度建設 讓市場能更好地反映經濟基本面】12月12日，在《財經》年會上，蓮華對沖基金管理合夥人、中國首席經濟學家論壇副理事長洪灝在發言中表示：“長期價值投資投的是公司，投的是公司盈利的增長，投的是公司的基本面。” 他認為，應持續加強資本市場制度建設，良好的資本市場制度應具備以下特點： 第一，讓違法行為受到嚴厲懲處；第二，投資者結構更趨向機構化；第三，市場走勢能夠更好地反映中國經濟穩中向好的基本面和公司盈利的波動，而非投資者情緒。"
-    },
-    {
-      "id": "5275893",
-      "time": "2026-12-12 22:13:33",
-      "tags": [
-        "其他"
-      ],
-      "text": "【安徽省啟動低溫雨雪冰凍災害四級應急響應】根據安徽省應急管理廳的釋出，根據《安徽省低溫雨雪冰凍災害應急預案》規定，經會商研判，安徽省防災減災救災委員會於今天（12月12日）20時對安徽淮北、亳州、宿州、阜陽四市啟動低溫雨雪冰凍災害四級應急響應。據安徽省氣象部門預報，12月12日夜間至13日，安徽省沿淮淮河以北有雨夾雪或中到大雪，部分地區暴雪。"
-    },
-    {
-      "id": "5275892",
-      "time": "2026-12-12 22:13:14",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "比特幣升破48000美元，日內漲2.23%。"
-    },
-    {
-      "id": "5275891",
-      "time": "2026-12-12 22:12:09",
-      "tags": [
-        "其他",
-        "國際"
-      ],
-      "text": "英國倫敦希思羅機場準備將第三條跑道的投用時間推遲至2042年。"
     }
   ]
 }
