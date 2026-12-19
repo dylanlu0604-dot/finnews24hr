@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-19 16:57:06",
-  "count": 7639,
+  "updated": "2026-12-19 17:01:02",
+  "count": 7637,
   "items": [
+    {
+      "id": "5291608",
+      "time": "2026-12-19 16:57:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國家級物流大資料平臺“物流有數”釋出】12月19日，在以“數聯物流網、智匯產業鏈”為主題的中國數聯第二屆科技創新暨生態夥伴大會上，國家級物流大資料平臺“物流有數”正式釋出。作為物流供應鏈行業國家資料公共基礎設施，平臺承擔國家物流一張網的資料聯接中樞和標準規範介面職能，推動公共資料資源開發利用。平臺打通區域、行業和物流樞紐間的資訊共享堵點，支援各類經營主體資料互聯對接，提供靈活便捷的入口、互動和聯接方式，提供基礎、通用和垂類公共服務。（央視新聞）"
+    },
     {
       "id": "mkt:01a28d7b-d348-7449-ba10-2f19b526dcaa",
       "time": "2026-12-19 16:47:12",
@@ -68208,32 +68216,6 @@
         "Greater China"
       ],
       "text": "【Guoxiong Capital to invest more than 5 bln yuan in quantum computing by 2030】Guoxiong Capital Chairman Yao Shangkun said on Dec. 12 that the firm will invest more than 5 bln yuan in quantum computing over the next five years, focusing on companies with technological advantages and commercialization potential."
-    },
-    {
-      "id": "mkt:01a2697b-de01-7aad-9965-95279a96ba13",
-      "time": "2026-12-12 17:00:54",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "【Explosion nearly levels Serbian arms factory】An explosion at an arms factory outside Belgrade early on Dec. 12 killed an unspecified number of people and injured about 700, Serbia’s emergency management chief said. The plant was nearly destroyed and nearby homes were severely damaged, with some collapsing. Authorities evacuated residents and declared a state of emergency in the municipality. Interior Minister Ivica Dacic said the risk of another explosion remained. Prosecutors said an investigation would be launched."
-    },
-    {
-      "id": "5275767",
-      "time": "2026-12-12 17:00:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "【江西省委原常委、宣傳部原部長盧小青被查】江西省委原常委、宣傳部原部長盧小青涉嫌嚴重違紀違法，目前正接受中央紀委國家監委紀律審查和監察調查。（央視新聞）"
-    },
-    {
-      "id": "5275766",
-      "time": "2026-12-12 16:58:16",
-      "tags": [
-        "其他"
-      ],
-      "text": "【遠光軟體釋出九天靈境企業級AI原生數字孿生平臺（無限版）】近日，2026年遠光軟體生態夥伴交流會在珠海舉行。會上，遠光軟體正式釋出九天靈境企業級AI原生數字孿生平臺（無限版）。九天靈境（無限版）不是給企業生產系統外掛AI，而是讓AI成為生產系統自身的能力，以企業級本體論框架平臺、AI原生基礎架構平臺、企業級智慧體平臺為三大支柱，共享統一業務語義、技術規範和許可權規則，支撐開放的業務創造。目前，九天靈境（無限版）已走入企業的日常工作中，在資金管理、智慧審計、資料分析等核心業務場景落地應用，持續探索企業級AI的實踐路徑。"
     }
   ]
 }
