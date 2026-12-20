@@ -1,7 +1,32 @@
 {
-  "updated": "2026-12-21 00:14:00",
-  "count": 7745,
+  "updated": "2026-12-21 00:17:42",
+  "count": 7740,
   "items": [
+    {
+      "id": "5292376",
+      "time": "2026-12-21 00:16:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "《復仇者聯盟：毀滅日》在美加首映票房達3.65億美元，創下紀錄。"
+    },
+    {
+      "id": "5292372",
+      "time": "2026-12-21 00:16:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列媒體：作為以色列國防軍摧毀加沙地帶基礎設施行動的一部分，加沙邊境地區居民未來數小時內將聽到爆炸聲。"
+    },
+    {
+      "id": "5292370",
+      "time": "2026-12-21 00:14:09",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "微軟CEO納德拉：人工智慧製造網路安全威脅的速度快於這些威脅得到修復的速度。現在有人只需向人工智慧代理傳送一條簡單訊息，就能釋放出一個持續攻擊者，其能力過去只有國家級行為體才具備。"
+    },
     {
       "id": "5292369",
       "time": "2026-12-21 00:11:17",
@@ -69340,79 +69365,6 @@
         "國際"
       ],
       "text": "美聯儲卡什卡利：相信國會重視美聯儲的獨立性。"
-    },
-    {
-      "id": "mkt:01a27030-f6ff-7aad-996d-3bf6a3a7d52e",
-      "time": "2026-12-14 00:16:26",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bearish",
-        "Brent"
-      ],
-      "text": "Iranian Foreign Minister Araghchi said the only way forward is political dialogue based on fairness to reach a dignified solution."
-    },
-    {
-      "id": "mkt:01a27030-ea5a-7aad-996d-348784328755",
-      "time": "2026-12-14 00:16:23",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Iranian Foreign Minister Araghchi said efforts to increase economic pressure and tighten the blockade on Iran would achieve nothing."
-    },
-    {
-      "id": "5277117",
-      "time": "2026-12-14 00:16:20",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲卡什卡利：各地區聯邦儲備銀行行長並未收到特朗普的郵件。"
-    },
-    {
-      "id": "mkt:01a27030-d16e-7aad-996d-2e5057e6d6d4",
-      "time": "2026-12-14 00:16:17",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Iranian Foreign Minister Abbas Araghchi said Iran would not be coerced by sanctions or a blockade, saying it had never yielded to U.S. economic pressure and would not do so in the future."
-    },
-    {
-      "id": "5277116",
-      "time": "2026-12-14 00:15:55",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲卡什卡利：美聯儲關注美國經濟的長期成功。"
-    },
-    {
-      "id": "5277115",
-      "time": "2026-12-14 00:15:47",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲卡什卡利：美聯儲有任務要完成，我們會完成它。"
-    },
-    {
-      "id": "5277114",
-      "time": "2026-12-14 00:15:36",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲卡什卡利：通脹仍然過高。"
-    },
-    {
-      "id": "5277113",
-      "time": "2026-12-14 00:14:27",
-      "tags": [
-        "公司",
-        "焦點",
-        "國際"
-      ],
-      "text": "【習近平抵達美國邁阿密】當地時間12月13日上午，國家主席習近平乘專機抵達美國邁阿密，應美國總統特朗普邀請，出席二十國集團領導人第二十一次峰會。（央視新聞）"
     }
   ]
 }
