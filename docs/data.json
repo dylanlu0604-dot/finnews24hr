@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-21 06:57:16",
-  "count": 7848,
+  "updated": "2026-12-21 07:01:42",
+  "count": 7850,
   "items": [
+    {
+      "id": "mkt:01a295af-751d-7ccf-8611-84571166cb6a",
+      "time": "2026-12-21 07:00:33",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "Nasdaq100"
+      ],
+      "text": "Nasdaq futures opened 0.02% higher on Monday."
+    },
+    {
+      "id": "5293095",
+      "time": "2026-12-21 07:00:10",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期金突破3680美元/盎司，日內漲0.06%。"
+    },
     {
       "id": "5293094",
       "time": "2026-12-21 06:50:54",
