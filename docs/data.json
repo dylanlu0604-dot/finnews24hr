@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-20 23:28:15",
+  "updated": "2026-12-20 23:32:03",
   "count": 7752,
   "items": [
+    {
+      "id": "5292308",
+      "time": "2026-12-20 23:31:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "巴基斯坦外交部：巴基斯坦駐伊朗外交使團正與伊朗當局保持聯絡。"
+    },
+    {
+      "id": "5292307",
+      "time": "2026-12-20 23:29:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "巴基斯坦外交部：強烈譴責伊朗錫斯坦-俾路支斯坦省發生的襲擊事件，該事件造成4名巴基斯坦人遇難，另有2人重傷。"
+    },
+    {
+      "id": "5292305",
+      "time": "2026-12-20 23:28:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "【烏國防部證實烏軍再襲克里米亞大橋】烏克蘭國防部長赫馬拉當地時間20日在烏國防部社交媒體發文說，烏軍當天對克里米亞大橋發動打擊，大橋拱橋、支撐結構以及鐵路軌道被破壞，鐵路運輸中斷。（央視新聞）"
+    },
     {
       "id": "5292304",
       "time": "2026-12-20 23:27:28",
@@ -69451,35 +69475,6 @@
         "國際"
       ],
       "text": "【伊朗稱擊落一架美軍MQ-9無人機】當地時間12月13日晚，伊朗伊斯蘭革命衛隊發表宣告表示，繳獲一架美軍MQM-170無人機。該無人機當時位於格什姆島南部上空、靠近亨加姆島海域，最終被完整無損地繳獲。（央視新聞）"
-    },
-    {
-      "id": "5277083",
-      "time": "2026-12-13 23:31:06",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗革命衛隊：我們透過電子戰技術控制了一架美國MQ-170無人機，地點位於格什姆島南部。"
-    },
-    {
-      "id": "mkt:01a27007-3581-7aad-996c-dc6113159a05",
-      "time": "2026-12-13 23:30:50",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bullish",
-        "Brent",
-        "XAUUSD"
-      ],
-      "text": "【Iran's IRGC says it has seized 12 U.S. MQM-170 drones】Iran's Islamic Revolutionary Guard Corps said its Aerospace Force used a new electronic warfare system to capture intact another U.S. MQM-170 drone near Qeshm and Hengam islands, bringing the total seized to 12. The IRGC said its Aerospace Force captured seven and its Navy's electronic warfare and drone command captured five."
-    },
-    {
-      "id": "5277082",
-      "time": "2026-12-13 23:28:58",
-      "tags": [
-        "焦點",
-        "國際"
-      ],
-      "text": "【伊朗稱兩艘油輪在霍爾木茲海峽觸雷後起火爆炸】當地時間12月13日晚間，伊朗伊斯蘭革命衛隊釋出宣告稱，過去幾個小時，有兩艘油輪在霍爾木茲海峽觸雷後起火爆炸。其中一艘油輪在加尼姆島北部海域起火爆炸，另一艘在霍爾木茲海峽東部海域觸雷爆炸。伊朗伊斯蘭革命衛隊表示，加上這兩起事故，自13日早上以來，在霍爾木茲海峽海域發生爆炸起火的油輪數量已達五艘。（央視新聞）"
     }
   ]
 }
