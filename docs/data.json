@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-20 10:51:21",
-  "count": 7630,
+  "updated": "2026-12-20 10:55:01",
+  "count": 7637,
   "items": [
+    {
+      "id": "mkt:01a2915f-55c8-7449-ba14-f2e78290cf40",
+      "time": "2026-12-20 10:54:33",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Rubio: Discussions with Israel’s new prime minister need to cover multiple issues, not just Iran."
+    },
+    {
+      "id": "mkt:01a2915e-a27f-7449-ba14-ed4441ff6394",
+      "time": "2026-12-20 10:53:47",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "NIO.N",
+        "Impact bullish"
+      ],
+      "text": "【NIO welcomes growing industry consensus on battery swapping amid competition with CATL】At NIO Day 2026 on Dec. 20, co-founder and President Qin Lihong said vehicle sales and the charging-and-swapping experience were a “chicken-and-egg” issue. Chairman Li Bin said NIO welcomed battery swapping becoming an industry consensus. He called it the ultimate solution to the different lifespans of vehicles and batteries and an important step toward industry standardization. NIO was not concerned competition would erode its moat, he said, adding that it would reduce the cost of explaining battery swapping and push NIO to improve the user experience."
+    },
+    {
+      "id": "mkt:01a2915e-012c-7449-ba14-e619123c3213",
+      "time": "2026-12-20 10:53:06",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "Rubio: 20 to 30 vessels carrying oil and other energy products transit the Strait of Hormuz each night."
+    },
+    {
+      "id": "5291937",
+      "time": "2026-12-20 10:53:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "【蔚來回應與寧德時代的換電競爭：樂於看到換電越來越成為行業共識】繼與吉利合作後，蔚來方面昨日明確，明年還要再建1000座換電站，比目前的保有量增加20%多。在12月20日舉辦的NIO DAY 2026媒體溝通會上，蔚來汽車聯合創始人、總裁秦力洪表示，蔚來充換電體驗和車輛銷售是“雞和蛋”問題。中國最近十年車市最大的變化是動力形式的切換，蔚來需要讓產品體驗先好起來。他說，“這1000座要順利落成，還是有挑戰的；但從油轉電大趨勢來看，1000座比‘夠用’提前了一年多時間，背後原因就是蔚來希望能提供超越使用者的體驗。秦力洪說，“換電站的定位一直是利潤中心，只不過有些站利潤是負的。從客戶體驗來說，換電站都是‘盈利’的。”對於與寧德時代巧克力換電的競爭問題，蔚來董事長李斌表示，樂於看到換電越來越成為行業共識。“換電是解決汽車和電池不同壽的終極解決方案，也是行業標準化的重要方案。我們完全不擔心競爭會削弱未來的護城河，這會大幅降低蔚來換電的解釋成本；也會給蔚來一些壓力，倒逼蔚來把換電體驗做到更好。”"
+    },
+    {
+      "id": "mkt:01a2915d-f6e4-7449-ba14-dc8a0524cf30",
+      "time": "2026-12-20 10:53:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Rubio: All indications point to a positive relationship with Israel’s new prime minister."
+    },
+    {
+      "id": "5291936",
+      "time": "2026-12-20 10:52:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "【綠電直供京津冀 庫布齊沙漠新能源送出工程投運】今天（20日）上午，庫布齊沙漠基地鄂爾多斯400萬千瓦新能源專案送出工程正式送電投運。作為我國大型“沙戈荒”新能源基地外送重要工程，專案打通了沙漠風電光伏基地向負荷中心輸送的關鍵環節，為全國新能源規模化開發、跨區消納提供有力支撐。庫布齊沙漠400萬千瓦新能源送出工程是“蒙西—天津南”特高壓工程重點配套工程。專案總投資19.4億元，於2025年12月8日開工建設，線路全長279公里，投運後，每年可向京津冀地區輸送清潔電能140億千瓦時，減排二氧化碳440萬噸，進一步打通了內蒙古西部新能源彙集外送通道，對提升我國電力資源最佳化配置、推動荒漠化生態治理與能源開發協同發展具有重要意義。（央視）"
+    },
+    {
+      "id": "mkt:01a2915c-9179-7449-ba14-d1857f452ec5",
+      "time": "2026-12-20 10:51:32",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Kubuqi Desert renewable power export project commissioned to supply Beijing-Tianjin-Hebei】The 4-GW power export project for the Kubuqi Desert renewable energy base in Ordos was commissioned on the morning of the 20th. A key supporting project for the West Inner Mongolia-Tianjin South ultra-high-voltage link, it will deliver 14 bln kWh of clean electricity annually to the Beijing-Tianjin-Hebei region and cut CO2 emissions by 4.4 mln tonnes. The 279-km project cost 1.94 bln yuan and began construction on Dec. 8, 2025."
+    },
     {
       "id": "5291935",
       "time": "2026-12-20 10:48:44",
