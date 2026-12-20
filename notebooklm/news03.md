@@ -1,7 +1,499 @@
 # 24HR 財經快訊 - 第 3 部分（共 5 部分）
 
-_更新時間：2026-12-21 00:17:42_
-_本檔包含 1762 則快訊，約 237633 字_
+_更新時間：2026-12-21 04:27:16_
+_本檔包含 1813 則快訊，約 239958 字_
+
+---
+
+### 2026-12-18 11:06:09  #市場 #國際
+
+印尼基準股指上漲2%，報5162.28點。
+
+---
+
+### 2026-12-18 11:05:20  #國際 #原創
+
+【韓國批准向美國匯款76億美元，用於德州AI資料中心供電專案】韓國產業通商資源部週五表示，韓國政府已批准向美國匯款76億美元，用於在德克薩斯州建設一座發電廠的專案。該部在一份宣告中表示，此次批准匯款是應美國商務部10月15日提出的要求。宣告稱，韓國為監督總額達3500億美元的對美投資計劃而設立的韓美戰略投資指導委員會已批准了這一請求。該委員會計劃於12月22日前完成匯款。這筆資金將是用於在德克薩斯州建設一座大型燃氣發電廠的第二筆款項，該電廠將為人工智慧(AI)資料中心供電。韓國已於9月首度匯款24億美元。
+
+---
+
+### 2026-12-18 11:03:51  #公司
+
+【弗迪電池與眉山市展通公交客運有限公司簽署戰略合作協議】12月16日，弗迪電池與眉山市展通公交客運有限公司在重慶璧山正式簽署戰略合作協議。未來，雙方將圍繞動力電池及新能源車輛銷售與售後、綜合能源補能、電池回收、商用車快充補能網路等領域推進各項合作。
+
+---
+
+### 2026-12-18 11:03:41  #其他
+
+比亞迪汽車：6分50秒964！ 量產電車紐北圈速第一，在世界最嚴苛的賽道上騰勢Z重新整理了全球超跑的新紀錄。
+
+---
+
+### 2026-12-18 11:03:17  #央行 #日本央行
+
+日本央行表示，CPI漲幅可能加速至明顯高於2%的水平。
+
+---
+
+### 2026-12-18 11:03:07  #其他
+
+三井物產將股票回購計劃規模擴大至3000億日元。
+
+---
+
+### 2026-12-18 11:02:48  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bearish
+
+The Bank of Japan said CPI has continued to rise, partly due to higher import prices, and has recently been around 2.5%.
+
+---
+
+### 2026-12-18 11:01:20  #央行 #日本央行
+
+【日本央行：日本核心通脹率預計逐步接近2%】日本央行表示，隨著工資上漲逐步向銷售價格傳導，加上能源及原材料價格上漲影響，消費者物價漲幅預計將逐步接近2%的物價穩定目標。中長期通脹預期也有所上升。
+
+---
+
+### 2026-12-18 11:01:15  #央行 #日本央行
+
+【日本央行：若經濟和物價走勢符合預期 將繼續上調政策利率】日本央行表示，若經濟和物價走勢符合預期，將繼續上調政策利率，並調整貨幣寬鬆程度。央行將根據經濟、物價和金融形勢，評估經濟及物價前景實現的確定性和相關風險，決定後續調整的時機與步伐。
+
+---
+
+### 2026-12-18 11:00:50  #MKT News #Important #Market Regions #Japan & APAC #USDJPY #Impact bearish #Nikkei 225
+
+【Bank of Japan raises rates 25 bps as expected, to 31-year high】The Bank of Japan raised its policy rate by 25 bps to 1.5%, the highest in 31 years, in a 7-2 vote at the end of its two-day policy meeting on Friday. The move was in line with expectations and aimed to guard against inflation overshooting its 2% target. The BOJ said it would continue raising rates depending on economic, price and financial developments. Governor Kazuo Ueda is due to hold a news conference at 2:30 p.m. Beijing time.
+
+---
+
+### 2026-12-18 11:00:43  #國際
+
+日本瑞薩電子將收購Aras，收購價22.5億美元。
+
+---
+
+### 2026-12-18 11:00:36  #央行 #日本央行
+
+【日本央行：日本經濟溫和復甦 AI相關需求持續增長】日本央行表示，日本經濟受到中東局勢影響，部分領域表現疲軟，但整體正在溫和復甦。全球AI相關需求持續增長，加上政府各項政策支援，預計日本經濟將繼續溫和增長。
+
+---
+
+### 2026-12-18 11:00:29  #其他
+
+Boundless Bio獲得納斯達克批准，將與Serapha進行合併。
+
+---
+
+### 2026-12-18 10:59:56  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bullish #Nikkei 225
+
+The Bank of Japan expects financial conditions to remain accommodative even after rate hikes.
+
+---
+
+### 2026-12-18 10:59:54  #公司 #市場
+
+【五糧液董事長鄧敏披露產品佈局：堅持第八代五糧液核心定位，加力培育一見傾心】12月18日，五糧液第三十屆12·18共識共建共享大會舉行。五糧液集團(股份)公司黨委書記、董事長鄧敏首次在經銷商大會公開亮相。談及未來的產品佈局策略，鄧敏表示:“目前，我們已經基本形成了五糧液品牌、濃香酒品牌、仙林生態品牌相互補充、協調發展的品牌矩陣。五糧液品牌側重在高度和精度上下功夫，堅持第八代五糧液的核心定位，發揮1618協同互補的產品屬性，加快提升39度的市場份額。”鄧敏還表示:“以經典五糧液、紫氣東來拉昇品牌價值，同時加力培育五糧液·一見傾心。濃香酒品牌側重在廣度和深度上下功夫，重點打造五糧春和尖莊兩個全國性戰略品牌，配齊建強一線營銷隊伍，實施網格化市場深耕，全力推動市場下沉。仙林生態品牌側重向新突破，錨定輕飲、輕養兩條主線，聚焦果酒、露酒兩個賽道，加快拓展新酒飲市場。”（新浪科技）
+
+---
+
+### 2026-12-18 10:59:34  #公司 #其他 #國際
+
+【明治宣佈自2027年2月起上調100種產品出貨價格】12月17日，明治宣佈，自2027年2月起上調100種產品的出貨價格。其中，明治保加利亞原味酸奶LB81、明治益生菌酸奶R-1飲料型等75種酸奶及飲料產品漲幅約為4%至15%；SAVAS乳清蛋白粉、青少年蛋白粉等19種產品漲幅約為6%至29%；速攻元氣果凍系列6種產品漲幅約為3%至5%。
+
+---
+
+### 2026-12-18 10:59:01  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bearish
+
+The Bank of Japan said yen depreciation could push up prices, mainly by raising prices for durable goods.
+
+---
+
+### 2026-12-18 10:58:47  #MKT News #Important #Commodities #Market Regions #Greater China
+
+China's most-active coke futures contract fell 2.00% to 2,153 yuan/mt.
+
+---
+
+### 2026-12-18 10:58:04  #其他
+
+【湖北枝江長江大橋建成通車】今天（18日）零點，湖北枝江長江大橋正式建成通車，標誌著長江中游第一大江心洲——百里洲，從此告別輪渡過江的歷史，江漢平原與鄂西南之間，新增一條南北向高速通道。枝江長江大橋，是全長75公里的枝松高速公路的關鍵控制性工程。大橋全長1549米、主跨890米，採用雙向六車道高速公路標準，設計時速120公里。
+
+---
+
+### 2026-12-18 10:57:43  #宏觀
+
+【財政部交通運輸部印發《水路基礎設施資產管理暫行辦法》】辦法提出，水路資產授權經營、出租出借應當在確保滿足水運事業發展、水路安全及公眾出行需求的前提下開展，並按照規定許可權和程式報批。除國家另有規定外，行政單位不得以任何形式將水路資產用於對外投資或者設立營利性組織。財政部門、交通運輸主管部門應當建立水路資產的盤活利用機制，引導和鼓勵管護單位多方式、多渠道推進存量水路資產盤活，提升資產使用效益。
+
+---
+
+### 2026-12-18 10:57:34  #央行 #市場
+
+日經指數期貨在央行如預期加息後維持漲幅。
+
+---
+
+### 2026-12-18 10:57:33  #MKT News #Market Regions #Greater China
+
+【China issues interim measures for waterway infrastructure asset management】Waterway assets may be operated under authorization or leased only if water transport development, waterway safety and public travel needs are met, and subject to approval under the prescribed authority and procedures. Unless otherwise stipulated by the state, administrative agencies may not use such assets for external investment or to establish for-profit entities. Finance and transport authorities will establish mechanisms to put waterway assets to better use, encouraging asset-management units to revitalize existing assets through multiple channels and improve utilization.
+
+---
+
+### 2026-12-18 10:57:09  #市場 #央行 #國際
+
+【日本央行將政策利率上調至1.5%左右】日本央行在18日舉行的貨幣政策會議上決定，將政策利率從1.25%左右上調至1.5%左右。日本央行認為，當前金融環境仍較為寬鬆，上調政策利率旨在抑制因原油價格上漲和日元貶值導致物價漲幅超出預期的風險。（央視新聞）
+
+---
+
+### 2026-12-18 10:56:42  #MKT News #Market Regions #Greater China #300705.SZ #Impact bullish #300759.SZ #688185.SS
+
+China A-share CRO stocks strengthen, with Jiudian Pharmaceutical up more than 5% and Pharmaron nearly 4%; CanSino Biologics and Asymchem also gain.
+
+---
+
+### 2026-12-18 10:56:41  #MKT News #Market Regions #Japan & APAC
+
+The Bank of Japan said Japan’s economy has recovered moderately despite some weakness.
+
+---
+
+### 2026-12-18 10:56:39  #央行 #國際
+
+日本央行決議公佈後，美元兌日元跌幅維持，最新報161.30。
+
+---
+
+### 2026-12-18 10:56:29  #央行 #國際
+
+日本央行：將密切關注中東衝突、日元及人工智慧需求。
+
+---
+
+### 2026-12-18 10:56:21  #央行 #國際
+
+日本央行審議委員佐藤綾野認為，為仔細審視過去調整金融條件寬鬆程度所產生的累積效應，日本央行宜維持當前貨幣政策。
+
+---
+
+### 2026-12-18 10:56:21  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bullish #Nikkei 225
+
+BOJ policy board member SATO: The Bank of Japan should maintain its current monetary policy to carefully assess the cumulative impact of past adjustments to monetary easing on financial conditions.
+
+---
+
+### 2026-12-18 10:56:08  #央行 #國際
+
+日本央行：將根據經濟、物價和金融狀況繼續加息。
+
+---
+
+### 2026-12-18 10:56:06  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bearish #Nikkei 225
+
+The Bank of Japan said multiple upward price pressures pose a risk that underlying inflation will exceed 2%.
+
+---
+
+### 2026-12-18 10:55:59  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bearish
+
+Bank of Japan: Corporate behavior has shifted further toward raising wages and prices, while multiple factors could push prices higher.
+
+---
+
+### 2026-12-18 10:55:54  #MKT News #Market Regions #Japan & APAC
+
+BOJ board member SATO: Upside and downside uncertainties surrounding recent economic activity and prices have increased.
+
+---
+
+### 2026-12-18 10:55:41  #MKT News #Market Regions #Japan & APAC
+
+The Bank of Japan said risks including the Middle East conflict, AI developments and exchange-rate volatility could affect Japan’s economy and prices.
+
+---
+
+### 2026-12-18 10:55:34  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bullish #Nikkei 225
+
+Bank of Japan board members Asada and Sato voted against a rate hike.
+
+---
+
+### 2026-12-18 10:55:29  #其他
+
+【氫航FC200、FC100氫電版運載無人機西南首發 獲1200架訂單】12月17日，氫航和昂鴿在成都錦江公園共同舉辦了氫電FC100和氫電FC200運載無人機的西南釋出會。釋出會期間，昂鴿科技與氫航簽訂了1000架氫動力無人機的採購意向。廣東超飛科技簽約200架主要用於海島物流和飛天表演。超飛計劃2027年在全國100多家商業區進行飛天屏表演。其他來自各行各業的代理商、經銷商、夥伴企業也與氫航簽署了戰略合作協議。
+
+---
+
+### 2026-12-18 10:55:13  #央行 #國際
+
+日本央行委員淺田：此次日本央行維持貨幣市場操作指引是可取的。
+
+---
+
+### 2026-12-18 10:55:05  #MKT News #Market Regions #Japan & APAC
+
+The Bank of Japan will conduct monetary policy as appropriate to achieve its price target in a sustainable and stable manner.
+
+---
+
+### 2026-12-18 10:55:02  #央行 #國際
+
+日本央行：儘管存在一些疲軟，日本經濟已溫和復甦。
+
+---
+
+### 2026-12-18 10:55:02  #央行 #日本央行
+
+日本央行表示，利率決定的投票結果為7票贊成，2票反對，央行預計將根據經濟、物價和金融形勢發展繼續加息。
+
+---
+
+### 2026-12-18 10:55:01  #公司
+
+【五糧液新任董事長鄧敏首次亮相經銷商大會】12月18日，五糧液第三十屆12·18共識共建共享大會舉行。 五糧液集團（股份）公司黨委書記、董事長鄧敏首次在經銷商大會公開亮相。 （新浪科技）
+
+---
+
+### 2026-12-18 10:54:54  #MKT News #Market Regions #Japan & APAC
+
+Bank of Japan: Financial conditions have remained accommodative.
+
+---
+
+### 2026-12-18 10:54:50  #資料 #央行 #國際
+
+日本央行：中長期通脹預期存在上升風險，潛在CPI通脹率將向上偏離2%的物價穩定目標。
+
+---
+
+### 2026-12-18 10:54:50  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bullish #Nikkei 225
+
+Bank of Japan official Asada said the cumulative effects of past rate hikes should be examined further, as they gradually emerge in economic activity and prices over time.
+
+---
+
+### 2026-12-18 10:54:45  #央行
+
+【日本央行加息25個基點，符合預期】日本央行加息25個基點至1.5％，為近四十年來首次在同一年內三次加息，符合市場預期。
+
+---
+
+### 2026-12-18 10:54:45  #央行 #日本央行
+
+【日本央行加息25個基點 符合預期】日本央行加息25個基點至1.5%，為近四十年來首次在同一年內三次加息，符合市場預期。
+
+---
+
+### 2026-12-18 10:54:44  #央行 #日本央行
+
+日本央行將無擔保隔夜拆借利率上調至1.50%。
+
+---
+
+### 2026-12-18 10:54:43  #央行 #國際
+
+日本央行審議委員淺田認為：需要進一步研究過去加息對經濟活動的累積影響，以及這些影響隨時間推移在物價方面的顯現情況。
+
+---
+
+### 2026-12-18 10:54:32  #市場 #央行 #國際
+
+日本央行決議後，日元兌美元漲幅收窄。
+
+---
+
+### 2026-12-18 10:54:25  #央行 #國際
+
+日本央行：價格走勢存在偏離目標線的風險。
+
+---
+
+### 2026-12-18 10:54:23  #MKT News #Market Regions #Japan & APAC
+
+Bank of Japan: Stabilizing underlying inflation around 2% is important to prevent the risk of an inflation overshoot from materializing.
+
+---
+
+### 2026-12-18 10:54:18  #央行 #國際
+
+日本央行：日本實際利率處於低位。
+
+---
+
+### 2026-12-18 10:54:13  #MKT News #Market Regions #Japan & APAC #USDJPY #Nikkei 225
+
+The Bank of Japan will consider the timing and pace of policy adjustments while assessing the likelihood of its baseline scenario materializing and risks to the outlook.
+
+---
+
+### 2026-12-18 10:54:10  #央行 #國際
+
+日本央行：將潛在通脹穩定在2%左右至關重要。
+
+---
+
+### 2026-12-18 10:54:10  #MKT News #Market Regions #Japan & APAC
+
+Bank of Japan: Japan’s economic activity and prices are broadly tracking the baseline scenario.
+
+---
+
+### 2026-12-18 10:54:03  #央行 #國際
+
+日本央行：監測中東局勢、人工智慧需求和外匯的影響。
+
+---
+
+### 2026-12-18 10:54:03  #MKT News #Market Regions #Japan & APAC
+
+The Bank of Japan said Japan's economy is likely to continue growing moderately.
+
+---
+
+### 2026-12-18 10:54:01  #MKT News #Important #Market Regions #Japan & APAC #USDJPY #Impact bullish
+
+USD/JPY rose nearly 30 pips shortly after the Bank of Japan’s rate decision, trading at 161.25.
+
+---
+
+### 2026-12-18 10:53:56  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bullish #Nikkei 225
+
+Bank of Japan: Real interest rates remain low, particularly at the short end.
+
+---
+
+### 2026-12-18 10:53:55  #央行 #國際
+
+日本央行：實際利率一直處於低位，主要在短期區間。
+
+---
+
+### 2026-12-18 10:53:48  #央行 #國際
+
+日本央行：企業資金需求增加，金融機構放貸態度保持積極。
+
+---
+
+### 2026-12-18 10:53:47  #MKT News #Important #Market Regions #Japan & APAC #USDJPY #Impact bearish #Nikkei 225
+
+The Bank of Japan expects to continue raising interest rates depending on developments in the economy, prices and financial conditions.
+
+---
+
+### 2026-12-18 10:53:44  #央行 #國際
+
+日本央行：日本經濟可能繼續溫和增長。
+
+---
+
+### 2026-12-18 10:53:36  #MKT News #Important #Market Regions #Japan & APAC #USDJPY
+
+Bank of Japan: Rate decision passed by a 7-2 vote.
+
+---
+
+### 2026-12-18 10:53:33  #央行 #國際
+
+日本央行：金融環境將保持寬鬆。
+
+---
+
+### 2026-12-18 10:53:24  #央行 #國際
+
+日本央行：審議委員淺田統一郎、日本央行審議委員佐藤綾野投票反對利率決議。
+
+---
+
+### 2026-12-18 10:53:17  #MKT News #Important #Market Regions #Japan & APAC #USDJPY #Impact bearish #Nikkei 225
+
+【Bank of Japan raises rates 25 bps, as expected】The Bank of Japan raised rates 25 bps to 1.5%, as expected, marking its first three rate hikes in a single year in nearly 40 years.
+
+---
+
+### 2026-12-18 10:53:13  #央行 #國際
+
+日本央行將隔夜拆借利率上調至1.50%。
+
+---
+
+### 2026-12-18 10:53:09  #MKT News #Important #Market Regions #Japan & APAC #USDJPY #Impact bearish #Nikkei 225
+
+Japan's central bank target rate as of Dec. 18: 1.5%; forecast 1.50%, previous 1.25%.
+
+---
+
+### 2026-12-18 10:53:04  #MKT News #Economic Calendar #Important
+
+Japan | BoJ Overnight Call Rate (Dec.18) | actual 1.5% | consensus 1.50% | previous 1.25%
+
+---
+
+### 2026-12-18 10:52:29  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bearish
+
+USD/JPY fell below 161, down 0.32% on the day.
+
+---
+
+### 2026-12-18 10:52:12  #其他
+
+【蘋果收緊Apple賬戶限制】12月17日，蘋果官方對Apple賬戶規則進行了更新，新增針對中國大陸地區的90天換區等待期限制。蘋果表示，如果使用者想將國家或地區更改為中國大陸，其Apple賬戶必須關聯一個+86電話號碼，且驗證碼將傳送至該號碼。而在成功切換後，使用者必須等待90天才能再次更改賬戶所在區域，Apple支援無法縮短或跳過等待期。
+
+---
+
+### 2026-12-18 10:51:56  #其他
+
+【網傳阿維塔開始啟動裁員，官方暫無回應】近日，社交媒體上有阿維塔員工表示，阿維塔開始啟動裁員。針對此事，截至發稿前，阿維塔官方暫無回應。 有員工表示，“名單已下發”，還有員工稱比例15%，涉及數百人。賠償方案則有不同說法，有的稱N+1，有的則稱N+3。（新浪科技）
+
+---
+
+### 2026-12-18 10:49:59  #公司 #市場
+
+【量子科技概念震盪回升 東信和平漲停】量子科技概念盤中震盪回升，東信和平漲停，必創科技漲超10%，電科網安、三未信安、恆寶股份、神州資訊、長虹美菱跟漲。
+
+---
+
+### 2026-12-18 10:49:19  #其他
+
+【媒體：開源普惠是中國科技發展始終如一的理念】在這場時代浪潮中，中國始終堅持發展和安全並重，踐行“以人為本、向上向善”的理念。提出《全球人工智慧治理倡議》，釋出《人工智慧能力建設普惠計劃》《“人工智慧+”國際合作倡議》，支援世界資料組織在北京成立，向東南亞、非洲多國提供低成本智慧基建……一系列紮實行動，助力全球人工智慧治理新秩序從願景走向現實。放眼技術前沿，DeepSeek、通義千問、月之暗面Kimi等多款國產開源模型，使全球創作者和開發者都能迅速進行技術部署和應用開發；縱觀市場圖景，中國生成式人工智慧使用者規模超7億人，催生出豐富多樣的智慧應用場景，讓創新成果成為惠及多方的公共資源。中國不僅實現了自身在人工智慧領域的高質量發展，更回應了世界的期待。中國用行動證明，前沿技術不是某個國家的“專利”，而應更好造福人類社會；現代化不應是少數國家的“獨角戲”，而應是各國共同發展的“大合唱”。（北京日報）
+
+---
+
+### 2026-12-18 10:47:53  #MKT News #Market Regions #Greater China #002017.SZ #Impact bullish #002268.SZ #002368.SZ
+
+China's A-share digital currency stocks rose sharply. Dongxin Heping hit the daily limit, while CETC Cybersecurity, Taiji Computer, Cuiwei, Newtouch Software and Sanwei Sign Security advanced.
+
+---
+
+### 2026-12-18 10:47:44  #MKT News #Market Regions #Greater China
+
+【Annual Macao single-plate vehicle crossings at Hengqin Port top 3 mln】More than 3 mln crossings by Macao single-plate vehicles were recorded at Hengqin Port through Dec. 17 this year, up 36.4% YoY, the Hengqin border inspection station said. This is the first time annual traffic has exceeded 3 mln since the port opened.
+
+---
+
+### 2026-12-18 10:46:38  #其他
+
+【首次！橫琴口岸澳門單牌車年通行量突破300萬輛次】從珠海邊檢總站橫琴邊檢站獲悉，今年以來截至12月17日，經橫琴口岸出入境的澳門單牌車已超過300萬輛次，同比增長36.4%。這是橫琴口岸開通以來，澳門單牌車在自然年內通行量首次突破300萬輛次。
+
+---
+
+### 2026-12-18 10:45:57  #公司 #觀點 #國際
+
+【Baillie Gifford增持Anthropic股份 仍看好英偉達前景】Anthropic上市後，其早期投資者Baillie Gifford又增持了這家AI公司的股份，認為企業對人工智慧的採用尚處於起步階段，算力基礎設施的資本支出熱潮還將持續下去。這家總部位於愛丁堡的資產管理公司管理著1900億英鎊（約合2420億美元）的資產。該公司合夥人兼機構銷售主管Stuart Dunbar表示，黃仁勳相關醜聞暴露出英偉達繼任規劃方面的弱點後，Baillie Gifford已將其股份減持，但仍然看好英偉達的前景。Dunbar表示，英偉達在GPU製造領域的領先地位短期內不太可能面臨嚴峻挑戰。
+
+---
+
+### 2026-12-18 10:45:47  #MKT News #Market Regions #Europe & UK #DAX #FTSE100 #Impact bullish
+
+EUROSTOXX 50 futures fell 0.2%, DAX futures were flat and FTSE futures rose 0.1%.
+
+---
+
+### 2026-12-18 10:45:31  #MKT News #Market Regions #Wall Street (US) #Nasdaq100 #Impact bearish #S&P500
+
+Nasdaq 100 futures extend losses to 1.0%; S&P 500 futures fall 0.6%.
+
+---
+
+### 2026-12-18 10:45:18  #MKT News #Market Themes #AI Revolution #Magnificent 7 #Star Stocks #NVIDIA #MU.O #Impact bearish #NVDA.O #Impact bullish #INTC.O
+
+【Dan Bin on Micron selling: Dongfang Harbor shifts toward AI applications, with NVIDIA and Intel its hardware exceptions】Asked whether Dongfang Harbor had cut its Micron stake, founder Dan Bin said on social media on the 18th that the firm had shifted to a heavy focus on AI applications, retaining NVIDIA and Intel in hardware. He said 2027 would likely be a major year for AI applications, while cautioning that this was his personal view and could be wrong.
 
 ---
 
@@ -10459,191 +10951,5 @@ Shanghai Gold Exchange gold T+D rose 0.1% to 796.3 yuan/gram at Thursday's close
 ### 2026-12-17 15:27:02  #MKT News #Market Regions #Greater China
 
 【China's Foreign Ministry responds to report leaders discussed Iran at dinner】Foreign Ministry spokesman Guo Jiakun said on Dec. 17 that details of interactions between the Chinese and U.S. leaders had already been released, referring a Bloomberg reporter to the readout after being asked about reports they discussed Iran over dinner.
-
----
-
-### 2026-12-17 15:26:52  #公司
-
-【上海商湯科技開發公司增資至55億】天眼查App顯示，近日，上海商湯科技開發有限公司發生工商變更，註冊資本由35億人民幣增至55億人民幣。上海商湯科技開發有限公司成立於2020年1月，法定代表人為楊帆，經營範圍包括軟體開發、計算機系統服務、人工智慧應用軟體開發等。股東資訊顯示，該公司由上海阡倫科技有限公司全資持股。
-
----
-
-### 2026-12-17 15:26:48  #MKT News #Important #Market Themes #Chip Wars
-
-【China says its position on U.S. chip exports to China is consistent and clear】China has issued a readout on the interaction between the two countries’ leaders, Foreign Ministry spokesman Guo Jiakun said on Dec. 17, referring a Refinitiv reporter to the statement when asked about chip cooperation discussed during the G20. He reiterated that China’s position on U.S. chip exports to China is consistent and clear, without providing details on the chips involved or any agreement.
-
----
-
-### 2026-12-17 15:26:38  #國際
-
-【中美元首在晚宴上談及了伊朗問題？外交部回應】12月17日，外交部發言人郭嘉昆主持例行記者會。彭博社記者提問，有報道稱，中美元首在晚宴上談及了伊朗問題。能否進一步介紹雙方圍繞伊朗討論了哪些內容？郭嘉昆表示：“中美元首互動的相關情況，我們已經發了訊息，你可以查閱。”（澎湃新聞）
-
----
-
-### 2026-12-17 15:26:27  #其他
-
-德意志銀行將阿斯利康的目標價從12000便士上調至12500便士。
-
----
-
-### 2026-12-17 15:26:17  #MKT News #Market Regions #Greater China
-
-【South Korean engineer sentenced to eight years in China for espionage; Foreign Ministry says violations are handled in accordance with law】At a regular press briefing on Dec. 17, Foreign Ministry spokesman Guo Jiakun declined to confirm details of a Chinese court’s sentencing of a South Korean engineer to eight years in prison for espionage, saying China handles illegal and criminal activity in accordance with the law. He referred questions on the specific case to the relevant Chinese authorities.
-
----
-
-### 2026-12-17 15:26:16  #MKT News #Market Regions #Emerging Markets #DXY #Impact bullish
-
-Philippine central bank governor: The peso’s depreciation is actually due to dollar strength.
-
----
-
-### 2026-12-17 15:26:13  #央行 #市場 #國際
-
-菲律賓央行行長：比索貶值確實是由於美元走強。
-
----
-
-### 2026-12-17 15:25:53  #焦點 #國際
-
-【中方在美輸華晶片問題立場一貫明確】12月17日，外交部發言人郭嘉昆主持例行記者會。路透社記者提問，外交部能否進一步介紹中美雙方在G20期間商定推進的晶片合作細節？該合作將涉及哪些晶片？目前是否已簽署或起草相關協議？ 對此，郭嘉昆表示：“關於中美元首互動的情況，中方已經發了訊息，你可以查閱。中方在美國輸華晶片問題上的立場是一貫、明確的。”（北京日報）
-
----
-
-### 2026-12-17 15:25:43  #公司 #國際
-
-【外媒稱韓國工程師在中國被判刑 中方一貫依法查處違法犯罪活動】12月17日，外交部發言人郭嘉昆主持例行記者會。 路透社記者提問，中國一家法院判處曾在三星電子和長鑫儲存工作的韓國工程師8年監禁，理由是間諜罪，這是他女兒向路透社透露的。發言人能否確認這一判決並分享更多細節，對此有何評論？ 郭嘉昆表示，中方一貫依法查處違法犯罪活動。關於你提到的個案具體情況，可向中方主管部門瞭解。（北京日報）
-
----
-
-### 2026-12-17 15:24:40  #國際
-
-【日本能源企業Eneos購入1月裝船美國原油 較迪拜基準溢價每桶15至16美元】據知情交易商透露，日本煉油企業Eneos以較迪拜基準溢價每桶15至16美元的價格，購入約200萬桶1月裝船的美國原油。採購品種包括西德克薩斯中質原油與西德克薩斯輕質原油。這批貨船預計3月交付。
-
----
-
-### 2026-12-17 15:24:30  #MKT News #Market Regions #Greater China #CSI300 #Impact bearish #CNH #Copper
-
-【Shanghai property development investment falls 9.0% in Jan-Nov】Shanghai property development investment fell 9.0% y/y in Jan-Nov 2026. Floor space under construction fell 13.2% to 137.8 mln sqm, with residential space down 13.3% to 64.0 mln sqm. New starts fell 19.8% to 10.4 mln sqm, including a 22.2% drop in residential starts to 5.4 mln sqm. Completions rose 1.6% to 13.5 mln sqm, with residential completions up 10.4% to 7.1 mln sqm. Property sales fell 3.9% to 13.7 mln sqm; residential sales dropped 26.8% to 8.2 mln sqm.
-
----
-
-### 2026-12-17 15:24:01  #觀點
-
-摩根士丹利將法拉利（Ferrari）的目標價從464美元下調至446美元。
-
----
-
-### 2026-12-17 15:23:44  #行業 #資料 #其他
-
-【上海：1-11月房地產開發投資同比下降9.0%】上海市統計局公佈資料，2026年1-11月，上海市房地產開發投資比去年同期下降9.0%。商品房施工面積13776.40萬平方米，下降13.2%；其中，住宅施工面積6396.08萬平方米，下降13.3%。商品房新開工面積1035.16萬平方米，下降19.8%；其中，住宅新開工面積542.78萬平方米，下降22.2%。商品房竣工面積1345.98萬平方米，增長1.6%；其中，住宅竣工面積713.36萬平方米，增長10.4%。商品房銷售面積1372.84萬平方米，下降3.9%；其中，住宅銷售面積816.21萬平方米，下降26.8%。
-
----
-
-### 2026-12-17 15:23:23  #公司 #國際
-
-【商務部：對3家歐盟企業在華實體開展外國補貼影響初步調查】12月17日，商務部新聞發言人黃玲在例行新聞釋出會上表示，商務部近期對3家歐盟企業在華實體開展了外國補貼影響初步調查，併發放了調查問題單。下一步，將根據初步調查情況，決定是否釋出公告正式啟動調查。
-
----
-
-### 2026-12-17 15:22:43  #其他
-
-【蘇州用電破紀錄】昨天（12月16日）11時10分，蘇州電網冬季最高用電負荷衝到3003.2萬千瓦，創歷史新高，較冬季歷史最高負荷增長1.47%。目前蘇州電網執行平穩，電力供應有序。（蘇州釋出）
-
----
-
-### 2026-12-17 15:22:03  #公司 #市場 #國際
-
-【Imperial Brands拒絕Altria和日本菸草每股38英鎊的收購報價】Imperial Brands在宣告中表示，董事會一致拒絕Altria和日本菸草提出的每股38英鎊現金收購方案，認為該報價“嚴重低估”公司價值。該報價較Imperial Brands 11月25日每股30.30英鎊的收盤價溢價25.4%。Imperial Brands董事會此前還拒絕了每股36.40英鎊和37.40英鎊的兩項報價。Imperial Brands願意考慮進一步的收購提案。Altria和日本菸草須在12月24日前宣佈是否有意正式提出收購要約。
-
----
-
-### 2026-12-17 15:21:53  #MKT News #Brent #Impact bullish #WTI
-
-【Saudi-led coalition says it intercepted two ballistic missiles aimed at eastern Saudi Arabia】The Saudi-led coalition’s air defenses intercepted and destroyed two ballistic missiles fired by Yemen’s Houthi movement toward eastern Saudi Arabia early on Dec. 17 local time, coalition spokesman Turki al-Maliki said on social media.
-
----
-
-### 2026-12-17 15:21:46  #觀點
-
-摩根士丹利將博柏利（Burberry）的目標價從1350便士下調至1250便士。
-
----
-
-### 2026-12-17 15:21:41  #公司
-
-【國海證券：維持中科曙光“買入”評級，全棧AI價值或迎重估】國海證券日前研報指出，中科曙光超節點系統全球領先，全棧AI價值或迎重估。公司營業收入由2021年的112億元增至2025年的149.64億元，2024年是近五年唯一負增長年份，2025年即恢復兩位數增長；2026Q3單季營收47.73億元，同比增長60.68%，收入端明顯提速。公司另以80億元可轉債加碼先進算力叢集、AI訓推一體機與國產化先進儲存，三個專案建成後經營期年均預計銷售收入合計113.88億元。算存網冷管軟六維協同，全棧自研構築國產算力底座算力側沿“超節點—超叢集—超級工程”三級體系推進，scaleX旗艦超節點兼具高密度整合與高速互連，多項關鍵效能指標達到國際領先水平，其中，scaleX96實現單櫃96卡一級全互連，FP4算力達604PFLOPS，統一編址視訊記憶體達27.65TB；scaleX192實現單櫃192卡一級全互連，FP4算力達1.2EFLOPS。曙光8000則是我國首個全國產十萬卡AI超叢集並接入國家超算網際網路。公司是我國核心資訊基礎設施領軍企業，為中科院頂級孵化平臺，受到人工智慧和自主可控的推動，公司長期成長趨勢明確。維持“買入”評級。
-
----
-
-### 2026-12-17 15:21:35  #其他
-
-【多國聯軍稱攔截並摧毀兩枚射向沙特東部的彈道導彈】當地時間12月17日凌晨，沙烏地阿拉伯主導的多國聯軍發言人圖爾基·馬利基在社交媒體上發文稱，聯軍防空部隊攔截並摧毀了葉門胡塞武裝向沙特東部地區發射的兩枚彈道導彈。（央視新聞）
-
----
-
-### 2026-12-17 15:21:26  #MKT News #Market Regions #Wall Street (US) #BARC.L #Impact bullish
-
-【Barclays reportedly plans to expand U.S. transaction banking】Barclays is preparing to expand its U.S. transaction banking business, aiming to offer corporate clients more services globally, people familiar with the matter said. The London-based bank is developing technology to improve corporate treasury services and replicate some of its U.K. strengths in the U.S. Its push would take it further into territory dominated by JP Morgan, Citigroup and BofA. Transaction banking, which includes payments, cash management and trade finance, generates stable revenue; the industry brought in nearly $1.3 trillion last year, according to McKinsey. JP Morgan, BofA, Citigroup and Wells Fargo together hold 39% of the U.S. market, according to Crisil Coalition Greenwich. Barclays executives plan to leverage existing relationships with corporate clients in the U.K., Europe and Asia, as well as U.S. investment banking clients, to grow the business.
-
----
-
-### 2026-12-17 15:20:34  #MKT News #Important #Market Regions #Greater China #Europe & UK
-
-【MOFCOM: China is a partner that can help Europe address its problems】MOFCOM spokesperson Huang Ling said on Dec. 17 that China is not responsible for Europe’s economic and trade problems, but can help address them.
-
----
-
-### 2026-12-17 15:20:23  #行業 #焦點 #國際
-
-【商務部：中國是可以幫助歐洲解決問題的同路人】12月17日，商務部舉行例行新聞釋出會。商務部新聞發言人黃玲談了在歐中資企業的話題。她表示，中方多次強調，中國不是歐洲所面臨的經貿問題的製造者，而是可以幫助歐洲解決問題的同路人。（澎湃新聞）
-
----
-
-### 2026-12-17 15:19:14  #公司
-
-【億緯鋰能旗下成都公司增資至16.1億】天眼查App顯示，近日，成都億緯鋰能有限公司發生工商變更，註冊資本由7.6億人民幣增至16.1億人民幣，增幅約112%。成都億緯鋰能有限公司成立於2022年4月，法定代表人為周紅豔，經營範圍包括電池製造、電池銷售、電子專用材料製造等。股東資訊顯示，該公司由億緯鋰能（300014）全資持股。
-
----
-
-### 2026-12-17 15:18:21  #觀點
-
-摩根士丹利將西門子（Siemens）的目標價從284歐元下調至275歐元。
-
----
-
-### 2026-12-17 15:17:24  #公司 #國際
-
-【日本交易所集團執行長：正商討組建交易時長研討小組】日本交易所集團執行長在週四例行記者會上表示，集團考慮成立專門小組，研討是否延長交易時間，相關細節尚未敲定。小組的成立時間與成員名單均未確定。如果能夠提升日本股票投資者的交易便利度，日本交易所集團將研討包括晚間時段在內的交易時間延長方案。CEO稱：“如果其他市場參與者無法配合調整、市場缺乏流動性，延長交易時間就沒有意義。因此我們需要持續和市場各方溝通。”
-
----
-
-### 2026-12-17 15:17:15  #MKT News #Macro & Rates #The Fed (FOMC) #DXY #Impact bearish #S&P500
-
-【Capital Economics: Dollar may weaken in 2027 as upside drivers fade】The dollar may weaken in 2027 as factors supporting it fade, Capital Economics economists said in a report. Easing price pressures may cool market expectations for Fed rate hikes later in 2027, weighing on the currency. An expected decline in U.S. stocks over the coming months could also pressure the dollar.
-
----
-
-### 2026-12-17 15:16:32  #MKT News #Market Regions #Greater China
-
-【Bond futures midday close】China's main 2-year Bond futures contract rose 0.03%, the 5-year gained 0.06%, the 10-year added 0.09% and the 30-year advanced 0.26%.
-
----
-
-### 2026-12-17 15:16:23  #其他
-
-【馬術、高爾夫、現代五項等或被移出奧運會】16日凌晨，國際奧委會丟擲一記重磅炸彈：2032年布里斯班奧運會首批設項名單公佈，38個分項獲得直接推薦，而9個現有奧運分項遺憾落選，進入最後階段的“保級評估”。這9個專案分別是：馬術（盛裝舞步、三項賽、場地障礙）、曲棍球、水球、公開水域游泳、現代五項、BMX小輪車競速和高爾夫球。與此同時，還有9個爭取入圍的候選分項，分別是：棒球/壘球、攀巖、T20板球、腰旗橄欖球、五人制足球、空手道、滑板碗池、滑板街式和衝浪。接下來的幾個月，這18個分項將上演一場殘酷的“18爭9”淘汰賽。（央視新聞）
-
----
-
-### 2026-12-17 15:16:10  #焦點 #國際
-
-【商務部：中美將落實吉隆坡經貿磋商聯合安排進一步延期】商務部新聞發言人黃玲在17日舉行的例行新聞釋出會上回答關於中美關稅休戰協議是否已獲延長的提問時說，中美雙方經貿團隊將以兩國元首重要共識為引領，繼續加強溝通，尊重彼此核心利益和重大關切，落實吉隆坡經貿磋商聯合安排進一步延期，為中美雙方企業提供穩定預期和良好環境。同時，加強分歧管控、擴大互利合作，找到妥善解決雙方關切的辦法，不斷豐富基於尊重、公平、對等的建設性戰略穩定關係的內涵。（新華社）
-
----
-
-### 2026-12-17 15:16:08  #公司
-
-【公司四季度訂單情況如何？久之洋回應】有投資者向久之洋（300516.SZ）提問，四季度訂單情況如何？12月17日，公司回答表示，公司前三季度業績情況請您查閱《2026年第三季度報告》。公司目前生產經營工作均正常開展，四季度業績情況請關注公司後續披露的定期報告及相關公告。
 
 ---
