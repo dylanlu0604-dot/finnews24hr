@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-20 16:55:33",
-  "count": 7697,
+  "updated": "2026-12-20 16:59:24",
+  "count": 7694,
   "items": [
+    {
+      "id": "mkt:01a292ab-894f-7449-ba16-c7b611fb7d8a",
+      "time": "2026-12-20 16:57:24",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "【Democrats seek limits on Iran military action as $1.15 trillion defense bill fails Senate vote】The U.S. Senate on Sunday failed to advance a $1.15 trillion defense policy bill in a procedural vote, leaving its chances of passage this year close to nil. The motion to move the National Defense Authorization Act (NDAA) to the next stage failed 56-42, short of the 60 votes required. The bill has faced repeated setbacks since its release earlier this month, including three defeats in the House. With no further Senate sessions scheduled, Congress may break its 65-year streak of passing an annual NDAA. Days of talks between the Trump administration and the Senate failed to produce agreement. Democrats had sought provisions restricting U.S. military action against Iran, but the demand was not included."
+    },
     {
       "id": "mkt:01a292a7-0510-7449-ba16-b9e18fdf3026",
       "time": "2026-12-20 16:52:28",
@@ -68938,39 +68947,6 @@
         "公司"
       ],
       "text": "【蘋果首款產品Apple-1電腦將被拍賣，由喬布斯親筆編號】為紀念蘋果公司成立50週年，一臺由公司聯合創始人之一史蒂夫·喬布斯親筆寫下編號的Apple-1電腦將於明年1月16日拍賣，預計拍價將達到100萬美元。Apple-1電腦是蘋果公司1976年7月推出的初代電腦，也是蘋果公司的第一款產品，當時零售價為666.66美元。該型電腦總共只生產了大約200臺，如今存世不足75臺，其中確認由喬布斯親筆寫上編號的只有3臺。另外兩臺在2022年都發生過交易，售價分別為46.875萬美元和44.2118萬美元。即將拍賣的這臺電腦，其主機板上喬布斯親筆寫下的編號為50，表示這是200臺Apple-1電腦中的第50臺，這個數字也正好適配蘋果公司成立50週年。"
-    },
-    {
-      "id": "5276920",
-      "time": "2026-12-13 16:59:15",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【伊朗革命衛隊稱三艘油輪在霍爾木茲海峽觸雷爆炸】當地時間12月13日，伊朗伊斯蘭革命衛隊釋出公告稱，12日晚以來，有三艘油輪在霍爾木茲海峽觸雷後發生爆炸和火災，儘管有美軍空中掩護和護航，事故仍然發生。革命衛隊表示，這三艘油輪在未經授權的航線上航行時觸雷，隨後發生爆炸和火災。此外，美軍還損失一架MQ-9無人機。革命衛隊警告稱，任何違反已公佈規定或無視海上警告的行為，都將受到嚴厲制裁。（央視新聞）"
-    },
-    {
-      "id": "5276919",
-      "time": "2026-12-13 16:58:03",
-      "tags": [
-        "其他"
-      ],
-      "text": "【粵黔跨省醫療機構檢驗結果互認工作啟動】記者13日從貴州省衛生健康委獲悉，廣東、貴州兩省衛生健康委近日聯合印發《粵黔跨省檢驗結果互認工作方案》，啟動跨省醫療機構檢驗結果互認工作，首批涉及兩省104家醫療機構、56項檢驗專案。（新華社）"
-    },
-    {
-      "id": "5276918",
-      "time": "2026-12-13 16:57:52",
-      "tags": [
-        "其他"
-      ],
-      "text": "【武漢市教育局：可靈活安排停課】12月12日至19日，武漢市將先後出現兩輪強低溫雨雪冰凍過程。今天（13日），武漢市教育局發出工作提示，明確部分學校必要時可由各區教育局統籌，靈活安排停課。"
-    },
-    {
-      "id": "5276917",
-      "time": "2026-12-13 16:56:30",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國地質調查局：索羅門群島拉塔西南15公里處發生5.1級地震。"
     }
   ]
 }

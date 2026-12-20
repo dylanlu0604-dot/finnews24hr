@@ -1,7 +1,16 @@
 {
   "date": "2026-12-20",
-  "count": 419,
+  "count": 420,
   "items": [
+    {
+      "id": "mkt:01a292ab-894f-7449-ba16-c7b611fb7d8a",
+      "time": "2026-12-20 16:57:24",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "【Democrats seek limits on Iran military action as $1.15 trillion defense bill fails Senate vote】The U.S. Senate on Sunday failed to advance a $1.15 trillion defense policy bill in a procedural vote, leaving its chances of passage this year close to nil. The motion to move the National Defense Authorization Act (NDAA) to the next stage failed 56-42, short of the 60 votes required. The bill has faced repeated setbacks since its release earlier this month, including three defeats in the House. With no further Senate sessions scheduled, Congress may break its 65-year streak of passing an annual NDAA. Days of talks between the Trump administration and the Senate failed to produce agreement. Democrats had sought provisions restricting U.S. military action against Iran, but the demand was not included."
+    },
     {
       "id": "mkt:01a292a7-0510-7449-ba16-b9e18fdf3026",
       "time": "2026-12-20 16:52:28",
