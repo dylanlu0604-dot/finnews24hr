@@ -1,7 +1,36 @@
 {
   "date": "2026-12-21",
-  "count": 142,
+  "count": 145,
   "items": [
+    {
+      "id": "5293076",
+      "time": "2026-12-21 06:34:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：虛假且完全腐敗的新聞媒體拒絕報道，但過去幾周是國會歷史上最高產的立法會期之一。多項法案、兩黨改革以及政策已頒佈。"
+    },
+    {
+      "id": "5293075",
+      "time": "2026-12-21 06:33:18",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "比特幣跌破46000美元，日內跌2.31%。"
+    },
+    {
+      "id": "mkt:01a29595-354a-7ccf-8611-6f95bb9117b4",
+      "time": "2026-12-21 06:31:53",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Copper",
+        "Impact bullish"
+      ],
+      "text": "Cantera Copper: Copper production is about 2,620 mt quarter to date. If the broken crusher is not back online by year-end, 2026 output is expected to be about 12,329 mt."
+    },
     {
       "id": "5293056",
       "time": "2026-12-21 06:28:57",
