@@ -1,7 +1,15 @@
 {
   "date": "2026-12-21",
-  "count": 92,
+  "count": 93,
   "items": [
+    {
+      "id": "mkt:01a29520-2d4d-7449-ba1a-244a6a993b66",
+      "time": "2026-12-21 04:24:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. Senate passes bipartisan health bill extending program funding through 2027】The U.S. Senate passed a bipartisan healthcare bill extending funding through 2027 for community health centers, the National Health Service Corps and some Medicare and Medicaid programs, alongside other reforms aimed at improving access to care."
+    },
     {
       "id": "mkt:01a2951b-dd51-7449-ba1a-1ae314fec124",
       "time": "2026-12-21 04:19:20",
