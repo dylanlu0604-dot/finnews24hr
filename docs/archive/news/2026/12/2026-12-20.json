@@ -1,7 +1,53 @@
 {
   "date": "2026-12-20",
-  "count": 134,
+  "count": 139,
   "items": [
+    {
+      "id": "5291894",
+      "time": "2026-12-20 08:04:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國託尼斯2號核反應堆在停堆後已恢復執行。"
+    },
+    {
+      "id": "5291893",
+      "time": "2026-12-20 08:02:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以色列總理與阿聯酋總統通話討論深化雙邊關係】以色列總理艾森科特19日晚與阿聯酋總統穆罕默德通電話，雙方就深化兩國關係、拓展合作等議題進行討論。這是艾森科特就任以色列總理以來首次與穆罕默德通電話。以色列總理辦公室當天發表宣告說，艾森科特感謝穆罕默德此前對其就任總理表示祝賀，並對穆罕默德推動簽署有關以色列與阿拉伯國家關係正常化的“亞伯拉罕協議”、促成兩國建立外交關係表示讚賞。艾森科特強調，他致力於進一步加強以色列與阿聯酋關係，將推動擴大兩國在安全和民用領域的合作，包括投資、能源、水資源和科技等。艾森科特本月10日宣誓就任以色列總理。16日，艾森科特會見阿聯酋駐以色列大使，雙方就深化兩國戰略合作等議題進行討論。（新華社）"
+    },
+    {
+      "id": "mkt:01a290c1-f445-7449-ba14-0f596c8bfba4",
+      "time": "2026-12-20 08:02:39",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "【Israel PM, UAE president discuss strengthening ties】Israeli Prime Minister Eisenkot spoke with UAE President Mohammed on the evening of the 19th, their first call since Eisenkot took office. Eisenkot said he would seek to expand bilateral security and civilian cooperation, including in investment, energy, water and technology, and praised the Abraham Accords that established diplomatic ties between the countries."
+    },
+    {
+      "id": "5291892",
+      "time": "2026-12-20 08:01:29",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【日本為小規模期權市場的復甦鋪路】根據對大阪交易所資料的分析，個股期權交易今年以來幾乎翻倍，日均成交量約為 2.55 萬份合約。雖然這與其他市場許多個股每天動輒數千份、有時數百萬份的期權成交相比只是很小一部分，但增幅已足以引起關注。\"2025 年到 2026 年上半年成交量的爆發相當極端，\"Optiver 高階衍生品交易員史蒂夫・桑福德表示，並稱投資者仍在適應這些新產品。\"目前還沒有'流動性帶來流動性'這樣的良性迴圈，但我認為隨著時間推移、更多人獲得參與渠道，這會出現。\"日本主要衍生品交易所一直在尋求重振這個長期低迷的市場。自高頻交易商 Optiver 兩年前開始為日本個股期權做市以來，大阪交易所擴大了可做市標的數量，並在今年新增第三家做市商，為長期增長打下基礎。"
+    },
+    {
+      "id": "mkt:01a290c0-86a9-7449-ba14-027f3b548e3c",
+      "time": "2026-12-20 08:01:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bearish"
+      ],
+      "text": "Market sources: Japan may pull back from industrial investment if returns lag Japanese bond yields."
+    },
     {
       "id": "mkt:01a290bb-2f95-7449-ba13-fc5819bc8662",
       "time": "2026-12-20 07:55:15",
