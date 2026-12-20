@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-21 00:10:19",
-  "count": 7744,
+  "updated": "2026-12-21 00:14:00",
+  "count": 7745,
   "items": [
+    {
+      "id": "5292369",
+      "time": "2026-12-21 00:11:17",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【王毅分別會見烏茲別克、哈薩克、吉爾吉斯斯坦外長】中共中央政治局委員、外交部長王毅20日在福建泉州分別會見來華出席中國－中亞外長第七次會晤的烏茲別克外長賽義多夫、哈薩克外長特列烏別爾季、吉爾吉斯斯坦外長庫魯巴耶夫。（新華社）"
+    },
+    {
+      "id": "mkt:01a29438-9272-7449-ba19-447af9731d57",
+      "time": "2026-12-21 00:11:04",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "CENTCOM: The aircraft carrier USS George H.W. Bush is sailing in the Arabian Sea. Two aircraft carriers are currently supporting U.S. military operations in the Middle East."
+    },
     {
       "id": "5292366",
       "time": "2026-12-21 00:06:16",
@@ -69393,17 +69413,6 @@
         "國際"
       ],
       "text": "【習近平抵達美國邁阿密】當地時間12月13日上午，國家主席習近平乘專機抵達美國邁阿密，應美國總統特朗普邀請，出席二十國集團領導人第二十一次峰會。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a2702e-81c4-7aad-996d-21b813e86c1e",
-      "time": "2026-12-14 00:13:45",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Xi Jinping arrives in Miami】Chinese President Xi Jinping arrived in Miami on the 13th local time to attend the 21st G20 Leaders’ Summit."
     }
   ]
 }
