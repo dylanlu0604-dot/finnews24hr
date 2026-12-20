@@ -1,7 +1,49 @@
 {
   "date": "2026-12-20",
-  "count": 614,
+  "count": 618,
   "items": [
+    {
+      "id": "mkt:01a29417-02b8-7449-ba19-21426a4c9703",
+      "time": "2026-12-20 23:34:25",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "WTI"
+      ],
+      "text": "【Ukraine confirms another strike on Crimea Bridge】Ukrainian Defense Minister Hmara said on the 20th that Ukrainian forces struck Crimea Bridge, damaging its arch, support structures and rail tracks and halting rail traffic. A Ukrainian drone swarm suppressed Russian air defenses, enabling the strike, he said. The operation involved Ukrainian special forces, intelligence agencies, the navy and missile and artillery units."
+    },
+    {
+      "id": "mkt:01a29416-2882-7449-ba19-1ad21ba552d6",
+      "time": "2026-12-20 23:33:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Pakistan’s diplomatic mission in Iran is in contact with Iranian authorities, the Foreign Ministry said."
+    },
+    {
+      "id": "5292312",
+      "time": "2026-12-20 23:33:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "【江西省釋出大霧黃色預警訊號】江西省氣象臺2026年12月20日23時16分發布大霧黃色預警訊號：預計未來12小時內，九江、吉安、萍鄉、新餘、景德鎮五市和撫州市西部及上饒市東部的部分地區可能出現能見度小於500米的霧，請注意防範。"
+    },
+    {
+      "id": "mkt:01a29415-e92b-7449-ba19-1000188fb41e",
+      "time": "2026-12-20 23:33:13",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "【U.S. Senate passes strongest export control package to date】The U.S. Senate unanimously passed its strongest export control legislation to date early on Dec. 20, including the AI Regulation Act and Chip Security Act, CNN and other media reported. The package, led by Republican Senator Tom Cotton and co-sponsored by 30 senators, had bipartisan support. The Chip Security Act would require chips subject to export restrictions to include security mechanisms and study potential future safeguards."
+    },
     {
       "id": "5292308",
       "time": "2026-12-20 23:31:09",
