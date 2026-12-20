@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-20 23:13:04",
-  "count": 7746,
+  "updated": "2026-12-20 23:16:55",
+  "count": 7747,
   "items": [
+    {
+      "id": "5292289",
+      "time": "2026-12-20 23:15:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "【剛果（金）在建樓房坍塌事故已致至少28人死亡】當地時間12月20日，剛果（金）一名地方官員表示，13日該國東部南基伍省一棟在建五層樓房坍塌，目前已造成至少28人死亡，其中包括幾名十幾歲的兒童。（央視新聞）"
+    },
+    {
+      "id": "5292281",
+      "time": "2026-12-20 23:12:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "候任白宮新聞秘書沃爾茨：將追究媒體責任，若存在偏見將予以指出。"
+    },
     {
       "id": "5292280",
       "time": "2026-12-20 23:12:10",
@@ -69427,19 +69443,6 @@
         "國際"
       ],
       "text": "伊朗革命衛隊海軍：兩艘違規油輪在霍爾木茲海峽撞上水雷後發生爆炸並起火。"
-    },
-    {
-      "id": "mkt:01a26ff7-5f66-7aad-996c-cd9da8a5f7d9",
-      "time": "2026-12-13 23:13:32",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bullish",
-        "Brent"
-      ],
-      "text": "【Iran’s IRGC says two more tankers hit mines and caught fire; five ablaze in Strait of Hormuz today】Iran’s Islamic Revolutionary Guard Corps (IRGC) said two more tankers it accused of violating navigation rules hit sea mines and exploded in the Strait of Hormuz in recent hours, bringing the number of tankers to catch fire there since early today to five. The IRGC Navy warned that the strait was under its intelligence and operational control and said violations of Iran’s maritime transit rules would be dealt with firmly."
     }
   ]
 }
