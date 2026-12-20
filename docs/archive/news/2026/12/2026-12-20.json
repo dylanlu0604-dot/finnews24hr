@@ -1,7 +1,15 @@
 {
   "date": "2026-12-20",
-  "count": 144,
+  "count": 145,
   "items": [
+    {
+      "id": "mkt:01a290d8-2f3e-7449-ba14-18789bb92de4",
+      "time": "2026-12-20 08:26:56",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Saudi-led coalition said Houthi claims that it issued warnings to evacuate schools and began attacking them were false."
+    },
     {
       "id": "5291898",
       "time": "2026-12-20 08:20:09",
