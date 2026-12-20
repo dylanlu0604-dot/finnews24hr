@@ -1,7 +1,32 @@
 {
-  "updated": "2026-12-21 00:02:49",
-  "count": 7743,
+  "updated": "2026-12-21 00:06:32",
+  "count": 7745,
   "items": [
+    {
+      "id": "5292365",
+      "time": "2026-12-21 00:04:55",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "微軟CEO納德拉：理解摩根大通CEO戴蒙對AI網路防禦費用的不滿。"
+    },
+    {
+      "id": "mkt:01a29430-bbd4-7449-ba19-3b292331c4d7",
+      "time": "2026-12-21 00:02:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Clashes erupt in Israel as Netanyahu calls to 'overthrow government'】Thousands of anti-government protesters rallied in Tel Aviv on the evening of the 19th against the new government led by Prime Minister Eisenkot. Clashes with police wounded at least 43 officers and dozens of others, while nearby traffic was disrupted for hours. Eisenkot condemned the violence, saying it had crossed a red line, and urged the opposition to act responsibly. Former Prime Minister and opposition leader Netanyahu accused the government of endangering national security and vowed to continue nationwide protests until it was toppled."
+    },
+    {
+      "id": "5292363",
+      "time": "2026-12-21 00:02:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "【油輪在伊拉克近海被擊中，殘骸落至另一艘錨泊油輪】伊拉克安全媒體小組稱，一艘油輪在伊拉克領海內遭一架不明無人機攻擊。油輪SHT2於週日下午13時55分在船對船轉運區內被攻擊。無人機擊中該船煙囪後墜入海中。無人機殘骸落在附近錨泊的油輪OPHELIA1上。未報告人員傷亡或物質損失。"
+    },
     {
       "id": "5292357",
       "time": "2026-12-20 23:57:47",
@@ -69389,17 +69414,6 @@
         "國際"
       ],
       "text": "美國國務卿魯比奧：已與烏茲別克總統討論關鍵礦產問題。"
-    },
-    {
-      "id": "mkt:01a27025-5d7d-7aad-996d-16f143dcdc0c",
-      "time": "2026-12-14 00:03:46",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact mixed",
-        "Brent"
-      ],
-      "text": "【Saudi defense minister to urge Trump to prevent escalation with Iran】Saudi Crown Prince Mohammed bin Salman’s brother and close aide, Defense Minister Khalid bin Salman, is expected to meet Trump in Miami on Sunday and urge him to ease tensions with Iran, Axios reported, citing a senior Saudi official. He will also meet Rubio. Saudi Arabia and the UAE are urging Trump to maintain economic pressure on Iran to bring it back to the negotiating table."
     }
   ]
 }
