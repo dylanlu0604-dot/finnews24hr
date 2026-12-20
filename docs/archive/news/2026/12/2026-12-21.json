@@ -1,7 +1,427 @@
 {
   "date": "2026-12-21",
-  "count": 93,
+  "count": 142,
   "items": [
+    {
+      "id": "5293056",
+      "time": "2026-12-21 06:28:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "現代重工將參與加拿大海軍驅逐艦專案。"
+    },
+    {
+      "id": "5293053",
+      "time": "2026-12-21 06:26:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【雲南磨憨邊檢站年驗放出入境人員首破300萬人次】從磨憨出入境邊防檢查站瞭解到，截至12月19日，該站今年驗放出入境人員達300.1萬餘人次，同比增長超4.5%，首次突破300萬人次。其中外籍出入境人員150萬餘人次，佔比超五成，免簽入境外籍人員超74萬人次。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2958e-92bf-7ccf-8611-6772bdc6c683",
+      "time": "2026-12-21 06:24:38",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals"
+      ],
+      "text": "Agia Resources agreed to sell the Santa Barbara gold project for A$10 million."
+    },
+    {
+      "id": "mkt:01a2958b-b120-7ccf-8611-5c20a90fc8b4",
+      "time": "2026-12-21 06:21:29",
+      "tags": [
+        "MKT News",
+        "DXY",
+        "Impact bearish"
+      ],
+      "text": "The dollar index edged down 0.04% to 106.39 in early trading."
+    },
+    {
+      "id": "mkt:01a29589-ba0d-7ccf-8611-51a96aa3b045",
+      "time": "2026-12-21 06:19:20",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "【Tanker hit by drone in Iraqi territorial waters】Iraq’s military said a drone of unknown origin struck a tanker in Iraqi territorial waters at 1355 on the 20th, hitting its funnel. Debris fell on a nearby vessel; there were no casualties. Two foreign tankers were attacked near the southern port of Basra on the 16th, and another was attacked at the port on the 15th."
+    },
+    {
+      "id": "5293020",
+      "time": "2026-12-21 06:17:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "【碳配額成剛性約束 鋼企應調結構挖掘增量市場】在近日於無錫舉行的2027鋼鐵市場展望暨“我的鋼鐵”年會上，與會嘉賓認為，當前行業仍呈現供強需弱格局，需求面臨下行風險。展望2027年，碳市場將成為行業繞不開的硬性約束，其成本壓力或成為產能出清的催化劑。不過，行業也存在結構性機會：“六張網”建設將拉動其中核心鋼材需求上升；精益化管理、極致降本能力和數智化水平，將成為鋼企穿越週期所仰賴的“內功”。"
+    },
+    {
+      "id": "5293017",
+      "time": "2026-12-21 06:16:39",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "據CME“美聯儲觀察”：美聯儲明年1月加息25個基點的機率為83.8%。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612213959949828",
+      "time": "2026-12-21 06:16:21",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【美聯儲明年1月加息25個基點的機率為83.8%】據CME“美聯儲觀察”：美聯儲明年1月維持利率不變的機率為16.2%，加息25個基點的機率為83.8%。美聯儲到明年3月維持利率不變的機率為5.0%，累計加息25個基點的機率為37.0%，累計加息50個基點的機率為58.1%。"
+    },
+    {
+      "id": "5292974",
+      "time": "2026-12-21 06:09:00",
+      "tags": [
+        "市場",
+        "央行",
+        "國際"
+      ],
+      "text": "【美債交易員已將目光投向明年初 通脹和就業資料將成關注焦點】美國國債市場的目光已越過年末假期，轉向下月公佈的最新通脹和就業資料，以判斷10年期國債收益率是否會繼續徘徊在5%左右，而該水平距離數十年來的高點不遠。由於美聯儲決策者一直未能將通脹降至2%的目標水平，交易員認為美聯儲在1月底會議上加息的可能性相當大。美聯儲於9月和本月先後加息，主席凱文·沃什在本月表示金融狀況並未過度收緊，暗示即便股市大跌，仍有進一步收緊貨幣政策的空間。"
+    },
+    {
+      "id": "mkt:01a29578-936c-7ccf-8611-4d6b30257d5c",
+      "time": "2026-12-21 06:00:36",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump said recent weeks had been among the most productive legislative periods in U.S. congressional history, with long-awaited bills and bipartisan reforms passed and enacted."
+    },
+    {
+      "id": "5292950",
+      "time": "2026-12-21 06:00:28",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【集中整治以來 全國已查處群眾身邊不正之風和腐敗問題257萬起】自2024年起，按照黨中央部署，中央紀委國家監委在全國開展群眾身邊不正之風和腐敗問題集中整治，為期三年。日前，記者從中央紀委國家監委獲悉，集中整治以來，截至2026年11月，全國查處群眾身邊不正之風和腐敗問題257萬起，處分178.1萬人，移送檢察機關6.3萬人。各級紀檢監察機關整改整治群眾反映強烈的突出問題822.9萬個，直接或推動返還群眾被貪佔挪用、吃拿卡要等財物3132.1 億元。（央視新聞）"
+    },
+    {
+      "id": "5292937",
+      "time": "2026-12-21 05:56:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗副外長：我們為印度船隻過境提供了便利，並正與新德里一道努力在各領域擴大合作。"
+    },
+    {
+      "id": "5292916",
+      "time": "2026-12-21 05:51:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "日經民調顯示，日本首相內閣支援率下降2個百分點至58%。"
+    },
+    {
+      "id": "5292857",
+      "time": "2026-12-21 05:40:06",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "特朗普：關稅正把世界各地的公司帶回美國。一家安大略公司一直在每週繳納50萬美元的美國關稅，現在它正把兩條生產線遷往得克薩斯。"
+    },
+    {
+      "id": "mkt:01a29565-10cf-7ccf-8611-46b997f72eea",
+      "time": "2026-12-21 05:39:17",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "U.S. President Trump said tariffs are prompting companies worldwide to move back to the United States."
+    },
+    {
+      "id": "mkt:01a2955f-9a9c-7ccf-8611-3c1d590b9a79",
+      "time": "2026-12-21 05:33:20",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "A major leak in the ground-side propellant system during fueling of SpaceX’s Flight 16 prompted controllers to halt operations. Repairs are expected shortly, with another launch attempt planned for tomorrow. Weather has improved significantly for the Monday, Dec. 21 attempt; the 75-minute window opens at 3 p.m. CT (5 a.m. Tuesday Beijing time)."
+    },
+    {
+      "id": "5292803",
+      "time": "2026-12-21 05:30:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "SpaceX：在16號飛行器推進劑加註過程中，地面側推進劑系統出現嚴重洩漏，飛行控制人員因此中止了操作。預計將很快完成修復，並計劃於明天再次嘗試發射。12月21日週一發射嘗試的天氣條件明顯改善，發射視窗仍為75分鐘，將於美國中部時間下午3點開啟。"
+    },
+    {
+      "id": "5292802",
+      "time": "2026-12-21 05:30:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "SpaceX：在第16次飛行推進劑加註過程中，我們的地面側推進劑系統出現嚴重洩漏。"
+    },
+    {
+      "id": "5292777",
+      "time": "2026-12-21 05:23:49",
+      "tags": [
+        "公司"
+      ],
+      "text": "【SpaceX因天氣和發射臺故障推遲星艦試飛】SpaceX推遲了週日星艦火箭的發射嘗試，將這款飛行器的第16次試飛至少推遲到週一。公司直播的一位主持人表示，SpaceX用於向火箭加註推進劑的地面系統出現洩漏。馬斯克在X平臺發帖，將此次變動歸因於多種因素疊加，包括天氣、發射臺故障，以及船隻過於靠近火箭飛行路徑。此次任務的目標是首次在同一任務中同時回收星艦飛船與助推器，這是邁向馬斯克讓該飛行器完全可重複使用目標的關鍵一步。公司上個月首次回收了星艦飛船。在那次測試中，SpaceX原計劃嘗試\"雙回收\"，但因助推器返回發射場途中燃料不足而中止。"
+    },
+    {
+      "id": "mkt:01a29555-a663-7ccf-8611-34eee0bb4479",
+      "time": "2026-12-21 05:22:27",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump: I’m pleased to announce that all Republican lawmakers who voted to impeach me that year have now left office."
+    },
+    {
+      "id": "5292771",
+      "time": "2026-12-21 05:20:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：當年投票彈劾我的共和黨議員已全部離開公職（除了莉薩・穆爾科斯基）。"
+    },
+    {
+      "id": "5292768",
+      "time": "2026-12-21 05:19:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱一艘油輪在霍爾木茲海峽以東觸雷起火】當地時間21日凌晨，伊朗軍隊海軍表示，一艘油輪在關閉雷達系統的情況下，無視先前的警告，擅自進入了霍爾木茲海峽以東的限制區域，隨後該油輪觸雷起火。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a29551-382f-7ccf-8611-286bfec88df3",
+      "time": "2026-12-21 05:17:37",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "The Saudi-led coalition said it intercepted and destroyed a drone launched by Yemen’s Houthis toward the Riyadh region."
+    },
+    {
+      "id": "5292767",
+      "time": "2026-12-21 05:15:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍表示，已攔截並摧毀胡塞武裝向利雅得地區發射的一架無人機。"
+    },
+    {
+      "id": "5292766",
+      "time": "2026-12-21 05:14:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "【貝森特抨擊伊朗：把核野心置於民眾取暖之上，天然氣短缺已致學校停課、家庭斷電】美國財長貝森特週日在社交媒體平臺發帖稱，伊朗領導層將核野心和代理人戰爭置於民眾需求之上，與此同時，日益惡化的天然氣短缺正迫使全國多地學校停課、電力中斷。貝森特分享了《華爾街日報》週四發表的一篇報道，該報道稱，以色列3月對伊朗南帕爾斯氣田的打擊造成的破壞以及維修延誤，導致冬季用氣高峰期間天然氣供應短缺11%。伊朗現任和前任能源官員表示，財政限制和官僚拖延阻礙了維修工作，而可用資金正被用於食品和能源補貼以及重新武裝軍隊。據伊朗議會第90條委員會主席納斯拉拉·佩吉曼法爾稱，能源短缺在六個月內已導致伊朗損失約60萬個就業崗位。"
+    },
+    {
+      "id": "mkt:01a29546-673b-7ccf-8611-249f6ab6f445",
+      "time": "2026-12-21 05:05:48",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Musk: Starship launch delayed until tomorrow."
+    },
+    {
+      "id": "5292720",
+      "time": "2026-12-21 05:05:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "馬斯克：將星艦發射推遲到明天。今天出現若干問題，包括天氣存疑、部分船隻過於靠近飛行路徑以及發射臺故障，因此推後日期是審慎之舉。"
+    },
+    {
+      "id": "5292716",
+      "time": "2026-12-21 05:05:21",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "馬斯克：將星艦發射推遲至明天。"
+    },
+    {
+      "id": "5292706",
+      "time": "2026-12-21 05:01:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗副外長：伊朗不會允許軍艦和軍事裝備透過霍爾木茲海峽，德黑蘭正在霍爾木茲海峽採取預防性措施，以維護國家安全。"
+    },
+    {
+      "id": "mkt:01a29542-3b75-7ccf-8611-1a29d796e721",
+      "time": "2026-12-21 05:01:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Bahrain Defence Force: CENTCOM Commander Brad Cooper met Bahrain’s king."
+    },
+    {
+      "id": "5292692",
+      "time": "2026-12-21 04:59:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "巴林國防軍：美國中央司令部司令布拉德·庫珀會見了巴林國王。"
+    },
+    {
+      "id": "5292681",
+      "time": "2026-12-21 04:56:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "【哥倫比亞中西部發生武裝襲擊致8死5傷】哥倫比亞中西部裡薩拉爾達省省長鬍安·迭戈·帕蒂尼奧20日在社交媒體證實，該省金恰市當天發生一起武裝襲擊事件，造成8人死亡，其中包括兩名未成年人。據當地媒體報道，襲擊還造成5人受傷。（新華社）"
+    },
+    {
+      "id": "5292678",
+      "time": "2026-12-21 04:56:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "SpaceX最早可能於（當地時間）週一再次嘗試。"
+    },
+    {
+      "id": "5292677",
+      "time": "2026-12-21 04:56:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "SpaceX：因惡劣天氣推遲從德克薩斯州進行的第16次星艦發射。"
+    },
+    {
+      "id": "mkt:01a2953c-7aa2-7ccf-8611-1065ceec107e",
+      "time": "2026-12-21 04:54:58",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "SpaceX: Today’s Starship launch attempt is on hold due to a ground issue."
+    },
+    {
+      "id": "5292676",
+      "time": "2026-12-21 04:54:40",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "SpaceX推遲星艦火箭發射嘗試。"
+    },
+    {
+      "id": "5292659",
+      "time": "2026-12-21 04:51:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "【太空出差也要儀式感拉滿！朱楊柱連續在軌突破200天】神舟二十四號乘組指令長湯洪波，航天員武毅、朱楊柱在軌工作生活已近四周，目前在軌工作進展順利。朱楊柱連續在軌時長突破200天，隊友們在核心艙內與他一起慶祝。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a29538-6315-7ccf-8611-0fc5a719da9d",
+      "time": "2026-12-21 04:50:30",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "An armed attack in west-central Colombia left 8 people dead and 5 injured."
+    },
+    {
+      "id": "mkt:01a29538-2930-7ccf-8611-05b79ebaf1c8",
+      "time": "2026-12-21 04:50:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi Civil Defense said the threat in Jizan has passed."
+    },
+    {
+      "id": "5292646",
+      "time": "2026-12-21 04:49:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特民防部門稱吉讚的危險已經過去。"
+    },
+    {
+      "id": "5292619",
+      "time": "2026-12-21 04:48:43",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國產GPU開啟具身智慧訓練驗證 效能與商業化迎來關鍵考驗】國產GPU企業正在加速推進具身智慧生態適配。近日，天數智芯宣佈完成對具身智慧大規模強化學習框架RLinf的適配，相關程式碼正式合入RLinf官方主線。在此基礎上，公司完成視覺語言動作模型π0.5的兩階段訓練驗證，單臺多卡伺服器連續2萬步監督微調零中斷。"
+    },
+    {
+      "id": "5292618",
+      "time": "2026-12-21 04:48:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗總統與亞塞拜然總統強調加強雙邊關係，並對分裂性舉動保持警惕。"
+    },
+    {
+      "id": "mkt:01a29533-2065-7ccf-8610-fab69d08b73d",
+      "time": "2026-12-21 04:44:45",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi Civil Defense issues a potential danger alert for Jizan Province."
+    },
+    {
+      "id": "5292609",
+      "time": "2026-12-21 04:44:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特民防部門釋出賈贊省潛在危險警報。"
+    },
+    {
+      "id": "mkt:01a2952f-fe05-7ccf-8610-f56a76a090fc",
+      "time": "2026-12-21 04:41:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Starship set for 16th test flight, aiming to recover both stages simultaneously】SpaceX is preparing to launch Starship’s 16th test flight from Starbase, Texas, at around 3:10 p.m. U.S. Central time (5:10 a.m. Beijing time), again aiming to recover both the upper stage and Super Heavy booster in the same mission. Success would mark the first simultaneous recovery of both stages. On the 15th test flight, 36 days ago, SpaceX recovered the upper stage for the first time after it completed 14 orbits and returned to Starbase, where it was caught by the launch tower’s Mechazilla arms. The Super Heavy booster was instead directed to splash down in the Gulf of Mexico; its flight termination system activated before impact, and the booster exploded."
+    },
+    {
+      "id": "5292592",
+      "time": "2026-12-21 04:40:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "SpaceX：隨星艦42返回的幾臺猛禽發動機已在麥格雷戈試驗場再次點火，以收集有關重複使用的資料。"
+    },
+    {
+      "id": "5292573",
+      "time": "2026-12-21 04:36:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "【馬斯克回應阿克曼：清理主資訊流換閱讀體驗是值得的】比爾·阿克曼問馬斯克，為什麼X不再在回覆、轉發和點贊旁邊顯示帖子的瀏覽量。馬斯克回應稱，點進帖子仍可看到瀏覽量；如果使用者不喜歡這一點，就更不會喜歡他接下來把所有互動指標從主資訊流中移除的做法。他認為減少主資訊流中的畫素干擾是值得的。"
+    },
+    {
+      "id": "mkt:01a2952a-1d2a-7ccf-8610-edd515f2cb8b",
+      "time": "2026-12-21 04:34:54",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "The Fed (FOMC)",
+        "US Economy",
+        "US10Y",
+        "Impact bearish"
+      ],
+      "text": "【Bond market focuses on January inflation and jobs data, putting Treasuries to a fresh test】Treasury markets are watching post-holiday inflation and jobs data to gauge whether the 10-year yield can hold near 5%, close to its highest level in decades. Traders see a meaningful chance of a Fed rate hike at its late-January meeting, as officials have yet to bring inflation down to the 2% target. Inflation remains the market’s main focus. Unemployment has fallen to 4%, its lowest since early 2025, while consumer confidence continues to recover, suggesting inflationary pressures that drove Treasury yields higher this year remain in place. Priya Misra, a portfolio manager at JP Morgan Asset Management, said early-year inflation data would be the most important indicator of how much further the Fed might raise rates. She said a key question for bond markets is how financial conditions interact with Fed policy. JP Morgan Asset Management favors Treasuries, saying duration assets are hedging risk assets and markets have priced in two rate hikes in 2027."
+    },
+    {
+      "id": "5292552",
+      "time": "2026-12-21 04:30:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "SpaceX釋出星艦第16次試飛直播。"
+    },
     {
       "id": "mkt:01a29520-2d4d-7449-ba1a-244a6a993b66",
       "time": "2026-12-21 04:24:03",
