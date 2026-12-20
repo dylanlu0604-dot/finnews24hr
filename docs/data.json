@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-21 00:06:32",
-  "count": 7745,
+  "updated": "2026-12-21 00:10:19",
+  "count": 7744,
   "items": [
+    {
+      "id": "5292366",
+      "time": "2026-12-21 00:06:16",
+      "tags": [
+        "公司"
+      ],
+      "text": "微軟CEO納德拉：建議對人工智慧網路防禦按算力成本定價。"
+    },
     {
       "id": "5292365",
       "time": "2026-12-21 00:04:55",
@@ -69396,24 +69404,6 @@
         "Greater China"
       ],
       "text": "【Xi Jinping arrives in Miami】Chinese President Xi Jinping arrived in Miami on the 13th local time to attend the 21st G20 Leaders’ Summit."
-    },
-    {
-      "id": "mkt:01a27029-2875-7aad-996d-1e7859b1409c",
-      "time": "2026-12-14 00:07:55",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Industrial Metals"
-      ],
-      "text": "U.S. Secretary of State Rubio discussed critical minerals with Uzbekistan’s president."
-    },
-    {
-      "id": "5277112",
-      "time": "2026-12-14 00:07:13",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國國務卿魯比奧：已與烏茲別克總統討論關鍵礦產問題。"
     }
   ]
 }
