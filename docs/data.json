@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-20 11:27:42",
-  "count": 7627,
+  "updated": "2026-12-20 11:31:20",
+  "count": 7628,
   "items": [
+    {
+      "id": "mkt:01a2917f-ed5d-7449-ba15-203789592cd9",
+      "time": "2026-12-20 11:30:09",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Snow shuts all 29 passenger routes on Anhui waterways】Snowfall shut all 29 passenger routes on Anhui's waterways on Dec. 19. With snow continuing on Dec. 20, conditions remain unsuitable for passenger navigation; 131 ports and 11 ship locks are also closed."
+    },
     {
       "id": "5291945",
       "time": "2026-12-20 11:23:33",
