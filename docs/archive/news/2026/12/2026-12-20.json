@@ -1,7 +1,43 @@
 {
   "date": "2026-12-20",
-  "count": 456,
+  "count": 459,
   "items": [
+    {
+      "id": "mkt:01a292e3-0caf-7449-ba16-ec1b0a935435",
+      "time": "2026-12-20 17:58:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Oman's CPI fell 0.32% MoM in November."
+    },
+    {
+      "id": "mkt:01a292e1-88bd-7449-ba16-e236e07877ed",
+      "time": "2026-12-20 17:56:23",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "SZSE Component",
+        "Impact bullish"
+      ],
+      "text": "【CSC Financial: European hybrid quotas weigh on November exports as retail rebounds and penetration rises】CSC Financial said China industry association data showed November NEV sales of 2.05 mln, up 12.5% YoY and 5.7% MoM. Domestic sales rose 11.6% MoM to 1.489 mln, while exports increased 86.9% YoY but fell 7.4% MoM to 562,000, with the annual growth rate easing partly due to European hybrid-vehicle quota policies. PCA data showed NEV passenger-vehicle wholesale sales of 1.882 mln, up 10.1% YoY and 5.8% MoM; wholesale and retail penetration rates were 70.0% and 72.6%, respectively. Vehicles in the B segment and above accounted for 54.3% of retail sales, up 2.1 percentage points MoM, with B-segment sales rising 28.7%. The A-segment share fell 1.3 points to 23.0%, while A00- and A0-segment vehicles fell 0.8 points to 22.7%. January-November NEV sales rose 11.4% YoY to 16.461 mln. CSC Financial maintained its 2026 full-year sales forecast of 18.76 mln, including commercial vehicles, up about 14% YoY."
+    },
+    {
+      "id": "mkt:01a292e1-137b-7449-ba16-db765d010af9",
+      "time": "2026-12-20 17:55:53",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Hang Seng Index",
+        "Impact bullish"
+      ],
+      "text": "【CITIC Securities sees Hong Kong stocks benefiting more than A-shares from China consumption recovery in 2027】Hong Kong stocks are poised to benefit more than A-shares from a domestic consumption recovery in 2027, CITIC Securities said. The Hang Seng market has greater exposure to discretionary consumer stocks and is home to major Chinese internet platforms, while some heavyweight technology stocks also have strong consumer exposure. Recent stimulus measures and the Central Economic Work Conference’s emphasis on boosting domestic demand and prioritizing employment point to a clearer recovery path. Moving consumption-tax collection to a later stage could further strengthen local governments’ incentives to promote spending. If stimulus is stepped up and the property market stabilizes and equities rebound, lifting the wealth effect, consumer confidence could recover faster. Valuations of leading service-consumption companies may recover ahead of earnings as policy support firms. CITIC recommends consumer dividend stocks with earnings-recovery potential as core holdings, with a focus on travel and restaurant leaders and opportunities from a cyclical rebound in food and beverage."
+    },
     {
       "id": "5292120",
       "time": "2026-12-20 17:53:21",
