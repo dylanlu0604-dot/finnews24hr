@@ -1,7 +1,24 @@
 {
   "date": "2026-12-21",
-  "count": 82,
+  "count": 84,
   "items": [
+    {
+      "id": "5292449",
+      "time": "2026-12-21 04:01:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "SpaceX：目前將星艦第16次試飛的目標時間定在美中部時間下午3:10，網路直播將在發射前約40分鐘開始。"
+    },
+    {
+      "id": "mkt:01a2950b-551d-7449-ba1a-12b9fcdf7ab6",
+      "time": "2026-12-21 04:01:17",
+      "tags": [
+        "MKT News",
+        "SPCX.O"
+      ],
+      "text": "SpaceX (SPCX.O) has set a 3:10 p.m. CT target opening time for the 16th Starship flight window."
+    },
     {
       "id": "mkt:01a294fe-c132-7449-ba1a-094aa1ec60ad",
       "time": "2026-12-21 03:47:32",
