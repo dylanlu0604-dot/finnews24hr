@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-20 08:42:00",
-  "count": 7641,
+  "updated": "2026-12-20 08:45:41",
+  "count": 7640,
   "items": [
+    {
+      "id": "mkt:01a290e8-b7c4-7449-ba14-2520eae9c564",
+      "time": "2026-12-20 08:44:59",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "1211.HK",
+        "Impact bullish"
+      ],
+      "text": "BYD's Ti7 (Fangchengbao Tai 7) will launch in Australia in mid-February next year, Li Yunfei said. Global sales are nearing 400,000 units."
+    },
+    {
+      "id": "5291902",
+      "time": "2026-12-20 08:44:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "【正牌官網也會藏“毒”？國家安全部提示】國家安全部微信公眾號發文，近日，有攻擊者利用網站最佳化平臺Optimizely的漏洞，向BBC、CNN、滙豐銀行、Zoom、宜家等178個機構的官網注入了惡意程式碼。這些網站的伺服器並未被攻破，但惡意指令碼卻隨著網站正常呼叫的第三方服務，進入了使用者的瀏覽器。鏈上交易記錄顯示，攻擊者的錢包已收到多筆加密貨幣，而有多少銀行卡號和登入憑據流向攻擊者的伺服器，目前仍不得而知。此次被波及的178個機構覆蓋金融、科技、零售、傳媒、航空、醫療等行業，相關網站的訪問者遍佈全球。使用者只是像往常一樣開啟網頁、複製地址、填寫表單，財產和資訊就可能在不知不覺中被“順走”。"
+    },
     {
       "id": "5291901",
       "time": "2026-12-20 08:37:57",
@@ -68335,40 +68355,6 @@
         "Greater China"
       ],
       "text": "【Major A-share index rebalancing takes effect tomorrow】The Shenzhen Stock Exchange and Shenzhen Securities Information Co. will implement periodic constituent changes to the Shenzhen Composite Index, ChiNext Index, Shenzhen 100 Index and ChiNext 50 Index on Dec. 14. The Shenzhen Composite Index will add 30 stocks, including Moon Environment Technology, Ningxia Orient Tantalum Industry, Jinan G and Dapu Microelectronics; the ChiNext Index will add seven, including T&S Communications, Hongjing Technology, D&F Technology and China Southern Power Grid Digital; the Shenzhen 100 Index will add 10, including Techwinsemi, Han's Laser, Accelink Technologies, Hongqiao Holdings and Hangzhou Changchuan Technology; and the ChiNext 50 Index will add five, including Sinocera, T&S Communications, Jiangfeng Electronics, Tongguan Copper Foil and Chongqing Polycomp International."
-    },
-    {
-      "id": "5276233",
-      "time": "2026-12-13 08:44:58",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國使用者透過iPhone和iPad在網站及應用內使用Apple Pay結賬，或在實體店使用iPhone支付時，可以選擇PayPal提供的“先買後付”服務。"
-    },
-    {
-      "id": "mkt:01a26cdb-6030-7aad-9969-f9d9a61cc8d1",
-      "time": "2026-12-13 08:44:05",
-      "tags": [
-        "MKT News",
-        "Star Stocks",
-        "Apple",
-        "Market Themes",
-        "Magnificent 7",
-        "PYPL.O",
-        "Impact bullish",
-        "AFRM.O",
-        "Impact bearish"
-      ],
-      "text": "【Apple Pay adds PayPal buy now, pay later service in U.S.】PayPal said it began rolling out its Pay Later service this week to eligible U.S. users paying with Apple Pay on iPhone and iPad in apps and online, or in stores. Apple discontinued its own Apple Pay Later service in 2024 and shifted to third-party providers, including Klarna, Affirm and Synchrony. Providers vary by market."
-    },
-    {
-      "id": "5276231",
-      "time": "2026-12-13 08:43:40",
-      "tags": [
-        "公司",
-        "市場",
-        "焦點"
-      ],
-      "text": "【A股重要調整明起要實施】深圳證券交易所和深圳證券資訊有限公司決定於12月14日對深證成指、創業板指、深證100、創業板50等指數實施樣本股定期調整。其中，深證成指更換30只樣本，調入冰輪環境、東方鉭業、金安國紀、大普微等；創業板指更換7只樣本，調入太辰光、宏景科技、德福科技、南網數字等；深證100指數更換10只樣本，調入德明利、大族鐳射、光迅科技、宏橋控股、長川科技等；創業板50指數更換5只樣本，調入國瓷材料、太辰光、江豐電子、銅冠銅箔、國際復材。（中新經緯）"
     }
   ]
 }
