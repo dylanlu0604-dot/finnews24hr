@@ -1,7 +1,35 @@
 {
   "date": "2026-12-21",
-  "count": 89,
+  "count": 92,
   "items": [
+    {
+      "id": "mkt:01a2951b-dd51-7449-ba1a-1ae314fec124",
+      "time": "2026-12-21 04:19:20",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "WTI"
+      ],
+      "text": "【Israeli defense minister: Israel will act if Hamas is not disarmed within 90 days】Israeli Defense Minister Avigdor Lieberman said on the 20th that Israel would use all available means to act on its own if a U.S.-led “Peace Council” fails to disarm Hamas within 90 days. He was speaking at a meeting in Jerusalem with the council’s senior Gaza representative, Nickolay Mladenov, and senior official Tony Blair."
+    },
+    {
+      "id": "5292500",
+      "time": "2026-12-21 04:19:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參議院透過了一項兩黨醫療保健法案，該法案採取措施改善醫療服務的可及性。法案將社群衛生中心、國家衛生服務隊以及部分聯邦醫療保險和醫療補助專案的資金延長至2027年。"
+    },
+    {
+      "id": "5292494",
+      "time": "2026-12-21 04:18:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以防長：若90天內哈馬斯未能解除武裝 以方將自行採取行動】當地時間20日，以色列國防部長利伯曼在耶路撒冷會見由美國主導的所謂“和平委員會”加沙事務高階代表姆拉德諾夫及該委員會高階官員託尼·布萊爾時表示，如果委員會在90天內未能成功解除巴勒斯坦伊斯蘭抵抗運動（哈馬斯）武裝，以色列將動用一切可用手段自行採取行動。（央視新聞）"
+    },
     {
       "id": "5292475",
       "time": "2026-12-21 04:14:30",
