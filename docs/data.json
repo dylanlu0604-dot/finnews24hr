@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-21 06:38:23",
-  "count": 7835,
+  "updated": "2026-12-21 06:42:07",
+  "count": 7836,
   "items": [
+    {
+      "id": "mkt:01a2959c-0a31-7ccf-8611-75d74404d531",
+      "time": "2026-12-21 06:39:20",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "Silverback Mining: Drilling has begun at the Ruhizha tungsten project."
+    },
     {
       "id": "5293076",
       "time": "2026-12-21 06:34:09",
