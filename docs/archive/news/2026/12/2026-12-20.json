@@ -1,7 +1,23 @@
 {
   "date": "2026-12-20",
-  "count": 620,
+  "count": 622,
   "items": [
+    {
+      "id": "5292357",
+      "time": "2026-12-20 23:57:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廈門市釋出大風黃色預警訊號】廈門市氣象臺2026年12月20日22時20分繼續釋出大風黃色預警訊號：預計未來12小時我市及沿海東北風持續較大，廈門內海、各大橋最大可達5～6級、陣風7～8級，廈門外海、高海拔山區最大可達6～7級、陣風8～9級，崇武到東山沿海最大可達7～8級、陣風9級。請注意防範大風對海上航運、輪渡航線、濱海活動、工地施工、高空作業等的影響。當前大風預警訊號狀態：黃色（全市）。"
+    },
+    {
+      "id": "mkt:01a2942a-a940-7449-ba19-365ab681810b",
+      "time": "2026-12-20 23:55:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Two killed in car explosions west of Tehran; suspected targeted killing】Two people were killed when two cars exploded in Malard County, west of Tehran, on the 20th, state media reported. The victims were the head of a private technology company and his driver. Preliminary findings point to a suspected targeted killing, TASNIM NEWS reported, citing security concerns. Iran’s judiciary has ordered an investigation; no official agency has commented on the cause or nature of the blasts."
+    },
     {
       "id": "5292338",
       "time": "2026-12-20 23:46:20",
