@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-20 08:45:41",
-  "count": 7640,
+  "updated": "2026-12-20 08:49:21",
+  "count": 7637,
   "items": [
+    {
+      "id": "5291903",
+      "time": "2026-12-20 08:47:31",
+      "tags": [
+        "市場"
+      ],
+      "text": "【古井貢古20強力反彈 五糧液兩大單品齊升茅臺系價穩 青花郎、洋河夢之藍M6+連續重跌 白酒總價小幅回升】新浪財經“酒價內參”過去24小時收集的資料顯示，12月20日中國白酒業12大單品的終端零售均價五漲五跌二平，漲跌酒品數量相當，上漲端的累計漲幅略超下跌端，整體價盤止跌小漲。上漲端，茅臺1935的零售均價小漲1元至680元，兩連陽重返680元一線；五糧液普五八代上漲3元至784元，三連陽累計攀升12元，悉數收復前期兩連陰失地；五糧液1618大漲5元至821元，收復前期兩連陰失地並新有斬獲；古井貢古20大漲11元至516元，反彈力度遠超前一日跌幅，為今日數值漲幅最高單品；習酒君品小漲1元至621元，昨天重跌後略有回升。下跌端，飛天茅臺小跌1元至1757元，昨日平盤後小幅回撥，過去20餘日其價格始終維持在1750-1760元區間；青花汾20下跌2元至376元，短暫平盤整理後再度下探；國窖1573下跌4元至861元，前一日漲幅悉數回吐，退守860元一線；洋河夢之藍M6+下跌5元至590元，兩連陰累計損失12元，退守590元一線；青花郎重跌6元至675元，連續兩天累計下挫12元，前期四連長陽漲幅回吐近半，淪為今日數值跌幅最高單品。持平方面，精品茅臺零售均價維持在2380元，與i茅臺2359元的放量供應定價差距仍為21元；水晶劍南春持平於403元，繼續固守400元關口之上。今日白酒業12大單品的終端零售總價自3天以來低點小幅回升，儘管青花郎、洋河夢之藍M6+延續跌勢，國窖1573亦有明顯回落，但古井貢古20強力反彈，五糧液兩大單品雙雙走高，茅臺系產品價格穩定，助力整體價盤擺脫昨日跌勢。如果12大單品各取一瓶整體打包售賣，今日總售價為10464元，較昨日上漲3元。"
+    },
     {
       "id": "mkt:01a290e8-b7c4-7449-ba14-2520eae9c564",
       "time": "2026-12-20 08:44:59",
@@ -68313,48 +68321,6 @@
         "其他"
       ],
       "text": "【山西釋出大霧黃色預警】山西省氣象臺2026年12月13日07時40分發布大霧黃色預警，預警區域：大同市、朔州市、忻州市、呂梁市北部、太原市北部、陽泉市、晉中市東部、臨汾市南部、運城市南部、長治市、晉城市。預警區域24小時內可能出現能見度小於500米的霧。請有關單位和人員做好防範準備。"
-    },
-    {
-      "id": "mkt:01a26cde-0d62-7aad-996a-0c3600a474c2",
-      "time": "2026-12-13 08:47:01",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK",
-        "RYA.I",
-        "Impact bearish",
-        "JET2.L"
-      ],
-      "text": "【Cyberattack exposes data of more than 575,000 passengers at European low-cost airlines】Three European low-cost airlines were hit by a cyberattack on the 11th, exposing personal data of more than 575,000 passengers. Ryanair said the attack targeted a London-based third-party payment processor, exposing passenger names and contact details but not payment information. Jet2 said payment details of a small number of customers were leaked."
-    },
-    {
-      "id": "5276238",
-      "time": "2026-12-13 08:46:58",
-      "tags": [
-        "宏觀",
-        "公司",
-        "國際"
-      ],
-      "text": "【報道：G20草案呼籲審慎出臺人工智慧監管】據報道，二十國集團領導人計劃呼籲在出臺人工智慧新規時保持審慎，優先鼓勵創新與經濟增長。新監管規則將僅針對現有監管框架尚未充分覆蓋的新技術。 草案採用“超級智慧”這一表述，而非人工智慧，體現了美國總統特朗普的偏好。"
-    },
-    {
-      "id": "5276234",
-      "time": "2026-12-13 08:46:20",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【網路攻擊致歐洲多家廉航乘客資訊洩露】據英國方面訊息，歐洲三家廉價航空公司11日遭遇網路攻擊，導致共計超過575000名乘客的個人資訊洩露。愛爾蘭瑞安航空公司表示，網路攻擊重點是一家總部設在英國倫敦的第三方支付處理商，該公司客戶洩露資訊涉及乘客姓名、聯絡方式等，但沒有付款資訊。英國捷特二航空公司表示，該公司有少量客戶的付款細節被洩露。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a26cdd-42a8-7aad-996a-023d4349ce33",
-      "time": "2026-12-13 08:46:09",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Major A-share index rebalancing takes effect tomorrow】The Shenzhen Stock Exchange and Shenzhen Securities Information Co. will implement periodic constituent changes to the Shenzhen Composite Index, ChiNext Index, Shenzhen 100 Index and ChiNext 50 Index on Dec. 14. The Shenzhen Composite Index will add 30 stocks, including Moon Environment Technology, Ningxia Orient Tantalum Industry, Jinan G and Dapu Microelectronics; the ChiNext Index will add seven, including T&S Communications, Hongjing Technology, D&F Technology and China Southern Power Grid Digital; the Shenzhen 100 Index will add 10, including Techwinsemi, Han's Laser, Accelink Technologies, Hongqiao Holdings and Hangzhou Changchuan Technology; and the ChiNext 50 Index will add five, including Sinocera, T&S Communications, Jiangfeng Electronics, Tongguan Copper Foil and Chongqing Polycomp International."
     }
   ]
 }
