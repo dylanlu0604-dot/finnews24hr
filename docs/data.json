@@ -1,7 +1,48 @@
 {
-  "updated": "2026-12-20 23:16:55",
-  "count": 7747,
+  "updated": "2026-12-20 23:20:44",
+  "count": 7751,
   "items": [
+    {
+      "id": "5292293",
+      "time": "2026-12-20 23:17:34",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國參議員科頓：參議院已透過《晶片安全法案》。"
+    },
+    {
+      "id": "mkt:01a29407-44ad-7449-ba19-0eae079d5bac",
+      "time": "2026-12-20 23:17:13",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "French foreign minister: In our view, this is the only way to avoid a permanent state of war and therefore the only way to ensure Israel’s long-term security."
+    },
+    {
+      "id": "mkt:01a29407-36b9-7449-ba19-0617b8ad3830",
+      "time": "2026-12-20 23:17:10",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "French foreign minister: This policy jeopardizes the prospect of achieving a just and lasting peace based on a two-state solution."
+    },
+    {
+      "id": "5292292",
+      "time": "2026-12-20 23:17:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭總統澤連斯基：預計本週將發放新的撥款，用於國防和預算支援。預計總額為98.5億歐元，其中超過80億歐元將用於國防。另有14.5億歐元將透過宏觀金融援助提供。"
+    },
+    {
+      "id": "mkt:01a29406-f576-7449-ba18-feb25702819f",
+      "time": "2026-12-20 23:16:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "France’s foreign minister said the continued bombing of civilians and obstruction of humanitarian aid in Gaza were intolerable, and aid must enter immediately and at scale. There was no justification for violating previous agreements or systematically challenging the status quo at holy sites."
+    },
     {
       "id": "5292289",
       "time": "2026-12-20 23:15:55",
@@ -69434,15 +69475,6 @@
         "WTI"
       ],
       "text": "【Iran’s IRGC mocks Bessent: watch tanker explosion footage before claiming victory】Iran’s IRGC Navy said footage of the tanker explosions and reported losses should be sent to U.S. Treasury Secretary Scott Bessent and CENTCOM’s “smuggler commander” before they again claim victory, adding that battlefield realities cannot be changed by fabricated data, concealment or boasting."
-    },
-    {
-      "id": "5277067",
-      "time": "2026-12-13 23:16:58",
-      "tags": [
-        "焦點",
-        "國際"
-      ],
-      "text": "伊朗革命衛隊海軍：兩艘違規油輪在霍爾木茲海峽撞上水雷後發生爆炸並起火。"
     }
   ]
 }
