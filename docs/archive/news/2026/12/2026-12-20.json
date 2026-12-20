@@ -1,7 +1,25 @@
 {
   "date": "2026-12-20",
-  "count": 227,
+  "count": 229,
   "items": [
+    {
+      "id": "mkt:01a29186-a8f0-7449-ba15-2d8359ed0e73",
+      "time": "2026-12-20 11:37:30",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders"
+      ],
+      "text": "【Nio's Li Bin says charging for assisted driving is a commercial decision and trade-off】At NIO DAY 2026, Li Bin said whether assisted driving is included in the vehicle price is a commercial choice. Pay-as-you-go may be preferable, like mobile phone service, and could better support automakers' R&D and ongoing maintenance."
+    },
+    {
+      "id": "5291947",
+      "time": "2026-12-20 11:36:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "【蔚來李斌回應智駕收費話題：本質是一種商業決策和商業取捨】在NIO DAY 2026媒體溝通會上，蔚來李斌回應“智駕收費”話題。他認為，這個問題本身是一種商業決策；智駕收費是否包含在車價內，是不同的商業取捨。“就像去電信運營商開戶手機卡，按需使用可能是更好的方式。這種模式可以讓車企的研發團隊和後續維護更有保障。”"
+    },
     {
       "id": "5291946",
       "time": "2026-12-20 11:31:04",
