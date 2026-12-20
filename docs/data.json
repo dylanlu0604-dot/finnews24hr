@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-20 23:43:34",
-  "count": 7752,
+  "updated": "2026-12-20 23:47:17",
+  "count": 7748,
   "items": [
+    {
+      "id": "5292338",
+      "time": "2026-12-20 23:46:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗汽車爆炸致2人死亡 疑為暗殺事件】據伊朗法爾斯通訊社20日報道，伊朗首都德黑蘭以西的馬拉德縣當天發生兩輛汽車爆炸事件，造成2人死亡。初步調查顯示，這是一起疑似“定點暗殺”事件。（新華社）"
+    },
     {
       "id": "mkt:01a2941d-0a4e-7449-ba19-2b637edb2c5c",
       "time": "2026-12-20 23:41:00",
@@ -69432,60 +69440,6 @@
         "公司"
       ],
       "text": "Visa執行長瑞安·麥金納尼當選商業圓桌會議主席。"
-    },
-    {
-      "id": "5277106",
-      "time": "2026-12-13 23:47:06",
-      "tags": [
-        "公司",
-        "焦點",
-        "國際"
-      ],
-      "text": "【習近平將抵達美國邁阿密】當地時間12月13日上午，國家主席習近平乘專機將抵達美國邁阿密，應美國總統特朗普邀請，出席二十國集團領導人第二十一次峰會。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a27015-f74a-7aad-996c-fbf3d61713a1",
-      "time": "2026-12-13 23:46:57",
-      "tags": [
-        "MKT News",
-        "Star Stocks",
-        "NVIDIA",
-        "Market Themes",
-        "Magnificent 7"
-      ],
-      "text": "U.S. Rep. Jim Himes said he would seek Secretary of State Marco Rubio’s memo on Jensen Huang and issue a subpoena if it is not provided."
-    },
-    {
-      "id": "mkt:01a27015-a379-7aad-996c-f2b65e1c4a90",
-      "time": "2026-12-13 23:46:35",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Chinese President to arrive in Miami】Chinese President Xi Jinping is due to arrive in Miami on Dec. 13 to attend the G20 leaders’ summit at U.S. President Donald Trump’s invitation."
-    },
-    {
-      "id": "5277105",
-      "time": "2026-12-13 23:45:55",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國眾議員吉姆·希姆斯：將尋求獲得國務卿魯比奧關於黃仁勳的備忘錄，若未提交則將發出傳票。"
-    },
-    {
-      "id": "mkt:01a27014-51ad-7aad-996c-e9caf2131337",
-      "time": "2026-12-13 23:45:09",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish",
-        "Brent"
-      ],
-      "text": "Iraq’s oil minister: Talks with OPEC on raising the country’s production quota are ongoing."
     }
   ]
 }
