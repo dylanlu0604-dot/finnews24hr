@@ -1,7 +1,30 @@
 {
-  "updated": "2026-12-20 11:49:44",
-  "count": 7633,
+  "updated": "2026-12-20 11:53:22",
+  "count": 7635,
   "items": [
+    {
+      "id": "5291951",
+      "time": "2026-12-20 11:52:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "【蓮花汽車營銷體系整合 戰略目標是優先保利潤】近日，蓮花汽車營銷中國區總裁陳佳接受第一財經專訪時表示，蓮花汽車營銷體系已於當月完成組織調整：市場部、產品營銷、使用者運營三個部門合併，組建全新的“使用者增長部”。整合後的使用者增長部聚焦整合、內容、體驗三件核心工作，下設整合營銷、內容營銷、體驗營銷三個板塊。"
+    },
+    {
+      "id": "mkt:01a29193-8e86-7449-ba15-370ad79138c0",
+      "time": "2026-12-20 11:51:35",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "Apple",
+        "AAPL.O",
+        "Impact bullish"
+      ],
+      "text": "【Apple’s Siri team developing next-generation AI agent】Apple’s Siri team is developing next-generation AI agents for iPhone and other devices, according to a job posting this week. The company is building a next-generation agent for deployment across its global user base. A machine-learning research engineer role focused on Siri agent modeling involves training large language models to understand requests and complete tasks, while improving efficiency for on-device operation. Apple has not disclosed specific features or a launch date. Earlier job postings said the company was exploring agents that can browse the web, control apps and write code."
+    },
     {
       "id": "5291950",
       "time": "2026-12-20 11:44:43",
