@@ -1,7 +1,26 @@
 {
   "date": "2026-12-21",
-  "count": 146,
+  "count": 148,
   "items": [
+    {
+      "id": "5293084",
+      "time": "2026-12-21 06:45:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍稱，沙烏地阿拉伯吉贊港的海上碼頭遭到葉門胡塞武裝襲擊。"
+    },
+    {
+      "id": "mkt:01a295a0-a3f1-7ccf-8611-7964b22d3533",
+      "time": "2026-12-21 06:44:22",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "The Saudi-led coalition said the Houthis attacked maritime berths at the port of Jazan City for Basic and Downstream Industries and that it would respond."
+    },
     {
       "id": "mkt:01a2959c-0a31-7ccf-8611-75d74404d531",
       "time": "2026-12-21 06:39:20",
