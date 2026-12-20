@@ -1,7 +1,52 @@
 {
   "date": "2026-12-21",
-  "count": 169,
+  "count": 174,
   "items": [
+    {
+      "id": "mkt:01a295b6-44c9-7ccf-8611-9d9e580b4b2f",
+      "time": "2026-12-21 07:07:59",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "CENTCOM said the U.S. Navy destroyer USS Carl M. Levin is operating in the Arabian Sea. The U.S. military continues to enforce a tight blockade of Iran. As of Dec. 20, it had intercepted 174 commercial vessels and redirected them, disabled seven vessels attempting to breach the blockade, and allowed 122 vessels to pass for humanitarian reasons."
+    },
+    {
+      "id": "5293105",
+      "time": "2026-12-21 07:07:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國中央司令部在X上發帖稱：“卡爾·M·萊文”號（DDG 120）在阿拉伯海航行，美軍繼續對伊朗實施鐵腕封鎖。截至12月20日，美軍已改道174艘商船，並使7艘試圖突破封鎖的船隻失去行動能力。此外，出於人道主義原因，已允許122艘船隻通行。"
+    },
+    {
+      "id": "5293104",
+      "time": "2026-12-21 07:06:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國：擊傷7艘試圖突破對伊朗封鎖的船隻。"
+    },
+    {
+      "id": "5293103",
+      "time": "2026-12-21 07:05:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國博彩協會（AGA）致信美國眾議院，敦促投票反對《死亡博彩法案》（DEATH BETS Act）。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612213959955967",
+      "time": "2026-12-21 07:04:55",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【美銅迴流疊加美聯儲加息預期銅價承壓 中長期不必過度看空】全球市場對大宗商品新一輪“超級週期”的期待持續降溫。在國際銅價下行背景下，國內銅精礦加工費（TC/RCs）自11月下旬開始抬升。國內主流銅冶煉企業同步提出聯合減產倡議，計劃主動壓減投料，在設計產能基礎上減產10%以上，若市場未能及時迴歸正常則進一步加大減產幅度。"
+    },
     {
       "id": "5293102",
       "time": "2026-12-21 07:04:42",
