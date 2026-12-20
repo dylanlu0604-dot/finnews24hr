@@ -1,7 +1,39 @@
 {
   "date": "2026-12-21",
-  "count": 73,
+  "count": 77,
   "items": [
+    {
+      "id": "mkt:01a294ef-fc5e-7449-ba19-fb2886bc8d71",
+      "time": "2026-12-21 03:31:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Bill Ackman: Why not transfer part of the government’s stakes in Fannie Mae and Freddie Mac to Trump Accounts, giving the next generation a head start on saving for a first home? Assuming the companies go public in Q1, we estimate this would create more than $400 bln in equity value."
+    },
+    {
+      "id": "5292436",
+      "time": "2026-12-21 03:31:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "Scale AI的一項新基準測試顯示，Anthropic、谷歌和Meta的模型在誠實性、記憶力和社交線索方面表現不佳，即便是表現最好的模型也僅解決了51.8%的日常通用任務。"
+    },
+    {
+      "id": "mkt:01a294ee-5335-7449-ba19-f6206828925d",
+      "time": "2026-12-21 03:29:36",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Israeli military said several Palestinians were injured in arson and violent incidents and taken to hospital for treatment."
+    },
+    {
+      "id": "mkt:01a294ee-441e-7449-ba19-ef81784aaa13",
+      "time": "2026-12-21 03:29:32",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Israeli military said it received reports of an arson attack near Givat Ronen, followed by several arson attacks in Burin. The military, Shin Bet and Border Police were dispatched to the area."
+    },
     {
       "id": "5292435",
       "time": "2026-12-21 03:26:12",
