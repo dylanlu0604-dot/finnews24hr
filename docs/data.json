@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-20 09:07:57",
+  "updated": "2026-12-20 09:11:39",
   "count": 7636,
   "items": [
+    {
+      "id": "mkt:01a290fd-c94d-7449-ba14-35bb5e13595e",
+      "time": "2026-12-20 09:08:00",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Navigation warning: Live-fire exercises in South China Sea】China’s Zhuhai Maritime Safety Administration warned that live-fire exercises will be held in parts of the South China Sea from 0800 to 1700 on Dec. 22 and 24. Vessels are prohibited from entering the area."
+    },
     {
       "id": "5291909",
       "time": "2026-12-20 09:07:32",
@@ -68298,18 +68308,6 @@
         "公司"
       ],
       "text": "國盛證券有限責任公司恢復跟蹤科倫藥業；評級買進。"
-    },
-    {
-      "id": "mkt:01a26cf2-7d22-7aad-996a-1a039ad05d4e",
-      "time": "2026-12-13 09:09:20",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Huawei VP Zhang Xiwei: Chinese AI model parameter counts to scale from trillions to 10 trillion next year】At the 2026 Ascend Open Source Software Conference on Dec. 12, Huawei Vice President and Computing Product Line President Zhang Xiwei said Chinese AI model parameter counts would accelerate from the trillion level to 10 trillion next year. ASCEND SUPERNODE is increasingly becoming a common choice for training and inference deployment. Trillion-parameter state-of-the-art models have been natively trained on Ascend and open-sourced, prompting more developers to adopt the platform."
     }
   ]
 }

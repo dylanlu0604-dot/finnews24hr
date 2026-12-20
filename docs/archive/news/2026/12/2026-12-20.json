@@ -1,7 +1,17 @@
 {
   "date": "2026-12-20",
-  "count": 158,
+  "count": 159,
   "items": [
+    {
+      "id": "mkt:01a290fd-c94d-7449-ba14-35bb5e13595e",
+      "time": "2026-12-20 09:08:00",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Navigation warning: Live-fire exercises in South China Sea】China’s Zhuhai Maritime Safety Administration warned that live-fire exercises will be held in parts of the South China Sea from 0800 to 1700 on Dec. 22 and 24. Vessels are prohibited from entering the area."
+    },
     {
       "id": "5291909",
       "time": "2026-12-20 09:07:32",
