@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-21 07:35:41",
-  "count": 7898,
+  "updated": "2026-12-21 07:39:26",
+  "count": 7903,
   "items": [
+    {
+      "id": "5293137",
+      "time": "2026-12-21 07:38:35",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【華泰證券港股策略：短期進一步下行的空間有限】華泰證券港股策略指出，港股趨勢行情依然受海外利率和流動性壓力及基本面預期壓制，但短期壓力相對極致，技術性指標指示反彈修復空間。港股短期進一步下行的空間有限，聖誕前後港股或迎來情緒修復視窗。但中期視角下仍需等待盈利企穩與長端利率回落的確認，相關訊號更可能在明年一季度後出現。"
+    },
+    {
+      "id": "5293136",
+      "time": "2026-12-21 07:38:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "【韓國學生將集會抗議大法院院長彈劾案】據韓國《朝鮮日報》援引一個學生聯盟的訊息，由包括韓國頂尖高校在內的16所大學學生會組成的聯盟計劃於12月23日舉行遊行，抗議大法院院長曹喜大遭彈劾一事。該聯盟包括首爾大學、高麗大學和延世大學，預計將有來自約30所大學的5000名學生參加此次遊行。遊行將於下午5點從首爾新村出發，最終前往國會。在該聯盟進行的一項調查中，13803名受訪者中有94.8%反對此次彈劾，3.7%表示支援，1.5%未表態。繼高麗大學於12月18日透過譴責決議後，全國多所大學正在召開全校學生大會，以討論是否透過譴責此次彈劾的決議。"
+    },
+    {
+      "id": "mkt:01a295d0-e029-7ccf-8611-d8c161893e3a",
+      "time": "2026-12-21 07:37:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Zelenskiy: Ukraine expects new EU funding and seeks another POW exchange】Ukraine expects to receive a new €9.85 bln EU funding package soon, including more than €8 bln for defense, which would fully fund its 2026 defense budget, President Zelenskiy said on the 20th. Kyiv is seeking another prisoner-of-war exchange with Russia before the New Year. Zelenskiy said Ukraine remains in daily contact with U.S. and European teams to advance diplomatic efforts."
+    },
+    {
+      "id": "mkt:01a295d0-3442-7ccf-8611-d7e00f1c2ee2",
+      "time": "2026-12-21 07:36:19",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Nasdaq100",
+        "Impact bullish"
+      ],
+      "text": "【Huatai Securities: Mass commercial deployment of physical AI is drawing closer】Since GPT-6’s release, robot intelligence has improved at a markedly faster pace, with general-purpose models extending capabilities into the physical world and embodied models making breakthroughs in complex manipulation and long-horizon tasks, Huatai Securities said. Faster foundation-model iteration and continued agent-architecture optimization could drive further upside surprises, bringing large-scale commercial deployment of physical AI closer."
+    },
+    {
+      "id": "mkt:01a295cf-9ab3-7ccf-8611-cf19e4e1642b",
+      "time": "2026-12-21 07:35:39",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi Civil Defense issued a potential hazard alert for Riyadh Province."
+    },
     {
       "id": "5293135",
       "time": "2026-12-21 07:35:07",
