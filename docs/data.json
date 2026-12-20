@@ -1,7 +1,384 @@
 {
-  "updated": "2026-12-20 09:11:39",
-  "count": 7636,
+  "updated": "2026-12-20 10:44:01",
+  "count": 7626,
   "items": [
+    {
+      "id": "mkt:01a29152-29ba-7449-ba14-bd2bcdf22e25",
+      "time": "2026-12-20 10:40:10",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【OpenAI paper claims proof of core BSD rank equality across all ranks】OpenAI merged a revised paper on the Birch and Swinnerton-Dyer conjecture into its main code repository on Dec. 19, claiming to prove the core rank equality: the rank of an elliptic curve’s group of rational points equals the order of vanishing of its L-function at 1, for all ranks. The proof remains subject to independent review and verification by the mathematical community."
+    },
+    {
+      "id": "mkt:01a2914d-bb25-7449-ba14-b2699ae77cad",
+      "time": "2026-12-20 10:35:19",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "NIO.N",
+        "Impact bullish"
+      ],
+      "text": "【NIO's Li Bin confident company can achieve full-year non-GAAP profitability】Li Bin said at a Dec. 20 media briefing at NIO Day 2026 that the company is confident it can achieve full-year non-GAAP profitability. Rising raw-material prices have significantly affected operations. NIO will rely on efficiency gains to meet its profitability target, while long-term profitability will depend on market acceptance of its products to offset external uncertainty."
+    },
+    {
+      "id": "mkt:01a2914d-06ea-7449-ba14-ace1d38eb53a",
+      "time": "2026-12-20 10:34:33",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CNH",
+        "Impact bullish",
+        "CSI300",
+        "Hang Seng Index"
+      ],
+      "text": "【Han Wenxiu: China’s GDP and per capita output to reach new levels】China’s economy remains broadly stable, with growth among the fastest of major economies, Han Wenxiu, deputy director of the Central Financial and Economic Affairs Commission Office, said. GDP and per capita output are set to reach new levels in the opening year of the 15th Five-Year Plan. A moderate rebound in CPI, PPI and the GDP deflator is improving corporate earnings and supporting household and fiscal revenue, while an orderly yuan appreciation is boosting China’s international standing."
+    },
+    {
+      "id": "mkt:01a2914c-ae8a-7449-ba14-a0f75a81a307",
+      "time": "2026-12-20 10:34:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Rubio: Cuba is a failed state and must change. The question is whether it changes now or endures five more years of hardship before deciding change is necessary. We want it to change now and will do everything possible to accelerate the process."
+    },
+    {
+      "id": "5291931",
+      "time": "2026-12-20 10:31:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國務卿魯比奧談古巴：古巴是一個失敗國家，必須改變。問題在於，它是現在改變，還是再承受5年痛苦後才決定需要改變？我們希望他們現在就改。我們將盡一切努力加快這一程序。"
+    },
+    {
+      "id": "5291930",
+      "time": "2026-12-20 10:31:09",
+      "tags": [
+        "資料",
+        "市場"
+      ],
+      "text": "【韓文秀：我國GDP規模和人均水平將邁上新臺階 實現新突破】由中國社會科學院主辦、中國國際經濟交流中心承辦的第18屆中國經濟年會（2026-2027）今天在北京舉辦。中央財辦分管日常工作的副主任、中央農辦主任韓文秀在年會上表示，“十五五”開局之年，我國發展面臨的外部衝擊挑戰接踵而至，國內改革發展穩定任務艱鉅而繁重，我國經濟穩健前行，動能向新，結構向優，態勢更趨明顯，彰顯出強大的韌性和活力。韓文秀表示，經濟執行總體平穩，穩中有進。主要經濟指標保持在合理區間，經濟增長速度位居主要經濟體前列，國內生產總值的規模和人均水平將邁上新臺階，實現新突破。這也得益於物價出現溫和回升，包括CPI、PPI和國內生產總值平均指數均有所上漲，這有利於改善企業效益，有利於居民和財稅增收。加上人民幣匯率有序升值，我國經濟的國際地位持續上升。（央視新聞）"
+    },
+    {
+      "id": "5291929",
+      "time": "2026-12-20 10:25:56",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【蔚來李斌：有信心實現全年Non-GAAP盈利】在12月20日舉辦的NIO DAY 2026媒體溝通會上，李斌表示，蔚來有信心實現全年Non-GAAP盈利。他介紹，原材料價格上漲對公司運營有較大影響，蔚來會依靠經營提效實現盈利目標，長期來看則要靠市場對產品的認可，這樣才能對沖外部不確定性的影響。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612203959812411",
+      "time": "2026-12-20 10:24:29",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【美聯儲“三號人物”再次放鷹】12月19日，紐約聯邦儲備銀行行長約翰·威廉姆斯表示，推動美國高通脹的力量正在發生變化，這意味著美聯儲需要採取更加緊縮的貨幣政策立場。"
+    },
+    {
+      "id": "mkt:01a29142-2d7d-7449-ba14-9d19e07d10ee",
+      "time": "2026-12-20 10:22:42",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Secretary of State Rubio: This G20 summit may be the most important meeting of world leaders in history."
+    },
+    {
+      "id": "5291928",
+      "time": "2026-12-20 10:21:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國務卿魯比奧：關於黎巴嫩的未來，我們已在那裡做了大量工作。我們希望以色列與黎巴嫩之間實現持久和平。今年我們在這一方面取得了切實進展，但仍有更多工作要做。"
+    },
+    {
+      "id": "5291927",
+      "time": "2026-12-20 10:20:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "【受降雪影響 安徽29條水上客運航線全部關停】記者從安徽省地方海事管理服務中心瞭解到，受降雪影響，安徽全省29條水路客運航線已於昨天全部關停，部分港口、船閘也臨時關停。今天（12月20日）降雪仍在持續，安徽省水路客運通航條件還不具備，目前還有131個港口，11座船閘關停。安徽各地水運部門及時開展形勢研判，加強預警叫應和資訊推送，安排專人對客運航線、港口作業、船閘執行“關停撤轉”情況進行抽查，並嚴格落實24小時值班值守。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a29140-7c6b-7449-ba14-91bf02b0a882",
+      "time": "2026-12-20 10:20:51",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Secretary of State Rubio said the United States hopes to secure lasting peace between Israel and Lebanon, citing substantial progress this year while noting more work remains."
+    },
+    {
+      "id": "mkt:01a2913f-b03d-7449-ba14-8e8de8bb6262",
+      "time": "2026-12-20 10:19:59",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "Rubio: Good news: The Strait of Hormuz is operating at about 80% capacity; the only oil not being exported is Iranian oil, thanks to President Trump and the U.S. military."
+    },
+    {
+      "id": "5291926",
+      "time": "2026-12-20 10:18:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國務卿魯比奧談霍爾木茲海峽：好訊息是，這條對世界許多地區至關重要的動脈已在很大程度上恢復，恢復程度達80%，唯一未能運出的石油是伊朗石油，這要歸功於美國總統特朗普和美國軍方的努力。"
+    },
+    {
+      "id": "mkt:01a29139-b641-7449-ba14-80237b45cb99",
+      "time": "2026-12-20 10:13:27",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "NIO.N",
+        "Impact bearish"
+      ],
+      "text": "【Li responds to NIO's overseas expansion: long-term planning, thorough preparation and patience】At a media briefing during NIO Day 2026 on Dec. 20, founder and CEO William Li said NIO's overseas sales account for a smaller share of its business than those of other mainstream Chinese automakers for several reasons. NIO sells only battery-electric vehicles; while they account for more than 52% of new-car sales in China, the technology remains at an earlier stage globally, requiring patience. NIO's three brands are positioned in the premium segment, and it will take time to show global consumers why premium Chinese cars are worth buying—a greater challenge than expected. Building resonance with the brands' values and winning recognition for their services will take time. NIO's approach to overseas expansion is long-term planning, thorough preparation and patience."
+    },
+    {
+      "id": "5291925",
+      "time": "2026-12-20 10:13:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【這些硬核科技科創專案可能是下一個“獨角獸”】近日，一批科技專案亮相香港科技大學百萬獎金國際創業大賽2026總決賽，集中展現前沿技術走向應用與市場的潛力。以廣州市為例，概念驗證資金、“先投後股”計劃及各類創投基金等支援，為初創團隊打通從創新到產業化的路徑。前沿科技加速轉化，新的產業機遇正在灣區醞釀。（大灣區之聲）"
+    },
+    {
+      "id": "5291924",
+      "time": "2026-12-20 10:12:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【李斌回應蔚來出海：長期規劃、周密準備、保持耐心】在12月20日舉辦的NIO DAY 2026媒體溝通會上，李斌回應蔚來出海。他說，蔚來在中國主流車企裡面海外銷量佔比低，背後有很多原因。首先，蔚來只有純電產品，雖然純電在中國新車佔有率已經超過52%，但是在全球來看，純電路線還是相對早期，因此出海需要耐心。另一方面，蔚來三大品牌在各自市場定位相對高階，在全球市場需要更多時間講清楚“為什麼來自中國的高階車值得買”，這個問題比市場預期要難。需要品牌精神引起共鳴、品牌服務得到認可，需要一點點去培養。在全球市場做高階品牌，真正要跨越的東西還有很多。蔚來出海原則是：長期規劃、周密準備、保持耐心。"
+    },
+    {
+      "id": "5291923",
+      "time": "2026-12-20 10:03:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "【南桑威奇群島發生5.8級地震】根據歐洲-地中海地震中心報告，當地時間12月19日23時，南大西洋南桑威奇群島發生5.8級地震，震源深度10公里。目前暫無海嘯預警報告。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2912e-1ff0-7449-ba14-7f983b0b212d",
+      "time": "2026-12-20 10:00:48",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【International Earth System Data Exchange Center (Macao) completes first cross-border data exchange】Real-time weather data from the Hengqin-Guangdong-Macao In-Depth Cooperation Zone went live on the Macao Meteorological and Geophysical Bureau’s website and Macao Weather app on Dec. 20. The data include forecasts from the China Meteorological Administration’s mesoscale numerical weather prediction system and observation and remote-sensing data from seven Hengqin monitoring stations. With support from the China Meteorological Administration, the International Earth System Data Exchange Center (Macao) has helped establish an initial unified observation network linking Macao, Hengqin and Zhuhai, enabling more detailed weather services for cross-border travel."
+    },
+    {
+      "id": "5291922",
+      "time": "2026-12-20 10:00:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "【地球系統資料國際交換中心（澳門）完成首批資料跨境交換】12月20日10時，在澳門迴歸祖國27週年之際，橫琴粵澳深度合作區的實時氣象資料在澳門特別行政區政府地球物理氣象局官方網站及手機應用程式“澳門天氣”上同步上線。此次上線的有來自中國氣象局中尺度天氣數值預報系統（CMA-MESO）的預報資料，和來自橫琴東、橫琴大橋、芒洲溼地公園、二井灣、中心溝、橫琴西及長灣隧道南等7個橫琴氣象監測站的觀測和遙感資料。在中國氣象局指導推動下，依託地球系統資料國際交換中心（澳門），澳門、橫琴與珠海初步形成觀測資料“一張網”，可以為居民跨境出行提供更精細的天氣服務。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2912c-671c-7449-ba14-734dcaefd001",
+      "time": "2026-12-20 09:58:55",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "A magnitude 5.8 earthquake struck the South Sandwich Islands in the South Atlantic at 2300 local time on Dec. 19, at a depth of 10 km, the European-Mediterranean Seismological Centre reported. No tsunami warning has been issued."
+    },
+    {
+      "id": "5291921",
+      "time": "2026-12-20 09:58:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國家庭為AI付費佔比年內翻倍 ChatGPT覆蓋率超三分之二】美國為人工智慧（AI）服務付費的家庭佔比自年初以來已翻了一倍多，其中超過三分之二的付費家庭正在使用ChatGPT。美國風險投資機構Andreessen Horowitz（簡稱a16z）釋出的一份最新報告中指出，付費消費級AI的使用正在快速增長，且仍有進一步擴張空間。 報告中引用了PNC Economics的樣本資料，顯示截至11月底，6.1%的美國家庭在為AI服務付費，是年初佔比的兩倍多。付費家庭的平均月支出已穩定在約30美元。 在整個樣本中（包括未付費家庭），每100戶家庭的月均支出略低於180美元，約為年初水平的2.5倍。 增長主要由付費家庭佔比上升驅動。報告稱，從2025年7月到2026年3月，家庭滲透率幾乎同比翻倍，之後增長略有放緩，仍保持在82.5%的可觀水平，到了今年7月，增長又開始加速。 相比之下，每戶付費家庭的年度支出增長率在最新讀數中降至約18%，此前曾接近30%的峰值。"
+    },
+    {
+      "id": "mkt:01a29127-077d-7449-ba14-6c47985f2903",
+      "time": "2026-12-20 09:53:03",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【2026 New Year film season box office tops 1.3 bln yuan】More than 70 films have opened in China’s 2026 New Year season. Box office revenue topped 1.3 bln yuan as of last night, with attendance exceeding 30 mln and screenings topping 9 mln. The release of Avengers: Doomsday in mainland China, alongside other major domestic and international titles, has driven a surge in theater traffic nationwide."
+    },
+    {
+      "id": "5291920",
+      "time": "2026-12-20 09:51:03",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【內塔尼亞胡呼籲推翻以色列新政府】當地時間12月19日晚，數千名示威者在以色列特拉維夫市中心舉行反對新政府的示威活動，其中數百人與警方發生激烈衝突。示威期間，以色列前總理、利庫德集團領導人內塔尼亞胡透過影片向聚集在市中心的示威者發表講話，號召在野陣營在議會和街頭持續抗爭以推翻新政府。當地時間今天（20日）凌晨，以色列警方透過社交媒體發表宣告說，衝突已造成29名警察不同程度受傷，另有超過20人因擾亂公共秩序被捕。 （CCTV國際時訊）"
+    },
+    {
+      "id": "5291919",
+      "time": "2026-12-20 09:50:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "【普京：有外國情報機構企圖破壞俄羅斯主權和國內局勢，無論是誰試探俄羅斯的韌性，俄方都將作出相應回應】據俄媒報道，12月20日是俄羅斯安全部門工作人員的節日，普京在一段影片中致以節日祝福。普京表示，俄安全部門人員保護國家和社會不受威脅，維護國家利益與主權，守護民眾安全。“當今安全機構的工作效率和質量要有更高要求。”普京說，有外國情報機構使用多種手段（包括破壞行動、間諜活動、經濟施壓等），旨在削弱俄羅斯、破壞俄羅斯主權和國內局勢、使俄羅斯社會分裂。“無論是誰試探我們的韌性，所有這類企圖都將得到相應回應。”普京接著稱，這需要俄情報部門實力強、能在任何情況下果斷行動等。（環球網）"
+    },
+    {
+      "id": "5291918",
+      "time": "2026-12-20 09:47:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2026電影賀歲檔票房超13億元 各地迎來觀影熱潮】今年賀歲檔有超過70部影片上映，截至昨晚，2026年賀歲檔電影票房已突破13億元，觀影人次超過三千萬、放映場次超900萬場。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a29120-5388-7449-ba14-672fe009bd68",
+      "time": "2026-12-20 09:45:43",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China",
+        "SZSE Component",
+        "Impact bullish",
+        "CSI300"
+      ],
+      "text": "【China AI core industry seen reaching 2.1 tln yuan by 2027】China's AI core industry is forecast to reach 2.1 tln yuan by 2027, with growth shifting toward monetization and increasingly supported by domestic computing capacity, industry data and applications, CCID Consulting said. AI assistants, coding tools and embodied AI are moving from providing answers to delivering results, while Chinese AI firms are shifting overseas expansion from product exports to capabilities and ecosystems. An AI-driven storage supercycle is expected to lift China's storage industry to 640 bln yuan by 2027, CCID said."
+    },
+    {
+      "id": "mkt:01a29115-d382-7449-ba14-5f20c7224ad6",
+      "time": "2026-12-20 09:34:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Heilongjiang vows crackdown and accountability after Harbin government summoned】On Dec. 19, after the State Council Food Safety Office and three other agencies summoned the Harbin government over companies slaughtering and selling dying pigs, Heilongjiang called for a coordinated provincial and municipal investigation, severe punishment for illegal activity, accountability and stronger oversight to protect food safety."
+    },
+    {
+      "id": "5291917",
+      "time": "2026-12-20 09:30:18",
+      "tags": [
+        "公司"
+      ],
+      "text": "【蘋果CEO特努斯：不會急於調整戰略 iPhone的發展遠未到盡頭】自接替蒂姆 · 庫克（Tim Cook）出任蘋果 CEO 以來，約翰 · 特努斯（John Ternus）首次到訪倫敦，並在巴特西發電站內新近開業的 Apple Music Hall 接受了設計媒體 Dezeen 的專訪，採訪內容於當地時間 12 月 15 日釋出。儘管特努斯將為蘋果帶來自己的領導風格，但他強調，公司不會立即對戰略進行大刀闊斧的調整。"
+    },
+    {
+      "id": "mkt:01a2910f-ae56-7449-ba14-5620f53f0be7",
+      "time": "2026-12-20 09:27:33",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Copper",
+        "Impact bullish",
+        "AAL.L",
+        "Impact bearish"
+      ],
+      "text": "【Chile orders Anglo American copper mine to shut for 10 days】Chile’s environmental regulator ordered Anglo American’s Los Bronces copper mine to shut for 10 days after repeated leaks contaminated Santiago’s drinking water. The latest leak sent metal-rich acidic leachate into a tributary of the Mapocho River, near the capital. Anglo American blamed unusually rapid snowmelt in the Andes during El Niño, which it said strained its leak-prevention systems."
+    },
+    {
+      "id": "5291916",
+      "time": "2026-12-20 09:27:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "【OpenAI 宣佈證明橢圓曲線BSD猜想中的秩相等關係】OpenAI 官方發文稱，已證明對於每一條定義在有理數域上的橢圓曲線 E，其有理點群 E (Q) 的秩等於 L 函式 L (E, s) 在 s=1 處的零點階數，從而確立了有理數域上橢圓曲線的 Birch and Swinnerton-Dyer 猜想中的秩相等關係。 BSD猜想是克雷數學研究所七大千禧年大獎難題之一。"
+    },
+    {
+      "id": "mkt:01a2910f-55ac-7449-ba14-4f335c1cbccf",
+      "time": "2026-12-20 09:27:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Australia’s Department of Home Affairs has taken some online forms and portals offline as a precaution while an investigation continues."
+    },
+    {
+      "id": "mkt:01a2910f-42f1-7449-ba14-4580e3cab071",
+      "time": "2026-12-20 09:27:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Australia's Department of Home Affairs is responding to a cyber incident affecting a limited number of non-core online services."
+    },
+    {
+      "id": "5291915",
+      "time": "2026-12-20 09:24:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "澳大利亞內政部：作為預防措施，該部門已將一些線上表格和入口網站下線，同時調查仍在繼續。"
+    },
+    {
+      "id": "5291914",
+      "time": "2026-12-20 09:23:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "澳大利亞內政部：內政部正在應對一起網路事件，該事件影響了數量有限的非核心線上服務。"
+    },
+    {
+      "id": "5291913",
+      "time": "2026-12-20 09:23:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "SpaceX：SpaceX卡納維拉爾角團隊已在LC-39A的星艦發射臺對超重型助推器24完成首次推進劑加註操作。"
+    },
+    {
+      "id": "5291912",
+      "time": "2026-12-20 09:21:37",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【三星電子將在 CES 上釋出洗烘一體機 “Bespoke AI Combo” 新款】三星電子 20 日表示，將於下月在美國拉斯維加斯舉行的全球最大消費電子與 IT 展會 CES 2027 上，推出可在家中輕鬆護理高檔及功能性衣物的洗烘一體機新品。新品搭載 “特別護理” 程式，可輕鬆護理難以在家洗滌、烘乾的材質及功能性衣物。使用專用洗滌劑的 “特別護理” 程式由 “家庭溼洗程式” 和 “戶外防水護理程式” 組成。三星電子 DA 事業部副社長文鍾承表示：“2027 款‘Bespoke AI Combo’連在家難以處理的衣物也能輕鬆護理”，“我們將持續推出差異化的人工智慧（AI）家電創新，細緻化解消費者的洗滌煩惱。”"
+    },
+    {
+      "id": "mkt:01a29109-2522-7449-ba14-394f6b327f60",
+      "time": "2026-12-20 09:20:24",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "NIO.N",
+        "Impact bullish"
+      ],
+      "text": "【Nio has built 10,113 battery swap and charging stations across China】Nio said it has built 10,113 battery swap and charging stations across China, including 4,413 swap stations and 5,700 charging stations with 33,308 charging piles. Its stations have completed more than 130 million battery swaps."
+    },
+    {
+      "id": "5291911",
+      "time": "2026-12-20 09:18:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "【智利勒令英美資源集團旗下銅礦停產10天】英美資源集團旗下位於智利的Los Bronces銅礦在接連發生洩漏事故、導致首都聖地亞哥飲用水受到汙染後，被勒令停產10天。智利環境監管機構SMA週六表示，位於聖地亞哥附近山區的Los Bronces銅礦最新發生的洩漏事故導致含有大量金屬的酸性浸出液流入馬波喬河的一條支流。英美資源將這些事故歸咎於厄爾尼諾天氣現象期間安第斯山脈積雪異常迅速地融化，給其防洩漏系統帶來了壓力。"
+    },
+    {
+      "id": "5291910",
+      "time": "2026-12-20 09:12:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【胖東來許昌生活廣場店延遲至2027年2月22日關閉】胖東來商貿集團有限公司12月20日公告，由於科技廣場專案增加廣場地面工程，開業時間推後，原計劃2026年12月底關閉生活廣場，現延遲至2027年2月22日關閉。"
+    },
     {
       "id": "mkt:01a290fd-c94d-7449-ba14-35bb5e13595e",
       "time": "2026-12-20 09:08:00",
@@ -67869,445 +68246,6 @@
         "其他"
       ],
       "text": "【深圳跨年新春消費季啟幕】12月11日，2026—2027深圳跨年新春消費季促消費啟動活動舉行，圍繞“新春深圳購，全球一起GO”主題，釋出一張“圳好住”酒店名錄、8大“圳好禮”禮遇清單、4條“圳好逛”消費路線，聯動全市商圈、科技企業、家居家電行業，打出“科技+年味+惠民+入境消費”組合拳。全市商圈同步開啟“潮流奇遇記”系列活動。同時，深圳瞄準年末家居換新需求，組織一批商家推出以舊換新、樣板房徵集、港客專屬福利等惠民讓利舉措。本次跨年新春消費季將持續至2027年2月，貫通跨年、春節兩大消費節點，透過串聯科技潮趣、山海人文、市井煙火與國際禮遇，持續打造可逛、可賞、可購、可享的沉浸式消費體驗，以“深圳智造+嶺南年味”吸引市民與遊客。(深圳釋出)"
-    },
-    {
-      "id": "5276672",
-      "time": "2026-12-13 10:43:41",
-      "tags": [
-        "其他"
-      ],
-      "text": "【受天氣影響 陝西境內多條高速公路國省道臨時管控】記者從陝西省公安廳交管總隊指揮中心獲悉，受天氣影響，截至12月13日上午8時，陝西境內高速管制13處，國省道管制3處，秦嶺陝西段峪口全部管制。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a26d45-80ab-7aad-996a-76eaccfb3bba",
-      "time": "2026-12-13 10:40:00",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "The Trump Trade"
-      ],
-      "text": "Trump: The Ukraine war has had little impact on the U.S.; we sell weapons to the EU, which pays in full."
-    },
-    {
-      "id": "mkt:01a26d44-a19f-7aad-996a-68d510ae9bc5",
-      "time": "2026-12-13 10:39:03",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Trump said he told Zelensky he must agree to a deal because Ukraine is losing many soldiers and losing its country."
-    },
-    {
-      "id": "mkt:01a26d44-48d9-7aad-996a-6399c96e6c6a",
-      "time": "2026-12-13 10:38:41",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. President Trump: Russia is much larger than Ukraine; the two sides must reach a deal."
-    },
-    {
-      "id": "mkt:01a26d44-0504-7aad-996a-5dd8263622ce",
-      "time": "2026-12-13 10:38:23",
-      "tags": [
-        "MKT News",
-        "XAUUSD",
-        "Impact bearish",
-        "Brent",
-        "DAX",
-        "Impact bullish"
-      ],
-      "text": "Trump said Putin is more eager than Zelenskiy to reach a deal to end the Ukraine conflict."
-    },
-    {
-      "id": "5276643",
-      "time": "2026-12-13 10:35:46",
-      "tags": [
-        "國際"
-      ],
-      "text": "有記者問及美國距離就古巴軍事行動作出決定還有多近，特朗普表示，目前還沒有考慮此事，但古巴處境非常糟糕，不久的將來古巴可能會發生一些事情。"
-    },
-    {
-      "id": "5276636",
-      "time": "2026-12-13 10:34:00",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國總統特朗普談及與烏克蘭總統澤連斯基的通話時表示：“我告訴澤連斯基，你必須達成協議。你必須開始達成協議。你們正在失去很多人，你們正在失去自己的國家——你必須達成協議。”"
-    },
-    {
-      "id": "5276630",
-      "time": "2026-12-13 10:32:44",
-      "tags": [
-        "公司"
-      ],
-      "text": "【廣藥集團：在研專案超200項，已儲備創新藥管線超60項】記者從廣藥集團科技創新大會上獲悉，2026年廣藥集團研發投入預計同比大幅增長，加速佈局前沿科研管線，目前在研專案超200項，已儲備創新藥管線超60項，覆蓋抗體、細胞基因、核酸、小分子、核藥、AI製藥等前沿方向。"
-    },
-    {
-      "id": "5276625",
-      "time": "2026-12-13 10:32:13",
-      "tags": [
-        "國際"
-      ],
-      "text": "【富查伊拉錨地遇襲承壓 美英航運會議商議石油轉運備選方案】伊朗將航運襲擊範圍擴大至霍爾木茲海峽以外海域，迫使船東重新審視一套複雜的海灣貨運轉運體系。美伊衝突期間，這套體系一直維繫著全球石油市場運轉。本週在倫敦一場會議上，航運企業高管向美國海軍官員抱怨，阿曼灣海峽外的富查伊拉錨地面臨的威脅持續上升。油輪聚集於此，接收那些已經駛過海峽的其他船舶轉運過來的石油貨物。一位參會人士表示，上週末伊朗接連襲擊四艘船舶之後，這座港口附近水域的船舶正在 “不斷撤離”。週一，韓國新科海運（Sinokor）新近購入的另一艘油輪在途經這片水域時遭到襲擊。兩位參會人士透露，這場由美國主辦的倫敦會議，旨在探討戰爭持續九個多月背景下如何保障霍爾木茲石油運輸；會上各方討論了更換船對船過駁作業地點的可能性，備選地點包括阿曼的蘇哈爾港，甚至印度近海。"
-    },
-    {
-      "id": "5276620",
-      "time": "2026-12-13 10:31:21",
-      "tags": [
-        "宏觀",
-        "公司",
-        "焦點",
-        "國際"
-      ],
-      "text": "【習近平離京赴邁阿密出席二十國集團領導人第二十一次峰會】12月13日上午，國家主席習近平乘專機離開北京，應美國總統特朗普邀請，赴邁阿密出席二十國集團領導人第二十一次峰會。陪同習近平出訪的有：中共中央政治局常委、中央辦公廳主任蔡奇，中共中央政治局委員、外交部部長王毅，中共中央政治局委員、國務院副總理何立峰等。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a26d3d-4cfa-7aad-996a-52e006362d6f",
-      "time": "2026-12-13 10:31:03",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Xi Jinping departs Beijing for 21st G20 leaders' summit in Miami】Chinese President Xi Jinping left Beijing for Miami on the morning of Dec. 13 to attend the 21st G20 Leaders' Summit at the invitation of U.S. President Donald Trump."
-    },
-    {
-      "id": "5276609",
-      "time": "2026-12-13 10:29:25",
-      "tags": [
-        "其他"
-      ],
-      "text": "【首批樣品已回 太空裡的“綠色工廠”實驗進展順利】歲末將至，中國空間站迎來新“太空出差三人組”，指令長湯洪波，航天員武毅、朱楊柱接續駐守“天宮”。在空間生命科學領域，中巴合作開展的“構建綠色微型工廠以支援太空生命可持續性”專案進展順利。（央視新聞）"
-    },
-    {
-      "id": "5276607",
-      "time": "2026-12-13 10:28:51",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "美國總統特朗普在談及下週在邁阿密舉行的二十國集團峰會時表示：“那將是非常精彩的場面。我不確定此前是否真的有過類似的情形。”"
-    },
-    {
-      "id": "5276596",
-      "time": "2026-12-13 10:27:10",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美國駐以大使：特朗普大機率將主導決定是否重啟軍事行動】美國駐以色列大使邁克・赫卡比周六質疑，以色列是否會認為在沒有美國參與的情況下打擊伊朗符合自身利益，並稱總統特朗普大機率將主導決定是否重啟軍事行動。赫卡比在福克斯新聞節目中表示：“他們會不會在不依靠美國的情況下出手，我不確定他們會認定這符合自己的最大利益。”他稱，如果衝突再起，他預計兩國會再度協同調動力量。“當然，我們無法保證美方一定會參與，但始終存在這種可能性。”赫卡比警告，如果伊朗發動導彈襲擊，以色列將強力回擊。“他們會展開猛烈反擊，讓伊朗付出沉重代價。”赫卡比表示，他剛與宣誓就職不久的以色列總理加迪・艾森科特交談，沒有跡象表明以色列對伊朗政策出現重大轉向。"
-    },
-    {
-      "id": "5276590",
-      "time": "2026-12-13 10:25:39",
-      "tags": [
-        "公司"
-      ],
-      "text": "【金科股份攜手珠海達漢設立合資公司，佈局算力產業鏈製造環節】據金科股份，12月12日，金科股份與珠海達漢在重慶簽署《合作協議》，共同出資設立合資公司“重慶金科達漢科技有限公司”（暫定名），註冊資本2000萬元。金科股份持股80%，珠海達漢持股20%。合資公司將以租賃方式使用達漢體系現有生產裝置，從事高密度互連板（HDI）、IC封裝載板、光模組用印製電路板、柔性線路板及軟硬結合板的研發、製造與銷售。此次合資協議落地，標誌著金科股份沿算力產業鏈佈局落到製造環節的關鍵一步。"
-    },
-    {
-      "id": "5276583",
-      "time": "2026-12-13 10:21:46",
-      "tags": [
-        "市場",
-        "觀點",
-        "國際"
-      ],
-      "text": "【印度股市有望連續12年上漲 投行看好2027年收益】印度股市有望扭轉今年的慘烈行情，為明年延續歷史性連漲行情保留希望。不過這輪持續性反彈仍要經受多重考驗。 今年下半年的上漲行情，部分資金從全球人工智慧交易板塊撤離，推動印度國家證券交易所Nifty 50指數距離抹平年內跌幅僅剩1.5%。這意味著該股指有機會在2027年實現連續第12年上漲，這項壯舉此前只有日本日經225指數在20世紀80年代達成過。 高盛、麥格理、法國興業銀行等國際投行預測，在全球股市波動帶動外資流入、企業盈利改善的背景下，印度本土股市明年有望取得雙位數回報。 今年早些時候，印度股市曾出現創紀錄的外資流出，而市場情緒反轉後，自10月低點算起，印度股市市值已經回升8140億美元。行情能否持續，關鍵要看強勁的經濟增長能否轉化為盈利提升，支撐偏高的估值；明年一系列邦級選舉也給經濟政策帶來不確定性。"
-    },
-    {
-      "id": "5276555",
-      "time": "2026-12-13 10:15:55",
-      "tags": [
-        "國際"
-      ],
-      "text": "【生效前夕生變數 美沙核協議面臨擱淺】原定12月14日正式生效的美國和沙特民用核能合作協議，在生效前夕生出變數。據美國媒體報道，美方要求沙特必須先加入“亞伯拉罕協議”、實現與以色列關係正常化，美方才會如期完成最終的外交照會互換。但一名瞭解沙特外交政策的訊息人士12月12日向法新社表示，與以色列關係正常化“不屬於已簽署協議的一部分”，並認為如果美方堅持這一要求，該協議“也許”會就此破裂。(央視新聞)"
-    },
-    {
-      "id": "mkt:01a26d2e-f3f1-7aad-996a-4bc48e10ccf4",
-      "time": "2026-12-13 10:15:23",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Serbian munitions factory blast puts drinking water at risk of chemical contamination】A powerful explosion at a munitions factory outside Belgrade early on Dec. 12 killed more than 10 people and sent over 1,700 for medical treatment. The factory was nearly destroyed, nearby homes were badly damaged and residents were evacuated. A University of Belgrade toxicology professor warned that soil, drinking water and air at the site and in the capital faced risks of contamination from chemicals and fine particulates, and called for regular testing."
-    },
-    {
-      "id": "5276550",
-      "time": "2026-12-13 10:13:10",
-      "tags": [
-        "其他"
-      ],
-      "text": "【塞軍工廠爆炸 飲用水面臨化學物質汙染危險】當地時間12月12日凌晨，位於塞爾維亞首都貝爾格萊德郊區的一座軍工廠發生劇烈爆炸。爆炸事故已造成十餘人死亡，超1700人就醫。軍工廠在爆炸中幾乎被夷為平地，周邊大量民房嚴重受損。目前，爆炸發生地的居民已被組織疏散。塞爾維亞貝爾格萊德大學毒理學教授亞歷山德拉·布哈·喬爾傑維奇表示，發生爆炸的軍工廠所在地，以及首都貝爾格萊德的土壤、飲用水和空氣正面臨化學物質和細顆粒物汙染的危險。她強調進行定期檢測的重要性。（總檯環球資訊廣播）"
-    },
-    {
-      "id": "5276541",
-      "time": "2026-12-13 10:09:52",
-      "tags": [
-        "公司"
-      ],
-      "text": "【吉利中國星王博：未來三到五年HEV混動市佔率將達20%】12月9日，寰球汽車傳媒在北京舉辦了2026中國混動技術觀察研討會。吉利汽車中國星銷售公司總經理王博在會上表示，未來三到五年，HEV（油電混動）整體市場佔比能夠從當前的7%提升至15%甚至接近20%。王博認為，國內每年仍有700萬—800萬偏向燃油屬性的購車需求，這是混動發展的土壤。王博透露，吉利的i-HEV車型今年交付量約10萬輛，預計明年佔吉利燃油車份額的40%。（經濟觀察報）"
-    },
-    {
-      "id": "mkt:01a26d28-6860-7aad-996a-41afa786f001",
-      "time": "2026-12-13 10:08:14",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "Europe & UK"
-      ],
-      "text": "【Japanese PM Takaichi to press EU at G20 for preferential treatment for Japanese EVs】Japanese Prime Minister Takaichi plans to urge the EU to reconsider excluding Japanese EVs from preferential treatment at the G20 leaders’ summit in Miami on the 14th and 15th of this month, Japanese media reported. A draft EU Industrial Accelerator Act would require at least 70% of components used in key industries, including EVs, to be sourced within the bloc and products to be assembled there. If adopted, the rules would make EVs produced outside the EU ineligible for state aid and tax incentives. Most Japanese EVs exported to Europe are made outside the bloc, prompting Japan’s government and industry to seek their inclusion."
-    },
-    {
-      "id": "5276529",
-      "time": "2026-12-13 10:03:06",
-      "tags": [
-        "公司"
-      ],
-      "text": "【斯凱奇中國回應童鞋抽檢不合格：已購消費者可全額退款】12月12日，斯凱奇中國就童鞋抽檢不合格事件，承認涉事童鞋不合格專案為鞋上“附件裝飾小車”，對嬰幼兒存在誤吞安全隱患，並向消費者致歉。公司同時表示，即日起對涉事型號規格產品緊急下架，已購消費者可全額退款。（極目新聞）"
-    },
-    {
-      "id": "5276528",
-      "time": "2026-12-13 10:02:10",
-      "tags": [
-        "其他"
-      ],
-      "text": "【中央氣象臺12月13日10時繼續釋出暴雪藍色預警】預計，12月13日14時至14日14時，甘肅東部、陝西中南部、河南西部和東南部、安徽中北部、江蘇北部、湖北西北部以及雲南西北部、西藏東部和南部、青海南部等地部分地區有大雪，其中，安徽中部、雲南西北部、西藏東部和南部等地局地有暴雪(10～18毫米)。上述部分地區新增積雪深度3～6釐米，局地可達10釐米以上。"
-    },
-    {
-      "id": "5276518",
-      "time": "2026-12-13 09:59:25",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【CES 2027機器人展區擴容 三星、LG、宇樹、智元將亮相】近日，美國消費技術協會（CTA）召開釋出會，披露CES 2027整體規劃。本屆展會定於明年1月6日至9日在拉斯維加斯舉辦。這場長期以消費家電、終端產品見長的科技大展，將把物理AI、人形機器人落地應用設為核心主線，AI基礎設施、機器人產業鏈B2B展區規模顯著擴容，標誌著具身智慧從概念演示加速走向產業落地驗證。CTA還專門成立機器人工作組，定調“能把AI擴充套件到物理世界的企業，將定義人類進步的下一個時代”。工作組成員包括Agility、波士頓動力、Intrinsic、Intuition Robotics、LG電子、英偉達、Serve Robotics、西門子、索尼電子。此外，包括Agility、Marvel和西門子在內的參展商將於北館展示智慧機器的功能；宇樹科技、智元機器人等中國人形機器人企業也將集中參展。"
-    },
-    {
-      "id": "5276508",
-      "time": "2026-12-13 09:54:22",
-      "tags": [
-        "其他"
-      ],
-      "text": "【海關總署副署長郝煒明會見保加利亞副外長】12月10日上午，海關總署副署長郝煒明在署會見保加利亞副外長赫里斯託·波倫達科夫一行。雙方就落實兩國領導人重要共識，推進“一帶一路”海關食品安全合作機制建設、構建智慧海關合作伙伴關係、擴大農食產品貿易規模、加強中保貿易安全便利合作等議題交換意見。保加利亞駐華大使安德雷伊·特霍夫參加會見。（海關釋出）"
-    },
-    {
-      "id": "mkt:01a26d1b-9ace-7aad-996a-3978308c3b0a",
-      "time": "2026-12-13 09:54:15",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Ningbo-Zhoushan Port's bonded LNG bunkering volume tops 300,000 cubic meters】Ningbo-Zhoushan Port had bunkered more than 300,000 cubic meters of bonded marine LNG this year as of Dec. 12, a record and 19 days ahead of its annual target. In September, 12 vessel calls and more than 62,000 cubic meters of bunkering each set monthly records."
-    },
-    {
-      "id": "5276507",
-      "time": "2026-12-13 09:52:27",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "分析公司Crisil Coalition Greenwich釋出的研究顯示，在其調查的美國機構股票交易員中，60%表示對全天候交易沒有興趣，僅有14%表達了有意義的參與熱情。"
-    },
-    {
-      "id": "5276506",
-      "time": "2026-12-13 09:52:03",
-      "tags": [
-        "公司",
-        "市場",
-        "觀點"
-      ],
-      "text": "【中信證券國際等首批中資券商陸續推出美股23小時交易服務】記者注意到，過去一週，首批中資券商陸續推出美股23小時交易服務。\n\n例如，中信證券國際第一時間推出美股23小時交易服務，公司資訊科技團隊與機構股票、財富管理、股票衍生品及資金清算等團隊協同推進了系統與流程升級，打通客戶交易、賬戶處理與清算交收等環節，並將配套的風險監控和運營支援延伸至新增交易時段。\n\n招銀國際於12月8日正式上線美股“23×5”交易服務，在原有盤前、盤中交易基礎上，新增盤後及夜盤交易。功能上線後，招銀國際支援美股每週5天、每個交易日23小時交易，每日保留1小時用於 “交易處理及轉換交易日”（包括結算等相關安排）。\n\n招銀國際表示，長期以來，美股盤中以外的交易時段對普通投資者而言，並不能完全滿足投資者需求，常受限價單、流動性稀薄、買賣價差較寬和滑點風險等因素影響。“23×5”交易，夜盤正式時段納入交易框架，不再侷限於流動性稀薄、透明度較低的場外或另類交易渠道，投資者看到的報價與能夠執行的價格之間的差距正在收窄。（券商中國）"
-    },
-    {
-      "id": "5276505",
-      "time": "2026-12-13 09:51:33",
-      "tags": [
-        "其他"
-      ],
-      "text": "香港天文臺釋出黃色暴雨警告。"
-    },
-    {
-      "id": "5276504",
-      "time": "2026-12-13 09:50:59",
-      "tags": [
-        "其他"
-      ],
-      "text": "【美股“23×5”首周覆盤：科技股和槓桿ETF成夜盤交易“C位”，機構仍在觀望】美東時間12月6日晚，美股正式邁入“23×5”交易時代。納斯達克、NYSE Arca、Cboe EDGX、MEMX和24X National Exchange等交易所陸續開啟夜盤交易，美股交易時間由此延長至每週五天、每天23小時。從首周執行情況看，夜盤交易的結構性特徵已經顯現：科技股和半導體槓桿ETF佔據成交榜前列，亞洲投資者成為重要參與力量。但受流動性不足等因素制約，傳統機構投資者整體仍以觀望為主。(券商中國)"
-    },
-    {
-      "id": "5276503",
-      "time": "2026-12-13 09:49:18",
-      "tags": [
-        "國際"
-      ],
-      "text": "【傳奇生物公佈西達基奧侖賽最新臨床研究資料】當地時間12月12日，傳奇生物宣佈在第68屆美國血液學會（ASH）年會上公佈了 CARVYKTI®（西達基奧侖賽，cilta-cel）的最新資料。在CARTITUDE-4研究中，達雷妥尤單抗難治性多發性骨髓瘤患者在接受單次輸注CARVYKTI後，近60%的患者在第30個月時仍存活且無疾病進展；該研究評估了最早在二線接受CARVYKTI治療的人群。對可溶性B細胞成熟抗原（sBCMA）水平的最新分析結果表明，除對橋接治療的療效響應外，CARVYKTI輸注時的絕對腫瘤負荷同樣具有重要意義。"
-    },
-    {
-      "id": "mkt:01a26d17-1323-7aad-996a-35a0e71b342d",
-      "time": "2026-12-13 09:49:18",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "Europe & UK"
-      ],
-      "text": "【China customs deputy chief meets Bulgarian deputy foreign minister】China Customs Deputy Commissioner Hao Weiming met Bulgarian Deputy Foreign Minister Hristo Polendakov on Dec. 10. They discussed customs cooperation on food safety under the Belt and Road Initiative, a smart customs partnership, expanding agricultural and food trade, and improving trade security and facilitation. Bulgarian Ambassador to China Andrey Tehov also attended."
-    },
-    {
-      "id": "5276502",
-      "time": "2026-12-13 09:48:46",
-      "tags": [
-        "其他"
-      ],
-      "text": "【寧波舟山港保稅LNG年加註量突破30萬方】截至12月12日，寧波舟山港今年已累計完成保稅船用LNG（液化天然氣）加註量超30萬立方米，創歷史新高，並提前19天完成年度目標任務。其中，9月完成加註12艘次、加註量超6.2萬立方米，均重新整理單月曆史紀錄。"
-    },
-    {
-      "id": "5276501",
-      "time": "2026-12-13 09:48:25",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【萬斯：美國公立學校應嚴格限制學生螢幕使用時長】美國副總統JD·萬斯本週批評全美中小學課堂使用谷歌Chromebook筆記本和平板電腦，主張公立學校系統應當管控學生螢幕使用時長，管控力度要像禁菸一樣。 在採訪中，萬斯對公立學校和條件更好的私立學校在課堂裝置使用上形成的經濟差距表示擔憂。 他表示：“我認為在一定程度上，我們對待課堂裡的平板，應當和對待課堂裡的香菸一樣。” 他說：“我們這個國家已經把這件事合理化了，小學生人手一臺Chromebook，孩子七歲就用上平板。” 在採訪中，萬斯還談及特朗普政府對伊朗的行動、中期選舉，並反對全民醫保方案。 當被問及共和黨該如何贏回上一輪選舉中流失的選民時——共和黨在那次選舉中遭遇大面積失利，萬斯回應了外界關於他可能在2028年參選總統的猜測。 他說：“如果我參選總統，到時候我會告訴你。”"
-    },
-    {
-      "id": "5276500",
-      "time": "2026-12-13 09:45:53",
-      "tags": [
-        "其他"
-      ],
-      "text": "【海口新海港、鐵路南港因大霧停航】據海南日報，12月13日，海口市交通運輸局釋出停運通告，受瓊州海峽大霧影響，海口新海港和鐵路南港於12月13日8時20分已停航，預計復航時間為12月13日中午左右。"
-    },
-    {
-      "id": "5276482",
-      "time": "2026-12-13 09:40:58",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【普京將以影片方式出席G20會議】當地時間12月12日，美國總統特朗普表示，俄羅斯總統普京將以影片方式出席即將在美國舉行的二十國集團（G20）會議。（CCTV國際時訊）"
-    },
-    {
-      "id": "mkt:01a26d0e-041c-7aad-996a-2b63819495d0",
-      "time": "2026-12-13 09:39:24",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. President Trump: Russian President Putin will attend the G20 meeting by video."
-    },
-    {
-      "id": "5276472",
-      "time": "2026-12-13 09:39:03",
-      "tags": [
-        "其他"
-      ],
-      "text": "【百時美施貴寶公佈贊賦聯合方案III期資料：RRMM患者中位PFS延長至兩倍以上】當地時間12月12日，百時美施貴寶首次公佈了關鍵III期EXCALIBER-RRMM研究（NCT04975997）雙主要終點之一無進展生存期（PFS）的預設中期分析結果。該研究評估了贊賦®（iberdomide）聯合達雷妥尤單抗和地塞米松（IberDd）對比達雷妥尤單抗聯合硼替佐米及地塞米松（DVd）在復發或難治性多發性骨髓瘤（RRMM）患者中的療效與安全性。EXCALIBER-RRMM中，贊賦聯合達雷妥尤單抗和地塞米松對比達雷妥尤單抗聯合硼替佐米和地塞米松，可使無進展生存期延長至兩倍以上（42.1個月 vs. 19.7個月）。"
-    },
-    {
-      "id": "5276466",
-      "time": "2026-12-13 09:37:46",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "特朗普：普京將以線上方式出席二十國集團（G20）會議。"
-    },
-    {
-      "id": "5276454",
-      "time": "2026-12-13 09:37:01",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國總統特朗普表示，他在通話中告訴烏克蘭總統澤連斯基要達成一項協議。"
-    },
-    {
-      "id": "5276436",
-      "time": "2026-12-13 09:31:48",
-      "tags": [
-        "國際"
-      ],
-      "text": "【泡泡瑪特美國首家全球旗艦店將於12月18日開業】12月12日，泡泡瑪特宣佈，將於紐約第五大道開設其在美國的首家全球旗艦店。該旗艦店位於第五大道680號，將於美國東部時間12月18日上午10點正式開業。"
-    },
-    {
-      "id": "5276432",
-      "time": "2026-12-13 09:31:05",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國地質調查局訊息：馬里亞納群島地區發生5.0級地震。"
-    },
-    {
-      "id": "mkt:01a26d03-30a4-7aad-996a-2411920fb408",
-      "time": "2026-12-13 09:27:35",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "【Anthropic tightens access to cryptography research, drawing criticism over impact on innovation】A coalition of cryptography experts and academics criticized Anthropic’s restrictions on cryptography research using its AI platform, saying they hinder testing of systems underpinning private internet communications. Researchers said AI labs are now the only organizations able to conduct such work at scale. Anthropic updated Claude’s user policy on Wednesday to bar the model from answering cryptography-related mathematical questions; researchers said OpenAI has imposed similar restrictions."
-    },
-    {
-      "id": "5276429",
-      "time": "2026-12-13 09:27:19",
-      "tags": [
-        "其他"
-      ],
-      "text": "【外籍企業家看好中國AI領域發展】深圳外籍企業家馬文龍（Mauro）在接受新聞會客廳的採訪時說到，中國有能力研發更小製程的先進晶片，也完全有實力推出全新開源模型，並在國內外推廣最終惠及所有人。 他表示，開源模型能夠讓更多人從人工智慧發展中受益，避免技術能力和市場力量集中在少數企業手中，為更多人創辦企業、參與創新提供機會。 他認為，“中國模式是當下最重要也最值得關注的發展模式。” （中新網）"
-    },
-    {
-      "id": "5276424",
-      "time": "2026-12-13 09:26:34",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【報道稱馬斯克過去五年向美國經濟注入近3400億美元 馬斯克本人轉發】有報道稱，“據一項估算，僅在過去五年裡，馬斯克已直接向美國經濟注入近3400億美元，為美國人創造了就業崗位，例如特斯拉今年7月與三星達成的在得克薩斯州生產晶片的165億美元協議。”馬斯克轉發了該訊息。"
-    },
-    {
-      "id": "5276390",
-      "time": "2026-12-13 09:19:44",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普： 如今奧巴馬想要去掉 “安德魯・傑克遜” 這個名字 —— 安德魯・傑克遜是美國最受愛戴的標誌性人物之一，換成傑西的名字。我認為我們完全可以用更合適的方式紀念傑西。倘若傑西還在世，他不會願意接受這種安排，奧巴馬也不該這麼做！"
-    },
-    {
-      "id": "5276388",
-      "time": "2026-12-13 09:18:50",
-      "tags": [
-        "宏觀",
-        "公司",
-        "國際"
-      ],
-      "text": "【多方施壓下，美科技企業逐步停用資料中心保密協議】在美國州及聯邦官員的施壓之下，大型科技企業正在放棄一項用於敲定資料中心開發專案的核心手段——保密協議。各州針對民眾對資料中心專案日益高漲的不滿，出臺禁令，禁止政府官員簽署保密協議；科技巨頭隨之調整，放棄這項曾經標準化的商業操作。亞馬遜雲科技公共政策副總裁夏農・凱洛格表示：“保密協議的時代已經結束。我們很清楚，無論過去出於何種商業理由使用保密協議，現在這麼做已經不再合適。”Meta於週一成為最新一家停止與政府官員簽署保密協議的科技巨頭。微軟率先行動，在今年3月終止了所有與政府官員之間現行的保密協議。亞馬遜與谷歌則在10月承諾，不再在資料中心專案中使用保密協議，此時正值中期選舉前夕，資料中心議題在選舉中受挫。但該聯盟並未囊括全部資料中心企業，其中就包括SpaceX。該公司計劃明年建設規模龐大的算力設施，據資料機構ABIResearch統計，其規劃容量大約相當於亞馬遜、微軟、Meta、甲骨文四家總和的兩倍。這家由馬斯克領導的航空與人工智慧巨頭一直在加速新建資料中心，甚至不惜採取必要手段推進。"
-    },
-    {
-      "id": "5276382",
-      "time": "2026-12-13 09:18:12",
-      "tags": [
-        "公司"
-      ],
-      "text": "【李樂成王東偉與柯瑞文舉行工作會談 安徽省政府與中國電信簽署戰略合作協議】12月12日上午，安徽省委書記李樂成、代省長王東偉在合肥與中國電信集團有限公司黨組書記、董事長柯瑞文舉行工作會談，省政府與中國電信簽署戰略合作協議。省領導朱浩東、孫勇參加。李樂成對柯瑞文一行表示歡迎。他說，當前我們正深入貫徹習近平總書記重要講話指示和中央經濟工作會議精神，深化數字安徽建設，築牢數智化發展底座，培育壯大新質生產力。希望雙方在算力、人工智慧、量子資訊等領域加強合作，攜手實現互惠共贏。（安徽釋出）"
-    },
-    {
-      "id": "5276370",
-      "time": "2026-12-13 09:15:03",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "【中東部雨雪冰凍天氣持續影響 12月中旬大部氣溫將處於偏低狀態】未來三天（12月13日至15日），中東部仍有大範圍雨雪冰凍天氣，雪線將繼續南壓，可至湖南中部至貴州東部，局地降雪量同期罕見，具有一定極端性，公眾需關注預警預報，外出注意交通安全。同時，大部地區氣溫持續走低，南北方氣溫將大面積創新低，河南、湖北、陝西氣溫將接近或跌破歷史極值，需加強保暖措施。"
-    },
-    {
-      "id": "5276363",
-      "time": "2026-12-13 09:12:18",
-      "tags": [
-        "公司"
-      ],
-      "text": "國盛證券有限責任公司恢復跟蹤科倫藥業；評級買進。"
     }
   ]
 }
