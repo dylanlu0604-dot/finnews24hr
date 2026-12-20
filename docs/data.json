@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-20 23:39:45",
-  "count": 7755,
+  "updated": "2026-12-20 23:43:34",
+  "count": 7752,
   "items": [
+    {
+      "id": "mkt:01a2941d-0a4e-7449-ba19-2b637edb2c5c",
+      "time": "2026-12-20 23:41:00",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "TSLA.O"
+      ],
+      "text": "Musk: For Grok, “training on your data” means identifying how to correct the bot when it makes mistakes. As with Tesla’s FSD, we don’t need another million simple examples of AI systems performing perfectly; we need examples where Grok makes errors or fails to complete tasks so we can fix the flaws."
+    },
     {
       "id": "mkt:01a29417-02b8-7449-ba19-21426a4c9703",
       "time": "2026-12-20 23:34:25",
@@ -69475,40 +69486,6 @@
         "Brent"
       ],
       "text": "Iraq’s oil minister: Talks with OPEC on raising the country’s production quota are ongoing."
-    },
-    {
-      "id": "5277099",
-      "time": "2026-12-13 23:41:51",
-      "tags": [
-        "其他"
-      ],
-      "text": "伊拉克石油部長：伊拉克與歐佩克就提高產量配額進行的談判仍在進行中。"
-    },
-    {
-      "id": "mkt:01a27011-4815-7aad-996c-e1e7b4d86b48",
-      "time": "2026-12-13 23:41:50",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy"
-      ],
-      "text": "Iraq’s oil minister says OPEC serves Iraq’s interests."
-    },
-    {
-      "id": "5277098",
-      "time": "2026-12-13 23:41:34",
-      "tags": [
-        "其他"
-      ],
-      "text": "伊拉克石油部長：歐佩克符合伊拉克的利益。"
-    },
-    {
-      "id": "5277097",
-      "time": "2026-12-13 23:41:19",
-      "tags": [
-        "其他"
-      ],
-      "text": "伊拉克石油部長：伊拉克將繼續留在歐佩克框架內。"
     }
   ]
 }

@@ -1,7 +1,18 @@
 {
   "date": "2026-12-20",
-  "count": 618,
+  "count": 619,
   "items": [
+    {
+      "id": "mkt:01a2941d-0a4e-7449-ba19-2b637edb2c5c",
+      "time": "2026-12-20 23:41:00",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "TSLA.O"
+      ],
+      "text": "Musk: For Grok, “training on your data” means identifying how to correct the bot when it makes mistakes. As with Tesla’s FSD, we don’t need another million simple examples of AI systems performing perfectly; we need examples where Grok makes errors or fails to complete tasks so we can fix the flaws."
+    },
     {
       "id": "mkt:01a29417-02b8-7449-ba19-21426a4c9703",
       "time": "2026-12-20 23:34:25",
