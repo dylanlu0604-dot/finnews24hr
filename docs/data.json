@@ -1,7 +1,545 @@
 {
-  "updated": "2026-12-21 00:17:42",
-  "count": 7740,
+  "updated": "2026-12-21 03:17:04",
+  "count": 7760,
   "items": [
+    {
+      "id": "5292432",
+      "time": "2026-12-21 03:10:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗政府機構將暫停辦公一天以節約能源】據伊朗伊斯蘭共和國通訊社20日報道，伊朗政府發言人穆哈傑拉尼當天表示，為節約能源，伊朗全國政府機構將於22日暫停辦公一天。（新華社）"
+    },
+    {
+      "id": "mkt:01a294dc-719e-7449-ba19-e0b6c6ce8423",
+      "time": "2026-12-21 03:10:04",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bullish"
+      ],
+      "text": "Market sources: NVIDIA is reportedly partnering with Israel’s Sheba Medical Center to develop a research center."
+    },
+    {
+      "id": "5292431",
+      "time": "2026-12-21 03:09:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國與Valarian正共同建設軍事資料共享系統，該系統將幫助烏克蘭及盟友開發防務AI，各國將保留對本國資訊的控制權。"
+    },
+    {
+      "id": "mkt:01a294db-0cb1-7449-ba19-dc7ecf329739",
+      "time": "2026-12-21 03:08:33",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "【Iran to close government offices for one day to conserve energy】Iranian government offices nationwide will close for one day on the 22nd to conserve energy, a decision approved by the cabinet, government spokeswoman Fatemeh Mohajerani said on the 20th. On-duty bank branches, public services and police will remain operational; classes will move online and start two hours later. Damage to energy infrastructure during the war has worsened Iran’s gas supply outlook for this winter, though the network is currently relatively stable, Deputy Interior Minister Ali Zeinivand said on the 19th. Energy-saving measures should continue through early March next year, he said."
+    },
+    {
+      "id": "5292430",
+      "time": "2026-12-21 03:02:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國投資建設用於軍事領域的主權人工智慧基礎設施。"
+    },
+    {
+      "id": "mkt:01a294d5-4aa7-7449-ba19-d7101e9c2cf1",
+      "time": "2026-12-21 03:02:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukrainian President Zelenskiy thanked Canada for its decision, saying it would help Ukraine secure about $3.15 billion in support for its 2027 budget."
+    },
+    {
+      "id": "5292429",
+      "time": "2026-12-21 02:59:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭總統澤連斯基：感謝加拿大作出重要的財政決定，這將使烏克蘭能夠為2027年預算獲得約31.5億美元的支援。自俄烏衝突以來，加拿大已提供超過60億美元的預算援助。此外，烏克蘭還從加拿大凍結的俄羅斯資產收益中獲得超過35億美元。"
+    },
+    {
+      "id": "5292428",
+      "time": "2026-12-21 02:58:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "英偉達將協助在以色列建立人工智慧研究中心，用於預測心理健康風險。"
+    },
+    {
+      "id": "5292427",
+      "time": "2026-12-21 02:58:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗軍方發言人：伊朗有能力打擊美國在西亞洲以外的利益。"
+    },
+    {
+      "id": "mkt:01a294ca-6ac5-7449-ba19-c93377d958fc",
+      "time": "2026-12-21 02:50:23",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Canada will firmly support Romania and, as a NATO ally, remains committed to the security of fellow allies and European partners, the foreign minister said."
+    },
+    {
+      "id": "mkt:01a294ca-11d2-7449-ba19-c45796fd8746",
+      "time": "2026-12-21 02:50:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Canada's foreign minister said the ongoing attacks endanger civilian lives and freedom of navigation, and show Russia's disregard for peace and stability."
+    },
+    {
+      "id": "mkt:01a294c9-d202-7449-ba19-bc70ec38ef79",
+      "time": "2026-12-21 02:49:43",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "Canada strongly condemns Russian drone attacks on three merchant vessels in Romania’s Black Sea territorial waters, the foreign minister said."
+    },
+    {
+      "id": "mkt:01a294c9-4ca3-7449-ba19-b65efd754af5",
+      "time": "2026-12-21 02:49:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Mass rally in Beirut protests government measures and calls for U.S. ambassador’s expulsion】Tens of thousands of Hezbollah supporters rallied in central Beirut on the 20th to protest recent Lebanese government measures against the group, including referring an explosives-transport case involving Hezbollah to the Judicial Council. Hezbollah’s leader also called for the U.S. ambassador to Lebanon to be expelled."
+    },
+    {
+      "id": "mkt:01a294c6-6e8c-7449-ba19-aab97fdc3752",
+      "time": "2026-12-21 02:46:01",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "AFP reports French President Emmanuel Macron will visit Lebanon on Monday."
+    },
+    {
+      "id": "5292426",
+      "time": "2026-12-21 02:44:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "【黎首都大規模集會抗議政府措施並要求驅逐美駐黎大使】當地時間20日，數萬名黎巴嫩真主黨支持者在黎首都貝魯特市中心舉行大規模集會，抗議黎政府近期針對該組織採取的一系列措施，包括將一起涉及真主黨的爆炸物運輸案移交司法委員會審理。集會期間，真主黨領導人還呼籲驅逐美國駐黎大使。（新華社）"
+    },
+    {
+      "id": "5292425",
+      "time": "2026-12-21 02:40:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "【盧拉公佈新政府部分內閣人選 法萊羅將任外長】當地時間12月20日，巴西總統盧拉宣佈，職業外交官奧多·法萊羅將出任明年1月組建的新一屆政府外交部長，接替現任外長毛羅·維埃拉。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a294c1-1bf6-7449-ba19-a0da18a7cd4f",
+      "time": "2026-12-21 02:40:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Lula names Audo Faleiro as foreign minister】Brazilian President Lula said on Dec. 20 that career diplomat Audo Faleiro will become foreign minister when the new government is formed in January, replacing Mauro Vieira. Faleiro, 61, has served in Brazil’s diplomatic corps since 1996 and is now deputy head of the president’s special advisory office, where he helps shape foreign policy. The labor, culture and management ministers will remain in their posts; other cabinet appointments are expected in coming days."
+    },
+    {
+      "id": "5292424",
+      "time": "2026-12-21 02:31:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "英偉達將與以色列舍巴醫療中心合作開發研究中心。"
+    },
+    {
+      "id": "mkt:01a294b9-1120-7449-ba19-9acd69a47eb4",
+      "time": "2026-12-21 02:31:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Senator Jack Reed warned that any military action against Cuba without congressional authorization would violate the Constitution and could trigger a humanitarian catastrophe."
+    },
+    {
+      "id": "5292423",
+      "time": "2026-12-21 02:23:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參議員傑克·裡德警告稱，未經國會授權對古巴採取任何軍事行動都將違反憲法，並稱干預可能引發“人道主義災難”。"
+    },
+    {
+      "id": "5292422",
+      "time": "2026-12-21 02:20:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國共和黨參議員加大對盧特尼克的批評 並質疑英偉達可信度】美國共和黨參議員週日加大了對商務部長盧特尼克的批評力度，質疑商務部在晶片出口管制方面的處理方式，以及盧特尼克對英偉達先進晶片如何流出的處理方式。參議院銀行委員會成員、印第安納州共和黨聯邦參議員Jim Banks不認同盧特尼克上週在國會聽證會上試圖將責任推給特朗普政府其他官員的做法。“你不能指責其他內閣部長，說這是他們的錯，因為你才是掌握決策權的人，”Banks表示。“你才是擁有決定權的人。”Banks表示，盧特尼克在將Megaspeed列入美國實體清單一事上“做得太少、太晚”。參議院銀行委員會主席Tim Scott質疑盧特尼克在作證時是否說了實話，並呼籲舉行更多聽證會、提供更多檔案，以確定誰應負責。“我們需要你的電子郵件。我們需要你的簡訊。我們需要你的個人手機、你的公務手機。我們還需要所有檔案，”Scott表示。"
+    },
+    {
+      "id": "mkt:01a294a9-8751-7449-ba19-913276bb7458",
+      "time": "2026-12-21 02:14:27",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【U.S. media: Eisenkot to tell Trump on Tuesday he will not make empty promises】Axios reports that Israeli Prime Minister Eisenkot will tell Trump at their first face-to-face meeting on Tuesday that he will be candid and avoid promises he cannot keep. Eisenkot will stress that preventing Iran from acquiring nuclear weapons is his top priority and seek a joint strategy defining what defeating Iran means and how to achieve it. Options include dismantling Iran’s nuclear capabilities, removing its nuclear material, imposing strict monitoring or a combination of measures. He does not want to predict the outcome of potential action or overpromise, and has ordered a review of Iran policy. He hopes to return to Washington in a few weeks to develop a more comprehensive plan with the new team and Israeli security chiefs."
+    },
+    {
+      "id": "5292421",
+      "time": "2026-12-21 01:59:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "葉門胡塞武裝稱襲擊了沙烏地阿拉伯吉達的天然氣公司、吉贊港和利雅得地區東西向管道上的泵站。沙特未證實胡塞武裝宣告。"
+    },
+    {
+      "id": "mkt:01a2949a-89e2-7449-ba19-8a2f58c058f3",
+      "time": "2026-12-21 01:58:05",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "【Houthis say three operations against Saudi Arabia achieved their objectives】The Houthis’ military spokesman said the group carried out three operations targeting a gas company, private industrial firms and Jeddah port, causing damage and fires; Jizan port, causing damage; and Pump Station No. 5 on Saudi Arabia’s East-West Pipeline near Riyadh. The group said the operations were retaliation for Saudi attacks on Ras Isa port and killings in Yemen."
+    },
+    {
+      "id": "5292420",
+      "time": "2026-12-21 01:57:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "【艾森科特給特朗普的資訊：我不會糊弄你】以色列總理艾森科特週二在將與特朗普首次面對面會晤時，最先要說的事情之一就是：我對你永遠實話實說。據一位瞭解這位新總理想法的高階以色列官員透露，他將表示：“我想建立信任。我說的是真心話，言出必行。我不會作出無法兌現的承諾。如果有我做不到的事，我會明確告訴你。”艾森科特希望與特朗普建立關係，但他也希望恢復其外長與魯比奧之間、其國防部長與赫格塞思之間以及兩國政府機構之間的正常溝通。瞭解艾森科特想法的高階以色列官員表示，新總理將向特朗普強調，他的首要目標是阻止伊朗獲得核武器能力。艾森科特認為這可以透過摧毀伊朗的核能力、移除其核材料、對其核活動實施嚴格監督——或三者結合來實現。艾森科特將告訴特朗普，他希望制定一項聯合戰略，明確對伊朗的勝利意味著什麼，以及具體如何實現。這位以色列官員稱，艾森科特已指示其國家安全團隊啟動對伊朗的政策評估，並希望在幾周後重返華盛頓進一步會談。他希望與新團隊及以色列安全機構負責人制定更全面的計劃。艾森科特認為以色列在黎巴嫩、敘利亞和沙烏地阿拉伯方面有重大外交機遇，他希望與美國共同推進。但他也會向特朗普說明其政府面臨的國內製約。在加沙和約旦河西岸這兩個關鍵問題上，艾森科特預計會告訴特朗普他希望儘快取得進展。在加沙問題上，艾森科特將明確表示他致力於迅速落實特朗普的加沙計劃。艾森科特認為在內塔尼亞胡治下該計劃的延遲實施，使哈馬斯得以重建其軍事和政府能力。"
+    },
+    {
+      "id": "5292419",
+      "time": "2026-12-21 01:53:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特認為，與沙烏地阿拉伯相關的合作存在機遇。"
+    },
+    {
+      "id": "5292418",
+      "time": "2026-12-21 01:51:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特將承諾迅速落實特朗普的加沙計劃。"
+    },
+    {
+      "id": "5292417",
+      "time": "2026-12-21 01:48:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國媒體：以色列總理艾森科特將告訴特朗普，不會作出自己無法兌現的承諾。"
+    },
+    {
+      "id": "mkt:01a2948f-4156-7449-ba19-87d374a22e61",
+      "time": "2026-12-21 01:45:45",
+      "tags": [
+        "MKT News",
+        "SPCX.O"
+      ],
+      "text": "SpaceX (SPCX.O): Starship’s 16th test flight is scheduled for later today, with a 75-minute launch window opening at 3 p.m. Central time. The team is monitoring weather conditions, which are currently 45% favorable for launch."
+    },
+    {
+      "id": "5292416",
+      "time": "2026-12-21 01:40:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "SpaceX：星艦第16次飛行定於今日晚些時候發射，發射視窗為75分鐘，將於美國中部時間下午3點開啟。任務直播將在發射前約40分鐘開始。團隊正在監測天氣狀況，目前天氣條件對發射的有利機率為45%。"
+    },
+    {
+      "id": "mkt:01a29489-e465-7449-ba19-7f0a89a01845",
+      "time": "2026-12-21 01:39:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "A commercial building in Valuyki, Belgorod region, was partially damaged in a large-scale attack by Ukrainian forces, the regional governor said."
+    },
+    {
+      "id": "5292415",
+      "time": "2026-12-21 01:38:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯別爾哥羅德州州長稱，在烏克蘭武裝部隊的大規模襲擊中，別爾哥羅德州瓦盧伊基的一棟商業建築部分損毀。"
+    },
+    {
+      "id": "5292414",
+      "time": "2026-12-21 01:29:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "伊拉克正與道達爾能源、康菲石油公司商討油田開發計劃。"
+    },
+    {
+      "id": "5292413",
+      "time": "2026-12-21 01:25:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "【巴基斯坦外交部：4名巴公民在伊朗遇襲身亡】巴基斯坦外交部20日發表宣告說，伊朗錫斯坦-俾路支斯坦省19日發生一起襲擊事件，造成4名巴公民死亡，另有2人重傷。宣告說，巴方強烈譴責此次襲擊事件，巴駐伊朗外交使團已與伊朗政府取得聯絡，尋求對傷者進行領事探視，協調傷者治療事宜以及將遇難者遺體運回巴基斯坦。宣告表示，巴方希望伊朗政府給予全力配合，呼籲徹查該事件並將兇手繩之以法。（新華社）"
+    },
+    {
+      "id": "5292412",
+      "time": "2026-12-21 01:20:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參議院透過了一項旨在重塑大學體育的全面立法，引入覆蓋大學運動員薪酬、轉學和大學支出的全國性規則。參議員以71票對27票透過了《保護大學體育法案》。"
+    },
+    {
+      "id": "5292411",
+      "time": "2026-12-21 01:15:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱霍爾木茲海峽附近海域發生兩起油輪爆炸事件】當地時間20日，伊朗伊斯蘭革命衛隊海軍宣佈，當晚有兩艘油輪在觸雷後發生爆炸並起火。其中一艘油輪在霍爾木茲海峽蓋奈姆島以北海域發生爆炸，另一艘則在霍爾木茲海峽以西海域發生爆炸。（央視新聞）"
+    },
+    {
+      "id": "5292410",
+      "time": "2026-12-21 01:11:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "【魯比奧對共和黨能否贏得2028年大選持懷疑態度】美國國務卿魯比奧曾討論2028年總統大選，其曾對友人表示，他對任何共和黨候選人能贏得2028年總統大選都持懷疑態度。早在共和黨中期選舉失利之前，魯比奧就已表達過懷疑。"
+    },
+    {
+      "id": "5292409",
+      "time": "2026-12-21 01:09:24",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【盧特尼克因英偉達晶片問題再遭共和黨批評】美國共和黨參議員批評商務部長盧特尼克對其部門晶片出口管制的處理，質疑他關於先進英偉達晶片去向的解釋。參議員吉姆·班克斯拒絕盧特尼克把責任推給特朗普政府其他官員的做法，稱盧特尼克在將一家公司列入美國實體清單一事上“行動太少、太晚”。參議院銀行委員會主席蒂姆·斯科特呼籲增加聽證和調取檔案以確定責任方，並對政府官員是否以美國最佳利益行事表示懷疑。"
+    },
+    {
+      "id": "5292408",
+      "time": "2026-12-21 01:04:26",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【美國參議院透過先進AI晶片出口管制法案 眾議院料於週一表決】在圍繞英偉達執行長黃仁勳的爭議發生後，美國參議院透過了針對先進人工智慧(AI)晶片及裝置的新出口管制法案。一名參議院助手錶示，參議院透過的法案條款包括《人工智慧監管法案》（AI Overwatch Act）、《晶片安全法案》和《硬體技術管制多邊協調法案》（Match Act）的相關版本。這些立法文字經連夜磋商達成並獲得透過，目前尚未公佈。"
+    },
+    {
+      "id": "5292407",
+      "time": "2026-12-21 00:57:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "《沙丘3》在北美票房開畫達7800萬美元。"
+    },
+    {
+      "id": "5292406",
+      "time": "2026-12-21 00:56:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗方面：兩艘違規油輪在霍爾木茲海峽以西、格什姆島以北爆炸，海上警告並非形式。"
+    },
+    {
+      "id": "mkt:01a29461-4e4b-7449-ba19-75588be5f6f7",
+      "time": "2026-12-21 00:55:34",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Iranian Revolutionary Guard says two tankers hit sea mines and caught fire in Strait of Hormuz】Iran’s Revolutionary Guard Navy said two tankers hit sea mines and caught fire this afternoon while transiting unauthorized routes through the Strait of Hormuz. One exploded north of Qeshm Island and the other in the western strait. The navy said shipping rules had been repeatedly communicated through official notices and radio, and warned that violations would be dealt with severely."
+    },
+    {
+      "id": "mkt:01a2945d-be74-7449-ba19-6b7cf83dde4b",
+      "time": "2026-12-21 00:51:40",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Magnificent 7",
+        "Star Stocks",
+        "Tesla",
+        "Market Regions",
+        "Europe & UK",
+        "TSLA.O",
+        "Impact bullish"
+      ],
+      "text": "【Tesla to add thousands of workers at Berlin plant ahead of 2029 Cybercab production】Tesla plans to hire several thousand additional workers at its Berlin Gigafactory as it expands the site to begin Cybercab production in 2029, plant director André Thierig said. The factory currently employs about 13,000 people; the exact number of new hires has not been set. Tesla plans to invest about €3 billion in a new production building with eventual annual capacity of up to 1 million Cybercabs. Construction is due to start in spring 2027, with parts of the building potentially ready for equipment installation by mid-2028."
+    },
+    {
+      "id": "mkt:01a29458-396d-7449-ba19-611cadfe4168",
+      "time": "2026-12-21 00:45:39",
+      "tags": [
+        "MKT News",
+        "DIS.N",
+        "Impact bullish"
+      ],
+      "text": "Avengers: Doomsday set a North American box office record with a $365 million opening."
+    },
+    {
+      "id": "5292405",
+      "time": "2026-12-21 00:43:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門政府軍：對塔伊茲東部和西部的胡塞武裝的據點和集結地實施了兩次空襲。"
+    },
+    {
+      "id": "5292404",
+      "time": "2026-12-21 00:40:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參議院確認特朗普提名的公共衛生局局長人選。"
+    },
+    {
+      "id": "5292403",
+      "time": "2026-12-21 00:36:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗媒體：阿聯酋一架戰鬥機在格什姆島以南被擊落。"
+    },
+    {
+      "id": "5292402",
+      "time": "2026-12-21 00:34:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "黎巴嫩國防部：呼籲公民配合軍隊和安全部隊採取的措施，以確保國家安全並保護人民。"
+    },
+    {
+      "id": "5292401",
+      "time": "2026-12-21 00:32:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "黎巴嫩軍方在貝魯特真主黨集會事件後拘留了一名疑似槍手。"
+    },
+    {
+      "id": "5292400",
+      "time": "2026-12-21 00:31:46",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【納德拉建議AI網路防禦按算力成本定價】微軟CEO納德拉表示：“設想一下，如果我們有一套網路模型系統，能夠編排並使用所有領先的前沿模型，並對所有防禦方按算力成本定價（而非按高毛利的分詞計費）。”納德拉稱，他理解傑米·戴蒙的不滿，並援引一篇報道說，這位摩根大通執行長把向前沿AI實驗室付費購買網路防禦比作“從縱火犯手裡買滅火器”。“我們需要讓防禦方佔得先機，”納德拉說。“這包括制定政策，讓防禦方能夠可信地優先獲得最先進的AI能力，同時限制惡意行為者使用這些能力，”他說。"
+    },
+    {
+      "id": "5292399",
+      "time": "2026-12-21 00:30:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "黎巴嫩國防部表示，軍隊不會容忍任何個人或團體試圖破壞國內和平。"
+    },
+    {
+      "id": "5292398",
+      "time": "2026-12-21 00:29:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場資訊：美國國務卿魯比奧告訴其朋友，持懷疑態度的共和黨人能夠贏得2028年大選。"
+    },
+    {
+      "id": "5292393",
+      "time": "2026-12-21 00:24:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "微軟CEO納德拉：人工智慧模型正在各處發現漏洞。"
+    },
+    {
+      "id": "5292390",
+      "time": "2026-12-21 00:23:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯國防部稱，俄羅斯武裝力量打擊了一艘向敖德薩港運送軍事物資的貨船。"
+    },
+    {
+      "id": "5292389",
+      "time": "2026-12-21 00:23:28",
+      "tags": [
+        "公司"
+      ],
+      "text": "微軟CEO納德拉：人工智慧發現系統漏洞的速度快於修復速度。"
+    },
+    {
+      "id": "5292384",
+      "time": "2026-12-21 00:20:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "法國外長讓-諾埃爾·巴羅在耶路撒冷會見以色列外長拉皮德，譴責約旦河西岸的定居點擴張和定居者暴力行為。"
+    },
+    {
+      "id": "mkt:01a29441-275a-7449-ba19-5eefcadd6d5b",
+      "time": "2026-12-21 00:20:27",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli media reported that residents near the Gaza border would hear explosions in the coming hours as the Israel Defense Forces demolishes infrastructure in the Gaza Strip."
+    },
+    {
+      "id": "mkt:01a29440-7a7a-7449-ba19-56c7326c27cb",
+      "time": "2026-12-21 00:19:43",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Russia’s Transport Ministry said train traffic over the Crimean Bridge would be suspended for security reasons until inspections are complete."
+    },
+    {
+      "id": "5292382",
+      "time": "2026-12-21 00:19:33",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "俄羅斯交通部表示，出於安全考慮，克里米亞大橋的列車通行將暫停，直至檢查完成。"
+    },
+    {
+      "id": "5292381",
+      "time": "2026-12-21 00:18:31",
+      "tags": [
+        "公司"
+      ],
+      "text": "微軟CEO納德拉：敦促人工智慧實驗室更加註重防禦性技術的發展。"
+    },
+    {
+      "id": "mkt:01a2943f-2064-7449-ba19-4901b0cdd9f7",
+      "time": "2026-12-21 00:18:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【IDF says it has dismantled more than 60 km of Hamas tunnels in Rafah】The Israeli military said Rafah in southern Gaza had long been a Hamas military hub and that it had dismantled more than 60 km of tunnels there. It said Hamas used public institutions and residential buildings for military purposes, including by building tunnels, shafts and command rooms beneath them, and that damage to structures above ground was unavoidable when those targets were destroyed."
+    },
     {
       "id": "5292376",
       "time": "2026-12-21 00:16:41",
@@ -68985,386 +69523,6 @@
         "美聯儲"
       ],
       "text": "【美聯儲卡什卡利：美聯儲將繼續致力於抑制通脹】當地時間12月13日，明尼阿波利斯聯儲主席尼爾·卡什卡利表示，美國通脹水平仍然過高，美聯儲將繼續採取行動抑制通脹。他在接受採訪時表示，美國民眾正在承受通脹帶來的壓力，美聯儲有責任履行控制通脹的職責。卡什卡利稱，美聯儲9月和12月兩次加息均獲得一致透過，體現了其抑制價格壓力的決心。他還表示，儘管人工智慧領域投資可能存在短期資源錯配，但相關技術正為企業帶來實際價值，並非單純的市場泡沫。"
-    },
-    {
-      "id": "em:qqyh_mlc:202612143954403522",
-      "time": "2026-12-14 01:34:40",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "【美聯儲卡什卡利重申通脹過高 央行將履行遏制通脹的職責】美聯儲卡什卡利表示，美聯儲致力於降低通脹。“歸根結底，通脹仍然過高，”卡什卡利週日表示。“美國民眾不喜歡通脹，他們正在為此付出代價。我們有自己的職責，也將履行這些職責。”美聯儲官員週三實施了今年第二次加息，力圖遏制近六年來一直高於2%目標水平的通脹。大多數決策者預計，明年至少還需要加息兩次。"
-    },
-    {
-      "id": "5277135",
-      "time": "2026-12-14 01:32:46",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "【美聯儲卡什卡里重申通脹過高 央行將履行遏制通脹的職責】明尼阿波利斯聯邦儲備銀行行長尼爾·卡什卡里表示，美聯儲致力於降低通脹。“歸根結底，通脹仍然過高，”卡什卡里週日表示。“美國民眾不喜歡通脹，他們正在為此付出代價。我們有自己的職責，也將履行這些職責。”美聯儲官員週三實施了今年第二次加息，力圖遏制近六年來一直高於2%目標水平的通脹。大多數決策者預計，明年至少還需要加息兩次。"
-    },
-    {
-      "id": "mkt:01a27075-04f4-7aad-996d-e5f1636c691b",
-      "time": "2026-12-14 01:30:46",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "An Israeli official said arrangements are being made for Prime Minister Eisenkot to travel to Mar-a-Lago next week to meet Trump."
-    },
-    {
-      "id": "mkt:01a27071-12bc-7aad-996d-dd5db74ac343",
-      "time": "2026-12-14 01:26:28",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Eight Arab and Islamic countries issued a joint statement calling on Israel to abide by the ceasefire and fulfill its obligations under the Sharm el-Sheikh agreement and Trump's plan."
-    },
-    {
-      "id": "mkt:01a27070-db00-7aad-996d-d75e302c9c2f",
-      "time": "2026-12-14 01:26:13",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Eight Arab and Islamic countries said in a joint statement that Israel’s continued violations of the Gaza ceasefire are worsening the humanitarian catastrophe."
-    },
-    {
-      "id": "mkt:01a2706a-210b-7aad-996d-cb4bce776068",
-      "time": "2026-12-14 01:18:52",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Israel’s Prime Minister’s Office said Prime Minister Eisenkot plans to appoint Maj. Gen. Nitzan Alon as head of the National Security Council."
-    },
-    {
-      "id": "5277134",
-      "time": "2026-12-14 01:15:38",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列總理辦公室：總理艾森科特宣佈擬任命尼贊·阿隆將軍擔任國家安全委員會負責人。"
-    },
-    {
-      "id": "5277133",
-      "time": "2026-12-14 01:14:55",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列軍方：南方司令部部隊正根據協議在該地區部署，並將繼續努力消除任何直接威脅。"
-    },
-    {
-      "id": "5277132",
-      "time": "2026-12-14 00:59:39",
-      "tags": [
-        "公司"
-      ],
-      "text": "越南航空服務公司簽署價值33億美元的合同，租賃19架波音飛機。"
-    },
-    {
-      "id": "mkt:01a27058-2c5b-7aad-996d-c33f4f821be0",
-      "time": "2026-12-14 00:59:16",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "BA.N",
-        "Impact bullish"
-      ],
-      "text": "Vietnam Airlines signed a $3.3 bln contract to lease 19 Boeing aircraft."
-    },
-    {
-      "id": "5277131",
-      "time": "2026-12-14 00:57:45",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【習近平抵達邁阿密出席二十國集團領導人第二十一次峰會】當地時間12月13日上午，國家主席習近平乘專機抵達邁阿密，應美國總統特朗普邀請，出席二十國集團領導人第二十一次峰會。 習近平抵達邁阿密國際機場時，禮兵分列紅毯兩側，美國政府高階官員熱情迎接。 蔡奇、王毅、何立峰等陪同人員同機抵達。 中國駐美國大使謝鋒也到機場迎接。（新華社）"
-    },
-    {
-      "id": "mkt:01a27054-f78e-7aad-996d-bc136bac0a1e",
-      "time": "2026-12-14 00:55:46",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Iranian Education Ministry spokesperson: Private schools must also comply with the decision to suspend classes; violators will face action."
-    },
-    {
-      "id": "5277130",
-      "time": "2026-12-14 00:52:23",
-      "tags": [
-        "國際"
-      ],
-      "text": "【以軍襲擊加沙地帶多地 致多人傷亡】據巴勒斯坦方面當地時間13日訊息，醫療部門訊息人士表示，以軍當天在加沙地帶中部的代爾拜拉赫，以及加沙地帶南部的汗尤尼斯馬瓦西地區等地實施槍擊和炮擊，造成多名巴勒斯坦人傷亡，其中死者包含一名女童。目前以色列方面對此尚無回應。（央視新聞）"
-    },
-    {
-      "id": "5277129",
-      "time": "2026-12-14 00:51:55",
-      "tags": [
-        "國際"
-      ],
-      "text": "【以色列防長要求60天內製定新徵兵法框架】當地時間13日，以色列國防部長辦公室釋出訊息稱，以色列國防部長利伯曼當晚與以色列國防軍總參謀長扎米爾以及前空軍司令什凱迪舉行會晤，推進面向極端正統派群體的新徵兵立法起草工作。（央視新聞）"
-    },
-    {
-      "id": "5277128",
-      "time": "2026-12-14 00:48:32",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "沙特能源部：四家沙特公司已在敘利亞簽署石油和天然氣服務合同。"
-    },
-    {
-      "id": "5277127",
-      "time": "2026-12-14 00:47:32",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列總理艾森科特邀請歐盟委員會主席馮德萊恩訪問以色列。"
-    },
-    {
-      "id": "mkt:01a2704b-ef95-7aad-996d-b40d8d3c02c6",
-      "time": "2026-12-14 00:45:54",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Israeli Prime Minister Eisenkot urged the EU to withdraw its proposed sanctions against Israel."
-    },
-    {
-      "id": "mkt:01a2704b-83ec-7aad-996d-ae8093d38580",
-      "time": "2026-12-14 00:45:26",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "Nasdaq100",
-        "Impact bearish"
-      ],
-      "text": "Fed's Kashkari: Will AI see short-term setbacks and misinvestment? I'm sure it will."
-    },
-    {
-      "id": "mkt:01a2704b-33de-7aad-996d-a107ef590042",
-      "time": "2026-12-14 00:45:06",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Macro & Rates",
-        "US Economy",
-        "S&P500",
-        "Impact bullish",
-        "Nasdaq100"
-      ],
-      "text": "Fed's Kashkari: AI will boost the U.S. economy over the long term."
-    },
-    {
-      "id": "mkt:01a2704b-1ad7-7aad-996d-9af0cc022c9b",
-      "time": "2026-12-14 00:44:59",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Nasdaq100",
-        "Impact bullish"
-      ],
-      "text": "Fed's Kashkari: Companies are finding practical uses for AI and seeing productivity gains."
-    },
-    {
-      "id": "5277126",
-      "time": "2026-12-14 00:44:07",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列總理艾森科特敦促歐盟撤銷針對以色列的制裁動議。"
-    },
-    {
-      "id": "5277125",
-      "time": "2026-12-14 00:43:53",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列總理辦公室：以色列與歐盟尋求開啟雙邊關係“新篇章”。"
-    },
-    {
-      "id": "mkt:01a27043-6e20-7aad-996d-974d2745e579",
-      "time": "2026-12-14 00:36:36",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Iranian President Pezeshkian: We will work to address current concerns."
-    },
-    {
-      "id": "em:qqyh_mlc:202612143954396751",
-      "time": "2026-12-14 00:32:28",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "【美聯儲卡什卡利：沒有看到人工智慧泡沫的跡象】美聯儲卡什卡利表示，美聯儲有工作要做，會完成使命；相信國會重視美聯儲獨立性。並表示，沒有看到人工智慧泡沫的跡象。"
-    },
-    {
-      "id": "5277124",
-      "time": "2026-12-14 00:31:45",
-      "tags": [
-        "國際"
-      ],
-      "text": "約旦外交部長對以色列外長表示，要實現積極的改變，就必須解決以色列前政府政策所帶來的“影響”。"
-    },
-    {
-      "id": "mkt:01a2703d-62bb-7aad-996d-8df6bdc9d2d2",
-      "time": "2026-12-14 00:30:00",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Jordan’s foreign minister told his Israeli counterpart that addressing the consequences of the previous Israeli government’s policies was necessary to achieve positive change, according to Jordan’s state news agency."
-    },
-    {
-      "id": "5277123",
-      "time": "2026-12-14 00:29:25",
-      "tags": [
-        "國際"
-      ],
-      "text": "約旦外交大臣向以色列外長表示：約旦拒絕人口遷移，並繼續致力於兩國方案。"
-    },
-    {
-      "id": "mkt:01a2703b-fdeb-7aad-996d-8187dca35840",
-      "time": "2026-12-14 00:28:29",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Jordan’s foreign minister told his Israeli counterpart that Jordan opposes forced displacement and remains committed to a two-state solution, Jordan’s state news agency reported."
-    },
-    {
-      "id": "mkt:01a2703a-cda6-7aad-996d-79d9880701d6",
-      "time": "2026-12-14 00:27:11",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. Representative Lawler said he is set to meet with Trump and is willing to serve as U.S. ambassador to the United Nations."
-    },
-    {
-      "id": "5277122",
-      "time": "2026-12-14 00:26:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國眾議員勞勒：即將與特朗普會面，並願意出任美國駐聯合國大使一職。"
-    },
-    {
-      "id": "mkt:01a27035-fba1-7aad-996d-778f87c8861e",
-      "time": "2026-12-14 00:21:55",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "Kashkari: Cyber risk is the Federal Reserve’s top concern right now."
-    },
-    {
-      "id": "mkt:01a27035-d65e-7aad-996d-6d8efa407dc7",
-      "time": "2026-12-14 00:21:46",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "US Economy"
-      ],
-      "text": "The Office of the U.S. Trade Representative said U.S. agricultural trade posted its first monthly surplus in nearly three years in October, totaling $272.3 million."
-    },
-    {
-      "id": "5277121",
-      "time": "2026-12-14 00:21:35",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲卡什卡利：網路風險是美聯儲當前最關注的問題。"
-    },
-    {
-      "id": "5277120",
-      "time": "2026-12-14 00:20:30",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【民主黨眾議員將索取魯比奧有關黃仁勳的機密備忘錄 必要時將發傳票】美國民主黨眾議員Jim Himes表示，他將要求獲取國務卿魯比奧此前傳閱的一份機密情報備忘錄，該備忘錄曾就英偉達執行長黃仁勳發出警告。“我們將要求提供這份備忘錄。如果對方不提供，我們將發出傳票索取，”他說“我們需要了解，今年3月魯比奧就這段關係發出警告時，政府掌握了哪些情況，”他說。"
-    },
-    {
-      "id": "mkt:01a27034-7326-7aad-996d-666aa5adb15a",
-      "time": "2026-12-14 00:20:15",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "DXY",
-        "Impact bullish",
-        "US10Y",
-        "S&P500",
-        "Impact bearish"
-      ],
-      "text": "Fed's Kashkari: Inf remains too high."
-    },
-    {
-      "id": "mkt:01a27034-5bc1-7aad-996d-5e5da338abcc",
-      "time": "2026-12-14 00:20:09",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "Kashkari: The Fed has a job to do, and we will do it."
-    },
-    {
-      "id": "mkt:01a27034-47ca-7aad-996d-53b11a267a1e",
-      "time": "2026-12-14 00:20:03",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "US Economy"
-      ],
-      "text": "Fed's Kashkari: The Fed is focused on the long-term success of the U.S. economy."
-    },
-    {
-      "id": "mkt:01a27034-2f31-7aad-996d-4e35761df90e",
-      "time": "2026-12-14 00:19:57",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "Fed's Kashkari: I believe Congress values the Fed's independence."
-    },
-    {
-      "id": "mkt:01a27034-1c8c-7aad-996d-40ac22d47d35",
-      "time": "2026-12-14 00:19:52",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Nasdaq100",
-        "Impact bullish"
-      ],
-      "text": "Fed's Kashkari: I don't currently see signs that the AI industry is a “complete bubble.”"
-    },
-    {
-      "id": "5277119",
-      "time": "2026-12-14 00:19:20",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲卡什卡利：未看到人工智慧泡沫的跡象。"
-    },
-    {
-      "id": "5277118",
-      "time": "2026-12-14 00:17:45",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲卡什卡利：相信國會重視美聯儲的獨立性。"
     }
   ]
 }
