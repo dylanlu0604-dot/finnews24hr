@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-21 03:31:46",
-  "count": 7767,
+  "updated": "2026-12-21 03:35:27",
+  "count": 7768,
   "items": [
+    {
+      "id": "mkt:01a294f0-3ea4-7449-ba1a-03990703d092",
+      "time": "2026-12-21 03:31:42",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Bill Ackman: We need to make homeownership affordable for young people, as it helps stabilize society, support family formation and provide an investment asset that can build retirement savings."
+    },
     {
       "id": "mkt:01a294ef-fc5e-7449-ba19-fb2886bc8d71",
       "time": "2026-12-21 03:31:25",
