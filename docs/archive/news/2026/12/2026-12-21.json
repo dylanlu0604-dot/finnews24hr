@@ -1,7 +1,35 @@
 {
   "date": "2026-12-21",
-  "count": 579,
+  "count": 582,
   "items": [
+    {
+      "id": "mkt:01a29676-05ee-7ccf-8614-e1b1f0412137",
+      "time": "2026-12-21 10:37:26",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China's green certificate price index rose 21.8% MoM in November】China's green certificate price index closed at 226.7 points in November 2026 (January 2025 = 100), up 21.8% MoM and 76.5% YoY."
+    },
+    {
+      "id": "5293405",
+      "time": "2026-12-21 10:34:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "丸紅將在印度設立規模高達730億日元的房地產基金。"
+    },
+    {
+      "id": "5293404",
+      "time": "2026-12-21 10:34:54",
+      "tags": [
+        "公司"
+      ],
+      "text": "越南國家油氣集團（PETROVIETNAM GAS）：尋求1月6日交付的320-340萬百萬英熱單位現貨液化天然氣（LNG）貨物。"
+    },
     {
       "id": "5293403",
       "time": "2026-12-21 10:33:55",
