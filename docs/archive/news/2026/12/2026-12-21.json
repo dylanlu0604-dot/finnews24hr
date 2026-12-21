@@ -1,7 +1,115 @@
 {
   "date": "2026-12-21",
-  "count": 446,
+  "count": 458,
   "items": [
+    {
+      "id": "5293310",
+      "time": "2026-12-21 09:45:16",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【數字晶片設計板塊短線拉昇】數字晶片設計板塊短線拉昇，國芯科技漲超10%，恆玄科技、摩爾執行緒、安路科技、豪威集團、瑞芯微等跟漲。"
+    },
+    {
+      "id": "5293309",
+      "time": "2026-12-21 09:45:11",
+      "tags": [
+        "市場"
+      ],
+      "text": "MSCI亞太指數上漲1%，至242.21點。"
+    },
+    {
+      "id": "5293308",
+      "time": "2026-12-21 09:44:59",
+      "tags": [
+        "市場"
+      ],
+      "text": "阿里巴巴香股 <9988.HK> 上漲逾 2%。"
+    },
+    {
+      "id": "5293306",
+      "time": "2026-12-21 09:43:41",
+      "tags": [
+        "宏觀",
+        "公司"
+      ],
+      "text": "【國家發改委等多部門：創新貨運組織模式，以客戶需求為導向，加大與物流企業合作力度】國家發展改革委等多部門印發《集裝箱鐵水聯運高質量發展行動方案》，其中提出，發展專業化鐵水聯運產品。創新貨運組織模式，以客戶需求為導向，加大與物流企業合作力度，培育集裝箱鐵水聯運品牌線路，進一步豐富運輸產品，提供門到門、準時、可追蹤的貨運服務，實現從“請車”向“請貨”轉變。針對生鮮產品、藥品等，最佳化冷鏈運輸組織，研究開行冷鏈班列。針對焦炭、礦石、糧食等大宗貨物，提高裝卸換裝效率，系統推進“散改集”鐵水聯運。在陸港型國家物流樞紐與港口型國家物流樞紐間，加密開行集裝箱圖定班列。支援民營物流企業、快遞公司與鐵路企業、港口企業、航運企業等擴大合作，共同推出多元化全流程鐵水聯運服務產品。"
+    },
+    {
+      "id": "5293305",
+      "time": "2026-12-21 09:43:26",
+      "tags": [
+        "市場"
+      ],
+      "text": "騰訊<0700.HK>股價上漲2%。"
+    },
+    {
+      "id": "5293304",
+      "time": "2026-12-21 09:43:23",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【國家發改委等多部門：加快普及電子單據，推廣鐵水聯運相關單證認證】國家發展改革委等多部門印發《集裝箱鐵水聯運高質量發展行動方案》，其中提出，推廣鐵水聯運“一單制”。建立不同方式標準化單據互認制度，明確單證要素、編碼規則、安全管理等要求。加快普及電子單據，推廣鐵水聯運相關單證認證、鑑真等技術，實現單證可信流轉、貨物全程追溯。以西部陸海新通道鐵海聯運班列為試點，探索推進鐵海聯運單證物權化，拓展運費貸、單據融資等衍生服務功能。穩步推動《聯合國可轉讓貨物單證公約》在鐵水聯運領域應用。"
+    },
+    {
+      "id": "5293303",
+      "time": "2026-12-21 09:43:01",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【國家發改委等多部門：依託中國多式聯運發展聯盟和95306國家多式聯運平臺等，支援開展多式聯運物流資料共享】國家發展改革委等多部門印發《集裝箱鐵水聯運高質量發展行動方案》，其中提出，促進鐵水聯運數智化。完善物流資料開放互聯機制，按照《國家物流公共資料共享開放清單》，依託中國多式聯運發展聯盟和95306國家多式聯運平臺等，支援開展多式聯運物流資料共享，為託運人、收貨人提供集裝箱在途跟蹤、貨物查詢等資訊服務。研究制定各種運輸方式及海關、邊檢等資料介面標準規範，推動鐵路95306、港口、航運企業物流平臺等向託運人開放資料呼叫查詢介面，實現運輸單據、貨物保單等資料與95306平臺聯通，建立“一站式”資訊服務平臺，與國家物流大資料平臺互聯互通。加快推動人工智慧、區塊鏈等先進技術應用，培育“人工智慧+”聯運新場景。"
+    },
+    {
+      "id": "mkt:01a29644-2846-7ccf-8614-24a4c34c2f39",
+      "time": "2026-12-21 09:42:58",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China's state planner: Optimize cold-chain transport for fresh produce and medicines; study dedicated trains】China's state planner issued an action plan to expand specialized rail-water intermodal services, including door-to-door, on-time and trackable freight and branded routes. The plan calls for optimizing cold-chain transport for fresh produce and medicines and studying dedicated cold-chain trains; improving handling efficiency and containerization for bulk cargo; and increasing scheduled container trains between inland and port logistics hubs. It also encourages wider cooperation among private logistics firms, express delivery companies, railways, ports and shipping lines."
+    },
+    {
+      "id": "5293302",
+      "time": "2026-12-21 09:42:38",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【國家發改委等多部門：在鐵海聯運領域主要應用國際標準箱，35噸寬體箱主要用於公鐵聯運的內陸運輸】國家發展改革委等多部門印發《集裝箱鐵水聯運高質量發展行動方案》，其中提出，大力推進“一箱制”。在鐵海聯運領域主要應用國際標準箱，35噸寬體箱主要用於公鐵聯運的內陸運輸，不鼓勵35噸寬體箱下海。聚焦操作流程、裝載交接、票證單據、安全檢查等，完善鐵水聯運轉運流程，推動承運和交接環節不再重複開箱、掏箱，實現“全程不開箱”。鼓勵帶標準化托盤集裝箱運輸。加快集裝箱專用鐵路平車、聯運標準集裝器（板）等物流技術裝備研發應用。鼓勵航運企業和鐵路企業在重點區域及線路推進集裝箱共用共享。"
+    },
+    {
+      "id": "mkt:01a29643-af9c-7ccf-8614-1aaff35f0c02",
+      "time": "2026-12-21 09:42:27",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "Copper"
+      ],
+      "text": "【China state planner calls for stronger rail-water corridors and direct rail links to key freight hubs behind ports】China’s state planner issued an action plan to develop container rail-water transport, calling for expanded rail bottlenecks, construction of missing links and direct rail connections between ports and key hinterland freight hubs. The plan also calls for gradual development of double-stack container corridors, better port access waterways and improved river-sea links in the Yangtze River and Pearl River deltas. Measures to raise port efficiency include building rail links and expanding rail and handling capacity at port terminals, while eliminating physical barriers between rail yards and ports and enabling shared facilities."
+    },
+    {
+      "id": "mkt:01a29643-3ae7-7ccf-8614-1548f98c7500",
+      "time": "2026-12-21 09:41:57",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China State Planner: Breakthrough progress in container rail-water intermodal transport targeted by 2028】China’s State Planner issued an action plan targeting breakthrough progress in container rail-water intermodal transport by 2028. Targets include removing most physical barriers between railways and key ports, improving information flows and developing direct truck-to-vessel transfers. Intermodal volumes under the single-container system are to grow by more than 7% annually, while rail access at multimodal terminals in coastal ports is to reach 78%."
+    },
+    {
+      "id": "5293301",
+      "time": "2026-12-21 09:41:56",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【國債期貨走弱 30年期主力合約跌0.1%】國債期貨走弱，30年期主力合約盤中跌0.10%，現報119.060元。10年期跌0.08%，現報110.52元。5年期跌0.06%，現報107.11元。2年期跌0.03%，現報102.812元。"
+    },
     {
       "id": "mkt:01a29642-d278-7ccf-8614-0f252aa4b61f",
       "time": "2026-12-21 09:41:31",
