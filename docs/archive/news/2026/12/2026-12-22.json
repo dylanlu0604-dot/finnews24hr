@@ -1,7 +1,36 @@
 {
   "date": "2026-12-22",
-  "count": 140,
+  "count": 143,
   "items": [
+    {
+      "id": "mkt:01a299d4-2eff-7ccf-8621-9b4fbee40791",
+      "time": "2026-12-22 02:19:09",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Anthropic publishes Claude safety training methods, acknowledges difficulty detecting hidden risks】Anthropic on Dec. 21 published two technical reports outlining Claude’s alignment training and evaluation methods. Training spans pretraining, supervised fine-tuning and reinforcement learning, with safeguards including filtering unsuitable data, adding alignment examples and using reward mechanisms to steer safe behavior. Evaluations test for deception, cheating and reckless actions, using internal real-world usage records and other AI models for stress tests. Anthropic acknowledged that current methods have blind spots: overt misconduct is easier to detect than covert or rare risks, and evaluation becomes harder as models grow more capable."
+    },
+    {
+      "id": "mkt:01a299d1-eead-7ccf-8621-977662c209e4",
+      "time": "2026-12-22 02:16:41",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)"
+      ],
+      "text": "The Fed accepted $296 million from nine counterparties in its fixed-rate reverse repo operation."
+    },
+    {
+      "id": "5294917",
+      "time": "2026-12-22 02:15:59",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "9家交易對手在美聯儲逆回購操作中獲得2.96億美元。"
+    },
     {
       "id": "5294916",
       "time": "2026-12-22 02:15:27",
