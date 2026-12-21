@@ -1,7 +1,191 @@
 {
   "date": "2026-12-21",
-  "count": 458,
+  "count": 477,
   "items": [
+    {
+      "id": "5293323",
+      "time": "2026-12-21 09:49:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國ITC正式對特定運動鞋啟動337調查】據中國貿易救濟資訊網，12月18日，美國國際貿易委員會（ITC）投票決定對特定運動鞋啟動337調查。"
+    },
+    {
+      "id": "5293322",
+      "time": "2026-12-21 09:49:00",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "中證1000指數期貨連續主力合約日內漲2%，現報6100.80點。"
+    },
+    {
+      "id": "5293321",
+      "time": "2026-12-21 09:48:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "臺交所加權指數上漲2%，報39,211.43點。"
+    },
+    {
+      "id": "mkt:01a29649-7c5d-7ccf-8614-518966605ed4",
+      "time": "2026-12-21 09:48:47",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. ITC launches Section 337 investigation into certain athletic shoes】The U.S. International Trade Commission voted on Dec. 18 to launch a Section 337 investigation into certain athletic shoes, according to the China Trade Remedy Information Network."
+    },
+    {
+      "id": "5293320",
+      "time": "2026-12-21 09:48:20",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【中證1000股指期貨(IM)主力合約日內漲超2%】中證1000股指期貨(IM)主力合約日內漲超2%，現報6090.8點。"
+    },
+    {
+      "id": "mkt:01a29648-9c81-7ccf-8614-49adee039c53",
+      "time": "2026-12-21 09:47:50",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "The front-month CSI 1000 index futures contract (IM) is up more than 2% intraday at 6,088.2 points."
+    },
+    {
+      "id": "5293319",
+      "time": "2026-12-21 09:47:46",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【滬深300股指期貨(IF)主力合約日內漲超1%】滬深300股指期貨(IF)主力合約日內漲超1%，現報3939.0點。"
+    },
+    {
+      "id": "mkt:01a29648-6577-7ccf-8614-42a54f2f18af",
+      "time": "2026-12-21 09:47:36",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "SZSE Component",
+        "Impact bullish",
+        "SSE Composite"
+      ],
+      "text": "The ChiNext Index rises 1% intraday, the Shenzhen Composite Index gains 0.78% and the Shanghai Composite Index advances 0.32%."
+    },
+    {
+      "id": "5293318",
+      "time": "2026-12-21 09:47:34",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "北證50日內漲幅達1.16%，成分股中，艾融軟體漲7.03%，國子軟體漲5.92%，富士達漲5.03%，錦華新材漲3.82%。"
+    },
+    {
+      "id": "5293317",
+      "time": "2026-12-21 09:47:05",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "創業板指漲1.02%，現報2362.183點；上證指數漲0.29%，現報3630.169點；深證成指漲0.79%，現報10807.419點。"
+    },
+    {
+      "id": "5293316",
+      "time": "2026-12-21 09:46:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普將於美國東部時間週二下午5點在佛羅里達州會見以色列的以色列總理艾森科特。"
+    },
+    {
+      "id": "mkt:01a29646-eef9-7ccf-8614-39effe384189",
+      "time": "2026-12-21 09:46:00",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "The MSCI Asia-Pacific Index rose 1% to 242.21."
+    },
+    {
+      "id": "mkt:01a29646-cc47-7ccf-8614-365051b1de4e",
+      "time": "2026-12-21 09:45:51",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China",
+        "02723.HK",
+        "Impact bullish",
+        "01384.HK",
+        "02513.HK"
+      ],
+      "text": "Hong Kong-listed AI stocks advanced: Deep Intelligent (02723.HK) rose 22.96%, Deepexi (01384.HK) gained 12.40%, Zhipu (02513.HK) climbed 8.82%, China's WeRide (00800.HK) rose 8.76% and Xunce (03317.HK) gained 7.92%."
+    },
+    {
+      "id": "mkt:01a29646-a2b0-7ccf-8614-2ec737534262",
+      "time": "2026-12-21 09:45:41",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "Market Regions",
+        "Greater China",
+        "688521.SS",
+        "Impact bullish",
+        "688608.SS",
+        "688795.SS"
+      ],
+      "text": "A-share digital chip design stocks rallied, with C*Core Technology up more than 10%. Bestechnic, Moore Threads, Anlogic Technology, Will Semiconductor and Rockchip also gained."
+    },
+    {
+      "id": "5293315",
+      "time": "2026-12-21 09:45:41",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【AI營銷概念走高 元隆雅圖漲停】AI營銷概念走高，元隆雅圖漲停，稅友股份、崑崙萬維、慧辰股份、金財互聯、易點天下等漲幅居前。"
+    },
+    {
+      "id": "5293314",
+      "time": "2026-12-21 09:45:38",
+      "tags": [
+        "市場"
+      ],
+      "text": "【旅遊板塊活躍 凱撒旅業、峨眉山A漲停】旅遊板塊活躍，凱撒旅業、峨眉山A漲停，西藏旅遊、三峽旅遊、陝西旅遊、張家界等漲幅居前。"
+    },
+    {
+      "id": "5293313",
+      "time": "2026-12-21 09:45:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "馬來西亞林吉特<MYR=>小幅走弱，最新報1美元兌4.189林吉特。"
+    },
+    {
+      "id": "5293312",
+      "time": "2026-12-21 09:45:31",
+      "tags": [
+        "市場"
+      ],
+      "text": "【港股人工智慧股走強 深演智慧漲超22%】深演智慧(02723.HK)漲22.96%，滴普科技(01384.HK)漲12.40%，智譜(02513.HK)漲8.82%，文遠知行-W(00800.HK)漲8.76%，迅策(03317.HK)漲7.92%。"
+    },
+    {
+      "id": "5293311",
+      "time": "2026-12-21 09:45:26",
+      "tags": [
+        "市場"
+      ],
+      "text": "【創新藥、CRO概念震盪走高 義翹神州漲超10%】早盤創新藥、CRO概念震盪走高，義翹神州漲超10%，熱景生物、皓元醫藥、眾生藥業、百普賽斯、泓博醫藥等漲幅靠前。"
+    },
     {
       "id": "5293310",
       "time": "2026-12-21 09:45:16",
