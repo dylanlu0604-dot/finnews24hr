@@ -1,7 +1,44 @@
 {
   "date": "2026-12-22",
-  "count": 119,
+  "count": 123,
   "items": [
+    {
+      "id": "5294905",
+      "time": "2026-12-22 01:49:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國在伊拉克實施針對伊朗勢力的襲擊。"
+    },
+    {
+      "id": "5294904",
+      "time": "2026-12-22 01:48:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "內塔尼亞胡聲稱，他在以色列總理艾森科特宣誓就職前夕下令對伊朗發動打擊。"
+    },
+    {
+      "id": "mkt:01a299b7-cd6d-7ccf-8621-5e0b7a55a90e",
+      "time": "2026-12-22 01:48:09",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bearish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bullish"
+      ],
+      "text": "Axios reported that Netanyahu said on Monday he had ordered preparations for large-scale unilateral airstrikes on Iran, but the preparations were canceled after the new government took office."
+    },
+    {
+      "id": "5294903",
+      "time": "2026-12-22 01:47:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國宣佈對部分人士實施額外的簽證限制。"
+    },
     {
       "id": "mkt:01a299b4-6cd0-7ccf-8621-56abc3ec2d67",
       "time": "2026-12-22 01:44:27",
