@@ -1,7 +1,59 @@
 {
   "date": "2026-12-22",
-  "count": 145,
+  "count": 150,
   "items": [
+    {
+      "id": "5294920",
+      "time": "2026-12-22 02:30:33",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "Hugging Face執行長表示，美國司法部對英偉達與Hugging Face交易的審查是“錯誤的”。"
+    },
+    {
+      "id": "mkt:01a299de-584a-7ccf-8621-ad00daae9d8d",
+      "time": "2026-12-22 02:30:14",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Greater China",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "Shanghai Gold Exchange gold T+D fell 0.84% to 783 yuan/gram at the close of Monday evening trading on Dec. 21, while silver T+D dropped 2.34% to 10,050 yuan/kg."
+    },
+    {
+      "id": "5294919",
+      "time": "2026-12-22 02:30:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "上期所原油期貨夜盤收跌1.15%，報577.90元人民幣/桶。滬金夜盤收跌0.82%，滬銀收跌1.93%。"
+    },
+    {
+      "id": "5294918",
+      "time": "2026-12-22 02:29:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "Hugging Face執行長表示，願意與參議員沃倫會面討論交易。"
+    },
+    {
+      "id": "mkt:01a299dc-7bf8-7ccf-8621-a204a377bc14",
+      "time": "2026-12-22 02:28:12",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "IRNA: Iran’s Revolutionary Guard said it shot down a U.S. MQ-1 drone over the Persian Gulf, the second drone destroyed by a new air defense system today."
+    },
     {
       "id": "mkt:01a299d4-2eff-7ccf-8621-9b4fbee40791",
       "time": "2026-12-22 02:19:09",
