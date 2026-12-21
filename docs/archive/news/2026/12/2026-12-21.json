@@ -1,7 +1,45 @@
 {
   "date": "2026-12-21",
-  "count": 523,
+  "count": 527,
   "items": [
+    {
+      "id": "5293364",
+      "time": "2026-12-21 10:14:08",
+      "tags": [
+        "市場"
+      ],
+      "text": "大盤主力淨流入超100億。"
+    },
+    {
+      "id": "5293363",
+      "time": "2026-12-21 10:14:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "【Terafab得州工廠投資額增至80億美元 或成北美最大半導體研發專案】特斯拉與SpaceX合資的晶片專案Terafab規模進一步擴大，馬斯克曾預估該工廠將耗資約30億美元，但最新訊息稱，該專案目前的規劃投資總價值80億美元。得克薩斯州州長辦公室指出，Terafab在得州的工廠將需要80億美元的投資，而得州政府將為該專案提供4000萬美元的撥款。"
+    },
+    {
+      "id": "5293362",
+      "time": "2026-12-21 10:12:30",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【微軟抗量子目標大幅提前，網路安全板塊催化顯現，金融科技ETF博時跟蹤指數強勢漲超4%】2026年12月21日早盤，金融科技ETF博時(516860)跟蹤指數中證金融科技主題指數(930986)強勢上漲4.11%，成分股宇信科技上漲19.98%，數字認證上漲13.95%，拓爾思上漲13.11%，飛天誠信，稅友股份等個股跟漲。"
+    },
+    {
+      "id": "mkt:01a2965e-ced5-7ccf-8614-960fc1011481",
+      "time": "2026-12-21 10:12:05",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish"
+      ],
+      "text": "【Goldman: Bank of Japan may hike again in March 2027】Goldman Sachs economist Tomohiro Ota said the Bank of Japan may raise rates again in March 2027 after last Friday’s hike. The BOJ is expected to continue tightening to keep underlying inflation stable around its 2% target. While markets expect the Federal Reserve’s next hike in January 2027, Goldman sees a BOJ hike that month as unlikely given the high bar for consecutive increases, and expects another move in June."
+    },
     {
       "id": "5293361",
       "time": "2026-12-21 10:11:14",
