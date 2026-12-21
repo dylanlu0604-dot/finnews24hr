@@ -1,7 +1,130 @@
 {
   "date": "2026-12-21",
-  "count": 1079,
+  "count": 1093,
   "items": [
+    {
+      "id": "mkt:01a297cc-0cef-7ccf-8619-08f373eb95be",
+      "time": "2026-12-21 16:51:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【HKEX: Hong Kong-listed ETFs rose 20% YoY to 279 at end-November】HKEX said in its 2026 review that 279 ETFs were listed in Hong Kong at end-November, up 20% YoY, while assets under management across ETFs and leveraged and inverse products reached HK$611 bln. Of 41 ETFs eligible for Stock Connect, 14 track 60/40 indexes with exposure to Hong Kong and overseas markets. HKEX launched three cross-market indexes during the year covering Malaysian large caps, Korean semiconductors, and technology stocks in Hong Kong and the U.S.; four tracking ETFs listed in September. It also launched the S&P 500 and HKEX Tech 100 indexes in September, followed by AI and semiconductor indexes in October."
+    },
+    {
+      "id": "5294004",
+      "time": "2026-12-21 16:50:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【首華燃氣：控股子公司合計收到2.59億元專項資金】首華燃氣公告稱，公司控股子公司北京中海沃邦能源投資有限公司此前預計收到2026年度專項資金2.47億元，佔公司2025年度經審計淨利潤絕對值的比例為81.66%。截至2026年12月21日，中海沃邦實際收到上述專項資金及部分2025年專項資金，合計2.59億元。該2026年度專項資金與收益相關，需按9%稅率計算繳納增值稅，具體會計處理以年度審計確認結果為準。"
+    },
+    {
+      "id": "5294003",
+      "time": "2026-12-21 16:50:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST遠智：申請撤銷公司股票交易其他風險警示】ST遠智公告稱，公司股票因前期定期報告存在虛假記載，自2025年12月2日起被實施其他風險警示。目前公司已完成相關年度財務會計報告追溯重述，且自遼寧證監局2025年12月17日作出行政處罰決定書之日起已滿十二個月，符合撤銷其他風險警示的條件。公司董事會審議透過撤銷申請，已向深交所提交申請，該事項尚需深交所稽核，能否獲得同意存在不確定性。稽核期間公司股票不停牌、正常交易，仍被實施其他風險警示。"
+    },
+    {
+      "id": "5294002",
+      "time": "2026-12-21 16:50:19",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中際旭創：12月21日回購6.73萬股A股股份】中際旭創公告稱，公司於2026年12月21日透過深圳證券交易所回購A股股份67300股，佔事件前已發行股份（不含庫存股）的0.006%，每股回購價區間為444.67元-446.89元，回購總金額為2997.08萬元，所購股份擬持作庫存股。截至2026年12月21日，公司已發行股份（不含庫存股）為1108631616股，庫存股為949962股。"
+    },
+    {
+      "id": "5294001",
+      "time": "2026-12-21 16:50:03",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【三未信安：公司的抗量子密碼產品尚未實現規模化收入】三未信安公告，公司股價自2026年11月10日至2026年12月21日累計漲幅為138.56%，日均換手率為6.05%，股價較大盤累計偏離值較大且波動大，未來可能存在短期上漲過快而引發的快速回落風險。截至2026年12月21日，公司收盤價為55.8元/股，市盈率（TTM）顯著高於行業平均水平。公司表示，抗量子密碼產品尚未實現規模化收入，2026年前三季度相關產品收入體量為百萬級，佔營業收入的比例較低，短期內對公司營業收入和利潤貢獻有限；目前相關業務大多為小批次試點專案，拓展進度、後續訂單規模及盈利貢獻均存在不確定性。公司同時提示經營業績波動、技術升級迭代及二級市場交易等風險。"
+    },
+    {
+      "id": "5294000",
+      "time": "2026-12-21 16:49:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "【港交所：26年首11個月，滬深股通北日均成交額按年增長50%至人民幣3185億元】港交所今日釋出2026年回顧，香港與中國內地市場的互聯互通進一步深化。首11個月，滬深股通北日均成交額按年增長50%，至人民幣3185億元。內地保險資金亦獲准透過港股通投資合資格的香港上市ETF，讓更多內地投資者參與香港的交易所買賣產品市場。"
+    },
+    {
+      "id": "5293999",
+      "time": "2026-12-21 16:49:47",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【港交所：26年首11個月，現貨市場平均每日成交金額按年上升2%至2603億港元】港交所今日釋出2026年c，2026年首11個月，現貨市場平均每日成交金額按年上升2%至2,603億港元，衍生產品市場平均每日成交量則按年上升1%至172萬張合約。同期，香港交易所迎來130宗上市，新股集資額達4103億港元。以新股集資額計，香港位居全球第二。此外，香港的上市公司亦透過進行配股及股權掛鉤交易等集資活動，集資額逾6070億港元，藉助香港資本市場支援企業各階段的發展需求。香港交易所亦持續最佳化上市制度，提升香港市場的競爭力及質素。上市制度競爭力檢討的首階段措施於7月生效，涵蓋不同投票權規定、海外上市發行人來港上市途徑及保密遞交上市申請安排的修訂。"
+    },
+    {
+      "id": "5293998",
+      "time": "2026-12-21 16:49:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "【深圳安居房新規：三人家庭可申購三房】12月21日，深圳市住房保障署釋出《關於縉熙園專案安居型商品房配售的通告》（住保售〔2026〕103號），啟動本批次安居型商品房認購工作。本批次共推出房源241套，其中兩房戶型188套、三房戶型53套。根據通告，在戶型認購規則上，單身居民、2人家庭可認購兩房戶型；領軍人才、4人及以上家庭，以及符合第五佇列申請條件的3人家庭，可認購兩房或三房戶型。其中，符合條件的3人家庭納入第五佇列參與三房戶型選房，三房選房按第一至第五佇列順序依次進行。本次線上認購時間為2026年12月21日14時至2027年1月3日18時。符合條件的家庭可登入深圳市住房和建設局官網住房保障服務通道提交認購申請，逾期未提交視為放棄認購。"
+    },
+    {
+      "id": "mkt:01a297ca-2498-7ccf-8619-004d04480d28",
+      "time": "2026-12-21 16:48:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Hang Seng Index",
+        "Impact bullish"
+      ],
+      "text": "【HKEX: Northbound Stock Connect daily average turnover rose 50% YoY to RMB318.5 bln in first 11 months of 2026】HKEX said in its 2026 review that market connectivity between Hong Kong and mainland China deepened. Northbound Stock Connect daily average turnover rose 50% YoY to RMB318.5 bln in the first 11 months. Mainland insurers were also allowed to invest in eligible Hong Kong-listed ETFs through southbound Stock Connect."
+    },
+    {
+      "id": "5293997",
+      "time": "2026-12-21 16:48:04",
+      "tags": [
+        "公司"
+      ],
+      "text": "【思格新能等在上海投資成立新能源科技公司】企查查APP顯示，近日，上海泓思格爾新能源科技有限公司成立，經營範圍包含太陽能發電技術服務；太陽能熱發電產品銷售；太陽能熱利用產品銷售等。企查查股權穿透顯示，該公司由思格新能全資子公司思格智源（上海）能源有限公司等共同持股。"
+    },
+    {
+      "id": "mkt:01a297c9-21b8-7ccf-8618-fece8d0a9b74",
+      "time": "2026-12-21 16:47:50",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Hang Seng Index"
+      ],
+      "text": "【HKEX: Spot market average daily turnover rose 2% YoY to HK$260.3 bln in first 11 months of 2026】In the first 11 months of 2026, spot market average daily turnover rose 2% YoY to HK$260.3 bln, while derivatives market average daily volume increased 1% to 1.72 mln contracts. HKEX recorded 130 listings, with IPO proceeds of HK$410.3 bln, ranking Hong Kong second globally. Listed companies also raised more than HK$607 bln through placements and equity-linked transactions. The first phase of listing-system competitiveness review measures took effect in July, revising rules on weighted voting rights, listing routes for overseas issuers and confidential filings."
+    },
+    {
+      "id": "5293996",
+      "time": "2026-12-21 16:47:50",
+      "tags": [
+        "公司"
+      ],
+      "text": "【沃爾核材：股東與其一致行動人延長一致行動協議有效期】沃爾核材公告稱，公司合計持股5%以上股東邱麗敏與一致行動人玄元科新109號私募證券投資基金、玄元科新178號私募證券投資基金，因原一致行動協議有效期將於2026年12月31日屆滿，於2026年12月19日簽署補充協議，將協議有效期延長至2028年12月31日。若基金份額全部贖回或所持公司股份全部減持完畢，協議自動失效；雙方協商一致也可提前終止。本次簽署不涉及公司股份變動，不會導致公司控制權變化，不影響公司正常生產經營。"
+    },
+    {
+      "id": "5293995",
+      "time": "2026-12-21 16:47:44",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國廣核：將提前贖回廣核轉債 12月23日為最後交易日】中國廣核公告稱，因公司A股股價觸發廣核轉債有條件贖回條款，公司決定行使提前贖回權利。廣核轉債最後交易日為2026年12月23日，當日簡稱為“Z核轉債”，12月24日起停止交易；最後轉股日為2026年12月28日，12月29日起停止轉股並實施贖回，贖回價格為100.19元/張（含息、含稅）。截至2026年12月28日收市後未轉股的廣核轉債將被強制贖回，投資者可能面臨損失，敬請注意投資風險。"
+    },
+    {
+      "id": "5293994",
+      "time": "2026-12-21 16:47:36",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST遠智：申請撤銷股票交易其他風險警示】ST遠智公告，公司2025年11月28日收到遼寧證監局《行政處罰事先告知書》，因2019年至2022年半年度報告存在虛假記載，股票交易自2025年12月2日開市起被實施其他風險警示。2026年12月21日，公司召開第六屆董事會第八次（臨時）會議，審議透過《關於申請撤銷公司股票交易其他風險警示的議案》，對照《深圳證券交易所股票上市規則（2026年修訂）》第9.8.8條逐項自查，公司已就行政處罰決定所涉事項對相應年度財務會計報告進行追溯重述，且自中國證監會作出行政處罰決定書之日起已滿十二個月，不存在其他被實施風險警示的情形。本次申請尚需深圳證券交易所稽核，能否獲得同意存在不確定性。"
+    },
     {
       "id": "5293993",
       "time": "2026-12-21 16:47:03",
