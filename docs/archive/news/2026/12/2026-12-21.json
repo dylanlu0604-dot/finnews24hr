@@ -1,7 +1,85 @@
 {
   "date": "2026-12-21",
-  "count": 582,
+  "count": 590,
   "items": [
+    {
+      "id": "mkt:01a29679-59cb-7ccf-8614-f720d63f4b51",
+      "time": "2026-12-21 10:41:04",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "005930.KS",
+        "Impact bullish",
+        "000660.KS",
+        "Impact bearish",
+        "MU.O"
+      ],
+      "text": "【Samsung seen overtaking SK Hynix in HBM shipments next year】Counterpoint Research expects Samsung Electronics to take a 40% share of HBM shipments next year, surpassing SK Hynix at 37%. SK Hynix is forecast to lead this year with 46%, versus Samsung’s 31%, implying a 9-percentage-point shift in each company’s share. Micron’s share is expected to edge up to 23% from 22%. Competition in HBM4 is set to intensify: all three companies began generating significant HBM4 revenue in the third quarter, and the product is expected to account for a double-digit share of each company’s revenue next year, Yonhap reported."
+    },
+    {
+      "id": "5293410",
+      "time": "2026-12-21 10:40:10",
+      "tags": [
+        "市場"
+      ],
+      "text": "【主力資金：浙大網新淨買入超4億】截至目前，今日主力資金淨流入105.26億；淨流入人工智慧、轉融券標的、融資融券等板塊，其中人工智慧板塊淨流入110.58億；淨流出半導體、半導體、儲存概念等板塊，其中半導體板塊淨流出22.82億。\n  \n個股方面，浙大網新淨買入4.75億元位居首位，三六零、宇信科技、通鼎互聯主力資金淨流入居前；長鑫科技淨賣出9.82億元位居首位，盛合晶微、赤峰黃金、華虹宏力淨流出額居前。"
+    },
+    {
+      "id": "5293409",
+      "time": "2026-12-21 10:39:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱已補足彈藥】當地時間12月20日，伊朗武裝部隊總參謀長阿卜杜拉希在參觀伊朗伊斯蘭共和國廣播電視臺時表示，伊朗的“戰時生產能力非常出色”，目前已經補足了所有此前戰爭中使用的彈藥裝備。 （CCTV國際時訊）"
+    },
+    {
+      "id": "5293408",
+      "time": "2026-12-21 10:38:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "【11月中國綠證價格指數環比上漲21.8%】據國家能源局訊息，2026年11月，中國綠證價格指數收於226.7點（以2025年1月為基期100點），環比上漲21.8%，同比上漲76.5%。"
+    },
+    {
+      "id": "5293407",
+      "time": "2026-12-21 10:38:11",
+      "tags": [
+        "公司"
+      ],
+      "text": "【深交所“上市公司全球行”活動走進人工智慧產業鏈公司】12月16日至17日，深交所在蘇州、上海開展“上市公司全球行”境外投資者走進上市公司活動，組織10家境外長線機構代表走訪4家深市人工智慧產業鏈權重上市公司。機構代表實地參觀上市公司生產線，瞭解生產經營情況，與公司管理層就全球算力需求趨勢、行業技術迭代進展、產業鏈上下游協同等話題，面對面開展深入交流。外資機構代表表示，此次活動針對性強，透過實地走訪產業鏈上下游企業，既直觀感受到中國人工智慧產業鏈的創新活力，也能加深對行業發展趨勢的理解和企業價值的把握，更好穩定投資預期。"
+    },
+    {
+      "id": "mkt:01a29676-b3a2-7ccf-8614-eb5e02e03406",
+      "time": "2026-12-21 10:38:10",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China",
+        "SZSE Component",
+        "Impact bullish"
+      ],
+      "text": "【Shenzhen bourse takes global investor program to AI supply-chain companies】The Shenzhen Stock Exchange organized 10 foreign long-only investors to visit four major Shenzhen-listed AI supply-chain companies in Suzhou and Shanghai on Dec. 16-17. Discussions with management covered global computing-power demand, technology advances and supply-chain coordination. Investors said the visits deepened their understanding of the industry and company valuations, helping stabilize investment expectations."
+    },
+    {
+      "id": "5293406",
+      "time": "2026-12-21 10:37:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【“漢語盤點2026”揭曉年度字詞：2026國內字為“智”、國內詞為“詞元（Token）”】由國家語言資源監測與研究中心、商務印書館聯合主辦的“漢語盤點2026”活動，12月21日在京揭曉2026年度字詞。經語料庫大資料推薦、專家評議和網友投票，2026國內字為“智”、國內詞為“詞元（Token）”，2026國際字為“人”、國際詞為“人工智慧治理”。 “漢語盤點”以盤點年度字詞的方式為過去一年作出總結，現已邁入第21個年頭。主辦方表示，在“十五五”新徵程上，“漢語盤點”將持續以字詞觸動時代脈搏，凝聚精神力量。（新華社）"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612213960061656",
+      "time": "2026-12-21 10:37:45",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【11月中國綠證價格指數環比上漲21.8%】據國家能源局訊息，2026年11月，中國綠證價格指數收於226.7點（以2025年1月為基期100點），環比上漲21.8%，同比上漲76.5%。"
+    },
     {
       "id": "mkt:01a29676-05ee-7ccf-8614-e1b1f0412137",
       "time": "2026-12-21 10:37:26",
