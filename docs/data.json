@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-22 02:31:08",
-  "count": 8604,
+  "updated": "2026-12-22 02:34:53",
+  "count": 8609,
   "items": [
+    {
+      "id": "5294924",
+      "time": "2026-12-22 02:34:27",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "黃仁勳對員工表示，英偉達需加大力度保護技術。"
+    },
+    {
+      "id": "5294923",
+      "time": "2026-12-22 02:33:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "英偉達CEO黃仁勳週一向員工傳送了年終信。"
+    },
+    {
+      "id": "5294922",
+      "time": "2026-12-22 02:33:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "紐約證券交易所將依據規則撤銷LNOK全部錯誤成交交易。"
+    },
+    {
+      "id": "5294921",
+      "time": "2026-12-22 02:31:20",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "紐約證券交易所：擬撤銷美國東部時間12月20日21:00至今日8:00之間的交易。"
+    },
+    {
+      "id": "mkt:01a299df-3cb1-7ccf-8621-b3f6388095c1",
+      "time": "2026-12-22 02:31:13",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Energy",
+        "XAUUSD",
+        "Impact bearish",
+        "WTI"
+      ],
+      "text": "【Night-session futures close】At the 2:30 a.m. close, the most-active Shanghai gold contract fell 0.82% to 784 yuan/g, silver dropped 1.93% to 10,041 yuan/kg and SC crude oil declined 1.15% to 578 yuan/bbl."
+    },
     {
       "id": "5294920",
       "time": "2026-12-22 02:30:33",
