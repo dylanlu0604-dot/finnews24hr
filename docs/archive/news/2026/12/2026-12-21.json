@@ -1,7 +1,124 @@
 {
   "date": "2026-12-21",
-  "count": 422,
+  "count": 434,
   "items": [
+    {
+      "id": "mkt:01a2963e-b850-7ccf-8613-f1c0613beee0",
+      "time": "2026-12-21 09:37:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea’s Defense Ministry: No discussions with the U.S. about withdrawing troops from South Korea."
+    },
+    {
+      "id": "mkt:01a2963e-b21c-7ccf-8613-ead2b093a89c",
+      "time": "2026-12-21 09:37:00",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Several software ETFs rise more than 4%】Several software ETFs rose more than 3%, including ChinaAMC Software ETF, China Universal Software ETF and Guotai Software ETF."
+    },
+    {
+      "id": "5293291",
+      "time": "2026-12-21 09:36:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國國防部：未與美國就駐韓美軍撤離問題進行過討論。"
+    },
+    {
+      "id": "5293290",
+      "time": "2026-12-21 09:35:56",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "中證500指數期貨連續主力合約日內漲1%，現報6384.60點。"
+    },
+    {
+      "id": "mkt:01a2963d-a19a-7ccf-8613-e159002b3184",
+      "time": "2026-12-21 09:35:50",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "600611.SS",
+        "Impact bullish",
+        "600650.SS",
+        "603069.SS"
+      ],
+      "text": "China's A-share public transportation sector rallied, with Dazhong Transportation and Jinjiang Online hitting their daily limits. Hainan Haiqi Transportation and Shentong Metro were among the top gainers."
+    },
+    {
+      "id": "5293289",
+      "time": "2026-12-21 09:35:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "【多隻軟體ETF漲幅居前】軟體ETF華夏、軟體ETF匯添富、軟體ETF國泰等多隻軟體ETF漲超3%。科大訊飛、深信服漲超5%。"
+    },
+    {
+      "id": "5293288",
+      "time": "2026-12-21 09:35:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "【烽火通訊旗下長江計算中標中國移動新一代人工智慧超節點裝置集採專案】近日，中國移動2026年至2027年新一代人工智慧超節點裝置（第二批）集中採購專案中標結果公佈。烽火通訊旗下長江計算成功中標，中標金額約31.78億元（含稅）。本次中標，充分體現了中國移動對長江計算產品效能、批次交付能力以及生態適配水平的高度認可。(烽火通訊)"
+    },
+    {
+      "id": "5293287",
+      "time": "2026-12-21 09:35:22",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【公共交通板塊走強 大眾交通、錦江線上漲停】公共交通板塊走強，大眾交通、錦江線上漲停，海汽集團、申通地鐵等漲幅居前。"
+    },
+    {
+      "id": "5293286",
+      "time": "2026-12-21 09:34:46",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "網路安全概念大幅走強，太極股份3連板，三未信安、安恆資訊、三六零、吉大正元漲停，盛邦安全、飛天誠信、山石網科漲超10%。"
+    },
+    {
+      "id": "mkt:01a2963c-9ac8-7ccf-8613-d83453fe9eaa",
+      "time": "2026-12-21 09:34:43",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "688489.SS",
+        "Impact bullish",
+        "688023.SS",
+        "300386.SZ"
+      ],
+      "text": "China’s A-share cybersecurity stocks rallied. Sanwei Secure and DBAPPSecurity hit the 10% daily limit; Feitian Technologies and Shengbang Security rose more than 11%, while Hillstone Networks and Hytera Communications gained over 10%. Jida Zhengyuan, Taiji Computer and 360 Security also advanced."
+    },
+    {
+      "id": "5293285",
+      "time": "2026-12-21 09:34:34",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【港股汽車股走強 蔚來漲超6%】蔚來-SW漲6.92%，小鵬集團-W漲6.10%，理想汽車-W漲3.46%，零跑汽車漲2.33%，比亞迪股份漲1.55%。"
+    },
+    {
+      "id": "5293284",
+      "time": "2026-12-21 09:34:10",
+      "tags": [
+        "市場"
+      ],
+      "text": "新加坡海峽時報指數上漲1%，報4753.02點。"
+    },
     {
       "id": "5293283",
       "time": "2026-12-21 09:34:01",
