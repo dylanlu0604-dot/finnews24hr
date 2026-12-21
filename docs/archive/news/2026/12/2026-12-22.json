@@ -1,7 +1,29 @@
 {
   "date": "2026-12-22",
-  "count": 135,
+  "count": 137,
   "items": [
+    {
+      "id": "mkt:01a299cd-a115-7ccf-8621-82e637b1b09d",
+      "time": "2026-12-22 02:11:59",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "California Governor Gavin Newsom: The state added more than 8,000 megawatts of utility-scale clean energy to its grid this year, the largest single-year increase in its history."
+    },
+    {
+      "id": "mkt:01a299cb-bf36-7ccf-8621-783231a94cc4",
+      "time": "2026-12-22 02:09:56",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【U.S. reportedly strikes Iran-linked targets in Iraq】Axios reporter Barak Ravid cited U.S. officials on social media as saying the United States carried out strikes targeting Iran-linked personnel in Iraq on Dec. 21 local time."
+    },
     {
       "id": "mkt:01a299ca-5978-7ccf-8621-7065b66699de",
       "time": "2026-12-22 02:08:24",
