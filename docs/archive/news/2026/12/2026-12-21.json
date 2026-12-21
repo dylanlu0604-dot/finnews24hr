@@ -1,7 +1,56 @@
 {
   "date": "2026-12-21",
-  "count": 527,
+  "count": 533,
   "items": [
+    {
+      "id": "mkt:01a29665-45bf-7ccf-8614-9ac9ddb03b75",
+      "time": "2026-12-21 10:19:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【India's M&A value reaches second-highest annual total on record】India's M&A activity has surged this year as companies and private equity funds ramp up investment, including one of the largest overseas acquisitions by an Indian company. Deal value reached about $68 billion, up 27% from last year, according to Bloomberg-compiled data, while Asia-Pacific M&A fell by a double-digit percentage. The total is the second-highest on record, behind nearly $100 billion in 2022, when HDFC Bank and Housing Development Finance Corp. announced a roughly $60 billion merger. Indian companies are increasingly pursuing overseas acquisitions to drive growth, particularly in Europe and the United States, where regulatory environments are more stable, said Rahul Saraf, head of investment banking at CITIGROUP in India."
+    },
+    {
+      "id": "5293369",
+      "time": "2026-12-21 10:17:34",
+      "tags": [
+        "市場"
+      ],
+      "text": "【工業母機概念震盪走高 宇環數控漲停】工業母機概念震盪走高，宇環數控漲停，華新精科、恆而達、華辰裝備、恆鋒工具、東土科技等漲幅居前。"
+    },
+    {
+      "id": "5293368",
+      "time": "2026-12-21 10:16:59",
+      "tags": [
+        "市場"
+      ],
+      "text": "新加坡基準股指上漲1.2%，報4761.08點。"
+    },
+    {
+      "id": "5293367",
+      "time": "2026-12-21 10:16:36",
+      "tags": [
+        "公司"
+      ],
+      "text": "據公開說明書，臺積電計劃於1月發行69億元臺幣無擔保普通公司債。其中5年期利率較上次發行走高5基點。"
+    },
+    {
+      "id": "5293366",
+      "time": "2026-12-21 10:15:48",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【人形機器人概念再度拉昇 浙江榮泰、華新精科雙雙漲停】人形機器人概念盤中再度拉昇，浙江榮泰、華新精科漲停，此前鹿山新材、聯域股份漲停，恆而達、南山智尚、安培龍漲超10%。"
+    },
+    {
+      "id": "5293365",
+      "time": "2026-12-21 10:15:16",
+      "tags": [
+        "市場"
+      ],
+      "text": "越南VN指數開盤基本持平，報1643.33點。"
+    },
     {
       "id": "5293364",
       "time": "2026-12-21 10:14:08",
