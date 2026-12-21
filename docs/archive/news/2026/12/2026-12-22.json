@@ -1,7 +1,25 @@
 {
   "date": "2026-12-22",
-  "count": 126,
+  "count": 128,
   "items": [
+    {
+      "id": "5294908",
+      "time": "2026-12-22 01:54:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "內塔尼亞胡表示，他已於12月9日下令做好打擊伊朗的準備。"
+    },
+    {
+      "id": "mkt:01a299bd-430a-7ccf-8621-6d1ea74ce36a",
+      "time": "2026-12-22 01:54:06",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【UK government figures anonymously criticize king; Burnham vows full investigation】British Prime Minister Burnham is investigating anonymous criticism of King Charles III from within the government and will take action against those responsible, UK media reported on the 21st."
+    },
     {
       "id": "mkt:01a299bc-2985-7ccf-8621-647f4abfec62",
       "time": "2026-12-22 01:52:54",
