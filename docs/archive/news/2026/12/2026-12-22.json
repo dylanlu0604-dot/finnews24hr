@@ -1,7 +1,36 @@
 {
   "date": "2026-12-22",
-  "count": 123,
+  "count": 126,
   "items": [
+    {
+      "id": "mkt:01a299bc-2985-7ccf-8621-647f4abfec62",
+      "time": "2026-12-22 01:52:54",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "Brent"
+      ],
+      "text": "【Report: Netanyahu says he ordered preparations for unilateral Iran strike, halted by new government】Netanyahu said Monday he ordered the Israeli military on Dec. 9, a day before the new government was sworn in, to prepare a large-scale unilateral strike on Iran planned for mid-December. He said he had sought joint action with the U.S. but decided to proceed without U.S. support. Prime Minister Eisenkot and Defense Minister Lieberman’s first decision was to halt the preparations, Netanyahu said. Eisenkot denied the claim, accusing Netanyahu of exploiting national security for personal gain and saying security chiefs could confirm no strike preparations were canceled. White House officials said they were unaware of any Israeli plan to strike in mid-December, while a U.S. defense official said Trump never ordered the military to prepare for an imminent attack on Iran."
+    },
+    {
+      "id": "5294907",
+      "time": "2026-12-22 01:52:15",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【英政府人士匿名批評國王 伯納姆表示將徹查】據英國媒體21日報道，英國首相伯納姆表示，正在調查政府內部針對英國國王查爾斯三世的匿名批評，並將對相關責任人採取行動。伯納姆17日就名為“英國希望”的十年發展計劃發表講話時說，本屆政府將推動立法，以一個由各地區民選代表組成的參議院取代現有的主要由終身及世襲貴族組成的議會上院，根據下一次英國大選的投票結果產生參議院成員。同日，英國白金漢宮發言人對媒體表示，正在與政府就進一步的細節展開討論。英國廣播公司報道指出，白金漢宮罕見發聲，體現國王對改革上議院計劃的顧慮。英國保守黨黨首巴德諾赫指責政府“挑釁白金漢宮”。據英國《泰晤士報》19日報道，有政府人士批評白金漢宮的介入是“未經選舉的君主”為“未經選舉的貴族”辯護，稱公眾不會認可。伯納姆表示，他已向王室保證，這些政府人士的話不代表他本人觀點，目前相關調查正在進行中，將對相關責任人“採取行動”。英國議會由君主、上院和下院組成。下院議員經大選投票確定。上院議員主要由首相提名、經君主任命的終身及世襲貴族組成，還包括部分英國國教會高階主教。(新華社)"
+    },
+    {
+      "id": "5294906",
+      "time": "2026-12-22 01:51:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：我們馬上就要打贏對伊朗的戰爭了，而民主黨人卻想要叫停全部軍事撥款。這是什麼道理？"
+    },
     {
       "id": "5294905",
       "time": "2026-12-22 01:49:10",
