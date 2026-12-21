@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "count": 143,
+  "count": 145,
   "items": [
     {
       "id": "mkt:01a299d4-2eff-7ccf-8621-9b4fbee40791",
@@ -11,6 +11,24 @@
         "AI Revolution"
       ],
       "text": "【Anthropic publishes Claude safety training methods, acknowledges difficulty detecting hidden risks】Anthropic on Dec. 21 published two technical reports outlining Claude’s alignment training and evaluation methods. Training spans pretraining, supervised fine-tuning and reinforcement learning, with safeguards including filtering unsuitable data, adding alignment examples and using reward mechanisms to steer safe behavior. Evaluations test for deception, cheating and reckless actions, using internal real-world usage records and other AI models for stress tests. Anthropic acknowledged that current methods have blind spots: overt misconduct is easier to detect than covert or rare risks, and evaluation becomes harder as models grow more capable."
+    },
+    {
+      "id": "em:qqyh_mlc:202612223960594437",
+      "time": "2026-12-22 02:17:26",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "美聯儲週一隔夜逆回購協議（RRP）使用規模為2.96億美元。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612223960594437",
+      "time": "2026-12-22 02:17:26",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美聯儲週一隔夜逆回購協議（RRP）使用規模為2.96億美元。"
     },
     {
       "id": "mkt:01a299d1-eead-7ccf-8621-977662c209e4",
