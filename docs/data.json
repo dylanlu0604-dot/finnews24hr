@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-22 02:12:31",
-  "count": 8591,
+  "updated": "2026-12-22 02:16:14",
+  "count": 8594,
   "items": [
+    {
+      "id": "5294916",
+      "time": "2026-12-22 02:15:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國民主黨人準備提前推動恢復奧巴馬醫改醫保補貼。"
+    },
+    {
+      "id": "mkt:01a299d0-b13c-7ccf-8621-8dfa9fce7425",
+      "time": "2026-12-22 02:15:20",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "【Democrats to seek restoration of ACA subsidies early next year】Democrats plan to push early next year to restore enhanced Affordable Care Act subsidies after retaking Congress, the Wall Street Journal reported. Incoming House Speaker Hakeem Jeffries said House Democrats also plan to reverse Trump administration cuts to Medicaid. The subsidies covered more than 20 million Americans before expiring, leaving some facing higher premiums or loss of coverage. The bill would need at least four Republican votes in the Senate and President Donald Trump's approval. The administration has said it may consider restoring the subsidies if anti-fraud measures are strengthened and zero-premium plans are eliminated. The Congressional Budget Office estimates a three-year extension would add about $80 billion to the federal deficit over 2026-35."
+    },
+    {
+      "id": "5294915",
+      "time": "2026-12-22 02:12:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "Anthropic：釋出新版Claude“憲章”，Claude應向人類報告違法行為，希望Claude能夠提供幫助且保持誠實，希望Claude以謙遜態度對待權力和自主性。"
+    },
     {
       "id": "mkt:01a299cd-a115-7ccf-8621-82e637b1b09d",
       "time": "2026-12-22 02:11:59",
