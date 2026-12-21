@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-21 07:43:18",
+  "updated": "2026-12-21 09:30:50",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
-  "count": 227,
+  "count": 229,
   "history_summary": {
     "cached": 227,
-    "fetched": 0,
+    "fetched": 2,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -18,12 +18,128 @@
       "interval": "this_week",
       "label": "本週",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-      "count": 125,
+      "count": 127,
       "dates": [
         {
           "date": "2026-12-21",
-          "count": 6,
+          "count": 8,
           "events": [
+            {
+              "id": "capital:1198409",
+              "fid": "1198409",
+              "interval": "this_week",
+              "date": "2026-12-21",
+              "time": "08:30",
+              "datetime": "2026-12-21 08:30:00",
+              "display_time": "12/21 08:30",
+              "country": "澳大利亞",
+              "title": "澳大利亞11月私營企業貸款年率",
+              "importance": 1,
+              "previous": "8.1 %",
+              "forecast": "-- %",
+              "actual": "8 %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1198409",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "11/30",
+                  "actual": "8.1",
+                  "forecast": "-",
+                  "previous": "8.4"
+                },
+                {
+                  "date": "10/30",
+                  "actual": "8.4",
+                  "forecast": "-",
+                  "previous": "8.4"
+                },
+                {
+                  "date": "09/30",
+                  "actual": "8.4",
+                  "forecast": "-",
+                  "previous": "8.4"
+                },
+                {
+                  "date": "08/31",
+                  "actual": "8.4",
+                  "forecast": "-",
+                  "previous": "8.5"
+                },
+                {
+                  "date": "07/31",
+                  "actual": "8.5",
+                  "forecast": "-",
+                  "previous": "8.2"
+                },
+                {
+                  "date": "06/30",
+                  "actual": "8.2",
+                  "forecast": "-",
+                  "previous": "8"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-21 09:30:48"
+            },
+            {
+              "id": "capital:1198408",
+              "fid": "1198408",
+              "interval": "this_week",
+              "date": "2026-12-21",
+              "time": "08:30",
+              "datetime": "2026-12-21 08:30:00",
+              "display_time": "12/21 08:30",
+              "country": "澳大利亞",
+              "title": "澳大利亞11月私營企業貸款月率",
+              "importance": 1,
+              "previous": "0.4 %",
+              "forecast": "0.4 %",
+              "actual": "0.6 %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1198408",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "11/30",
+                  "actual": "0.4",
+                  "forecast": "0.6",
+                  "previous": "0.6"
+                },
+                {
+                  "date": "10/30",
+                  "actual": "0.6",
+                  "forecast": "-",
+                  "previous": "0.6"
+                },
+                {
+                  "date": "09/30",
+                  "actual": "0.6",
+                  "forecast": "-",
+                  "previous": "0.6"
+                },
+                {
+                  "date": "08/31",
+                  "actual": "0.6",
+                  "forecast": "-",
+                  "previous": "0.8"
+                },
+                {
+                  "date": "07/31",
+                  "actual": "0.8",
+                  "forecast": "0.6",
+                  "previous": "0.7"
+                },
+                {
+                  "date": "06/30",
+                  "actual": "0.7",
+                  "forecast": "-",
+                  "previous": "0.7"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-21 09:30:48"
+            },
             {
               "id": "capital:1179756",
               "fid": "1179756",
@@ -13234,6 +13350,122 @@
     }
   ],
   "items": [
+    {
+      "id": "capital:1198409",
+      "fid": "1198409",
+      "interval": "this_week",
+      "date": "2026-12-21",
+      "time": "08:30",
+      "datetime": "2026-12-21 08:30:00",
+      "display_time": "12/21 08:30",
+      "country": "澳大利亞",
+      "title": "澳大利亞11月私營企業貸款年率",
+      "importance": 1,
+      "previous": "8.1 %",
+      "forecast": "-- %",
+      "actual": "8 %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1198409",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "11/30",
+          "actual": "8.1",
+          "forecast": "-",
+          "previous": "8.4"
+        },
+        {
+          "date": "10/30",
+          "actual": "8.4",
+          "forecast": "-",
+          "previous": "8.4"
+        },
+        {
+          "date": "09/30",
+          "actual": "8.4",
+          "forecast": "-",
+          "previous": "8.4"
+        },
+        {
+          "date": "08/31",
+          "actual": "8.4",
+          "forecast": "-",
+          "previous": "8.5"
+        },
+        {
+          "date": "07/31",
+          "actual": "8.5",
+          "forecast": "-",
+          "previous": "8.2"
+        },
+        {
+          "date": "06/30",
+          "actual": "8.2",
+          "forecast": "-",
+          "previous": "8"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-21 09:30:48"
+    },
+    {
+      "id": "capital:1198408",
+      "fid": "1198408",
+      "interval": "this_week",
+      "date": "2026-12-21",
+      "time": "08:30",
+      "datetime": "2026-12-21 08:30:00",
+      "display_time": "12/21 08:30",
+      "country": "澳大利亞",
+      "title": "澳大利亞11月私營企業貸款月率",
+      "importance": 1,
+      "previous": "0.4 %",
+      "forecast": "0.4 %",
+      "actual": "0.6 %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1198408",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "11/30",
+          "actual": "0.4",
+          "forecast": "0.6",
+          "previous": "0.6"
+        },
+        {
+          "date": "10/30",
+          "actual": "0.6",
+          "forecast": "-",
+          "previous": "0.6"
+        },
+        {
+          "date": "09/30",
+          "actual": "0.6",
+          "forecast": "-",
+          "previous": "0.6"
+        },
+        {
+          "date": "08/31",
+          "actual": "0.6",
+          "forecast": "-",
+          "previous": "0.8"
+        },
+        {
+          "date": "07/31",
+          "actual": "0.8",
+          "forecast": "0.6",
+          "previous": "0.7"
+        },
+        {
+          "date": "06/30",
+          "actual": "0.7",
+          "forecast": "-",
+          "previous": "0.7"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-21 09:30:48"
+    },
     {
       "id": "capital:1179756",
       "fid": "1179756",

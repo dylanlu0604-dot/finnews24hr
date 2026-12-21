@@ -1,7 +1,1630 @@
 {
   "date": "2026-12-21",
-  "count": 219,
+  "count": 396,
   "items": [
+    {
+      "id": "5293266",
+      "time": "2026-12-21 09:29:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "【浙江2地入選商務部綠色消費試點名單】近日，商務部公佈了綠色消費試點單位名單，總共36個，浙江省杭州市餘杭區、寧波市海曙區在列。開展綠色消費試點是推動發展方式和消費模式綠色轉型、促進綠色消費的重要舉措。商務部要求各試點單位因地制宜探索政策創新、制度創新和模式創新，形成一批小切口、易操作、可複製、可推廣的實踐經驗，健全綠色消費激勵機制，促進綠色消費。（浙江釋出）"
+    },
+    {
+      "id": "mkt:01a29636-7ec3-7ccf-8613-9b7cc795992d",
+      "time": "2026-12-21 09:28:03",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "600418.SS",
+        "Impact bearish"
+      ],
+      "text": "JAC Motors shares opened 7% lower after the company recalled some Maextro vehicles."
+    },
+    {
+      "id": "5293264",
+      "time": "2026-12-21 09:27:24",
+      "tags": [
+        "市場"
+      ],
+      "text": "【*ST利源漲停走出2連板】*ST利源漲停走出2連板，2天累計漲幅達20.83%。"
+    },
+    {
+      "id": "mkt:01a29635-cba5-7ccf-8613-9214637c5b6f",
+      "time": "2026-12-21 09:27:16",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "SSE Composite",
+        "Impact bearish",
+        "SZSE Component",
+        "Impact bullish",
+        "CSI300"
+      ],
+      "text": "China's Shanghai Composite Index opened down 0.17% at 3,613.73 on Monday, Dec. 21. The Shenzhen Composite Index rose 0.16% to 10,740.12, the CSI 300 Index fell 0.04% to 3,989.07, the ChiNext Index gained 0.24% to 2,343.98, and the STAR 50 Index slipped 0.25% to 1,340.52."
+    },
+    {
+      "id": "5293263",
+      "time": "2026-12-21 09:27:16",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【龍洲股份漲停走出2連板】龍洲股份漲停走出2連板，2天累計漲幅達21.22%。"
+    },
+    {
+      "id": "5293262",
+      "time": "2026-12-21 09:27:11",
+      "tags": [
+        "市場"
+      ],
+      "text": "【海能達漲停走出3連板】海能達漲停走出3連板，3天累計漲幅達33.18%。"
+    },
+    {
+      "id": "5293261",
+      "time": "2026-12-21 09:27:02",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【海汽集團漲停走出2連板】海汽集團漲停走出2連板，2天累計漲幅達21.01%。"
+    },
+    {
+      "id": "5293260",
+      "time": "2026-12-21 09:26:51",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【江淮汽車低開7%】12月21日，江淮汽車早盤低開7%。"
+    },
+    {
+      "id": "5293259",
+      "time": "2026-12-21 09:26:49",
+      "tags": [
+        "市場"
+      ],
+      "text": "【ETF開盤：港股通網際網路ETF領漲2.50%，有色ETF領跌1.12%】ETF開盤漲跌不一，港股通網際網路ETF（520740）領漲2.50%，科創50ETF（588720）漲2.19%，港股通汽車ETF（159210）漲1.79%，有色ETF（159880）領跌1.12%，遊戲傳媒ETF（517770）跌1.07%，恒生生物科技ETF（513930）跌1.01%。"
+    },
+    {
+      "id": "5293258",
+      "time": "2026-12-21 09:26:04",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【天普股份競價跌停】天普股份競價跌停；日前，中國證監會嚴肅查處中昊芯英、天普股份及相關主體重大違法案件，擬對相關違法主體罰沒共計3.9億元並責令改正違法收購行為，改正前限制收購人中昊芯英及其一致行動人行使表決權。"
+    },
+    {
+      "id": "mkt:01a29634-a27a-7ccf-8613-8baa1c0d5ea3",
+      "time": "2026-12-21 09:26:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "605255.SS",
+        "Impact bearish"
+      ],
+      "text": "【Tianpu shares hit limit down in opening auction】The CSRC has proposed fines and confiscations totaling 390 mln yuan against Zhonghao Xinying, Tianpu and related parties over major violations, ordered the illegal acquisition to be rectified, and barred Zhonghao Xinying and its concert parties from exercising voting rights until rectification."
+    },
+    {
+      "id": "mkt:01a29634-5da8-7ccf-8613-80e3c0ef9a21",
+      "time": "2026-12-21 09:25:43",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "SSE Composite",
+        "Impact bearish",
+        "SZSE Component",
+        "Impact bullish"
+      ],
+      "text": "China’s A-share market opened with the Shanghai Composite down 0.17%, the Shenzhen Composite Index up 0.16% and the ChiNext Index up 0.24%. Data security and IPv6 stocks led gains."
+    },
+    {
+      "id": "5293257",
+      "time": "2026-12-21 09:25:39",
+      "tags": [
+        "資料",
+        "市場",
+        "央行",
+        "國際"
+      ],
+      "text": "【光大期貨：黃金聚焦通脹資料驗證，警惕流動性擾動】上週倫敦金現貨周跌近2%，滬金主力小幅收跌，內外盤同步偏弱。主導因素是美國就業、PPI資料顯示通脹韌性，美元和美債收益率表現強勁；另外，歐日央行同步加息進一步收緊全球流動性。本週海外將公佈美國11月核心PCE、三季度GDP終值，另外週五外盤聖誕休市，關注流動性變化，短線黃金偏震盪。宏觀方面，12月14日至20日當週，美國宏觀經濟資料凸顯經濟韌性以及美聯儲官員仍維繫偏鷹派態度。資料方面，截至12月12日當週美國初請失業金人數驟降至18.1萬人，低於預期的19.5萬，創下57年新低；且11月核心零售銷售環比0.7%超預期，密歇根大學12月消費者信心終值也回升至56.4，為十個月高點，就業與消費的雙重韌性再度扼制了市場對美聯儲短期內轉向寬鬆的想象空間。但美國11月成屋簽約銷售指數環比下降0.6%至62.7，創2001年有記錄以來新低，遜於市場預期，高利率仍抑制著購房需求。與此同時，美聯儲官員仍維繫著偏鷹派的表述，美聯儲金融監管副主席鮑曼強調，降低通脹仍是首要任務，將更關注通脹上行風險；紐約聯儲主席威廉姆斯表示，明年進一步適度收緊政策可能合適。地緣層面，霍爾木茲海峽的美伊對抗仍在進行，特朗普在G20峰會上表示希望透過停火推動俄烏緩和局勢，並希望結束美伊戰爭。（光大期貨）"
+    },
+    {
+      "id": "5293256",
+      "time": "2026-12-21 09:25:29",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "A股三大股指開盤漲跌不一，上證指數跌0.17%，深證成指漲0.16%，創業板指漲0.24%。"
+    },
+    {
+      "id": "5293255",
+      "time": "2026-12-21 09:25:07",
+      "tags": [
+        "央行",
+        "市場"
+      ],
+      "text": "【AMP經濟學家稱澳大利亞經濟已處於“輕度衰退”】MP Ltd.表示，澳大利亞經濟已經開始萎縮，物價和利率上漲以及房地產市場放緩打擊了消費和經濟增長。AMP副首席經濟學家Diana Mousina週一在彭博電視採訪時表示，澳大利亞“進入2027年，經濟形勢將會略顯疲軟”，“我們目前正處於輕度衰退之中，但當然，要到明年年中才能獲得相關資料證實這一點。”經濟衰退的技術定義是連續兩個季度國內生產總值萎縮。2027年前三個月的資料計劃於6月初發布。在上週的一份研究報告中，AMP的首席經濟學家Shane Oliver估計，經濟衰退的可能性超過一半。他寫道，“澳大利亞的情況可能會更加艱難，儘管強勁的資料中心投資和出口將提供支撐，但由於生活成本壓力、利率上升和負面財富效應，我們現在預計澳大利亞出現輕度衰退的可能性為55%。”這高於他在11月末時預計的40%的機率，Oliver表示，經濟萎縮意味著央行將在5月份開始降息。"
+    },
+    {
+      "id": "5293254",
+      "time": "2026-12-21 09:23:41",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紅棗連續主力合約日內漲3%，現報5275.00元。"
+    },
+    {
+      "id": "5293253",
+      "time": "2026-12-21 09:22:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽評級表示，Santos的巴布亞液化天然氣投資不會立即對評級產生影響。"
+    },
+    {
+      "id": "em:qqyh_zgyh:202612213960002472",
+      "time": "2026-12-21 09:22:20",
+      "tags": [
+        "央行",
+        "中國央行"
+      ],
+      "text": "【央行今日進行3960億元人民幣隔夜逆回購操作】12月21日訊息，央行今日進行3960億元人民幣隔夜逆回購操作，操作利率為1.25%。"
+    },
+    {
+      "id": "5293252",
+      "time": "2026-12-21 09:22:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "【涉及國企閒廢物資處置兩項團標今天釋出】中國物資再生協會今天（12月21日）上午釋出兩項團體標準——《國有企業閒置和廢舊物資處置流程規範》和《國有企業閒置和廢舊物資平臺化合規處置管理規範》，將從明年1月6日起實施。據介紹，國有企業閒置和廢舊物資處置，是盤活存量國有資產、提高資源配置效率、推動迴圈經濟發展的重要環節。兩項團體標準的釋出，有助於為國企閒廢物資處置建立統一的流程標準，增強合規風控與安全管理。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a29630-4598-7ccf-8613-7b822b071e34",
+      "time": "2026-12-21 09:21:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Hang Seng Index",
+        "Impact bullish"
+      ],
+      "text": "Hong Kong stocks opened higher on Monday, Dec. 21: HSI rose 0.14% to 22,037.53, the Hang Seng Tech Index gained 0.49% to 3,570.01 and the China Enterprises Index added 0.14% to 7,525.83. The Red Chip Index fell 0.19% to 3,780.57."
+    },
+    {
+      "id": "mkt:01a29630-272a-7ccf-8613-74bfc20abb01",
+      "time": "2026-12-21 09:21:07",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "Market Themes",
+        "China EV Leaders",
+        "Hang Seng Index",
+        "Impact bullish",
+        "9868.HK"
+      ],
+      "text": "Hong Kong stocks opened higher, with the Hang Seng Index up 0.14% and the Hang Seng Tech Index up 0.49%. XPeng rose 4.5%."
+    },
+    {
+      "id": "mkt:01a29630-15f4-7ccf-8613-6b3bea42de91",
+      "time": "2026-12-21 09:21:02",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "CNH"
+      ],
+      "text": "The PBOC conducted 396 bln yuan in overnight reverse repos at 1.25%, unchanged. Bids and awards both totaled 396 bln yuan."
+    },
+    {
+      "id": "5293251",
+      "time": "2026-12-21 09:21:00",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【港股開盤：恒生指數漲0.14%，恒生科技指數漲0.49%】蔚來-SW漲6.01%，小鵬集團-W漲4.50%，MINIMAX-W漲3.29%，老鋪黃金漲3.21%，智譜漲2.84%，雲知聲漲2.66%，迅策漲2.44%。"
+    },
+    {
+      "id": "5293250",
+      "time": "2026-12-21 09:20:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "【歷時89天 中國大洋100航次第二航段科考今天結束】記者從自然資源部瞭解到，今天（12月21日），執行中國大洋100航次第二航段任務的“深海一號”科考船將靠泊深圳。本航段歷時89天，完成“蛟龍”號載人潛水器國產化升級後7000米級海試，最大下潛深度7056.9米，裝備升級成效得到驗證。同時，本航段還完成“數字化深海典型生境”大科學計劃及國際合作等任務，並進一步深化了我國和南太平洋島國海洋合作。（央視新聞）"
+    },
+    {
+      "id": "5293249",
+      "time": "2026-12-21 09:20:24",
+      "tags": [
+        "央行",
+        "其他",
+        "焦點"
+      ],
+      "text": "中國央行：今日開展3960億元隔夜逆回購操作，投標量3960億元，中標量3960億元，操作利率為1.25%，與此前持平。"
+    },
+    {
+      "id": "5293248",
+      "time": "2026-12-21 09:19:49",
+      "tags": [
+        "公司"
+      ],
+      "text": "【若羽臣：抖音保健品監管新規對公司整體影響可控】若羽臣公告稱，公司參與投資者關係活動時表示，監管部門對保健品相關問題持續從嚴管理，抖音釋出《全球購營養保健品行業內容場管理規範》徵求意見稿屬正常治理舉措。公司與平臺方保持良好溝通，已預判大貿及跨境膳食營養產品成分趨同化管理趨勢並提前準備。目前該檔案仍為徵求意見稿，落地時間暫無法預估，其對公司整體影響幅度可控，後續公司將結合正式方案最佳化抖音渠道產品佈局與銷售策略。"
+    },
+    {
+      "id": "mkt:01a2962b-8068-7ccf-8613-67ad8bc2085f",
+      "time": "2026-12-21 09:16:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【WeDoctor said to weigh reviving Hong Kong IPO plan】Digital health platform WeDoctor is considering reviving its Hong Kong IPO, potentially in H2 next year, with a target of raising up to $1 bln. It has hired new advisers and begun preliminary discussions ahead of a renewed listing application."
+    },
+    {
+      "id": "mkt:01a2962b-3bfe-7ccf-8613-5e8fff877e63",
+      "time": "2026-12-21 09:15:45",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Hang Seng Index",
+        "Impact bullish"
+      ],
+      "text": "Hong Kong’s Hang Seng Index futures opened the day session 0.20% higher at 22,086, at an 80-point premium to the cash index."
+    },
+    {
+      "id": "5293247",
+      "time": "2026-12-21 09:15:20",
+      "tags": [
+        "市場"
+      ],
+      "text": "人民幣兌美元中間價報6.7083元。"
+    },
+    {
+      "id": "5293246",
+      "time": "2026-12-21 09:15:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "恒指期貨日盤開盤漲0.35%，報22125.00點，高水118.36點。"
+    },
+    {
+      "id": "5293245",
+      "time": "2026-12-21 09:14:07",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "韓國現代汽車股價飆升9.5%，創兩個月來新高。"
+    },
+    {
+      "id": "5293244",
+      "time": "2026-12-21 09:13:57",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紅棗連續主力合約日內漲2%，現報5230.00元。"
+    },
+    {
+      "id": "5293243",
+      "time": "2026-12-21 09:13:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "【福建省委書記趙龍會見塔吉克外交部長穆赫裡丁一行】據福建日報，12月20日，福建省委書記趙龍在泉州會見塔吉克外交部長穆赫裡丁一行。趙龍說，我們願同塔吉克地方一道，不斷鞏固傳統友誼、拓展合作空間，進一步在經貿往來、礦產能源、裝備製造、友城交流等領域深化合作，實現優勢互補、互利共贏，助力中塔友好關係行穩致遠。穆赫裡丁說，希望與福建在經貿投資、能源礦產開發、農產品加工、人文旅遊等領域深化務實合作，密切各界人士友好往來，攜手譜寫共同發展新篇章。"
+    },
+    {
+      "id": "5293242",
+      "time": "2026-12-21 09:12:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普將於週二下午5點（美國東部時間）在佛羅里達州會見以色列總理艾森科特。"
+    },
+    {
+      "id": "5293241",
+      "time": "2026-12-21 09:12:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美媒爆料：以色列總理艾森科特擬在首次會晤時向特朗普承諾“會始終坦誠相待”】據美國阿克西奧斯新聞網當地時間20日報道，以色列總理艾森科特將於22日前往美國海湖莊園，與美國總統特朗普舉行首次面對面會晤。據稱，艾森科特屆時要向特朗普傳達的首要資訊之一是：“我會始終對你坦誠相待。” 報道稱，一名瞭解艾森科特想法的以色列高階官員透露，他將對特朗普表示，“我希望建立互信。我有什麼說什麼，說話算數；不會許下無法兌現的承諾，如果有做不到的事情，我也會明確告訴你。” 報道稱，艾森科特上任後發現，以色列前總理、現任反對派領導人內塔尼亞胡此前將美以關係高度集中於自己一人之手，幾乎成了以色列政府中唯一與特朗普政府高階官員直接溝通的人。以色列官員稱，這導致兩國間的溝通渠道陷入癱瘓，一些重要問題未能得到處理。 因此，艾森科特不僅希望與特朗普建立良好關係，也希望恢復美以兩國外長、防長及其他政府機構之間的正常溝通。 （環球網）"
+    },
+    {
+      "id": "mkt:01a29627-551b-7ccf-8613-51453db38cec",
+      "time": "2026-12-21 09:11:28",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Omdia: India's PC market fell 8.8% in Q3 2026】India's PC shipments, excluding tablets, fell 8.8% YoY to 4.4 mln units in Q3 2026, Omdia said. Laptop shipments dropped 7.9% to 3.6 mln units, while desktop shipments fell 12.5% to 805,000 units. Vendors and channel partners had built up inventories and brought forward purchases in prior quarters ahead of expected price increases and to secure supply. As that pull-forward demand faded, shipments slowed and rising memory and component costs made buyers more cautious."
+    },
+    {
+      "id": "5293240",
+      "time": "2026-12-21 09:11:01",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【Omdia：2026年第三季度印度PC市場下滑8.8%】根據Omdia最新研究，2026年第三季度印度PC市場（不含平板電腦）出貨量同比下降8.8%，至440萬臺。膝上型電腦出貨量下降7.9%，至360萬臺；桌上型電腦出貨量下降12.5%，至80.5萬臺。廠商和渠道合作伙伴此前幾個季度已積累了庫存，並在預期價格上漲前提前採購以確保供貨。隨著提前採購熱潮逐步消退，2026年第三季度出貨放緩，而儲存器和零部件成本上升也促使買家採取更為謹慎的態度。"
+    },
+    {
+      "id": "5293239",
+      "time": "2026-12-21 09:10:37",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "5年期日本國債收益率下降1個基點，至2.130%。"
+    },
+    {
+      "id": "5293238",
+      "time": "2026-12-21 09:10:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "【厄瓜多強降雨已致85人死亡 逾30萬人受影響】當地時間12月20日，厄瓜多國家風險管理秘書處釋出的報告顯示，自今年8月29日以來，受厄爾尼諾現象相關強降雨影響，該國已有85人死亡、86人受傷，另有4人失蹤，受影響人口累計超30.7萬人。報告顯示，截至12月20日18時，全國累計記錄3368起災害事件，強降雨還造成約311棟房屋被毀、7.93萬棟房屋受損、22座橋樑被毀。此外，超過2.2萬公頃農田遭受損失。"
+    },
+    {
+      "id": "mkt:01a29626-2180-7ccf-8613-4b6d318a4eb6",
+      "time": "2026-12-21 09:10:10",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "China’s most-active lithium carbonate futures contract is down 2.00% intraday at 89,940 yuan/mt."
+    },
+    {
+      "id": "mkt:01a29625-ab21-7ccf-8613-448d10a2b8fe",
+      "time": "2026-12-21 09:09:40",
+      "tags": [
+        "MKT News",
+        "Commodities"
+      ],
+      "text": "The most-active polysilicon futures contract is up 4.00% intraday at 35,925 yuan/mt."
+    },
+    {
+      "id": "5293237",
+      "time": "2026-12-21 09:09:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "【媒體：騰訊支援的微醫擬重啟香港IPO計劃】據媒體援引匿名人士報道，騰訊支援的數字醫療平臺微醫正在考慮重啟在香港進行首次公開募股(IPO)的計劃，此次IPO可能在明年下半年進行。本次IPO可能募資至多10億美元。微醫已聘請一批新的顧問，並已展開初步磋商，為再次申請上市做準備。"
+    },
+    {
+      "id": "5293236",
+      "time": "2026-12-21 09:09:17",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "多晶矽連續主力合約日內漲4%，現報35925.00元。"
+    },
+    {
+      "id": "5293235",
+      "time": "2026-12-21 09:08:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "馬斯克：Grok 機器人對機器人轉移（任務交接）已可用。"
+    },
+    {
+      "id": "5293234",
+      "time": "2026-12-21 09:07:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "【法國外長訪問以色列 雙方欲修復關係】當地時間20日，以色列外長拉皮德會見到訪的法國外長巴羅，雙方就伊朗、巴以局勢等問題交換意見。巴羅此訪意在修復與以色列的關係，不過雙方未就所有問題達成一致。法國外長巴羅表示，在伊朗放棄謀求擁有核武器並停止其他破壞穩定的活動之前，法國將反對解除對伊朗的任何制裁。巴羅還譴責約旦河西岸的猶太人定居點擴張和定居者暴力行為。不過，他同時表示，當以色列的生存權或安全受到挑戰時，法國會站在以色列一邊。以色列外長拉皮德則表示，反對法國單方面承認巴勒斯坦國，也不贊同法方對以色列的諸多批評，但強調不應將法國視為對手，兩國應在存在分歧的情況下保持合作。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a29623-0e3c-7ccf-8613-3f6eb93ba550",
+      "time": "2026-12-21 09:06:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Wall Street Journal reports that U.S. Health Secretary Robert F. Kennedy Jr. has told associates he does not plan to run for president in 2028."
+    },
+    {
+      "id": "5293233",
+      "time": "2026-12-21 09:05:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "【媒體：美國衛生部長小肯尼迪正圍繞2028年總統大選向副總統JD·萬斯靠攏】美國衛生部長小羅伯特·F·肯尼迪（RFK Jr.）已告知特朗普政府內部的相關人士，他無意參加2028年的總統競選。相反，種種跡象表明，他正計劃將自己以及他所創立的“讓美國再次健康”運動的政治資源傾注於支援副總統萬斯（JD Vance）。兩人已結成密切且友好的政治聯盟，這有望深刻影響未來幾年美國的政治走向與衛生政策。他們在白宮會議中定期交流，肯尼迪還協助萬斯領導的反欺詐特別工作組。在四旬期（Lent）期間，萬斯戒掉了糖，並遵循肯尼迪推薦的“牛排配酸菜”飲食法。今年早些時候，這位衛生部長及其妻子、女演員謝麗爾·海恩斯（Cheryl Hines）還在萬斯位於海軍天文臺的官邸與他共進晚餐。這一聯盟意味著，當萬斯權衡是否競選總統時，他基本可以放心，不會面臨肯尼迪的競爭。要知道，肯尼迪曾參加過2024年大選，且在部分好感度民調中，其支援率甚至優於政府其他官員。知情人士透露，肯尼迪希望，如果萬斯參選並勝選，他與萬斯的這層關係能助他在衛生機構負責人的位置上連任至下一屆政府。知情人士還表示，萬斯認為MAHA運動是2024年勝選的“讓美國再次偉大”（MAGA）聯盟的重要組成部分——這一派系可能是未來大選獲勝的關鍵。"
+    },
+    {
+      "id": "5293232",
+      "time": "2026-12-21 09:03:54",
+      "tags": [
+        "市場"
+      ],
+      "text": "【古井貢古20兩連長陽 茅臺系普漲 五糧液普五八代四連升 青花郎逆市獨跌 白酒大單品總價創32天新高】新浪財經“酒價內參”過去24小時收集的資料顯示，12月21日中國白酒業12大單品的終端零售均價九漲一跌二平，上漲酒品的數量顯著佔優，累計漲幅也遠超下跌端，整體價盤加速回升。上漲端，飛天茅臺的零售均價小漲1元至1758元，收復昨日小額跌幅，繼續在1750-1760元區間執行；精品茅臺上漲1元至2381元，平盤後小幅走升，與i茅臺2359元的放量供應定價差距擴大至22元；五糧液普五八代上漲3元至787元，四連陽累計攀升15元，創下過去30天以來新高；青花汾20上漲4元至380元，強勢反彈重返380元一線；國窖1573上漲4元至865元，前一日失地悉數收復；洋河夢之藍M6+上漲4元至594元，結束此前兩連陰走勢；古井貢古20大漲6元至522元，兩連長陽累計上漲17元，連續兩天成為數值漲幅最高單品；習酒君品上漲4元至625元，兩連陽收復前天重跌的大部分失地；水晶劍南春小漲1元至404元，昨日平盤整理後溫和走升。下跌端，青花郎下跌5元至670元，三連陰累計下挫17元，前期四連長陽漲幅回吐過半，為今日唯一下跌單品。持平方面，茅臺1935零售均價維持在680元，連續兩天小漲後暫事休整；五糧液1618持平於821元，前期反彈成果得到鞏固。今日白酒業12大單品的終端零售總價加速攀升，儘管青花郎延續回撥走勢，但古井貢古20持續大漲，茅臺系三款產品非漲即平，五糧液普五八代四連升，青花汾20、國窖1573及洋河夢之藍M6+等明顯回升，合力推動整體價盤創下32天以來新高。如果12大單品各取一瓶整體打包售賣，今日總售價為10487元，較昨日大幅上漲23元，兩連陽累計攀升26元。"
+    },
+    {
+      "id": "mkt:01a29620-113a-7ccf-8613-3606f3c54639",
+      "time": "2026-12-21 09:03:33",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Wall Street Journal reports that Kennedy is on friendly terms with Secretary of State Rubio but closer to Vice President VANCE."
+    },
+    {
+      "id": "5293231",
+      "time": "2026-12-21 09:03:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國農業發展銀行總行專家委員會原委員杜曉力被“雙開”】中央紀委國家監委網站12月21日通報，據中央紀委國家監委駐中國農業發展銀行紀檢監察組、貴州省紀委監委訊息：日前，經中央紀委國家監委批准，中央紀委國家監委駐中國農業發展銀行紀檢監察組和貴州省遵義市監委對中國農業發展銀行總行專家委員會原委員杜曉力嚴重違紀違法問題進行了立案審查調查。"
+    },
+    {
+      "id": "mkt:01a2961f-788c-7ccf-8613-2fac8e37291b",
+      "time": "2026-12-21 09:02:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Wall Street Journal reports that U.S. Vice President Vance sees the “Make America Healthy Again” movement as an important part of the “Make America Great Again” coalition that won in 2024."
+    },
+    {
+      "id": "5293230",
+      "time": "2026-12-21 09:02:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "激進基金Palliser提議廣瀨電機在未來兩個財年啟動12.4億美元的股票回購計劃。"
+    },
+    {
+      "id": "mkt:01a2961e-965a-7ccf-8613-277035f17d68",
+      "time": "2026-12-21 09:01:56",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Wall Street Journal reports that Kennedy hopes his relationship with Vice President Vance will extend his tenure at U.S. health agencies."
+    },
+    {
+      "id": "mkt:01a2961e-27c3-7ccf-8613-1d39e154113b",
+      "time": "2026-12-21 09:01:28",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Greater China",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "Shanghai Gold Exchange gold T+D rose 0.07% to 795.83 yuan per gram in early trading on Monday, Dec. 21. Silver T+D gained 1.29% to 10,400 yuan per kg."
+    },
+    {
+      "id": "mkt:01a2961e-1ce6-7ccf-8613-170eeb84c6a7",
+      "time": "2026-12-21 09:01:24",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Taiwan's Taiex opened up 472.23 points, or 1.23%, at 38,909.61 on Monday, Dec. 21."
+    },
+    {
+      "id": "mkt:01a2961e-0920-7ccf-8613-0bda09c8f2b8",
+      "time": "2026-12-21 09:01:20",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "The Wall Street Journal reports that U.S. Health Secretary Robert F. Kennedy Jr. is signaling a possible 2028 alliance with Vice President Vance."
+    },
+    {
+      "id": "em:qqyh_zgyh:202612213959991396",
+      "time": "2026-12-21 09:00:52",
+      "tags": [
+        "央行",
+        "中國央行"
+      ],
+      "text": "【12月LPR報價出爐：5年期和1年期利率均維持不變】12月貸款市場報價利率（LPR）報價出爐：5年期以上LPR為3.5%，上月為3.5%。1年期LPR為3%，上月為3%。"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612213959991396",
+      "time": "2026-12-21 09:00:52",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【12月LPR報價出爐：5年期和1年期利率均維持不變】12月貸款市場報價利率（LPR）報價出爐：5年期以上LPR為3.5%，上月為3.5%。1年期LPR為3%，上月為3%。"
+    },
+    {
+      "id": "5293229",
+      "time": "2026-12-21 09:00:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "臺灣證交所加權股價指數開高1.2%報38,879.71。"
+    },
+    {
+      "id": "mkt:01a2961d-0346-7ccf-8613-0696f0f0d512",
+      "time": "2026-12-21 09:00:13",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【1-year and 5-year LPRs unchanged】The PBOC kept the 1-year and 5-year loan prime rates at 3% and 3.5%, respectively, for a 19th consecutive month."
+    },
+    {
+      "id": "5293228",
+      "time": "2026-12-21 09:00:13",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "豆粕連續主力合約日內漲1%，現報2925.00元。"
+    },
+    {
+      "id": "5293227",
+      "time": "2026-12-21 09:00:12",
+      "tags": [
+        "央行"
+      ],
+      "text": "【一年期、五年期LPR均維持不變】中國央行將一年期和五年期貸款市場報價利率（LPR）分別維持在3%和3.5%不變，為連續19個月保持不變。"
+    },
+    {
+      "id": "mkt:01a2961c-f63e-7ccf-8612-f9ad05445d9f",
+      "time": "2026-12-21 09:00:09",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China's 5-year loan prime rate was 3.50% as of Dec. 21, in line with expectations and unchanged from 3.50% previously."
+    },
+    {
+      "id": "mkt:01a2961c-f1b1-7ccf-8612-f40797da918c",
+      "time": "2026-12-21 09:00:08",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China's one-year loan prime rate was 3.00% as of Dec. 21, in line with expectations and unchanged from 3.00% previously."
+    },
+    {
+      "id": "mkt:01a2961c-eef2-7ccf-8612-eafea61e08e8",
+      "time": "2026-12-21 09:00:08",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Greater China",
+        "Copper",
+        "Impact bullish"
+      ],
+      "text": "Mainland China futures were mixed at the open. Palladium rose more than 3%; platinum, caustic soda, international copper, European-route container shipping, polysilicon and lithium hydroxide gained more than 1%, while LPG rose nearly 1%. Polyethylene fell more than 2%; propylene, live hogs, eggs, polypropylene, PVC and synthetic rubber lost more than 1%."
+    },
+    {
+      "id": "5293226",
+      "time": "2026-12-21 09:00:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "富時中國A50指數期貨開盤上漲0.20%。"
+    },
+    {
+      "id": "mkt:01a2961c-d7c4-7ccf-8612-e4771b332a85",
+      "time": "2026-12-21 09:00:02",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "China | 1-Year Loan Prime Rate (Dec.21) | actual 3% | consensus 3.00% | previous 3.00%"
+    },
+    {
+      "id": "mkt:01a2961c-d76e-7ccf-8612-dd60f238f370",
+      "time": "2026-12-21 09:00:02",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "China | 5-Year Loan Prime Rate (Dec.21) | actual 3.5% | consensus 3.50% | previous 3.50%"
+    },
+    {
+      "id": "5293225",
+      "time": "2026-12-21 09:00:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "【商品期貨開盤】鈀連續漲3.06%，玻璃連續漲2.36%，鉑連續漲1.72%，線材連續漲1.71%，多晶矽連續漲1.71%。"
+    },
+    {
+      "id": "5293224",
+      "time": "2026-12-21 08:59:50",
+      "tags": [
+        "公司"
+      ],
+      "text": "敏華控股(01999)釋出公告，於2026年12月18日斥資788萬港元回購400萬股，每股回購價格為1.95至2港元。"
+    },
+    {
+      "id": "5293223",
+      "time": "2026-12-21 08:58:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "【UKMTO：接獲霍爾木茲海峽油輪發生事件的報告】英國海事貿易行動中心（UKMTO）在X平臺釋出的一則警告中表示，週日，一艘油輪在霍爾木茲海峽遭不明彈丸擊中，引發火災，目前火勢已撲滅。“一艘油輪的船長報告稱，船首遭不明彈丸擊中，引發火災，火勢已撲滅。目前沒有人員傷亡或環境影響的報告，”英國海事貿易行動中心表示。當局正在調查事件，建議船舶謹慎透過有關海域，並向UKMTO報告任何可疑活動。這是週日霍爾木茲海峽第二起針對商船的襲擊事件。此前，一艘散貨船遭不明彈丸擊中並起火。"
+    },
+    {
+      "id": "mkt:01a29619-311e-7ccf-8612-d4bdead73b06",
+      "time": "2026-12-21 08:56:02",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China",
+        "2228.HK",
+        "Impact bullish"
+      ],
+      "text": "【XtalPi and Xili Technology’s first-in-China AI-plus-RNA small-molecule drug completes Phase I trial】Xili Technology said its oral Class 1 innovative drug RTX-117, co-developed with XtalPi, has completed a Phase I trial in China. The companies plan to launch a Phase II trial for Charcot-Marie-Tooth disease in 1H 2027. RTX-117 is the first AI-plus-RNA small-molecule drug to enter clinical development in China and the first China-approved Class 1 innovative drug to enter clinical trials for the disease."
+    },
+    {
+      "id": "5293222",
+      "time": "2026-12-21 08:55:54",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "日本重工業類股大幅上漲，三菱重工上漲5.3%，IHI上漲5.8%，川崎重工上漲4.3%。"
+    },
+    {
+      "id": "5293221",
+      "time": "2026-12-21 08:55:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "【 2026賀歲檔總票房破14億 】據燈塔專業版，截至12月21日，2026年賀歲檔（11月27日—12月31日）檔期總票房（含預售）突破14億，《復仇者聯盟5》《王俊凱“當·潮汐漫溢”演唱會》《泥麵人》暫列檔期票房前三。"
+    },
+    {
+      "id": "5293220",
+      "time": "2026-12-21 08:54:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【新疆鐵路投資集團公司登記成立，註冊資本65億元】 企查查APP顯示，近日，新疆鐵路投資集團有限責任公司成立，註冊資本65億元，經營範圍包含：非煤礦山礦產資源開採；網際網路資訊服務；旅遊業務等。企查查股權穿透顯示，該公司由新疆交通投資（集團）有限責任公司等共同持股。"
+    },
+    {
+      "id": "5293219",
+      "time": "2026-12-21 08:54:13",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【天融信中標中國黃金集團某二級公司網路安全裝置及服務專案】 近日，天融信成功中標中國黃金集團某二級公司網路安全裝置及服務專案，中標規模達千萬級。"
+    },
+    {
+      "id": "5293218",
+      "time": "2026-12-21 08:53:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "【 我國大部未來三天以升溫為主 中東部降水較少 】 今晨（12月21日），我國南方多地氣溫創今年下半年來新低，寒意明顯。未來三天，我國大部以升溫為主，天氣逐漸轉暖，不過後期還將有冷空氣影響，需注意防範。降水方面，我國中東部地區未來三天降水較少，新疆部分地區降雪頻繁。"
+    },
+    {
+      "id": "mkt:01a29616-1ff4-7ccf-8612-cceb17d41185",
+      "time": "2026-12-21 08:52:41",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China Securities Association holds investment advisory committee meeting】The China Securities Association’s Investment Advisory Business Professional Committee met in Beijing on Dec. 1, 2026, urging firms to strengthen research, advisory and wealth-management capabilities in line with the 15th Five-Year Plan. It called for better asset allocation and portfolio management, policy communication to help stabilize market expectations, stronger compliance and a prudent business transition."
+    },
+    {
+      "id": "5293217",
+      "time": "2026-12-21 08:52:30",
+      "tags": [
+        "其他"
+      ],
+      "text": "【晶泰科技與溪礫科技合作研發全國首款AI+RNA小分子新藥完成I期臨床試驗】 據晶泰科技訊息，近日，晶泰科技生態圈企業溪礫科技宣佈，雙方合作研發的口服小分子1類創新藥RTX-117已順利完成中國I期臨床試驗，並計劃於2027年上半年正式啟動針對腓骨肌萎縮症（CMT）的II期臨床研究。RTX-117是國內首個進入臨床階段的“AI+RNA”小分子創新藥，也是國內首款獲准開展CMT臨床試驗的1類創新藥。"
+    },
+    {
+      "id": "5293216",
+      "time": "2026-12-21 08:52:23",
+      "tags": [
+        "市場",
+        "觀點"
+      ],
+      "text": "瑞薩電子股價下跌9.4%；摩根士丹利將其評級下調至“中性”。"
+    },
+    {
+      "id": "5293214",
+      "time": "2026-12-21 08:51:44",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國證券業協會召開投資諮詢業務專業委員會全體會議】 2026年12月1日，中國證券業協會投資諮詢業務專業委員會全體會議在北京召開。會議深入學習貫徹黨的二十屆五中全會精神和“十五五”規劃《綱要》及吳清主席相關講話要求，總結委員會2026年工作，研究部署2027年重點工作，就推動證券投資諮詢業務規範發展、發揮行業智庫功能等進行討論。會議由委員會主任委員、長江證券股份有限公司總裁劉元瑞主持，協會相關負責人出席會議並講話，證監會機構司相關同志，以及委員會委員等30餘人參加會議。\n\n會議指出，學習貫徹黨的二十屆五中全會精神，是證券行業當前和今後一個時期的重要政治任務，委員會要把全會透過的《決定》作為業務規範發展的根本遵循。行業機構要深刻把握資本市場工作的政治性、人民性，樹立正確政績觀，圍繞健全投資和融資相協調的資本市場功能，在企業價值創造與投資者合理回報的良性迴圈中發揮投資諮詢業務的專業價值，推動行業評價導向向投資者回報和長期業績轉變。\n\n會議強調，行業正處於深化資本市場改革、服務實體經濟和財富管理轉型的關鍵階段，面對科技產業資本深度融合、投融資功能協調發展、投資者回報導向不斷強化、人工智慧加快應用、網際網路新業態持續湧現等新形勢，行業機構要按照“十五五”規劃《綱要》，不斷做強投研、做精投顧、做優服務，立足國家戰略和產業升級、新質生產力發展方向，夯實投研核心能力，完善一體化研究體系，暢通投研賦能傳導機制；堅持以客戶為中心，聚焦居民全生命週期財富管理需求，強化大類資產配置、組合管理和長期理財規劃能力；積極履行社會責任，積極參與政策解讀工作，講好中國股市敘事，助力穩定市場預期；持續壓實機構合規管理主體責任，堅守業務本源，穩妥推進業務轉型。\n\n下一階段，協會將在證監會指導下，堅持以習近平新時代中國特色社會主義思想為指導，深入學習貫徹黨的二十屆五中全會精神和“十五五”規劃《綱要》，緊緊圍繞證監會和協會工作要求，持續做好證券投資諮詢業務自律管理，在規範行業發展、發揮智庫功能、穩定市場預期等方面積極作為，加強委員會自身建設，發揮證券公司和證券投資諮詢機構兩類機構合力，助力證券投資諮詢業務高質量發展。（中國證券業協會）"
+    },
+    {
+      "id": "mkt:01a29613-b89b-7ccf-8612-c671dab9fd70",
+      "time": "2026-12-21 08:50:04",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China’s one-year loan prime rate for Dec. 21 is due in 10 minutes."
+    },
+    {
+      "id": "5293213",
+      "time": "2026-12-21 08:49:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "微醫可能透過香港IPO籌資10億美元。"
+    },
+    {
+      "id": "5293212",
+      "time": "2026-12-21 08:48:44",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【機構：儲存峰值仍遠未到來，2027年DRAM價格預期上調】一項最新預測顯示，由三星電子和SK海力士引領的儲存超級週期仍將持續較長時間。近期DRAM現貨價格回落，引發市場關於“儲存峰值”的討論，即超級週期正接近高點。然而，一家全球市場研究機構反而上調了明年的DRAM價格預測。即便2028年價格下跌，儲存需求預計仍將增長，推動整體營收保持高增長路徑。市場研究機構Omdia於12月21日表示，明年DRAM平均售價（ASP）將達到每千兆位元（Gb）2.36美元，較今年的1.67美元上漲40.9%。這一漲幅比Omdia三個月前預測的31.5%高出9.4個百分點。DRAM現貨價格被視為儲存市場的領先指標，近期持續下跌，引發“儲存峰值”的說法，即超級週期正在接近最高點。儘管如此，Omdia仍給出了更為樂觀的展望。DRAM價格預計將在明年越過峰值，隨後於2028年回落至2.21美元，2030年降至1.44美元，低於今年的1.67美元。但出貨量預計將穩步增長，使整體營收到2030年保持上升趨勢。"
+    },
+    {
+      "id": "mkt:01a29612-578d-7ccf-8612-bdcf74314f97",
+      "time": "2026-12-21 08:48:33",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish"
+      ],
+      "text": "WTI crude is down 1.00% on the day at $80.85/bbl."
+    },
+    {
+      "id": "5293211",
+      "time": "2026-12-21 08:48:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "據報道：微醫考慮重啟香港IPO計劃。"
+    },
+    {
+      "id": "5293210",
+      "time": "2026-12-21 08:47:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "【堅朗五金等在廣東成立科技新公司】企查查APP顯示，近日，廣東邁科堅朗科技有限公司成立，經營範圍包含：金屬製品研發；建築用金屬配件製造；五金產品製造；門窗銷售等。企查查股權穿透顯示，該公司由堅朗五金等共同持股。"
+    },
+    {
+      "id": "5293209",
+      "time": "2026-12-21 08:47:20",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中集安瑞科：與Avenir成功簽訂2艘12500m³LNG運輸加註船訂單】據中集安瑞科訊息，近日，公司旗下南通中集太平洋海洋工程有限公司與Avenir LNG Limited（簡稱“Avenir”）正式簽署2艘12500立方米LNG運輸加註船建造合同。"
+    },
+    {
+      "id": "mkt:01a29610-fe64-7ccf-8612-b5d1eb4fca5c",
+      "time": "2026-12-21 08:47:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "SSE Composite",
+        "Impact bearish",
+        "SZSE Component"
+      ],
+      "text": "【China A-share margin financing balances fall 6.49 bln yuan】As of Dec. 18, margin financing balances on the Shanghai and Shenzhen exchanges totaled 2.1901 tln yuan, down 6.49 bln yuan from the previous trading day. Shanghai's balance fell 3.20 bln yuan to 1.1528 tln yuan, while Shenzhen's dropped 3.29 bln yuan to 1.0373 tln yuan."
+    },
+    {
+      "id": "5293208",
+      "time": "2026-12-21 08:47:05",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【保樂力加印度子公司已秘密遞交印度IPO申請】據媒體12月21日報道，法國烈酒巨頭保樂力加（Pernod Ricard）旗下印度子公司（Pernod Ricard India）當日刊登的報紙公告顯示，該公司已透過秘密遞交渠道，向印度證券交易委員會（SEBI）提交了首次公開募股（IPO）草案檔案。報道稱，本次IPO預計最高募資可達10億美元，且預計全部為法國母公司保樂力加的舊股減持（OFS），募集資金將直接流向母公司。"
+    },
+    {
+      "id": "5293207",
+      "time": "2026-12-21 08:46:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "【兩市融資餘額較上日減少64.89億元】截至12月18日，上交所融資餘額報11528.46億元，較前一交易日減少31.95億元；深交所融資餘額報10372.58億元，較前一交易日減少32.94億元；兩市合計21901.04億元，較前一交易日減少64.89億元。"
+    },
+    {
+      "id": "mkt:01a29610-8098-7ccf-8612-aeca21a15355",
+      "time": "2026-12-21 08:46:33",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Chip Wars",
+        "Market Regions",
+        "Japan & APAC",
+        "Nasdaq100",
+        "Impact bullish"
+      ],
+      "text": "【South Korean exports stay strong in early December as AI chip demand supports growth】South Korean exports rose 95.4% year on year on a working-day-adjusted basis in the first 20 days of December, slightly above the 95.2% gain in the same period of November, as global AI demand drove semiconductor shipments. Unadjusted exports increased 83.5% and imports rose 27.8%, leaving a trade surplus of $28.8 bln. Exports totaled $78.9 bln, up from $77.4 bln in the first 20 days of November. Semiconductor exports surged 237.3% to $39 bln; computer exports rose 382.2%, petroleum products 36.1% and autos 7.6%, customs data showed Monday."
+    },
+    {
+      "id": "5293206",
+      "time": "2026-12-21 08:46:31",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "法國烈酒巨頭保樂力加印度子公司已秘密遞交印度IPO申請。"
+    },
+    {
+      "id": "5293205",
+      "time": "2026-12-21 08:45:50",
+      "tags": [
+        "公司"
+      ],
+      "text": "【農產品等在淄博成立新公司，含供應鏈管理業務】企查查APP顯示，近日，淄博海吉星農產品有限公司成立，經營範圍包含：供應鏈管理服務；糧油倉儲服務；資訊諮詢服務（不含許可類資訊諮詢服務）等。企查查股權穿透顯示，該公司由農產品等共同持股。"
+    },
+    {
+      "id": "5293204",
+      "time": "2026-12-21 08:44:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "新加坡內政部長：新加坡準備在必要時修改晶片相關法律。"
+    },
+    {
+      "id": "5293203",
+      "time": "2026-12-21 08:42:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "【早期貿易資料顯示韓國出口保持韌性 全球晶片需求未見放緩跡象】韓國出口12月初保持強勁勢頭，全球對人工智慧(AI)的需求繼續提振半導體出口，貿易熱潮在臨近年底之際未見放緩跡象。海關部門週一公佈的資料顯示，經工作日差異調整後，12月前20天的出口同比增長95.4%。11月同期增幅為95.2%。  未經調整的出口增長83.5%，進口增長27.8%，貿易順差為288億美元。出口額達到789億美元，而11月前20天的出口額為774億美元。半導體仍然是主要驅動力，晶片出口同比飆升237.3%，達到390億美元。計算機出口增長382.2%，石油產品出口增長36.1%，汽車出口增長7.6%。"
+    },
+    {
+      "id": "5293202",
+      "time": "2026-12-21 08:42:16",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【韓國12月1—20日出口達創紀錄的789億美元，晶片佔比49.8%】韓國12月前20天出口接近789億美元，創下該統計時段的歷史新高。半導體出口同樣創下紀錄，達到393億美元，佔出口總額近一半。 韓國關稅廳12月21日表示，按通關口徑計算，12月1日至20日出口總額為788.58億美元，同比增長83.5%。這是所有月份前20天的最高值，超過僅一個月前於11月創下的774.14億美元前紀錄。"
+    },
+    {
+      "id": "5293201",
+      "time": "2026-12-21 08:41:58",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【全球基金11月買入10年期日本國債規模創19個月新高】日本證券業協會週一公佈的最新資料顯示，上個月海外投資者主導了日本國債的淨買入。淨買入總額達到4.64萬億日元，其中約一半為2年期或5年期票據。全球基金淨買入1.84萬億日元的10年期國債，創下自2025年4月以來的最高水平。"
+    },
+    {
+      "id": "mkt:01a2960a-2d6a-7ccf-8612-a5767da5f666",
+      "time": "2026-12-21 08:39:38",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "UKMTO received a report of an incident in the Strait of Hormuz. A tanker’s bow was struck by an unidentified projectile, sparking a fire that has been extinguished. No casualties or environmental impact have been reported."
+    },
+    {
+      "id": "5293200",
+      "time": "2026-12-21 08:39:32",
+      "tags": [
+        "公司"
+      ],
+      "text": "川控股有限公司在香港暫停交易。"
+    },
+    {
+      "id": "mkt:01a2960a-1163-7ccf-8612-98e0122ea34c",
+      "time": "2026-12-21 08:39:31",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Hong Kong’s HKMA may announce post-quantum expert group as soon as today】Hong Kong’s HKMA plans to announce a post-quantum expert group as soon as today, the Sing Tao Daily reported, citing sources. Led by an HKMA assistant chief executive, the group will include the Hong Kong Association of Banks, major lenders, research teams from four universities and two telecom companies to examine technology-related risks and opportunities and how banks should respond. Its first meeting may take place between year-end and next month. After recent cyberattacks and data leaks, the HKMA has also asked all banks to immediately review their cybersecurity. Chief Executive Eddie Yue previewed the group’s formation more than a week ago."
+    },
+    {
+      "id": "5293199",
+      "time": "2026-12-21 08:39:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "【榮昌生物：RC148聯合Temab-A兩項II期臨床研究實現首例患者入組給藥】榮昌生物12月21日宣佈，新型PD-1/VEGF雙特異性抗體藥物RC148（ABBV-1480）聯合艾伯維（AbbVie）c-Met靶向ADC藥物Telisotuzumab adizutecan（簡稱“Temab-A”，代號ABBV-400）的兩項Ⅱ期臨床試驗RC148-A201和RC148-A202，均已順利實現首例患者入組給藥。榮昌生物負責兩項研究的運營，分別針對一線治療驅動基因陰性非鱗狀非小細胞肺癌與一線/二線治療不可切除結直腸癌，標誌著RC148聯合Temab-A實體瘤臨床開發邁入全新階段。"
+    },
+    {
+      "id": "5293198",
+      "time": "2026-12-21 08:39:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以防長稱若哈馬斯90天未繳械將動手】當地時間12月20日，以色列新任國防部長利伯曼在會見由美國主導的所謂“和平委員會”加沙事務高階代表姆拉德諾夫及該委員會高階官員託尼·布萊爾時稱，如果該委員會在90天內未能成功解除哈馬斯武裝，“以色列將動用一切可用手段自行採取行動”。"
+    },
+    {
+      "id": "5293197",
+      "time": "2026-12-21 08:39:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中證報：公募基金圈紛紛運用AI短劇加強傳播】近期，公募基金圈颳起了一陣AI短劇的風，華夏基金、易方達基金、天弘基金、永贏基金等多家機構，紛紛運用AI短劇玩起了花式投教，拼劇情、拼人設、拼傳播效果。12月18日，華夏基金30集AI武俠投教短劇《投資江湖之秘籍風雲錄》登陸紅果短劇APP。全劇總時長約30分鐘，拆分為10個投資誤區單元、30個劇情切片。追漲殺跌、頻繁交易、迷信短期排名、盲目聽信評論區等基民熟悉的“操作”，被改編成了一出出江湖劇，最終傳遞出長期持有、分散配置、理性看待波動等投教理念，目前紅果熱度值已經超過1800萬。從頭部基金公司製作的AI短影片內容來看，主要是透過設定故事情節，讓投資者身臨其境地認識投資知識。在AI投教短劇的試水階段，基金公司普遍聚焦紅利等偏穩健風格的資產，這也十分契合當前震盪市場環境下投資者對穩健投資的訴求。"
+    },
+    {
+      "id": "5293196",
+      "time": "2026-12-21 08:37:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "環球戰略集團有限公司在香港暫停交易。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612213959983281",
+      "time": "2026-12-21 08:36:55",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【特朗普：希望解僱美聯儲理事庫克】12月21日路透社報道，特朗普表示，他希望解僱美聯儲理事庫克。白宮經濟顧問哈西特表示，在本週稍早舉行白宮聽證會後，白宮將很快準備一份有關美聯儲理事庫克的報告，供特朗普審閱，並補充稱，總統將決定下一步行動。"
+    },
+    {
+      "id": "5293195",
+      "time": "2026-12-21 08:34:42",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【訊息稱布拉德·雅各布斯與CKX即將達成15億美元私募協議】據知情人士透露，億萬富翁布拉德·雅各布斯（Brad Jacobs）與路易斯安那州土地及礦權公司CKX Lands Inc.即將達成一項協議，計劃從投資者處籌集約15億美元。雅各布斯此前已同意接管該公司。知情人士稱，該交易最早可能在本月宣佈。此次融資將作為雅各布斯上月同意領投CKX 10億美元投資的補充。他計劃利用該公司收購併整合某個尚未確定行業的業務。知情人士透露，根據該協議，投資者將以每股9.14美元的有效價格購買JXO Inc.的股票和認股權證。JXO將成為CKX的母公司。由於涉及私人資訊，這些知情人士要求匿名。知情人士稱，預期參與投資的包括喬治·索羅斯（George Soros）的家族辦公室、HRTG Partners、摩根士丹利投資管理公司（Morgan Stanley Investment Management）、盧卡·法拉利（Luca Ferrari）的家族辦公室、MFN Partners、Orbis、Fanatics創始人邁克爾·G·魯賓（Michael G Rubin）的家族辦公室以及土耳其的薩班哲（Sabancı）家族。"
+    },
+    {
+      "id": "mkt:01a29604-00a8-7ccf-8612-950d45745f8e",
+      "time": "2026-12-21 08:32:54",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【CITIC Securities sees listed banks' net interest margins narrowing about 4 bps in 2027】Policy rates may be adjusted in 2027, but symmetric changes to lending and deposit rates and tighter deposit-rate self-regulation are expected to keep banks' operating rate environment broadly stable. Factoring in lending and deposit yields, as well as investment and interbank business, CITIC Securities forecasts listed banks' net interest margins will narrow by about 4 bps, supporting stable earnings."
+    },
+    {
+      "id": "mkt:01a29603-b3f7-7ccf-8612-8a788ca94cce",
+      "time": "2026-12-21 08:32:34",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "Nasdaq100",
+        "Impact bullish"
+      ],
+      "text": "【South Korean official says SK seeks additional $44 bln in U.S. chip investment】A South Korean government official told reporters on Dec. 19 that SK is seeking an additional $44 bln in U.S. semiconductor investment, while Samsung has announced plans for an additional $133 bln. The official gave no further details on SK’s investment plans."
+    },
+    {
+      "id": "5293194",
+      "time": "2026-12-21 08:32:22",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【中信證券：預計2027年上市銀行淨息差降幅在4bps左右】中信證券研報指出，2027年，雖政策利率調整預計存在空間，但考慮存貸兩端對稱方式、存款自律約束推進等因素，料銀行業經營的利率條件變化總體溫和。結合存貸收付息率以及投資與同業業務變化，預計2027年上市銀行淨息差降幅在4bps左右，延續平穩執行態勢，為銀行業績穩定打下堅實基礎。"
+    },
+    {
+      "id": "mkt:01a29602-9e30-7ccf-8612-857f043e14b1",
+      "time": "2026-12-21 08:31:23",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Australia's private sector credit rose 8% YoY in November, versus 8.1% previously."
+    },
+    {
+      "id": "5293193",
+      "time": "2026-12-21 08:31:22",
+      "tags": [
+        "公司"
+      ],
+      "text": "ST龍元：籌劃重大事項，股票今起停牌，預計停牌時間不超過1個交易日。目前本次重大事項仍處於籌劃階段，具體重大事項方案仍在商討論證中，尚存在不確定性。本次重大事項能否實施尚存較大不確定性，有關資訊均以公司指定資訊披露媒體釋出的公告為準。敬請廣大投資者注意投資風險。"
+    },
+    {
+      "id": "mkt:01a29602-8871-7ccf-8612-7b7a3024b2c0",
+      "time": "2026-12-21 08:31:18",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Australia | Private Sector Credit (YoY) (Nov) | actual 8% | previous 8.10%"
+    },
+    {
+      "id": "mkt:01a29601-94dc-7ccf-8612-73ff3360606a",
+      "time": "2026-12-21 08:30:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Australian private sector credit rose 0.6% MoM in November, versus 0.4% expected and 0.4% previously."
+    },
+    {
+      "id": "mkt:01a29601-7d87-7ccf-8612-68d92a56fe1b",
+      "time": "2026-12-21 08:30:09",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Australia | Private Sector Credit (MoM) (Nov) | actual 0.6% | consensus 0.40% | previous 0.40%"
+    },
+    {
+      "id": "mkt:01a29600-4541-7ccf-8612-653b2b783f92",
+      "time": "2026-12-21 08:28:49",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "【Former CIA analyst warns U.S. could face a cyber or AI “9/11” in next 12-18 months】In a Dec. 20 interview with Axios, Democratic Senator Elissa Slotkin, a former CIA analyst, warned the U.S. could face a cyber or AI “9/11” in the next 12-18 months. She urged Congress to speed up legislation, pause development of the most advanced AI models and establish a dedicated committee modeled on congressional oversight of nuclear technology. She also called for legislation guaranteeing consumers access to human customer-service agents and has proposed a federal tax on AI companies of up to 10% of revenue."
+    },
+    {
+      "id": "5293192",
+      "time": "2026-12-21 08:28:13",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【中信證券：政策利好 關注零售板塊基本面觸底回升及估值修復】中信證券研報稱，商貿零售業是直面終端的重要民生產業，是承接內需釋放的重要場景，同樣是吸納就業的重要業態。中央經濟工作會議高度重視零售業發展，“零售業創新提升工程”為首次寫入中央經濟工作會議，點名“加快培育”“銀髮經濟、體驗消費”等眾多服務業態。部分頭部零售企業現金充沛、資產估值水平低，政策利好有望推動估值修復。"
+    },
+    {
+      "id": "5293191",
+      "time": "2026-12-21 08:27:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "【沙特主導聯軍稱吉贊一海上平臺遭胡塞武裝襲擊】沙烏地阿拉伯主導的多國聯軍發言人圖爾基·馬利基21日表示，吉贊基礎與轉化工業城港口的海上平臺遭到葉門胡塞武裝的襲擊。馬利基稱，葉門胡塞武裝對平民和民用設施的襲擊將遭到回應。當地時間20日晚間，葉門胡塞武裝發表宣告稱，胡塞武裝實施了三次軍事行動，分別打擊了沙烏地阿拉伯的多個目標。胡塞武裝表示，上述行動是對沙特方面襲擊葉門拉斯伊薩港，以及對葉門軍事行動的回應。（央視新聞）"
+    },
+    {
+      "id": "5293190",
+      "time": "2026-12-21 08:26:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "【前CIA分析師警告，未來12至18個月美國或遭遇“網路AI領域的9·11事件”，國會在AI立法方面失職】當地時間12月20日，美國新聞網站Axios刊發對美國民主黨參議員、前中央情報局（CIA）分析師埃莉薩·斯洛特金的專訪。她警告，未來12至18個月，美國可能遭遇一場網路或人工智慧（AI）領域的“9·11”事件。 她呼籲國會加快立法程序，暫停最先進AI模型的研發，並參照美國監管核技術的經驗，設立專門的國會委員會。她還提出，應立法保障公眾與人工客服溝通的權利，並曾建議向AI企業加徵最高相當於營業收入10%的聯邦稅。 斯洛特金在專訪中批評國會在AI立法上失職，認為現有委員會的工作機制難以應對未來一年的挑戰。 她舉例說，若美國民眾無法支取自己的存款，“人們會陷入絕望”。 （中新社）"
+    },
+    {
+      "id": "5293189",
+      "time": "2026-12-21 08:26:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "【青島郵政管理部門依法對虛假“海外直郵”涉事快遞企業立案調查】日前從青島市郵政管理局獲悉，總檯播出虛假“海外直郵”相關報道後，青島市郵政管理部門迅速會同有關部門開展執法檢查，初步發現涉事快遞企業涉嫌存在虛構寄遞流程資訊行為，青島市郵政管理局已依法對其立案調查。（央視）"
+    },
+    {
+      "id": "5293188",
+      "time": "2026-12-21 08:25:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "【證券日報頭版評論：以真實需求牽引“人工智慧+消費”】證券日報頭版刊發評論文章表示，人工智慧賦能消費，最終要透過消費者體驗來檢驗。推動“人工智慧+消費”健康發展，關鍵在於堅持需求導向，推動技術創新與消費場景深度結合，把市場潛力轉化為實際消費增量。 一方面，企業要深入研究不同消費群體的需求特點，優先佈局高頻、剛需以及能夠切實改善消費體驗的應用場景，提升產品的穩定性、實用性和價效比；同時，建立使用者反饋和產品迭代機制，根據真實使用情況持續最佳化功能。 另一方面，消費者權益保護需全面落實。企業在收集和使用個人資訊時應堅持合法、正當、必要和誠信原則，提高演算法推薦的透明度，保障消費者的知情權和選擇權；對於智慧客服等服務場景，要保留必要的人工服務渠道，完善投訴處理和責任追溯機制。總體來看，“人工智慧+消費”透過技術創新推動供給升級，透過消費反饋促進技術迭代。只有堅持以真實需求為出發點和落腳點，持續提升產品實用性、服務質量和安全保障水平，才能推動人工智慧從概念熱度走向市場價值，形成需求牽引供給、供給創造需求的良性迴圈，為消費提質擴容和經濟高質量發展注入持久動力。"
+    },
+    {
+      "id": "5293187",
+      "time": "2026-12-21 08:24:27",
+      "tags": [
+        "市場"
+      ],
+      "text": "瑞薩電子股價下跌7.5%，上週五曾下跌8.0%。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612213959975664",
+      "time": "2026-12-21 08:24:09",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【特朗普再催美聯儲：降息3個百分點 十年可帶來20萬億美元收益】當地時間週日，美國總統特朗普再次向美聯儲施壓，要求其放鬆貨幣政策。他在“真實社交”（TruthSocial）平臺發帖稱，將利率降低3個百分點可在未來十年內為美國帶來20萬億美元的財政好處。"
+    },
+    {
+      "id": "mkt:01a295fb-cdbf-7ccf-8612-5c7b1fc817ad",
+      "time": "2026-12-21 08:23:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SZSE Component"
+      ],
+      "text": "【CITIC Securities recommends watching for a recovery in retail fundamentals and valuation】CITIC Securities said retail fundamentals may be bottoming, with policy support offering scope for a valuation recovery. The Central Economic Work Conference highlighted the retail innovation and upgrading program for the first time, calling for faster development of the silver economy and experience-based consumption. Delayed collection of consumption tax on some goods could eventually be devolved to local governments to improve the consumption environment. Leading retailers with strong cash positions and low asset valuations may benefit."
+    },
+    {
+      "id": "5293186",
+      "time": "2026-12-21 08:23:32",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期金突破3700美元/盎司，日內漲0.61%。"
+    },
+    {
+      "id": "5293185",
+      "time": "2026-12-21 08:23:32",
+      "tags": [
+        "市場"
+      ],
+      "text": "鈀金期貨日內漲3%，現報946.00美元/盎司。"
+    },
+    {
+      "id": "5293184",
+      "time": "2026-12-21 08:22:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "【韓國12月前20天出口同比暴增83.5%，半導體出口飆升237%至393億美元】據韓國關稅廳12月21日公佈的最新資料，韓國12月1日至20日出口額達789億美元，同比增長83.5%，重新整理歷史同期最高紀錄；剔除開工天數因素後的日均出口額同比大增95.4%。分品類看，核心引擎半導體表現尤為強勁，12月前20天出口額同比飆升237%至393億美元，佔韓國總出口額近一半（49.8%）。同期，韓國進口額同比增長27.8%至501億美元，實現貿易順差288億美元。"
+    },
+    {
+      "id": "mkt:01a295f9-fe64-7ccf-8612-5057436ab38f",
+      "time": "2026-12-21 08:21:58",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "Spot gold breaks above $3,680/oz, up 0.61% on the day."
+    },
+    {
+      "id": "5293183",
+      "time": "2026-12-21 08:21:56",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金突破3680美元/盎司，日內漲0.60%。"
+    },
+    {
+      "id": "5293182",
+      "time": "2026-12-21 08:21:05",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "日本軟銀集團上漲7.6%。"
+    },
+    {
+      "id": "mkt:01a295f8-e508-7ccf-8612-48469a09a6fe",
+      "time": "2026-12-21 08:20:46",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "9984.T",
+        "Impact bullish",
+        "6702.T",
+        "4307.T"
+      ],
+      "text": "Japanese technology stocks surged, with SoftBank Group up 7.6%, Fujitsu up 6.9% and Nomura Research Institute up 3.5%."
+    },
+    {
+      "id": "5293181",
+      "time": "2026-12-21 08:19:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "【上週ETF資金整體淨流入503.10億元】12月14日-12月18日，ETF資金整體淨流入503.10億元，股票型淨流入545.43億元，寬基型淨流入444.76億元。當週ETF資金淨流入榜單排名前3依次為：華泰柏瑞滬深300ETF（510300）淨流入151.17億元，易方達上證科創板50ETF（588080）淨流入148.03億元，廣發中證1000ETF（560010）淨流入57.65億元。"
+    },
+    {
+      "id": "5293180",
+      "time": "2026-12-21 08:18:59",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【中信證券：光通訊板塊估值已較充分計入悲觀預期 佈局價值已經開始顯現】中信證券研報指出，光通訊板塊前期回撥主要反映市場對AI需求持續性與地緣政策的擔憂，但當前估值已較充分計入悲觀預期。在AI應用持續進步、行業訂單可見度及中國廠商全球競爭力未發生根本變化的背景下，光通訊板塊佈局價值已經開始顯現。此外由於龍頭廠商在新產品佈局更為領先，同時物料準備更為充分，中信證券認為行業未來的馬太效應將更為顯著。投資主線有兩條，一方面建議關注在800G、1.6T份額領先，同時在NPO等新方案佈局領先的光模組龍頭廠商；另外一方面建議關注上游光晶片+無源器件龍頭，將有望受益於NPO/CPO/OCS帶來的價值量升維。"
+    },
+    {
+      "id": "5293179",
+      "time": "2026-12-21 08:18:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以色列總理將訪美尋求對伊共同戰略】以色列新總理埃森科特將於12月22日訪美，與美國總統特朗普舉行會晤。據美國“阿克西奧斯新聞網（Axios）”報道，埃森科特此行尋求制定“美以共同應對伊朗的戰略”，並計劃數週後再次訪美繼續磋商。報道稱，埃森科特將在會晤中強調，以色列的首要目標是阻止伊朗獲得核武器，實現這一目標的途徑可包括：摧毀伊朗核能力，移走伊朗的核材料，對伊朗實施嚴格監督——或綜合採取上述措施。 (CCTV國際時訊)"
+    },
+    {
+      "id": "mkt:01a295f5-4a96-7ccf-8612-47bf3b439c6e",
+      "time": "2026-12-21 08:16:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Navigation warning: Live-fire drills in Yellow Sea】Dongjiakou Maritime Safety Administration warned that live-fire drills will be held in part of the Yellow Sea from 10 a.m. to 6 p.m. on Dec. 21, with entry prohibited."
+    },
+    {
+      "id": "5293178",
+      "time": "2026-12-21 08:16:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "【美皓集團：擬200萬美元注資合營公司】美皓集團（01947.HK）釋出須予披露交易公告，公司全資附屬公司德鴻連同DHC及PoleStar在中國註冊成立合營公司皓德醫療管理(溫州)有限公司。德鴻擬以現金向合營公司出資200萬美元，佔合營公司註冊資本的50%。合營公司擬主要在中國溫州市內外地區投資牙科醫院及/或體外受精醫院。"
+    },
+    {
+      "id": "mkt:01a295f4-c6d0-7ccf-8612-38a46bb52454",
+      "time": "2026-12-21 08:16:16",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Market Regions",
+        "Greater China",
+        "S&P500",
+        "Impact mixed",
+        "DAX"
+      ],
+      "text": "【CITIC Securities' 2027 global geopolitical outlook】CITIC Securities expects major-power tensions to remain manageable and geopolitical conflict risks to ease at the margin in 2027, while US-European political rivalry weighs increasingly on markets and industries. Diplomatic and political shocks will remain frequent, driving repeated swings in expectations. The brokerage sees three key themes: a new US-European political cycle will intensify political competition, with constraints on Trump's pro-business, deal-driven agenda and more adverse regulatory and governance policies creating spillovers for markets and industries; rising domestic pressures will keep major-power competition focused on long-term strategy, with extreme risks in China-US and China-Europe relations manageable, though external shifts are likely to intensify ahead of the 2028 global “super election year”; and the rising costs of stalemate in the Middle East and Russia-Ukraine wars, alongside military resource constraints, could create openings for a breakthrough—an upside geopolitical factor, contingent on a politically viable opportunity."
+    },
+    {
+      "id": "5293177",
+      "time": "2026-12-21 08:15:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "【航行警告！黃海海域實彈射擊】據中國海事局網站訊息，董家口海事局釋出航行警告，12月21日10時至18時，黃海部分海域進行實彈射擊，禁止駛入。"
+    },
+    {
+      "id": "5293176",
+      "time": "2026-12-21 08:14:54",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【陽光紙業：擬按企業價值4780萬美元出售目標集團100%股權】陽光紙業釋出公告稱，於2026年12月20日（美國中部時間，香港交易時段後），賣方、買方與目標公司訂立購股協議。據此，賣方有條件同意出售、買方有條件同意收購目標集團100%股權，出售代價將根據目標集團4780萬美元（47.8百萬美元）的企業價值釐定（可按協議調整）。交易交割後，目標公司將不再為集團附屬公司，其財務業績亦不再併入集團綜合財務報表。由於最高適用百分比率超過25%但低於75%，本次出售構成上市規則第14章項下的主要交易，須遵守申報、公告、通函及股東批准規定。"
+    },
+    {
+      "id": "5293175",
+      "time": "2026-12-21 08:12:19",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【中金船舶海工板塊2027年度展望：板塊盈利中樞抬升 關注更新替換等機會】中金船舶海工板塊2027年度展望指出，2026年1—11月，全球新船訂單同比增長近六成，高價訂單陸續交付，帶動船企盈利釋放。展望2027年，判斷新船市場或短期受高基數承壓，但船型之間仍有所分化；且更長週期來看，老齡更新驅動的下單需求仍在，支撐本輪景氣週期延長；同時建議關注本輪週期船企盈利中樞抬升，與相關海工市場企業機會。"
+    },
+    {
+      "id": "5293174",
+      "time": "2026-12-21 08:12:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "【約旦副首相會見愛沙尼亞外長 雙方就地區局勢交換意見】當地時間20日，約旦副首相兼外交大臣薩法迪在約旦安曼會見愛沙尼亞外交部長查赫克納。雙方就當前地區局勢、巴勒斯坦問題以及加沙地帶人道主義局勢等交換意見。雙方強調，應透過外交努力緩和地區緊張局勢，實現持久安全與穩定。薩法迪表示，當前地區局勢複雜嚴峻，約旦支援一切旨在結束地區危險局勢升級的外交努力，並將繼續與地區國家及國際社會合作，推動解決地區衝突。在巴勒斯坦問題上，薩法迪和查赫克納表示，明確支援“兩國方案”，並支援向加沙地帶提供人道主義援助。"
+    },
+    {
+      "id": "5293173",
+      "time": "2026-12-21 08:10:54",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【油價延續漲勢 伊朗在中東地區加大對油輪襲擊力度】油價上漲，伊朗在中東地區加大對船隻的襲擊力度，德黑蘭支援的胡塞武裝襲擊了沙特一個港口。布倫特原油期貨升向每桶91美元，上週累計上漲超過6%，WTI 2月合約位於每桶81美元附近。週末期間更多油輪成為襲擊目標，德黑蘭將船對船轉運也納入打擊範圍。不過，儘管上週襲擊事件數量創新高，但波斯灣產油國仍基本將供應量維持在接近戰前的水平。沙特領導的聯軍表示，紅海港口城市吉贊遭到葉門胡塞武裝襲擊。當地有一座煉油廠。布倫特油價今年迄今已上漲49%，有望創2021年以來最大年度漲幅。伊朗最近升級行動將考驗華爾街銀行和國際能源署(IEA)對明年石油供應過剩的預測，同時也將加劇全球通脹壓力。"
+    },
+    {
+      "id": "mkt:01a295ee-dfde-7ccf-8612-34b0fa8325c9",
+      "time": "2026-12-21 08:09:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The WHITE HOUSE said Trump believes Americans deserve results, not excuses, and called the past few weeks one of the most productive legislative periods in congressional history, citing landmark policy victories."
+    },
+    {
+      "id": "5293172",
+      "time": "2026-12-21 08:09:18",
+      "tags": [
+        "公司"
+      ],
+      "text": "美皓集團：注資合營公司及所得款項用途變更。"
+    },
+    {
+      "id": "5293171",
+      "time": "2026-12-21 08:07:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國白宮：特朗普總統明確表示，美國人民應得的是成果，而不是藉口。過去幾周是國會歷史上立法成果最豐碩的時期之一，取得了具有劃時代意義的政策勝利。"
+    },
+    {
+      "id": "mkt:01a295eb-8e63-7ccf-8612-28b6c451cfd3",
+      "time": "2026-12-21 08:06:11",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Reuters survey: 19 of 21 economists expect the BOT to hold its benchmark rate at 1% on Dec. 23; economists expect the rate to remain at 1% throughout 2027."
+    },
+    {
+      "id": "5293170",
+      "time": "2026-12-21 08:05:49",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【銀河證券：結構性再平衡預計仍是A股短期特徵，市場韌性與長期中樞有望提升】銀河證券指出，A股處於年末流動性調整下的存量再分配環境，資金轉向低位事件驅動方向，結構性輪動特徵突出。在成交規模出現趨勢性回暖之前，結構性再平衡預計仍是A股短期特徵。在宏觀政策協同、中長期資金持續入市、穩市機制常態化的支撐下，市場韌性與長期中樞有望提升。配置機會為“槓鈴”策略。一端聚焦成長板塊，重點佈局國產算力、半導體裝置材料、AI應用、人形機器人、網路安全等方向；另一端重視紅利資產配置價值，低利率下紅利類固收屬性凸顯，長線資金構築配置底盤，佈局銀行、煤炭、食品飲料、公用事業、交通運輸等板塊；內需方面，以“六張網”為確定性投資底盤，關注服務消費、醫療健康等結構性修復機會。"
+    },
+    {
+      "id": "5293169",
+      "time": "2026-12-21 08:05:42",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【調查：泰國央行2027年將將維持關鍵利率維持在1%不變】路透調查：21位經濟學家中有19位表示，泰國央行12月23日將維持利率在1%不變。泰國央行將在2027年將關鍵利率維持在1%不變。"
+    },
+    {
+      "id": "5293168",
+      "time": "2026-12-21 08:05:28",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "路透調查-經濟學家表示，泰國央行將在2027年之前將關鍵利率維持在1%。"
+    },
+    {
+      "id": "mkt:01a295ea-a02c-7ccf-8612-237001740084",
+      "time": "2026-12-21 08:05:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Widespread winter storm expected to affect 48 U.S. states】A widespread storm is forecast to hit the United States during the year-end holiday travel peak. From Dec. 20-24, heavy snow, severe thunderstorms, strong winds, heavy rain, hail and tornadoes could disrupt travel across all 48 states. As of the morning of Dec. 20 local time, more than 6 million people were under winter weather watches or warnings, and another 1.5 million were under wind alerts."
+    },
+    {
+      "id": "mkt:01a295ea-371e-7ccf-8612-1a6d6b7a2570",
+      "time": "2026-12-21 08:04:44",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's preliminary trade surplus was $28.76 bln from Dec. 1-20, customs data showed."
+    },
+    {
+      "id": "5293167",
+      "time": "2026-12-21 08:04:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "歌禮宣佈啟動ASC36_37o FDC的美國I期臨床研究，其有望成為同類首創每週一次口服、靶向胰澱素受體、GLP-1R、GIPR和GCGR的四靶點激動劑多肽，用於治療肥胖症。"
+    },
+    {
+      "id": "mkt:01a295e9-a72d-7ccf-8612-16704fddbb54",
+      "time": "2026-12-21 08:04:07",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's imports rose 27.8% year on year in Dec. 1-20, customs data show."
+    },
+    {
+      "id": "5293166",
+      "time": "2026-12-21 08:04:01",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【紅利指數消費板塊成份股數量翻倍 18只高股息潛力股出爐】12月14日，紅利低波指數（中證紅利低波指數）調倉生效。被剔除的10只個股中，金融行業有4只，工業行業個股2只，其餘4只分佈於材料、公用事業、能源及醫療保健行業；新納入的10只個股中，工業、公用事業個股各1只，金融及消費（日常消費、可選消費）個股各4只。與調倉前相比，金融行業成份股數量並未改變，仍為26只，但根據中信證券測算權重有一定上升；消費板塊成份股數量由調整前的4只提升至調整後的8只，權重也有明顯上升。中信證券表示，紅利策略的配置思路正在從靜態高股息向著現金回報、盈利質量與組合效率延伸。長週期看，紅利、低波、質量與低估值因子在歷史樣本中表現相對穩健，最佳化底層風格結構比依賴持續的輪動擇時更具配置意義。證券時報·資料寶按照以下條件，篩選出18只大消費板塊的優質紅利資產標的：行業屬於白電、紡織服裝、食品調味賽道；截至12月18日，最新股息率不低於2%，且機構一致預測2026年、2027年淨利潤增幅持續超過10%。"
+    },
+    {
+      "id": "5293165",
+      "time": "2026-12-21 08:03:09",
+      "tags": [
+        "市場"
+      ],
+      "text": "【金價回落催生“添金熱” 羊年生肖金飾走俏】歲末臨近，羊年生肖消費提前升溫，市場湧動年味。上海迎來“添金”熱潮，羊年主題金飾銷量走高，傳統生肖經濟正不斷拓展新空間。隨著金價回落，疊加歲末婚嫁、新春禮贈等需求釋放，連日來，上海消費者購金熱情上漲。上海各大黃金珠寶門店也紛紛推出羊年新品，為這波歲末“添金熱”添柴加火。在豫園紫錦城珠寶交易中心，金飾買賣日漸紅火。各商家也紛紛上架新款產品，帶有生肖羊元素的飾品走俏。有商家表示，羊年掛件銷量比上月上漲20%至30%。（央視）"
+    },
+    {
+      "id": "5293164",
+      "time": "2026-12-21 08:00:40",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "韓國綜合股價指數（KOSPI）開盤上漲1.2%，至5212.94點。"
+    },
+    {
+      "id": "5293163",
+      "time": "2026-12-21 08:00:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國12月1日至20日的出口額同比增長83.5%。"
+    },
+    {
+      "id": "5293162",
+      "time": "2026-12-21 08:00:16",
+      "tags": [
+        "市場"
+      ],
+      "text": "【日韓股市開盤】日經225指數上午開盤報61055.46點，漲幅0.95％。韓國綜合股價指數（KOSPI）開盤上漲1.2％，至5212.94點。"
+    },
+    {
+      "id": "5293161",
+      "time": "2026-12-21 08:00:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國12月進口20天同比 27.8%，前值 39.4%。"
+    },
+    {
+      "id": "5293160",
+      "time": "2026-12-21 07:58:46",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【韓國官員：SK尋求在美追加440億美元晶片投資】據報道，12月19日，韓國總統李在明與唐納德·特朗普舉行會晤後，一位韓國政府官員告訴記者，SK正尋求在美國追加440億美元的半導體投資，而三星也已宣佈計劃再投資1330億美元。該官員未就SK在美國的晶片投資提供更多細節。"
+    },
+    {
+      "id": "5293159",
+      "time": "2026-12-21 07:57:49",
+      "tags": [
+        "公司"
+      ],
+      "text": "【深水規院：深圳市國資委籌劃將深投控所持公司部分股權無償劃轉至深圳環水集團】深水規院(301038)12月21日早間公告，公司於近日收到控股股東深圳市投資控股有限公司（簡稱“深投控”）的通知，深圳市國資委正在籌劃將深投控持有的公司部分股權無償劃轉至深圳市環境水務集團有限公司（簡稱“深圳環水集團”），具體的劃轉股數和比例，將在後續各方簽署的劃轉協議中明確。本次無償劃轉完成後，深圳環水集團將取代深投控成為公司的控股股東，但公司實際控制人不變，仍然是深圳市國資委。"
+    },
+    {
+      "id": "5293158",
+      "time": "2026-12-21 07:57:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "SK尋求在美國追加440億美元晶片投資。"
+    },
+    {
+      "id": "5293157",
+      "time": "2026-12-21 07:57:13",
+      "tags": [
+        "市場"
+      ],
+      "text": "【人民日報頭版：“四看”中國經濟有底氣】經濟發展猶如一場“沒有終點的長跑”，現代化產業體系也並非一勞永逸。轉型發展的關鍵時期，推動經濟轉型發展，要看到問題所在，更要看到優勢所在。不妨從四個角度細細品讀當下的中國經濟。 ①一看致遠之道。 穩中求進是新時代經濟工作的總基調。行穩方能致遠。中國經濟一路走來，“穩”是其鮮明特質。對於中國經濟“穩”的特質，國外那些唱空唱衰者大概也心裡有數，但他們仍故意放大中國在轉型升級過程中存在的階段性、區域性性問題。其敘事往往自相矛盾，上個月可能還在渲染中國產業發展太快對其利益構成威脅，下個月又開始預測中國經濟衰退讓全世界受牽連。這種偏執而混亂的唱空或唱衰，不會動搖中國高質量發展的決心，只會擾亂全球經濟的信心。 ②二看動能之勁。經濟實現怎樣的增長，關鍵看動能。 今年以來，國際上一些人翻出老劇本，炒作所謂“發展缺動能”等論調，試圖給中國經濟貼上“後勁不足”的標籤。而今，中國經濟實實在在的向新向優向好表現，成為最有力的回答。 ③三看發展之實。 所謂“通縮陷阱”，不僅完全有悖於中國經濟增長、物價溫和上漲的事實，而且忽略了保障民生、保供穩價的真實情況，拿著現成的負面標籤往中國經濟上生搬硬套。每逢人口資料更新，“養老金崩潰論”都會被渲染一番，它將人口變化直接套用於靜態模型，忽視了中國經濟“撫養力”的提升、養老家底的夯實和制度的持續改革完善。種種荒謬論調，直接無視中國經濟的發展、居民收入的增長。 ④四看市場之機。今年前11月，中國貨物貿易進出口總值49.8萬億元，同比增長20.8%。其中，出口28.87萬億元，增長18.1%；進口20.93萬億元，增長24.6%。這有力駁斥了所謂中國“只賣不買、單向擠壓”的論調，驗證了中國“超級買家”的成色。"
+    },
+    {
+      "id": "5293156",
+      "time": "2026-12-21 07:52:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "【經濟日報金觀平：防止資本異化為創新“堵門人】在創新發展的迴圈鏈條中，既需要資本的有效串聯，也需要公平有序的創新生態。但如果缺乏有效規制，任由資本把控產業生態介面、定義行業技術標準，甚至用演算法壟斷流量入口，就很難抑制以此謀取超額利潤的衝動。被資本裹挾的技術優勢，就可能轉化為阻礙他人進入市場的封閉圍牆，資本也從創新“加速器”異化為創新“堵門人”。部分頭部平臺依託核心演算法、海量資料與流量入口優勢，構建全鏈條技術閉環，提升產業協同效率；但如果借閉環設定排他門檻、構築技術壁壘，則會形成對產業鏈的排他性掌控，擠壓中小企業成長空間，弱化市場競爭，削弱行業創新動力。防止資本藉助技術優勢構築壟斷壁壘，需要疏堵結合，推動其迴歸扶持創新、賦能產業的本位。透過完善反壟斷和公平競爭規制，針對演算法共謀、排他性協議、掠奪性定價等破壞公平競爭的行為保持執法剛性，依法查處各類利用技術、資本優勢排除、限制競爭的行為。鼓勵資本投向原始創新、前沿技術和關鍵核心技術攻關領域，讓資金流向多條差異化技術路線，避免資金扎堆成熟賽道、形成同質化“內卷”。資本絕不能無序擴張，也絕不能妨礙創新。守住公平競爭底線、破除人為封閉壁壘，原始創新才能源源不斷湧現，產業鏈競爭力才有支撐，科技、產業、金融的迴圈才能順暢運轉。"
+    },
+    {
+      "id": "5293155",
+      "time": "2026-12-21 07:50:26",
+      "tags": [
+        "公司"
+      ],
+      "text": "【信達生物：擬15億元現金全資收購浦合醫藥】信達生物公告，公司將全資收購蘇州浦合醫藥科技有限公司，交易對價包含15億元現金付款及未來與對外授權收入相關的潛在有條件付款。本次交易完成後，浦合醫藥將成為公司全資附屬公司，公司將獲得涵蓋RAS資產組合、合成致死通路主要靶點PRMT5和MAT2A、STAT6等前沿靶點的早期管線資產組合及小分子藥化研發團隊。本次交易須待常規交割條件達成後方告完成。"
+    },
+    {
+      "id": "5293154",
+      "time": "2026-12-21 07:48:31",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "石四藥集團：阿奇黴素透過歐盟CEP認證。"
+    },
+    {
+      "id": "5293153",
+      "time": "2026-12-21 07:48:28",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期金突破3690美元/盎司，日內漲0.33%。"
+    },
+    {
+      "id": "5293152",
+      "time": "2026-12-21 07:48:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "信達生物宣佈戰略收購浦合醫藥，交易對價包含15億元人民幣現金付款。"
+    },
+    {
+      "id": "5293151",
+      "time": "2026-12-21 07:48:11",
+      "tags": [
+        "市場"
+      ],
+      "text": "【人民日報評哈爾濱宰銷瀕死豬肉事件：讓“合格證”真合格才放行】文章稱，嚴把流通關口，強化核驗追溯。加快數字賦能，搭建完善的合格證掃碼驗真平臺，實現產品資訊可查詢、來源可追溯。壓實市場開辦方入場查驗的主體責任，將憑證核驗與快檢抽檢有機聯動，不能只看證不驗貨，及時排查處置虛假合格證、證貨不符等情況。健全閉環監管，凝聚共治合力。完善失信懲戒和追責機制，對虛開合格證、提供虛假承諾的主體依法依規予以處置，形成有效震懾。持續完善源頭管控、流通核驗、全程追溯鏈條，推動合格證真實有效，築牢食用農產品質量安全底線，守護群眾“舌尖上的安全”。"
+    },
+    {
+      "id": "5293150",
+      "time": "2026-12-21 07:47:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【第五次全國生態狀況變化調查評估完成】全國生態狀況變化調查評估是我國掌握生態國情的一項重要基礎性工作，自2000年以來已完成四次。第五次調查評估於2024年由生態環境部啟動，已於近日完成，結果將陸續公佈。生態環境部第五次全國生態狀況變化調查評估顯示，青海湖流域生態保護修復取得明顯成效，高寒生態系統和珍稀物種棲息地不斷恢復。（央視新聞）"
+    },
+    {
+      "id": "5293149",
+      "time": "2026-12-21 07:47:07",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【精實測控香港IPO擬籌資不超過4.2億港元】根據呈交香港交易所的公告，精實測控在香港首次公開募股(IPO)中發售約1140萬股股份，招股價區間為每股26.31港元至36.83港元。據計算，不計超額配售權，該公司擬募資不超過4.2億港元；預計12月30日掛牌上市；中金公司和浦銀國際為聯席保薦人。"
+    },
+    {
+      "id": "5293148",
+      "time": "2026-12-21 07:46:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "【沙特利雅得地區釋出防空警報】當地時間21日凌晨，沙特利雅得地區居民收到防空警報。（央視新聞）"
+    },
+    {
+      "id": "5293147",
+      "time": "2026-12-21 07:46:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "【經濟日報經世言：繼續把穩中美關係這艘大船航向】當地時間12月18日，美國總統特朗普在被問及美國先進半導體出口管制問題時，多次強調晶片是在中國生產的。特朗普表示，美國幾乎不生產晶片，準確地說，晶片是在中國臺灣生產的。這一表態符合一箇中國原則與中美元首會晤共識，有利於繼續把穩中美關係這艘大船的航向。特朗普這一表態是中美元首會晤共識的延續。元首外交引領了當前中美關係的穩定發展態勢。2026年，中美兩國元首從北京到華盛頓，從深圳到邁阿密，透過面對面溝通，共同探索中美兩個大國正確相處之道，確立了中美建設性戰略穩定關係新定位，賦予其基於尊重、公平、對等的新內涵。其中，“尊重”居於首位，相互尊重是中美關係的“穩定錨”。中美國情不同，存在分歧很正常，但尊重彼此核心利益和重大關切，是任何時候都不能逾越的底線。臺灣問題是中國核心利益中的核心，是中美關係第一條不可逾越的紅線。 健康穩定的中美關係是兩國民心所向，也是國際社會普遍期待。中方願同美方一道，堅持中美建設性戰略穩定關係定位不動搖，尊重彼此核心利益和重大關切，共同開創大國交往互動新正規化，更好造福兩國、惠及世界。"
+    },
+    {
+      "id": "5293146",
+      "time": "2026-12-21 07:45:52",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "基準10年期日本國債期貨早盤下跌0.07點。"
+    },
+    {
+      "id": "5293145",
+      "time": "2026-12-21 07:45:49",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金突破3670美元/盎司，日內漲0.33%。"
+    },
+    {
+      "id": "5293144",
+      "time": "2026-12-21 07:45:43",
+      "tags": [
+        "市場"
+      ],
+      "text": "日經225指數期貨早盤上漲1.6%。"
+    },
+    {
+      "id": "5293143",
+      "time": "2026-12-21 07:43:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【6G工業場景技術試驗啟動 全國6G“一盤棋”發展加快推進】近日，按照工業和資訊化部6G創新發展部省協同試點工作要求，電信運營商、電信裝置商聯合生產製造企業在湖北武漢啟動6G工業場景技術試驗，探索新一代通訊網在工業領域的應用方向。這次技術試驗由中國移動依託武漢TCL空調工廠開展，試驗在不改變工廠現有生產網路和生產執行體系的前提下，圍繞工業控制、智慧物流、數字孿生等方向開展相關技術驗證和應用場景研究，為6G技術在真實行業環境中的研究探索提供實踐條件。6G部省協同試點將在國家層面體系佈局基礎上，因地制宜，圍繞新型終端、關鍵晶片器件、儀器儀表、衛星網際網路等6G關聯產業，面向沉浸式通訊、工業製造、低空經濟、海洋經濟等6G潛在應用場景加強攻關，形成全國6G“一盤棋”發展格局。"
+    },
     {
       "id": "5293142",
       "time": "2026-12-21 07:42:01",
