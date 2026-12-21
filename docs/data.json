@@ -1,7 +1,241 @@
 {
-  "updated": "2026-12-21 09:30:42",
-  "count": 8079,
+  "updated": "2026-12-21 09:34:35",
+  "count": 8105,
   "items": [
+    {
+      "id": "5293283",
+      "time": "2026-12-21 09:34:01",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【太極股份漲停走出3連板】太極股份漲停走出3連板，3天累計漲幅達33.02%。"
+    },
+    {
+      "id": "5293282",
+      "time": "2026-12-21 09:33:57",
+      "tags": [
+        "市場"
+      ],
+      "text": "【國光電器漲停走出4連板】國光電器漲停走出4連板，4天累計漲幅達46.34%。"
+    },
+    {
+      "id": "mkt:01a2963b-78fa-7ccf-8613-d263e5691f6a",
+      "time": "2026-12-21 09:33:29",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CNH",
+        "Impact bullish"
+      ],
+      "text": "【PBOC to issue 60 bln yuan in central bank bills】The PBOC will auction 40 bln yuan of six-month bills and 20 bln yuan of one-year bills via the Hong Kong Monetary Authority’s CMU bond tender platform on Dec. 23, 2026. Both are fixed-rate, interest-bearing securities with a face value of 100 yuan and will be sold through Dutch auctions with the interest rate as the bidding target. The six-month bills mature on June 28, 2027, with principal and interest paid at maturity. The one-year bills mature on Dec. 28, 2027, and pay interest semiannually. Both issues settle on Dec. 28, 2026; maturity dates falling on holidays will be postponed."
+    },
+    {
+      "id": "5293281",
+      "time": "2026-12-21 09:33:11",
+      "tags": [
+        "央行",
+        "公司"
+      ],
+      "text": "【央行：將發行共計600億元中央銀行票據】為豐富香港高信用等級人民幣金融產品，完善香港人民幣收益率曲線，根據中國人民銀行與香港金融管理局簽署的《關於使用債務工具中央結算系統發行中國人民銀行票據的合作備忘錄》，2026年12月23日（週三）中國人民銀行將透過香港金融管理局債務工具中央結算系統（CMU）債券投標平臺，招標發行2026年第十二期和第十三期中央銀行票據。第十二期中央銀行票據期限6個月，為固定利率附息債券，到期還本付息，發行量為人民幣400億元，起息日為2026年12月28日，到期日為2027年6月28日，到期日遇節假日順延。第十三期中央銀行票據期限1年，為固定利率附息債券，每半年付息一次，發行量為人民幣200億元，起息日為2026年12月28日，到期日為2027年12月28日，到期日遇節假日順延。以上兩期中央銀行票據面值均為人民幣100元，採用荷蘭式招標方式發行，招標標的為利率。"
+    },
+    {
+      "id": "5293280",
+      "time": "2026-12-21 09:33:00",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【A股電子簽名板塊異動拉昇】吉大正元觸及漲停，格爾軟體、數字認證、萬興科技、福昕軟體跟漲。"
+    },
+    {
+      "id": "mkt:01a2963a-f030-7ccf-8613-cc1bc9975038",
+      "time": "2026-12-21 09:32:54",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish"
+      ],
+      "text": "【China stock-index futures open higher】The most-active CSI 300 futures contract rose 0.48%, the FTSE China A50 rose 0.32%, the CSI 500 gained 0.77% and the CSI 1000 added 0.92%."
+    },
+    {
+      "id": "mkt:01a2963a-c7d0-7ccf-8613-c67d13903713",
+      "time": "2026-12-21 09:32:44",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China bond futures open lower】Main contracts were down 0.02% for 2-year bond futures (TS), 0.01% for 5-year (TF), 0.02% for 10-year (T) and 0.03% for 30-year (TL)."
+    },
+    {
+      "id": "5293279",
+      "time": "2026-12-21 09:32:16",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【中證1000股指期貨(IM)主力合約日內漲超1%】中證1000股指期貨(IM)主力合約日內漲超1%，現報6029.0點。"
+    },
+    {
+      "id": "5293278",
+      "time": "2026-12-21 09:32:12",
+      "tags": [
+        "市場"
+      ],
+      "text": "【量子科技概念盤初活躍 海能達3連板】早盤量子科技概念活躍，海能達3連板，三未信安漲超10%，盛邦安全、國芯科技、宇信科技、飛天誠信、吉大正元、國盾量子跟漲。"
+    },
+    {
+      "id": "mkt:01a2963a-49c7-7ccf-8613-b851d4d75590",
+      "time": "2026-12-21 09:32:11",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "605179.SS",
+        "Impact bearish",
+        "001318.SZ",
+        "300106.SZ"
+      ],
+      "text": "China A-share dairy stocks fell in the near term, with Yiming Foods down more than 8%. Sunshine Dairy, Western Animal Husbandry, Milkground and Pinwo Foods also declined."
+    },
+    {
+      "id": "5293277",
+      "time": "2026-12-21 09:31:59",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "中證1000指數期貨連續主力合約日內漲1%，現報6040.40點。"
+    },
+    {
+      "id": "5293276",
+      "time": "2026-12-21 09:31:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "【乳品板塊短線走低】乳品板塊短線走低，一鳴食品跌超8%，陽光乳業、西部牧業、妙可藍多、品渥食品等跟跌。"
+    },
+    {
+      "id": "mkt:01a29639-f643-7ccf-8613-b36b0108a887",
+      "time": "2026-12-21 09:31:50",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "Hang Seng Index",
+        "CNH"
+      ],
+      "text": "【WBG raises 2026 China growth forecast】China’s economy picked up in Q3 2026, driven by high-tech investment and exports, and is forecast to grow 4.5% in 2026, the WBG said in its latest China Economic Update released Dec. 21. The forecast is 0.1 percentage point higher than in its July update."
+    },
+    {
+      "id": "5293275",
+      "time": "2026-12-21 09:31:14",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "菲律賓股市開盤上漲0.1%，報5604.31點。"
+    },
+    {
+      "id": "5293274",
+      "time": "2026-12-21 09:31:12",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【世行上調2026年中國經濟增速預期】世界銀行12月21日在京釋出最新一期中國經濟簡報。報告指出，在高科技投資和出口拉動下，2026年第三季度中國經濟增速有所回升，2026年中國經濟增速有望達到4.5%。相較今年7月釋出的上期簡報，增速預期上調0.1個百分點。(新華社)"
+    },
+    {
+      "id": "mkt:01a29639-3ce8-7ccf-8613-ab35c866727e",
+      "time": "2026-12-21 09:31:02",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "9866.HK",
+        "Impact bullish",
+        "9868.HK",
+        "9863.HK"
+      ],
+      "text": "Hong Kong-listed auto stocks rose, with Nio up 6.41%, XPeng up 5.59%, Li Auto up 0.33% and Leapmotor up 2.447%."
+    },
+    {
+      "id": "5293273",
+      "time": "2026-12-21 09:30:59",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "中國人民銀行將在香港發行人民幣央行票據。"
+    },
+    {
+      "id": "5293272",
+      "time": "2026-12-21 09:30:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "馬來西亞國民陣線聯盟：已對首相失去信心。"
+    },
+    {
+      "id": "5293271",
+      "time": "2026-12-21 09:30:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "馬來西亞國民陣線聯盟：不再支援團結政府。"
+    },
+    {
+      "id": "5293270",
+      "time": "2026-12-21 09:30:10",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "恒生科技指數漲超1%，現報3589.600點；恒生指數現漲0.393%。"
+    },
+    {
+      "id": "5293269",
+      "time": "2026-12-21 09:30:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "【國債期貨開盤】 30年期主力合約跌0.06%， 10年期主力合約跌0.01%， 5年期主力合約跌0.02%， 2年期主力合約跌0.01%。"
+    },
+    {
+      "id": "5293268",
+      "time": "2026-12-21 09:30:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "【股指期貨早盤開盤】 中證1000指數期貨連續漲0.51%， 滬深300指數期貨連續漲0.50%， 中證500指數期貨連續漲0.48%， 上證50指數期貨連續漲0.29%。"
+    },
+    {
+      "id": "mkt:01a29638-5148-7ccf-8613-a332faa3082b",
+      "time": "2026-12-21 09:30:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Where to park cash? Tracking cash-management yields】7-day annualized yields ranged from 0.9380% to 1.3070% for Licaitong Current+, 0.8440% to 1.0210% for WeChat Change Tong, and 0.9010% to 1.0460% for Alipay Yu’e Bao."
+    },
+    {
+      "id": "5293267",
+      "time": "2026-12-21 09:29:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "馬來西亞國民陣線聯盟：聯盟所有部長、副部長將從總理政府辭職。"
+    },
     {
       "id": "5293266",
       "time": "2026-12-21 09:29:42",
@@ -9,6 +243,14 @@
         "其他"
       ],
       "text": "【浙江2地入選商務部綠色消費試點名單】近日，商務部公佈了綠色消費試點單位名單，總共36個，浙江省杭州市餘杭區、寧波市海曙區在列。開展綠色消費試點是推動發展方式和消費模式綠色轉型、促進綠色消費的重要舉措。商務部要求各試點單位因地制宜探索政策創新、制度創新和模式創新，形成一批小切口、易操作、可複製、可推廣的實踐經驗，健全綠色消費激勵機制，促進綠色消費。（浙江釋出）"
+    },
+    {
+      "id": "5293265",
+      "time": "2026-12-21 09:28:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "【《復仇者聯盟5》上映 多項資料重新整理紀錄】記者從IMAX獲悉，《復仇者聯盟5：毀滅之日》IMAX版本在為期五天的中國開畫首週末中，收穫1.9億元人民幣的票房，躋身IMAX中國影史首週末票房第二位。上映首日，全國IMAX影院迎來83.8萬觀影人次，超越《瘋狂動物城2》此前單日83.3萬人次的成績，打破好萊塢影片在IMAX中國的單日及開畫首日觀影人次雙項紀錄。首週末累計觀影人次達252萬，創下《復仇者聯盟》系列在IMAX中國的首週末觀影人次新高。（國是直通車）"
     },
     {
       "id": "mkt:01a29636-7ec3-7ccf-8613-9b7cc795992d",
@@ -751,6 +993,15 @@
         "觀點"
       ],
       "text": "瑞薩電子股價下跌9.4%；摩根士丹利將其評級下調至“中性”。"
+    },
+    {
+      "id": "5293215",
+      "time": "2026-12-21 08:52:05",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "2年期日本國債收益率下跌0.5個基點，至1.860%。"
     },
     {
       "id": "5293214",
