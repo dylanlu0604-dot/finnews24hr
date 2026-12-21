@@ -1,0 +1,950 @@
+{
+  "date": "2026-12-22",
+  "count": 100,
+  "items": [
+    {
+      "id": "mkt:01a299a0-3605-7ccf-8621-0b3500b4b4d1",
+      "time": "2026-12-22 01:22:23",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets",
+        "Wall Street (US)"
+      ],
+      "text": "Mexico and the United States are geographically close, with highly integrated supply chains and deeply intertwined economies that are difficult to decouple, President Sheinbaum said."
+    },
+    {
+      "id": "5294892",
+      "time": "2026-12-22 01:20:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "法國議員要求憲法委員會審查預算。"
+    },
+    {
+      "id": "mkt:01a2999e-207d-7ccf-8621-044415b56ff5",
+      "time": "2026-12-22 01:20:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Mexican President Sheinbaum said Cuba’s future should be decided by its people, adding that no one should unilaterally determine a country’s future and that military intervention never brings benefits."
+    },
+    {
+      "id": "5294891",
+      "time": "2026-12-22 01:18:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "墨西哥總統辛鮑姆：古巴醫生給了我們極大幫助。說他們拿不到工資，這是不實的。美國散佈說法稱他們受到過度剝削、這是奴役。這是假的，完全是不實之詞。這是與古巴的一項合作安排，對我們幫助極大。"
+    },
+    {
+      "id": "mkt:01a2999a-e91f-7ccf-8620-ff48e2e62f5f",
+      "time": "2026-12-22 01:16:35",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100"
+      ],
+      "text": "Bessent said real GDP grew at a 3% annualized pace through the first three quarters of 2026, citing strong economic momentum, record business investment, accelerating productivity growth and resilient consumer spending. Sustaining that pace through further productivity gains would deliver disinflationary growth for U.S. households and help gradually lower the debt-to-GDP ratio."
+    },
+    {
+      "id": "mkt:01a29999-5872-7ccf-8620-f6f314ca9438",
+      "time": "2026-12-22 01:14:53",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Alphabet",
+        "Microsoft",
+        "Market Regions",
+        "Europe & UK",
+        "Market Themes",
+        "Magnificent 7",
+        "GOOGL.O",
+        "Impact bearish",
+        "MSFT.O"
+      ],
+      "text": "Italy’s competition regulator has opened investigations into Google and Microsoft over digital subscriptions."
+    },
+    {
+      "id": "5294890",
+      "time": "2026-12-22 01:13:26",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "義大利競爭監管機構就數字訂閱問題對谷歌和微軟展開調查。"
+    },
+    {
+      "id": "5294889",
+      "time": "2026-12-22 01:12:20",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "國際原子能機構（IAEA）總幹事格羅西：今日在加里寧格勒與俄羅斯國家原子能公司總經理阿列克謝·利哈喬夫以及其他俄方高階官員就扎波羅熱核電站的核安全與安保問題舉行重要磋商。我們的交流重點包括該電站多次失去外部供電、應急發電機柴油燃料供應的至關重要性，以及持續軍事行動之下電站工作人員的工作環境。"
+    },
+    {
+      "id": "mkt:01a29996-b19c-7ccf-8620-edf4c737a178",
+      "time": "2026-12-22 01:11:59",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Turkish President Erdogan said Trump was extremely positive on the F-35 issue and that Turkey now hoped to put the matter behind it."
+    },
+    {
+      "id": "5294888",
+      "time": "2026-12-22 01:10:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "土耳其總統埃爾多安：特朗普在F-35問題上持非常積極的態度，我們希望現在就把這件事翻篇。"
+    },
+    {
+      "id": "mkt:01a29992-35d4-7ccf-8620-e5daf2694a61",
+      "time": "2026-12-22 01:07:05",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Israeli Prime Minister’s Office: Airstrikes alone cannot topple the Iranian regime."
+    },
+    {
+      "id": "5294887",
+      "time": "2026-12-22 01:06:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理辦公室：僅靠空襲無法推翻伊朗政權。"
+    },
+    {
+      "id": "5294886",
+      "time": "2026-12-22 01:04:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國眾議院尚未透過人工智慧晶片出口管制法案。"
+    },
+    {
+      "id": "mkt:01a2998e-ae01-7ccf-8620-d92cfc02d183",
+      "time": "2026-12-22 01:03:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iranian parliamentary committee has not intervened in Tehran province car blast】Iran’s parliamentary National Security and Foreign Policy Committee has not yet intervened in the car blast in Tehran province on the 20th, spokesman Kashkavi said on the 21st. The committee has held no meetings or taken action, and is assessing the situation."
+    },
+    {
+      "id": "mkt:01a2998d-d856-7ccf-8620-d2c6e786f4d1",
+      "time": "2026-12-22 01:02:19",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Brazil's Supreme Court approved an agreement delaying the tax reform's effective date until March."
+    },
+    {
+      "id": "mkt:01a2998d-b2b2-7ccf-8620-cfc1444e9c10",
+      "time": "2026-12-22 01:02:09",
+      "tags": [
+        "MKT News",
+        "BA.N",
+        "Impact mixed"
+      ],
+      "text": "Boeing (BA.N) said the 777-9 continues flight testing as GE advances an engine redesign. Resolving the engine issue, after it failed testing, is key to starting 777-9 deliveries."
+    },
+    {
+      "id": "5294884",
+      "time": "2026-12-22 01:02:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗國家安全與外交政策委員會：尚未介入德黑蘭省汽車爆炸事件】伊朗議會國家安全與外交政策委員會發言人卡什卡維21日表示，該委員會目前尚未介入20日發生在德黑蘭省的汽車爆炸事件。該委員會尚未召開任何會議，也未就此事採取任何行動，相關情況正在評估中。（央視新聞）"
+    },
+    {
+      "id": "5294883",
+      "time": "2026-12-22 01:01:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴西最高法院批准將稅制改革生效日期推遲至3月的協議。"
+    },
+    {
+      "id": "5294882",
+      "time": "2026-12-22 01:01:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴西最高法院批准推遲稅制改革的協議。"
+    },
+    {
+      "id": "5294881",
+      "time": "2026-12-22 01:00:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "殼牌交易首席經濟學家亞當·裡奇將加入阿布扎比國家石油公司。"
+    },
+    {
+      "id": "5294880",
+      "time": "2026-12-22 01:00:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "波音：隨著通用電氣推進重新設計工作，777-9飛行測試仍在繼續。"
+    },
+    {
+      "id": "5294879",
+      "time": "2026-12-22 01:00:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "波音：解決發動機問題是777-9交付路徑的關鍵。"
+    },
+    {
+      "id": "5294878",
+      "time": "2026-12-22 01:00:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "波音：通用電氣正著手重新設計GE9X發動機，此前測試未透過。"
+    },
+    {
+      "id": "mkt:01a2998b-c291-7ccf-8620-c2363584418c",
+      "time": "2026-12-22 01:00:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "The IMF now expects Libya's economy to contract in 2026, versus its October forecast for 3.3% growth."
+    },
+    {
+      "id": "5294877",
+      "time": "2026-12-22 01:00:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "【夜盤期貨收盤】國際銅夜盤收跌0.01%，滬銅收平，滬鋁收跌0.16%，滬鋅收跌0.23%，滬鉛收漲0.84%，滬鎳收跌0.48%，滬錫收漲0.38%。氧化鋁夜盤收漲0.79%，鋁合金收跌0.05%。不鏽鋼夜盤收跌0.29%。"
+    },
+    {
+      "id": "5294876",
+      "time": "2026-12-22 00:59:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "宣告稱，國際貨幣基金組織目前預計利比亞經濟在2026年將出現收縮，而10月份的預估為增長3.3%。"
+    },
+    {
+      "id": "5294875",
+      "time": "2026-12-22 00:59:18",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "材料科技初創公司Brimstone：美國能源部恢復發放1.89億美元聯邦資助，用於擴大工業材料與關鍵礦物生產工藝規模。"
+    },
+    {
+      "id": "mkt:01a2998a-8199-7ccf-8620-bbebd1353384",
+      "time": "2026-12-22 00:58:40",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli media report that Defense Minister Lieberman will serve as acting prime minister during Eisenkot's U.S. trip."
+    },
+    {
+      "id": "5294874",
+      "time": "2026-12-22 00:57:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列：總理艾森科特訪問美國期間，利伯曼將代行總理職務。"
+    },
+    {
+      "id": "5294873",
+      "time": "2026-12-22 00:56:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "利比亞計劃到2040年將發電裝機容量提升至10吉瓦。"
+    },
+    {
+      "id": "mkt:01a29987-46ac-7ccf-8620-b2c15c3e2d0d",
+      "time": "2026-12-22 00:55:08",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "IRNA: Iran’s deputy foreign minister said Tehran would lodge a complaint with the UN Security Council over the UAE’s role in the U.S.-Israeli war."
+    },
+    {
+      "id": "mkt:01a29984-ad46-7ccf-8620-ac0d1ea06466",
+      "time": "2026-12-22 00:52:18",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Yemen's Houthi movement said Saudi warplanes carried out 124 airstrikes on civilian targets in Sanaa and elsewhere over the past 24 hours. Saudi and U.S. airstrikes have totaled 8,700 since the conflict escalated."
+    },
+    {
+      "id": "5294872",
+      "time": "2026-12-22 00:42:37",
+      "tags": [
+        "觀點",
+        "國際"
+      ],
+      "text": "摩根大通將向日本銀行開放其區塊鏈支付系統。"
+    },
+    {
+      "id": "mkt:01a2997a-f6ed-7ccf-8620-a3b9fff5787b",
+      "time": "2026-12-22 00:41:42",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "DAX",
+        "Impact bullish",
+        "FTSE100"
+      ],
+      "text": "European stocks closed higher on Monday, Dec. 21: Germany’s DAX rose 1.31% to 25,811.75; the UK’s FTSE 100 gained 0.66% to 10,755.69; France’s CAC 40 advanced 0.82% to 8,221.56; the EUROSTOXX 50 added 0.73% to 6,165.35; Spain’s IBEX 35 climbed 0.76% to 19,147.81; and Italy’s FTSE MIB rose 1.19% to 50,364.00."
+    },
+    {
+      "id": "mkt:01a29979-4b0a-7ccf-8620-9c70b41f4a2f",
+      "time": "2026-12-22 00:39:52",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Car carrying Iranians catches fire in Iraq; airstrike unconfirmed】A car carrying an Iraqi militia leader and two Iranians caught fire on the highway from Baghdad to Basra on Dec. 21, killing at least two people and injuring one, the Dhi Qar provincial council’s security committee chairman said. The cause was unclear, and an airstrike had not been confirmed."
+    },
+    {
+      "id": "5294871",
+      "time": "2026-12-22 00:39:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "【載有伊朗人的汽車在伊拉克疑遭襲】據伊拉克南部濟加爾省議會安全委員會主席12月21日稱，巴格達省通往南部巴士拉省高速公路上一輛汽車當天起火，造成至少2人死亡、1人受傷。車上載有1名伊拉克民兵組織領導人及2名伊朗人。起火原因尚不明確，暫未確認是否由空襲引發。（CCTV國際時訊）"
+    },
+    {
+      "id": "mkt:01a29975-ab49-7ccf-8620-96a9c1fb0f08",
+      "time": "2026-12-22 00:35:55",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Turkish President Erdogan said Turkey would not hesitate to protect its domestic industries if Europe “insists on making a mistake.”"
+    },
+    {
+      "id": "mkt:01a29974-c9e8-7ccf-8620-8f69560b8c31",
+      "time": "2026-12-22 00:34:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Mexican President Sheinbaum warned against military action against Cuba."
+    },
+    {
+      "id": "5294870",
+      "time": "2026-12-22 00:34:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "土耳其埃爾多安：如果歐洲“堅持錯誤”，土耳其將毫不猶豫地保護產業。"
+    },
+    {
+      "id": "5294869",
+      "time": "2026-12-22 00:34:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "地中海郵輪（MSC）與德國邁爾造船廠簽署100億歐元郵輪建造協議。"
+    },
+    {
+      "id": "mkt:01a29973-becc-7ccf-8620-87b5eb4ad867",
+      "time": "2026-12-22 00:33:48",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "DAX",
+        "Impact bearish"
+      ],
+      "text": "Turkish President Erdogan: Excluding Turkey from “Made in Europe” rules would create more problems for Europe, and Turkey would have to retaliate."
+    },
+    {
+      "id": "5294868",
+      "time": "2026-12-22 00:33:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "土耳其埃爾多安：將土耳其排除在“歐洲製造”規則之外將給歐洲帶來更多問題，土耳其將不得不進行報復。"
+    },
+    {
+      "id": "5294867",
+      "time": "2026-12-22 00:33:13",
+      "tags": [
+        "公司",
+        "觀點",
+        "央行",
+        "國際"
+      ],
+      "text": "【花旗策略師六個月來首次上調科技股評級 暫時對週期股持觀望態度】花旗集團策略師Scott Chronert表示，他六個月來首次將科技股評級上調至超配，因半導體股估值受到壓縮。Chronert在報告中寫道：“AI主題在第四季度面臨諸多不確定性。”他補充道：“雖然我們不指望風險會在某一時刻完全解除，但確實預計圍繞這一主題的部分不確定性將在明年第一季度有所緩解。”鑑於美聯儲“仍處於鷹派模式”，他透過配置醫療保健股保留一定的防禦性敞口。"
+    },
+    {
+      "id": "5294866",
+      "time": "2026-12-22 00:32:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "墨西哥總統辛鮑姆在美國施壓之際警告不要在古巴採取軍事行動。"
+    },
+    {
+      "id": "mkt:01a29972-8c90-7ccf-8620-7d8b953daee0",
+      "time": "2026-12-22 00:32:30",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "IMF staff conclude visit to Libya."
+    },
+    {
+      "id": "5294865",
+      "time": "2026-12-22 00:32:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際貨幣基金組織：國際貨幣基金組織工作人員結束對利比亞的訪問。"
+    },
+    {
+      "id": "5294864",
+      "time": "2026-12-22 00:32:11",
+      "tags": [
+        "宏觀",
+        "市場",
+        "國際"
+      ],
+      "text": "美國財政部拍賣三個月期國債，得標利率4.345%，投標倍數2.82。拍賣六個月期國債，得標利率4.5%，投標倍數2.69。"
+    },
+    {
+      "id": "mkt:01a29971-f483-7ccf-8620-75e3fe7ab628",
+      "time": "2026-12-22 00:31:51",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields"
+      ],
+      "text": "U.S. 6-month Treasury bill auction: 10.68% allotted at the high yield, versus 76.63% previously."
+    },
+    {
+      "id": "mkt:01a29971-f12b-7ccf-8620-6c001bbb2d2a",
+      "time": "2026-12-22 00:31:50",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "US10Y",
+        "Impact bullish"
+      ],
+      "text": "U.S. 6-month Treasury bill auction bid-cover ratio was 2.69, versus 2.76 previously."
+    },
+    {
+      "id": "mkt:01a29971-eac5-7ccf-8620-60792f269dcd",
+      "time": "2026-12-22 00:31:49",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "DXY",
+        "Impact bullish"
+      ],
+      "text": "U.S. 6-month Treasury bill auction high rate was 4.50%, up from 4.44%."
+    },
+    {
+      "id": "mkt:01a29971-e9ec-7ccf-8620-593872dc12d6",
+      "time": "2026-12-22 00:31:48",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields"
+      ],
+      "text": "U.S. 3-month bill auction: 4% allotted at the high rate, vs. 48.07% previously."
+    },
+    {
+      "id": "mkt:01a29971-e140-7ccf-8620-53a4f8f6d602",
+      "time": "2026-12-22 00:31:46",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields"
+      ],
+      "text": "U.S. 3-month Treasury bill auction through Dec. 21: bid-cover ratio 2.82 vs. 2.72 prior."
+    },
+    {
+      "id": "mkt:01a29971-df34-7ccf-8620-4f3b13df8cd9",
+      "time": "2026-12-22 00:31:45",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "DXY",
+        "Impact bullish"
+      ],
+      "text": "U.S. 3-month Bond auction high rate for Dec. 21: 4.345%, up from 4.28%."
+    },
+    {
+      "id": "mkt:01a29971-d0b5-7ccf-8620-42f3f9393f65",
+      "time": "2026-12-22 00:31:42",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | 6-Month Bill Auction Accepted at High (Dec.21) | actual 10.68% | previous 76.63%"
+    },
+    {
+      "id": "mkt:01a29971-d07f-7ccf-8620-3ff106df5d7e",
+      "time": "2026-12-22 00:31:42",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | 6-Month Bill Auction Bid/Cover Ratio (Dec.21) | actual 2.69 | previous 2.76"
+    },
+    {
+      "id": "mkt:01a29971-d043-7ccf-8620-31f8ba493b3c",
+      "time": "2026-12-22 00:31:42",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | 6-Month Bill Auction High Yield Rate (Dec.21) | actual 4.5% | previous 4.44%"
+    },
+    {
+      "id": "5294863",
+      "time": "2026-12-22 00:31:41",
+      "tags": [
+        "市場",
+        "焦點",
+        "國際"
+      ],
+      "text": "【歐洲主要股指收盤普漲】歐洲斯托克600指數上漲0.52%，歐洲斯托克指數上漲0.68%，歐元區藍籌股上漲0.66%。法國CAC 40指數上漲0.85%，西班牙IBEX指數上漲0.69%，英國富時100指數上漲0.53%，德國DAX指數上漲1.26%。"
+    },
+    {
+      "id": "mkt:01a29971-c8d9-7ccf-8620-2e8c95d0d36d",
+      "time": "2026-12-22 00:31:40",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | 3-Month Bill Auction High Yield Rate (Dec.21) | actual 4.345% | previous 4.28%"
+    },
+    {
+      "id": "mkt:01a29971-c8c7-7ccf-8620-238434b2d82f",
+      "time": "2026-12-22 00:31:40",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | 3-Month Bill Auction Accepted at High (Dec.21) | actual 4% | previous 48.07%"
+    },
+    {
+      "id": "mkt:01a29971-c8b5-7ccf-8620-1ff2c4bea4e2",
+      "time": "2026-12-22 00:31:40",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | 3-Month Bill Auction Bid/Cover Ratio (Dec.21) | actual 2.82 | previous 2.72"
+    },
+    {
+      "id": "mkt:01a29971-c415-7ccf-8620-118f56cb1779",
+      "time": "2026-12-22 00:31:39",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact mixed",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "U.S. President Trump: We are about to win the war with Iran, yet Democrats want to halt all military funding. What is going on?"
+    },
+    {
+      "id": "mkt:01a2996f-2943-7ccf-8620-0cb8a1020c1b",
+      "time": "2026-12-22 00:28:48",
+      "tags": [
+        "MKT News",
+        "SPCX.O"
+      ],
+      "text": "Musk: If you encounter any issues claiming SpaceX (SPCX.O) shares for your children, let me know and I’ll address them immediately."
+    },
+    {
+      "id": "5294862",
+      "time": "2026-12-22 00:28:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "馬斯克：如果在為子女領取SpaceX股票時遇到任何問題，請告知我，我會立刻處理。"
+    },
+    {
+      "id": "mkt:01a2996e-475f-7ccf-8620-00692a05ad80",
+      "time": "2026-12-22 00:27:50",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets",
+        "SCATC.OL",
+        "Impact bullish"
+      ],
+      "text": "Egypt signed four MoUs involving Norway’s Scatec to jointly develop desalination projects, with expected investment of $2 bln."
+    },
+    {
+      "id": "5294861",
+      "time": "2026-12-22 00:27:41",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "埃及簽署四項諒解備忘錄，涉及挪威Scatec公司開發海水淡化專案，預計投資額達20億美元。"
+    },
+    {
+      "id": "mkt:01a2996d-aea1-7ccf-861f-ff97a74a9e78",
+      "time": "2026-12-22 00:27:11",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Israeli Prime Minister Eisenkot: Many steps must be taken on Iran."
+    },
+    {
+      "id": "mkt:01a2996c-b0c9-7ccf-861f-f675f720cb11",
+      "time": "2026-12-22 00:26:06",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "Brent"
+      ],
+      "text": "Israeli Prime Minister Eisenkot: Iran’s core capabilities remain intact."
+    },
+    {
+      "id": "5294860",
+      "time": "2026-12-22 00:25:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特：在伊朗問題上，必須採取許多步驟。"
+    },
+    {
+      "id": "5294859",
+      "time": "2026-12-22 00:25:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特：伊朗的潛在能力依然存在。"
+    },
+    {
+      "id": "mkt:01a2996b-5ade-7ccf-861f-ee94f788c599",
+      "time": "2026-12-22 00:24:38",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "Brent"
+      ],
+      "text": "Israeli Prime Minister Eisenkot: We will do everything possible to prevent Iran from obtaining nuclear weapons."
+    },
+    {
+      "id": "5294858",
+      "time": "2026-12-22 00:23:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特：將盡一切努力阻止伊朗獲得核武器。"
+    },
+    {
+      "id": "mkt:01a29969-675f-7ccf-861f-e3505edc6764",
+      "time": "2026-12-22 00:22:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli Prime Minister Eisenkot: Iran will be the main topic of his meeting with U.S. President Trump."
+    },
+    {
+      "id": "5294857",
+      "time": "2026-12-22 00:21:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "委內瑞拉政府宣佈該國重返歐盟普惠制（GSP），這意味著自1月1日起，可可等委內瑞拉產品將享受更低關稅。"
+    },
+    {
+      "id": "5294856",
+      "time": "2026-12-22 00:21:36",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "西班牙財政部計劃2027年淨髮債600億歐元。"
+    },
+    {
+      "id": "5294855",
+      "time": "2026-12-22 00:21:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特表示，與美國總統特朗普的會晤中，伊朗將是主要議題。"
+    },
+    {
+      "id": "mkt:01a29968-658a-7ccf-861f-de392d4fe386",
+      "time": "2026-12-22 00:21:25",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Spain’s Treasury plans net debt issuance of 60 bln euros in 2027."
+    },
+    {
+      "id": "5294854",
+      "time": "2026-12-22 00:20:38",
+      "tags": [
+        "觀點"
+      ],
+      "text": "摩根大通：美元任何長期跌勢可能還需時間才會再度顯現。"
+    },
+    {
+      "id": "5294853",
+      "time": "2026-12-22 00:20:20",
+      "tags": [
+        "市場"
+      ],
+      "text": "美股網路安全ETF創盤中歷史新高。"
+    },
+    {
+      "id": "mkt:01a29966-318e-7ccf-861f-d0641e7dd8cc",
+      "time": "2026-12-22 00:19:00",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Ukraine's central bank appointed Dmytro Oliinyk as first deputy governor."
+    },
+    {
+      "id": "mkt:01a29963-dd08-7ccf-861f-cdb77f1cebc8",
+      "time": "2026-12-22 00:16:27",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "The Mexican peso strengthened 1% against the dollar."
+    },
+    {
+      "id": "5294852",
+      "time": "2026-12-22 00:16:25",
+      "tags": [
+        "市場"
+      ],
+      "text": "墨西哥比索兌美元升值1%。"
+    },
+    {
+      "id": "mkt:01a29962-18e3-7ccf-861f-c61ea37da99f",
+      "time": "2026-12-22 00:14:32",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "Iranian Oil Minister Hamid Bovard appointed Farouk Alikhani acting head of the National Iranian Oil Co., the Oil Ministry’s news website reported."
+    },
+    {
+      "id": "5294851",
+      "time": "2026-12-22 00:13:48",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "伊朗石油部長任命法羅赫·阿里哈尼為伊朗國家石油公司代理負責人。"
+    },
+    {
+      "id": "5294850",
+      "time": "2026-12-22 00:13:21",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "英國已邀請俄羅斯參加二十國集團相關活動。"
+    },
+    {
+      "id": "5294849",
+      "time": "2026-12-22 00:11:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以色列新總理訪美尋求恢復溝通】以色列新任總理埃森科特將於當地時間12月22日訪問美國，與美國總統特朗普舉行會晤。從目前披露的議程來看，調整美以關係、恢復兩國常態溝通，以及磋商伊朗和加沙問題將是他此行的重點。（CCTV國際時訊）"
+    },
+    {
+      "id": "mkt:01a2995e-cd84-7ccf-861f-b9bb57acc891",
+      "time": "2026-12-22 00:10:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "7203.T",
+        "Impact bullish",
+        "DTGGe.DE",
+        "VOLVb.ST"
+      ],
+      "text": "The European Commission unconditionally approved Toyota, Daimler Truck and Volvo’s joint acquisition of control of Cellcentric."
+    },
+    {
+      "id": "5294848",
+      "time": "2026-12-22 00:10:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "豐田獲得歐盟批准，將共同控制燃料電池合資企業Cellcentric。"
+    },
+    {
+      "id": "5294847",
+      "time": "2026-12-22 00:09:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽評級表示，比利時提前大選將推遲財政整頓。"
+    },
+    {
+      "id": "mkt:01a2995d-27ed-7ccf-861f-b63dc232b05b",
+      "time": "2026-12-22 00:09:08",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish"
+      ],
+      "text": "FITCH Ratings: Early elections in Belgium will weigh on fiscal consolidation."
+    },
+    {
+      "id": "5294846",
+      "time": "2026-12-22 00:09:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "桑坦德銀行德國投資銀行業務負責人將離職。"
+    },
+    {
+      "id": "5294845",
+      "time": "2026-12-22 00:07:21",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "美國勞工部擬出臺新規，透過協會團體保險計劃降低小企業醫療成本。"
+    },
+    {
+      "id": "mkt:01a2995a-7fbf-7ccf-861f-ad609b0e5ffc",
+      "time": "2026-12-22 00:06:14",
+      "tags": [
+        "MKT News",
+        "T.N",
+        "Impact bearish"
+      ],
+      "text": "The U.S. Federal Communications Commission said AT&T agreed to invest at least $75 mln in new cybersecurity and data security measures and voluntarily pay $15 mln to the U.S. Treasury."
+    },
+    {
+      "id": "5294844",
+      "time": "2026-12-22 00:06:02",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "美國聯邦通訊委員會：AT&T已同意至少投資7500萬美元用於新的網路安全和資料安全增強措施，並向美國財政部自願捐款1500萬美元。"
+    },
+    {
+      "id": "mkt:01a2995a-43ef-7ccf-861f-a7ceb35da758",
+      "time": "2026-12-22 00:05:59",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "U.S. Senator Warren said a typical AI data center uses as much electricity annually as 100,000 households and that AI companies should bear the associated power costs."
+    },
+    {
+      "id": "mkt:01a29959-faa6-7ccf-861f-9e57ed72e81c",
+      "time": "2026-12-22 00:05:40",
+      "tags": [
+        "MKT News",
+        "T.N",
+        "Impact bearish"
+      ],
+      "text": "The U.S. Federal Communications Commission said it reached a consent decree with AT&T over data breach violations."
+    },
+    {
+      "id": "5294843",
+      "time": "2026-12-22 00:05:40",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "美國聯邦通訊委員會：美國聯邦通訊委員會宣佈與美國電話電報公司就資料洩露違規行為達成同意令。"
+    },
+    {
+      "id": "mkt:01a29958-911e-7ccf-861f-974d4d6db3d6",
+      "time": "2026-12-22 00:04:07",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Ukraine's state power company said Russian strikes caused widespread power outages in the Sumy and Ternopil regions."
+    },
+    {
+      "id": "mkt:01a29958-7c83-7ccf-861f-8af7870d31cc",
+      "time": "2026-12-22 00:04:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish",
+        "DAX",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "【Russian intelligence chief says Britain and France preparing for war with Russia】Russia’s Foreign Intelligence Service chief Sergei Naryshkin said on the 21st that agency intelligence corroborated details in an online-circulated transcript of a call between British and French leaders. He said Britain and France were preparing to move toward war with Russia."
+    },
+    {
+      "id": "5294842",
+      "time": "2026-12-22 00:03:50",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "烏克蘭能源公司稱，俄羅斯的襲擊導致烏克蘭蘇梅和捷爾諾波爾地區大規模停電。"
+    },
+    {
+      "id": "5294841",
+      "time": "2026-12-22 00:01:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列監管機構與Meta就WhatsApp人工智慧代理達成協議，Instinct將能夠在WhatsApp上運營。"
+    }
+  ]
+}

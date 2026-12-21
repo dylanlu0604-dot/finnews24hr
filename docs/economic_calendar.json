@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-21 16:59:03",
+  "updated": "2026-12-22 01:24:11",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
-  "count": 229,
+  "count": 231,
   "history_summary": {
     "cached": 229,
-    "fetched": 0,
+    "fetched": 2,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -18,11 +18,11 @@
       "interval": "this_week",
       "label": "本週",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-      "count": 127,
+      "count": 129,
       "dates": [
         {
           "date": "2026-12-21",
-          "count": 8,
+          "count": 10,
           "events": [
             {
               "id": "capital:1198409",
@@ -315,6 +315,122 @@
               "history_checked_at": "2026-12-13 10:28:24"
             },
             {
+              "id": "capital:1195498",
+              "fid": "1195498",
+              "interval": "this_week",
+              "date": "2026-12-21",
+              "time": "19:00",
+              "datetime": "2026-12-21 19:00:00",
+              "display_time": "12/21 19:00",
+              "country": "英國",
+              "title": "英國12月CBI零售銷售差值",
+              "importance": 2,
+              "previous": "9",
+              "forecast": "--",
+              "actual": "-16",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195498",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "11/24",
+                  "actual": "9",
+                  "forecast": "-",
+                  "previous": "-10"
+                },
+                {
+                  "date": "10/26",
+                  "actual": "-10",
+                  "forecast": "-",
+                  "previous": "-55"
+                },
+                {
+                  "date": "09/24",
+                  "actual": "-55",
+                  "forecast": "-",
+                  "previous": "-48"
+                },
+                {
+                  "date": "08/26",
+                  "actual": "-48",
+                  "forecast": "-",
+                  "previous": "-26"
+                },
+                {
+                  "date": "07/27",
+                  "actual": "-26",
+                  "forecast": "-",
+                  "previous": "-54"
+                },
+                {
+                  "date": "06/25",
+                  "actual": "-54",
+                  "forecast": "-",
+                  "previous": "-46"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-22 01:24:08"
+            },
+            {
+              "id": "capital:1195511",
+              "fid": "1195511",
+              "interval": "this_week",
+              "date": "2026-12-21",
+              "time": "19:00",
+              "datetime": "2026-12-21 19:00:00",
+              "display_time": "12/21 19:00",
+              "country": "英國",
+              "title": "英國12月CBI零售銷售預期指數",
+              "importance": 1,
+              "previous": "1",
+              "forecast": "--",
+              "actual": "-35",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195511",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "11/24",
+                  "actual": "1",
+                  "forecast": "-",
+                  "previous": "-10"
+                },
+                {
+                  "date": "10/26",
+                  "actual": "-10",
+                  "forecast": "-",
+                  "previous": "-37"
+                },
+                {
+                  "date": "09/24",
+                  "actual": "-37",
+                  "forecast": "-",
+                  "previous": "-22"
+                },
+                {
+                  "date": "08/26",
+                  "actual": "-22",
+                  "forecast": "-",
+                  "previous": "-26"
+                },
+                {
+                  "date": "07/27",
+                  "actual": "-26",
+                  "forecast": "-",
+                  "previous": "-45"
+                },
+                {
+                  "date": "06/25",
+                  "actual": "-45",
+                  "forecast": "-",
+                  "previous": "-36"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-22 01:24:08"
+            },
+            {
               "id": "capital:1179759",
               "fid": "1179759",
               "interval": "this_week",
@@ -325,10 +441,10 @@
               "country": "加拿大",
               "title": "加拿大至12月18日全國經濟信心指數",
               "importance": 1,
-              "previous": "--",
+              "previous": "51.5",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "51.9",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179759",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -385,8 +501,8 @@
               "importance": 1,
               "previous": "-0.06",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "-0.15",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179760",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -442,9 +558,9 @@
               "title": "歐元區12月消費者信心指數初值",
               "importance": 2,
               "previous": "-16.9",
-              "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "forecast": "-16.6",
+              "actual": "-16.1",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179761",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -505,9 +621,9 @@
               "country": "美國",
               "title": "美國至12月21日3個月國債競拍-得標利率",
               "importance": 1,
-              "previous": "-- %",
+              "previous": "4.28 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "4.345 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190664",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -563,9 +679,9 @@
               "country": "美國",
               "title": "美國至12月21日3個月國債競拍-得標利率配置百分比",
               "importance": 1,
-              "previous": "20.69 %",
+              "previous": "48.07 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "4 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195208",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -621,10 +737,10 @@
               "country": "美國",
               "title": "美國至12月21日3個月國債競拍-投標倍數",
               "importance": 1,
-              "previous": "--",
+              "previous": "2.72",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "2.82",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190665",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -679,9 +795,9 @@
               "country": "美國",
               "title": "美國至12月21日6個月國債競拍-得標利率",
               "importance": 1,
-              "previous": "-- %",
+              "previous": "4.44 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "4.5 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190666",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -737,9 +853,9 @@
               "country": "美國",
               "title": "美國至12月21日6個月國債競拍-得標利率配置百分比",
               "importance": 1,
-              "previous": "53.42 %",
+              "previous": "76.63 %",
               "forecast": "-- %",
-              "actual": "-- %",
+              "actual": "10.68 %",
               "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195209",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -795,10 +911,10 @@
               "country": "美國",
               "title": "美國至12月21日6個月國債競拍-投標倍數",
               "importance": 1,
-              "previous": "--",
+              "previous": "2.76",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "2.69",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190667",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -13641,6 +13757,122 @@
       "history_checked_at": "2026-12-13 10:28:24"
     },
     {
+      "id": "capital:1195498",
+      "fid": "1195498",
+      "interval": "this_week",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "datetime": "2026-12-21 19:00:00",
+      "display_time": "12/21 19:00",
+      "country": "英國",
+      "title": "英國12月CBI零售銷售差值",
+      "importance": 2,
+      "previous": "9",
+      "forecast": "--",
+      "actual": "-16",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195498",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "11/24",
+          "actual": "9",
+          "forecast": "-",
+          "previous": "-10"
+        },
+        {
+          "date": "10/26",
+          "actual": "-10",
+          "forecast": "-",
+          "previous": "-55"
+        },
+        {
+          "date": "09/24",
+          "actual": "-55",
+          "forecast": "-",
+          "previous": "-48"
+        },
+        {
+          "date": "08/26",
+          "actual": "-48",
+          "forecast": "-",
+          "previous": "-26"
+        },
+        {
+          "date": "07/27",
+          "actual": "-26",
+          "forecast": "-",
+          "previous": "-54"
+        },
+        {
+          "date": "06/25",
+          "actual": "-54",
+          "forecast": "-",
+          "previous": "-46"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-22 01:24:08"
+    },
+    {
+      "id": "capital:1195511",
+      "fid": "1195511",
+      "interval": "this_week",
+      "date": "2026-12-21",
+      "time": "19:00",
+      "datetime": "2026-12-21 19:00:00",
+      "display_time": "12/21 19:00",
+      "country": "英國",
+      "title": "英國12月CBI零售銷售預期指數",
+      "importance": 1,
+      "previous": "1",
+      "forecast": "--",
+      "actual": "-35",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195511",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "11/24",
+          "actual": "1",
+          "forecast": "-",
+          "previous": "-10"
+        },
+        {
+          "date": "10/26",
+          "actual": "-10",
+          "forecast": "-",
+          "previous": "-37"
+        },
+        {
+          "date": "09/24",
+          "actual": "-37",
+          "forecast": "-",
+          "previous": "-22"
+        },
+        {
+          "date": "08/26",
+          "actual": "-22",
+          "forecast": "-",
+          "previous": "-26"
+        },
+        {
+          "date": "07/27",
+          "actual": "-26",
+          "forecast": "-",
+          "previous": "-45"
+        },
+        {
+          "date": "06/25",
+          "actual": "-45",
+          "forecast": "-",
+          "previous": "-36"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-22 01:24:08"
+    },
+    {
       "id": "capital:1179759",
       "fid": "1179759",
       "interval": "this_week",
@@ -13651,10 +13883,10 @@
       "country": "加拿大",
       "title": "加拿大至12月18日全國經濟信心指數",
       "importance": 1,
-      "previous": "--",
+      "previous": "51.5",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "51.9",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179759",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -13711,8 +13943,8 @@
       "importance": 1,
       "previous": "-0.06",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "-0.15",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179760",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -13768,9 +14000,9 @@
       "title": "歐元區12月消費者信心指數初值",
       "importance": 2,
       "previous": "-16.9",
-      "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "forecast": "-16.6",
+      "actual": "-16.1",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179761",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -13825,9 +14057,9 @@
       "country": "美國",
       "title": "美國至12月21日3個月國債競拍-得標利率",
       "importance": 1,
-      "previous": "-- %",
+      "previous": "4.28 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "4.345 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190664",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -13883,9 +14115,9 @@
       "country": "美國",
       "title": "美國至12月21日3個月國債競拍-得標利率配置百分比",
       "importance": 1,
-      "previous": "20.69 %",
+      "previous": "48.07 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "4 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195208",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -13941,10 +14173,10 @@
       "country": "美國",
       "title": "美國至12月21日3個月國債競拍-投標倍數",
       "importance": 1,
-      "previous": "--",
+      "previous": "2.72",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "2.82",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190665",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -13999,9 +14231,9 @@
       "country": "美國",
       "title": "美國至12月21日6個月國債競拍-得標利率",
       "importance": 1,
-      "previous": "-- %",
+      "previous": "4.44 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "4.5 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190666",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -14057,9 +14289,9 @@
       "country": "美國",
       "title": "美國至12月21日6個月國債競拍-得標利率配置百分比",
       "importance": 1,
-      "previous": "53.42 %",
+      "previous": "76.63 %",
       "forecast": "-- %",
-      "actual": "-- %",
+      "actual": "10.68 %",
       "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1195209",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
@@ -14115,10 +14347,10 @@
       "country": "美國",
       "title": "美國至12月21日6個月國債競拍-投標倍數",
       "importance": 1,
-      "previous": "--",
+      "previous": "2.76",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "2.69",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1190667",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
