@@ -1,7 +1,54 @@
 {
   "date": "2026-12-22",
-  "count": 100,
+  "count": 105,
   "items": [
+    {
+      "id": "mkt:01a299a3-f2db-7ccf-8621-20533eb5f030",
+      "time": "2026-12-22 01:26:28",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Market Regions",
+        "Copper",
+        "Impact bullish"
+      ],
+      "text": "Chile's Codelco has curtailed and halted operations at its Andina concentrator."
+    },
+    {
+      "id": "mkt:01a299a3-8fb6-7ccf-8621-1fc90dc4dc7b",
+      "time": "2026-12-22 01:26:02",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Sky News, citing an Iraqi security source, reported that the Dhi Qar police chief is personally overseeing an investigation into a vehicle attack in southern Iraq."
+    },
+    {
+      "id": "5294894",
+      "time": "2026-12-22 01:23:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "智利國家銅業公司已限制並停止了安第納選礦廠的運營。"
+    },
+    {
+      "id": "mkt:01a299a0-fe49-7ccf-8621-13c56c23bf06",
+      "time": "2026-12-22 01:23:14",
+      "tags": [
+        "MKT News",
+        "BA.N",
+        "Impact bullish"
+      ],
+      "text": "Boeing: The 777-9 team has completed 75% of required certification flight testing and has been cleared to conduct additional certification tests."
+    },
+    {
+      "id": "5294893",
+      "time": "2026-12-22 01:22:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "波音：777-9團隊已完成認證所需飛行測試的75%，並獲得開展更多認證測試的許可。"
+    },
     {
       "id": "mkt:01a299a0-3605-7ccf-8621-0b3500b4b4d1",
       "time": "2026-12-22 01:22:23",

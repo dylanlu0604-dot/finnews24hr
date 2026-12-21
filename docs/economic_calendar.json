@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22 01:24:11",
+  "updated": "2026-12-22 01:27:56",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
   "count": 231,
   "history_summary": {
-    "cached": 229,
-    "fetched": 2,
+    "cached": 231,
+    "fetched": 0,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -369,7 +369,7 @@
                   "previous": "-46"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-22 01:24:08"
             },
             {
@@ -427,7 +427,7 @@
                   "previous": "-36"
                 }
               ],
-              "history_status": "fetched",
+              "history_status": "cached",
               "history_checked_at": "2026-12-22 01:24:08"
             },
             {
@@ -13811,7 +13811,7 @@
           "previous": "-46"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-22 01:24:08"
     },
     {
@@ -13869,7 +13869,7 @@
           "previous": "-36"
         }
       ],
-      "history_status": "fetched",
+      "history_status": "cached",
       "history_checked_at": "2026-12-22 01:24:08"
     },
     {
