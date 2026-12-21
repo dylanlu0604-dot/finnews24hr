@@ -1,7 +1,39 @@
 {
   "date": "2026-12-22",
-  "count": 116,
+  "count": 119,
   "items": [
+    {
+      "id": "mkt:01a299b4-6cd0-7ccf-8621-56abc3ec2d67",
+      "time": "2026-12-22 01:44:27",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Axios: The U.S. military carried out strikes in Iraq on Monday."
+    },
+    {
+      "id": "5294902",
+      "time": "2026-12-22 01:44:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "美軍週一在伊拉克發動了空襲。"
+    },
+    {
+      "id": "mkt:01a299b3-bbb3-7ccf-8621-4b574c9cd7bf",
+      "time": "2026-12-22 01:43:42",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "A senior U.S. official told Axios that U.S. strikes in Iraq wounded Iran-linked personnel."
+    },
     {
       "id": "5294901",
       "time": "2026-12-22 01:41:56",
