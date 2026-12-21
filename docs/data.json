@@ -1,7 +1,26 @@
 {
-  "updated": "2026-12-22 01:27:49",
-  "count": 8559,
+  "updated": "2026-12-22 01:31:31",
+  "count": 8561,
   "items": [
+    {
+      "id": "mkt:01a299a7-7137-7ccf-8621-2f8e7b1221b8",
+      "time": "2026-12-22 01:30:16",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Israeli media report that the U.S. carried out an assassination operation in Iraq."
+    },
+    {
+      "id": "5294895",
+      "time": "2026-12-22 01:29:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列媒體：伊拉克的暗殺行動是美國所為。"
+    },
     {
       "id": "mkt:01a299a3-f2db-7ccf-8621-20533eb5f030",
       "time": "2026-12-22 01:26:28",
