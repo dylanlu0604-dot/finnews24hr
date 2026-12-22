@@ -1,7 +1,25 @@
 {
   "date": "2026-12-23",
-  "count": 128,
+  "count": 130,
   "items": [
+    {
+      "id": "5297401",
+      "time": "2026-12-23 02:54:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "SpaceX：離軌點火完成。星艦正按計劃重返地球大氣層，預計約1小時後在星艦基地進行捕獲。"
+    },
+    {
+      "id": "mkt:01a29f1a-a6fc-7ccf-8636-e1d091d27163",
+      "time": "2026-12-23 02:54:13",
+      "tags": [
+        "MKT News",
+        "SPCX.O",
+        "Impact bullish"
+      ],
+      "text": "SpaceX (SPCX.O): The deorbit burn is complete. Starship is preparing to re-enter Earth's atmosphere as planned, with a catch-and-recovery attempt at Starbase expected in about an hour."
+    },
     {
       "id": "mkt:01a29f17-4e20-7ccf-8636-ddfc34b8b39b",
       "time": "2026-12-23 02:50:33",
