@@ -1,7 +1,125 @@
 {
-  "updated": "2026-12-22 20:19:13",
-  "count": 9225,
+  "updated": "2026-12-22 20:22:56",
+  "count": 9238,
   "items": [
+    {
+      "id": "5297034",
+      "time": "2026-12-22 20:22:28",
+      "tags": [
+        "市場"
+      ],
+      "text": "英偉達股價跌幅擴大，目前下跌5.3%。"
+    },
+    {
+      "id": "5297033",
+      "time": "2026-12-22 20:22:21",
+      "tags": [
+        "市場"
+      ],
+      "text": "工程機械巨頭卡特彼勒股價持續下跌，預計將創下2018年以來最差年度表現。目前2026年僅上漲1.5%。"
+    },
+    {
+      "id": "5297032",
+      "time": "2026-12-22 20:21:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭國防部：烏克蘭國防製造商現在可以按優惠條件借款，借款額度提高至原來的五倍。"
+    },
+    {
+      "id": "5297031",
+      "time": "2026-12-22 20:20:54",
+      "tags": [
+        "公司"
+      ],
+      "text": "馬魯蒂鈴木公司（MARUTI SUZUKI）：預計2026-27財年的產量最多將受到35,000輛的影響。"
+    },
+    {
+      "id": "5297030",
+      "time": "2026-12-22 20:20:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "馬魯蒂鈴木公司（MARUTI SUZUKI）：公司一家供應商發生火災事故。"
+    },
+    {
+      "id": "mkt:01a29db2-11b3-7ccf-8630-c651d3a0060a",
+      "time": "2026-12-22 20:20:22",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "WTI crude rises 1.49% to above $83/bbl; Brent gains 1.39% to top $92/bbl."
+    },
+    {
+      "id": "5297029",
+      "time": "2026-12-22 20:20:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "富國銀行將AMD和博通列為2027年首選股，目標價分別為650美元和475美元。"
+    },
+    {
+      "id": "5297028",
+      "time": "2026-12-22 20:19:56",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "布倫特原油突破90美元/桶，日內漲1.63%。"
+    },
+    {
+      "id": "5297027",
+      "time": "2026-12-22 20:19:55",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "WTI原油突破83美元/桶，日內漲1.65%。"
+    },
+    {
+      "id": "5297026",
+      "time": "2026-12-22 20:19:10",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【美股盤前要聞速遞】\n①美股三大股指期貨漲跌不一，道指期貨漲0.14%，標普500指數期貨跌0.38%，納指期貨跌1.23%。\n②德國DAX指數漲0.70%，英國富時100指數漲0.22%，法國CAC40指數漲0.67%，歐洲斯托克50指數漲0.22%。\n③WTI原油漲1.33%，報82.76美元/桶。布倫特原油漲1.31%，報89.75美元/桶。\n④歐盟與英國再推遲徵收電動汽車關稅。\n⑤美國參議員敦促司法部“嚴格審查”英偉達收購Hugging Face。\n⑥阿斯麥仍計劃2027年DUV浸沒式光刻裝置擴產30%。\n⑦Anthropic盤前續跌超2%，報145.7美元。“大空頭”Michael Burry披露，將擇機做空Anthropic。\n⑧美股AI晶片概念股盤前集體下跌，其中，AMD跌超4%，英偉達、臺積電、博通跌超3%，英特爾跌超2%，高通、特斯拉跌超1%。訊息面上，市場擔憂美國收緊出口限制將衝擊半導體行業。\n⑨禮來盤前漲1.8%，口服GLP-1穆優達獲歐盟批准雙適應症。"
+    },
+    {
+      "id": "5297025",
+      "time": "2026-12-22 20:19:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度證券交易委員會（SEBI）表示，信用評級機構將監控公開募股、配股、私募和優先配售之後的資金使用情況。"
+    },
+    {
+      "id": "5297024",
+      "time": "2026-12-22 20:18:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "【工業和資訊化部：強化電子資訊產業重點領域標準供給】2026電子資訊領域標準化與產業高質量發展大會22日在北京舉行。工業和資訊化部科技司副司長姚佳在會上表示，要緊扣“十五五”產業發展重點方向，聚焦人工智慧、先進計算、基礎軟體和工業軟體等重點領域，推動將先進適用的新技術、新產品、新工藝、新方法及時轉化為標準，以標準提升引領傳統產業最佳化升級、新興產業發展壯大。姚佳說，當前，電子資訊產業技術迭代快、跨界融合深、產業生態複雜，下一步要聚焦產業前沿，強化高質量標準有效供給；要積極開展標準宣貫和推廣應用，推動標準與產業發展深度融合；要積極參與國際標準化活動，探索標準化國際合作新模式。 (新華社)"
+    },
+    {
+      "id": "mkt:01a29db0-72e4-7ccf-8630-bfd698cf2712",
+      "time": "2026-12-22 20:18:36",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "JD.com",
+        "Market Regions",
+        "Greater China",
+        "JD.O"
+      ],
+      "text": "【Dreame founder Yu Hao thanks JD.com, pledges to address past issues and honor trust】Dreame Technology founder Yu Hao thanked JD.com for investing in the company during a difficult period. He said he had conducted a thorough review of his business decisions and management approach, and that Dreame would focus on its core business, strengthen corporate governance and improve its technology, products and operations. Its immediate priorities are to resume production, stabilize its workforce and gradually resolve legacy issues."
+    },
     {
       "id": "5297022",
       "time": "2026-12-22 20:18:18",
