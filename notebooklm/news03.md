@@ -1,7 +1,1900 @@
 # 24HR 財經快訊 - 第 3 部分（共 5 部分）
 
-_更新時間：2026-12-22 13:39:20_
-_本檔包含 1768 則快訊，約 274373 字_
+_更新時間：2026-12-22 21:13:28_
+_本檔包含 1855 則快訊，約 293723 字_
+
+---
+
+### 2026-12-20 09:00:44  #MKT News #Market Regions #Emerging Markets
+
+【Belarus economy performs well despite pressures in 2026, prime minister says】Belarusian Prime Minister Alexander Turchin said the economy performed well in 2026 despite a peak in sovereign debt repayments, sanctions on some industries, export logistics disruptions and a global slowdown. GDP is expected to reach about $111 bln and total investment to exceed $20 bln, in line with targets. Banks provided more than 8 bln Belarusian rubles ($2.63 bln) in investment financing in the first 11 months, up nearly 50% from a year earlier. Exports of goods and services are forecast to rise nearly 12% to $58.5 bln.
+
+---
+
+### 2026-12-20 08:59:17  #市場
+
+【戰火持續物價飆漲 蘇丹民眾生計艱難】2023年4月爆發的蘇丹武裝衝突已經持續了3年多的時間，該國經濟遭受嚴重衝擊，生活物資供應緊張。與此同時，該國本幣蘇丹鎊持續走弱，通脹壓力不斷加大，推動食品、燃油等商品價格接連上漲，民眾生活日益艱難。蘇丹經濟學家 霍賈利：蘇丹經濟本來就比較脆弱，戰爭所需的鉅額開支更是給國家財政帶來了沉重壓力。與此同時，武裝衝突還嚴重削弱了蘇丹的出口能力，導致蘇丹的外匯收入大幅減少。此外，蘇丹本幣蘇丹鎊持續貶值也是推動蘇丹物價上漲的重要因素。衝突爆發前，蘇丹鎊兌美元匯率為560比1。如今，蘇丹國家銀行公佈的官方匯率已跌至5800蘇丹鎊兌1美元，但這一匯率實際上也與真實市場完全割裂。在蘇丹各大主要商業銀行，蘇丹鎊兌美元的掛牌匯率為8000比1，在平行市場上更是達到了12000比1。本幣大幅貶值，進一步推高了進口商品以及各類生活物資的售價。（央視新聞）
+
+---
+
+### 2026-12-20 08:47:31  #市場
+
+【古井貢古20強力反彈 五糧液兩大單品齊升茅臺系價穩 青花郎、洋河夢之藍M6+連續重跌 白酒總價小幅回升】新浪財經“酒價內參”過去24小時收集的資料顯示，12月20日中國白酒業12大單品的終端零售均價五漲五跌二平，漲跌酒品數量相當，上漲端的累計漲幅略超下跌端，整體價盤止跌小漲。上漲端，茅臺1935的零售均價小漲1元至680元，兩連陽重返680元一線；五糧液普五八代上漲3元至784元，三連陽累計攀升12元，悉數收復前期兩連陰失地；五糧液1618大漲5元至821元，收復前期兩連陰失地並新有斬獲；古井貢古20大漲11元至516元，反彈力度遠超前一日跌幅，為今日數值漲幅最高單品；習酒君品小漲1元至621元，昨天重跌後略有回升。下跌端，飛天茅臺小跌1元至1757元，昨日平盤後小幅回撥，過去20餘日其價格始終維持在1750-1760元區間；青花汾20下跌2元至376元，短暫平盤整理後再度下探；國窖1573下跌4元至861元，前一日漲幅悉數回吐，退守860元一線；洋河夢之藍M6+下跌5元至590元，兩連陰累計損失12元，退守590元一線；青花郎重跌6元至675元，連續兩天累計下挫12元，前期四連長陽漲幅回吐近半，淪為今日數值跌幅最高單品。持平方面，精品茅臺零售均價維持在2380元，與i茅臺2359元的放量供應定價差距仍為21元；水晶劍南春持平於403元，繼續固守400元關口之上。今日白酒業12大單品的終端零售總價自3天以來低點小幅回升，儘管青花郎、洋河夢之藍M6+延續跌勢，國窖1573亦有明顯回落，但古井貢古20強力反彈，五糧液兩大單品雙雙走高，茅臺系產品價格穩定，助力整體價盤擺脫昨日跌勢。如果12大單品各取一瓶整體打包售賣，今日總售價為10464元，較昨日上漲3元。
+
+---
+
+### 2026-12-20 08:44:59  #MKT News #Market Themes #China EV Leaders #1211.HK #Impact bullish
+
+BYD's Ti7 (Fangchengbao Tai 7) will launch in Australia in mid-February next year, Li Yunfei said. Global sales are nearing 400,000 units.
+
+---
+
+### 2026-12-20 08:44:38  #其他
+
+【正牌官網也會藏“毒”？國家安全部提示】國家安全部微信公眾號發文，近日，有攻擊者利用網站最佳化平臺Optimizely的漏洞，向BBC、CNN、滙豐銀行、Zoom、宜家等178個機構的官網注入了惡意程式碼。這些網站的伺服器並未被攻破，但惡意指令碼卻隨著網站正常呼叫的第三方服務，進入了使用者的瀏覽器。鏈上交易記錄顯示，攻擊者的錢包已收到多筆加密貨幣，而有多少銀行卡號和登入憑據流向攻擊者的伺服器，目前仍不得而知。此次被波及的178個機構覆蓋金融、科技、零售、傳媒、航空、醫療等行業，相關網站的訪問者遍佈全球。使用者只是像往常一樣開啟網頁、複製地址、填寫表單，財產和資訊就可能在不知不覺中被“順走”。
+
+---
+
+### 2026-12-20 08:37:57  #其他
+
+比亞迪李雲飛：比亞迪 Ti7 （方程豹鈦7） 將於明年 2 月中旬在澳洲上市。目前Ti7全球銷量接近40萬臺。
+
+---
+
+### 2026-12-20 08:34:52  #其他
+
+沙特領導的聯軍：胡塞武裝散佈的有關聯軍發出學校撤離警告並開始襲擊學校的說法均屬虛假指控。
+
+---
+
+### 2026-12-20 08:27:01  #其他
+
+【湖北省終止低溫雨雪冰凍災害四級應急響應】當前，湖北省低溫雨雪冰凍災害天氣基本結束，根據《湖北省低溫雨雪冰凍災害應急預案》，湖北省防辦和省防減救災辦決定於12月20日8時終止低溫雨雪冰凍災害四級應急響應。響應終止後，各地各部門要嚴格落實省委、省政府工作要求，有序平穩轉段進入正常工作狀態。（央視新聞）
+
+---
+
+### 2026-12-20 08:26:56  #MKT News
+
+The Saudi-led coalition said Houthi claims that it issued warnings to evacuate schools and began attacking them were false.
+
+---
+
+### 2026-12-20 08:20:09  #市場
+
+【金價有望漲至5000美元】據知名貴金屬資訊網站Kitco News當地時間12月17日報道，全球資管巨頭道富投資管理（下稱道富）黃金策略主管阿卡什·多希在接受採訪時表示，儘管2026年金價表現令人失望，但黃金仍處於長期牛市之中，支撐其歷史性上漲的基本面驅動因素基本保持完好。多希預計，明年年初的幾個月內，金價將在每盎司3500美元至4000美元出頭的區間內震盪。不過，道富認為，金價在2027年下半年升至4500美元至5000美元區間的機率為65%。 “總體而言，我們認為2027年黃金的上行空間仍明顯大於下行風險，但全年走勢可能會呈現上、下半年截然不同的格局。”他表示。（中新經緯）
+
+---
+
+### 2026-12-20 08:09:14  #MKT News #Commodities #Energy #Market Regions #Europe & UK
+
+Britain’s Torness nuclear plant Unit 2 has returned to the grid after an outage, National Grid data showed.
+
+---
+
+### 2026-12-20 08:08:46  #公司
+
+【近一週76只個股獲機構調研 機器人概念股、千億市值AI硬體龍頭均獲調研】近一週（12月12日至18日），有76只個股獲機構調研，其中20股獲得10家及以上機構調研。東微半導獲調研的機構數量最多，有68家機構參與調研，包括23家證券公司、16家基金、5家保險機構等。海倫哲、歐克科技、億道資訊等機器人概念股近期均獲得機構調研。值得一提的是，天孚通訊、滬電股份、深南電路等3只千億市值AI硬體龍頭近期均獲得機構調研。
+
+---
+
+### 2026-12-20 08:08:39  #其他
+
+【復仇者聯盟5票房破7億】據燈塔專業版實時資料，截至12月20日0時0分，影片《復仇者聯盟5》票房突破7億。
+
+---
+
+### 2026-12-20 08:04:59  #公司 #國際
+
+【蘋果招聘Siri智慧體建模工程師】蘋果為 Siri 智慧體招兵買馬，進一步探索 AI 智慧體佈局 蘋果位於美國加利福尼亞州庫比蒂諾的 Siri 團隊本週釋出一則招聘資訊截圖，顯示蘋果公司正在尋求“機器學習研究工程師：Siri 智慧體建模”（Machine Learning Research Engineer, Siri Agent Modeling）。 蘋果在招聘介紹中表示，入職人員將參與定義 AI 模型如何理解使用者請求、進行推理並完成任務，為全球數十億使用者提供服務。相關工作不僅涉及訓練能夠執行任務的大語言模型，還需要進一步最佳化模型的執行速度和效率，使其能夠直接在裝置本地執行。 從招聘描述來看，這似乎是一項面向未來的技術研發專案，並非蘋果目前已經公開推出的功能。招聘資訊也沒有透露具體釋出時間或詳細功能規劃。
+
+---
+
+### 2026-12-20 08:04:29  #其他
+
+英國託尼斯2號核反應堆在停堆後已恢復執行。
+
+---
+
+### 2026-12-20 08:02:59  #國際
+
+【以色列總理與阿聯酋總統通話討論深化雙邊關係】以色列總理艾森科特19日晚與阿聯酋總統穆罕默德通電話，雙方就深化兩國關係、拓展合作等議題進行討論。這是艾森科特就任以色列總理以來首次與穆罕默德通電話。以色列總理辦公室當天發表宣告說，艾森科特感謝穆罕默德此前對其就任總理表示祝賀，並對穆罕默德推動簽署有關以色列與阿拉伯國家關係正常化的“亞伯拉罕協議”、促成兩國建立外交關係表示讚賞。艾森科特強調，他致力於進一步加強以色列與阿聯酋關係，將推動擴大兩國在安全和民用領域的合作，包括投資、能源、水資源和科技等。艾森科特本月10日宣誓就任以色列總理。16日，艾森科特會見阿聯酋駐以色列大使，雙方就深化兩國戰略合作等議題進行討論。（新華社）
+
+---
+
+### 2026-12-20 08:02:39  #MKT News #Market Regions
+
+【Israel PM, UAE president discuss strengthening ties】Israeli Prime Minister Eisenkot spoke with UAE President Mohammed on the evening of the 19th, their first call since Eisenkot took office. Eisenkot said he would seek to expand bilateral security and civilian cooperation, including in investment, energy, water and technology, and praised the Abraham Accords that established diplomatic ties between the countries.
+
+---
+
+### 2026-12-20 08:01:29  #市場 #國際
+
+【日本為小規模期權市場的復甦鋪路】根據對大阪交易所資料的分析，個股期權交易今年以來幾乎翻倍，日均成交量約為 2.55 萬份合約。雖然這與其他市場許多個股每天動輒數千份、有時數百萬份的期權成交相比只是很小一部分，但增幅已足以引起關注。"2025 年到 2026 年上半年成交量的爆發相當極端，"Optiver 高階衍生品交易員史蒂夫・桑福德表示，並稱投資者仍在適應這些新產品。"目前還沒有'流動性帶來流動性'這樣的良性迴圈，但我認為隨著時間推移、更多人獲得參與渠道，這會出現。"日本主要衍生品交易所一直在尋求重振這個長期低迷的市場。自高頻交易商 Optiver 兩年前開始為日本個股期權做市以來，大阪交易所擴大了可做市標的數量，並在今年新增第三家做市商，為長期增長打下基礎。
+
+---
+
+### 2026-12-20 08:01:05  #MKT News #Market Regions #Japan & APAC #Nikkei 225 #Impact bearish
+
+Market sources: Japan may pull back from industrial investment if returns lag Japanese bond yields.
+
+---
+
+### 2026-12-20 07:55:15  #MKT News #Market Regions #Europe & UK #Brent #Impact bullish #WTI
+
+【Russia says it struck targets across Ukraine; Kyiv says it hit Russian refinery】Russia’s Defence Ministry said its forces struck Ukrainian transport and energy infrastructure used by the military, drone storage sites, military airfields and deployment points for Ukrainian troops and foreign mercenaries in 148 locations over the past 24 hours. Russian air defences shot down 582 Ukrainian fixed-wing drones. Ukraine’s General Staff said 115 clashes took place over the same period and its forces repelled Russian attacks on several fronts. Ukraine also said it struck a refinery in Russia’s Krasnodar region and a Russian military drone base overnight on March 18-19.
+
+---
+
+### 2026-12-20 07:54:12  #MKT News
+
+【Cuban president says U.S. has no grounds to attack Cuba】Cuban President Miguel Díaz-Canel said on the 19th that the U.S. had no military, security or other grounds to justify an attack on Cuba. He said Havana had engaged directly with Washington this year to resolve differences through serious, responsible dialogue, but the U.S. had continued to take an aggressive stance, impose new coercive measures and repeatedly threaten an invasion.
+
+---
+
+### 2026-12-20 07:53:12  #國際
+
+【古巴國家主席：美國沒有正當理由能對古發動軍事攻擊】古巴國家主席迪亞斯-卡內爾19日表示，美國沒有任何軍事、安全或其他性質的依據，能夠為其對古巴發動軍事攻擊提供正當理由。據古巴共產黨中央機關報《格拉瑪報》報道，迪亞斯-卡內爾在古巴第十屆全國人民政權代表大會第八次會議閉幕會上說，今年古巴曾與美國政府直接溝通，試圖透過嚴肅且負責任的對話解決一些分歧，但美方繼續咄咄逼人，頻繁採取新的脅迫措施，反覆威脅入侵。迪亞斯-卡內爾說，古巴堅信透過對話可以達成理解，古美及兩國人民共同關心的許多議題可以達成一致，但不應預期古巴會放棄其主權、革命及社會主義。他同時表示，古巴今年已開展密集的國防準備工作。美國長期對古巴實施經濟、金融封鎖和貿易禁運。今年2月美國對委內瑞拉、伊朗相繼發起軍事行動後，美國總統特朗普曾多次威脅稱，“下一個是古巴”。據美國有線電視新聞網17日援引訊息人士的話報道，美國國防部正在籌劃可能對古巴採取的軍事行動。（新華社）
+
+---
+
+### 2026-12-20 07:48:22  #公司
+
+【澳大利亞內政部遭駭客攻擊，全國攻擊浪潮持續不斷】澳大利亞內政部表示遭到一起網路攻擊，這是這場前所未有的全國性駭客浪潮中受影響級別最高的政府機構。內政部週日在其網站宣告中稱，此次攻擊影響“數量有限的非核心線上服務”。“在調查持續進行期間，該部門已將部分線上表單和門戶下線。”宣告未具體說明哪些服務受到影響。澳大利亞本月遭遇一連串駭客攻擊，一些最大的公司以及聯邦和州政府機構均受影響。超市巨頭伍爾沃斯集團（Woolworths）已斷網數週，預計要到2027年才能恢復網上購物。奧樂齊（Aldi）週六表示，一起“安全事件”影響了該連鎖超市的部分應用和系統。
+
+---
+
+### 2026-12-20 07:38:48  #市場 #國際
+
+【日本國家產業投資將設收益基準，低於國債收益率即考慮退出，以遏制支出膨脹】日本財務省將為透過政府系金融機構等向民間出資的 “產業投資” 設立退出基準。在進行追加投資時，若預期收益率低於國債收益率，將考慮退出。此舉旨在遏制對資源、內容等不盈利業務的支出擴張。財務省將與相關省廳協調，最早從 2028 財年起適用。
+
+---
+
+### 2026-12-20 07:37:48  #市場 #國際
+
+市場訊息：如果工業投資回報率落後於日本國債收益率，日本可能退出工業投資。
+
+---
+
+### 2026-12-20 07:36:21  #其他
+
+【領英聯合創始人裡德·霍夫曼：跟風抵制AI是一個巨大的錯誤】領英聯合創始人、億萬富翁裡德·霍夫曼近日表示，抵制人工智慧正在部分大學生中成為一種潮流，但在他看來，跟風抵制這項技術是一個巨大的錯誤。霍夫曼在播客節目中表示，“現在反對AI很時髦，在社交圈裡尤其如此。但這是個大錯。”霍夫曼認為，無論人們是否願意擁抱AI，這項技術的發展都勢不可擋。大學生應該學會利用AI，讓自己在與那些不使用AI的同齡人競爭時佔據優勢。他以有志於從事數學研究的學生為例，指出善用AI將成為他們的一大競爭優勢。近年來，AI已在數學領域推動了一系列突破性進展。
+
+---
+
+### 2026-12-20 07:31:40  #其他
+
+馬斯克：關於Grok Bot的使用限制，我們遵循的原則是，要麼收入至少實現盈虧平衡，要麼使用者必須允許Grok使用資料進行訓練。既虧損又無法透過訓練讓Grok變得更好，顯然是不可持續的。
+
+---
+
+### 2026-12-20 07:30:56  #國際
+
+【美國線上券商羅賓漢將智慧體交易功能接入ChatGPT、Grok等平臺】美國線上券商羅賓漢（Robinhood）近日宣佈推出智慧體交易服務，使用者可透過其Muse聯結器及ChatGPT、Grok Bot外掛，將AI智慧體接入羅賓漢交易MCP伺服器，用於資產研究、投資組合分析及提出或執行交易。透過Muse和ChatGPT進行的智慧體交易目前均需人工批准，Grok使用者則可自行選擇是否啟用人工審批。羅賓漢稱，自今年5月推出相關服務以來，已有超過25萬名客戶開設智慧體交易賬戶，智慧體每日工具呼叫量超過1億次。
+
+---
+
+### 2026-12-20 07:25:54  #其他
+
+【塞爾維亞尋求國際專家協助調查軍工廠爆炸事故】塞爾維亞國家安全委員會19日召開會議，決定應檢方請求，尋求國際專家協助調查“第一火花”軍工廠爆炸事故。 代行總統職權的塞爾維亞國民議會議長阿萊克桑達爾·丘皮奇會後對媒體表示，塞方已收到多項國際協助提議，“將交由主管檢察機關自主決定所需協助的形式和進度，我相信這一決定有助於提升調查結果的公信力。”（新華社）
+
+---
+
+### 2026-12-20 07:25:24  #其他
+
+馬斯克：如果天氣趨勢向好，星艦有可能明天發射。
+
+---
+
+### 2026-12-20 07:24:50  #其他
+
+【水利部首次開展泉水評價工作 系統治理讓清泉復湧】記者從水利部瞭解到，今年，水利部首次開展“泉水評價”工作。北京、河北、山西、山東、海南5個省份率先對淶源泉域、八仙泉等7處泉水全面“體檢”，透過分析水量水質，查明泉域範圍和地下水補給、徑流、排出的關係。（央視新聞）
+
+---
+
+### 2026-12-20 07:24:01  #其他
+
+即將上任的羅莎·德勞羅和格雷戈裡·米克斯也表示反對。
+
+---
+
+### 2026-12-20 07:23:26  #國際
+
+眾議院民主黨領袖傑弗里斯反對美國向以色列和阿聯酋出售武器。
+
+---
+
+### 2026-12-20 07:19:39  #公司
+
+【中加經貿合作政策宣講與中加企業圓桌會在蒙特利爾舉辦】12月17日，在中國駐加拿大使館指導下，由加拿大中國商會和加中貿易理事會主辦的中加經貿合作政策宣講與中加企業家圓桌會在蒙特利爾舉辦。王鏑大使發表書面致辭。王大使表示，中加關係已進入鞏固成果、拓展合作的新階段。希兩國工商界把握兩國領導人深圳會晤帶來的新機遇，深化傳統領域合作，拓展新興領域合作，充分發揮商協會橋樑紐帶作用，用好中加工商界執行長圓桌會等平臺，推動更多合作意向轉化為務實成果。加拿大前聯邦參議員鬍子修，加中貿易理事會董事會主席德馬雷，使館徐清軍公參，加拿大中國商會會長、中國銀行（加拿大）行長鄧軍等出席。與會企業圍繞雙邊經貿合作機遇及未來合作方向等交流。（中國駐加拿大大使館）
+
+---
+
+### 2026-12-20 07:18:29  #其他
+
+除了頭版內容，今天《人民日報》涉及財經的主要內容還包括：
+1、王毅出席世界人工智慧合作組織理事會全體會議
+2、王毅會見肯亞內閣首席部長兼外長穆達瓦迪
+3、中國—衣索比亞經貿論壇在亞的斯亞貝巴舉辦
+4、物流大資料平臺“物流有數”釋出
+
+---
+
+### 2026-12-20 07:18:02  #其他
+
+【178個機構官網被注入惡意程式碼】近日，有攻擊者利用網站最佳化平臺Optimizely的漏洞，向BBC、CNN、滙豐銀行、Zoom、宜家等178個機構的官網注入了惡意程式碼。這些網站的伺服器並未被攻破，但惡意指令碼卻隨著網站正常呼叫的第三方服務，進入了使用者的瀏覽器。鏈上交易記錄顯示，攻擊者的錢包已收到多筆加密貨幣，而有多少銀行卡號和登入憑據流向攻擊者的伺服器，目前仍不得而知。（北京日報）
+
+---
+
+### 2026-12-20 07:16:37  #國際
+
+【俄稱打擊烏多地目標 烏稱打擊俄煉油廠】俄羅斯國防部19日通報稱，過去一天，俄軍在148個區域打擊烏軍使用的交通和能源基礎設施、無人機儲存點、軍用機場以及烏軍和外國僱傭兵臨時部署點。俄防空部隊還擊落了582架烏固定翼無人機。烏克蘭武裝部隊總參謀部19日通報稱，過去一天前線地區發生115次戰鬥，烏軍在多個方向擊退俄軍進攻。此外，烏軍於18日晚至19日凌晨打擊了俄羅斯克拉斯諾達爾邊疆區的一座煉油廠和俄軍一處無人機基地。（央視新聞）
+
+---
+
+### 2026-12-20 07:04:39  #宏觀 #焦點
+
+今天《人民日報》頭版的主要內容有：
+1、一個負責任大國自信站在世界舞臺中央
+2、不斷推動農業農村現代化邁出堅實步伐——習近平總書記重要指示激勵廣大幹部群眾錨定目標、實幹興農
+3、內蒙古呼和浩特市回民區創新機制——提醒單督辦單 推動好作風落到日常
+4、居民自籌 政府引導 金融支援 紹興越城區探索老舊小區自主更新
+5、C919新開上海至澳門航線
+
+---
+
+### 2026-12-20 06:57:10  #國際
+
+【大範圍風暴天氣將給全美多地帶來惡劣天氣】當地時間19日，據美國國家氣象局天氣預報中心預測，受大範圍風暴天氣影響，未來一週美國北部大平原、中西部北部及五大湖部分地區可能出現降雪，東南部、中大西洋沿岸及東北部地區可能遭遇強降雨和大風。23日左右，美國東部交通或因惡劣天氣受到嚴重影響，部分航班或將出現延誤或取消，屆時數百萬民眾的假期出行可能將受到影響。氣象專家警告稱，此次降雨和降雪的具體時間及強度目前仍存在不確定性，提醒民眾密切關注天氣變化。（央視新聞）
+
+---
+
+### 2026-12-20 06:42:03  #其他
+
+土耳其環境部長：一場震級5.7級的地震襲擊東部凡省馬拉迪耶地區，救援隊伍已進入待命狀態。
+
+---
+
+### 2026-12-20 06:41:41  #其他
+
+土耳其內政部長：災害管理局各小組及所有相關機構已在地震災區展開實地勘測工作。
+
+---
+
+### 2026-12-20 06:41:30  #其他
+
+土耳其內政部長：地震發生後迄今已記錄26次餘震，我們已收到27起報告。
+
+---
+
+### 2026-12-20 06:23:24  #國際
+
+【美國空軍學院附近發生槍擊案 致一名警察重傷】當地時間12月19日，位於科羅拉多州的美國空軍學院附近發生一起槍擊事件，造成一名警察受傷，另有一名嫌疑人死亡。當地警方表示，一名嫌疑人向警察開槍，隨後被警方擊中。被送往醫院後，嫌疑人死亡，受傷警察傷勢嚴重，但暫無生命危險。（央視新聞）
+
+---
+
+### 2026-12-20 06:20:27  #其他
+
+【法國多地爆發新一輪示威活動 數百人被捕】當地時間12月19日，法國多地爆發新一輪示威活動，部分示威者與警方發生衝突。當晚，法國內政部長努內茲表示，當天該國共有662人在示威活動中被警方逮捕。努內茲表示，當天多個大城市發生暴力事件，部分人員試圖闖入市中心，與執法人員發生激烈衝突。儘管安保形勢複雜，但並未發生重大安全事件。據法國內政部統計，當天全國共有約7.3萬人參加示威活動，抗議生活成本高企，其中巴黎約5500人。法國一工會組織則稱，全國參加示威的人數超過10萬人。（央視新聞）
+
+---
+
+### 2026-12-20 06:09:21  #其他
+
+【義大利羅馬一莊園多件藝術品遭破壞 預估損失超1100萬歐元】當地時間12月19日，調查人員稱，義大利首都羅馬的阿爾巴尼-托爾洛尼亞莊園內多件雕塑及其他藝術品遭到人為破壞，初步估計損失超過1100萬歐元。一名男性嫌疑人已被警方逮捕。據悉，該男子於18日晚進入莊園花園，損毀並塗汙多件雕塑，隨後試圖撬窗進入莊園建築內部。其作案動機尚不明確。（央視新聞）
+
+---
+
+### 2026-12-20 06:06:04  #其他
+
+中國地震臺網正式測定：12月20日05時36分在土耳其（北緯38.95度，東經43.75度）發生5.5級地震，震源深度10千米。
+
+---
+
+### 2026-12-20 06:05:25  #MKT News #Market Regions
+
+China Earthquake Networks Center (CENC): A magnitude 5.5 earthquake struck Turkey at 05:36 on Dec. 20 (38.95°N, 43.75°E), at a depth of 10 km.
+
+---
+
+### 2026-12-20 06:04:41  #MKT News #Market Regions #Emerging Markets
+
+【Drone strikes in western Sudan cause dozens of civilian casualties】A large-scale drone attack hit Nyala, capital of Sudan’s South Darfur state, on Dec. 19, killing and injuring dozens of civilians. Witnesses said a displacement camp and a market were struck. The camp attack killed 10 civilians and wounded six, while the market strike caused dozens of casualties.
+
+---
+
+### 2026-12-20 06:04:13  #其他
+
+【蘇丹西部遭無人機襲擊 造成數十人傷亡】當地時間12月19日，蘇丹西部南達爾富爾州首府尼亞拉市遭遇大規模無人機襲擊，造成數十名平民傷亡。（央視新聞）
+
+---
+
+### 2026-12-20 06:00:34  #其他
+
+中央氣象臺12月20日06時繼續釋出低溫黃色預警。
+
+---
+
+### 2026-12-20 05:56:09  #MKT News
+
+Israel's Channel 13 reports that 10 police officers were injured during protests on Ayalon Street in Tel Aviv.
+
+---
+
+### 2026-12-20 05:53:57  #國際
+
+【美軍在東太平洋打擊一艘所謂“販毒船”】據美國《華爾街日報》19日報道，美軍18日晚在東太平洋打擊一艘所謂“販毒船”，船上三名倖存者被附近一艘商船救起。 美軍南方司令部19日在社交媒體釋出訊息說，美軍“西半球聯合特遣部隊”18日對一艘在東太平洋“既定販毒路線上”的船隻實施打擊，三名“毒品恐怖分子”在打擊中倖存。美軍南方司令部隨後通知美國海岸警衛隊搜救倖存者。（新華社）
+
+---
+
+### 2026-12-20 05:42:06  #MKT News #Market Regions #Emerging Markets
+
+EMSC reports a magnitude 5.7 earthquake in Armenia.
+
+---
+
+### 2026-12-20 05:33:29  #國際
+
+內塔尼亞胡呼籲推翻艾森科特政府，特拉維夫抗議活動再次演變為暴力衝突。以色列前國家安全部長本-格維爾被一名女警察的水炮擊倒在地。
+
+---
+
+### 2026-12-20 05:32:08  #MKT News
+
+The Israeli prime minister is committed to further strengthening ties with the UAE and expanding security and civilian cooperation, including in investment, energy, water and technology, his office said.
+
+---
+
+### 2026-12-20 05:31:34  #MKT News
+
+Israel’s prime minister spoke with the UAE president tonight, thanking him for his congratulations on taking office. They discussed bilateral ties and ways to deepen cooperation.
+
+---
+
+### 2026-12-20 05:18:19  #MKT News
+
+U.S. Vice President Vance: There will be no amnesty for people living in the U.S. illegally, and no Republican administration will grant them legal status.
+
+---
+
+### 2026-12-20 04:58:29  #MKT News
+
+【Trump says White House transparency task force found more sensitive files, will accelerate declassification and release】Trump said a White House transparency task force had found more evidence that U.S. intelligence and law enforcement agencies were illegally weaponized against him and his supporters, as well as records concerning threats to U.S. elections, alleged cover-ups related to the pandemic, and government waste, fraud and abuse. The task force recently found highly sensitive files that should be made public, he said. A request pending at the National Archives concerns Obama’s role in what Trump called the “Russia hoax.” Trump said his legal team, led by Will Scharf, would work through the holidays to declassify the files and prepare them for release in the coming weeks. He also asked John Solomon and his team to continue working through Jan. 28, 2027, to complete their work.
+
+---
+
+### 2026-12-20 04:57:59  #國際
+
+【特朗普稱白宮透明度工作組發現“極其敏感”檔案，要求所羅門留任至2027年1月】美國總統特朗普表示，白宮政府透明度特別工作組持續揭露證據，證明情報與執法機構對他本人及其支持者實施了非法“武器化”，並涉及對選舉的威脅、新冠掩蓋以及政府內部的浪費、欺詐與濫用。他稱，該工作組最近找到了一些極其敏感、必須公之於眾的檔案。特朗普還稱，國家檔案館有一項重要請求待處理，涉及前總統奧巴馬在“通俄門騙局”中的作用。他表示，由其法律團隊負責人威爾·沙夫牽頭的團隊將在假期期間推進解密，爭取在未來幾周內準備釋出。為此，特朗普稱已要求約翰·所羅門及其團隊留任至2027年1月28日，以妥善完成相關工作。
+
+---
+
+### 2026-12-20 04:56:43  #國際
+
+美國總統特朗普：法律團隊正努力爭取公佈“敏感”檔案。
+
+---
+
+### 2026-12-20 04:55:45  #MKT News
+
+Trump said he has asked John Solomon and his team to remain in their roles through Jan. 28, 2027.
+
+---
+
+### 2026-12-20 04:55:37  #國際
+
+特朗普：已要求約翰·所羅門及其團隊留任至2027年1月28日。
+
+---
+
+### 2026-12-20 04:55:12  #公司
+
+【葉門胡塞武裝對沙特吉達港等地發出襲擊警告】當地時間19日晚，葉門胡塞武裝發表宣告稱，沙特吉達港以及沙特在紅海沿岸的所有港口都將成為胡塞武裝的打擊目標，以回應沙特方面對葉門拉斯伊薩港的襲擊。宣告警告上述港口的工作人員、僱員以及附近人員立即撤離，並遠離相關區域。同時，呼籲所有航運公司立即將船舶撤出上述港口。（央視新聞）
+
+---
+
+### 2026-12-20 04:52:58  #MKT News #Commodities #Industrial Metals #Copper #AAL.L
+
+Anglo American will assess the impact on copper production and costs at Los Bronces.
+
+---
+
+### 2026-12-20 04:52:34  #MKT News #Commodities #Industrial Metals #AAL.L #Impact bearish
+
+Anglo American is deploying additional resources to contain emissions issues at its Los Bronces mine.
+
+---
+
+### 2026-12-20 04:52:18  #MKT News #Commodities #Industrial Metals #Market Regions #Emerging Markets #Copper #Impact bullish #AAL.L #Impact bearish
+
+Anglo American has suspended operations at Chile’s Los Bronces copper mine for 10 days amid severe operating conditions caused by record snowfall and water levels.
+
+---
+
+### 2026-12-20 04:51:53  #國際
+
+土耳其外長：（就歐盟“歐洲製造”規則）我們已表達立場，認為土耳其不應受到歐洲這些新保護主義法律法規的影響。這實際上可能引發地緣戰略斷裂。
+
+---
+
+### 2026-12-20 04:41:55  #MKT News #Brent #Impact bullish #WTI #XAUUSD
+
+【Saudi-led coalition says it struck Houthi-controlled port in Yemen】The Saudi-led coalition struck Yemen’s Houthi-controlled Ras Isa port and acted against three ships it said were smuggling critical resources to the port, coalition spokesman Turki al-Maliki said. The vessels entered Yemeni territorial waters without authorization, violating the UN Verification and Inspection Mechanism, he said, adding that the coalition would act against any unauthorized vessels entering Yemeni ports. Saudi-Houthi attacks and fighting between Houthi forces and Saudi-backed Yemeni government troops have recently intensified.
+
+---
+
+### 2026-12-20 04:40:09  #MKT News
+
+Saudi broadcaster Al Hadath reported that Israeli police used water cannon and stun grenades to disperse protesters blocking Tel Aviv’s Ayalon Highway. Six police officers were injured.
+
+---
+
+### 2026-12-20 04:20:41  #MKT News
+
+UAE President congratulated Eisenkot on becoming Israel’s new prime minister during a phone call, the Emirates News Agency reported.
+
+---
+
+### 2026-12-20 04:19:35  #國際
+
+阿聯酋總統祝賀艾森科特出任以色列新任總理。
+
+---
+
+### 2026-12-20 04:18:39  #國際
+
+阿聯酋總統與以色列總理在電話中討論雙邊關係。
+
+---
+
+### 2026-12-20 04:18:30  #MKT News
+
+The UAE president and Israeli prime minister discussed bilateral ties in a phone call, the UAE state news agency reported.
+
+---
+
+### 2026-12-20 04:18:03  #MKT News
+
+UAE President speaks by phone with Israel’s new Prime Minister Eisenkot, the Emirates News Agency reports.
+
+---
+
+### 2026-12-20 04:17:52  #國際
+
+阿聯酋總統與以色列新任總理艾森科特通電話。
+
+---
+
+### 2026-12-20 04:16:13  #其他
+
+訊息人士：巴西燃料分銷商Raízen將於下週初公佈負責其分銷部門出售業務的銀行。
+
+---
+
+### 2026-12-20 04:15:48  #公司 #觀點
+
+訊息人士：巴西燃料分銷商Raizen擬聘請Moelis和花旗集團負責其燃料分銷部門的出售事宜。
+
+---
+
+### 2026-12-20 04:09:18  #國際
+
+俄羅斯別爾哥羅德州行動指揮部：一架FPV無人機襲擊該州一輛汽車，造成一名平民死亡。
+
+---
+
+### 2026-12-20 04:06:52  #公司
+
+英美資源集團：此次停產涉及Los Bronces銅礦的運營。
+
+---
+
+### 2026-12-20 04:05:06  #公司
+
+英美資源集團：暫停智利銅礦的運營10天，與環境監管機構保持一致，致力於確保各項安全措施有效實施，將評估對銅產量和成本的影響。
+
+---
+
+### 2026-12-20 04:01:33  #其他
+
+約旦政府通訊大臣表示，約旦教堂致命襲擊案的兇手將於今晚被處決。
+
+---
+
+### 2026-12-20 04:00:24  #MKT News #Market Themes #The Trump Trade
+
+【Trump's 50% auto tariff threat pressures Canada's industry as deadline nears】The White House has remained largely silent on whether it will implement Trump's threat to impose 50% tariffs on Canadian cars and trucks, as the United States and Canada approach a possible new escalation on Jan. 1. Talks to ease trade tensions came close to a deal in August but collapsed shortly before a U.S.-set deadline, after which both sides raised tariffs. Trump later threatened to double the nominal tariff rate on Canadian-made vehicles to 50%, effective Jan. 1. Months of negotiations have yet to produce an agreement, and it remains unclear whether a deal can be reached in the next two weeks. Canadian Prime Minister Mark Carney said this week the sides were very close to an agreement and he expected to keep working through the holidays, though officials have made similar remarks before. U.S. Ambassador to Canada Pete Hoekstra urged Canada to take Trump's threat very seriously. U.S. Trade Representative Greer declined to clarify whether the tariffs would take effect on schedule.
+
+---
+
+### 2026-12-20 03:59:09  #國際
+
+美國副總統萬斯：共和黨人不能再對企業界如此輕易妥協。
+
+---
+
+### 2026-12-20 03:44:02  #其他
+
+沙特領導的聯軍：防空部隊攔截並摧毀了一架胡塞民兵向利雅得地區發射的無人機。
+
+---
+
+### 2026-12-20 03:43:18  #國際
+
+美國副總統萬斯：如果想想美國總統特朗普當選美國總統時所代表的意義，那不僅僅是政府的更迭，而是政權的更替。
+
+---
+
+### 2026-12-20 03:42:04  #MKT News
+
+The Saudi-led coalition said it intercepted and destroyed cruise missiles and drones launched by Yemen’s Houthi militia toward the Riyadh region.
+
+---
+
+### 2026-12-20 03:41:43  #其他
+
+沙特領導的聯軍：攔截並摧毀了葉門胡塞武裝向利雅得地區發射的巡航導彈。
+
+---
+
+### 2026-12-20 03:36:48  #MKT News
+
+Iraq's cabinet postponed a vote on the Kurdistan Region's budget allocation until Saturday.
+
+---
+
+### 2026-12-20 03:16:15  #其他
+
+【法媒：法總統安全組車輛涉嫌撞死行人】據法國媒體19日報道，一輛載有兩名法國總統安全組成員的公務車18日晚涉嫌在巴黎以西的伊夫林省撞倒一名行人，致其死亡。該省檢方已就此展開調查。（新華社）
+
+---
+
+### 2026-12-20 03:14:23  #MKT News #Market Regions #Europe & UK
+
+【French media: Vehicle carrying presidential security detail members suspected of fatally striking pedestrian】A government vehicle carrying two members of French President Emmanuel Macron’s security detail allegedly struck and killed a pedestrian in Yvelines, west of Paris, on the evening of the 18th, French media reported on the 19th. Prosecutors have opened an investigation.
+
+---
+
+### 2026-12-20 03:04:58  #MKT News
+
+U.S. Southern Command said a joint task force under its command struck a vessel on a known drug-trafficking route in the eastern Pacific on Dec. 18. Verified intelligence indicated the vessel was actively involved in drug smuggling. Three narco-terrorists survived the strike. Southern Command immediately notified the U.S. Coast Guard to begin search-and-rescue operations for the survivors.
+
+---
+
+### 2026-12-20 03:02:20  #MKT News #Market Regions
+
+【U.S. intelligence reportedly blames Russian military intelligence for Serbian explosives factory blast】U.S. intelligence has assessed that Russia’s military intelligence agency, the GRU, was responsible for a major explosion at Serbia’s Prva Iskra explosives factory, the New York Times reported, citing U.S. officials and an allied intelligence official familiar with the investigation. The blast killed at least 14 people and injured more than 1,700. Serbian authorities have not publicly determined the cause but have not ruled out sabotage. If confirmed, Russian responsibility would mean Moscow attacked a nominal ally that has sought to balance ties between Russia and Ukraine during the war.
+
+---
+
+### 2026-12-20 03:01:58  #其他
+
+法國內政部：全國共有7.3萬名示威者上街，其中巴黎5500人；全國共逮捕370人，其中巴黎44人。
+
+---
+
+### 2026-12-20 02:55:54  #MKT News
+
+French Prime Minister Sébastien Lecornu said the Rioters Pay bill will be submitted to parliament in February next year. Public funds are limited and should support public services, not pay endlessly for damage caused by rioters; they should bear the costs themselves.
+
+---
+
+### 2026-12-20 02:55:32  #MKT News #Market Regions #Europe & UK
+
+French Prime Minister Sébastien Lecornu thanked police and gendarmes for protecting the public, saying they had clear instructions to prevent violence, arrest offenders and bring them before the courts. He said businesses must be able to operate and shoppers feel safe, particularly in the final days before Christmas.
+
+---
+
+### 2026-12-20 02:52:28  #MKT News #Important #Brent #Impact bullish #WTI
+
+A Houthi military spokesperson said Jeddah port and all Saudi ports on the Red Sea coast would be targeted in retaliation for a Saudi attack on Ras Isa port. The spokesperson urged port workers and people nearby to evacuate and called on shipping companies to withdraw their vessels immediately.
+
+---
+
+### 2026-12-20 02:51:44  #其他
+
+葉門胡塞武裝對沙烏地阿拉伯吉達港發出疏散警告。
+
+---
+
+### 2026-12-20 02:51:35  #其他 #焦點
+
+葉門胡塞武裝表示，為回應拉斯伊薩港遭襲，所有沙特紅海港口都可能成為打擊目標。
+
+---
+
+### 2026-12-20 02:51:27  #其他
+
+法國總理勒科爾尼：“暴徒買單”法案將於2月在議會辯論。公共資金緊張，它應當用於資助我們的公共服務，而不是無休止地修復暴徒造成的破壞。這些費用應由他們承擔。
+
+---
+
+### 2026-12-20 02:51:02  #其他
+
+法國總理勒科爾尼：商戶必須能夠正常經營，顧客必須能夠購物，尤其是在聖誕節前幾天，而不必擔心自身安全。
+
+---
+
+### 2026-12-20 02:50:52  #其他
+
+法國總理勒科爾尼：對執法人員下達的指示很明確，阻止暴力行為，逮捕肇事者並將其送上法庭。
+
+---
+
+### 2026-12-20 02:42:03  #MKT News
+
+The Wall Street Journal reports that the U.S. military struck a suspected drug-smuggling vessel off the coast of South America late Friday, with three people surviving.
+
+---
+
+### 2026-12-20 02:34:58  #國際
+
+當地時間週五晚間，美國軍方對南美洲沿海一艘疑似毒品船隻發動打擊，三人倖存。
+
+---
+
+### 2026-12-20 02:33:34  #MKT News
+
+【Russia ready to join next U.S.-Russia-Ukraine talks when conditions are right, deputy foreign minister says】Russia is ready to join the next round of trilateral talks with the United States and Ukraine when conditions are right, Deputy Foreign Minister Mikhail Galuzin said. Previous meetings had produced tangible results, particularly on humanitarian issues, but it was too early to discuss a date or venue. Galuzin said Russia remained open to dialogue with Europe.
+
+---
+
+### 2026-12-20 02:33:05  #國際
+
+【俄副外長：俄願在條件成熟時參加下輪俄美烏三方談判】當地時間12月19日，俄羅斯外交部官網刊登副外長加盧津接受專訪的文章。加盧津表示，俄方願意在條件成熟時參加下一輪烏克蘭問題俄美烏三方談判。他表示，此類會晤已取得實際成效，尤其是在人道主義方面，但現在討論會談時間和地點還為時尚早。加盧津表示，此前俄美烏三方談判時，歐洲方面以各種藉口試圖插手，但未能提出任何建設性建議。加盧津表示，俄方並未拒絕與歐洲對話，也未對整個歐洲關閉大門。 (央視新聞)
+
+---
+
+### 2026-12-20 02:22:21  #MKT News
+
+French foreign minister arrives in Israel, market sources say.
+
+---
+
+### 2026-12-20 02:16:45  #MKT News #Brent #Impact bullish
+
+A Saudi-led coalition spokesman said any vessel attempting to breach the UN Verification and Inspection Mechanism or deliberately enter Yemeni ports without authorization would face action.
+
+---
+
+### 2026-12-20 02:16:08  #MKT News
+
+A Saudi-led coalition spokesman said three vessels carrying strategic resources to Houthi-controlled Ras Isa port were intercepted after entering Yemeni territorial waters without authorization, in violation of the UN Verification and Inspection Mechanism.
+
+---
+
+### 2026-12-20 02:15:35  #其他
+
+沙特領導的聯軍：處置了三艘船隻，這些船隻正向處於胡塞武裝控制下的拉斯伊薩港運輸重要資源。這三艘船未經入境許可進入葉門領海，違反了聯合國核查與檢查機制。
+
+---
+
+### 2026-12-20 02:14:52  #其他
+
+沙特領導的聯軍：襲擊了胡塞武裝使用的葉門拉薩伊薩港。
+
+---
+
+### 2026-12-20 02:11:53  #國際
+
+美國總統特朗普在通話中對調查進展緩慢表達了不滿。
+
+---
+
+### 2026-12-20 02:10:20  #國際
+
+美國總統特朗普與司法部長布蘭奇就針對其對手的調查進行了30分鐘“激烈”通話。
+
+---
+
+### 2026-12-20 02:08:42  #國際
+
+烏克蘭武裝部隊襲擊了扎波羅熱地區“新俄羅斯”公路上的一輛班車，車上載有11名乘客，有3人受傷。
+
+---
+
+### 2026-12-20 02:06:32  #MKT News #Commodities #Energy #Brent #Impact bullish #WTI
+
+【Ukraine says it struck refinery in southern Russia】Ukraine’s General Staff said on social media that Ukrainian forces struck the Ilysky refinery in Russia’s Krasnodar region overnight on the 18th-19th, triggering several explosions and fires in Seversky district. The refinery is one of southern Russia’s largest, processing about 6.6 mln tonnes of oil a year and supplying fuel to Russian forces. Ukrainian forces also struck a drone hub in Primorsko-Akhtarsk, Krasnodar region, overnight, the General Staff said.
+
+---
+
+### 2026-12-20 02:02:26  #國際
+
+伊朗外長阿拉格齊：伊朗與美國之間已交換資訊，但目前沒有嚴肅的談判程序。
+
+---
+
+### 2026-12-20 02:02:00  #MKT News #Market Regions #Emerging Markets
+
+Iraqi Prime Minister’s Office: The prime minister chaired a cabinet meeting to conclude discussions on the draft 2027 federal budget, ahead of its approval and submission to parliament.
+
+---
+
+### 2026-12-20 02:01:20  #其他
+
+伊拉克總理辦公室：總理扎伊迪主持內閣會議，專門完成對2027財年聯邦預演算法草案的討論，為批准該草案並提交眾議院做準備。
+
+---
+
+### 2026-12-20 02:00:02  #MKT News #Market Themes #AI Revolution
+
+Anthropic: Some users are unable to sign in with Apple on the Claude iOS app. The issue is under investigation.
+
+---
+
+### 2026-12-20 01:59:55  #國際
+
+市場資訊：伊朗對峙可能使美國國防法案65年來首次受阻。
+
+---
+
+### 2026-12-20 01:59:49  #MKT News
+
+【Israeli PM launches policy review, prepares initial proposals on key issues for White House】Israel’s new Prime Minister Eisenkot will meet Trump for the first time at Mar-a-Lago on Tuesday, Axios reported. Eisenkot had hoped to meet in January to allow more time to prepare, but Trump wanted an earlier meeting. Trump’s advisers asked Eisenkot’s team for concrete proposals on key issues. An Israeli official said the prime minister had just launched a policy review and would present initial ideas.
+
+---
+
+### 2026-12-20 01:59:21  #其他
+
+Anthropic：正在調查Claude iOS應用中使用Apple登入的問題。
+
+---
+
+### 2026-12-20 01:59:16  #其他
+
+Anthropic：部分使用者無法在Claude iOS應用上透過Apple登入。
+
+---
+
+### 2026-12-20 01:56:37  #國際
+
+黎巴嫩衛生部：以色列對黎巴嫩南部傑津地區賈爾馬克鎮發動空襲，造成兩人死亡。
+
+---
+
+### 2026-12-20 01:47:24  #國際
+
+美國俄亥俄州最高法院維持對未成年人使用性別轉換藥物的禁令。
+
+---
+
+### 2026-12-20 01:32:39  #公司
+
+英美資源集團表示，在當局下令後，已暫停智利洛斯布朗塞斯銅礦的運營。
+
+---
+
+### 2026-12-20 01:32:06  #MKT News #Commodities #Industrial Metals #Copper #Impact bullish
+
+Anglo American said it has suspended operations at Chile’s Los Bronces copper mine following an order from authorities.
+
+---
+
+### 2026-12-20 01:25:44  #國際
+
+【烏方稱襲擊俄羅斯南部一處煉油廠】烏克蘭武裝部隊總參謀部19日在社交媒體發文說，18日晚至19日凌晨，烏軍襲擊了位於俄羅斯克拉斯諾達爾邊疆區的伊利斯基煉油廠。 烏軍總參謀部稱，過去一夜，伊利斯基煉油廠所在的謝韋爾斯基區發生多起爆炸和火災。該煉油廠是俄南部最大的煉油廠之一，每年加工石油約660萬噸，為俄羅斯軍隊供應燃料。（新華社）
+
+---
+
+### 2026-12-20 01:24:19  #國際
+
+市場資訊：美國正在研究迫使古巴政權更迭的方案，其中包括可能由美國情報部門主導的行動。
+
+---
+
+### 2026-12-20 01:20:59  #MKT News
+
+Pakistan's foreign minister said he discussed the outcomes of the Eurasian regional meeting and efforts to ease tensions in a call with Iranian Foreign Minister Abbas Araghchi.
+
+---
+
+### 2026-12-20 01:19:41  #MKT News #Market Regions #Emerging Markets
+
+Pakistan is committed to continuing to play a constructive role in supporting diplomatic efforts, the foreign minister said.
+
+---
+
+### 2026-12-20 01:15:37  #國際
+
+市場資訊：美國據稱將塞爾維亞工廠爆炸歸咎於俄羅斯間諜。
+
+---
+
+### 2026-12-20 01:10:10  #MKT News
+
+Pakistan’s foreign minister told Iranian Foreign Minister Araghchi in a call that diplomacy is the only path to lasting peace.
+
+---
+
+### 2026-12-20 01:09:39  #MKT News
+
+【Israeli airstrike in southern Gaza kills at least 3】Gaza health authorities said an Israeli airstrike in the Mawasi area of Khan Younis in southern Gaza on the evening of the 19th killed at least three Palestinians and wounded several others. Israel had no immediate comment.
+
+---
+
+### 2026-12-20 01:08:49  #國際
+
+【以軍空襲加沙地帶南部 致至少3人死亡】據加沙地帶醫療部門當地時間19日訊息，以色列軍隊當天傍晚空襲加沙地帶南部汗尤尼斯馬瓦西地區，造成至少3名巴勒斯坦人死亡、另有多人受傷。以色列方面對此暫無回應。（央視新聞）
+
+---
+
+### 2026-12-20 01:07:48  #國際
+
+巴基斯坦外交部：外交部長在與伊朗外長阿拉格齊通話時強調，外交是實現持久和平的唯一途徑。
+
+---
+
+### 2026-12-20 01:02:19  #國際
+
+美國國務卿魯比奧：數千名以難民身份來美但尚未獲得永久居民身份的索馬利亞公民可能被驅逐出境，他們對美國構成威脅。
+
+---
+
+### 2026-12-20 00:58:33  #其他
+
+馬斯克旗下星鏈將於2027年開始向家庭和企業提供接近1000 Mbps的網際網路速度。此次升級將依託新一代V3衛星，SpaceX已開始用星艦發射這些衛星。
+
+---
+
+### 2026-12-20 00:53:13  #MKT News
+
+【Houthis say Saudi Arabia carried out 130 airstrikes in 24 hours across seven regions, including Sanaa】A Houthi military spokesman said Saudi warplanes carried out 130 airstrikes in the past 24 hours, hitting civilian targets in Sanaa and six other regions: Al Jawf, Taiz, Saada, Lahij, Hajjah and Hudaydah. The strikes were conducted by F-15 and Typhoon jets flying from Khamis Mushait and Taif air bases, the spokesman said, adding that dozens of people were killed or injured, most of them women and children. Saudi and U.S. air and missile strikes on Yemen have totaled 8,430 since the Saudi military escalation began, the statement said.
+
+---
+
+### 2026-12-20 00:50:41  #國際
+
+胡塞武裝稱，過去24小時內，沙特空軍使用從哈米斯穆謝特和塔伊夫空軍基地起飛的F-15和颱風戰機，對首都薩那以及焦夫省、塔伊茲省、薩達省、拉赫季省、哈傑省和荷臺達省的民用目標實施了130次空襲，造成數十人死亡和受傷，其中大多數是婦女和兒童。胡塞武裝稱，自針對葉門的軍事行動升級以來，沙特和美國發動的空襲和導彈襲擊總數已達8430次。
+
+---
+
+### 2026-12-20 00:49:00  #MKT News #Commodities #Industrial Metals #Copper #Impact bullish #AAL.L #Impact bearish
+
+【Chile orders 10-day shutdown of Anglo American copper mine】Chile’s environmental regulator ordered Anglo American’s Los Bronces copper mine to shut for 10 days after repeated leaks contaminated drinking water in Santiago, adding to concerns over global copper supply. The latest spill involved acidic, heavy-metal-laden leachate flowing into a tributary of the Mapocho River. Anglo American blamed unusually rapid Andean snowmelt during El Niño for straining its pollution-control systems. The mine produced about 165,000 tonnes of copper last year.
+
+---
+
+### 2026-12-20 00:45:38  #公司 #國際
+
+美國商務部將數十家外國公司列入黑名單。
+
+---
+
+### 2026-12-20 00:44:44  #MKT News
+
+Iranian Foreign Minister Araghchi spoke by phone with Pakistan’s deputy prime minister and foreign minister this afternoon, discussing bilateral issues and the latest regional developments, Iranian media reported.
+
+---
+
+### 2026-12-20 00:38:43  #國際
+
+伊朗外長阿拉格齊週六下午與巴基斯坦副總理兼外長穆罕默德·伊沙克·達爾通電話，討論多項雙邊議題及地區最新局勢。
+
+---
+
+### 2026-12-20 00:38:21  #MKT News #Market Regions #Europe & UK
+
+Spanish media reported that Storm Diane disrupted national rail services, with trains between Madrid and Andalusia halted again just two days after service resumed.
+
+---
+
+### 2026-12-20 00:37:45  #其他
+
+西班牙：風暴黛安造成西班牙國家鐵路運營受阻，並導致馬德里與安達盧西亞之間的線路在恢復通車兩天後再次停運。
+
+---
+
+### 2026-12-20 00:32:35  #MKT News
+
+【Musk: Starlink set for bandwidth upgrade】SpaceX Starlink Senior Vice President and XAI President Michael Nicolls said Starlink will begin offering near-gigabit speeds to consumers and businesses from 2027, enabled by higher-capacity V3 satellites being launched on Starship. Elon Musk reposted the announcement, saying a bandwidth upgrade is coming soon.
+
+---
+
+### 2026-12-20 00:26:40  #MKT News #Market Regions #Europe & UK #Brent #Impact bullish
+
+Croatia’s foreign minister strongly condemned drone attacks on civilian vessels in the Black Sea, expressing full solidarity with Romania and its foreign minister. He said freedom of navigation and civilian safety must be protected, and the EU stood united in opposing the attacks.
+
+---
+
+### 2026-12-20 00:24:52  #其他
+
+馬斯克：Starlink將進行頻寬升級。
+
+---
+
+### 2026-12-20 00:24:45  #MKT News #Market Regions #Emerging Markets
+
+【Clashes between Bangladesh security forces and Hasina supporters kill five】Bangladesh security forces clashed with supporters of former Prime Minister Sheikh Hasina in central Bangladesh on the 19th, killing five and injuring more than 50, local media reported.
+
+---
+
+### 2026-12-20 00:09:43  #國際
+
+市場資訊：美國歡迎日本透過修訂後的三份戰略檔案，稱讚賞日本在防務上承擔更多責任。
+
+---
+
+### 2026-12-20 00:08:36  #MKT News #Commodities #Industrial Metals #Copper #Impact bullish
+
+One of Chile’s largest copper mines has suspended operations following a pollution leak, market sources say.
+
+---
+
+### 2026-12-20 00:04:40  #MKT News #Market Regions #Emerging Markets
+
+Clashes in Gopalganj and Madaripur, Bangladesh, killed five people and injured more than 50, local police and doctors said.
+
+---
+
+### 2026-12-20 00:03:52  #公司
+
+【智利勒令英美資源集團旗下銅礦停產10天 加劇全球銅供應擔憂】英美資源集團旗下位於智利的Los Bronces銅礦在接連發生洩漏事故、導致首都聖地亞哥飲用水受到汙染後，被勒令停產10天。該國環境監管機構此次下達的停產令進一步加劇了市場對全球銅供應的擔憂。智利環境監管機構SMA週六表示，位於聖地亞哥附近山區的Los Bronces銅礦最新發生的洩漏事故導致含有大量金屬的酸性浸出液流入馬波喬河的一條支流。總部位於英國的英美資源將這些事故歸咎於厄爾尼諾天氣現象期間安第斯山脈積雪異常迅速地融化，給其防洩漏系統帶來了壓力。英美資源和智利國家銅業公司正致力於透過整合Los Bronces銅礦與相鄰的Andina銅礦來提高產量。Los Bronces去年的銅產量約為16.5萬噸。
+
+---
+
+### 2026-12-19 23:58:04  #其他
+
+孟加拉國戈帕爾甘傑和馬達里布林發生衝突，5人死亡，另有50餘人受傷。
+
+---
+
+### 2026-12-19 23:56:00  #國際
+
+特朗普政府擬向以色列出售近70億美元武器。
+
+---
+
+### 2026-12-19 23:47:14  #國際
+
+美國國土安全部長：已終止針對索馬利亞人的臨時保護身份計劃，以優先保障國家安全。
+
+---
+
+### 2026-12-19 23:47:06  #國際
+
+美國國土安全部長：我們正採取措施，開始遣返所有獲得難民身份的索馬利亞人。
+
+---
+
+### 2026-12-19 23:46:27  #其他
+
+孟加拉國安全部隊與前領導人哈西娜的支持者發生衝突，造成5人死亡、數十人受傷。
+
+---
+
+### 2026-12-19 23:45:46  #國際
+
+【伊朗稱霍爾木茲海峽東部兩艘“違規”油輪爆炸，涉事油輪增至四艘】伊朗革命衛隊海軍公共關係部表示，過去數小時內，兩艘違規油輪在霍爾木茲海峽東部以船對船（STS）方式轉運原油時發生爆炸並起火。包括這兩艘船在內，自當天上午以來在霍爾木茲海峽內發生爆炸的違規油輪已達四艘。
+
+---
+
+### 2026-12-19 23:39:01  #公司
+
+英美資源集團的智利銅礦因再度洩漏汙染飲用水被令停產10天。
+
+---
+
+### 2026-12-19 23:32:07  #其他
+
+智利政府表示，一處大型銅礦因汙染洩漏暫停作業。
+
+---
+
+### 2026-12-19 23:28:32  #MKT News #Market Regions #Europe & UK
+
+Riots broke out again in France, with police using tear gas and water cannons during clashes.
+
+---
+
+### 2026-12-19 23:23:33  #宏觀 #國際
+
+美國國務院發言人：華盛頓對以色列安全的承諾堅定不移。
+
+---
+
+### 2026-12-19 23:22:59  #國際
+
+【羅馬尼亞在黑海上空擊落無人機，貨船遇襲事件增多】羅馬尼亞國防部已證實，一架F-16戰鬥機週六擊落了一架進入該國黑海上空領空的無人機。此事發生之際，羅馬尼亞領海內及附近作業的商船接連遭到襲擊，安全擔憂日益加劇。羅馬尼亞總統將近期針對商船的襲擊歸咎於俄羅斯，引發外界對該地區海上安全威脅上升的擔憂。
+
+---
+
+### 2026-12-19 23:17:46  #國際
+
+以色列媒體：以色列國防軍今晚宣佈約旦河西岸進入高度戒備狀態，此前情報顯示有人策劃恐怖襲擊。
+
+---
+
+### 2026-12-19 23:17:27  #MKT News #Commodities #Energy #WTI #Impact bearish #Brent
+
+【Iraq courts U.S. oil majors as tensions with OPEC mount】Iraq is offering lucrative contracts to bring U.S. oil companies back to its major oilfields, aiming to boost state revenue and fund a pipeline that bypasses the Strait of Hormuz. Talks with Exxon Mobil and Chevron have accelerated in recent weeks, potentially bringing both back to Iraq, OPEC’s second-largest producer, less than three years after they left the country and the Kurdistan region. Iraq offers unusually low-cost, large-scale production and better returns than some previous contracts, said Raad Alkadiri, managing partner at political risk consultancy 3TEN32. Iraqi officials believe billions of dollars in U.S. investment would deepen Washington’s stake in Iraq’s stability and could help shield the country from U.S. punitive measures over its ties to Iran.
+
+---
+
+### 2026-12-19 23:17:03  #其他
+
+【葉門胡塞武裝稱襲擊沙特三座發電站】葉門胡塞武裝19日稱，該組織襲擊了沙烏地阿拉伯西南部賈贊地區的三座發電站，造成大面積破壞和停電。 胡塞武裝軍事發言人葉海亞·薩雷亞當日在該組織控制的馬西拉電視臺發表宣告說，襲擊目標為沙特塞卜亞、邁達亞和烏塞拉三地的發電站，襲擊“直接命中目標”。 薩雷亞在宣告中說，襲擊是為了報復沙特對葉門若干省份電力設施發動的空襲。（新華社）
+
+---
+
+### 2026-12-19 23:16:05  #國際
+
+【日本安保檔案修訂引發持續抗議】今天（12月19日），日本政府透過內閣會議修訂“安保三檔案”的第二天，大批日本民眾聚集在東京國會附近，抗議日本政府加速“再軍事化”。日本國會參議院議員吉良佳子表示，每一個人的聲音都蘊含著力量，只有靠大家發聲才能阻止政府荒唐的政治行徑。（CCTV國際時訊）
+
+---
+
+### 2026-12-19 23:12:53  #其他
+
+【胡塞武裝稱襲擊沙特吉贊地區三座電站】胡塞武裝週六稱，其襲擊了沙烏地阿拉伯西南部吉贊地區的三座電站。該組織稱，其中一處被襲設施位於邁達亞（Al Madaya），並稱這是其第二次打擊該地。沙特當局未立即證實最新報道的襲擊，損失程度尚不清楚。
+
+---
+
+### 2026-12-19 23:12:04  #其他
+
+羅馬尼亞國防部稱，F-16戰鬥機飛行員擊落一架侵犯該國領空的無人機。
+
+---
+
+### 2026-12-19 23:06:20  #國際
+
+羅馬尼亞總統：俄羅斯應對前一天在黑海針對三艘商船的無人機襲擊負責。
+
+---
+
+### 2026-12-19 23:05:10  #國際
+
+美國的銀行高管警告稱，駭客可能正準備透過人工智慧網路攻擊擾亂美國金融系統。
+
+---
+
+### 2026-12-19 23:04:48  #公司
+
+【聯域股份：公司植物照明業務快速放量 後續有望延續較好增長態勢】聯域股份近日接受機構調研時表示，受益於海外設施農業擴容、溫室與垂直農場持續建設，疊加存量種植設施高能效LED燈具更新改造需求釋放，公司植物照明業務快速放量，後續有望延續較好增長態勢。
+
+---
+
+### 2026-12-19 23:02:54  #國際
+
+以色列總理艾森科特：以色列軍隊將在加沙保持強大存在，直到哈馬斯的軍事和治理能力被瓦解。戰爭的最初目標仍未實現，以軍將在可預見的未來留在該地區。
+
+---
+
+### 2026-12-19 23:02:03  #其他
+
+SpaceX：火箭的完全快速可重複使用是人類迄今面臨的最艱鉅工程挑戰之一，攻克這一難題將為人類通往星辰開啟道路。
+
+---
+
+### 2026-12-19 23:00:50  #公司 #國際
+
+【伊拉克以石油資源吸引埃克森美孚雪佛龍，與歐佩克關係趨冷】伊拉克正提供利潤豐厚的新合同，以吸引美國石油公司重返其龐大的原油油田。伊拉克領導人稱，此舉將增加收入，並有助於為繞過霍爾木茲海峽的管道提供資金。這也可能加劇與歐佩克的緊張關係。近幾周，與埃克森美孚控股公司和雪佛龍的談判有所加快，這讓兩家公司在離開伊拉克和庫爾德地區不到三年後重返這個歐佩克第二大成員國的可能性上升。在特朗普政府的支援下，高管們認為，這些更為慷慨的合同是難得一遇的機會，他們多年來一直難以在伊拉克建立有利可圖的業務。對巴格達而言，這是提高該國長期停滯的石油產量、同時爭取在華盛頓具有重要影響力的公司投資的機會。
+
+---
+
+### 2026-12-19 22:58:26  #MKT News #Market Regions #Europe & UK
+
+Kallas: The EU is developing an emergency mechanism to coordinate responses and quickly support member states facing hostile acts that fall short of an armed attack. The bloc will also accelerate work on the Black Sea Maritime Security Center.
+
+---
+
+### 2026-12-19 22:57:53  #MKT News #Market Regions #Europe & UK
+
+EU foreign policy chief Kallas thanked Romanian rescue teams for their rapid lifesaving response and said the EU stood firmly with Romania.
+
+---
+
+### 2026-12-19 22:57:50  #其他
+
+葉門軍方表示，過去幾小時內，葉門武裝部隊在民眾抵抗力量支援下，擊退了胡塞民兵在塔伊茲市西北部防空前線發動的襲擊。經過激烈交火，胡塞民兵遭受人員傷亡和物資損失。與此同時，戰機在過去幾小時內實施了20次空襲，集中在塔伊茲市北部和西北部前線、薩比爾地區以及該市東西兩側前線。
+
+---
+
+### 2026-12-19 22:57:35  #MKT News #Market Regions #Europe & UK
+
+EU foreign policy chief Kallas said the bloc continues to call for a Black Sea ceasefire to secure grain export routes, accusing Russia of attacking shipping lanes critical to global food security.
+
+---
+
+### 2026-12-19 22:57:24  #MKT News #Market Regions #Europe & UK #XAUUSD #Impact bullish #EURUSD #Impact bearish #DAX
+
+EU foreign policy chief Kallas said Russia’s recent attacks on merchant ships in Romanian waters further show Moscow has no intention of ending the war.
+
+---
+
+### 2026-12-19 22:57:15  #公司
+
+市場資訊：在伊拉克與歐佩克關係趨冷之際，伊拉克正以豐厚的石油資源吸引埃克森美孚和雪佛龍等公司。
+
+---
+
+### 2026-12-19 22:57:02  #MKT News #Market Regions #Europe & UK
+
+【Zaluzhny weighs presidential run in Ukraine】Valerii Zaluzhny is preparing to challenge Zelenskiy for Ukraine’s presidency if conditions allow, a person familiar with the matter said, after abruptly resigning as ambassador to the U.K. on Friday. The former commander-in-chief remains popular in Ukraine and has stayed in close contact with U.S. envoy Steve Witkoff, the person said. Zelenskiy faces pressure from U.S. President Trump to hold elections, which Ukraine cannot conduct while the war continues.
+
+---
+
+### 2026-12-19 22:56:20  #國際
+
+歐盟外交與安全政策高階代表卡拉斯：俄羅斯最近在羅馬尼亞水域襲擊商船，進一步證明莫斯科無意結束戰爭。歐盟繼續呼籲黑海停火，以保障糧食出口安全通行。俄羅斯襲擊了對全球糧食安全至關重要的航運路線。
+
+---
+
+### 2026-12-19 22:50:25  #國際
+
+俄羅斯國防部稱，俄軍打擊了扎波羅熱的水電站大壩結構以及“懸索橋”和“拱橋”，還打擊了第聶伯羅彼得羅夫斯克州和沃倫州的兩座變電站。
+
+---
+
+### 2026-12-19 22:48:06  #MKT News
+
+Russian sources said Russian forces struck a suspension bridge and an arch bridge in Zaporizhzhia, a river-crossing viaduct at the Dnipro Hydroelectric Power Plant, and substations in Dnipropetrovsk and Volyn regions.
+
+---
+
+### 2026-12-19 22:46:24  #國際
+
+【烏克蘭前武裝部隊總司令辭去駐英大使職務 或有意競選總統】在辭去烏克蘭駐英國大使職務後，扎盧日內正準備在條件允許時挑戰烏克蘭總統澤連斯基。這位深受歡迎的前烏軍總司令於週五突然辭職，引發外界猜測，認為他希望在離開公眾視野兩年後提升自己的知名度。此舉將向澤連斯基發出挑戰，後者正面臨美國總統特朗普要求舉行選舉的壓力，而只要與俄羅斯的衝突還在持續，烏克蘭就無法舉行大選。扎盧日內尚未就自己的辭職決定發表評論，其與負責斡旋烏克蘭和俄羅斯談判的特朗普特使威特科夫保持著定期聯絡。兩人的會談是在華盛頓牽頭希望找到烏克蘭衝突解決方案的背景下進行的。扎盧日內於2024年出任駐英國大使，此前他與澤連斯基之間的矛盾導致其被解除武裝部隊總司令職務。
+
+---
+
+### 2026-12-19 22:43:48  #國際
+
+星鏈（Starlink）：Mini 2正式走向國際市場，現已面向所有客戶在英國、歐洲、澳大利亞和紐西蘭開放預訂。Mini 2支援電池供電或插電使用，機身小巧，凡膝上型電腦可至之處皆可攜帶。
+
+---
+
+### 2026-12-19 22:42:18  #國際
+
+美國能源部發布命令，要求明尼蘇達州一座燃煤電廠繼續執行。
+
+---
+
+### 2026-12-19 22:41:15  #MKT News #Important #WTI #Impact bullish #Brent
+
+Iran has banned all vessel traffic through the Strait of Hormuz until Sunday morning due to strong winds and rough seas, Iranian state media reported.
+
+---
+
+### 2026-12-19 22:41:02  #焦點 #國際
+
+伊朗：因強風和暴風雨天氣，禁止所有船隻透過霍爾木茲海峽，直至週日早晨。
+
+---
+
+### 2026-12-19 22:33:46  #MKT News #Commodities #Energy #Market Regions #Greater China
+
+【SPIC's Dec. 18 power generation hits record 2.43 bln kWh】State Power Investment Corp. (SPIC) said its coal-fired units' operating and load rates reached 90.69% and 70.37%, respectively, on Dec. 16, with daily generation at a record 1.401 bln kWh. Group-wide daily generation hit a record 2.43 bln kWh on Dec. 18. Cumulative heat supply since the start of the winter peak-demand period reached a record 58.67 mln GJ.
+
+---
+
+### 2026-12-19 22:32:43  #MKT News
+
+【Dreame withdraws from 2027 CES over difficulty adjusting exhibit space】Dreame confirmed on Dec. 19 that it would withdraw from 2027 CES, saying it only needed to showcase cleaning products but could not adjust its exhibit space, leaving cancellation as the only option.
+
+---
+
+### 2026-12-19 22:32:34  #公司
+
+【國家電投集團：12月18日集團全口徑日發電量達24.30億千瓦時 創歷史新高】國家電投集團訊息，國家電投集團全力保障迎峰度冬能源電力供應。12月16日，集團火電板塊煤電機組開機率、負荷率分別達90.69%和70.37%，日發電量達14.01億千瓦時，創歷史新高；12月18日，集團全口徑日發電量達24.30億千瓦時，創歷史新高；迎峰度冬以來，集團累計供熱量5867萬吉焦，再創歷史新高。
+
+---
+
+### 2026-12-19 22:27:44  #其他
+
+羅馬尼亞國防部表示，一名F-16戰鬥機飛行員擊落了一架侵入國家領空的無人機。
+
+---
+
+### 2026-12-19 22:27:40  #MKT News #Market Regions #Europe & UK
+
+Romanian Defence Ministry: F-16 fighter pilots shot down a drone that violated the country’s airspace.
+
+---
+
+### 2026-12-19 22:27:24  #國際
+
+【被指行為不端，劍橋大學校長暫停履行部分職責】英國劍橋大學12月19日說，因受到嚴重不當行為指控，校長克里斯·史密斯已被暫停履行部分職責。史密斯否認相關指控，並指責校方此舉是為了“轉移注意力”。英國《劍橋新聞》日報網站援引劍橋大學及其下屬彭布羅克學院的一份聯合宣告報道，其今年4月收到對史密斯在擔任彭布羅克學院院長期間的投訴，涉及教職工和學生之間的嚴重不當行為以及違反學院行為規範等。校方5月啟動獨立調查，並於10月收到調查結果。目前調查結果尚未正式公佈。劍橋大學表示，為確保程式公平，對此事暫不置評。（新華社）
+
+---
+
+### 2026-12-19 22:26:10  #其他
+
+【中國建成世界最大規模強流質子超導直線加速器】從中國科學院近代物理研究所獲悉，由該所承擔建設的國家重大科技基礎設施——加速器驅動嬗變研究裝置(CiADS)近日迎來里程碑節點，其超導直線加速器順利實現4K液氦低溫下真空全線貫通，標誌著世界上最大規模的強流質子超導直線加速器建成。CiADS超導直線加速器本次全線真空貫通，加速器所有超導加速單元、束流管道、配套泵組與測量裝置完成精準對接，整體達到超高真空低溫執行指標，是中國在大型超導加速器研製領域自主創新的又一標誌性成果。（中新網）
+
+---
+
+### 2026-12-19 22:25:59  #MKT News #Market Regions #Greater China
+
+【China completes world's largest high-intensity proton superconducting linear accelerator】The Chinese Academy of Sciences' Institute of Modern Physics said the superconducting linear accelerator at the Accelerator-Driven Transmutation Research Facility (CiADS), a major national science project, has achieved full-line vacuum integrity at 4K using liquid helium, marking its completion. The facility is the world's largest high-intensity proton superconducting linear accelerator.
+
+---
+
+### 2026-12-19 22:23:27  #行業 #公司 #觀點
+
+【北京人形稱對Astra沒那麼焦慮，明年有望實現具身智慧GPT時刻】臨近年底，OpenAI釋出的GPT-6.3 Astra再次在機器人領域引起激烈討論：通用大模型的能力最終是否會“吃掉”具身智慧。 這距離上一次GPT-6帶來的震動，僅僅過去三個多月。Astra的衝擊，也成為今年多家企業生態大會上的熱門話題。 12月19日，在北京人形機器人創新中心有限公司（下稱“北京人形”）全球生態夥伴大會上，該公司總經理熊友軍在接受採訪時表示，Astra展現了自主規劃和決策的能力，代表了一種新正規化，但部分指標測評效果也不太好，具身智慧企業要抓住資料、運動控制等優勢。 也因此，熊友軍稱：“沒有那麼焦慮。” 北京人形CTO唐劍則表示，雖然Astra給行業帶來了很大的壓力，但同時他們看到了具身智慧GPT時刻的曙光。他認為，2027年有望實現具身智慧的GPT時刻。（一財）
+
+---
+
+### 2026-12-19 22:21:07  #其他
+
+【廈門大學成立人工智慧學院】據廈門日報，廈門大學人工智慧學院12月19日正式成立。新成立的人工智慧學院下設人工智慧系、智慧交叉科學系、智慧工程系和人工智慧公共教學中心。廈門大學校長助理紀榮嶸出任人工智慧學院院長。院方介紹說，人工智慧學院有兩大方向，一是依託廈大現有及在建的高等級科研平臺和重大專項，用AI底座賦能本校優勢學科；二是“走出校園”，面向福建優勢產業，驅動“AI+產業”創新。
+
+---
+
+### 2026-12-19 22:20:58  #MKT News #Market Themes #AI Revolution
+
+【Xiamen University establishes School of Artificial Intelligence】Xiamen University formally established its School of Artificial Intelligence on Dec. 19, focusing on applying AI to the university’s strengths and advancing AI-industry innovation in Fujian.
+
+---
+
+### 2026-12-19 22:13:29  #MKT News
+
+Yemen’s Houthis say they have uncovered a spy network working for Saudi Arabia.
+
+---
+
+### 2026-12-19 22:12:44  #公司 #國際
+
+【美國財政部解除對六家公司及九艘油輪的制裁】美國財政部已解除對六家公司和九艘油輪的制裁。這些實體此前被指與一個走私網路有關，該網路涉嫌將伊朗石油偽裝成伊拉克原油進行走私。根據當地時間週五宣佈的決定，總部位於迪拜的“巴比倫航運公司”（Babylon Navigation DMCC）以及五家在馬紹爾群島註冊的公司，已被從美國財政部海外資產控制辦公室（OFAC）的制裁名單中移除。美國財政部並未就將這些實體和船隻移出制裁名單的具體原因作出解釋。這些制裁最初於2025年9月實施。此次最新決定將與巴比倫航運公司相關的全部九艘船隻從美國製裁名單中移除，標誌著華盛頓針對該網路所採取的限制措施發生了變化。
+
+---
+
+### 2026-12-19 22:12:36  #MKT News #Market Themes #The Trump Trade
+
+【Trump administration approves $6 bln arms sale to Israel despite Democratic opposition】The Trump administration approved a plan to sell about $6 bln in weapons to Israel despite efforts by congressional Democrats to block it, the Washington Post reported. Congress was formally notified on Friday. The package includes 60,000-pound-class heavy bombs and small-diameter bombs. Senator Jeanne Shaheen and Representative Gregory Meeks had previously used their authority to hold up the sales over Israel’s military operations in Gaza, Syria and Lebanon. The State Department said the purchases were needed to replenish Israeli stocks after years of operations across the Middle East and reaffirmed the United States’ “ironclad and unwavering” commitment to Israel’s security.
+
+---
+
+### 2026-12-19 22:04:26  #國際
+
+烏克蘭總統澤連斯基的競爭對手瓦列裡·扎盧日內據悉考慮競選總統。
+
+---
+
+### 2026-12-19 22:03:12  #公司
+
+【賴茅酒（臻信）新品正式登陸i茅臺】12月19日晚間，貴州茅臺旗下賴茅官微釋出訊息，53%vol 500ml賴茅酒（臻信）新品正式釋出。據瞭解，該產品已同步上線i茅臺以及賴茅抖音、天貓、京東等電商官方旗艦店，官方零售指導價為458元/瓶。
+
+---
+
+### 2026-12-19 22:02:38  #公司 #國際
+
+英美資源集團旗下智利銅礦在再次發生洩漏後面臨停產風險。
+
+---
+
+### 2026-12-19 22:02:16  #國際
+
+特朗普政府官員批准向以色列出售60億美元武器。
+
+---
+
+### 2026-12-19 22:01:52  #MKT News #Commodities #Energy #Brent #Impact bullish #WTI
+
+Yemen’s Houthi forces claimed attacks on several oil, gas and power facilities in Saudi Arabia, including sites in Riyadh, Jizan and the Eastern Province.
+
+---
+
+### 2026-12-19 22:01:32  #國際
+
+馬克龍：法國譴責昨天發生在羅馬尼亞近海的針對多艘商船的新一輪無人機襲擊。 我向受傷的海員和仍下落不明的船長家屬致以慰問，並向剛剛將此次襲擊歸咎於俄羅斯的羅馬尼亞當局表示聲援。 俄羅斯繼續選擇升級衝突，違反國際法。必須承認並保護航行自由。 我重申，我堅信特朗普總統宣佈的聖誕節和新年停火必須覆蓋12月23日至1月8日的整個期間，延伸至黑海，並最重要的是，為停戰以及就烏克蘭實現公正、持久和平的談判鋪平道路。
+
+---
+
+### 2026-12-19 22:00:02  #國際
+
+葉門胡塞武裝：我們的武裝部隊在吉贊地區開展了三次軍事行動，目標包括Aqaba營地、沙特第11旅營地，以及第二次遭到襲擊的Al-Mudaya發電站。造成了數十人傷亡，其中包括沙特士兵和軍官，並使目標發電站及營地遭受了嚴重破壞。
+
+---
+
+### 2026-12-19 21:58:20  #MKT News #Market Regions #Brent #Impact bullish #WTI
+
+Yemen’s Houthi movement said it had attacked the Al Madaya power plant in Saudi Arabia’s Jizan region for a second time. Saudi Arabia has not confirmed the claim.
+
+---
+
+### 2026-12-19 21:58:14  #其他
+
+葉門胡塞武裝稱，第二次襲擊了沙特吉贊地區的 Al Madaya 發電站；沙特方面尚未證實。
+
+---
+
+### 2026-12-19 21:55:24  #國際
+
+駭客組織聲稱從義大利律所Chiomenti竊取了資料。
+
+---
+
+### 2026-12-19 21:52:45  #其他
+
+李斌：蔚來全新ET5T釋出，整車購買27.88萬元起，電池租用17.08萬元起，現已開啟預訂。
+
+---
+
+### 2026-12-19 21:52:37  #MKT News #Market Themes #China EV Leaders #Market Regions #Greater China #NIO.N #Impact bullish
+
+NIO CEO William Li: The new ET5T has launched, with prices starting at 278,800 yuan for outright purchase or 170,800 yuan with battery rental. Preorders are open.
+
+---
+
+### 2026-12-19 21:45:44  #MKT News
+
+【Seven servicemen killed in fire at Russian military hospital】A fire at a military hospital in Volgograd killed seven servicemen, Russia’s Southern Military District said. The fire broke out at about 4 a.m. Moscow time in a separate wooden building housing a tuberculosis isolation ward. A preliminary investigation points to a short circuit. The fire has been extinguished.
+
+---
+
+### 2026-12-19 21:42:20  #行業 #公司 #觀點
+
+【中鋼協姜維：鋼鐵行業發展要堅持科技創新】12月19日，中鋼協副會長兼秘書長姜維在上海鋼聯大宗商品產業生態大會·2027鋼鐵市場展望暨“我的鋼鐵”年會上表示，今年以來，中鋼協重點統計鋼鐵企業庫存顯著高於去年同期，且處於四年來高位水平。姜維提到，去年行業自律初見成效，全行業還需響應號召，加強自律控產降庫存執行力度，及時總結經驗，以維持來之不易的成果。就行業長期發展，他建議，要堅持科技創新，提高效率，提升品質，降低成本；企業應根據市場需求主動調整產品結構；打造產業鏈生態圈；加強戰略定位建設；積極應對“雙碳”要求，組建專業團隊及時摸清“碳家底”；共同打造中國鋼鐵綠色認證體系；深化全球資源配置體系構建。“積極擁抱競爭，持續苦練內功，提高綜合競爭能力，是企業走出週期、向新發展的關鍵。”姜維表示。姜維介紹，“十四五”期間，國內鋼鐵表觀消費連續下降，鋼鐵需求結構持續變化。2025年，我國建築業用鋼佔比從58%的峰值降到49%，首次低於製造業用鋼。未來，“六張網”建設對內需拉動仍值得期待。（中證金牛座）
+
+---
+
+### 2026-12-19 21:40:57  #公司 #國際
+
+SpaceX：獵鷹9號的一級助推器已降落在“重力缺失”（A Shortfall of Gravitas）號無人回收船上。
+
+---
+
+### 2026-12-19 21:40:09  #MKT News #Market Regions #Greater China
+
+【Navigation warning: live-fire exercise in South China Sea】China’s Zhuhai Maritime Safety Administration warned that live-fire exercises will be held in parts of the South China Sea from 10 a.m. to 2 p.m. on Dec. 23, with entry prohibited.
+
+---
+
+### 2026-12-19 21:36:55  #MKT News #Market Regions #Emerging Markets
+
+Colombia’s Congress passed a tax reform bill, but major changes to the government’s initial proposal significantly watered it down.
+
+---
+
+### 2026-12-19 21:33:27  #其他
+
+【航行警告：南海海域實彈射擊】據中國海事局網站訊息，珠海海事局釋出航行警告，12月23日10時至14時，南海部分海域進行實彈射擊，禁止駛入。
+
+---
+
+### 2026-12-19 21:32:45  #國際
+
+哥倫比亞國會透過稅改法案，該法案因對政府原提案作出重大修改而有所弱化。
+
+---
+
+### 2026-12-19 21:31:06  #MKT News #Market Regions #Greater China
+
+China's 2026 New Year film season box office, including presales, topped 1.3 bln yuan as of Dec. 19, according to Beacon Professional.
+
+---
+
+### 2026-12-19 21:30:52  #MKT News #Market Regions #Greater China #Emerging Markets
+
+【China's Special Representative for Latin American Affairs Qiu Xiaoqi Meets Delegation of Latin American Regional Officials】On Dec. 17, 2026, Qiu Xiaoqi said China would work with regional organizations to implement the outcomes of the fourth ministerial meeting of the China-CELAC Forum and support development in Latin America and the Caribbean. The delegation said it was willing to deepen cooperation with China to advance regional integration, prosperity and stability.
+
+---
+
+### 2026-12-19 21:30:49  #其他
+
+【2026年賀歲檔總票房破13億元】據燈塔專業版，截至12月19日，2026年賀歲檔（11月27日—12月31日）檔期總票房（含預售）突破13億元。
+
+---
+
+### 2026-12-19 21:29:44  #國際
+
+葉門胡塞武裝宣佈破獲一個效力於沙特情報機構的間諜組織。
+
+---
+
+### 2026-12-19 21:25:26  #MKT News #Commodities #Energy #Brent #Impact mixed
+
+Ukraine's General Staff said Ukrainian forces struck the Ilsky oil refinery in Russia's Krasnodar region.
+
+---
+
+### 2026-12-19 21:16:11  #其他
+
+葉門胡塞武裝19日稱，該組織襲擊了沙烏地阿拉伯賈贊地區的三座發電站，“造成了大面積的破壞和停電”。（新華社）
+
+---
+
+### 2026-12-19 21:15:16  #國際
+
+以色列軍方稱週五在黎巴嫩南部擊斃兩名真主黨成員。
+
+---
+
+### 2026-12-19 21:14:15  #其他 #國際
+
+葉門武裝部隊：在焦夫省（Al Jawf Governorate）利用火炮和無人機，針對胡塞武裝的集結與動向實施了打擊。
+
+---
+
+### 2026-12-19 21:13:24  #國際
+
+【莫斯科市中心一餐廳火災致9人受傷】據俄羅斯媒體19日報道，莫斯科市中心一餐廳當天發生火災，已致9人受傷。 報道說，火災發生在莫斯科市中心的巴特勒餐廳，過火面積達620平方米。事發時現場有138人，包括66名兒童。俄新社援引訊息人士的話報道說，火災是由窗簾起火引發的，隨後導致部分屋頂坍塌，現場濃煙滾滾。（新華社）
+
+---
+
+### 2026-12-19 21:11:56  #MKT News #Market Regions #Greater China
+
+【Shanghai launches low-altitude safety platform to accelerate industry ecosystem development】Safety is a key prerequisite for scaling China’s low-altitude economy. Shanghai Pudong Software Park’s Sanlin campus opened a low-altitude safety collaboration platform on the 18th, moving its safety services toward regular, platform-based operations. The platform will bring together government, industry, academia, research, end users and investors to address safety governance as the sector moves from pilot projects to large-scale deployment. The park plans to use the platform to develop Sanlin into a model for integrated low-altitude economy development across the Yangtze River Delta, citing its concentration of full-chain industry players and capacity for R&D and test flights.
+
+---
+
+### 2026-12-19 21:09:04  #MKT News
+
+A fire at a restaurant in central Moscow on the 19th injured nine people, Russian media reported.
+
+---
+
+### 2026-12-19 21:08:34  #MKT News #Market Regions #Europe & UK #Brent #Impact bullish
+
+Romania's president says Russia has carried out drone attacks on vessels in the Black Sea.
+
+---
+
+### 2026-12-19 21:04:38  #國際
+
+【特朗普威脅將美軍撤出韓國，除非兩國達成協議】據美聯社12月18日報道，美國總統特朗普18日向韓國總統李在明發出警告：除非首爾與美國政府就貿易和軍費分攤達成協議，否則他可能會從朝鮮半島撤軍。特朗普早在首個任期內就曾發出過類似威脅，但這一次他的表態更為直白。他在公開講話中似乎將撤軍作為與韓國談判的籌碼，以期削減他所稱的900億美元貿易逆差。特朗普說：“多年來，他們實際上享受了免費的軍事保護，而美國卻揹負了鉅額逆差。所以我們必須把這筆賬算清楚。”他隨後補充道：“我們不能和一個既對我們保持貿易逆差、又讓我們包辦其防務的國家做生意。”李在明表示，韓國正朝著將國防開支提升至佔國內生產總值3.5%的目標邁進。（參考訊息）
+
+---
+
+### 2026-12-19 20:53:14  #MKT News #Market Themes #AI Revolution #Market Regions #Greater China
+
+【China outlines practical support for World Artificial Intelligence Cooperation Organization】China will support the World Artificial Intelligence Cooperation Organization with policy exchanges, help members deploy and train sovereign large language models and build high-quality datasets and an open-source AI ecosystem, provide financing and aid, prioritize AI training places, roll out its Mazu intelligent weather-warning system in member countries, and help them address AI security risks, Foreign Minister Wang Yi said at the organization’s council plenary in Shanghai on Dec. 19, 2026.
+
+---
+
+### 2026-12-19 20:52:32  #宏觀 #國際
+
+【王毅釋出中方支援世界人工智慧合作組織發展務實舉措】12月19日，中共中央政治局委員、外交部長王毅在上海出席世界人工智慧合作組織理事會全體會議時表示，作為東道國，中國政府將為合作組織開展工作提供全力支援。一是協助成員國就人工智慧發展戰略、政策法規等開展經驗交流。二是支援成員國部署、訓練主權大模型，建設高質量語料庫，共建人工智慧開源生態。三是為成員國人工智慧發展提供融資和援助。四是優先向成員國提供人工智慧專題研修培訓名額。五是推動氣象智慧預警方案“媽祖”優先在成員國落地應用。六是幫助成員國應對人工智慧帶來的安全風險並提供支援。（外交部）
+
+---
+
+### 2026-12-19 20:51:11  #國際
+
+俄羅斯聯邦偵查委員會表示，關於莫斯科市中心巴特勒餐廳火災的原因，將依據俄羅斯聯邦刑法中關於“提供不符合安全要求的服務”的條款進行調查。
+
+---
+
+### 2026-12-19 20:48:33  #MKT News #Commodities #Energy
+
+India's Eastern Coalfields Ltd. said eight more bodies were found underwater at a coal mine. Rescue teams are searching the site.
+
+---
+
+### 2026-12-19 20:48:23  #其他
+
+阿聯酋強烈譴責胡塞武裝針對沙烏地阿拉伯吉贊地區一座電力負荷分配站發動的襲擊。
+
+---
+
+### 2026-12-19 20:48:09  #國際
+
+俄羅斯一家軍隊醫院發生火災，造成7名俄羅斯士兵死亡。
+
+---
+
+### 2026-12-19 20:47:11  #國際
+
+印度煤礦救援人員正在尋找另外八名失蹤人員。
+
+---
+
+### 2026-12-19 20:46:29  #國際
+
+印度煤礦水下又發現八具遇難者遺體。
+
+---
+
+### 2026-12-19 20:40:52  #MKT News #Market Regions #Emerging Markets
+
+Yemen's Houthis said they attacked three power stations in Saudi Arabia's JIZAN region; Saudi Arabia has not confirmed the claim.
+
+---
+
+### 2026-12-19 20:40:46  #MKT News #Market Regions #Greater China #600050.SS #Impact bullish
+
+【China Unicom to step up computing capacity in 2027, adopt lighter operating model for asset-heavy infrastructure】China Unicom said it held its 2027 work meeting on Dec. 18-19 to review 2026 and set priorities for 2027. The company will continue to focus on four strategic areas and upgrade its corporate development framework. Priorities include expanding ubiquitous intelligent connectivity by strengthening the role of next-generation communications networks as intelligent conduits, and reinforcing the asset-intensive foundation of its computing network while improving asset utilization and boosting incremental contribution.
+
+---
+
+### 2026-12-19 20:39:52  #公司
+
+【中國聯通：2027年將強“算力” 推進重資產輕量化新運營】據中國聯通訊息，12月18日至19日，中國聯通召開2027年工作會議，總結2026年工作，部署2027年任務。會議明確，2027年將繼續錨定四大賽道，升級中國聯通企業發展圖譜體系。紮實做好九個方面工作，其中包括，守“連線”，拓展全域泛在智慧新空間，重點是強化新一代通訊網智慧管道形象，把連線做密、智慧做靈。強“算力”，推進重資產輕量化新運營，重點是強化算力網重資產底座形象，把重資產盤活、邊際貢獻做大。
+
+---
+
+### 2026-12-19 20:39:45  #國際
+
+胡塞武裝：我們的武裝部隊成功打擊了吉贊地區的薩比亞（Sabya）、穆迪（Al-Mudi）和阿西拉（Al-Asila）的發電站。此次打擊精準且直接，造成了嚴重破壞，並導致吉贊地區大範圍停電。此舉旨在回應沙特此前對葉門多個省份發電站的襲擊。
+
+---
+
+### 2026-12-19 20:38:46  #MKT News #Market Themes #AI Revolution #Market Regions #Greater China
+
+【China's first AI industry science association established in Hangzhou】China's first industry-focused science and technology association, dedicated to AI, was established in Hangzhou on Dec. 19. Its 47 initial members span computing power and chips, foundation models and platforms, machine vision and speech, industry applications, embodied AI and autonomous driving. The 17-member council covers the AI value chain. Alibaba Cloud Senior Vice President Li Jin was elected chair, with the association aiming to foster cross-sector innovation and bring more research into commercial use.
+
+---
+
+### 2026-12-19 20:36:54  #行業 #公司
+
+【人工智慧產業科協在杭州成立】12月19日，全國首個產業科協——人工智慧產業科協在杭州成立。 據悉，人工智慧產業科協首批成員單位有47家，覆蓋算力與晶片、基礎大模型與平臺、機器視覺與語音、行業應用、具身智慧與自動駕駛等領域。第一屆理事會由17家單位組成，覆蓋“算力—模型—應用—研究—資本”全產業鏈條，聘請潘雲鶴、陳純、陳十一三位院士擔任顧問。阿里雲智慧集團資深副總裁李津當選人工智慧產業科協理事長。（中新網）
+
+---
+
+### 2026-12-19 20:26:13  #公司
+
+SpaceX：已確認所有（亞馬遜） LF-04 衛星均成功部署。
+
+---
+
+### 2026-12-19 20:26:05  #MKT News #SPCX.O #Impact bullish
+
+SpaceX (SPCX.O) confirmed successful deployment of all satellites in the LF-04 series.
+
+---
+
+### 2026-12-19 20:25:05  #MKT News
+
+【Trump to meet Israel's new prime minister next week, with focus on joint Middle East policy for coming months】Trump and his national security team will meet Israel's new Prime Minister Eisenkot for the first time next week, with U.S. and Israeli officials saying the priority is to set a joint course of action in the Middle East for the coming months. Trump’s team and Eisenkot are disappointed that many conflicts along Israel’s borders remain unresolved after two years of cooperation with former Prime Minister Netanyahu. Trump also plans to coordinate on Iran, revive the stalled Gaza peace plan, restart frozen talks with Lebanon and Syria, and renew efforts to normalize Israeli-Saudi ties. His advisers see Israel’s political change as an opportunity for breakthroughs on these initiatives in the next six months.
+
+---
+
+### 2026-12-19 20:22:27  #國際
+
+據俄羅斯緊急情況部稱，目前尚無關於莫斯科市中心Butler餐廳火災造成人員死亡的資訊。
+
+---
+
+### 2026-12-19 20:21:47  #MKT News #Commodities #Energy
+
+South Korea plans to reduce its dependence on Middle Eastern energy imports over the long term, President Lee Jae-myung said. The share once exceeded 70%, fell to around 50% and later rebounded to about 60%; adjustments are ongoing.
+
+---
+
+### 2026-12-19 20:14:56  #宏觀 #焦點
+
+【12月19日《新聞聯播》主要內容】今天《新聞聯播》主要內容有： 1.不斷推動農業農村現代化邁出堅實步伐——習近平總書記對做好“三農”工作作出的重要指示引發熱烈反響； 2.李強主持召開國務院常務會議； 3.趙樂際對印度尼西亞進行正式友好訪問； 4.7400多萬畝高標準農田建設任務加快推進； 5.住房消費政策“組合拳”持續發力； 6.【黨旗在基層一線高高飄揚】風雪大別山 守護萬家暖； 7.國內聯播快訊： （1）前11個月全國一般公共預算收入保持平穩增長； （2）2027年全國碩士研究生招生考試今天開考； （3）前三季度全國分娩鎮痛專案醫保基金支出超11億元； （4）“法援志願行”開展各類法律志願服務1.7萬餘場； （5）四川盆地探明首個億噸級頁岩油田； （6）C919新開滬澳航線 全球首架空地互聯C919飛抵澳門； （7）旅法大熊貓“歡黎黎”“圓嘟嘟”平安抵達成都； （8）大型美食文旅節目《三餐四季》第四季今晚開播； 8.日本民眾集會反對政府修訂“安保三檔案”； 9.韓國召見日方外交人員 抗議日本新版安保檔案不當主張 俄羅斯批評日本謀求“再軍事化”； 10.國際聯播快訊： （1）法丹加強防務合作 俄關注北約北極動向； （2）八國外長呼籲保障黑海和中東航運安全； （3）聯黎部隊授權年底終止。
+
+---
+
+### 2026-12-19 20:12:40  #MKT News #Market Themes #China EV Leaders #Market Regions #Greater China #NIO.N #Impact bullish
+
+【Nio plans 1,000 additional battery-swap stations in 2027, Li Bin says】At NIO Day 2026, Li Bin said the rollout of its fifth-generation battery-swap stations is accelerating expansion of the network. Nio plans to build 1,000 more swap stations in 2027, expanding coverage in cities and along highways and extending the network to every county. As of Dec. 19, Nio had 10,097 charging and swap stations nationwide and had provided more than 240 mln charging and swap services, including 4,402 swap stations and more than 135 mln swaps. The network covers major highways and 1,493 counties and districts.
+
+---
+
+### 2026-12-19 20:11:22  #國際
+
+伊朗總統佩澤希齊揚：在軍事手段失效後，敵人正試圖透過經濟壓力迫使我們投降。敵人未能製造社會動盪，也未能破壞國家穩定。
+
+---
+
+### 2026-12-19 20:10:24  #國際
+
+據俄羅斯媒體19日報道，莫斯科市中心一餐廳當天發生火災，目前已致1人死亡，多人受傷。（新華社）
+
+---
+
+### 2026-12-19 20:03:38  #MKT News #Commodities #Energy #Brent #Impact bullish #WTI
+
+【NASA data indicate possible fire at southern Russian refinery】NASA satellite imagery showed a thermal anomaly at the Ilsky refinery in Russia’s Krasnodar region on Saturday, indicating a possible fire. Local officials reported a fire at an industrial facility after a drone attack, while Ukrainian media, citing local monitoring data, said the refinery may have been hit on Friday.
+
+---
+
+### 2026-12-19 20:01:39  #MKT News
+
+【After Republican midterm rout, Vance may outline future campaign vision to young conservatives】Vice President Vance is due to address a major gathering of young conservatives in Phoenix on Saturday, a key opportunity to present his vision to voters central to his potential 2028 presidential bid. He will speak at noon local time at AmericaFest, Turning Point USA’s annual conference. Republicans’ November midterm losses were partly driven by a sharp shift among Gen Z voters toward Democrats, a group that also forms a core audience for Turning Point USA events.
+
+---
+
+### 2026-12-19 20:01:34  #行業 #其他
+
+【遊戲產業人士：AI正創造遊戲氾濫時代，資本不再是核心壁壘】遊戲產業人士認為，人工智慧生成遊戲素材質量越來越高、價格越來越便宜，正在創造一個遊戲氾濫的時代，劣幣驅逐良幣的跡象已經出現；資本不再是遊戲產業的核心壁壘，也沒人能保證投資累積的遊戲資產不會被新模型“斬殺”。（第一財經）
+
+---
+
+### 2026-12-19 20:00:34  #MKT News #Commodities #Precious Metals #XAUUSD
+
+The Wall Street Journal: A UAE business partner of the Trump family is accused of getting a “fast track” in the race for Venezuela’s gold mines.
+
+---
+
+### 2026-12-19 20:00:03  #市場
+
+本週大盤主力資金累計淨流入-684.07億元，通訊裝置、消費電子板塊淨流入居前，個股中際旭創、長鑫科技淨流入最多。
+
+---
+
+### 2026-12-19 19:57:27  #公司
+
+【李斌：蔚來充換電站已達10097座，2027年目標新增1000座換電站】在今日的蔚來NIO Day 2026上，蔚來創始人、董事長、CEO李斌發表演講。李斌透露，目前蔚來充換電站已達10097座，充換電次數240952038；其中換電站4402座，換電次數135019219。他還宣佈，2027年目標新增1000座蔚來換電站。（新浪科技）
+
+---
+
+### 2026-12-19 19:56:30  #國際
+
+加沙衛生部門：自以色列對加沙地帶發動襲擊以來，死亡人數已達 74,933 人，另有 176,638 人受傷。
+
+---
+
+### 2026-12-19 19:54:19  #MKT News #Market Regions #Greater China
+
+【Beijing Humanoid unveils mass-production Tianyi 3.0 wheeled humanoid robot】Beijing Humanoid unveiled the Tianyi 3.0, a mass-production general-purpose wheeled humanoid robot, on Dec. 19. It is designed for industrial manufacturing, logistics and warehousing, power inspection and research, with a focus on reliability, manipulation capability, ease of deployment and scalable delivery.
+
+---
+
+### 2026-12-19 19:53:52  #MKT News #Market Regions #Wall Street (US) #9992.HK #Impact bullish
+
+【Pop Mart opens first U.S. flagship on Fifth Avenue, investor Duan Yongping attends】Pop Mart opened its first U.S. flagship on Fifth Avenue in New York on Dec. 18, with investor Duan Yongping and founder Wang Ning attending the ribbon-cutting. The company has more than 100 U.S. stores and plans to open two more New York flagships in Times Square and SoHo in early 2027, as well as expand into Los Angeles, Chicago and Las Vegas.
+
+---
+
+### 2026-12-19 19:53:49  #公司
+
+【法國賽峰集團一工廠發生火災 火勢已被控制】據法國方面19日訊息，法國賽峰集團位於該國東部下萊茵省的一處廠區當天發生火災，已造成4人輕傷。下萊茵省政府當天釋出公告說，火災發生於當地時間7時50分許，事發廠區屬高風險工業設施。通往廠區的道路交通已中斷。據悉，70多名消防員和35輛消防車趕赴現場全力撲救。目前，火勢已被控制。
+
+---
+
+### 2026-12-19 19:52:53  #MKT News #Market Themes #AI Revolution #Market Regions #Greater China
+
+【Beijing Humanoid launches five-year plan with 3 bln yuan in ecosystem resources】Beijing Humanoid said on Dec. 19 it will commit 3 bln yuan in ecosystem resources over five years under its Symbiosis Plan. Measures include 1,000 humanoid robots for academic collaboration, 100,000 GPU hours, awards and grants worth tens of millions of yuan, 100 mln yuan in support for flagship projects and developer courses. The company said the plan aims to lower innovation barriers and accelerate the large-scale deployment of embodied AI.
+
+---
+
+### 2026-12-19 19:52:15  #國際
+
+以色列國防部長：繼續在整個約旦河西岸開展攻勢行動、實施逮捕並加強防禦。
+
+---
+
+### 2026-12-19 19:50:25  #國際
+
+以色列國防部長和以色列國家安全總局宣佈，將約旦河西岸的警戒範圍縮小至特定地理區域。
+
+---
+
+### 2026-12-19 19:49:50  #MKT News #Market Regions #Greater China #600875.SS #Impact bullish
+
+【Jiangsu, Dongfang Electric Group deepen strategic cooperation】Jiangsu and China’s Dongfang Electric Group signed a strategic cooperation framework agreement on Dec. 18, targeting collaboration in advanced power equipment, new energy and marine engineering equipment.
+
+---
+
+### 2026-12-19 19:48:34  #其他
+
+【北京人形釋出最新款輪式人形機器人天軼 3.0】“萬物・生” 大會現場，北京人形正式釋出最新款的量產級通用輪式人形機器人——天軼 3.0 。據介紹，其面向工業製造、物流倉儲、電力運檢、科研實驗等真實產業場景。
+
+---
+
+### 2026-12-19 19:47:56  #行業 #其他
+
+【北京人形機器人創新中心推出共生計劃 五年擬投入30億生態資源】在2026北京人形全球生態夥伴暨品牌煥新釋出會上，北京人形機器人創新中心總經理熊友軍釋出共生計劃與冠軍之約馬拉松聯隊招募計劃。共生計劃未來五年將投入30億元生態資源，覆蓋產業、學術、開發者、標準四大圈層，配套千臺本體學術共創、十萬GPU小時算力扶持、場景懸賞、億元標杆專案扶持等舉措；同時面向全球企業、高校、開發者招募聯合戰隊，依託人形機器人馬拉松賽事打磨運動控制、感知、動態平衡技術。
+
+---
+
+### 2026-12-19 19:47:44  #國際
+
+【臺輿論稱特朗普提中國臺灣並非口誤】當地時間12月18日，美國總統特朗普在海湖莊園表示，“我們不生產晶片，晶片是中國生產的，確切地說是在臺灣，是在中國生產的。目前Blackwell（英偉達AI晶片）架構是在中國生產的。”特朗普公開表態後，在島內引起高度關注。多家臺灣主流媒體以“特朗普將臺灣製造稱為中國製造”為題進行報道。有網友留言稱：“特朗普說得很清楚，臺灣製造就是中國製造。”“看他（特朗普）的原話意思很明顯，在臺灣生產就是在中國生產。”臺灣資深媒體人謝寒冰在島內政論節目上表示，特朗普受訪時一直不斷強調“晶片是在中國製造”，他在內心認為“臺灣就是中國一部分”。臺灣時事評論員楊永明認為，特朗普並非是口誤，他已經接受了中國大陸對於臺灣問題的立場。（中新網）
+
+---
+
+### 2026-12-19 19:45:45  #公司
+
+【海南自貿港免籤“朋友圈”擴容，出入境人員創歷史新高】記者從海口出入境邊防檢查總站獲悉，截至2026年12月17日，全島封關運作以來邊檢機關共檢查出入境人員316萬人次，同比增長18.3%，創歷史新高；其中免簽入境外籍旅客79萬人次，同比增長32.6%，佔入境外籍旅客的93.9%，來瓊旅遊和商貿人員佔比87.8%。國家移民管理局12月17日釋出公告，推出6項出入境政策措施，政策適用國家由61個增至81個。（新華社）
+
+---
+
+### 2026-12-19 19:44:31  #公司
+
+【江蘇與中國東方電氣集團深化戰略合作】據“江蘇新聞”訊息，12月18日，江蘇與中國東方電氣集團簽署戰略合作框架協議。江蘇省委書記信長星、省長劉小濤會見中國東方電氣集團董事長羅乾宜、總經理張彥軍。信長星說，希望雙方以此次簽約為新起點，聚焦新型電力裝備、新能源、船舶海工裝備等領域加強合作，攜手為建設製造強國貢獻更大力量。
+
+---
+
+### 2026-12-19 19:44:29  #宏觀 #國際
+
+【美國擬驅逐未獲永居身份的索馬利亞難民】美國國務院18日稱，居住在美國但沒有獲得永久居民身份的索馬利亞難民可能會被驅逐出境。美國國務院負責全球公共事務的助理國務卿迪倫·約翰遜在一份宣告中說，這一決定能讓國土安全部針對數千名尚未融入美國社會的索馬利亞人開展遣返行動。美國白宮在另一份宣告中說，這一決定將覆蓋4440多名以難民身份進入美國但未能獲得合法永久居民身份的索馬利亞人。約翰遜表示，此舉是為了打擊福利欺詐。他指責索馬利亞難民“不成比例地”領取聯邦福利，並將所得大筆款項寄到索馬利亞。（新華社）
+
+---
+
+### 2026-12-19 19:37:32  #其他
+
+莫斯科市中心一家餐廳的火災已造成一人死亡。
+
+---
+
+### 2026-12-19 19:37:01  #國際
+
+據俄羅斯莫斯科州緊急情況部訊息，莫斯科市中心發生火災後，包括兩名兒童在內的七人尋求了醫療救助。
+
+---
+
+### 2026-12-19 19:36:02  #公司 #國際
+
+【Anthropic將禁止在下一代Opus模型中進行大模型預訓練研究，馬斯克回應】Anthropic聯合創始人薩姆·麥坎德利什在社交平臺上發帖稱：“我們正在擴大對使用 Claude 開展 AI 研究的安全保障措施。從下一個 Opus 模型開始，我們將禁止用於大語言模型（LLM）預訓練的研究。這些攔截會有明確提示，被攔截的工作將在我們的應用中自動回退到較早的 Claude 模型。API 開發者可以選擇啟用這種回退。自 Fable 5.2 以來，我們還對訓練方式做了調整，放緩了我們公開發布的模型在 LLM 研究方面的進步速度。”他在帖子中承認，此舉恐怕不會受到歡迎。馬斯克在麥坎德利什的帖子下評論稱：“過去，這些“安全保障措施”的波及範圍實在太大，甚至連與Anthropic沒有直接競爭關係的AI或其他工作也受到了影響。例如，@TimSweeneyEpic 因為進行數學研究就被封號了！未來幾乎所有涉及軟體的事情也都會用到人工智慧；因此，如果管理不當，這項政策可能會對從事技術開發的人員產生負面影響。”
+
+---
+
+### 2026-12-19 19:30:32  #公司
+
+【海口市委書記範少軍會見華熙國際集團董事長趙燕】據海口日報訊息，12月19日，海口市委書記範少軍在海口會見華熙國際投資集團有限公司董事長趙燕一行。雙方圍繞聯動大健康產業佈局、深化五源河體育館市場化運營合作、匯入高規格演藝賽事資源、推動文商旅體融合發展等進行深入交流。雙方表示將在前期良好合作基礎上，充分發揮各自優勢，加快華熙LIVE模式本土化落地，助力海口打造“國際演藝之都”“體育賽事名城”，實現互利共贏。
+
+---
+
+### 2026-12-19 19:28:51  #MKT News #Commodities #Precious Metals #Market Regions #Greater China #XAUUSD #Impact bullish
+
+【Shenzhen’s Shuibei gold market sees year-end buying surge; bracelet nearly 10,000 yuan cheaper than early-year peak】Gold jewelry demand is picking up at Shenzhen’s Shuibei market ahead of year-end weddings and the Lunar New Year, as prices retreat from their highs. On Dec. 19, Shuibei quoted jewelry gold at 941 yuan/g, excluding workmanship fees, member gold bars at 831 yuan/g and buybacks at 773 yuan/g. Jewelry gold peaked at 1,400 yuan/g in late January, about 460 yuan/g above current levels. A plain 20-gram bracelet now costs about 19,000 yuan, down from a peak of roughly 28,000 yuan in early January.
+
+---
+
+### 2026-12-19 19:26:25  #其他
+
+【監管公佈券商利益衝突管理調研情況 包括跨境管理、創新業務等方面】中證協日前透過全行業問卷調研的形式摸底了當前券商利益衝突管理的情況。從調研情況來看，證券業存在五大問題值得關注：一是規則分散、概念不清，現行監管要求散落於資訊隔離、內控、廉潔從業、關聯交易等制度中，缺少場景化判斷與量化指引；二是識別、評估、處置缺乏統一標準，同類衝突處置輕重緩急不一，事後覆盤不足；三是創新協同業務場景複雜，FICC跨品種組合、衍生品結構化設計、財富投顧一體化等業務易引發適當性錯配、隱性利益輸送、跨業務資訊套利；四是跨境管理矛盾突出，標準過嚴易與當地法規衝突、過鬆則削弱約束；五是管理高度依賴人工，缺乏系統自動預警與精細化技術阻斷。
+
+---
+
+### 2026-12-19 19:20:54  #MKT News #Important #Market Themes #The Trump Trade #WTI #Impact bullish #Brent
+
+【U.S. senator: Will scrutinize how Trump drew U.S. into war with Iran】Sen. Chris Coons, the incoming chairman of the Senate Foreign Relations Committee, said one of his first priorities would be a rigorous review of how President Trump drew the United States into war with Iran. Coons said families he meets cite rising gasoline and food prices, blaming the war and the Trump administration’s tariffs. He called foreign policy a central issue in the election and said he expects the committee to hold hearings on the conflict’s origins, which he sees as an example of the administration’s failure to work with long-standing allies.
+
+---
+
+### 2026-12-19 19:17:41  #MKT News #Market Regions #Greater China #Emerging Markets
+
+【Wang Yi meets Kenyan foreign minister】Chinese Foreign Minister Wang Yi met Kenya’s Prime Cabinet Secretary and Foreign Minister Musalia Mudavadi in Shanghai on Dec. 19, 2026. Wang said China is a long-term strategic partner for Kenya and called for deeper alignment of development strategies, mutual support on core interests and greater use of zero-tariff measures to boost bilateral trade and investment. He also called for cooperation to develop the Mombasa-Nairobi Railway corridor and expand collaboration across sectors. China supports Kenya playing a larger role in international and regional affairs and is ready to strengthen multilateral cooperation with Nairobi, Wang said.
+
+---
+
+### 2026-12-19 19:16:18  #宏觀 #國際
+
+【王毅會見肯亞內閣首席部長兼外長穆達瓦迪】12月19日，中共中央政治局委員、外交部長王毅在上海會見來華出席世界人工智慧合作組織理事會全體會議的肯亞內閣首席部長兼外長穆達瓦迪。王毅表示，不久前習近平主席同魯託總統在二十國集團邁阿密峰會期間友好交流，為中肯關係發展指明方向，也體現了雙方的相互信任和深厚友誼。中方讚賞肯方積極支援和響應習近平主席提出的重大理念倡議，率先加入世界人工智慧合作組織。這個組織為全球南方量身訂製，旨在幫助發展中國家加強能力建設，確保各國無論大小都能趕上科技革命浪潮，助力各自發展振興，防止出現智慧鴻溝。中方願同肯方一道努力，推動合作組織儘早實體化執行，共同促進人工智慧安全、可靠、有序發展，始終受控於人、造福於民，將中肯人工智慧合作打造為中非合作的樣板。王毅說，中國是肯亞可以長期信賴的戰略伙伴。近年來中肯關係發展勢頭強勁。去年4月，兩國元首共同決定將雙邊關係定位提升為新時代中肯命運共同體。我們要以兩國元首重要共識為根本遵循，繼續在涉及彼此核心利益和重大關切問題上堅定相互支援，不斷深化發展戰略對接，發揮好“零關稅”舉措對雙邊貿易投資的牽引作用，攜手打造蒙內鐵路繁榮帶，推動兩國各領域合作邁上新臺階，共同實現現代化。中方支援肯方發揮聯合國四大總部之一所在地的獨特優勢，在國際和地區事務中發揮更大作用，願同肯方加強多邊協作，維護好中非和全球南方正當權益。（外交部）
+
+---
+
+### 2026-12-19 19:13:46  #國際
+
+美國宇航局衛星影象顯示，俄羅斯南部克拉斯諾達爾邊疆區的伊爾斯基煉油廠可能發生火災。此前當地政府報告稱，該地區一處未指明的工業設施在遭到無人機襲擊後發生火災。
+
+---
+
+### 2026-12-19 19:08:57  #國際
+
+以色列軍方決定結束約旦河西岸若干定居點的特殊警戒狀態。
+
+---
+
+### 2026-12-19 19:08:52  #國際
+
+莫斯科市中心一家餐館發生火災，當時餐館內正在舉辦兒童派對。據當地應急部門通報，二樓可能仍有人被困。
+
+---
+
+### 2026-12-19 19:00:34  #MKT News
+
+Senior U.S. lawmaker Chris Coons said he expects hearings on the origins of the Iran war early in the new Congress.
+
+---
+
+### 2026-12-19 18:59:50  #國際
+
+哈馬斯譴責以色列總理艾森科特 “公然無視”停火協議。
+
+---
+
+### 2026-12-19 18:58:51  #MKT News #Market Themes #AI Revolution #Market Regions #Greater China
+
+【Wang Yi calls for broader access to AI technologies and services】China's Foreign Minister Wang Yi said the World Artificial Intelligence Cooperation Organization began full operations on Dec. 19, 2026. He called for cooperation on open, fair and non-discriminatory AI governance aligned with the U.N. process, a U.N.-led rules framework, open-source development, stronger AI safety safeguards and wider access to AI technologies and services to help member states modernize.
+
+---
+
+### 2026-12-19 18:58:20  #宏觀 #國際
+
+【王毅出席世界人工智慧合作組織理事會全體會議】12月19日，中共中央政治局委員、外交部長王毅在上海出席世界人工智慧合作組織理事會全體會議並致辭。王毅表示，今年7月，習近平主席出席2026世界人工智慧大會暨人工智慧全球治理高階別會議，站在推動人類文明進步、增進各國共同福祉的高度，全面系統闡述中方在人工智慧問題上的理念主張，對我們認識和把握人工智慧發展規律具有極其重要的指導意義。王毅說，當前人工智慧發展突飛猛進，技術迭代日新月異，但全球治理碎片化問題仍較突出。各國應當以團結合作姿態擁抱人工智慧帶來的重大機遇，應對人工智慧伴生的各種風險。中方始終認為人工智慧應當以人為本、向上向善、普惠包容、安全可靠，積極落實《全球人工智慧治理倡議》，持續面向國際社會特別是全球南方國家提供公共產品。世界人工智慧合作組織是人工智慧領域建立的首個政府間國際組織，是中方推動共商共建共享全球治理的重大舉措，也是響應全球南方呼聲、彌合智慧鴻溝的實際行動。王毅表示，世界人工智慧合作組織今天正式投入實體化執行。各成員國要同心聚力、接續耕耘，為了我們共同的事業而不懈努力。一是讓和衷共濟成為新常態。合作組織要與聯合國框架內的人工智慧治理程序相輔相成，致力於打造開放、公平、公正、非歧視的人工智慧發展環境，支援最終形成聯合國主導、各方協商一致的規則體系。二是讓互利共贏成為主旋律。成員國要切實加強供需對接，取長補短，共建開源生態，打造一批接地氣、可觸達的務實合作成果。三是讓安全可控成為壓艙石。要加強技術監測、風險預警、應急響應，共同構築保障人工智慧安全的政策框架和技術護欄，避免無節制的發展和競爭。四是讓能力建設成為助推器。要把技術普惠擺在首要位置，促進人工智慧技術和服務的可及性，幫助各成員國追趕智慧浪潮，實現現代化轉型。王毅說，作為東道國，中國政府將為世界人工智慧合作組織開展工作提供全力支援。我們期待合作組織在上海發展壯大，成為世界各國增進互信、凝聚共識、深化合作、相互成就的平臺，為推動構建人類命運共同體作出新的貢獻。（外交部網站）
+
+---
+
+### 2026-12-19 18:56:45  #其他
+
+【廣東水利系統多舉措部署防禦工作 應對低溫冰凍天氣】受強冷空氣和西風槽共同影響，廣東19日起出現一次明顯大風降溫過程。據廣東省水利廳19日訊息，該廳已釋出關於做好全省水利行業低溫冰凍天氣災害防禦工作的通知。
+
+---
+
+### 2026-12-19 18:54:44  #MKT News #Market Regions #Greater China
+
+【AECC holds conference on building a modern aero-engine industry system】Aero Engine Corporation of China (AECC) held a conference on Dec. 18 to advance its “1+5+N” modern industry framework. Priorities include building an integrated supply chain for commercial propulsion, identifying development opportunities in civil gas turbines, expanding markets for general aviation engines, joining the large-aircraft supply chain, and extending advanced materials and manufacturing services into high-end industry. AECC also called for faster independent development and deployment of industrial software and deeper integration of AI into engine development and business operations.
+
+---
+
+### 2026-12-19 18:54:14  #其他
+
+【中國航發召開2026年航空發動機現代化產業體系建設大會】據中國航發訊息，12月18日，中國航發召開2026年航空發動機現代化產業體系建設大會。會議強調，要牢牢把握“1+5+N”現代化產業體系的重點任務，以新目標新任務牽引突圍破局。商用動力產業要堅持以客戶為中心，構建一體化產業鏈體系；民用燃機產業要站在服務國家戰略的高度統籌謀劃，找準未來開發場景；通航動力產業要提升市場營銷和客戶服務能力，打造爆款產品、打響品牌；系統機載產業要主動融入大飛機產業鏈，拓展新市場、新使用者；先進材料與製造服務業要大膽改革，拓展檢驗檢測、運維保障、技術服務等業務在高階工業領域的應用。在未來產業發展中，要推動工業軟體加快實現自主研發和推廣應用，促進人工智慧與型號研製、經營管理深度融合，培育新動能新優勢。
+
+---
+
+### 2026-12-19 18:52:26  #其他
+
+伊拉克安全部隊在巴格達多拉區一條原油管道上發現一起盜油事件。
+
+---
+
+### 2026-12-19 18:51:24  #國際
+
+伊朗國家天然氣公司負責人表示，在能源短缺加劇之際，伊朗已切斷對逾9.1萬棟別墅的天然氣供應。約60%的斷供發生在馬贊德蘭省、東亞塞拜然省和克爾曼省。
+
+---
+
+### 2026-12-19 18:46:36  #經濟數據 #中國
+
+【全國居民用電結束五連降】12月19日，國家能源局釋出2026年11月份全社會用電量資料：全社會用電量達到8720億千瓦時，同比增長4.3%，為下半年來最高增速。第一、二、三產業用電量分別同比增長2.5%、2.0%和11.7%。
+
+---
+
+### 2026-12-19 18:45:41  #其他
+
+【傳化華南基地正式投產】12月18日，佛山（三水）新材料產業園投運暨傳化華南基地投產儀式舉行。當地省市區相關部門負責人、行業協會與科研院所代表，以及巴斯夫等全球戰略合作伙伴與客戶代表到達現場。
+
+---
+
+### 2026-12-19 18:41:58  #MKT News #Market Themes #AI Revolution #Nasdaq100 #Impact bearish
+
+【U.S. Democrats to prioritize AI regulation in next Congress】Senate Democratic Leader Chuck Schumer said AI safeguards will be Democrats’ top priority in the next Congress, with legislation targeted within its first six months. Proposals under study would establish strong AI guardrails, curb data center expansion and lower electricity costs. Schumer said the measures could win bipartisan support, but Democrats would press ahead without Republican backing.
+
+---
+
+### 2026-12-19 18:38:36  #MKT News #Market Regions #Greater China #CSI300 #Impact bearish #SSE Composite #SZSE Component
+
+【37 A-share companies face share unlocks next week, totaling 39.2 bln yuan】Based on the latest closing prices, 37 A-share companies will see shares worth a combined 39.2 bln yuan become tradable next week. Youxun Corp. has the largest unlock, with 47 mln shares worth 7.014 bln yuan; Haikan Corp. ranks second, with 295 mln shares—mainly pre-IPO shares held by original shareholders—worth 5.621 bln yuan. Five companies have unlock ratios above 50%, led by Jiangtian Technology at 81.95%.
+
+---
+
+### 2026-12-19 18:36:32  #公司 #市場
+
+【下週將有37只個股解禁 合計解禁市值392億元】據統計，下週將有37只個股解禁，按照最新收盤價計算，合計解禁市值392億元。優迅股份的解禁規模最大，下週將有0.47億股上市流通，解禁市值達70.14億元。海看股份的解禁規模次之，下週將有2.95億股上市流通，解禁股主要為首發原股東限售股份，解禁市值達56.21億元。從解禁比例來看，下週面臨解禁的個股中5只個股的解禁比例超50%，江天科技的解禁比例最高，達81.95%。
+
+---
+
+### 2026-12-19 18:32:26  #其他
+
+葉門軍方：戰機對塔茲（Taiz）西北部塔巴·扎比亞（Taba al-Zabya）地區，以及防空陣地後方的胡塞民兵集結地實施了空襲。
+
+---
+
+### 2026-12-19 18:29:23  #MKT News #Market Regions #Europe & UK
+
+【Train-car collision in Germany kills two】A high-speed train collided with a car in Germany’s Brandenburg state early on the 19th, killing the car’s two occupants. About 120 passengers were unharmed, but the train’s lead car derailed. The line between Potsdam and Werder remains closed.
+
+---
+
+### 2026-12-19 18:29:15  #其他
+
+【德國一列車與汽車相撞 造成2人死亡】當地時間19日凌晨，德國勃蘭登堡州一列高速列車與一輛汽車相撞，造成2人死亡。據瞭解，事故發生地位於波茨坦和韋爾德之間，兩名死者均在汽車內。聯邦警察發言人表示，列車上的約120名乘客均未受傷，列車車頭脫軌，截至目前，相關線路仍然關閉。
+
+---
+
+### 2026-12-19 18:25:02  #宏觀 #國際
+
+【美議員：美政府企圖繞過國會 推進對以軍售】當地時間18日，美國民主黨籍參議員沙欣釋出宣告稱，當天，美國政府批准向以色列出售價值約60億美元的武器裝備。宣告中批評稱，美國政府在國會議員即將開啟假期之際提交軍售清單，是意圖繞過國會，強行推進對以軍售。美國國務院18日晚間釋出宣告說，本次一共向國會通報了面向4個國家的13筆軍售專案，總金額77.5億美元，但沒有就具體的軍售物件國作出說明。美國方面有訊息稱，本次對以軍售清單中包括了2000磅級炸彈、鑽地彈頭以及價值10億美元的攔截彈等。
+
+---
+
+### 2026-12-19 18:23:39  #其他
+
+【超大直徑泥水平衡盾構機“淵亭號”在鐵建重工下線】據鐵建重工訊息，12月19日，由鐵建重工聯合中鐵十四局共同打造的泥水平衡盾構機“淵亭號”在湖南長沙順利下線。裝置將服務於廣州東至新塘五六線廣新1號隧道盾構段施工。“淵亭號”開挖直徑13.53米，隧道盾構段總長約5416米，是當前國內並行運營鐵路里程最長的高鐵盾構隧道。
+
+---
+
+### 2026-12-19 18:21:59  #公司
+
+【昔日百億私募“停兌”？知情人士：涉嫌違法線索已移交公安機關】昔日百億級私募友山私募基金管理有限公司（簡稱“友山私募”）旗下產品兌付問題，近日備受關注。百勝智慧近日釋出公告稱，公司一筆5240萬元自有資金現金管理投資出現兌付風險，公司已成立專項小組，後續將根據進展情況履行資訊披露義務，這筆投資的管理人為友山私募。多位投資者近期也向記者透露，友山私募旗下多隻本應在上半年兌付的產品至今仍未兌付。對此，友山私募在兌付方案中解釋稱，公司在產品運作中增加了信用債發行主體的選擇，並提高了槓桿比率和質押式債券逆回購的交易佔比。底層資產的久期與投資者流動性需求出現錯配，導致近期基金贖回款項無法按期支付的情形。投資者提供的資料也顯示，截至三季度末，友山私募旗下某產品關聯交易質押標的為大量地產債。有知情人士向記者透露，今年7月，監管部門已進駐友山私募現場檢查，目前涉嫌違法線索已被監管部門移交公安機關處理。（上證報）
+
+---
+
+### 2026-12-19 18:21:47  #MKT News #SAF.PA
+
+Local authorities said smoke from a fire at a Safran plant in France posed no elevated toxic risk.
+
+---
+
+### 2026-12-19 18:20:48  #國際
+
+【日本計劃在硫磺島建設戰鬥機據點】日本防衛省多位人士表示，日本計劃在硫磺島建設可部署航空自衛隊戰鬥機的據點。具體規劃包括在硫磺島修建具備一定防護能力的機庫以及設定無人機機庫等。硫磺島位於東京以南約1250公里處，地處“第二島鏈”。日本方面訊息稱，如果該島具備戰鬥機常態化進駐的條件，與從日本本土緊急起飛相比，從硫磺島起飛的戰鬥機將能夠更迅速地應對廣闊太平洋海域發生的情況。據悉，日本還計劃完善“第二島鏈”的雷達監視網路，在伊豆群島部署新型機動警戒管制雷達。（央視）
 
 ---
 
@@ -9347,1427 +11240,5 @@ Stellantis shares fell 2% in Milan after JP Morgan cut its PT.
 9.交通運輸支出9606億元，同比下降5.6%。 
 
 10.債務付息支出12706億元，同比增長4.2%。
-
----
-
-### 2026-12-18 15:57:28  #宏觀 #資料 #焦點
-
-【財政部發布全國一般公共預算收支情況】1-11月，全國一般公共預算收入209592億元，同比增長4.5%。其中，全國稅收收入174121億元，同比增長5.6%；非稅收入35471億元，同比下降0.6%。分中央和地方看，中央一般公共預算收入94548億元，同比增長6.9%；地方一般公共預算本級收入115044億元，同比增長2.7%。 
-
-主要稅收收入專案情況如下： 
-
-1.國內增值稅66998億元，同比增長5.3%。 
-
-2.國內消費稅15083億元，同比下降3.6%。 
-
-3.企業所得稅42428億元，同比增長5.5%。 
-
-4.個人所得稅17968億元，同比增長22.3%。 
-
-5.進口貨物增值稅、消費稅18814億元，同比增長13.9%。關稅2096億元，同比下降2.5%。 
-
-6.出口貨物退增值稅、消費稅20935億元，同比增長10%。 
-
-7.城市維護建設稅4895億元，同比增長3%。 
-
-8.車輛購置稅2053億元，同比增長13.2%。 
-
-9.印花稅4907億元，同比增長21.3%。其中，證券交易印花稅2675億元，同比增長44.2%。 
-
-10.資源稅3063億元，同比增長12.7%。 
-
-11.契稅3389億元，同比下降14.6%。 
-
-12.房產稅5002億元，同比增長6.1%。 
-
-13.城鎮土地使用稅2456億元，同比增長5%。 
-
-14.土地增值稅3129億元，同比下降17.3%。 
-
-15.耕地佔用稅1195億元，同比下降8.7%。 
-
-16.環境保護稅307億元，同比增長11.7%。 
-
-17.車船稅、船舶噸稅、菸葉稅等其他各項稅收收入合計1273億元，同比下降0.3%。
-
----
-
-### 2026-12-18 15:56:59  #MKT News #Important #Market Regions #Greater China
-
-China's general public budget revenue totaled 20.96 tln yuan in January-November, up 4.5% YoY.
-
----
-
-### 2026-12-18 15:56:58  #公司
-
-【萊紳通靈：公司暫不會調整在售翡翠商品的價格】有投資者在互動平臺向萊紳通靈（603900.SH）提問，消費稅的調整對公司採購成本和銷售價格有何影響？12月18日，公司回答表示，您好，公司目前銷售以金銀珠寶首飾為主，原本就在消費稅的徵稅範圍內，本次消費稅的調整對公司的影響主要涉及公司原有翡翠業務的消費稅徵稅環節從生產轉向零售，即由公司繳納消費稅。
-
----
-
-### 2026-12-18 15:56:46  #MKT News #Important #Market Regions #Greater China #CSI300 #Impact bullish #SSE Composite #SZSE Component
-
-China's Ministry of Finance: Stamp tax revenue totaled 490.7 bln yuan in January-November, up 21.3% YoY. Securities transaction stamp tax rose 44.2% to 267.5 bln yuan.
-
----
-
-### 2026-12-18 15:56:30  #市場 #觀點 #國際
-
-【摩根大通認為新加坡股市下跌是買入機會】摩根大通將新加坡股市近期的拋售視作2027年前的買入機會，稱市場對銀行盈利、美國晶片出口限制加碼以及利率上行的擔憂，已經造成過度回撥。由Khoi Vu牽頭的分析師在12月17日的報告中寫道：“我們認為本輪迴調帶來了更好的佈局時點，可以在2027年前增持新加坡股票。”該行給出海峽時報指數明年基準目標6000點，樂觀目標6200點。基準目標較週四收盤4687.85點有28%的上漲空間。報告認為，海峽時報指數相對發達市場股指存在折價，同時具備更高的風險調整後收益與股息率。
-
----
-
-### 2026-12-18 15:56:21  #公司
-
-【芯碁微裝：財務總監魏永珍辭職 董事長代行職責】芯碁微裝公告稱，公司董事會近日收到董事、財務總監兼董事會秘書魏永珍提交的書面辭職報告，因規範履職與任職安排，魏永珍申請辭去財務總監職務，辭職後仍繼續擔任公司董事、董事會秘書職務。在聘任新財務總監之前，暫由公司董事長程卓代為履行財務總監職責，公司將盡快完成財務總監的聘任工作。
-
----
-
-### 2026-12-18 15:55:37  #公司
-
-【湖南衛視傳媒公司登記成立】天眼查App顯示，近日，湖南衛視傳媒有限公司成立，法定代表人為蔡懷軍，註冊資本10億人民幣，經營範圍包括廣播電視節目製作經營、演出經紀、營業性演出、網際網路新聞資訊服務、網際網路直播技術服務、網路文化經營等。股東資訊顯示，該公司由湖南廣播影視集團有限公司全資持股。
-
----
-
-### 2026-12-18 15:55:31  #MKT News #Market Regions #Europe & UK
-
-Germany plans to provide pharmaceutical companies with $750 million in annual support, the Rheinische Post reported.
-
----
-
-### 2026-12-18 15:55:02  #市場 #國際
-
-【美銀稱股票資金大舉流入，反向買入訊號觸發】美國銀行表示，在截至12月16日的一週，投資者開始投入資金，股票成為資金流入主力，反向買入訊號被觸發。EPFR資料顯示，股票基金流入725億美元，債券基金流入9億美元；貨幣市場基金流出974億美元，黃金基金流出6億美元，加密資產基金流出7億美元。本週資金流向要點：美股流入508億美元，為五週最高；新興市場股票流入145億美元，近12周累計流入2130億美元，其中中國市場流入1380億美元；科技板塊流入128億美元，為八週最高；金融板塊流入12億美元，是五週來首次流入。2026年全年資金流向要點：全球股票年化流入規模達1.6萬億美元，創下新高；全球債券流入8250億美元，美股流入7880億美元，美國大盤股基金流入7110億美元，美債流入2450億美元，科技基金流入2380億美元，韓國股市流入720億美元；消費板塊基金流出180億美元，創流出紀錄。
-
----
-
-### 2026-12-18 15:54:46  #其他
-
-【遼寧：前11個月鐵路、船舶、航空航天和其他運輸裝置製造業增加值增長49.4%】據遼寧省統計局訊息，1—11月份，全省規模以上工業增加值同比下降1.0%，降幅比前三季度收窄0.9個百分點，連續三個月降幅收窄，其中高技術製造業增加值增長3.8%。11月份，規模以上工業增加值增長3.1%。分行業看，在全省40個工業大類行業中，有23個行業增加值同比增長，增長面為57.5%。其中，鐵路、船舶、航空航天和其他運輸裝置製造業增加值增長49.4%，橡膠和塑膠製品業增加值增長21.1%，農副食品加工業增加值增長10.8%，計算機、通訊和其他電子裝置製造業增加值增長8.1%，通用裝置製造業增加值增長6.1%，化學原料和化學制品製造業增加值增長3.7%，石油、煤炭及其他燃料加工業增加值增長0.9%，汽車製造業增加值下降14.4%，黑色金屬冶煉和壓延加工業增加值下降9.8%。
-
----
-
-### 2026-12-18 15:54:40  #其他
-
-【常德：將低溫雨雪冰凍災害應急響應提升至二級】常德市應急和安全生產委員會發布通知，根據氣象預報和當前天氣形勢，依據《常德市低溫雨雪冰凍災害應急預案（試行）》有關規定，市應急和安全生產委員會決定：自12月18日10時起，將低溫雨雪冰凍災害三級應急響應提升至二級。請各級各有關部門務必要認清新一輪低溫雨雪冰凍天氣防禦形勢複雜嚴峻，要聚焦“保安全、保暢通、保供電、保民生、保穩定”工作目標和“五個不發生”底線，抓好值班值守、監測預警、關停管控、巡查巡護、避險轉移、應急處突、生活保障、特群關愛等關鍵環節；要突出重點抓好道路橋樑保通、電力通訊保暢、能源保供、地災防範、農業防災及大跨度框架結構建築物、集貿市場、體育場館、農業大棚、城鄉危房、加油站、汽車4S店、彩鋼雨棚、紅白喜事大棚等建築構築物的安全盯防等核心工作，統籌好面上安全生產工作。
-
----
-
-### 2026-12-18 15:54:27  #市場 #焦點
-
-南向資金淨賣出額達120億港元。
-
----
-
-### 2026-12-18 15:54:00  #經濟數據 #中國
-
-【遼寧：前11個月鐵路、船舶、航空航天和其他運輸裝置製造業增加值增長49.4%】據遼寧省統計局訊息，1—11月份，全省規模以上工業增加值同比下降1.0%，降幅比前三季度收窄0.9個百分點，連續三個月降幅收窄，其中高技術製造業增加值增長3.8%。11月份，規模以上工業增加值增長3.1%。
-
----
-
-### 2026-12-18 15:53:56  #行業 #其他
-
-【明年每20部手機約有1部採用翻新儲存晶片，電子供應鏈持續承壓】一位深圳頭部手機廠商供應鏈負責人對記者表示，按照不同配置測算，從2025年到2027年第一季度，低配置的手機儲存成本增加60到140美元不等，而像16GB+1TB配置的高階機型，每部儲存的成本增加了近430美元，約合3000元人民幣。“明年一季度記憶體漲價幅度目前看沒有減少的跡象。”成本壓力之下，翻新儲存晶片開始進入手機廠商的採購視野。調研機構Counterpoint Research最新預測，2027年搭載翻新儲存晶片的手機出貨量將超過5000萬部，佔全球手機出貨量的4.9%，相當於每20部手機中就約有1部採用翻新晶片。（第一財經）
-
----
-
-### 2026-12-18 15:53:40  #公司
-
-【國家核安全域性頒發三門核電廠3號機組執行許可證】國家核安全域性釋出關於頒發三門核電廠3號機組執行許可證的通知，決定頒發三門核電廠3號機組執行許可證。許可證顯示，專案為三門核電廠3號機組（CN-72），持證單位三門核電有限公司，法定代表人尚憲和，主設施三門核電廠3號機組，輔助設施廠址廢物處理設施（SRTF），頒發日期2026年12月17日，有效期限至2066年12月16日。
-
----
-
-### 2026-12-18 15:53:14  #行業 #公司 #國際
-
-【看圖：美國暢銷車榜單：福特F系列皮卡稱王，Model Y領跑電動車市場】基於2026年1月至9月期間的美國市場銷量，下圖列出了10大細分市場中最暢銷的車型。其中，福特在皮卡、廂式車、中型SUV和跑車4個細分市場佔據榜首；今年前9個月，福特F系列皮卡銷量超過56.1萬輛，有望連續第50年蟬聯全美最暢銷皮卡。豐田則憑藉卡羅拉和凱美瑞在傳統乘用車細分市場中佔據主導地位。截至9月，特斯拉Model Y的預估銷量達到262,491輛，超過Model 3的兩倍，穩居美國最暢銷電動汽車之位。與此同時，Model Y的銷量在10個細分市場的最暢銷車型中排名第三。
-
----
-
-### 2026-12-18 15:52:49  #其他
-
-【我國全年新增7000多個“暖蜂驛站” 快遞小哥“冷可取暖、累可歇腳”】在今天國家郵政局舉行的新聞釋出會上，新聞發言人胡凱表示，這幾年國家郵政局加快推進快遞員群體友好場景建設，就是想讓每天穿梭在大街小巷的快遞小哥，多一分歸屬感、多一分尊嚴。國家郵政局協同有關部門和各地因地制宜打造和諧從業環境，協調各方資源推出一批務實舉措。聚焦“進門難”，重慶推出“小哥來了”小程式，快遞員掃一掃“場所碼”就能進小區。針對“歇腳難”，國家郵政局推進“暖蜂驛站”的建設，全年新增驛站7000多個，讓快遞小哥“冷可取暖、熱可納涼、渴可飲水、累可歇腳”，更好滿足他們的實際需求。多地還推出快遞小哥吃飯優惠政策，協同打造友好餐飲商家，提供小哥專屬折扣套餐。國家郵政局表示，當前正值歲末年初的業務旺季，疊加低溫雨雪冰凍天氣，快遞小哥頂風冒雪、加班加點，常常顧不上吃飯休息，呼籲全社會給快遞小哥多一分理解和包容。（央視新聞）
-
----
-
-### 2026-12-18 15:52:38  #公司
-
-【螞蟻集團與清華大學共建可信人機協同研究中心，韓歆毅稱AI安全“時不我待”】12月16日，清華大學－螞蟻集團可信人機協同聯合研究中心在清華大學揭牌。中心將聚焦通用人工智慧基礎設施、人工智慧與智慧體安全、人機互動三個方向，面向個人健康、智慧終端、數字身份和個人智慧體等場景開展研究。螞蟻集團CEO韓歆毅表示，隨著AI從輔助決策走向代人行動，除保障技術系統安全可靠，還需確保智慧體準確理解人的意圖，在人的授權範圍內行動，做到可信、可控、可解釋。
-
----
-
-### 2026-12-18 15:52:28  #其他
-
-【重慶釋出道路結冰黃色預警訊號】重慶市氣象臺2026年12月18日15時30分發布“道路結冰黃色預警訊號”，預計12月18日20:00-20日12:00，萬州、開州、城口、雲陽、奉節、巫溪、巫山、武隆、彭水、石柱、黔江、酉陽、秀山、萬盛經開區、南川、涪陵、豐都等17個區縣海拔600米以上地區路表溫度將低於0℃，並伴有降水，可能出現對交通有影響的道路結冰。
-
----
-
-### 2026-12-18 15:52:15  #MKT News #Market Regions #Emerging Markets
-
-Indonesia's energy minister said the government is conducting a comprehensive assessment to address its huge energy subsidy bill.
-
----
-
-### 2026-12-18 15:52:09  #公司
-
-【深圳機場：11月旅客吞吐量497.39萬人次 同比降12.57%】深圳機場公告稱，2026年11月旅客吞吐量497.39萬人次，同比下降12.57%；貨郵吞吐量11.74萬噸，同比下降37.12%；航班起降架次32065架次，同比下降15.32%。2026年累計至11月，旅客吞吐量6135.59萬人次，同比增長1.20%；貨郵吞吐量175.35萬噸，同比下降6.06%；航班起降架次403233架次，同比下降1.33%。
-
----
-
-### 2026-12-18 15:52:06  #公司
-
-【捷安高科：收到河南證監局警示函監管措施】捷安高科公告稱，公司及董事長鄭樂觀、董事兼總經理高志生、財務總監楊守和近日收到河南證監局出具的警示函監管措施決定。經查，公司存在定製化產品人力成本歸集不規範、部分募集資金用於非募投專案支出問題，導致資訊披露不準確，上述三人未勤勉盡責負有主要責任。河南證監局決定對公司及三人採取出具警示函的行政監管措施並記入誠信檔案，要求其30日內提交書面整改報告。本次監管措施不會對公司正常生產經營產生重大影響。
-
----
-
-### 2026-12-18 15:52:02  #公司 #市場 #觀點 #國際
-
-【君正股份：接受機構調研 回應儲存晶片業務相關情況】君正股份公告稱，公司於2026年12月17日接受中信證券、寶盈基金等機構現場調研。公司表示，四季度部分儲存產品價格仍有上漲，預計四季度儲存產品毛利率繼續增長，全年儲存晶片毛利率有望持續提升；明年一季度部分儲存產品或漲價，DRAM供應預計仍緊張。今年DDR4、LPDDR4在DRAM產品中收入佔比超40%，產能緊張限制其佔比提升。儲存上游供應商成本上漲會對毛利率產生一定影響，今年調價可覆蓋成本上漲。計算晶片面向消費市場，美國相關政策暫無明顯影響。
-
----
-
-### 2026-12-18 15:52:00  #公司
-
-【海汽集團：收購海旅免稅控制權重組推進存重大障礙】海汽集團公告稱，公司擬透過支付現金及/或資產方式，收購剝離華庭專案後的海旅免稅控制權，本次交易不涉及發行股份或配套募集資金，具體資產範圍尚待協商。2024年9月公司審議透過對原重組方案進行重大調整。據海南旅投2025年公司債券年報，2025年度海旅免稅剔除華庭專案後虧損1.46億元。受免稅市場競爭激烈、消費需求放緩等因素影響，標的公司業績能否好轉存在較大不確定性，本次重組推進存在重大障礙，能否最終實施完成存在重大不確定性。
-
----
-
-### 2026-12-18 15:51:33  #公司
-
-【鎧俠收購東芝固態硬碟工廠，提升產能】鎧俠控股將從原母公司東芝手中收購位於菲律賓的固態硬碟組裝工廠，加快生產AI資料中心所需儲存產品。這家日本快閃記憶體晶片廠商表示，隨著智慧代理應用普及，企業端固態硬碟需求將大幅攀升。鎧俠在週五公告中稱，將組裝環節收歸內部，能夠加快產品研發進度。兩家公司表示，交易預計於明年11月前完成，工廠1400名員工將轉入這家儲存企業，交易金額未披露。日經此前報道，這座位於馬尼拉南部拉古納的工廠交易對價超300億日元（摺合1.86億美元）。鎧俠2017年從東芝分拆獨立，大部分資源集中在日本本土工廠，固態硬碟組裝業務部分依賴外部合作方。AI服務持續旺盛的儲存需求增厚了公司現金儲備，鎧俠一直在物色收購標的。
-
----
-
-### 2026-12-18 15:50:38  #其他
-
-【美股Anthropic夜盤漲超1%】美股Anthropic夜盤漲超1%，現報138.88美元，總市值為1.86萬億美元。
-
----
-
-### 2026-12-18 15:50:34  #公司
-
-【科林電氣：6名董監高承諾未來6個月不減持股份】科林電氣公告稱，公司於2026年12月18日收到副董事長、總經理史文伯，職工董事張俊強，副總經理陳賀、邱士勇，財務負責人吳象松，董事會秘書張建軍發來的不減持承諾函。上述人員承諾自2026年12月18日至2027年6月17日，不以任何方式減持所持公司股份，期間因送轉、配股等新增股份同樣遵守該承諾，若違諾減持所得收益歸公司所有。截至公告披露日，上述承諾主體合計持有公司股份1279.93萬股，佔總股本比例3.17%。
-
----
-
-### 2026-12-18 15:50:30  #公司
-
-【朗迪集團：機械風機相關產品已在儲能系統中實現少量應用，資料中心領域目前尚未量產】12月18日，朗迪集團（603726.SH）在互動平臺表示，公司機械風機主要應用於中央空調、建築與軌道通風、通訊機櫃、新風淨化等領域。相關產品已在儲能系統中實現少量應用，資料中心領域目前處於與客戶前期技術溝通階段，尚未量產，整體處於早期切入階段。公司將積極跟蹤客戶需求，把握新興場景應用機會，努力推進商業化落地。
-
----
-
-### 2026-12-18 15:50:16  #公司
-
-【金隅集團：聘任孫寶傑為公司副總經理】金隅集團公告稱，公司第七屆董事會第二十九次會議審議透過議案，聘任孫寶傑女士為公司副總經理，任期與第七屆董事會任期一致。孫寶傑具備相應任職條件，任職資格符合相關規定，不存在受到證監會、上交所處罰的情形。截至公告披露日，孫寶傑未持有公司股份，與公司控股股東、實控人、持股5%以上股東及其他董監高不存在關聯關係。
-
----
-
-### 2026-12-18 15:50:04  #MKT News #Important #Market Regions #Japan & APAC
-
-【Japan approves revised security policy documents】Japan's cabinet on Dec. 18 approved revised security policy documents calling for expanded military capabilities. Tokyo will study whether to acquire nuclear-powered submarines and aims to reach a conclusion by FY2027. The defense plan calls for new submarines capable of vertically launching long-range missiles and sets defense spending at about 66.3 tln yen for FY2027-31, up more than 50% from the current plan's 43 tln yen.
-
----
-
-### 2026-12-18 15:50:03  #公司
-
-【雷爾偉：部分募投專案延期至2027年12月31日】雷爾偉公告稱，公司決定將“軌道交通裝備智慧生產線建設專案”“研發中心建設專案”達到預定可使用狀態時間由2026年12月31日延長至2027年12月31日。本次延期未改變專案實施主體、投資內容及募集資金用途。截至2026年11月30日，軌道交通裝備智慧生產線建設專案累計投入8072.64萬元，投入進度38.25%；研發中心建設專案累計投入1996.18萬元，投入進度44.25%。
-
----
-
-### 2026-12-18 15:49:45  #公司
-
-【百勝智慧：實控人承諾先行補償私募基金投資本金損失】百勝智慧公告稱，公司使用閒置自有資金購買的友山貞觀2號私募證券投資基金本金合計5240萬元，截至2026年11月25日，已到期的3240萬元本金及195.13萬元投資收益尚未收回，剩餘2000萬元本金將於2027年3月31日到期，目前亦存在無法收回的風險。公司控股股東、實際控制人劉潤根、龔衛寧、劉子堯承諾對該基金投資本金損失進行先行補償，補償金額為初始投資本金扣除基金贖回到賬金額及公司追回款項後的差額，三人承擔連帶責任。其中3240萬元本金對應補償款最遲於2026年年度報告披露前補足，剩餘2000萬元本金對應補償款最遲於2027年半年度報告披露後十五個工作日內補足。
-
----
-
-### 2026-12-18 15:49:25  #市場 #焦點
-
-南向資金淨賣出額達110億港元。
-
----
-
-### 2026-12-18 15:49:24  #公司
-
-【九強生物：取得高敏肌鈣蛋白T測定試劑盒醫療器械註冊證】九強生物公告稱，公司近日收到北京市藥品監督管理局頒發的《醫療器械註冊證》，產品為高敏肌鈣蛋白T測定試劑盒（磁微粒化學發光免疫分析法），註冊證編號京械注準20262400515，註冊類別為Ⅱ類，有效期至2031年12月13日，用於體外定量測定人血清或血漿中肌鈣蛋白T的含量。該註冊證的取得豐富了公司體外診斷化學發光細分領域產品線，將對公司未來經營產生積極影響，暫無法預測其對未來業績的影響。
-
----
-
-### 2026-12-18 15:49:15  #公司
-
-【中原環保：摘牌收購兩家控股子公司各15%股權】中原環保公告稱，公司以公開摘牌方式受讓洛陽國展持有的中原國展15%股權、中原建投15%股權，成交價格分別為4659.2萬元、4668.11萬元。公司已與洛陽國展簽署《產權交易合同》並完成交易價款支付，本次交易不涉及職工安置，轉讓後原洛陽國展在兩家標的企業的權利義務由公司承接。本次交易尚未完成工商變更登記，存在一定不確定性。
-
----
-
-### 2026-12-18 15:49:07  #公司
-
-【豪恩汽電：收到某頭部新能源汽車品牌視覺感知系統產品定點信】豪恩汽電公告，公司於近日收到某頭部新能源汽車品牌（基於雙方保密協議約定，不便披露客戶具體名稱）的視覺感知系統（含全景視覺、OMS、DMS等）產品的定點信。該定點信顯示，專案生命週期為3-8年，預估生命週期內總營業額約6.18億元，預計2027年1月-2027年3月陸續開始量產。公司稱，以上專案不會對公司本年度業績產生重大影響，將對公司未來經營業績產生積極影響。風險提示指出，定點信非訂單，無明確定義銷售收入，具體銷售收入以實際訂單為準；受國際宏觀經濟形勢、汽車產業政策、行業環境等因素影響，客戶的生產計劃和採購需求以及基於此確定的供貨量均存在一定不確定性，可能存在導致業務合作不達預期等風險。
-
----
-
-### 2026-12-18 15:48:46  #公司
-
-【海興電力：全資子公司中標國家電網多個採購專案，中標總金額約2.06億元】海興電力公告，國家電網有限公司近期在其電子商務平臺陸續公告了2026年各區域第二次聯合採購相關專案中標結果，公司全資子公司南京海興電網技術有限公司、寧波恆力達科技有限公司為此係列專案的中標人，中標總金額約為2.06億元，佔公司2025年度營業收入的4.32%。上述中標專案涉及一二次融合成套環網箱、一二次融合成套柱上斷路器、環網櫃、電能計量箱、配電箱、電纜保護管等。上述專案均已收到中標通知書，但未與交易對方簽訂正式合同，且上述中標專案交貨時間需根據各地網省公司實際合同要求確定，對公司業績的影響存在不確定性。本次中標後的合同履行將對公司未來經營業績產生積極的影響，且不影響公司經營的獨立性。
-
----
-
-### 2026-12-18 15:48:40  #資料 #市場 #央行 #國際
-
-【日本央行利率決議及植田和男新聞釋出會重點一覽】政策宣告：
-1. 利率決議：以7比2的投票結果加息25個基點至1.5%，近四十年來首次在一年內三次加息，利率升至31年以來最高水平。審議委員淺田統一郎和佐藤綾野投下反對票。
-2. 利率前景：日本央行表示，預計將根據經濟、物價和金融形勢發展繼續加息；預計加息後金融環境仍將保持寬鬆。
-3. 經濟與通脹：日本經濟可能繼續溫和增長；經濟活動和物價總體走勢與基準情景相符；由於多種價格上行壓力，潛在通脹存在超過2%的風險；受進口價格上漲等因素影響，CPI持續上升，近期約為2.5%。
-4. 市場反應：美元兌日元USD/JPY在決議公佈後日短線走高40點，隨後震盪下跌，一度跌至日低160.77；日經225指數午後擴大漲幅；日本國債期貨走強。
-植田和男新聞釋出會：
-1. 經濟前景：預計日本經濟將繼續溫和增長；私人消費受天氣及一次性因素影響，但總體穩健。
-2. 通脹前景：存在中長期通脹預期上升，以及潛在CPI通脹率超過2%這一物價穩定目標的風險；通脹發展大致符合預期，通脹走勢與10月的預測基本一致；潛在通脹水平已大致達到2%，但這並不意味著2%的目標已經以可持續且穩定的方式實現。
-3. 利率前景：希望在不預設加息節奏的情況下，在每次會議上仔細審視經濟、物價和金融形勢的發展，從而作出適當的貨幣政策決定；未來進一步加息並無預設的節奏；一旦獲得更多資料，將修正中性利率的估算區間。
-4. 其他方面：對政策調整後立即出現的外匯波動不予置評；希望金融機構在應對網路攻擊時迅速採取對策；預計下一財年的薪資談判將帶來與本財年大致相當的薪資漲幅；人工智慧熱潮的演變可能給經濟帶來下行風險。
-5. 市場反應：植田和男記者會期間，日元回吐此前漲幅，截至發稿，美元兌日元USD/JPY報161.24，日內跌0.17%。日本10年期國債收益率上漲3.4個基點，報2.701%。
-
----
-
-### 2026-12-18 15:47:47  #其他
-
-【2026陸海新通道國際工商會聯盟年會成功舉辦】12月16日，2026陸海新通道國際工商會聯盟年會以線上會議形式舉辦，中國貿促會、中國國際商會副會長劉健男出席年會並致辭。劉健男表示，聯盟成立兩年來，合作網路持續拓展，務實成果不斷湧現。希望聯盟持續夯實執行機制、深化規則標準對接、強化產業鏈供應鏈協同。中國貿促會、中國國際商會將與各方一道，把聯盟建設成為通道沿線工商界互聯互通、共謀發展的重要載體，為促進區域經貿繁榮貢獻更大力量。（中國貿促）
-
----
-
-### 2026-12-18 15:47:39  #公司
-
-【廈鎢新能：取得中信銀行廈門分行最高9000萬元股票回購專項貸款承諾】廈鎢新能公告，公司近日取得中信銀行股份有限公司廈門分行出具的《貸款承諾函》，貸款額度最高不超過9000萬元人民幣，貸款期限不超過36個月，貸款用途為專項用於公司回購股票，承諾函自簽發之日起有效，有效期為3年。此前，公司於2026年12月16日召開第三屆董事會第五次會議，審議透過以集中競價交易方式回購公司股份方案，擬以不低於5000萬元（含）且不超過1億元（含）的資金總額回購公司股份，回購價格不超過54.74元/股，回購股份將於未來適宜時機用於員工持股計劃或股權激勵，回購期限自董事會審議透過回購方案之日起12個月內。本次取得《貸款承諾函》可為公司本次回購股份提供融資支援，具體貸款事宜以雙方最終簽訂的貸款合同為準。
-
----
-
-### 2026-12-18 15:47:23  #其他
-
-捷克內政部長就上週的網路攻擊事件表示，完全恢復需要數週或數月時間，目前尚無攻擊者獲取機密或敏感資料的資訊。
-
----
-
-### 2026-12-18 15:47:17  #公司
-
-【ST亞光：多措並舉改善淨資產狀況，若2026年經審計淨資產為負值已制定應對預案】ST亞光12月18日在互動平臺表示，公司正多措並舉改善淨資產狀況：一是儘快推進庭外重組程式；二是與債權人協商展期、降息、分期等方案；三是加快珠海、沅江園區閒置資產處置；四是強化應收賬款催收和降本增效。若2026年度經審計淨資產為負值，公司股票將被疊加退市風險警示，公司已就此制定應對預案，但相關結果存在不確定性，請以經審計的年度報告為準。
-
----
-
-### 2026-12-18 15:47:06  #央行 #市場 #觀點 #國際
-
-【美聯儲收緊政策與AI相關擔憂施壓金屬 銅價下跌】受美聯儲收緊政策、AI前景擔憂拖累需求預期影響，銅價與多數工業金屬一同走弱，回吐部分周內漲幅。倫銅在週四大漲3.1%後小幅回落，此前上漲動力來自科技股走強等。銅廣泛用於資料中心與電力基建，受AI投入不及預期、美元走強、美國加息等因素影響，自9月曆史高點以來已累計下跌近20%。分析師表示，利好訊息基本已經消化，部分空頭重新入場測試阻力位，整體看空邏輯並未改變。
-
----
-
-### 2026-12-18 15:45:14  #公司
-
-【中糧集團與海南省簽署戰略合作協議】據中糧集團訊息，12月17日，中糧集團與海南省在海口圍繞進一步深化戰略合作舉行工作會談，並簽署戰略合作協議。根據協議內容，雙方將重點圍繞共建農糧食品供應鏈、推動生物製造產業合作、推進城市功能提質升級、強化民生服務與應急保供體系建設等領域深化合作。
-
----
-
-### 2026-12-18 15:45:05  #MKT News #Market Regions #Europe & UK #EURUSD #Impact mixed
-
-France's November PPI rose 7.8% YoY; the previous reading was revised to 8.1% from 8.2%.
-
----
-
-### 2026-12-18 15:45:05  #MKT News #Market Regions #Europe & UK #EURUSD #Impact bullish
-
-France's November PPI rose 2.6% month on month; the previous reading was revised to 1.2% from 1.30%.
-
----
-
-### 2026-12-18 15:45:00  #MKT News #Economic Calendar #Important
-
-France | PPI (YoY) (Nov) | actual 7.8% | previous 8.20%
-
----
-
-### 2026-12-18 15:45:00  #MKT News #Economic Calendar #Important
-
-France | PPI (MoM) (Nov) | actual 2.6% | previous 1.30%
-
----
-
-### 2026-12-18 15:44:35  #公司
-
-【近段時間公司訂單如何？明泰鋁業回應】有投資者嚮明泰鋁業（601677.SH）提問，近段時間明泰鋁業訂單如何？加工費水穩定且有提高嗎？12月18日，公司回答表示，公司目前在手訂單兩個月左右，下游需求向好，訂單加工費保持穩定態勢。
-
----
-
-### 2026-12-18 15:43:23  #公司
-
-【協鑫能科參投DeepSeek融資以算電協同佈局AI大模型生態】近日，DeepSeek第二輪融資落地。據公開資訊及上市公司公告，協鑫能科全資子公司鑫未來（蘇州）產業投資有限公司，作為有限合夥人透過天津礪思星深股權投資合夥企業（有限合夥）參與本輪投資，此前公告顯示其認繳出資1億元並已完成實繳；該基金為礪思資本旗下主體，最終募資規模75.2億元，資金已實繳到位，投向DeepSeek相關主體。本次投資是協鑫能科繼2026年8月參投么正量子A輪融資之後，在前沿科技賽道的又一佈局。（經濟觀察報）
-
----
-
-### 2026-12-18 15:42:26  #公司
-
-【昱能科技：擬以0.8億-1.5億元回購股份用於股權激勵】昱能科技公告稱，公司擬透過集中競價交易方式回購股份，回購資金總額不低於8000萬元、不超過1.50億元，回購價格不超過40.45元/股，按上限測算回購數量為197.79萬股至370.85萬股，佔總股本比例1.28%至2.40%。回購股份將用於員工持股計劃或股權激勵，回購期限為董事會審議透過之日起12個月內。公司控股股東、實控人及一致行動人、董監高、持股5%以上股東未來6個月內暫無減持計劃。
-
----
-
-### 2026-12-18 15:42:18  #行業 #焦點 #國際
-
-【外交部：中方一貫主張各方維護自由貿易 堅持多邊主義】12月18日，外交部發言人郭嘉昆主持例行記者會。針對有關美國和印度宣佈簽署一項臨時貿易協議的提問，郭嘉昆表示，中方一貫主張各方維護自由貿易，堅持多邊主義。（央視新聞）
-
----
-
-### 2026-12-18 15:42:07  #國際
-
-印度尼西亞重申，在12月31日之前不會上調燃油價格。
-
----
-
-### 2026-12-18 15:41:50  #央行 #日本央行
-
-【日本央行行長：日本央行將在每次會議評估是否調整利率】12月18日，日本央行行長植田和男表示，央行將在每次貨幣政策會議上根據資料評估是否調整政策，下一次會議也不例外。他稱，政策決定是在每次會議上作出的，“每次會議”自然包括下一次會議。
-
----
-
-### 2026-12-18 15:41:11  #公司
-
-【魯抗醫藥：獲得甲磺酸沙非胺片藥品註冊證書】魯抗醫藥公告稱，公司近日收到國家藥監局頒發的甲磺酸沙非胺片《藥品註冊證書》，規格為50mg、100mg，註冊分類為化學藥品4類。該藥品為MAO-B抑制劑，主要用於原發性帕金森病伴症狀波動成人患者的治療。公司在該藥品的研發投入約為916萬元。本次獲批豐富了公司製劑產品線，藥品銷售受國家政策、市場環境等因素影響存在不確定性。
-
----
-
-### 2026-12-18 15:41:10  #MKT News
-
-【Russian-installed Luhansk leader says bus attack kills 3, injures 8】A bus in the Luhansk region was attacked by Ukrainian forces during the morning rush hour on Dec. 18, leaving three people dead and eight injured, Russian-installed regional leader Leonid Pasechnik said, citing preliminary data.
-
----
-
-### 2026-12-18 15:41:00  #公司
-
-【魯抗醫藥：控股子公司獲得巴瑞替尼片藥品註冊證書】魯抗醫藥公告稱，公司控股子公司山東魯抗醫藥集團賽特有限責任公司收到國家藥監局頒發的巴瑞替尼片《藥品註冊證書》，該藥品為按新註冊分類4類獲批的仿製藥，視為透過仿製藥質量和療效一致性評價，規格為2mg。巴瑞替尼片為JAK1和JAK2抑制劑，用於多種炎症及自身免疫性疾病治療。本次獲證豐富了公司製劑產品儲備，有助於提升市場競爭力。
-
----
-
-### 2026-12-18 15:41:00  #經濟數據 #中國
-
-【報告：2026年國內遊戲市場實際銷售收入3714.19億元 同比增長5.88%】報告內容顯示，2026年，國內遊戲市場實際銷售收入3714.19億元，同比增長5.88%，遊戲使用者規模6.87億人，同比增長0.55%。
-
----
-
-### 2026-12-18 15:40:55  #其他
-
-【安徽對合肥、六安、馬鞍山、蕪湖等九地低溫雨雪冰凍災害應急響應提升至三級】據安徽省氣象部門預報，12月18至19日淮河以南地區有大雪到暴雪，部分地區大暴雪，21日前氣溫持續偏低。根據《安徽省低溫雨雪冰凍災害應急預案》規定，經會商研判，省防災減災救災委員會定於12月18日14時將合肥、六安、馬鞍山、蕪湖、宣城、銅陵、池州、安慶、黃山市的低溫雨雪冰凍災害應急響應提升至三級。
-
----
-
-### 2026-12-18 15:40:49  #其他
-
-【俄方稱盧甘斯克地區一公交遭襲 致3死8傷】俄方任命的盧甘斯克地區領導人帕謝奇尼克12月18日通報稱，當天早高峰時段，盧甘斯克地區一輛公交車遭烏軍襲擊。初步資料顯示，有3人死亡，8人受傷。（央視新聞）
-
----
-
-### 2026-12-18 15:40:36  #公司
-
-【富邦新材：出售參股子公司股權累計收到2.78億元轉讓款】富邦新材公告稱，公司此前審議透過將持有的寧波中華紙業有限公司2.5%股權以3.70億元的價格轉讓給金光紙業（中國）投資有限公司，該股權轉讓已完成工商變更登記，公司不再持有中華紙業股權。日前公司收到第三期股權轉讓款9200萬元，截至公告披露日，合計收到股權轉讓款2.78億元，後續將按規定披露剩餘轉讓款收款進展。
-
----
-
-### 2026-12-18 15:40:25  #市場 #焦點
-
-南向資金淨賣出額達100億港元。
-
----
-
-### 2026-12-18 15:40:10  #MKT News #Commodities #Energy
-
-Indonesia's energy minister said the government would seek a compromise to resolve the 2027 fuel subsidy issue.
-
----
-
-### 2026-12-18 15:40:04  #國際
-
-印度尼西亞能源部長：將努力尋找折中方案，以解決2027年的燃料補貼問題。
-
----
-
-### 2026-12-18 15:39:40  #市場
-
-港股港口航運板塊持續走強，招商局港口(00144.HK)、中遠海控(01919.HK)漲超3%，中國外運(00598.HK)、東方海外國際(00316.HK)等跟漲。
-
----
-
-### 2026-12-18 15:39:35  #宏觀
-
-【跨境電商綜試區工作推進會在京召開】12月17日，2026年跨境電商綜試區工作推進會在北京召開。會議深入貫徹落實中央經濟工作會議精神，全面總結跨境電商發展和綜試區建設成效，分析發展形勢，研究下一步工作安排。商務部黨組成員、中華人民共和國國際貿易談判副代表（副部長級）張力出席會議並講話。
-
-會議指出，黨中央、國務院高度重視跨境電商發展。近年來，商務部會同有關部門和各地方加強政策、管理和服務創新，跨境電商規模快速增長，質量持續提高，結構不斷最佳化。一大批經營主體和國際品牌發展壯大，跨境電商生態體系不斷完善。
-
-會議強調，各級商務主管部門要把思想和行動統一到黨中央決策部署上來，落實努力塑造自主推動、安全韌性、合作共贏對外開放新格局的要求，繼續發揮跨境電商綜試區創新高地作用，深化國際互利合作，促進跨境電商創新發展，為貿易強國建設作出新貢獻。
-
----
-
-### 2026-12-18 15:39:34  #MKT News #Market Regions #Greater China #00144.HK #Impact bullish #01919.HK #00598.HK
-
-Hong Kong port and shipping stocks extended gains, with China Merchants Port (00144.HK) and COSCO Shipping Holdings (01919.HK) up more than 3%. Sinotrans (00598.HK) and OOIL (00316.HK) also rose.
-
----
-
-### 2026-12-18 15:39:16  #MKT News #Market Regions #Europe & UK #EURUSD
-
-ECB Governing Council member Rehn: By early 2027, we will know whether second-round effects are emerging.
-
----
-
-### 2026-12-18 15:39:14  #MKT News #Market Regions #Greater China
-
-【Meeting on cross-border e-commerce pilot zones held in Beijing】A meeting on advancing China’s cross-border e-commerce pilot zones was held in Beijing on Dec. 17, 2026. MOFCOM and other departments have expanded policy and service innovation as the sector’s scale, quality and ecosystem have improved. The meeting called for pilot zones to continue serving as hubs for innovation, deepen mutually beneficial international cooperation and support a more autonomous, secure and resilient model of opening up.
-
----
-
-### 2026-12-18 15:39:08  #公司
-
-【“亞博科技”正式更名為“金鼎金融科技”】12月18日，金鼎金融科技集團有限公司（原稱“亞博科技控股有限公司”)宣佈，集團英文名稱已正式由“AGTech Holdings Limited”更改為“GoldRock Fintech Group Limited”，並採納及註冊中文名稱“金鼎金融科技集團有限公司”為第二名稱。
-
----
-
-### 2026-12-18 15:39:00  #公司
-
-【華東醫藥在浙江投資成立藥材公司】企查查APP顯示，近日，華東醫藥藥材（浙江）有限公司成立，經營範圍包含：藥品批發；中藥飲片代煎服務；國家重點保護水生野生動物及其製品經營利用等。企查查股權穿透顯示，該公司由華東醫藥全資持股。
-
----
-
-### 2026-12-18 15:38:57  #MKT News #Market Regions #Japan & APAC
-
-Bank of Japan Governor Kazuo Ueda: We will continue working to stabilize underlying inflation at 2% in 2027 and beyond.
-
----
-
-### 2026-12-18 15:38:46  #公司
-
-【香港銀行同業結算公司：網站已恢復正常 支付系統服務不受影響】香港銀行同業結算有限公司表示，基於網路安全考慮，曾短暫停止其公眾網站服務作為預防性措施，目前網站已恢復正常運作，其他服務包括銀行同業支付系統的服務不受影響。
-
----
-
-### 2026-12-18 15:38:21  #其他
-
-雷恩：到2027年初，我們將知道第二輪效應是否正在顯現。
-
----
-
-### 2026-12-18 15:38:19  #央行 #國際
-
-日本央行行長植田和男：我們將在2027年及以後努力將潛在通脹率穩定在2%。
-
----
-
-### 2026-12-18 15:38:08  #央行 #國際
-
-歐洲央行管委歐洲央行管委雷恩：不確定性過大，無法就明年加息發表評論。
-
----
-
-### 2026-12-18 15:37:43  #公司
-
-【泰豪科技：副總裁羅新傑因個人原因辭職】泰豪科技12月18日公告，公司董事會於近日收到公司副總裁羅新傑的辭職申請，羅新傑因個人原因，申請辭去公司副總裁職務。辭職後，羅新傑將不在公司及子公司擔任任何職務。羅新傑正在辦理工作交接手續，其正式離任時間為2026年12月31日。
-
----
-
-### 2026-12-18 15:37:39  #MKT News #Market Regions #Japan & APAC
-
-Bank of Japan Governor Ueda's news conference has ended.
-
----
-
-### 2026-12-18 15:37:31  #公司
-
-【京儀裝備：副總經理高立東因個人原因離任】京儀裝備公告稱，公司董事會於2026年12月18日收到副總經理高立東提交的書面辭職報告，高立東因個人原因申請辭去公司副總經理職務，辭職報告自董事會收到之日起生效。離任後，高立東不再擔任公司及子公司任何職務。其已完成工作交接，離任不會影響公司正常執行。截至公告披露日，高立東未持有公司股份，不存在未履行完畢的公開承諾。
-
----
-
-### 2026-12-18 15:37:28  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bearish
-
-Bank of Japan Governor Kazuo Ueda: 2026 will be a year in which underlying inflation reaches 2%.
-
----
-
-### 2026-12-18 15:37:25  #公司
-
-【新華傳媒：發行股份購買資產暨關聯交易事項推進中】新華傳媒公告稱，公司擬以發行股份方式購買上海介面財聯社科技股份有限公司100%股權，預計構成重大資產重組，不構成重組上市，本次交易構成關聯交易，標的資產估值及定價尚未確定。截至本公告披露日，本次交易涉及的審計、評估等工作正在有序推進中。本次交易尚需公司董事會再次審議、股東會審議批准及監管機構批准，能否透過審批存在不確定性。
-
----
-
-### 2026-12-18 15:37:21  #公司
-
-【蔚藍生物：獲得鴿新城疫滅活疫苗新獸藥註冊證書】蔚藍生物公告稱，公司全資子公司青島蔚藍動物保健集團有限公司與其他單位聯合申報的“鴿新城疫滅活疫苗(aYQ株)”獲批為二類新獸藥，近日取得農業農村部核發的《新獸藥註冊證書》，監測期4年。該產品用於預防鴿新城疫（基因Ⅵ型），適用於30日齡以上健康鴿，免疫產生期為14日，幼鴿免疫期4個月、種鴿免疫期6個月。該產品上市前還需取得獸藥產品批准文號，證書取得有利於豐富公司產品品類、完善產品佈局。
-
----
-
-### 2026-12-18 15:37:16  #MKT News #Macro & Rates #Market Regions #Japan & APAC
-
-Bank of Japan Governor Kazuo Ueda: It would be preferable for the estimated range of the neutral interest rate to narrow, but there is no guarantee it will.
-
----
-
-### 2026-12-18 15:37:07  #央行 #國際
-
-日本央行行長植田和男：2026年是潛在通脹達到2%的年份。
-
----
-
-### 2026-12-18 15:37:04  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bullish
-
-【Yen pares gains against dollar during Ueda's press conference】The yen gradually pared its earlier gains against the dollar during Bank of Japan Governor Ueda's press conference, analyst Yoshiaki Nohara said. Ueda's remarks may have disappointed investors seeking a more hawkish stance and clearer guidance on the pace of rate hikes. For the BOJ, however, retaining flexibility on the pace of tightening is more important as long as the yen does not plunge.
-
----
-
-### 2026-12-18 15:37:01  #國際
-
-【日本將大規模引進無人機】日本政府今天（12月18日）召開內閣會議，透過新版“安保三檔案”。對於執政黨內部協商的焦點之一——核武器“不擁有、不製造、不運進”的無核三原則，新版檔案明確寫入“作為政策方針予以堅持”，但未將“不運進”原則的例外情況明確寫入檔案。 關於核動力潛艇的引進問題，檔案明確提出，將對引進以核能為動力的潛艇進行研究，併力爭在下一財年內作出結論。 在防衛經費方面，檔案提出，從2027年度起的未來5年，日本防衛費總額預計將達到約66.3萬億日元，約為現行防衛力整備計劃所列43萬億日元的1.5倍。如果計入相關經費，未來5年日本防衛相關支出總額預計將達到約90萬億日元。預計到2031財年，年度經費規模將達到約20萬億日元，約佔國內生產總值（GDP）的3%。 此外，日本陸上自衛隊將合併東部方面隊和東北方面隊，將現有的5個方面隊調整為4個方面隊。 同時，考慮到引進無人機等裝備有助於減少人員需求，日本政府計劃在未來約10年內，將陸上自衛隊員從現行計劃規定的14.9萬人削減至13.9萬人。 關於“新型作戰方式”，日本還將推進大規模引進無人機，並利用人工智慧（AI）加快決策速度。檔案還提出，為應對持久戰，將強化“持續作戰能力”。  （CCTV國際時訊）
-
----
-
-### 2026-12-18 15:36:34  #公司 #市場
-
-【東方證券：維持立訊精密“買入”評級，通訊及資料中心業務高速成長】東方證券日前研報指出，立訊精密消費電子業務穩健，通訊及資料中心業務高速成長。公司傳統主力產品維持穩健交付，同時積極把握AI終端、AIPC、新一代可穿戴產品的創新機會。在PC領域，根據公司公告，立訊基於零件+模組+系統組裝的深度垂直模式完成了品牌客戶全覆蓋，今年對比去年實現倍數的成長，未來幾年預計以年增超過500萬臺的速度持續增長。物理AI相關硬體上，目前多數客戶和產品類別交付在幾十萬到百萬級；千萬級交付產品的開發已經接近尾聲，量產交付有望在2027年落地。該行預測公司26-28年歸母淨利潤分別為194.83/278.59/372.82億元（原26-27年預測為234.82/302.44億元，主要根據行業景氣度及公司經營情況，調整營業收入、毛利率與費用率等）。根據可比公司27年平均18倍PE估值，給予64.80元目標價（原目標價為83.88元），維持“買入”評級。
-
----
-
-### 2026-12-18 15:36:06  #其他
-
-【2026快手音樂大會：宣推影片互動超3億次，打歌活動直播場觀超3.1億】2026快手音樂生態大會舉行。快手音樂中心負責人於藍表示，“平臺持續與產業握手，把好內容做出來，與生態握手，把好歌曲推出來”。據介紹，音樂內容生產方面，自制業務從作品企劃、製作延伸至全網宣推、線上打歌和線下演出，全年舉辦21場線上打歌活動，累計直播場觀超3.1億。歌曲宣發推廣方面，宣推平臺全年服務590首歌曲，相關影片累計互動3億次，同比增長58%。（新浪科技）
-
----
-
-### 2026-12-18 15:36:05  #國際
-
-【外交部：對斯凱里特總理獲得連任表示祝賀】12月18日，外交部發言人郭嘉昆主持例行記者會。有記者問，據報道，北京時間12月17日，多米尼克大選結果揭曉，羅斯福·斯凱里特將連任總理。請問中方對此有何評論？郭嘉昆表示，中方對斯凱里特總理獲得連任表示祝賀。多米尼克是中國在加勒比地區的好朋友、好夥伴。中方願同多方一道努力，不斷深化兩國各領域互利友好合作，造福兩國人民。（央視新聞）
-
----
-
-### 2026-12-18 15:35:31  #公司
-
-【滬矽產業：科創半導體ETF華夏增持847.29萬股，持股比例升至5.00%】滬矽產業公告，公司股東華夏基金管理有限公司旗下科創半導體ETF華夏於2026年12月17日透過集中競價交易增持公司股份847.29萬股，增持資金來源於ETF基金資產。本次權益變動前，科創半導體ETF華夏持有公司股份1.57億股，佔總股本的4.74%；本次權益變動後，持有公司股份1.65億股，佔總股本的5.00%。本次權益變動屬於增持，不觸及要約收購，不會導致公司控制權變更。
-
----
-
-### 2026-12-18 15:35:29  #公司
-
-【三隻羊集團旗下商務資訊諮詢公司擬登出】天眼查經營風險資訊顯示，近日，合肥三羊開泰商務資訊諮詢有限公司新增一則簡易登出公告，公告期自2026年12月8日至12月27日。該公司成立於2022年12月，法定代表人為杜剛，註冊資本500萬人民幣，經營範圍包括法律諮詢、智慧財產權服務、資訊諮詢服務等，由三隻羊（合肥）控股集團有限公司全資持股。
-
----
-
-### 2026-12-18 15:35:22  #公司
-
-【三隻羊集團旗下商務資訊諮詢公司擬登出】天眼查經營風險資訊顯示，近日，合肥三羊開泰商務資訊諮詢有限公司新增一則簡易登出公告，公告期自2026年12月8日至12月27日。該公司成立於2022年12月，法定代表人為杜剛，註冊資本500萬人民幣，經營範圍包括法律諮詢、智慧財產權服務、資訊諮詢服務等，由三隻羊（合肥）控股集團有限公司全資持股。
-
----
-
-### 2026-12-18 15:35:11  #MKT News #Important #Market Themes #The Trump Trade #Market Regions #Greater China #Hang Seng Index #Impact bullish #CSI300 #S&P500
-
-【MOFCOM says China will implement further extension of tariff truce with U.S.; foreign ministry has no further details】China will implement a further extension of the tariff truce arrangement reached with the U.S. in Kuala Lumpur last year, a MOFCOM spokesperson said, according to a foreign ministry spokesperson. Asked whether the Jan. 10 deadline would be extended, foreign ministry spokesperson Guo Jiakun said he had no further information.
-
----
-
-### 2026-12-18 15:34:53  #公司
-
-【杭可科技：聘任韓青為公司財務總監】杭可科技公告稱，公司董事會近日收到財務總監徐虎的辭職報告，徐虎因個人原因申請辭去財務總監職務，辭職後不在公司擔任任何職務，其離任不會對公司正常生產經營活動產生不利影響。公司於2026年12月18日召開第四屆董事會第十四次會議，審議透過聘任韓青為公司財務總監，任期自本次董事會審議透過之日起至本屆董事會屆滿之日止。
-
----
-
-### 2026-12-18 15:34:47  #公司
-
-【德林海：選舉馬建華為公司董事長】德林海公告稱，胡明明因工作調整辭去公司第四屆董事會董事長職務，辭職後仍擔任公司非獨立董事、提名委員會委員、戰略委員會委員（召集人），辭任未導致董事會人數變化，不影響公司正常運營。2026年12月18日，公司召開第四屆董事會第十二次會議，審議透過選舉原副董事長馬建華為公司第四屆董事會董事長，馬建華不再擔任副董事長，任期自本次董事會審議透過之日起至第四屆董事會任期屆滿之日止。
-
----
-
-### 2026-12-18 15:34:29  #公司
-
-【雲鼎科技、山東能源集團等成立綠智私募股權投資基金】企查查APP顯示，近日，青島綠智私募股權投資基金合夥企業（有限合夥）成立，經營範圍包含：以私募基金從事股權投資、投資管理、資產管理等活動。企查查股權穿透顯示，該企業由山東能源集團有限公司全資子公司兗礦資本管理有限公司、雲鼎科技等共同出資。
-
----
-
-### 2026-12-18 15:34:24  #焦點 #國際
-
-【商務部稱將落實中美關稅休戰安排進一步延期，外交部：沒有更多資訊補充】12月18日，外交部發言人郭嘉昆主持例行記者會。法新社記者提問，中國商務部發言人表示，將落實去年在吉隆坡與美方達成的關稅休戰安排的進一步延期。外交部對此是否有更多細節可以提供？能否確認目前1月10日的期限將予以延長？對此，郭嘉昆表示：“正如你所說，中方主管部門已經就此作出了表態，我沒有更多的資訊可以補充。”（澎湃新聞）
-
----
-
-### 2026-12-18 15:34:22  #公司
-
-【淘天披露平臺治理進展：幫助商家挽回損失超16億元】昨日，淘天集團智慧財產權合作伙伴大會在上海召開，淘天集團副總裁葉智飛介紹，過去一年淘天努力推動AI技術與電商場景深度融合，持續改善消費者和商家的體驗，平臺收到的消費者和權利人涉知產舉報量下降超過50%。會上，淘天宣佈知產智慧維權助理開放試用。目前，平臺日均掃描和檢測約3億件商品，今年以來累計處置禁限售違規商品6600萬件。今年以來，淘天平臺透過預警異常訂單，幫助商家挽回損失超過16億元。（新浪科技）
-
----
-
-### 2026-12-18 15:34:15  #MKT News #Market Regions #Greater China
-
-【China comments after India reaches agreements with Canada, US and EU】China consistently calls on all sides to uphold free trade and multilateralism, Foreign Ministry spokesman Guo Jiakun said on Dec. 18, responding to a question about Indian Prime Minister Narendra Modi’s agreements with Canada, the United States and the European Union during visits to Czechia, Canada, the US and Belgium last week.
-
----
-
-### 2026-12-18 15:34:09  #公司
-
-【上海建工：首次回購股份25萬股 支付金額50.50萬元】上海建工公告稱，公司回購方案金額區間為5000萬元-8000萬元，回購價格不超過3.18元/股，用途為維護公司價值及股東權益，實施期限為2026年11月28日至2027年2月28日。2026年12月18日，公司以集中競價方式首次回購股份25.00萬股，佔總股本比例0.0028%，回購價格為2.02元/股，累計支付總金額50.50萬元。
-
----
-
-### 2026-12-18 15:34:02  #公司
-
-【三維股份：控股股東葉繼躍質押200萬股公司股份】三維股份公告稱，公司控股股東、實控人之一葉繼躍本次質押200萬股公司股份，佔其所持股份比例0.62%，佔公司總股本比例0.19%，質押用途為自身生產經營，質權人為中信銀行股份有限公司台州三門支行，質押期限為2026年12月17日至2036年12月16日。本次質押後，葉繼躍累計質押1.76億股，佔其所持股份的54.46%，佔公司總股本的17.06%；葉繼躍及其一致行動人張桂玉累計質押1.97億股，佔其合計持股的50.91%，佔公司總股本的19.15%。本次質押風險可控，不存在可能導致公司實際控制權變更的實質性因素。
-
----
-
-### 2026-12-18 15:34:01  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bearish
-
-Bank of Japan Governor Kazuo Ueda, asked about the possibility of a policy adjustment, said “every meeting” naturally includes “the next meeting” and that this has not changed.
-
----
-
-### 2026-12-18 15:33:57  #其他
-
-商務部辦公廳等8單位關於推進企業出海服務“高效辦成一件事”的通知。
-
----
-
-### 2026-12-18 15:33:56  #MKT News #Market Regions #Greater China
-
-【China’s poverty reduction model and experience are increasingly benefiting the world】China has made poverty reduction the top priority among the eight cooperation areas under its Global Development Initiative and included global poverty-reduction cooperation in its 15th Five-Year Plan outline, Foreign Ministry spokesman Guo Jiakun said on Dec. 18. China also launched a global poverty reduction and development partnership alliance this year with 53 countries and nine international institutions. Chinese hybrid rice is now grown in nearly 70 countries, Juncao technology is used in more than 100, and Luban workshops operate in over 30.
-
----
-
-### 2026-12-18 15:33:41  #其他
-
-【最高人民法院釋出未成年人保護民事公益訴訟典型案例】本次釋出的案例具有以下特徵：第一，聚焦網路空間治理，推動淨化未成年人網路環境。第二，壓實經營者主體責任，推動社會保護義務落地落實。案例四中，學校周邊商戶開設“隱形網咖”，向在校學生提供手機寄存和Wi-Fi上網有償服務，導致未成年人逃避家校監管、沉迷網路，人民法院判令其停止相關經營行為並公開道歉。第三，維護未成年人人格權等合法權益，守護未成年人身心健康。案例七中，陳某某利用為兒童攝影之便，釋出、售賣未成年女性照片和影片，侵害未成年人群體權益，損害未成年人身心健康，人民法院判令其永久刪除相關內容、賠禮道歉，為未成年人健康成長消除隱患。
-
----
-
-### 2026-12-18 15:33:31  #公司
-
-【福元醫藥：FY105注射液獲得藥物臨床試驗批准通知書】福元醫藥公告，公司近日收到國家藥監局核准簽發的關於FY105注射液的《藥物臨床試驗批准通知書》，同意本品開展臨床試驗。FY105注射液為公司自主研發的化學藥品1類創新藥，適用於預防或治療動靜脈血栓，給藥途徑為皮下注射，目前國內外尚無同型別同靶點產品獲批上市。截至目前，FY105注射液相關專案累計研發投入約人民幣2364.11萬元（未經審計）。根據藥品註冊相關法律法規要求，藥物在獲得藥物臨床試驗批准通知書後，尚需開展臨床試驗並經國家藥監局審評、審批透過後方可生產上市，藥品研發及至上市容易受到一些不確定性因素的影響。
-
----
-
-### 2026-12-18 15:33:20  #央行 #國際
-
-日本央行行長植田和男：當被問及政策調整可能性的措辭時，“每次會議”也包括“下次會議”這一事實沒有改變。
-
----
-
-### 2026-12-18 15:33:07  #經濟數據 #歐元區
-
-【德國聯邦統計局：11月生產者物價指數同比上漲8.5%】德國聯邦統計局資料顯示，11月生產者物價指數（PPI）同比上漲8.5%，高於市場預期。
-
----
-
-### 2026-12-18 15:32:17  #MKT News #Market Themes #AI Revolution #Market Regions #Japan & APAC #Nikkei 225 #Impact bearish
-
-Bank of Japan Governor Kazuo Ueda: The evolution of the AI boom could pose downside risks to the economy.
-
----
-
-### 2026-12-18 15:32:09  #央行 #國際
-
-日本央行行長植田和男：人工智慧熱潮的發展可能構成經濟下行風險。
-
----
-
-### 2026-12-18 15:32:04  #MKT News #Macro & Rates #Market Regions #Japan & APAC
-
-Bank of Japan Governor Kazuo Ueda: Monetary policy will be decided based on data at each meeting.
-
----
-
-### 2026-12-18 15:31:29  #MKT News #Commodities #Precious Metals #Market Regions #Greater China #XAUUSD #Impact bullish
-
-Shanghai Gold Exchange gold T+D rose 0.09% to 792.69 yuan/gram at Friday's close on Dec. 18. Silver T+D gained 0.41% to 10,225 yuan/kg.
-
----
-
-### 2026-12-18 15:31:12  #央行 #國際
-
-日本央行行長植田和男：將在每次會議上根據當時可獲得的資料作出決策。
-
----
-
-### 2026-12-18 15:31:05  #國際
-
-【盧安達擬自2027年年中接收歐洲五國遣返移民】當地時間12月17日，盧安達內政部長樊尚·比魯塔表示，盧安達計劃於2027年1月與德國、丹麥、奧地利、希臘和荷蘭簽署移民合作諒解備忘錄，並於2027年年中接收首批被遣返移民。他強調，這一合作旨在打擊人口販運網路，減少進入歐洲的非法移民數量。（央視新聞）
-
----
-
-### 2026-12-18 15:30:46  #MKT News
-
-A magnitude-5.9 earthquake struck the Savu Sea off Indonesia at 15:06 on Dec. 18, at a depth of 100 km, cenc said.
-
----
-
-### 2026-12-18 15:30:39  #國際
-
-中國地震臺網正式測定：12月18日15時06分在印尼薩武海（南緯9.80度，東經121.40度）發生5.9級地震，震源深度100千米。
-
----
-
-### 2026-12-18 15:30:24  #央行 #資料
-
-泰國央行：12月11日泰國淨遠期頭寸為271億美元，12月4日為271億美元。
-
----
-
-### 2026-12-18 15:30:23  #市場 #焦點
-
-南向資金淨賣出額達90億港元。
-
----
-
-### 2026-12-18 15:30:21  #央行 #國際
-
-泰國央行：12月11日，泰國國際儲備為2643億美元，而12月4日為2647億美元。
-
----
-
-### 2026-12-18 15:30:14  #市場
-
-越南VN指數下跌2.1%，至1613.25。
-
----
-
-### 2026-12-18 15:30:05  #央行 #國際
-
-日本央行行長植田和男：我想再次強調，與過去相比，外匯對物價的影響正在增大。
-
----
-
-### 2026-12-18 15:29:49  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bearish
-
-Bank of Japan Governor Kazuo Ueda: Exchange-rate movements are having a greater impact on prices than in the past.
-
----
-
-### 2026-12-18 15:29:25  #MKT News #Market Regions #Greater China
-
-【Lukashenko says China will not pressure Belarus in Western interests; Beijing responds】Chinese Foreign Ministry spokesperson Guo Jiakun said on Dec. 18 that China pursues an independent foreign policy, develops ties with other countries on the basis of mutual respect and win-win cooperation, and firmly opposes interference in other countries’ internal affairs.
-
----
-
-### 2026-12-18 15:29:20  #國際
-
-鎧俠表示，此次收購（東芝在菲律賓的固態硬碟製造業務）有助於確保其固態硬碟產品的穩定生產與供應。
-
----
-
-### 2026-12-18 15:29:03  #其他
-
-【矽基流動上線高速版DeepSeek V4.1 Flash 1214】12月18日，據矽基流動訊息，矽基流動現已上線深度求索最新開源的DeepSeek V4.1 Flash 1214。現在，平臺的V4.1-Flash-1017已更新至V4.1-Flash-1214版本。API呼叫方式保持不變，開發者無需修改配置，即可在現有工作流中體驗新版模型能力。
-
----
-
-### 2026-12-18 15:28:53  #國際
-
-【外交部：中國的減貧理念和實踐經驗正在加速轉化為惠及世界的公共產品】郭嘉昆表示，消除貧困是人類的共同理想，也需要各國團結應對。中國歷史性解決絕對貧困問題，走出了一條中國特色減貧道路，同時將減貧列為全球發展倡議八大重點合作領域之首，將促進全球減貧合作寫入“十五五”規劃綱要，願同各方攜手破解發展難題。如今來自中國的雜交水稻遠播近70國，菌草技術在100多個國家落地，魯班工坊在30多個國家建成。今年中國還同53個國家，9個國際機構共同發起成立全球減貧與發展夥伴聯盟，中國的減貧理念和實踐經驗正在加速轉化為惠及世界的公共產品。我們願繼續與各方一道，秉持團結初心，合力建設遠離貧困，共同繁榮的美好世界。（央視新聞）
-
----
-
-### 2026-12-18 15:28:48  #MKT News #Important #Market Themes #Chip Wars #Market Regions #Greater China
-
-【China says its position on U.S. chip exports is consistent】China’s position on U.S. chip exports to China remains consistent, Foreign Ministry spokesman Guo Jiakun said on Dec. 18, responding to a report that a U.S. rule expected in coming weeks would require chipmakers to install location-verification software in chips to enable greater control.
-
----
-
-### 2026-12-18 15:28:27  #MKT News #Market Regions #Japan & APAC
-
-Japan says it is seeking to strengthen U.S. nuclear deterrence.
-
----
-
-### 2026-12-18 15:27:56  #MKT News #Important #Commodities #Industrial Metals #Copper #Impact bullish
-
-Shanghai Futures Exchange inventories fell 554 tonnes for copper, 5,251 tonnes for aluminum, 19,397 tonnes for zinc, 499 tonnes for lead, 970 tonnes for nickel and 1,017 tonnes for tin this week. Natural rubber inventories rose 7,031 tonnes.
-
----
-
-### 2026-12-18 15:27:47  #MKT News #Market Regions #Japan & APAC
-
-Japan said it will offer fiscal incentives to encourage consolidation and improve efficiency across its fragmented defense industry.
-
----
-
-### 2026-12-18 15:27:47  #MKT News #Important #Market Regions #Greater China #Japan & APAC
-
-【China to closely monitor Japan's planned revisions to three security documents】China has repeatedly stated its position and will closely monitor the documents Japan's government is due to release, Foreign Ministry spokesperson Guo Jiakun said on Dec. 18, responding to a KYODO question.
-
----
-
-### 2026-12-18 15:27:28  #其他
-
-上期所：本週銅庫存減少554噸，鋁庫存減少5251噸，鋅庫存減少19397噸，鉛庫存減少499噸，鎳庫存減少970噸，錫庫存減少1017噸，天然橡膠庫存增加7031噸。
-
----
-
-### 2026-12-18 15:27:16  #其他
-
-【藏粵直流工程廣東段首基鐵塔完成組立】18日，藏東南至粵港澳大灣區±800千伏特高壓直流輸電工程（藏粵直流工程）線路廣東段首基鐵塔在廣東省東莞市完成組立，標誌著工程從基礎施工階段邁入鐵塔組立階段。（新華社）
-
----
-
-### 2026-12-18 15:27:12  #MKT News #Market Regions #Japan & APAC #Nikkei 225 #Impact bullish
-
-Japan says it will establish government-owned, privately operated defense plants.
-
----
-
-### 2026-12-18 15:26:57  #MKT News #Important #Market Themes #The Trump Trade #Commodities #Energy #Market Regions #Greater China #WTI #Impact bullish
-
-【Trump says U.S. and China are discussing a deal to refine U.S. crude in China; Beijing says mutually beneficial cooperation serves both countries’ interests】China’s Foreign Ministry said details of the proposed arrangement should be directed to relevant Chinese authorities, adding that mutually beneficial cooperation and stable U.S.-China economic ties serve both countries’ interests.
-
----
-
-### 2026-12-18 15:26:50  #MKT News #Market Regions #Japan & APAC
-
-Japan’s National Security Strategy prioritizes drones, ammunition stockpiles and the ability to sustain a prolonged war.
-
----
-
-### 2026-12-18 15:26:47  #國際
-
-【外交部：中方在美國輸華晶片問題上的立場是一貫的】12月18日，外交部發言人郭嘉昆主持例行記者會。有記者問，美國未來幾周將有一項新規定，要求晶片製造商在晶片中安裝位置驗證軟體，以便進行更多的控制。請問中方有何評論？郭嘉昆表示，中方在美國輸華晶片問題上的立場是一貫的。（央視新聞）
-
----
-
-### 2026-12-18 15:26:38  #MKT News #Market Regions #Greater China #Brent #Impact bullish #WTI
-
-【China opposes EU sanctions extending to third countries, foreign ministry says】China opposes unilateral sanctions lacking a basis in international law or authorization from the UN Security Council, Foreign Ministry spokesman Guo Jiakun said on Dec. 18. The EU adopted its 22nd round of sanctions against Russia on Dec. 17, expanding financial and energy restrictions to entities in Central Asia, Southeast Asia and the Middle East and further restricting Russian athletes’ participation in sports.
-
----
-
-### 2026-12-18 15:26:37  #MKT News #Market Regions #Japan & APAC
-
-Japan says it will decide by March 2028 whether to introduce nuclear-powered submarines.
-
----
-
-### 2026-12-18 15:26:37  #央行 #日本央行
-
-日本央行行長植田和男表示，日本經濟尚未實現穩定、可持續的通脹水平。
-
----
-
-### 2026-12-18 15:26:26  #MKT News #Market Regions #Japan & APAC
-
-Japan says it will procure submarines equipped with vertical missile launch systems and is considering nuclear propulsion.
-
----
-
-### 2026-12-18 15:26:18  #國際
-
-【盧卡申科稱中國不會為西方利益施壓白俄羅斯，外交部：堅決反對干涉他國內政】12月18日，外交部發言人郭嘉昆主持例行記者會。塔斯社記者提問，白俄羅斯總統盧卡申科昨天表示，中國不會為了西方的利益而對白俄羅斯施壓，因為這種做法將無法維持兩國之間的良好關係。中方對此有何評論？郭嘉昆表示，中國一貫奉行獨立自主的外交政策，秉持相互尊重，合作共贏的原則，發展同各國關係，堅決反對干涉他國內政。
-
----
-
-### 2026-12-18 15:26:15  #MKT News #Market Regions #Greater China
-
-【China PV midstream prices remain weak this week, industry group says】Prices across China’s midstream solar supply chain remained weak this week, the China Nonferrous Metals Industry Association’s Silicon Industry Branch said. Wafer prices fell, with only N-type G12 wafers unchanged week on week. Cell prices continued to decline, with M10 nearing cash costs; G12R held relatively firm on export stockpiling for India, while G12 fell more sharply as domestic utility-scale demand weakened. Module quotes were stable, but transaction prices continued to drift lower. Year-end installations at domestic utility-scale projects are nearing completion, new tendering continues to shrink and demand remains weak. Export stockpiling in markets including India provided limited support, while production cuts remained modest, leaving supply and demand pressures weighing on prices.
-
----
-
-### 2026-12-18 15:26:09  #國際
-
-【歐盟對俄第22輪制裁不斷向第三國延伸，外交部：一貫反對非法單邊制裁】12月18日，外交部發言人郭嘉昆主持例行記者會。今日俄羅斯記者提問，歐盟於12月17日透過第二十二輪對俄製裁，不僅進一步擴大了金融和能源領域的限制措施，涉及中亞、東南亞、中東等多個國家的相關機構，還對俄羅斯運動員參賽作出了進一步限制。請問中方如何看待對俄製裁不斷向人員往來和體育交流領域延伸的趨勢，以及歐盟對俄製裁不斷向第三國延伸的趨勢？郭嘉昆表示，中方一貫反對缺乏國際法依據，沒有聯合國安理會授權的非法單邊制裁。
-
----
-
-### 2026-12-18 15:26:03  #行業 #焦點 #國際
-
-【中美正擬議在中國提煉美國原油協議？外交部：互利合作符合兩國共同利益】12月18日，外交部發言人郭嘉昆主持例行記者會。路透社記者提問，美國總統特朗普表示正與中國探討一項協議，根據該協議，美國原油將運往中國進行提煉。請問發言人能否提供更多關於這項擬議協議的細節，包括潛在的石油交易量以及該協議可能給兩國帶來的益處？“具體問題建議向中方主管部門詢問。”郭嘉昆表示，開展互利合作、維護中美經貿關係穩定發展，符合兩國共同利益。（澎湃新聞）
-
----
-
-### 2026-12-18 15:26:03  #MKT News #Market Regions #Japan & APAC
-
-Japan says it will ensure civilian production lines can be used for military purposes in wartime.
-
----
-
-### 2026-12-18 15:25:57  #MKT News #Market Regions #Greater China #Japan & APAC
-
-【China says Japan has non-negotiable international legal duty not to receive, produce, possess or proliferate nuclear weapons】China’s Foreign Ministry said on Dec. 18 that Japan, as a non-nuclear-weapon state party to the Nuclear Non-Proliferation Treaty, has an indisputable and non-waivable international legal obligation not to receive, produce, possess or proliferate nuclear weapons. The comments followed a question about Japan’s decision not to include an exception allowing nuclear weapons to be brought into the country in its revision of three national security documents. China said the international community would closely monitor Japan’s next steps.
-
----
-
-### 2026-12-18 15:25:37  #國際
-
-【外交部：不接受不製造不擁有不擴散核武器 是日方不容辯駁不可推卸的國際法義務】12月18日，外交部發言人郭嘉昆主持例行記者會。有記者問，日本政府決定在此次修訂“安保三檔案”時不寫入“不運進核武器”的例外規定，中方有何評論？郭嘉昆表示，中方已經多次重申，日本作為《不擴散核武器條約》無核武器締約國，不接受、不製造、不擁有、不擴散核武器是日方不容辯駁、不可推卸的國際法義務。國際社會將密切關注日方後續行動。
-
----
-
-### 2026-12-18 15:25:31  #國際
-
-日本表示將確保民用生產線在戰時可轉用於軍事生產。
-
----
-
-### 2026-12-18 15:25:27  #國際
-
-日本國家安全戰略將無人機、彈藥儲備及持續進行長期戰爭的能力列為優先事項。
-
----
-
-### 2026-12-18 15:25:13  #國際
-
-訊息人士稱，印度煉油商計劃尋求新條款，以免除其在不可抗力情況下的石油採購義務。
-
----
-
-### 2026-12-18 15:24:39  #公司
-
-【寧德時代在株洲投資成立新能源公司】企查查APP顯示，近日，株洲潤時新能源有限公司成立，經營範圍包含：新興能源技術研發；太陽能發電技術服務；熱力生產和供應；線上能源計量技術研發等。企查查股權穿透顯示，該公司由寧德時代間接全資持股。
-
----
-
-### 2026-12-18 15:24:30  #市場 #國際
-
-【矽業分會：矽片價格延續下行，電池片跌幅分化、元件低位弱穩】據安泰科監測，本週光伏中游產業鏈價格整體延續弱勢。矽片價格繼續下跌，僅N型G12規格環比持平；電池片價格延續下行且規格間走勢分化，M10已接近現金成本、G12R受印度市場出口備貨支撐相對堅挺、G12受國內集中式需求下調影響跌幅較大；元件報價區間持穩，成交重心繼續下移。年末國內集中式專案進入安裝收尾，新增招標繼續萎縮，終端需求整體缺乏拉動，僅印度等區域性市場備貨帶來階段性出口支撐；供應端各企業排產降幅有限，供需兩端壓力共同壓制中游價格。
-
----
-
-### 2026-12-18 15:23:37  #市場
-
-泰銖兌美元跌至34.17，為2025年4月初以來最低水平。
-
----
-
-### 2026-12-18 15:23:34  #其他
-
-【2026年我國人均快遞使用量將超145件】12月18日下午，國家郵政局舉行四季度例行新聞釋出會，介紹1—11月郵政行業經濟執行情況。今年是“十五五”開局之年，郵政行業頂住壓力、迎難而上，繼續保持總體平穩、向新向優向好的發展態勢，展現出強大韌性和活力, 實現了“十五五”良好開局。1—11月，郵政行業業務收入和快遞業務收入分別完成1.72萬億元和1.44萬億元，同比分別增長5.1%和6.3%。每天約有5.6億快件進入快遞網路，年人均快遞使用量將超過145件。（國家郵政局）
-
----
-
-### 2026-12-18 15:22:48  #央行 #歐洲央行
-
-【歐洲央行管委穆蘭：加息不太可能抑制法國經濟增長】歐洲央行管委穆蘭稱，加息不太可能抑制法國經濟增長；利率決策將繼續逐次會議作出，並以資料為依據；與2027年預期通脹相比，2.75%的利率仍屬“非常溫和”。
-
----
-
-### 2026-12-18 15:21:57  #公司
-
-【中郵證券：維持兆易創新“買入”評級，攜手塗鴉智慧聯名釋出桌面AI智慧體開發套件】中郵證券研報指出，兆易創新攜手塗鴉智慧聯名釋出桌面AI智慧體開發套件。公司聯合塗鴉智慧正式推出聯名桌面AI智慧體開發套件GD32H7DeskBuddy。裝置以GD32H779高效能MCU為主控，搭配GD32VW553-TY1Wi-Fi6與BluetoothLE5.2模組，基於開源TuyaOpen軟體開發，支援VibeCoding硬體在環開發模式，並預置全套外設驅動與主流大模型接入能力。開發者無需從零編寫底層驅動，即可快速完成從創意構思到產品落地的完整流程。GD32H7DeskBuddy桌面AI智慧體開發套件整合觸控顯示屏、前後雙攝像頭與語音互動等多模態能力，為開發者提供開箱即用的硬體開發平臺，推動雲端AI智慧體落地為桌面實體硬體。開發者可依託套件快速完成原型開發，應用於互動式AI玩具、智慧家居中控、創意硬體專案及高校多模態AI教學演示等多元場景。GD32H727系列算力進階，完善工業高效能產品矩陣。該行預計公司2026/2027/2028年分別實現收入292/336/388億元，歸母淨利潤分別為142/156/164億元，維持“買入”評級。
-
----
-
-### 2026-12-18 15:21:54  #央行 #國際
-
-日本央行行長植田和男表示，未與黑田東彥討論政策決定。
-
----
-
-### 2026-12-18 15:21:51  #其他
-
-豐田汽車工會將要求在2027年將基本工資提高15000日元/月。
-
----
-
-### 2026-12-18 15:21:39  #其他
-
-【從智慧安檢分揀到無人機送貨 郵政業加速智慧升級】今天國家郵政局舉行新聞釋出會，發言人胡凱表示，郵政行業是人工智慧應用的重要場景，目前已在行業多個生產作業環節得到應用，取得積極效果。在提升安全防控能力方面，寄遞企業使用智慧安檢輔助和智慧影片監控裝置，採用影象識別等技術，對違禁物品自動識別和剔除；採用影片識別等技術，自動檢測違規行為，有效減少暴力分揀、危險駕駛等行為，安全風險有效下降。（央視新聞）
-
----
-
-### 2026-12-18 15:21:26  #其他
-
-【郵政行業服務實體經濟 文旅跨界融合成新增長點】今天，國家郵政局舉行新聞釋出會，介紹今年以來郵政行業服務產業、服務實體經濟的進展成效。發言人表示，郵政行業服務產業的廣度與深度不斷拓展，服務實體經濟的支撐作用更加凸顯，同時加快與商旅文體健等融合發展，成為新的增長亮點。除了服務產業，郵政行業還在加快與商旅文體健等的融合發展，成為新的增長亮點。在機場、高鐵站，有行李直送、代辦託運；在景區、酒店，有智慧寄遞裝置，逛著逛著、買了東西隨手就能寄。寄遞服務正以“小切口”撬動文旅商體健消費“大市場”，為擴內需、促消費提供有力支撐。（央視新聞）
-
----
-
-### 2026-12-18 15:21:08  #觀點
-
-【花旗：維持申洲國際“買入”評級，預期2027年耐克訂單未見覆蘇】花旗發表研報指，耐克次財季收入同比跌11%，重申2027財年指引，並將持續削減體育服、Jordan及大中華區供應至2028年。繼6至8月削減約9%後，耐克採購於9至11月同比約跌12%，符合該行預期，申洲對耐克銷售於2026年下半年估計收窄至跌約10%，由上半年跌23%改善，但該行繼續預期2027年耐克對申洲訂單未見覆蘇。耐克佔申洲2026年上半年銷售比重已降至19%，而優衣庫與阿迪達斯合計約佔57%且仍在增長，耐克負面影響料緩和。以2027年預測約10倍前瞻市盈率(低於均值減1個標準差)及約6%股息率計，該行維持申洲國際“買入”評級，目標價60港元。
-
----
-
-### 2026-12-18 15:20:42  #其他
-
-【國家郵政局：我國已建成世界上規模最大的寄遞物流網路】在今天國家郵政局舉行的新聞釋出會上，新聞發言人胡凱表示，我國已建成世界上最為通達、最為普惠、規模最大、受益人數最多的寄遞物流網路。針對《物流網建設實施方案》的部署，國家郵政局將多措並舉構建與中國式現代化相適應的寄遞物流體系。胡凱表示，國家郵政局還將推進國家郵政快遞樞紐佈局建設。目前京津冀、長三角、粵港澳大灣區、成渝地區等郵政快遞樞紐叢集加快成形，鄂州、南京、嘉興等郵政快遞樞紐的功能加快釋放，有效提升了當地樞紐輻射能級和開放水平。下一步還將加快實施國家郵政快遞樞紐建設和能力提升工程，推進國家郵政快遞樞紐與國家物流樞紐、綜合貨運樞紐一體銜接，積極打造多式聯運中心和供應鏈中心，吸引上下游產業集聚發展。在樞紐網路加快佈局的同時，國家郵政局還將著力提升城鄉寄遞物流服務能力。（央視新聞）
-
----
-
-### 2026-12-18 15:20:15  #市場 #焦點
-
-南向資金淨賣出額達80億港元。
-
----
-
-### 2026-12-18 15:19:42  #經濟數據 #中國
-
-【農業農村部：12月7-13日 生豬定點屠宰企業生豬平均收購價格同比下降14.3%】據農業農村部監測，2026年12月7-13日，生豬定點屠宰企業生豬平均收購價格為11.13元/公斤，環比下降0.8%，同比下降14.3%。白條肉平均出廠價格為14.70元/公斤，環比下降0.7%，同比下降13.4%。
-
----
-
-### 2026-12-18 15:19:10  #央行 #國際
-
-日本央行行長植田和男：我們的政策變動後，不會立即對外匯市場波動發表評論。
-
----
-
-### 2026-12-18 15:18:42  #公司 #國際
-
-【AI驅動攻擊激增，美國網路保險索賠創紀錄】美國企業正提交數量創紀錄的網路保險索賠。近期 AI 驅動攻擊集中爆發，給保險業造成巨大沖擊。全球最大保險經紀公司達信（Marsh）上週收到 141 起美國網路保險索賠，是去年周均 13 起的十倍以上。另一家保險經紀公司怡安（Aon）表示，第三季度共收到 630 起美國網路保險索賠，較去年同期的 421 起增長 50%。網路犯罪分子正利用 AI 工具實現駭客攻擊自動化，以數字攻擊輪番打擊企業，利用軟體漏洞竊取敏感資料並索要贖金。與保險公司共同處理索賠的網路危機響應團隊也不堪重負。施努爾補充道：“如果沒有與取證防禦公司簽訂長期服務協議，你可能很難獲得關注；即便籤了協議，也仍會面臨資源緊張的問題。”
-
----
-
-### 2026-12-18 15:18:29  #公司 #市場 #觀點 #國際
-
-【奢侈品板塊今年走勢艱難，股票投資者幾乎無處避險】歐洲奢侈品企業給投資者上了一課：即便最壞時刻看似過去，股價仍有下行空間。高盛編制的歐洲奢侈品板塊指數今年走弱。分析師觀點愈發偏空，部分機構預計明年板塊內生銷售增速小幅抬升，但也有機構提示盈利預測存在進一步下修風險。高盛該板塊指數今年累計下跌23%，有望創下2008年金融危機以來最大年度跌幅。本輪下跌格外刺痛，因為不少投資者在2026年初原本押注銷售增長回暖。然而新一輪拋售席捲行業頭部公司：愛馬仕、LVMH有望創下上市以來最大年度跌幅，估值處於十多年低位，分析師預期也持續轉差。Cité Gestion投資主管約翰·普拉薩德表示：“今年我們學到，股價下跌不代表利空已經出清。我現在更加謹慎，因為需求放緩持續時間超出很多人的預期。”瑞銀預計，明年行業內生銷售增速小幅回升至4%。該行看好標的包括擁有卡地亞的歷峰集團、Watches of Switzerland以及法拉利，這些企業利潤並不主要依靠皮具業務。分析師認為，部分軟奢侈品板塊的困境屬於自身原因：大幅漲價，同時缺少有吸引力的新品創意。
-
----
-
-### 2026-12-18 15:17:37  #央行 #國際
-
-日本央行行長植田和男：我們一直在密切關注供應鏈限制、戰爭等我們無法控制的因素，同時努力管理貨幣政策。
-
----
-
-### 2026-12-18 15:17:35  #國際
-
-【印尼東努沙登加拉省附近海域發生6.8級地震】據印尼氣象、氣候和地球物理局釋出的報告，雅加達時間12月18日14時06分，印尼東努沙登加拉省薩布賴朱阿縣西北102公里海域發生6.8級地震，震源深度98公里。此次地震預計不會有海嘯風險。（央視新聞）
-
----
-
-### 2026-12-18 15:16:55  #公司 #市場
-
-【浙江證監局：對王杭採取出具警示函措施】經查，王杭在財通證券股份有限公司杭州九和路證券營業部從業期間，存在違規委託證券經紀人以外的個人進行投資者招攬、服務活動的行為，違反了《證券經紀業務管理辦法》（證監會令第204號）第八條第七項的規定。 根據《證券經紀業務管理辦法》（證監會令第204號）第四十四條，我局決定對王杭採取出具警示函的監督管理措施，並記入證券期貨市場誠信檔案。
-
----
-
-### 2026-12-18 15:15:29  #央行 #國際
-
-日本央行行長植田和男：網路安全風險正在上升，需保持高度警惕。
-
----
-
-### 2026-12-18 15:15:03  #市場
-
-【國債期貨收盤】 30年期主力合約跌0.46%， 10年期主力合約跌0.16%， 5年期主力合約跌0.14%， 2年期主力合約跌0.06%。
-
----
-
-### 2026-12-18 15:14:25  #央行 #國際
-
-日本央行行長植田和男：我們關注美國經濟及市場，這些因素曾促使美聯儲加息。
-
----
-
-### 2026-12-18 15:14:08  #公司
-
-【貴公司是否參與出品電影《金牌司儀》？儒意電影回應】有投資者向儒意電影提問，公司是否參與出品電影（金牌司儀）？12月18日，公司回答表示，公司為該片的出品方之一。
-
----
-
-### 2026-12-18 15:13:41  #央行 #日本央行
-
-【日本央行行長植田和男：將密切關注加息後金融環境變化】12月18日，日本央行行長植田和男表示，在年內第三次加息後，央行將密切關注金融環境是否發生變化。他指出，此前連續加息並非完全沒有影響，部分中小企業對利息支付負擔的擔憂正逐漸增加。植田和男還表示，物價上漲風險仍然存在，與央行10月釋出展望報告時的判斷一致；要使通脹穩定在2%的目標水平仍面臨困難。
-
----
-
-### 2026-12-18 15:13:25  #公司
-
-【力勤資源：公司鎳產品貿易的主要產品包括紅土鎳礦與鎳鐵等】有投資者在互動平臺向力勤資源（001246.SZ）提問，公司固態電池方面跟哪些公司有合作。12月18日，公司回答表示，公司鎳產品貿易的主要產品包括紅土鎳礦與鎳鐵等；公司鎳產品生產的主要產品包括MHP、硫酸鎳和鎳鐵。公司主要產品的下游客戶情況可查閱公司《招股說明書》中的相關披露。
-
----
-
-### 2026-12-18 15:13:01  #其他
-
-道達爾能源表示，將採購每條生產線25%的產能，為期20年，相當於每年150萬噸。
-
----
-
-### 2026-12-18 15:12:55  #其他
-
-國家能源局綜合司：開展煤炭洗選提質增效試點工作。
-
----
-
-### 2026-12-18 15:12:28  #其他
-
-國家能源局綜合司公佈地熱能高質量開發利用試點專案名單。
-
----
-
-### 2026-12-18 15:12:10  #公司
-
-【國投智慧：公司與主流科技企業及生態廠商保持常態化交流】12月18日，公司回答表示，1. 公司與主流科技企業及生態廠商保持常態化交流。相關合作如達到資訊披露標準，公司將及時履行披露義務；目前暫無應披露的專項合作落地資訊。2. 公司已建立覆蓋產品、市場及客戶服務的相關業務團隊，並持續推進產品迭代、場景驗證和市場拓展。具體合作推進及商業化落地受客戶需求、專案節奏、市場競爭等多重因素影響，存在不確定性。相關進展請以官方釋出的資訊為準。
-
----
-
-### 2026-12-18 15:11:21  #市場 #焦點
-
-南向資金淨賣出額達70億港元。
-
----
-
-### 2026-12-18 15:10:46  #公司 #其他
-
-特斯拉：第30,000臺Megapack 2 XL 在特斯拉加州儲能超級工廠正式下線。
-
----
-
-### 2026-12-18 15:10:40  #其他
-
-【2026年中國小程式遊戲市場收入720.12億元，同比增長34.51%】12月18日，2026年度中國遊戲產業年會在上海召開。會上公佈的報告顯示，2026年，國內小程式遊戲市場收入為720.12億元，同比增長34.51%。其中，內購產生的市場實際銷售收入為489.77億元，佔市場收入的68.01%；廣告變現收入230.35億元，佔市場收入的31.99%。
-
----
-
-### 2026-12-18 15:10:13  #公司
-
-德意志銀行將博柏利集團的目標價從1370便士下調至1240便士。
-
----
-
-### 2026-12-18 15:10:00  #經濟數據 #中國
-
-【2026年中國小程式遊戲市場收入720.12億元 同比增長34.51%】12月18日，2026年度中國遊戲產業年會在上海召開。會上公佈的報告顯示，2026年，國內小程式遊戲市場收入為720.12億元，同比增長34.51%。其中，內購產生的市場實際銷售收入為489.77億元，佔市場收入的68.01%；廣告變現收入230.35億元，佔市場收入的31.99%。
-
----
-
-### 2026-12-18 15:08:37  #市場 #央行 #國際
-
-【日本央行行長：2027財年薪資增速大機率與今年持平】日本央行行長植田和男表示，工會與企業之間的年度薪資談判，結果有望和今年水平基本一致。日本歷年春季勞資談判中，大企業達成的加薪幅度約5%，是支撐消費的關鍵因素。延伸閱讀：日本最大工會聯盟要求2027年加薪6%。植田在週五政策會後的釋出會上稱，當局也將持續跟蹤各類房地產資料，房價變動可能反映不同的需求情況。延伸閱讀：受日本央行利率預期影響，東京核心公寓價格下跌。他同時提到，通脹在明年春季之前或將回升，近期消費支出受到一些暫時性因素影響。
-
----
-
-### 2026-12-18 15:07:48  #市場 #其他
-
-中國臺灣今日股市交易呈現外資淨買超207.7億元新臺幣。
-
----
-
-### 2026-12-18 15:07:34  #其他
-
-【電影《暮光之城》全系列內地定檔】12月18日，電影《暮光之城》全系列電影正式定檔，將於2027年1月13日起依次登陸內地院線。五部影片上映的具體排期為：《暮光之城（20週年重逢版）》1月13日；《暮光之城：新月》1月14日；《暮光之城：月食》1月15日；《暮光之城：破曉（上）》1月21日；《暮光之城：破曉（下）》1月22日。
-
----
-
-### 2026-12-18 15:07:22  #公司
-
-【今年1至11月全國鐵路傳送旅客45億人次】今年以來，中國國家鐵路集團有限公司堅持以人民為中心的發展思想，持續深化運輸供給側結構性改革，精心組織旅客運輸，深入挖掘運力資源，最佳化客運產品供給，提升出行服務品質，1至11月全國鐵路累計傳送旅客45億人次，同比增長5.1%，創歷史同期新高，有力保障了旅客平安便捷溫馨出行，為“流動的中國”注入了新活力。（中國鐵路）
-
----
-
-### 2026-12-18 15:06:50  #經濟數據 #中國
-
-【我國郵政行業保持穩定增長 前11個月寄遞業務量同比增長3.0%】今天，國家郵政局舉行新聞釋出會，釋出前11個月郵政行業主要指標資料。今年以來我國郵政行業繼續保持穩定增長。
-
----
-
-### 2026-12-18 15:05:55  #其他
-
-【2026年中國自研遊戲海外銷售收入237.20億美元，同比增長15.96%】12月18日，2026年度中國遊戲產業年會在上海召開。會上釋出的《2026年中國遊戲產業報告》顯示，2026年中國自主研發遊戲海外市場實際銷售收入237.20億美元，同比增長15.96%，再創新高。其中，自研移動遊戲海外市場實際銷售收入220.10億美元，同比增長19.12%。
-
----
-
-### 2026-12-18 15:05:49  #公司
-
-【上海證監局：對上海市北高新股份有限公司採取責令改正措施】上海證監局：經查，市北高新（統一社會信用程式碼：913100006072255050）存在以下事實：
-
-1.2024年至2025年，公司董監事薪酬事項未經股東（大）會審議，不符合《上市公司治理準則》（證監會公告〔2018〕29號）第六十條第一款、《上市公司治理準則》（證監會公告〔2025〕5號）第五十四條第一款的相關規定。
-
-2.2025年一季度、2026年一季度未召開審計委員會會議，違反了《上市公司獨立董事管理辦法》（證監會令第220號）第二十六條第二款、《上市公司獨立董事管理辦法》（證監會令第227號）第二十六條第三款的規定。
-
-3.公司《章程（2025年10月修訂）》未對戰略與ESG委員會的組成、職責作出規定，違反了《上市公司獨立董事管理辦法》（證監會令第227號）第二十五條第二款的相關規定。
-
-4.對於2023年至2025年年報事項，公司僅將公司內部工作人員作為內幕資訊知情人進行登記管理，未將年審機構內幕資訊知情人檔案進行彙總；2026年6月，公司子公司與上海凱成控股有限公司（以下稱“凱成控股”）簽訂房屋出售合同，屬於重大事件、內幕資訊，但公司未將凱成控股內幕資訊知情人檔案進行彙總，不符合《上市公司監管指引第5號——上市公司內幕資訊知情人登記管理制度》（證監會公告〔2022〕17號、〔2025〕5號）第八條第五款的規定。
-
-根據《上市公司獨立董事管理辦法》（證監會令第220號、第227號）第四十四條、《中華人民共和國證券法》第一百七十條第二款，我局決定對市北高新採取責令改正的行政監管措施。市北高新應當加強對證券法律法規的學習，提升公司治理的規範性，並於收到本決定書之日起三十日內向我局提交整改報告。
-
----
-
-### 2026-12-18 15:05:12  #其他
-
-道達爾能源與NextDecade簽署戰略協議，將共同開發Rio Grande LNG專案的3個新液化天然氣生產線。
-
----
-
-### 2026-12-18 15:05:06  #其他
-
-義大利就Enel Energia合同條款可能涉嫌不公平展開調查。
-
----
-
-### 2026-12-18 15:04:42  #市場 #國際
-
-歐洲斯托克50指數期貨下跌0.15%，德國DAX指數期貨上漲0.01%，英國富時指數期貨上漲0.22%。
-
----
-
-### 2026-12-18 15:04:18  #經濟數據 #中國
-
-【上海出口集裝箱運價指數（綜合指數）SCFI報3812.91點 與上期相比上漲97.28點】上海航運交易所資料顯示，截至12月18日，上海出口集裝箱運價指數（綜合指數）SCFI報3812.91點，與上期相比上漲97.28點。中國出口集裝箱運價綜合指數CCFI報1889.1點，與上期相比跌1.5%。
-
----
-
-### 2026-12-18 15:04:11  #宏觀 #國際
-
-【王毅將出席世界人工智慧合作組織理事會全體會議】外交部發言人宣佈：中共中央政治局委員、外交部長王毅將於12月19日在上海出席世界人工智慧合作組織理事會全體會議。（外交部）
-
----
-
-### 2026-12-18 15:04:03  #市場
-
-【SCFI綜合指數報3812.91點，CCFI綜合指數報1889.1點】上海航運交易所資料顯示，截至12月18日，上海出口集裝箱運價指數（綜合指數）SCFI報3812.91點，與上期相比上漲97.28點。中國出口集裝箱運價綜合指數CCFI報1889.1點，與上期相比跌1.5%。
-
----
-
-### 2026-12-18 15:03:41  #公司
-
-【京東被曝推出交通出行App“雲遊咚咚”，官方暫無回應】今日有訊息稱，京東做了一款出行類App“雲遊咚咚”，目前產品已經上線，服務僅開放昆明一地，是京東在本地生活賽道的一次輕量化試點。應用詳情顯示，該產品支援一碼通全城，公交、地鐵一個乘車碼無縫切換，開啟App即可通掃全城公共交通。此外，還能實現實時公交地鐵到站預測加多交通工具路線一鍵規劃，並覆蓋步行、公交、地鐵、電單車全鏈條出行場景。新浪科技檢索發現，“雲遊咚咚”App的開發者為廣州智者同行出行科技有限公司，根據天眼查披露的“股權結構全景”資訊顯示，廣州智者同行出行科技有限公司由京東系企業透過兩級全資子公司實現100%間接控股。對於上述訊息，新浪科技向京東官方進行求證，截至發稿暫無回應。（新浪科技）
-
----
-
-### 2026-12-18 15:03:13  #央行 #國際
-
-歐洲央行管委穆蘭表示，政策利率仍處於“非常溫和”的水平。
-
----
-
-### 2026-12-18 15:02:51  #其他
-
-【科研人員實現原子尺度“看見”分子篩吸附過程】記者12月18日從中國科學院獲悉，中國科學院大連化學物理研究所閆娜娜副研究員、郭鵬研究員、劉中民院士團隊發展出基於三維電子衍射的氣體吸附晶體學方法，首次在原子尺度“看見”柔性分子篩吸附氣體的過程。（新華社）
-
----
-
-### 2026-12-18 15:02:25  #央行 #日本央行
-
-【日本央行行長：在決定政策利率時 並不會將債務償付成本納入考量】日本央行行長植田和男表示，在決定政策利率時，並不會將債務償付成本納入考量。
-
----
-
-### 2026-12-18 15:02:21  #其他
-
-高通計劃裁減Alphawave約5%的員工。
-
----
-
-### 2026-12-18 15:02:12  #市場 #國際
-
-【ETF兩市成交額報4082.42億元，較昨日收盤縮量180.98億元】截至目前，ETF兩市成交額報4082.42億元，較昨日收盤縮量180.98億元，分型別來看，股票型ETF成交額1610.69億元，債券型ETF成交額1454.94億元，貨幣型ETF成交額401.61億元，商品型ETF成交額72.15億元，QDII型ETF成交額531.52億元。其中，成交額最高的非貨幣型ETF分別是中韓半導體ETF（513310）、滬深300ETF（510300）、科創半導體ETF（588170），成交額分別為：165.39億元、147.15億元、99.95億元。
-
----
-
-### 2026-12-18 15:02:09  #其他
-
-【2026年中國遊戲市場實際銷售收入3714.19億元，創歷史新高】12月18日，2026年度中國遊戲產業年會在上海召開。會上釋出的《2026年中國遊戲產業報告》顯示，2026年中國遊戲市場實際銷售收入3714.19億元，同比增長5.88%；使用者規模6.87億，同比增長0.55%，銷售收入和使用者規模均創歷史新高。
-
----
-
-### 2026-12-18 15:01:48  #公司
-
-深圳艾為電氣技術股份有限公司創業板IPO稽核狀態更新為“已問詢”。
-
----
-
-### 2026-12-18 15:01:27  #市場
-
-【ETF收評：納指生物科技ETF領漲3.69%，機器人ETF領跌3.04%】ETF收盤漲跌不一，納指生物科技ETF（513290）領漲3.69%，納斯達克ETF（513300）漲2.15%，標普生物科技ETF（159502）漲1.87%，機器人ETF（159272）領跌3.04%，創業板算力ETF（158053）跌2.99%，機器人ETF（159050）跌2.98%。
-
----
-
-### 2026-12-18 15:01:23  #公司
-
-【智元2026合作伙伴大會在澳門舉行 澳門科學館具身智慧體驗區正式開放】12月18日，2026智元合作伙伴大會·澳門在澳門科學館會議中心舉行。大會由智元創新（上海）科技股份有限公司主辦，澳門科學館、銳維達機器人有限公司（Rovital）聯合主辦，澳門經濟及科技發展局支援，匯聚澳門特區政府代表、行業專家、渠道夥伴及場景方代表等300餘人。據瞭解，大會期間，由智元提供技術支援、Rovital與澳門科學館聯合建設的澳門科學館智慧科技廳（具身智慧體驗區）正式開放。
-
----
-
-### 2026-12-18 15:01:16  #公司 #市場 #焦點 #A股
-
-【A股收評：創業板指高開低走收跌1.19%，元件、CPO、人形機器人板塊跌幅居前】A股三大指數今日漲跌不一，截至收盤，上證指數漲0.1%，深證成指跌0.84%，創業板指跌1.19%，北證50跌1.88%，科創50指數漲0.28%。全市場成交額億元，較上日縮量40億元，全市場超3700只個股下跌。板塊題材上，海南自貿區、旅遊及酒店、免稅店、機場航運、港口航運板塊漲幅居前；AI PC、元件、自動化裝置、CPO、人形機器人、電機板塊跌幅居前。盤面上，海南自貿區板塊全天強勢，海峽股份、海馬汽車、雙成藥業、欣龍控股、海南海藥、海汽集團、康芝藥業、凱撒旅業、海南發展漲停，百邁科、海南高速、海德股份、海南機場、海南礦業跟漲。旅遊及酒店板塊延續活躍，凱撒旅業、西安飲食、峨眉山A漲停，西域旅遊、三特索道、桂林旅遊漲幅居前。電力板塊區域性活躍，梅雁吉祥、大連熱電、露笑科技、華電聊能漲停，杭州熱電、豫能控股、閩東電力漲幅居前。人形機器人板塊持續震盪下行，北特科技、福萊新材觸及跌停，飛榮達、金楊精密、豪恩汽電跌超10%，恆帥股份、朗信電氣、富瀚微、寧波東力、杭州柯林跟跌。CPO板塊高開低走，飛榮達跌超10%，長盈通、太辰光、宇特光電跌幅居前。
-
----
-
-### 2026-12-18 15:01:03  #市場 #焦點
-
-A股收盤，上證指數漲0.10%，深證成指跌0.84%，創業板指跌1.19%。
-
----
-
-### 2026-12-18 15:01:03  #市場 #焦點
-
-【滬深兩市今日成交額合計1.35萬億元，中際旭創成交額居首】滬深兩市今日全天成交額合計1.35萬億元，較上一日縮量47.74億元。其中，滬市成交額為6204.27億元（上一交易日為6242.71億元），成交量為4.23億手（上一交易日為3.9億手）；深市成交額為7262.16億元（上一交易日為7271.46億元），成交量為5.21億手（上一交易日為4.83億手）。中際旭創成交額居首，為164.67億元。其次是新易盛、長鑫科技、東山精密、天孚通訊，成交額分別為131.51億元、104.36億元、104.26億元、74.46億元。
-
----
-
-### 2026-12-18 15:00:55  #市場 #焦點
-
-南向資金淨賣出額達60億港元。
-
----
-
-### 2026-12-18 15:00:30  #資料
-
-德國11月PPI同比 8.5%，預期 8.1%，前值 8.1%。德國11月PPI環比 0.4%，預期 -0.1%，前值 1.4%。
-
----
-
-### 2026-12-18 15:00:28  #經濟數據 #歐元區
-
-【德國1月Gfk消費者信心指數為-31.2 預期-29.6】德國1月Gfk消費者信心指數為-31.2，預期-29.6，前值由-30.2修正為-30.1。
-
----
-
-### 2026-12-18 15:00:20  #市場
-
-【TrendForce：DDR5 16Gb (2Gx8) 4800/5600現貨均價較上日下跌1.28%】TrendForce資料顯示，12月18日記憶體顆粒DDR5 16Gb (2Gx8) 4800/5600現貨均價較上日下跌1.28%，DDR4 16Gb (2Gx8) 3200現貨均價較上日下跌0.74%，DDR4 8Gb (1Gx8) 3200現貨均價較上日下跌0.92%。
-
----
-
-### 2026-12-18 15:00:17  #公司
-
-高通公司與Alphawave IP集團：更新並確認要約後意向。
-
----
-
-### 2026-12-18 15:00:03  #市場
-
-【股指期貨午盤收盤】 中證1000指數期貨連續跌1.35%， 滬深300指數期貨連續漲0.18%， 中證500指數期貨連續跌1.05%， 上證50指數期貨連續漲0.69%。
-
----
-
-### 2026-12-18 15:00:02  #市場
-
-【商品期貨收盤】液化石油氣連續漲5.44%，多晶矽連續漲4.78%，瓦楞原紙連續漲4.73%，焦炭連續跌3.71%，上海原油連續漲3.52%，集運指數歐線期貨連續漲3.45%，蘋果連續漲3.14%，甲醇連續漲3.07%，鈀連續漲2.78%，苯乙烯連續漲2.76%。
-
----
-
-### 2026-12-18 14:59:44  #央行 #國際
-
-日本央行行長植田和男：預計下一財年的工資談判將帶來與本財年大致相當的工資漲幅。
-
----
-
-### 2026-12-18 14:58:12  #市場 #央行 #國際
-
-日元兌美元漲幅小幅收窄，日本央行行長植田和男發表講話。
-
----
-
-### 2026-12-18 14:57:58  #行業 #資料 #其他
-
-【國家郵政局公佈2026年1-11月郵政行業執行情況】1-11月，郵政行業業務收入（不包括郵政儲蓄銀行直接營業收入）累計完成17155.3億元，同比增長5.1%。其中，快遞業務收入累計完成14406.4億元，同比增長6.3%。1-11月，郵政行業寄遞業務量累計完成2026.3億件，同比增長3.0%。其中,快遞業務量累計完成1869.9億件，同比增長3.5%。11月份，郵政行業業務收入完成1669.6億元，同比增長2.6%。其中，快遞業務收入完成1424.9億元，同比增長3.5%。11月份，郵政行業寄遞業務量完成196.0億件，同比增長0.5%。其中,快遞業務量完成181.7億件，同比增長0.6%。從業務型別看，1-11月，同城快遞業務量累計完成133.5億件，同比下降7.8%；異地快遞業務量累計完成1698.4億件，同比增長4.6%；國際/港澳臺快遞業務量累計完成38.0億件，同比下降0.8%。(新華社)
-
----
-
-### 2026-12-18 14:57:33  #其他
-
-巴克萊將耐克的目標價從42美元下調至39美元。
-
----
-
-### 2026-12-18 14:56:48  #央行 #國際
-
-日本央行行長植田和男表示，計劃在1月展望報告中納入對即將實施的食品銷售稅下調整體影響的看法。
-
----
-
-### 2026-12-18 14:56:36  #央行 #國際
-
-日本央行行長植田和男：我們在制定政策利率時會關注償債成本，財政影響不是設定政策利率的一個因素。
-
----
-
-### 2026-12-18 14:55:35  #公司 #觀點 #國際
-
-【東吳證券：首予儒競科技“買入”評級，AIDC&機器人控制器增量可期】東吳證券研報指出，儒競科技暖通主業景氣度湧現，AIDC&機器人控制器增量可期。AIDC暖通，繫結艾默生切入北美，資料中心開啟增量空間。隨著26年下半年通用模型效能迭代，物理AI場景滲透加速，帶動人形機器人在工業等領域落地放量，有望帶來更多伺服需求。公司於2024年末規劃投資2.26億元建設泰國智慧製造工廠，2026年2月專案開工，公司預計26年底投產，27Q2開始出貨爬坡，產品主要面向海外客戶。新能源汽車熱管理方面，短期承壓，確收延後拖累收入。26H1公司新能源汽車熱管理系統業務收入1.3億元，同比-49.9%，主因新能源汽車行業競爭激烈，主機廠降本壓力向上遊傳遞，疊加確收節奏延後影響。考慮到暖通主業長期市場空間廣闊，新能源車業務短期承壓，機器人業務新品迭代放量在即，首次覆蓋，給予“買入”評級。
-
----
-
-### 2026-12-18 14:54:54  #焦點 #國際
-
-【克里米亞大橋遭襲 橋上交通已關閉】當地時間12月18日，克里米亞地區領導人阿克肖諾夫稱，烏克蘭武裝力量再次襲擊了克里米亞大橋，目前經大橋的交通已關閉。（央視新聞）
 
 ---

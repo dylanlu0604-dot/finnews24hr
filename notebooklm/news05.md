@@ -1,7 +1,643 @@
 # 24HR 財經快訊 - 第 5 部分（共 5 部分）
 
-_更新時間：2026-12-22 13:39:20_
-_本檔包含 2084 則快訊，約 274281 字_
+_更新時間：2026-12-22 21:13:28_
+_本檔包含 2170 則快訊，約 293193 字_
+
+---
+
+### 2026-12-17 15:26:16  #MKT News #Market Regions #Emerging Markets #DXY #Impact bullish
+
+Philippine central bank governor: The peso’s depreciation is actually due to dollar strength.
+
+---
+
+### 2026-12-17 15:26:13  #央行 #市場 #國際
+
+菲律賓央行行長：比索貶值確實是由於美元走強。
+
+---
+
+### 2026-12-17 15:25:53  #焦點 #國際
+
+【中方在美輸華晶片問題立場一貫明確】12月17日，外交部發言人郭嘉昆主持例行記者會。路透社記者提問，外交部能否進一步介紹中美雙方在G20期間商定推進的晶片合作細節？該合作將涉及哪些晶片？目前是否已簽署或起草相關協議？ 對此，郭嘉昆表示：“關於中美元首互動的情況，中方已經發了訊息，你可以查閱。中方在美國輸華晶片問題上的立場是一貫、明確的。”（北京日報）
+
+---
+
+### 2026-12-17 15:25:43  #公司 #國際
+
+【外媒稱韓國工程師在中國被判刑 中方一貫依法查處違法犯罪活動】12月17日，外交部發言人郭嘉昆主持例行記者會。 路透社記者提問，中國一家法院判處曾在三星電子和長鑫儲存工作的韓國工程師8年監禁，理由是間諜罪，這是他女兒向路透社透露的。發言人能否確認這一判決並分享更多細節，對此有何評論？ 郭嘉昆表示，中方一貫依法查處違法犯罪活動。關於你提到的個案具體情況，可向中方主管部門瞭解。（北京日報）
+
+---
+
+### 2026-12-17 15:24:40  #國際
+
+【日本能源企業Eneos購入1月裝船美國原油 較迪拜基準溢價每桶15至16美元】據知情交易商透露，日本煉油企業Eneos以較迪拜基準溢價每桶15至16美元的價格，購入約200萬桶1月裝船的美國原油。採購品種包括西德克薩斯中質原油與西德克薩斯輕質原油。這批貨船預計3月交付。
+
+---
+
+### 2026-12-17 15:24:30  #MKT News #Market Regions #Greater China #CSI300 #Impact bearish #CNH #Copper
+
+【Shanghai property development investment falls 9.0% in Jan-Nov】Shanghai property development investment fell 9.0% y/y in Jan-Nov 2026. Floor space under construction fell 13.2% to 137.8 mln sqm, with residential space down 13.3% to 64.0 mln sqm. New starts fell 19.8% to 10.4 mln sqm, including a 22.2% drop in residential starts to 5.4 mln sqm. Completions rose 1.6% to 13.5 mln sqm, with residential completions up 10.4% to 7.1 mln sqm. Property sales fell 3.9% to 13.7 mln sqm; residential sales dropped 26.8% to 8.2 mln sqm.
+
+---
+
+### 2026-12-17 15:24:01  #觀點
+
+摩根士丹利將法拉利（Ferrari）的目標價從464美元下調至446美元。
+
+---
+
+### 2026-12-17 15:23:44  #行業 #資料 #其他
+
+【上海：1-11月房地產開發投資同比下降9.0%】上海市統計局公佈資料，2026年1-11月，上海市房地產開發投資比去年同期下降9.0%。商品房施工面積13776.40萬平方米，下降13.2%；其中，住宅施工面積6396.08萬平方米，下降13.3%。商品房新開工面積1035.16萬平方米，下降19.8%；其中，住宅新開工面積542.78萬平方米，下降22.2%。商品房竣工面積1345.98萬平方米，增長1.6%；其中，住宅竣工面積713.36萬平方米，增長10.4%。商品房銷售面積1372.84萬平方米，下降3.9%；其中，住宅銷售面積816.21萬平方米，下降26.8%。
+
+---
+
+### 2026-12-17 15:23:23  #公司 #國際
+
+【商務部：對3家歐盟企業在華實體開展外國補貼影響初步調查】12月17日，商務部新聞發言人黃玲在例行新聞釋出會上表示，商務部近期對3家歐盟企業在華實體開展了外國補貼影響初步調查，併發放了調查問題單。下一步，將根據初步調查情況，決定是否釋出公告正式啟動調查。
+
+---
+
+### 2026-12-17 15:22:43  #其他
+
+【蘇州用電破紀錄】昨天（12月16日）11時10分，蘇州電網冬季最高用電負荷衝到3003.2萬千瓦，創歷史新高，較冬季歷史最高負荷增長1.47%。目前蘇州電網執行平穩，電力供應有序。（蘇州釋出）
+
+---
+
+### 2026-12-17 15:22:03  #公司 #市場 #國際
+
+【Imperial Brands拒絕Altria和日本菸草每股38英鎊的收購報價】Imperial Brands在宣告中表示，董事會一致拒絕Altria和日本菸草提出的每股38英鎊現金收購方案，認為該報價“嚴重低估”公司價值。該報價較Imperial Brands 11月25日每股30.30英鎊的收盤價溢價25.4%。Imperial Brands董事會此前還拒絕了每股36.40英鎊和37.40英鎊的兩項報價。Imperial Brands願意考慮進一步的收購提案。Altria和日本菸草須在12月24日前宣佈是否有意正式提出收購要約。
+
+---
+
+### 2026-12-17 15:21:53  #MKT News #Brent #Impact bullish #WTI
+
+【Saudi-led coalition says it intercepted two ballistic missiles aimed at eastern Saudi Arabia】The Saudi-led coalition’s air defenses intercepted and destroyed two ballistic missiles fired by Yemen’s Houthi movement toward eastern Saudi Arabia early on Dec. 17 local time, coalition spokesman Turki al-Maliki said on social media.
+
+---
+
+### 2026-12-17 15:21:46  #觀點
+
+摩根士丹利將博柏利（Burberry）的目標價從1350便士下調至1250便士。
+
+---
+
+### 2026-12-17 15:21:41  #公司
+
+【國海證券：維持中科曙光“買入”評級，全棧AI價值或迎重估】國海證券日前研報指出，中科曙光超節點系統全球領先，全棧AI價值或迎重估。公司營業收入由2021年的112億元增至2025年的149.64億元，2024年是近五年唯一負增長年份，2025年即恢復兩位數增長；2026Q3單季營收47.73億元，同比增長60.68%，收入端明顯提速。公司另以80億元可轉債加碼先進算力叢集、AI訓推一體機與國產化先進儲存，三個專案建成後經營期年均預計銷售收入合計113.88億元。算存網冷管軟六維協同，全棧自研構築國產算力底座算力側沿“超節點—超叢集—超級工程”三級體系推進，scaleX旗艦超節點兼具高密度整合與高速互連，多項關鍵效能指標達到國際領先水平，其中，scaleX96實現單櫃96卡一級全互連，FP4算力達604PFLOPS，統一編址視訊記憶體達27.65TB；scaleX192實現單櫃192卡一級全互連，FP4算力達1.2EFLOPS。曙光8000則是我國首個全國產十萬卡AI超叢集並接入國家超算網際網路。公司是我國核心資訊基礎設施領軍企業，為中科院頂級孵化平臺，受到人工智慧和自主可控的推動，公司長期成長趨勢明確。維持“買入”評級。
+
+---
+
+### 2026-12-17 15:21:35  #其他
+
+【多國聯軍稱攔截並摧毀兩枚射向沙特東部的彈道導彈】當地時間12月17日凌晨，沙烏地阿拉伯主導的多國聯軍發言人圖爾基·馬利基在社交媒體上發文稱，聯軍防空部隊攔截並摧毀了葉門胡塞武裝向沙特東部地區發射的兩枚彈道導彈。（央視新聞）
+
+---
+
+### 2026-12-17 15:21:26  #MKT News #Market Regions #Wall Street (US) #BARC.L #Impact bullish
+
+【Barclays reportedly plans to expand U.S. transaction banking】Barclays is preparing to expand its U.S. transaction banking business, aiming to offer corporate clients more services globally, people familiar with the matter said. The London-based bank is developing technology to improve corporate treasury services and replicate some of its U.K. strengths in the U.S. Its push would take it further into territory dominated by JP Morgan, Citigroup and BofA. Transaction banking, which includes payments, cash management and trade finance, generates stable revenue; the industry brought in nearly $1.3 trillion last year, according to McKinsey. JP Morgan, BofA, Citigroup and Wells Fargo together hold 39% of the U.S. market, according to Crisil Coalition Greenwich. Barclays executives plan to leverage existing relationships with corporate clients in the U.K., Europe and Asia, as well as U.S. investment banking clients, to grow the business.
+
+---
+
+### 2026-12-17 15:20:34  #MKT News #Important #Market Regions #Greater China #Europe & UK
+
+【MOFCOM: China is a partner that can help Europe address its problems】MOFCOM spokesperson Huang Ling said on Dec. 17 that China is not responsible for Europe’s economic and trade problems, but can help address them.
+
+---
+
+### 2026-12-17 15:20:23  #行業 #焦點 #國際
+
+【商務部：中國是可以幫助歐洲解決問題的同路人】12月17日，商務部舉行例行新聞釋出會。商務部新聞發言人黃玲談了在歐中資企業的話題。她表示，中方多次強調，中國不是歐洲所面臨的經貿問題的製造者，而是可以幫助歐洲解決問題的同路人。（澎湃新聞）
+
+---
+
+### 2026-12-17 15:19:14  #公司
+
+【億緯鋰能旗下成都公司增資至16.1億】天眼查App顯示，近日，成都億緯鋰能有限公司發生工商變更，註冊資本由7.6億人民幣增至16.1億人民幣，增幅約112%。成都億緯鋰能有限公司成立於2022年4月，法定代表人為周紅豔，經營範圍包括電池製造、電池銷售、電子專用材料製造等。股東資訊顯示，該公司由億緯鋰能（300014）全資持股。
+
+---
+
+### 2026-12-17 15:18:21  #觀點
+
+摩根士丹利將西門子（Siemens）的目標價從284歐元下調至275歐元。
+
+---
+
+### 2026-12-17 15:17:24  #公司 #國際
+
+【日本交易所集團執行長：正商討組建交易時長研討小組】日本交易所集團執行長在週四例行記者會上表示，集團考慮成立專門小組，研討是否延長交易時間，相關細節尚未敲定。小組的成立時間與成員名單均未確定。如果能夠提升日本股票投資者的交易便利度，日本交易所集團將研討包括晚間時段在內的交易時間延長方案。CEO稱：“如果其他市場參與者無法配合調整、市場缺乏流動性，延長交易時間就沒有意義。因此我們需要持續和市場各方溝通。”
+
+---
+
+### 2026-12-17 15:17:15  #MKT News #Macro & Rates #The Fed (FOMC) #DXY #Impact bearish #S&P500
+
+【Capital Economics: Dollar may weaken in 2027 as upside drivers fade】The dollar may weaken in 2027 as factors supporting it fade, Capital Economics economists said in a report. Easing price pressures may cool market expectations for Fed rate hikes later in 2027, weighing on the currency. An expected decline in U.S. stocks over the coming months could also pressure the dollar.
+
+---
+
+### 2026-12-17 15:16:32  #MKT News #Market Regions #Greater China
+
+【Bond futures midday close】China's main 2-year Bond futures contract rose 0.03%, the 5-year gained 0.06%, the 10-year added 0.09% and the 30-year advanced 0.26%.
+
+---
+
+### 2026-12-17 15:16:23  #其他
+
+【馬術、高爾夫、現代五項等或被移出奧運會】16日凌晨，國際奧委會丟擲一記重磅炸彈：2032年布里斯班奧運會首批設項名單公佈，38個分項獲得直接推薦，而9個現有奧運分項遺憾落選，進入最後階段的“保級評估”。這9個專案分別是：馬術（盛裝舞步、三項賽、場地障礙）、曲棍球、水球、公開水域游泳、現代五項、BMX小輪車競速和高爾夫球。與此同時，還有9個爭取入圍的候選分項，分別是：棒球/壘球、攀巖、T20板球、腰旗橄欖球、五人制足球、空手道、滑板碗池、滑板街式和衝浪。接下來的幾個月，這18個分項將上演一場殘酷的“18爭9”淘汰賽。（央視新聞）
+
+---
+
+### 2026-12-17 15:16:10  #焦點 #國際
+
+【商務部：中美將落實吉隆坡經貿磋商聯合安排進一步延期】商務部新聞發言人黃玲在17日舉行的例行新聞釋出會上回答關於中美關稅休戰協議是否已獲延長的提問時說，中美雙方經貿團隊將以兩國元首重要共識為引領，繼續加強溝通，尊重彼此核心利益和重大關切，落實吉隆坡經貿磋商聯合安排進一步延期，為中美雙方企業提供穩定預期和良好環境。同時，加強分歧管控、擴大互利合作，找到妥善解決雙方關切的辦法，不斷豐富基於尊重、公平、對等的建設性戰略穩定關係的內涵。（新華社）
+
+---
+
+### 2026-12-17 15:16:08  #公司
+
+【公司四季度訂單情況如何？久之洋回應】有投資者向久之洋（300516.SZ）提問，四季度訂單情況如何？12月17日，公司回答表示，公司前三季度業績情況請您查閱《2026年第三季度報告》。公司目前生產經營工作均正常開展，四季度業績情況請關注公司後續披露的定期報告及相關公告。
+
+---
+
+### 2026-12-17 15:16:06  #MKT News #Important #Market Regions #Greater China #Hang Seng Index #Impact bullish #CSI300 #S&P500
+
+MOFCOM: China and the U.S. will further extend implementation of the joint arrangements reached at trade talks in Kuala Lumpur.
+
+---
+
+### 2026-12-17 15:15:47  #MKT News #Market Regions #Japan & APAC
+
+【Goldman warns of elevated Australian recession risk, sees home prices falling 17% from peak】Goldman Sachs puts the chance of Australia entering a technical recession over the next year at 35% and says the risk is relatively high. It forecasts home prices will fall 17% from peak to trough. Its baseline forecast has Australian growth slowing to 1.2% in 2027, below the Reserve Bank of Australia’s 1.5% forecast released early last month. Five rate hikes this year and tighter tax breaks for property investors have weighed on the housing market. Goldman expects home prices to stabilize by mid-2027 as the outlook for Reserve Bank of Australia rate cuts firms, but says any recovery may be more muted than in the past. It expects the bank to delay the start of its easing cycle until August next year.
+
+---
+
+### 2026-12-17 15:15:46  #MKT News
+
+【Equestrian, golf and modern pentathlon among events at risk for Brisbane 2032】The IOC has recommended 38 disciplines for Brisbane 2032, while nine current Olympic disciplines were left off the initial list and face a final review: equestrian dressage, eventing and jumping; hockey; water polo; open-water swimming; modern pentathlon; BMX racing; and golf. Nine candidate disciplines are also seeking inclusion: baseball/softball, climbing, T20 cricket, flag football, futsal, karate, skateboarding park and street, and surfing. The 18 disciplines will compete for nine places over the coming months.
+
+---
+
+### 2026-12-17 15:15:16  #央行 #國際
+
+菲律賓央行：目前情況看起來沒那麼糟糕，因此採取審慎措施是合適的。
+
+---
+
+### 2026-12-17 15:15:07  #MKT News #Market Regions #Japan & APAC
+
+【Hiroshima City passes resolution urging Japan to uphold Three Non-Nuclear Principles】Hiroshima City Council passed a resolution on the 17th urging the Japanese government to continue upholding the Three Non-Nuclear Principles. The government aims to revise its three key security documents by year-end and is seeking to change the principle barring the introduction of nuclear weapons into Japan, prompting widespread concern.
+
+---
+
+### 2026-12-17 15:15:03  #市場
+
+【國債期貨收盤】 30年期主力合約漲0.26%， 10年期主力合約漲0.09%， 5年期主力合約漲0.06%， 2年期主力合約漲0.03%。
+
+---
+
+### 2026-12-17 15:13:27  #國際
+
+【外交部阿富汗事務特使嶽曉勇出席中俄巴伊四國阿富汗問題特使會議】2026年12月13日至16日，外交部阿富汗事務特使嶽曉勇應邀赴伊朗出席中俄巴伊四國阿富汗問題特使會議，同各方就阿富汗及地區局勢等共同關心的問題交換意見。（外交部）
+
+---
+
+### 2026-12-17 15:13:24  #MKT News
+
+【China's Afghan affairs envoy attends four-country meeting】China's Special Envoy for Afghan Affairs Yue Xiaoyong visited Iran on Dec. 13-16, 2026, at the invitation of the host to attend a meeting of special envoys from China, Russia, Pakistan and Iran on Afghanistan. The envoys exchanged views on Afghanistan and regional developments.
+
+---
+
+### 2026-12-17 15:13:11  #公司
+
+【崑崙萬維：公司算力相關情況請以公司公告為準】有投資者在互動平臺向崑崙萬維（300418.SZ）提問，既然有自己的艾捷科芯AI晶片，現在外圍晶片算力全面封鎖了，公司是否考慮在國內用自己的卡建設算力叢集對外出租算力？12月17日，公司回答表示，公司算力相關情況請以公司公告為準。
+
+---
+
+### 2026-12-17 15:13:02  #公司
+
+【英國計劃將經營不善的水務公司收歸公有】英國首相安迪·伯納姆辦公室釋出宣告稱，根據其《十年英國規劃》，英國擬將經營失敗的水務公司轉為公有或非營利性質。按照該方案，表現不佳的企業將收到明確整改要求，同時獲得一份“現實、透明的時間表”用於自救。若企業未能在規定時限內改善經營，政府將透過清晰的法定程式接管。一份水務法案將賦予水務監管機構全新的消費者申訴權，該機構可代表使用者，擁有和水務公司對等的權利，對定價決定提出異議。法案同時將為私營水務企業設定硬性債務上限，強化對股權及高管的審查，杜絕高額獎金和掠奪性股東分紅。
+
+---
+
+### 2026-12-17 15:12:26  #公司
+
+拜耳公司：Sevabertinib在非小細胞肺癌一線治療中的新陽性療效資料發表於《新英格蘭醫學雜誌》。
+
+---
+
+### 2026-12-17 15:12:22  #MKT News #Market Regions #Greater China #01610.HK #Impact bearish #02419.HK #02714.HK
+
+Hong Kong-listed pork stocks continued to fall. COFCO Joycome (01610.HK) dropped more than 15%, while Dekon Group (02419.HK) fell more than 3%. Muyuan Foods (02714.HK) and WH Group (00288.HK) also declined.
+
+---
+
+### 2026-12-17 15:12:20  #央行 #國際
+
+菲律賓央行預計2027年通脹率為5.2%。
+
+---
+
+### 2026-12-17 15:12:09  #央行 #國際
+
+菲律賓央行維持2028年通脹預測在3.3%不變。
+
+---
+
+### 2026-12-17 15:11:39  #央行 #國際
+
+菲律賓央行預計2026年通脹率為5.9%。
+
+---
+
+### 2026-12-17 15:11:15  #公司 #市場
+
+【中糧家佳康跌15%領跌豬肉概念港股】中糧家佳康(01610.HK)全天單邊下行，截至發稿報0.935港元，跌15.00%，盤中最低0.915港元、振幅逾17%，成交額1.35億港元，總市值約42.8億港元。同板塊跟跌，德康農牧跌3.02%，萬洲國際跌2.00%，牧原股份跌1.43%。訊息面上，生豬期貨主力LH2703跌破9000元/噸，全國外三元均價9.69元/公斤。
+
+---
+
+### 2026-12-17 15:10:22  #其他
+
+【2027元旦假期火車票開搶在即】今日起，元旦假期前一天（12月31日）的火車票已開始發售；12月18日起，元旦首日火車票將發售。
+
+---
+
+### 2026-12-17 15:09:38  #MKT News #Market Regions #Greater China
+
+【China seeks comment on new rules for carrying power banks on flights】China's Civil Aviation Administration has released draft rules on carrying power banks on flights for public comment. The effective date has not been set; officials said a transition period would take account of production timelines for products meeting the new national standard, certification changes and replacement of existing stock. Until the rules take effect, current airport security requirements remain in force: power banks with a clear CCC mark that are not in recalled models or batches and meet existing capacity limits may still be carried on domestic flights.
+
+---
+
+### 2026-12-17 15:09:37  #MKT News #Market Regions #Japan & APAC
+
+【South Korean markets' last trading day of 2026 is Dec. 30; Jan. 4, 2027 open delayed by one hour】The Korea Exchange said Dec. 30 will be the final trading day of 2026, with markets closed on Dec. 31. On Jan. 4, 2027, the first trading day of the year, securities, derivatives, gold and KSM markets will open at 10 a.m. local time, one hour later than usual, while the 3:30 p.m. close remains unchanged.
+
+---
+
+### 2026-12-17 15:09:13  #公司
+
+HUMAIN：相關公司計劃將SA1整合至HUMAIN雲平臺，並與該平臺的高效能運算（HPC）及人工智慧服務協同部署。
+
+---
+
+### 2026-12-17 15:08:56  #其他
+
+貝萊德收益與增長投資信託計劃與景順全球股票收益信託合併。
+
+---
+
+### 2026-12-17 15:08:41  #公司
+
+【浙商證券：維持安克創新“買入”評級，26Q3穩健增長，品牌歸一創新驅動】浙商證券日前研報指出，安克創新26Q3穩健增長，品牌歸一創新驅動。分地區看，2026年Q3境外和境內收入分別為90.62和4.74億元，分別同比增長14.6%、91.9%，境外業務基本盤持續增長，境內業務呈現高增。安克此前透過Anker、eufy、soundcore在充電儲能、智慧家居及智慧影音等品類建立消費者認知，現在推進品牌歸一戰略（“OneAnker”），使已有品牌信任能夠在不同品類間延續，提高新品成功率。公司洞察消費需求、積極產品創新拓展“淺海市場”，例如智慧家居領域釋出家庭本地AI中樞AnkerMindBase，具備裝置連線、本地智慧與資料儲存等功能；智慧影音領域AI音訊晶片的產品形態進一步豐富，例如耳夾耳機AeroClip2、AnkerRICHearingAidsPro助聽器（拓展大健康市場）。多產品線驅動安克創新業績持續增長，預計2026-2028年公司營收380.55/468.42/560.85億元，同增24.7%/23.1%/19.7%；歸母淨利潤32.62/41.30/50.16億元，同增28.2%/26.6%/21.5%，對應PE為22.7x/17.9x/14.7x，維持“買入”評級。
+
+---
+
+### 2026-12-17 15:08:24  #MKT News #Market Regions #Greater China #SSE Composite #Impact bearish #SZSE Component #Impact bullish
+
+【A-share market close: ChiNext pares gains to end 0.31% higher; humanoid robots, consumer electronics active】China’s three major equity indexes opened lower but rebounded in the morning before retreating in afternoon trading. The ChiNext Index rose more than 2% intraday. The Shanghai Composite fell 0.17%, the Shenzhen Composite Index gained 0.07%, the ChiNext Index rose 0.31% and the STAR 50 Index fell 0.27%. Turnover on the Shanghai and Shenzhen exchanges exceeded 1.3 trillion yuan, with more than 2,700 stocks advancing. Consumer electronics led gains, while digital currencies, cybersecurity and humanoid robots also rose. Some computing-power rental stocks retreated, and solar-equipment shares lagged.
+
+---
+
+### 2026-12-17 15:08:11  #MKT News #Market Regions #Europe & UK
+
+Local officials said Russian attacks killed four people in Kharkiv and surrounding areas over the past 24 hours.
+
+---
+
+### 2026-12-17 15:07:46  #其他
+
+特斯拉：在法國累計交付25萬輛新車。
+
+---
+
+### 2026-12-17 15:07:40  #其他
+
+【英國首相伯納姆承諾未來十年投入200億英鎊建設公共住房】英國首相安迪·伯納姆承諾未來十年追加200億英鎊公共住房支出，資金將從原本劃撥給碳捕獲與封存專案的經費中調整而來。政府的十年英國規劃將簡化地方議會行使強制收購權的流程，收購品質不佳的私人出租房屋，並賦予地方議會申請在閒置公共用地建房的權利。該規劃同時包含16至17歲青少年免費乘坐公交、部分火車票設定價格上限等內容，是伯納姆推動民生必需品更多由公共掌控的政策構想之一。
+
+---
+
+### 2026-12-17 15:07:06  #MKT News #Market Regions #Greater China
+
+【Wang Yi to chair seventh China-Central Asia foreign ministers’ meeting】China’s Foreign Minister Wang Yi will chair the seventh China-Central Asia foreign ministers’ meeting in Quanzhou, Fujian province, on Dec. 20-21, 2026. The foreign ministers of Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan, Turkmenistan’s deputy foreign minister and the secretary-general of the China-Central Asia mechanism will attend.
+
+---
+
+### 2026-12-17 15:06:52  #宏觀 #國際
+
+【王毅將主持召開中國—中亞外長第七次會晤】外交部發言人宣佈：中共中央政治局委員、外交部長王毅將於2026年12月20日至21日在福建省泉州市主持召開中國—中亞外長第七次會晤。哈薩克外長特列烏別爾季、吉爾吉斯斯坦外長庫魯巴耶夫、塔吉克外長穆赫裡丁、烏茲別克外長賽義多夫、土庫曼副外長庫爾班諾夫以及中國—中亞機制秘書長孫煒東將與會。
+
+---
+
+### 2026-12-17 15:06:42  #其他
+
+【“無目的地海上游”出入境領域配套政策在天津落地】記者17日從天津市公安局出入境管理總隊獲悉，當天上午該部門簽發了天津首張“無目的地海上游”出入境通行證，這標誌著“無目的地海上游”出入境領域配套便民政策在天津落地見效。結合無目的地海上游“不靠岸、公海往返”的特點，在國家移民管理局支援下，天津市公安局出入境管理總隊創新證件服務模式，推出辦證便民新政。沒有護照的內地遊客可憑身份證及旅行社出具的組團證明到指定地點申辦該通行證。針對緊急出行需求，天津公安出入境管理部門同步開通綠色通道，高效保障群眾出行計劃。據介紹，新政策落地後，辦證流程更精簡、出行成本更低，正常情況下，提交申請後5個工作日取證。“無目的地海上游”是郵輪從國內母港出發、在公海巡遊，不掛靠境外港口、原港返程的特色旅遊業態，可滿足群眾短途海上度假需求。（新華社）
+
+---
+
+### 2026-12-17 15:06:19  #其他
+
+加拿大皇家銀行將ServiceNow的目標價從165美元下調至120美元。
+
+---
+
+### 2026-12-17 15:06:10  #市場 #其他
+
+中國臺灣今日股市交易呈現外資淨賣超96.2億元新臺幣。
+
+---
+
+### 2026-12-17 15:05:39  #國際
+
+【稅收流出引發資金緊張，印度銀行業遭遇21個月最嚴重現金缺口】企業繳納季度稅款抽走流動性，印度銀行業面臨約21個月以來最大資金缺口，推高企業融資成本。彭博經濟指數顯示，截至12月16日，銀行體系流動性缺口達2.5萬億盧比，為2025年3月以來最高。融資成本上行也蔓延至企業債市場，或拖累經濟增長；一年期存單利率升至8.54%，創2018年10月以來新高。
+
+---
+
+### 2026-12-17 15:05:39  #MKT News #Market Regions #Japan & APAC #USDJPY #Impact bearish #Nikkei 225
+
+【Japan’s November core inflation seen rising to 2.6%, potentially reinforcing rate-hike expectations】A QUICK survey of economists sees Japan’s November CPI excluding fresh food rising 2.6% YoY, up from 2.2% in October. The data are due hours before the Bank of Japan’s policy decision on Friday and could further reinforce already strong rate-hike expectations. A consumption tax cut planned for April 2027 may cloud next year’s price outlook, but BofA Securities economists expect inflation to remain around 2% excluding energy, the tax cut and other policy effects.
+
+---
+
+### 2026-12-17 15:05:26  #MKT News #Market Regions #Europe & UK
+
+Switzerland’s seasonally adjusted real imports fell 1.8% MoM in November, versus 0.7% previously.
+
+---
+
+### 2026-12-17 15:05:21  #MKT News #Economic Calendar #Important
+
+Switzerland | Real Imports SA (MoM) (Nov) | actual -1.8% | previous 0.70%
+
+---
+
+### 2026-12-17 15:05:14  #市場 #國際
+
+【ETF兩市成交額報4263.4億元，較昨日收盤縮量364.21億元】截至目前，ETF兩市成交額報4263.4億元，較昨日收盤縮量364.21億元，分型別來看，股票型ETF成交額1458.16億元，債券型ETF成交額1932.83億元，貨幣型ETF成交額332.96億元，商品型ETF成交額77.72億元，QDII型ETF成交額450.32億元。其中，成交額最高的非貨幣型ETF分別是中韓半導體ETF（513310）、科創半導體ETF（588170）、創業板ETF（159915），成交額分別為：115.05億元、111.76億元、73.47億元。
+
+---
+
+### 2026-12-17 15:05:11  #MKT News #Market Regions #Europe & UK
+
+Swiss seasonally adjusted real exports fell 0.7% MoM in November, versus a 2.4% rise previously.
+
+---
+
+### 2026-12-17 15:05:09  #其他
+
+【債券基金經理力圖規避超強厄爾尼諾對組合的衝擊】聯博Hermes已開始篩查發債主體的厄爾尼諾風險，預判其可能大範圍擠壓企業盈利。安聯全球投資、普信等資管機構正在應對厄爾尼諾週期，部分機構正在重審受影響地區客戶的貸款條款。佈局厄爾尼諾影響區域的投資者需做好準備，當地貨幣政策可能進一步收緊，相關國家或提前加息以維持穩定。
+
+---
+
+### 2026-12-17 15:05:07  #MKT News #Economic Calendar #Important
+
+Switzerland | Real Exports SA (MoM) (Nov) | actual -0.7% | previous 2.40%
+
+---
+
+### 2026-12-17 15:04:35  #行業 #公司 #資料 #國際
+
+【瑞士11月腕錶出口同比增長16%】瑞士鐘錶工業聯合會釋出宣告稱，瑞士11月鐘錶出口額同比上升16%，至26.11億瑞郎。腕錶出口同比增長16.3%，金額25.02億瑞郎；美國市場同比增長113.8%，金額4.303億瑞郎；英國市場同比增長31.7%，金額2.410億瑞郎；中國香港市場同比增長22.8%，金額2.164億瑞郎；日本市場同比增長9.1%，金額1.801億瑞郎；法國市場同比增長38.6%，金額1.719億瑞郎；新加坡市場同比下降10.2%，金額1.407億瑞郎。
+
+---
+
+### 2026-12-17 15:03:48  #其他
+
+加拿大皇家銀行將Cloudflare的目標價從371美元上調至400美元。
+
+---
+
+### 2026-12-17 15:03:33  #市場 #國際
+
+歐洲斯托克50指數期貨上漲1.16%，德國DAX指數期貨上漲1.21%，法國CAC40指數期貨上漲0.52%，英國富時指數期貨上漲0.2%。
+
+---
+
+### 2026-12-17 15:03:26  #其他
+
+阿聯酋石油產品監管局（ADMO）稱，新版石油產品監管框架定於2027年1月1日正式生效。
+
+---
+
+### 2026-12-17 15:03:13  #MKT News #Market Regions #Europe & UK
+
+Switzerland posted a trade surplus of 3.098 bln Swiss francs in November.
+
+---
+
+### 2026-12-17 15:03:08  #其他
+
+【山西省運城市人大常委會原副主任裴良傑接受審查調查】中央紀委國家監委網站12月17日通報，據山西省紀委監委訊息：山西省運城市人大常委會原副主任裴良傑涉嫌嚴重違紀違法，主動投案，目前正接受山西省紀委監委紀律審查和監察調查。
+
+---
+
+### 2026-12-17 15:03:02  #MKT News #Market Regions #Europe & UK
+
+UK government: We will accelerate delivery of nine new reservoirs.
+
+---
+
+### 2026-12-17 15:02:56  #公司
+
+【中國電信內蒙古分公司原副總經理薩音高瓦接受審查調查】中央紀委國家監委網站12月17日通報，據中央紀委國家監委駐中國電信紀檢監察組、內蒙古自治區紀委監委訊息：中國電信內蒙古分公司原黨組成員、副總經理薩音高瓦涉嫌嚴重違紀違法，目前正接受中央紀委國家監委駐中國電信紀檢監察組紀律審查和內蒙古自治區赤峰市監察委員會監察調查。
+
+---
+
+### 2026-12-17 15:02:54  #MKT News #Market Regions #Europe & UK
+
+ORIGO GROUP: Swedish money market participants expect CPIF inf of 2.2% in 12 months, versus 2.3% in the December and November surveys.
+
+---
+
+### 2026-12-17 15:02:46  #公司
+
+瑞銀集團：瑞銀資產管理獲委任管理一項發達市場指數股票投資委託，該委託資產規模約700億英鎊。
+
+---
+
+### 2026-12-17 15:02:30  #MKT News #Important #Market Regions #Europe & UK
+
+Switzerland's November trade surplus was 3 mln Swiss francs, down from 4.089 bln francs previously.
+
+---
+
+### 2026-12-17 15:02:27  #MKT News #Market Regions #Europe & UK
+
+All respondents in an Origo Group survey expect Swedish CPIF inf to be 2.2% in 12 months, up from 2.0% in the September survey.
+
+---
+
+### 2026-12-17 15:02:26  #MKT News #Economic Calendar #Important
+
+Switzerland | Trade Balance (Nov) | actual 3000000B | previous 4089000000B
+
+---
+
+### 2026-12-17 15:02:22  #MKT News #Market Regions #Greater China #SSE Composite #Impact bearish #CSI300
+
+China’s Shanghai Composite Index fell 0.17% to 3,616.04 on Thursday, Dec. 17. The Shenzhen Composite Index rose 0.07% to 10,813.23, the CSI 300 Index fell 0.07% to 3,992.54, the ChiNext Index rose 0.31% to 2,366.47 and the STAR 50 Index fell 0.27% to 1,340.12.
+
+---
+
+### 2026-12-17 15:02:08  #MKT News #Market Regions #Europe & UK
+
+Switzerland’s November imports totaled CHF 21.258 bln and exports CHF 24.316 bln.
+
+---
+
+### 2026-12-17 15:02:00  #公司
+
+揚騰創新（福建）資訊科技股份有限公司創業板IPO進度更新為“已問詢”。
+
+---
+
+### 2026-12-17 15:01:52  #公司
+
+宸芯科技股份有限公司創業板IPO進度更新為“已問詢”。
+
+---
+
+### 2026-12-17 15:01:52  #MKT News #Market Regions #Europe & UK
+
+UK government: A new binding debt limit will be imposed, with tighter scrutiny of ownership and senior management.
+
+---
+
+### 2026-12-17 15:01:45  #MKT News #Market Regions #Europe & UK
+
+The UK government said the prime minister’s 10-year plan for Britain would overhaul the water sector, with poorly performing water companies brought into public or not-for-profit ownership.
+
+---
+
+### 2026-12-17 15:01:34  #MKT News #Market Regions #Greater China #CSI300 #Impact bearish
+
+【Stock index futures midday close】The most-active CSI 300 futures contract fell 0.10%, the SSE 50 contract fell 0.25% and the CSI 500 contract fell 0.38%, while the CSI 1000 contract rose 0.10%.
+
+---
+
+### 2026-12-17 15:01:34  #MKT News #Market Regions #Greater China
+
+【Shanghai, Shenzhen exchanges post 1.351 tln yuan turnover; Innolight leads】Shanghai and Shenzhen exchanges recorded combined turnover of 1.351 tln yuan on Dec. 17, down 50.322 bln yuan from the previous session. Innolight led with 18.679 bln yuan, followed by Eoptolink at 15.663 bln yuan, Dongshan Precision at 13.771 bln yuan, TFC Communication at 8.983 bln yuan and Changshan Beiming at 7.698 bln yuan.
+
+---
+
+### 2026-12-17 15:01:32  #其他
+
+巴克萊交易預計將使核心一級資本充足率下降約2至3個基點。
+
+---
+
+### 2026-12-17 15:01:27  #公司
+
+英國政府訊息：根據首相的英國十年計劃，表現不佳的水務公司將被納入公共或非營利性所有制，這是首相水務改革的一部分。
+
+---
+
+### 2026-12-17 15:01:25  #其他
+
+英國政府：新的硬性債務限制以及對所有權和高階領導層的更嚴格審查。
+
+---
+
+### 2026-12-17 15:01:22  #市場
+
+【ETF收評：能源化工ETF領漲4.99%，光伏ETF領跌1.82%】ETF收盤漲跌不一，能源化工ETF（159981）領漲4.99%，日經225ETF（513000）漲4.29%，日經225ETF（513880）漲3.91%，光伏ETF（159609）領跌1.82%，半導體裝置ETF（560780）跌1.75%，半導體裝置ETF（159516）跌1.72%。
+
+---
+
+### 2026-12-17 15:01:11  #公司 #市場 #焦點 #A股
+
+【A股收評：滬指震盪收跌0.17%，消費電子、量子科技、人形機器人板塊表現活躍】A股三大指數今日漲跌不一，截至收盤，上證指數跌0.17%，深證成指漲0.07%，創業板指漲0.31%，北證50漲0.19%，科創50指數跌0.27%。全市場成交額13604億元，較上日縮量504億元，全市場超2700只個股上漲。板塊題材上，電子身份證、消費電子、量子科技、數字貨幣、網路安全板塊漲幅居前；煤炭開採加工、光伏裝置、汽車整車、影視院線、教育板塊跌幅居前。盤面上，消費電子板塊全天強勢，國光電器2連板，茂碩電源、惠威科技、慧為智慧漲停，海能實業、顯盈科技、鼎佳精密、泓禧科技、鴻富瀚跟漲。量子科技板塊高開高走，天奧電子、電科網安、海能達漲停，山石網科、數字認證、諾禾致源漲超10%，光庫科技、電科思儀、三未信安、安恆資訊、光韻達跟漲。人形機器人板塊表現活躍，同星科技、模塑科技、北特科技盤中創新高，鳴志電器2連板，廣和通、鹿山新材、金楊精密、華菱線纜、美格智慧、電科數字漲停，正海磁材、博實結漲超10%。算力租賃板塊區域性調整，浙大網新觸及跌停，奧雅股份跌超10%，常山北明、華升股份、真視通、杭鋼股份、協鑫能科跟跌。光伏裝置板塊低迷，協鑫整合觸及跌停，弘元綠能、通靈股份、亞瑪頓、晶澳科技、大全能源跟跌。
+
+---
+
+### 2026-12-17 15:01:10  #MKT News #Important #Commodities #Energy #WTI #Impact bullish #Brent
+
+At the midday close, most main contracts on China’s commodity futures markets were higher. LPG rose nearly 9%, SC crude oil gained more than 8%, fuel oil climbed over 7% and styrene rose more than 6%. PTA, PET bottle chips, short staple fiber, PX, methanol, polyethylene, benzene and ethylene glycol hit their daily limits. On the downside, jujube fell more than 3%, live hogs dropped over 1% and sunflower oil slipped nearly 1%.
+
+---
+
+### 2026-12-17 15:01:03  #市場 #焦點
+
+【滬深兩市今日成交額合計1.35萬億元，中際旭創成交額居首】滬深兩市今日全天成交額合計1.35萬億元，較上一日縮量503.22億元。其中，滬市成交額為6242.71億元（上一交易日為6620.28億元），成交量為3.9億手（上一交易日為4.13億手）；深市成交額為7271.46億元（上一交易日為7397.11億元），成交量為4.83億手（上一交易日為4.9億手）。中際旭創成交額居首，為186.79億元。其次是新易盛、東山精密、天孚通訊、常山北明，成交額分別為156.63億元、137.71億元、89.83億元、76.98億元。
+
+---
+
+### 2026-12-17 15:01:02  #市場 #焦點
+
+A股收盤，上證指數跌0.17%，深證成指漲0.07%，創業板指漲0.31%。
+
+---
+
+### 2026-12-17 15:00:36  #宏觀
+
+【市場監管總局公開徵集2027年國家計量技術規範制修訂專案】記者今天瞭解到，市場監管總局落實《計量技術規範提檔升級行動方案》部署，健全國家計量技術規範體系，公開徵集2027年國家計量技術規範制修訂專案。本次徵集工作鼓勵各全國專業計量技術委員會、各有關單位發揮專業和人才優勢，堅持目標導向和問題導向，面向全應用場景，聚焦各專業領域重點任務，緊貼經濟、社會、產業發展和法制計量監管需求，立足當前計量科學技術及其應用發展的實際，透過調研論證提出科學合理、切實可行的專案，進一步提升計量保障人民群眾幸福美好生活和服務經濟社會高質量發展的能力水平。下一步，市場監管總局將根據徵集情況，遴選出一批具有代表性、先進性，緊扣產業需求與民生關切的國家計量技術規範專案，為構建國家現代先進測量體系、服務“十五五”時期經濟社會高質量發展提供支撐。（央視新聞）
+
+---
+
+### 2026-12-17 15:00:27  #公司
+
+【國家移民管理局：6項政策措施支援海南自貿港建設 新增20國公民免簽入境海南】國家移民管理局今天釋出公告，決定推出6項政策措施，更好服務支援高標準建設海南自由貿易港。新增20國公民免簽入境海南。新增對摩爾多瓦、寮國等20個國家實施海南入境免籤政策。上述國家公民持普通護照來華旅遊、商貿、訪問、探親、會展、醫療、體育競技等短期活動，可自海南對外開放口岸入境，在海南省行政區域內免籤停留不超過30天。調整後，政策適用國家增至81個，疊加適用全國性的免籤政策，共108個國家公民可免簽入境海南，人員往來更加便利。（央視新聞）
+
+---
+
+### 2026-12-17 15:00:09  #MKT News #Market Regions #Europe & UK
+
+【SEB: ECB’s gradual rate hikes aim to preempt inf risks】Markets broadly expect the ECB to hike twice more, later today and in March 2027, SEB economists said. Recent official comments flag high energy prices as an inf risk warranting further hikes, but SEB sees them as confirming near-term market expectations rather than signaling a broader hawkish shift. Policy after March will depend on incoming inf and wage data. Gradual hikes through March are intended to adjust policy preemptively before the effects on prices and wages become clearer.
+
+---
+
+### 2026-12-17 15:00:05  #市場
+
+【商品期貨收盤】液化石油氣連續漲8.99%，上海原油連續漲8.34%，燃料油連續漲7.57%，PTA連續漲6.03%，瓶片連續漲6.02%，短纖連續漲6.01%，對二甲苯連續漲6.00%，甲醇連續漲6.00%，塑膠連續漲6.00%，苯乙烯連續漲5.99%。
+
+---
+
+### 2026-12-17 15:00:04  #市場
+
+【股指期貨午盤收盤】 中證1000指數期貨連續漲0.38%， 滬深300指數期貨連續跌0.09%， 中證500指數期貨連續跌0.15%， 上證50指數期貨連續漲0.03%。
+
+---
+
+### 2026-12-17 14:59:15  #公司
+
+阿布扎比國家石油公司（ADNOC）：透過全面監管方案加強石油產品和天然氣基礎設施的治理
+
+---
+
+### 2026-12-17 14:58:51  #市場 #觀點
+
+高盛預計澳大利亞房價從峰值到谷值將下跌17%。
+
+---
+
+### 2026-12-17 14:58:42  #觀點
+
+高盛預計，澳大利亞在未來12個月內出現經濟衰退的機率為35%。
+
+---
+
+### 2026-12-17 14:57:50  #經濟數據 #中國
+
+【中鋼協：12月上旬重點統計鋼鐵企業共生產粗鋼1838萬噸】中國鋼鐵工業協會發布2026年12月上旬重點企業鋼鐵產量旬報，12月上旬，重點統計鋼鐵企業共生產粗鋼1838萬噸，平均日產183.8萬噸，日產環比增長0.5%；生鐵1677萬噸，平均日產167.7萬噸，日產環比增長1.2%；鋼材1726萬噸，平均日產172.6萬噸，日產環比下降11.7%。
+
+---
+
+### 2026-12-17 14:57:49  #公司
+
+【東方證券：維持先導基電“增持”評級，平臺化戰略邁入訂單兌現期】東方證券日前研報指出，先導基電SOFC首單落地，平臺化戰略邁入訂單兌現期。公司子公司香港萬導與境外重要客戶簽訂SOFC金屬連線體採購訂單，總金額1.45億美元，摺合人民幣約9.72億元。SOFC業務由產業佈局邁向訂單兌現。公司取得海外重要客戶訂單，本次交易產品為金屬連線體，屬於SOFC電堆核心部件；SOFC可原生輸出800V直流電，資料中心等場景有望開啟新增需求。半導體裝置業務進入訂單、交付與先進製程產品共振階段。另外，公司金屬鉍業務產能擴張與結構升級雙輪驅動。結合公司業務發展情況及研發投入，主要調整了營收和費用率），採用DCF估值法，給予32.36元目標價（原目標價20.25元），維持“增持”評級。
+
+---
+
+### 2026-12-17 14:56:47  #市場 #國際
+
+【首創期貨：原油止跌反彈，PTA、乙二醇、瓶片、短纖集體漲停】成本方面，伊朗擴大對霍爾木茲海峽周邊航運的襲擊範圍，地緣風險溢價再度回升。EIA庫存資料意外下降，油價止跌反彈，成本支撐增強。供需面上，PTA、乙二醇庫存低位，現貨仍存在結構性偏緊的情況，基差維持強勢格局，臨近1月合約交割，期貨貼水存在修復空間。但需求負反饋仍在持續，本週聚酯負荷繼續下滑。12月底至明年1月供應端大量裝置將集中復產，春節前後仍有累庫預期，成本傳導可能受限，從而制約聚酯原料反彈空間。不建議追漲，關注地緣局勢及原油價格走勢及裝置變動情況。（首創期貨）
+
+---
+
+### 2026-12-17 14:56:22  #MKT News #Market Regions #Wall Street (US) #LYB.N #Impact bearish
+
+【Fire breaks out at Texas chemical plant】A fire broke out at LyondellBasell’s Channelview petrochemical complex in Texas at about 10:45 a.m. local time on Dec. 16. The blaze was extinguished by about 4:45 p.m., with no injuries or impact detected in nearby air quality monitoring, the company said. Wood Mackenzie confirmed the site’s OP-1 ethylene unit was shut at about 12:30 p.m.
 
 ---
 
@@ -12474,125 +13110,5 @@ OpenAI執行長奧特曼表示，人工智慧安全計劃應針對模型開發�
 ### 2026-12-15 21:15:35  #經濟數據 #美國
 
 ADP資料顯示，截至11月28日的四周內，美國私營部門就業平均每週增加1,250個。
-
----
-
-### 2026-12-15 19:35:13  #經濟數據 #中國
-
-【全國最大電力負荷達到14.53億千瓦 今冬首次突破歷史度冬極值】全國最大電力負荷達到14.53億千瓦，今冬首次突破歷史度冬極值。目前，全國各地電力供應平穩有序，燃料供應充足，電煤庫存可用30天。
-
----
-
-### 2026-12-15 19:10:33  #央行 #美聯儲
-
-【美聯儲官員警告網路安全風險或衝擊美國經濟】12月15日，里士滿聯儲主席托馬斯·巴金在接受採訪時表示，他不確定美國是否已建立足夠的韌性，以應對技術系統中斷帶來的衝擊。他稱，正推動美聯儲及其監管的銀行加強網路安全防範和故障恢復能力。巴金將於2027年成為美聯儲貨幣政策委員會投票委員。
-
----
-
-### 2026-12-15 18:01:15  #經濟數據 #歐元區
-
-【歐元區10月份工業產值同比-0.2% 預測為-1.1%】歐元區10月份工業產值同比-0.2%，預測為-1.1%；環比增長0.2%，預期為-0.1%。
-
----
-
-### 2026-12-15 18:00:27  #經濟數據 #歐元區
-
-【德國12月份ZEW投資者預期指數報24.0】德國12月份ZEW投資者預期指數報24.0，預估為31.0。
-
----
-
-### 2026-12-15 17:19:33  #央行 #歐洲央行
-
-【歐洲央行公佈新版歐元紙幣方案】歐洲中央銀行12月14日公佈新版歐元紙幣方案。這是歐元紙幣發行二十多年來最大規模的改版，新版紙幣的正面分別在不同河流背景下印有旋壁雀、翠鳥、白鸛等圖案；背面印有多處歐洲機構建築，包括歐洲央行總部、歐盟委員會和歐洲議會等。
-
----
-
-### 2026-12-15 16:55:26  #央行 #中國央行
-
-【人民銀行上海總部：截至11月末境外機構持有銀行間市場債券3.28萬億元】中國人民銀行上海總部發布2026年11月份境外機構投資銀行間債券市場簡報。截至2026年11月末，境外機構持有銀行間市場債券3.28萬億元，約佔銀行間債券市場總託管量的1.7%。
-
----
-
-### 2026-12-15 16:55:26  #經濟數據 #中國
-
-【人民銀行上海總部：截至11月末境外機構持有銀行間市場債券3.28萬億元】中國人民銀行上海總部發布2026年11月份境外機構投資銀行間債券市場簡報。截至2026年11月末，境外機構持有銀行間市場債券3.28萬億元，約佔銀行間債券市場總託管量的1.7%。
-
----
-
-### 2026-12-15 16:54:51  #央行 #美聯儲
-
-【美銀：“做多美元”成為自2023年1月以來最擁擠的交易】美國銀行調查顯示，59%的受訪者表示美聯儲加息週期將在2027年第一季度結束，85%的受訪者表示將在7月前結束。“做多美元”成為自2023年1月以來最擁擠的交易。12月行業輪動，從能源、銀行和公用事業轉向醫療保健、電信和科技。
-
----
-
-### 2026-12-15 16:35:02  #央行 #中國央行
-
-【外匯局：11月銀行結匯19342億元人民幣 售匯15771億元人民幣】國家外匯管理局統計資料顯示，2026年11月，銀行結匯19342億元人民幣，售匯15771億元人民幣。2026年1-11月，銀行累計結匯200511億元人民幣，累計售匯166183億元人民幣。
-
----
-
-### 2026-12-15 16:35:02  #經濟數據 #中國
-
-【外匯局：11月銀行結匯19342億元人民幣 售匯15771億元人民幣】國家外匯管理局統計資料顯示，2026年11月，銀行結匯19342億元人民幣，售匯15771億元人民幣。2026年1-11月，銀行累計結匯200511億元人民幣，累計售匯166183億元人民幣。
-
----
-
-### 2026-12-15 15:42:51  #經濟數據 #中國
-
-【中汽協：11月乘用車產銷分別完成278.6萬輛和271.9萬輛 同比分別下降11.4%和10.5%】據中國汽車工業協會分析，11月，乘用車產銷和國內銷售延續上月態勢，環比增長、同比下降；乘用車出口同比保持快速增長。2026年11月，乘用車產銷分別完成278.6萬輛和271.9萬輛，環比分別增長2.7%和2.1%，同比分別下降11.4%和10.5%。
-
----
-
-### 2026-12-15 15:02:51  #經濟數據 #英國
-
-【英國11月失業率為4.42%】英國11月失業率為4.42%，前值4.50%。
-
----
-
-### 2026-12-15 15:02:14  #經濟數據 #英國
-
-【英國8-10月不含獎金的工資同比增長3.4%】英國8-10月不含獎金的工資同比增長3.4%，預估3.4%。
-
----
-
-### 2026-12-15 15:00:40  #經濟數據 #英國
-
-【英國11月失業金申請人數為1.65萬人】英國11月失業金申請人數為1.65萬人，前值由3.32萬人修正為-0.03萬人。
-
----
-
-### 2026-12-15 14:53:17  #經濟數據 #中國
-
-【11月我國動力和儲能電池合計出口53.2GWh，同比增長65.2%】12月15日，中國汽車動力電池產業創新聯盟釋出2026年11月動力電池月度資訊。11月，我國動力和儲能電池合計出口53.2GWh，環比增長15.3%，同比增長65.2%，佔當月銷量20.3%。其中，動力電池出口量為30.1GWh，佔總出口量56.5%，環比增長3.6%，同比增長41.4%；儲能電池出口量為23.1GWh，佔總出口量43.5%，環比增長35.2%，同比增長111.3%。
-
----
-
-### 2026-12-15 14:52:54  #經濟數據 #中國
-
-【11月我國動力和儲能電池銷量同比增長45.8%】12月15日，中國汽車動力電池產業創新聯盟釋出2026年11月動力電池月度資訊。11月，我國動力和儲能電池合計出口53.2GWh，環比增長15.3%，同比增長65.2%，佔當月銷量20.3%。其中，動力電池出口量為30.1GWh，佔總出口量56.5%，環比增長3.6%，同比增長41.4%；儲能電池出口量為23.1GWh，佔總出口量43.5%，環比增長35.2%，同比增長111.3%。
-
----
-
-### 2026-12-15 14:18:14  #央行 #日本央行
-
-【野村：本週應密切關注日本財務省在日本央行會議前後進行的匯率詢價及實際干預行動】野村全球市場研究部分析師表示，投資者本週應密切關注日本財務省在日本央行會議前後進行的匯率詢價及實際干預行動。如果日本央行行長植田和男希望阻止日元進一步走弱，就需要強調央行將繼續加息的政策立場。
-
----
-
-### 2026-12-15 13:59:55  #經濟數據 #中國
-
-【前11個月上海市進出口已超去年全年】據上海海關統計，今年前11個月上海市進出口4.89萬億元，同比增長19.1%，外貿規模已超過4.51萬億元的去年全年總額。其中，出口增長23.5%，進口增長15.6%。
-
----
-
-### 2026-12-15 13:55:07  #經濟數據 #中國
-
-【統計局回應物價形勢：消費價格溫和上漲的基本格局沒有改變】王冠華表示，11月消費價格執行最突出的特點是平穩。前11個月，居民消費價格，也就是通常說的CPI，同比上漲0.9%，漲幅和1—10月份持平。11月份，CPI同比上漲0.6%，比上月略微回落0.1個百分點，波動幅度非常小；扣除食品和能源價格後，核心CPI上漲0.8%，漲幅和上月相同。由此可見，居民消費價格延續了今年以來溫和上漲的態勢，漲勢平穩。
-
----
-
-### 2026-12-15 13:54:41  #經濟數據 #美國
-
-【美國戰略石油儲備降至40多年來最低水平】美國能源部12月14日公佈的資料顯示，上週美國戰略石油儲備繼續走低，已降至1982年5月以來最低水平。
 
 ---
