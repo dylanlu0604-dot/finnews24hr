@@ -1,7 +1,265 @@
 {
   "date": "2026-12-22",
-  "count": 1360,
+  "count": 1389,
   "items": [
+    {
+      "id": "mkt:01a29dda-fb5a-7ccf-8631-70d2615661e6",
+      "time": "2026-12-22 21:05:03",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "The U.S. ADP weekly employment change for the week ended Dec. 5 is due in 10 minutes."
+    },
+    {
+      "id": "5297121",
+      "time": "2026-12-22 21:04:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國金茂：擬15.63億元出售金茂深投100%股權】中國金茂公告稱，公司全資附屬公司上海金茂透過公開掛牌程式，與深圳巒茂簽訂產權交易合同，以15.63億元對價出售所持金茂深投100%股權。本次交易構成須予披露交易，完成後金茂深投不再為公司附屬公司。公司預計錄得稅前出售收益約7.30億元，所得款項淨額約15.62億元，擬用於未來投資及一般營運資金。"
+    },
+    {
+      "id": "5297120",
+      "time": "2026-12-22 21:04:41",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "PTA連續主力合約日內漲2%，現報6084.00元。"
+    },
+    {
+      "id": "5297119",
+      "time": "2026-12-22 21:04:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "波羅的海乾散貨運價指數漲0.8%，至3277點。"
+    },
+    {
+      "id": "5297118",
+      "time": "2026-12-22 21:04:14",
+      "tags": [
+        "公司"
+      ],
+      "text": "瑞銀集團、瑞信股份公司及瑞銀瑞士股份公司、瑞信（瑞士）股份公司已取消與瑞士證券交易所的參與協議，自2026年12月31日起生效。"
+    },
+    {
+      "id": "5297117",
+      "time": "2026-12-22 21:04:10",
+      "tags": [
+        "市場"
+      ],
+      "text": "布倫特原油日內漲3%，現報91.25美元/桶。"
+    },
+    {
+      "id": "5297116",
+      "time": "2026-12-22 21:04:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "Circle將以上限2億美元的股票為Vela合資企業的部分出資提供資金。"
+    },
+    {
+      "id": "5297115",
+      "time": "2026-12-22 21:03:57",
+      "tags": [
+        "市場"
+      ],
+      "text": "法德10年期國債收益率利差擴大5個基點至142個基點。"
+    },
+    {
+      "id": "5297114",
+      "time": "2026-12-22 21:03:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "Lumina AI與FMAC將以5億美元的交易合併。"
+    },
+    {
+      "id": "mkt:01a29dd9-ddb7-7ccf-8631-6c3b0bb06180",
+      "time": "2026-12-22 21:03:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish"
+      ],
+      "text": "The French-German 10-year Bond yield spread widened 5 bps to 142 bps."
+    },
+    {
+      "id": "5297113",
+      "time": "2026-12-22 21:03:41",
+      "tags": [
+        "市場"
+      ],
+      "text": "WTI原油日內漲3%，現報84.13美元/桶。"
+    },
+    {
+      "id": "5297112",
+      "time": "2026-12-22 21:03:28",
+      "tags": [
+        "市場"
+      ],
+      "text": "超威半導體美股盤前跌超6%，現報474.57美元。"
+    },
+    {
+      "id": "5297111",
+      "time": "2026-12-22 21:03:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "【電科思儀：整機產品中光通訊測試產品保持較快增長】近日，電科思儀（301689.SZ）釋出投資者關係活動記錄表。其中提到，分板塊看，整機產品中光通訊測試產品保持較快增長，新一代微波儀器整機產品收入佔比持續提升，測試系統業務受特殊領域需求放緩影響同比有所下滑。四季度各板塊業務情況請關注公司定期報告。"
+    },
+    {
+      "id": "mkt:01a29dd8-df4d-7ccf-8631-609b861c2b38",
+      "time": "2026-12-22 21:02:45",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "【Middle East shipping risks offset supply optimism, lifting oil prices】Oil rose more than 2% on Tuesday as attacks on ships in the Strait of Hormuz revived supply concerns, offsetting optimism from higher Saudi exports. Brent and U.S. crude fell to their lowest levels since early August last week before rebounding after further attacks. Saudi crude exports rose 16.5% month on month in October to 6.27 million bpd, the highest since February, according to JODI. KCM Trade said increased Iranian attacks on shipping have made markets more cautious about supply, while higher Saudi exports have capped gains. Saxo Bank said recent attacks have renewed supply-risk concerns despite improved oil supply in October and November."
+    },
+    {
+      "id": "mkt:01a29dd8-aa80-7ccf-8631-5ffd4d68e145",
+      "time": "2026-12-22 21:02:31",
+      "tags": [
+        "MKT News",
+        "SHEL.N",
+        "Impact bullish"
+      ],
+      "text": "Shell will sell its stake in Silicon Ranch to Apollo for $1.46 bln."
+    },
+    {
+      "id": "5297110",
+      "time": "2026-12-22 21:02:31",
+      "tags": [
+        "市場"
+      ],
+      "text": "Credicorp美股盤前漲超10%，現報382.875美元。"
+    },
+    {
+      "id": "5297109",
+      "time": "2026-12-22 21:02:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "Zoomcar與uber擴大在印度的城際合作協議。"
+    },
+    {
+      "id": "5297108",
+      "time": "2026-12-22 21:02:20",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "燃料油連續主力合約日內漲3%，現報3798.00元。"
+    },
+    {
+      "id": "mkt:01a29dd8-39fe-7ccf-8631-5229286e391f",
+      "time": "2026-12-22 21:02:02",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Baltic Dry Index rose 0.8% to 3,277 points."
+    },
+    {
+      "id": "mkt:01a29dd8-006a-7ccf-8631-4904d0e40634",
+      "time": "2026-12-22 21:01:47",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Brent crude rises above $93/bbl, up 2.49% on the day; WTI gains 2.6%."
+    },
+    {
+      "id": "5297107",
+      "time": "2026-12-22 21:01:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "殼牌預計，出售Silicon Ranch將帶來約12.8億美元淨價值。"
+    },
+    {
+      "id": "5297106",
+      "time": "2026-12-22 21:01:34",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "布倫特原油突破91美元/桶，日內漲2.72%。"
+    },
+    {
+      "id": "5297105",
+      "time": "2026-12-22 21:01:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "殼牌：簽署協議，以14.6億美元將Silicon Ranch股份出售給阿波羅。"
+    },
+    {
+      "id": "5297104",
+      "time": "2026-12-22 21:01:11",
+      "tags": [
+        "公司"
+      ],
+      "text": "殼牌達成協議，將以14.6億美元出售股份。"
+    },
+    {
+      "id": "5297103",
+      "time": "2026-12-22 21:01:04",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "WTI原油突破84美元/桶，日內漲2.85%。"
+    },
+    {
+      "id": "mkt:01a29dd7-3095-7ccf-8631-466518ce501d",
+      "time": "2026-12-22 21:00:54",
+      "tags": [
+        "MKT News",
+        "CRWV.O"
+      ],
+      "text": "CoreWeave (CRWV.O) will deploy wireless intrusion detection systems in its data centers."
+    },
+    {
+      "id": "5297101",
+      "time": "2026-12-22 21:00:54",
+      "tags": [
+        "公司"
+      ],
+      "text": "【電科思儀：已推出145GHz同軸向量網路分析儀，並交付重點客戶試用】近日，電科思儀（301689.SZ）釋出投資者關係活動記錄表。其中提到，從當前主流在研、在產高速互聯器件的測試需求看，110GHz 至120GHz 頻段已可覆蓋多數場景。隨著高速傳輸速率持續提升、測試環節逐步前移，更高頻段的測試需求逐步顯現，公司已推出145GHz同軸向量網路分析儀，並交付重點客戶試用，同步推進相關驗證工作。"
+    },
+    {
+      "id": "5297100",
+      "time": "2026-12-22 21:00:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "波蘭11月M3貨幣供應量環比增長0.9%；預期增長1.0%。"
+    },
+    {
+      "id": "5297099",
+      "time": "2026-12-22 21:00:26",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金失守3570美元/盎司，日內跌1.35%。"
+    },
     {
       "id": "mkt:01a29dd6-87a7-7ccf-8631-3e387fa78021",
       "time": "2026-12-22 21:00:11",
