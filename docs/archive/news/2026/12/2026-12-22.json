@@ -1,7 +1,44 @@
 {
   "date": "2026-12-22",
-  "count": 900,
+  "count": 904,
   "items": [
+    {
+      "id": "5296000",
+      "time": "2026-12-22 13:34:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "泰國內閣批准2028財年預算計劃。"
+    },
+    {
+      "id": "5295997",
+      "time": "2026-12-22 13:33:47",
+      "tags": [
+        "公司"
+      ],
+      "text": "【龍源技術創始人王雨蓬逝世，享年78歲】12月22日，龍源技術釋出訃告：公司老領導、創始人王雨蓬同志，因病於2026年12月21日上午十時許在北京逝世，享年78歲。"
+    },
+    {
+      "id": "5295994",
+      "time": "2026-12-22 13:32:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國AI智慧體開發商PICKLE獲得ALTOS領投的7300萬美元融資。"
+    },
+    {
+      "id": "mkt:01a29c3c-c205-7ccf-8629-a2b0facb1bb5",
+      "time": "2026-12-22 13:32:36",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "300308.SZ",
+        "Impact bearish",
+        "300502.SZ"
+      ],
+      "text": "InnoLight Technology and Eoptolink each saw A-share turnover top 10 bln yuan, with both stocks down more than 7%."
+    },
     {
       "id": "5295985",
       "time": "2026-12-22 13:31:11",
