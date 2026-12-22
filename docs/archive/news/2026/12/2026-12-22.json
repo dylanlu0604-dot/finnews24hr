@@ -1,7 +1,71 @@
 {
   "date": "2026-12-22",
-  "count": 855,
+  "count": 862,
   "items": [
+    {
+      "id": "mkt:01a29c23-8c50-7ccf-8629-30464bd984c1",
+      "time": "2026-12-22 13:05:04",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Central China’s largest standalone AI computing center completed】The main structure of phase two of Wudang Yungu Data Center in Hubei was completed on Dec. 21, marking the completion of Central China’s largest standalone AI computing center and Hubei’s first water-cooled, hydropower-powered data center. The project is expected to strengthen Danjiangkou’s digital infrastructure and establish a regional hub for R&D, industrial incubation and ecosystem development."
+    },
+    {
+      "id": "5295855",
+      "time": "2026-12-22 13:04:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "ANTHROPIC預計具備自我改進能力的AI將在明年夏季問世。"
+    },
+    {
+      "id": "5295854",
+      "time": "2026-12-22 13:04:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "【華中單體規模最大智算中心建成】據湖北釋出，12月21日，由中交二航局承建的湖北省首個水冷水電大資料中心武當雲谷大資料中心二期專案主體完工，也標誌著華中地區單體規模最大的智算中心建成。專案建成後，將成為國家綠色算力資料中心、湖北省零碳綠色大資料中心、湖北省“六張網”規劃建設首期典範案例。將進一步提升丹江口市數字基礎設施承載能力，形成集創新研發、產業孵化、生態建設於一體的華中智算中心。"
+    },
+    {
+      "id": "mkt:01a29c22-476c-7ccf-8629-2d3c799f1ffc",
+      "time": "2026-12-22 13:03:41",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Qingdao residential-commercial land parcel sells for 959 mln yuan at reserve price】Qingdao City Construction Investment Real Estate Development Co. won a 65,264-sq-m residential and commercial land parcel on Dec. 22 for 959 mln yuan, or 7,370 yuan per sq m of floor area, matching the reserve price. The parcel has a planned gross floor area of 130,528 sq m and a plot ratio of 2.0."
+    },
+    {
+      "id": "5295839",
+      "time": "2026-12-22 13:02:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "據英國《金融時報》報道，義大利農業綜合企業集團BF正考慮其國際業務部門在倫敦進行IPO。"
+    },
+    {
+      "id": "5295831",
+      "time": "2026-12-22 13:01:31",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "科創50日內跌幅達2.17%，成分股中，國盾量子跌6.44%，源傑科技跌6.23%，燕東微跌5.90%，芯原股份跌5.54%。"
+    },
+    {
+      "id": "em:jjsj_oyqsj:202612223961166487",
+      "time": "2026-12-22 13:01:29",
+      "tags": [
+        "經濟數據",
+        "歐元區"
+      ],
+      "text": "【歐洲汽車製造商協會：歐洲11月新車註冊量增長7.3%】據歐洲汽車製造商協會，歐洲11月新車註冊量增長7.3%，達到1,158,280輛；歐洲1—11月新車註冊量增長6.1%，達1284萬輛。特斯拉11月歐洲新車註冊量增長71%，比亞迪11月歐洲新車註冊量增長99%。"
+    },
     {
       "id": "mkt:01a29c20-1192-7ccf-8629-23cafa6e8082",
       "time": "2026-12-22 13:01:16",
