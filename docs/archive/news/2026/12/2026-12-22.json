@@ -1,7 +1,40 @@
 {
   "date": "2026-12-22",
-  "count": 815,
+  "count": 819,
   "items": [
+    {
+      "id": "5295729",
+      "time": "2026-12-22 12:30:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "吉利汽車釋出公告，於2026年12月22日，因本集團僱員根據認股權計劃(於2023年4月28日獲採納)行使認股權而發行6萬股。"
+    },
+    {
+      "id": "5295728",
+      "time": "2026-12-22 12:30:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "碧桂園(02007)釋出公告，於2026年12月22日，因轉換自2025年6月30日起計78個月到期的零息強制性可轉換債券(強制性可轉換債券(A))而發行約33.98萬股新股份。"
+    },
+    {
+      "id": "5295727",
+      "time": "2026-12-22 12:30:23",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金失守3600美元/盎司，日內跌0.54%。"
+    },
+    {
+      "id": "mkt:01a29c02-4373-7ccf-8628-c47dcb4c9a71",
+      "time": "2026-12-22 12:28:43",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【December panel prices seen flat; 75-inch-plus TVs may lead price increases】TrendForce said TV, monitor and notebook panel prices were unchanged in December 2026. TV panel demand remains weak as brands tighten year-end inventory controls and component shortages make buyers more cautious. Major brands’ panel purchases are expected to fall 7% QoQ in Q4, with Q1 demand potentially flat. Panel makers see limited scope for broad price increases, but 75-inch-plus TV panels may lead as brands are more willing to stock up. Smaller and mid-sized TV panels face weaker demand and lower profitability amid rising memory prices."
+    },
     {
       "id": "5295712",
       "time": "2026-12-22 12:26:08",
