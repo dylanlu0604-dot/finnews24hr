@@ -1,7 +1,65 @@
 {
   "date": "2026-12-23",
-  "count": 159,
+  "count": 166,
   "items": [
+    {
+      "id": "mkt:01a29f29-41b8-7ccf-8637-619bb7dcdbb6",
+      "time": "2026-12-23 03:10:10",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Musk said Neuralink’s Blindsight is ready for its first human implant, pending FDA approval. The device can restore vision in people who are completely blind and has been studied in monkeys for five years."
+    },
+    {
+      "id": "5297422",
+      "time": "2026-12-23 03:09:50",
+      "tags": [
+        "公司"
+      ],
+      "text": "SharkNinja股價跌幅擴大至6.1%。"
+    },
+    {
+      "id": "mkt:01a29f28-9047-7ccf-8637-5f7aadd6a669",
+      "time": "2026-12-23 03:09:24",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "The IMF has disbursed about $3.9 billion to Ukraine under the arrangement."
+    },
+    {
+      "id": "5297421",
+      "time": "2026-12-23 03:08:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普指責內塔尼亞胡試圖破壞以色列新政府】美國總統特朗普稱，以色列前總理內塔尼亞胡正試圖削弱加迪·艾森科特領導的新政府。在12月22日兩人會晤前夕，特朗普對艾森科特針對伊朗的方案表示認可，但同時認為政權更迭的可行性不高。艾森科特的首要目標是阻止伊朗獲取核武器，而非推翻伊朗政府。特朗普還計劃推動以敘達成協議，預示地區外交思路或將調整。"
+    },
+    {
+      "id": "5297420",
+      "time": "2026-12-23 03:08:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽評級表示，儘管需求疲軟，北美建材行業信用質量保持穩定。"
+    },
+    {
+      "id": "mkt:01a29f26-e1c7-7ccf-8637-5323a4fd440d",
+      "time": "2026-12-23 03:07:34",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The IMF remains committed to supporting Ukraine."
+    },
+    {
+      "id": "5297419",
+      "time": "2026-12-23 03:07:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "馬斯克：Neuralink的Blindsight已準備好進行首例人體植入，目前正等待美國食品藥品監督管理局批准。該裝置能夠幫助完全失明者恢復視力，並已在猴子身上應用了5年。"
+    },
     {
       "id": "5297418",
       "time": "2026-12-23 03:06:40",
