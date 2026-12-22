@@ -1,7 +1,105 @@
 {
-  "updated": "2026-12-22 21:09:30",
-  "count": 9355,
+  "updated": "2026-12-22 21:13:28",
+  "count": 9366,
   "items": [
+    {
+      "id": "mkt:01a29de1-dbf7-7ccf-8631-99c667cccc09",
+      "time": "2026-12-22 21:12:34",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Nasdaq100",
+        "Impact mixed"
+      ],
+      "text": "【Investors expect AI capex to peak by 2028: Barclays】Nearly three-quarters of about 300 investors surveyed by Barclays expect AI infrastructure investment to peak within the next two years, with more than a third expecting a peak by end-2027. About 57% expect returns on AI infrastructure to exceed the cost of capital, while more than 40% cite demand and commercialization as the biggest risks to profitability."
+    },
+    {
+      "id": "5297136",
+      "time": "2026-12-22 21:12:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國金融行為監管局（FCA）：雷蒙德·菲爾德豪斯承認洗錢140萬英鎊，該資金來自投資詐騙犯罪所得。"
+    },
+    {
+      "id": "5297135",
+      "time": "2026-12-22 21:11:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "Mastercard SpendingPulse資料顯示，受科技產品消費強勁推動，美國假日零售銷售額增長5.7%。"
+    },
+    {
+      "id": "5297134",
+      "time": "2026-12-22 21:11:01",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "布倫特原油突破92美元/桶，日內漲3.86%。"
+    },
+    {
+      "id": "5297133",
+      "time": "2026-12-22 21:10:46",
+      "tags": [
+        "市場"
+      ],
+      "text": "WTI原油日內漲4%，現報84.94美元/桶。"
+    },
+    {
+      "id": "mkt:01a29de0-2ec8-7ccf-8631-971a1405cd07",
+      "time": "2026-12-22 21:10:44",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "DXY",
+        "Impact mixed"
+      ],
+      "text": "【Analyst: Dollar shows clear signs of being overbought, but investors are reluctant to take profits】The dollar has eased slightly after a sharp rally, but there is little appetite for large-scale profit-taking despite clear technical signs of overbought conditions, Trade Nation analyst David Morrison said in a report. Safe-haven demand and the Fed’s firmly hawkish stance, including its inclination to raise rates further, continue to support the currency. The dollar index was little changed at 106.145, after touching 106.650 last Wednesday, its highest since March 2025. The index is up about 8% year to date and is on track for its best annual performance since 2015."
+    },
+    {
+      "id": "5297132",
+      "time": "2026-12-22 21:10:11",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "低硫燃料油連續主力合約日內漲4%，現報4790.00元。"
+    },
+    {
+      "id": "5297131",
+      "time": "2026-12-22 21:09:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度證券交易委員會主席談網路安全：這是最高優先事項。"
+    },
+    {
+      "id": "5297130",
+      "time": "2026-12-22 21:09:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "斯倫貝謝：中標擴大斯倫貝謝在委內瑞拉的業務。將提供一整套綜合修井服務、試井及生產裝置，以支援兩個油田的運營。"
+    },
+    {
+      "id": "5297129",
+      "time": "2026-12-22 21:09:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "墨西哥反壟斷機構稱，對沃拉里斯航空和愉快航空合併的條件解決了國內航線的價格和供應風險。"
+    },
+    {
+      "id": "5297128",
+      "time": "2026-12-22 21:08:58",
+      "tags": [
+        "市場"
+      ],
+      "text": "法國10年期國債收益率延續漲勢，最新上漲8個基點至4.65%，為12月初以來最高水平。"
+    },
     {
       "id": "mkt:01a29dde-6ca9-7ccf-8631-8f67058c2699",
       "time": "2026-12-22 21:08:49",
