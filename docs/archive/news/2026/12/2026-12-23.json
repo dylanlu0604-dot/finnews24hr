@@ -1,7 +1,39 @@
 {
   "date": "2026-12-23",
-  "count": 118,
+  "count": 122,
   "items": [
+    {
+      "id": "mkt:01a29f0d-1945-7ccf-8636-c70284a286b3",
+      "time": "2026-12-23 02:39:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Israeli military said it killed a person who threw a bomb at troops in the Tubas area of the West Bank."
+    },
+    {
+      "id": "5297397",
+      "time": "2026-12-23 02:38:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "調查顯示，預計美國能源資訊署週三釋出的報告將顯示，上週美國天然氣庫存減少1020億立方英尺。"
+    },
+    {
+      "id": "5297396",
+      "time": "2026-12-23 02:38:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "【報道：特朗普任命Jarrod Agen為白宮通訊主任】據Axios獲悉，特朗普總統能源委員會執行主任Jarrod Agen已升任白宮通訊主任。通訊主任是白宮最重要的職位之一。現年49歲的Agen在政府中因擔任國家能源主導委員會執行主任而嶄露頭角，該委員會是總統的核心關注事項。國家能源主導委員會幫助美國保持能源主要生產國和出口國地位，協助削減能源監管，成功推動許可改革，並幫助促成委內瑞拉的石油交易。一名政府官員表示，國家能源主導委員會非常成功，Jarrod將把這種成功帶到通訊團隊。Agen接替即將離任的通訊主任Steven Cheung，後者是特朗普的長期顧問。Cheung表示，Jarrod是一位能力很強的通訊專業人士，我認識他近20年；他在第一和第二任期內為總統出色服務，在這一關鍵時期擔任通訊主任將表現非凡。接下來，Agen將與明年上任的新任新聞秘書總統國家安全事務助理沃爾茨、新聘總統助理Caroline Wren以及新任總統副助理Alex Bruesewitz共事。"
+    },
+    {
+      "id": "mkt:01a29f0b-ac8e-7ccf-8636-b8507f63e6df",
+      "time": "2026-12-23 02:37:51",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump administration Energy Council Executive Director Jarrod Agen has been promoted to White House communications director, Axios reports."
+    },
     {
       "id": "5297395",
       "time": "2026-12-23 02:35:45",
