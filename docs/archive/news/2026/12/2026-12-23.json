@@ -1,7 +1,136 @@
 {
   "date": "2026-12-23",
-  "count": 433,
+  "count": 447,
   "items": [
+    {
+      "id": "mkt:01a2a023-fe8f-7ccf-863a-a7f15b33f0de",
+      "time": "2026-12-23 07:44:02",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: I believe Israel and Syria will establish good relations."
+    },
+    {
+      "id": "mkt:01a2a023-593b-7ccf-863a-9f85ee9140bd",
+      "time": "2026-12-23 07:43:20",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said military aid to Israel was discussed. Israel should no longer expect financial support, as it no longer needs the money."
+    },
+    {
+      "id": "5297631",
+      "time": "2026-12-23 07:42:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：如果伊朗不投降，我們可能會就伊朗問題做出決定。我認為，如果沒有我們，內塔尼亞胡不會攻擊伊朗。我知道他說過他可能還是會打，但我認為他不會。"
+    },
+    {
+      "id": "mkt:01a2a022-7b6f-7ccf-863a-9573ef80d44f",
+      "time": "2026-12-23 07:42:23",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "U.S. President Trump: Iran had better behave."
+    },
+    {
+      "id": "mkt:01a2a022-6c38-7ccf-863a-88cca6f401ec",
+      "time": "2026-12-23 07:42:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said Israel and Turkey are not that close, but he believes Turkey will perform well on Israel-related issues."
+    },
+    {
+      "id": "mkt:01a2a022-1008-7ccf-863a-83a8e865170d",
+      "time": "2026-12-23 07:41:56",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact mixed",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "U.S. President Trump said he did not think Netanyahu would have attacked Iran without U.S. involvement, despite Netanyahu saying he might."
+    },
+    {
+      "id": "5297630",
+      "time": "2026-12-23 07:41:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "德國聯邦專利法院宣告英飛凌針對新芯半導體侵權判決所依據的核心專利權利要求無效；慕尼黑法院駁回其他侵權指控。"
+    },
+    {
+      "id": "mkt:01a2a021-827b-7ccf-863a-790b6645fd6c",
+      "time": "2026-12-23 07:41:20",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "U.S. President Trump said Iran was in very bad shape, with inflation at 301% and no money. He said the country had enough oil for another week, after which it would run out."
+    },
+    {
+      "id": "mkt:01a2a021-1832-7ccf-863a-77d7f93d63dd",
+      "time": "2026-12-23 07:40:52",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Iran has some rockets and drones."
+    },
+    {
+      "id": "mkt:01a2a021-1772-7ccf-863a-6b78b039b541",
+      "time": "2026-12-23 07:40:52",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "U.S. President Trump: If Iran does not meaningfully surrender, we will make a decision regarding it."
+    },
+    {
+      "id": "5297629",
+      "time": "2026-12-23 07:40:44",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【中信建投：固態電池安全國標啟動，商業化進入工程驗證與分層落地階段】中信建投指出，2026年下半年固態電池政策脈絡逐步清晰，術語分類、電解質標準、產業規劃和安全規範共同構建產業化制度基礎。12月固態電池安全國標啟動，有望統一定義、安全測試和評價口徑，降低下游驗證成本。產業端，寧德時代、太藍新能源等專案推進，標誌行業加速進入中試建設、裝置採購和試生產階段；材料端進入產能建設期，裝置端則由樣機研發向整線驗收、批次交付和復購演進。當前混合固液已率先實現量產交付，全固態仍以工程驗證為主，產業鏈業績預計按照裝置、材料、電芯、整車依次兌現。"
+    },
+    {
+      "id": "5297628",
+      "time": "2026-12-23 07:40:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：以色列不再指望獲得軍事援助。"
+    },
+    {
+      "id": "5297627",
+      "time": "2026-12-23 07:40:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：討論了對以色列的軍事援助問題。"
+    },
+    {
+      "id": "5297626",
+      "time": "2026-12-23 07:40:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：如果以色列因哈馬斯未解除武裝而對其採取行動，美國將支援以色列。"
+    },
     {
       "id": "mkt:01a2a020-55a9-7ccf-863a-63066d3fa94a",
       "time": "2026-12-23 07:40:02",
