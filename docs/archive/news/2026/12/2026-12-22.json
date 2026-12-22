@@ -1,7 +1,186 @@
 {
   "date": "2026-12-22",
-  "count": 461,
+  "count": 480,
   "items": [
+    {
+      "id": "5295245",
+      "time": "2026-12-22 08:32:02",
+      "tags": [
+        "央行"
+      ],
+      "text": "澳洲聯儲：鑑於房地產市場低迷，經濟也可能更快放緩的風險。"
+    },
+    {
+      "id": "mkt:01a29b29-8e91-7ccf-8625-6efc7ce4d161",
+      "time": "2026-12-22 08:32:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "RBA minutes: Members had some confidence that the cash rate would drive disinflation, but the assessment remains uncertain."
+    },
+    {
+      "id": "mkt:01a29b29-724f-7ccf-8625-65ac4ad1905b",
+      "time": "2026-12-22 08:31:53",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "The Reserve Bank of Australia saw plausible scenarios in which policy may need to tighten or ease in 2027."
+    },
+    {
+      "id": "mkt:01a29b29-5706-7ccf-8625-58ae64c8715b",
+      "time": "2026-12-22 08:31:47",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Reserve Bank of Australia minutes: Market pricing for rate cuts suggests participants viewed policy as sufficiently restrictive."
+    },
+    {
+      "id": "5295244",
+      "time": "2026-12-22 08:31:47",
+      "tags": [
+        "央行"
+      ],
+      "text": "澳洲聯儲：通脹高於目標水平的持續時間可能長於預期。"
+    },
+    {
+      "id": "5295243",
+      "time": "2026-12-22 08:31:41",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "澳大利亞聯儲：澳元與基本面基本一致，正在發揮其作為衝擊吸收器的常規作用。"
+    },
+    {
+      "id": "5295242",
+      "time": "2026-12-22 08:31:37",
+      "tags": [
+        "央行",
+        "資料",
+        "市場"
+      ],
+      "text": "澳大利亞聯儲：委員會在12月會議上考慮是否有必要調整現金利率。房價下跌速度快於預期，給經濟帶來適度額外風險。企業信貸非常強勁，資料中心融資佔今年增長的五分之一。"
+    },
+    {
+      "id": "mkt:01a29b28-f568-7ccf-8625-52176a8ff6fc",
+      "time": "2026-12-22 08:31:22",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Reserve Bank of Australia minutes: Policy needs to remain restrictive for some time to ensure inflation has fallen."
+    },
+    {
+      "id": "mkt:01a29b28-ef28-7ccf-8625-48daa1bf6499",
+      "time": "2026-12-22 08:31:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Reserve Bank of Australia minutes: C.BANK judged financial conditions to be restrictive, with the cash rate significantly above estimates of neutral."
+    },
+    {
+      "id": "mkt:01a29b28-cebd-7ccf-8625-40b0b912b5ef",
+      "time": "2026-12-22 08:31:12",
+      "tags": [
+        "MKT News",
+        "Macro & Rates"
+      ],
+      "text": "Reserve Bank of Australia minutes: C.BANK considered whether a cash rate adjustment was warranted at its December meeting."
+    },
+    {
+      "id": "5295241",
+      "time": "2026-12-22 08:31:10",
+      "tags": [
+        "央行",
+        "資料"
+      ],
+      "text": "澳大利亞聯儲：董事會認為金融環境具有限制性，現金利率明顯高於中性估計值。"
+    },
+    {
+      "id": "mkt:01a29b28-b5bc-7ccf-8625-38f31d61ce76",
+      "time": "2026-12-22 08:31:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "RBA minutes: The committee judged it appropriate to keep the cash rate unchanged for the time being."
+    },
+    {
+      "id": "5295240",
+      "time": "2026-12-22 08:31:04",
+      "tags": [
+        "央行"
+      ],
+      "text": "澳大利亞央行：需要在一段時間內保持限制性政策，以確信通脹率已下降。"
+    },
+    {
+      "id": "5295239",
+      "time": "2026-12-22 08:30:59",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "澳大利亞聯儲：2027年可能出現需要收緊或放鬆政策的合理情景。"
+    },
+    {
+      "id": "5295238",
+      "time": "2026-12-22 08:30:53",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "澳大利亞聯儲：市場對降息的定價表明，參與者認為政策已足夠具有限制性。"
+    },
+    {
+      "id": "5295237",
+      "time": "2026-12-22 08:30:49",
+      "tags": [
+        "央行",
+        "資料"
+      ],
+      "text": "澳大利亞聯儲：理事會將具有前瞻性，準備在需要時雙向調整政策。儘管成員們對現金利率能夠降低通脹抱有一定信心，但評估結果仍存在不確定性。"
+    },
+    {
+      "id": "mkt:01a29b28-349a-7ccf-8625-330d22f7f0b0",
+      "time": "2026-12-22 08:30:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Reserve Bank of Australia: Given the lags in policy effects, the board considered it reasonable to wait for more information."
+    },
+    {
+      "id": "5295236",
+      "time": "2026-12-22 08:28:57",
+      "tags": [
+        "觀點",
+        "國際"
+      ],
+      "text": "【中信證券：2027年整體繼續看多醫藥板塊】中信證券研報稱，公立醫院良性發展迎來堅實支撐。維持對於2027年醫療健康產業的投資策略觀點，整體繼續看多醫藥板塊，建議持續關注醫療健康產業投資機會。新藥價格機制、創新支援政策、商保、長護險等醫藥支付端擴容的新政策仍然值得期待；同時預計2027年中美歐之間BD合作將更加順暢，中國創新藥資產也將望迎來全球上市和商業化兌現。"
+    },
+    {
+      "id": "mkt:01a29b26-662c-7ccf-8625-2b15edda9c13",
+      "time": "2026-12-22 08:28:34",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "Market Regions",
+        "Japan & APAC",
+        "US10Y",
+        "Impact bearish"
+      ],
+      "text": "【Japanese Bond prices fall, tracking overnight U.S. Treasury losses】Japanese Bond prices fell in morning trade, tracking overnight losses in U.S. Treasuries. A Wall Street rally may also weigh on Japanese Bonds. Sumitomo Mitsui Trust? No. Sumitomo Mitsui Nikko Securities’ financial markets and economics team urged caution over sharp price moves amid thin liquidity and sensitivity to overseas risk sentiment. Risks of tighter AI regulation early in the new year and further Fed tightening remain, making one-way moves in equities and Bonds unlikely, the team said. The 10-year Japanese Bond yield rose 4 bps to 2.740%, its highest since Dec. 4."
+    },
     {
       "id": "5295235",
       "time": "2026-12-22 08:27:50",

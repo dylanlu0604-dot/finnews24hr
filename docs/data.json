@@ -1,7 +1,186 @@
 {
-  "updated": "2026-12-22 08:28:45",
-  "count": 8895,
+  "updated": "2026-12-22 08:32:29",
+  "count": 8906,
   "items": [
+    {
+      "id": "5295245",
+      "time": "2026-12-22 08:32:02",
+      "tags": [
+        "央行"
+      ],
+      "text": "澳洲聯儲：鑑於房地產市場低迷，經濟也可能更快放緩的風險。"
+    },
+    {
+      "id": "mkt:01a29b29-8e91-7ccf-8625-6efc7ce4d161",
+      "time": "2026-12-22 08:32:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "RBA minutes: Members had some confidence that the cash rate would drive disinflation, but the assessment remains uncertain."
+    },
+    {
+      "id": "mkt:01a29b29-724f-7ccf-8625-65ac4ad1905b",
+      "time": "2026-12-22 08:31:53",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "The Reserve Bank of Australia saw plausible scenarios in which policy may need to tighten or ease in 2027."
+    },
+    {
+      "id": "5295244",
+      "time": "2026-12-22 08:31:47",
+      "tags": [
+        "央行"
+      ],
+      "text": "澳洲聯儲：通脹高於目標水平的持續時間可能長於預期。"
+    },
+    {
+      "id": "mkt:01a29b29-5706-7ccf-8625-58ae64c8715b",
+      "time": "2026-12-22 08:31:47",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Reserve Bank of Australia minutes: Market pricing for rate cuts suggests participants viewed policy as sufficiently restrictive."
+    },
+    {
+      "id": "5295243",
+      "time": "2026-12-22 08:31:41",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "澳大利亞聯儲：澳元與基本面基本一致，正在發揮其作為衝擊吸收器的常規作用。"
+    },
+    {
+      "id": "5295242",
+      "time": "2026-12-22 08:31:37",
+      "tags": [
+        "央行",
+        "資料",
+        "市場"
+      ],
+      "text": "澳大利亞聯儲：委員會在12月會議上考慮是否有必要調整現金利率。房價下跌速度快於預期，給經濟帶來適度額外風險。企業信貸非常強勁，資料中心融資佔今年增長的五分之一。"
+    },
+    {
+      "id": "mkt:01a29b28-f568-7ccf-8625-52176a8ff6fc",
+      "time": "2026-12-22 08:31:22",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Reserve Bank of Australia minutes: Policy needs to remain restrictive for some time to ensure inflation has fallen."
+    },
+    {
+      "id": "mkt:01a29b28-ef28-7ccf-8625-48daa1bf6499",
+      "time": "2026-12-22 08:31:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Reserve Bank of Australia minutes: C.BANK judged financial conditions to be restrictive, with the cash rate significantly above estimates of neutral."
+    },
+    {
+      "id": "mkt:01a29b28-cebd-7ccf-8625-40b0b912b5ef",
+      "time": "2026-12-22 08:31:12",
+      "tags": [
+        "MKT News",
+        "Macro & Rates"
+      ],
+      "text": "Reserve Bank of Australia minutes: C.BANK considered whether a cash rate adjustment was warranted at its December meeting."
+    },
+    {
+      "id": "5295241",
+      "time": "2026-12-22 08:31:10",
+      "tags": [
+        "央行",
+        "資料"
+      ],
+      "text": "澳大利亞聯儲：董事會認為金融環境具有限制性，現金利率明顯高於中性估計值。"
+    },
+    {
+      "id": "mkt:01a29b28-b5bc-7ccf-8625-38f31d61ce76",
+      "time": "2026-12-22 08:31:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "RBA minutes: The committee judged it appropriate to keep the cash rate unchanged for the time being."
+    },
+    {
+      "id": "5295240",
+      "time": "2026-12-22 08:31:04",
+      "tags": [
+        "央行"
+      ],
+      "text": "澳大利亞央行：需要在一段時間內保持限制性政策，以確信通脹率已下降。"
+    },
+    {
+      "id": "5295239",
+      "time": "2026-12-22 08:30:59",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "澳大利亞聯儲：2027年可能出現需要收緊或放鬆政策的合理情景。"
+    },
+    {
+      "id": "5295238",
+      "time": "2026-12-22 08:30:53",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "澳大利亞聯儲：市場對降息的定價表明，參與者認為政策已足夠具有限制性。"
+    },
+    {
+      "id": "5295237",
+      "time": "2026-12-22 08:30:49",
+      "tags": [
+        "央行",
+        "資料"
+      ],
+      "text": "澳大利亞聯儲：理事會將具有前瞻性，準備在需要時雙向調整政策。儘管成員們對現金利率能夠降低通脹抱有一定信心，但評估結果仍存在不確定性。"
+    },
+    {
+      "id": "mkt:01a29b28-349a-7ccf-8625-330d22f7f0b0",
+      "time": "2026-12-22 08:30:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Reserve Bank of Australia: Given the lags in policy effects, the board considered it reasonable to wait for more information."
+    },
+    {
+      "id": "5295236",
+      "time": "2026-12-22 08:28:57",
+      "tags": [
+        "觀點",
+        "國際"
+      ],
+      "text": "【中信證券：2027年整體繼續看多醫藥板塊】中信證券研報稱，公立醫院良性發展迎來堅實支撐。維持對於2027年醫療健康產業的投資策略觀點，整體繼續看多醫藥板塊，建議持續關注醫療健康產業投資機會。新藥價格機制、創新支援政策、商保、長護險等醫藥支付端擴容的新政策仍然值得期待；同時預計2027年中美歐之間BD合作將更加順暢，中國創新藥資產也將望迎來全球上市和商業化兌現。"
+    },
+    {
+      "id": "mkt:01a29b26-662c-7ccf-8625-2b15edda9c13",
+      "time": "2026-12-22 08:28:34",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "Market Regions",
+        "Japan & APAC",
+        "US10Y",
+        "Impact bearish"
+      ],
+      "text": "【Japanese Bond prices fall, tracking overnight U.S. Treasury losses】Japanese Bond prices fell in morning trade, tracking overnight losses in U.S. Treasuries. A Wall Street rally may also weigh on Japanese Bonds. Sumitomo Mitsui Trust? No. Sumitomo Mitsui Nikko Securities’ financial markets and economics team urged caution over sharp price moves amid thin liquidity and sensitivity to overseas risk sentiment. Risks of tighter AI regulation early in the new year and further Fed tightening remain, making one-way moves in equities and Bonds unlikely, the team said. The 10-year Japanese Bond yield rose 4 bps to 2.740%, its highest since Dec. 4."
+    },
     {
       "id": "5295235",
       "time": "2026-12-22 08:27:50",
@@ -79495,76 +79674,6 @@
         "公司"
       ],
       "text": "【中集集團董事長麥伯良：當前一線員工中新生代已佔多數，各企業要將一線員工衣食住行改善列入年度專項工作】12月15日，中集集團黨委書記、董事長麥伯良釋出關於進一步落實“以人為本”關愛一線員工倡議書。倡議書指出，當前，一線員工中新生代已佔多數，員工需求正從“有沒有”深刻轉變為“好不好”。這既是必須回應的現實，也是企業贏得人心的機會。希望各企業相互借鑑、取長補短，把功夫下在員工衣食住行的具體事上。麥伯良倡議：各企業要將一線員工衣食住行改善列入年度專項工作，組織對廠區後勤保障情況開展一次全面排查，逐項形成可落地的改善清單，明確改善事項、責任部門、時間節點和資金預算。加強車間、後勤、工會、安全等部門協同，定期跟蹤進度、通報推進情況，保障各項改善舉措有序落地。改善一線保障未必需要大額投入，關鍵要站在員工角度想問題，把員工身邊的具體困難當成企業要辦的事。"
-    },
-    {
-      "id": "5279938",
-      "time": "2026-12-15 08:32:20",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "【日本央行勢將以加息為歷史性一年收官 後續或進一步上調政策利率】日本央行本週料開展2026年的第三次加息，勢將創下近四十年來單個日曆年加息次數之最，這凸顯出該行遏制通脹的決心，而明年該行似乎還將繼續推高借貸成本。媒體最新調查顯示，幾乎所有受訪的日本央行觀察人士都預計，該行將在週五結束為期兩天的政策會議時，將基準利率上調25個基點至1.5%。日本上一次在同一年內三次加息是在1989年，當時日本資產價格泡沫破裂，導致該國經濟隨後陷入數十年的停滯。如果週五加息，那麼將是植田和男在執掌央行以來的第七次加息，其任內加息次數將是至少半個世紀以來歷任日本央行行長中最多的。很少有人認為這會是他的最後一次加息。"
-    },
-    {
-      "id": "5279930",
-      "time": "2026-12-15 08:31:17",
-      "tags": [
-        "其他"
-      ],
-      "text": "【應對超強厄爾尼諾 厄瓜多宣佈進入衛生緊急狀態】厄瓜多政府13日宣佈，為應對超強厄爾尼諾現象帶來的影響，全國全部24個省進入為期90天的衛生緊急狀態。 厄瓜多基礎設施和技術部長羅伯託·盧克當天在電視講話中宣佈這一訊息。他說，厄瓜多正面臨“極其強烈”的厄爾尼諾現象，強降雨和洪澇等災害發生，需要在全國範圍內開展聯合響應行動。此外，厄爾尼諾現象“很可能明年1月至3月仍維持強或極強狀態”，屆時將與雨季重疊。考慮到這些情況，國家決定進入為期90天的衛生緊急狀態。"
-    },
-    {
-      "id": "5279929",
-      "time": "2026-12-15 08:31:02",
-      "tags": [
-        "公司"
-      ],
-      "text": "【索馬利亞航空公司停航35年後復航 】停航35年後，索馬利亞航空公司13日在索馬利亞首都摩加迪沙舉行復航儀式。 索馬利亞總統哈桑·謝赫·馬哈茂德主持復航儀式，3架客機當天降落在摩加迪沙的亞丁·阿代國際機場。據英國航空資料新聞網說法，其中兩架客機自鄰國肯亞首都內羅畢起飛，當天晚些時候返回內羅畢。 馬哈茂德形容，這是索馬利亞航空業的“歷史性時刻”。據索馬利亞國家電視臺報道，索馬利亞航空公司復航將再次把索馬利亞與周邊國家及更多國際目的地相連線。"
-    },
-    {
-      "id": "5279924",
-      "time": "2026-12-15 08:30:28",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【習近平將出席二十國集團領導人峰會歡迎晚宴】當地時間12月14日晚，國家主席習近平將出席美國總統特朗普夫婦在海湖莊園為G20峰會各代表團團長舉行的歡迎晚宴。（央視新聞）"
-    },
-    {
-      "id": "5279923",
-      "time": "2026-12-15 08:29:09",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "現貨黃金突破3680美元/盎司，日內漲0.40%。"
-    },
-    {
-      "id": "5279922",
-      "time": "2026-12-15 08:29:03",
-      "tags": [
-        "公司"
-      ],
-      "text": "【雲南省政府與國家資料集團簽署合作備忘錄】“雲南釋出”微信公眾號訊息，12月14日，雲南省政府與國家資料集團有限公司在北京簽署合作備忘錄。雲南省委副書記、代省長劉奇凡表示，希望與國家資料集團在人工智慧應用、企業數字化改造、跨境資料服務等領域深化務實合作，攜手打造央地合作樣板，為雲南高質量發展拓展新空間、啟用新動能。國家資料集團董事長、黨組書記簡勤表示，集團將與雲南加強溝通對接，聚焦公共資料資源授權運營、人工智慧賦能產業發展、資料跨境流通服務、算力經濟等重點領域，務實高效推進專案合作。"
-    },
-    {
-      "id": "5279921",
-      "time": "2026-12-15 08:29:00",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "紐約期金突破3700美元/盎司，日內漲0.28%。"
-    },
-    {
-      "id": "5279920",
-      "time": "2026-12-15 08:28:53",
-      "tags": [
-        "觀點",
-        "央行",
-        "國際"
-      ],
-      "text": "【高盛下調2027年美國經濟增長預測 以反映金融環境收緊的影響】高盛釋出2027年宏觀經濟展望一個多月後，下調了美國經濟增長預測，以反映近期金融市場波動的影響。市場波動削弱了投資者對人工智慧(AI)的樂觀情緒。高盛將2027年美國經濟增長預測下調30個基點至2%，以2027年第四季度與2026年同期相比的增長率衡量。高盛經濟學家Jessica Rindels和David Mericle在致客戶的報告中寫道，此次下調預測反映了金融環境收緊的影響，金融環境的收緊既源於美聯儲的政策行動，也與市場“對人工智慧投資熱潮可持續性的擔憂”相關。美聯儲上週加息，官員們還預計明年將進一步加息。高盛也將未來12個月的經濟衰退機率從之前的15%上調至“仍然很低的20%”。"
     }
   ]
 }
