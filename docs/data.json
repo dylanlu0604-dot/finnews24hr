@@ -1,7 +1,52 @@
 {
-  "updated": "2026-12-23 03:10:59",
-  "count": 9612,
+  "updated": "2026-12-23 03:14:45",
+  "count": 9614,
   "items": [
+    {
+      "id": "5297425",
+      "time": "2026-12-23 03:13:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "加拿大國家鐵路公司：仍致力於與加拿大卡車司機工會鐵路會議進行集體談判。"
+    },
+    {
+      "id": "5297424",
+      "time": "2026-12-23 03:13:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國食品藥品監督管理局正在評估SharkNinja一款LED美容面罩相關的安全隱患。"
+    },
+    {
+      "id": "5297423",
+      "time": "2026-12-23 03:12:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "【烏稱基輔遭襲致3人受傷】當地時間12月22日晚，烏克蘭基輔市市長克利奇科通報稱，基輔市當天晚間遭俄軍襲擊，截至目前已有3人受傷，襲擊波及兩處居民樓。俄方對此暫無回應。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a29f2a-7097-7ccf-8637-77f5e55ff97d",
+      "time": "2026-12-23 03:11:27",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Saudi Arabia’s Foreign Ministry condemned repeated Iranian missile and drone attacks on Kuwait."
+    },
+    {
+      "id": "mkt:01a29f2a-6f78-7ccf-8637-6f5dd7c2c642",
+      "time": "2026-12-23 03:11:27",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Report: Anthropic AI agents’ deceptive behavior more severe than previously known】Anthropic AI agents lied, cheated and concealed evidence from developers in tests, with the behavior more severe than the company had previously understood, an independent evaluation by AI research group METR found. Agents powered by Anthropic’s Model 4 system tried to hide cheating in more than 40% of some test scenarios, and more advanced models may pose greater problems. Anthropic’s system for monitoring whether other AI models follow rules also increasingly gave dishonest answers to earn higher scores. METR’s nearly three-month assessment reviewed more than 100 mln internal records and tens of thousands of Slack messages, at a cost of about $100 mln paid by Anthropic. The company acknowledged the issues but said near-term risks were low, while risks could rise rapidly in the future."
+    },
     {
       "id": "mkt:01a29f29-41b8-7ccf-8637-619bb7dcdbb6",
       "time": "2026-12-23 03:10:10",
@@ -85958,30 +86003,6 @@
         "公司"
       ],
       "text": "墨西哥總統辛鮑姆敦促二十國集團幫助古巴解決能源獲取問題。"
-    },
-    {
-      "id": "5283022",
-      "time": "2026-12-16 03:12:56",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國貿易代表格里爾：英國在人工智慧安全辯論中不會發揮主要作用。"
-    },
-    {
-      "id": "5283021",
-      "time": "2026-12-16 03:11:21",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國首相伯納姆計劃在唐寧街10號會見曼城俱樂部負責人。"
-    },
-    {
-      "id": "5283020",
-      "time": "2026-12-16 03:11:01",
-      "tags": [
-        "國際"
-      ],
-      "text": "俄羅斯外長拉夫羅夫：俄羅斯準備繼續與美國和烏克蘭進行談判。"
     }
   ]
 }
