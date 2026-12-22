@@ -1,7 +1,42 @@
 {
   "date": "2026-12-22",
-  "count": 493,
+  "count": 497,
   "items": [
+    {
+      "id": "5295251",
+      "time": "2026-12-22 08:41:39",
+      "tags": [
+        "公司"
+      ],
+      "text": "【澳大利亞總理阿爾巴尼斯誓言對網路攻擊浪潮保持高度警惕】隨著澳大利亞接連遭受針對政府網站、超市、零售商、財富管理公司及其他企業的駭客攻擊，該國政府誓言將對當前持續的網路攻擊浪潮保持高度警惕。週二，在悉尼舉行全國內閣會議討論網路攻擊事件及國家級應對措施後，澳大利亞總理安東尼·阿爾巴尼斯對記者表示：“我向澳大利亞民眾保證，我們正在竭盡全力保護消費者、企業和基礎設施，並確保供應鏈在整個聖誕節假期及新年期間保持強勁運轉。”阿爾巴尼斯表示，他召集各州領導人“是為了確保聯邦、州和領地政府步調一致，實現無縫協作”。他還重申了此前針對詐騙的防範建議，呼籲澳大利亞民眾為線上服務設定通行金鑰（passkeys）以取代傳統密碼，並開啟多重身份驗證。"
+    },
+    {
+      "id": "5295250",
+      "time": "2026-12-22 08:40:51",
+      "tags": [
+        "市場"
+      ],
+      "text": "澳大利亞 S&P/ASX 200指數回吐部分漲幅，最新上漲0.2%，報8,888.70點。"
+    },
+    {
+      "id": "mkt:01a29b30-f40b-7ccf-8625-bdff3de827d1",
+      "time": "2026-12-22 08:40:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Australia's national cyber security coordinator: Australian banks are “extremely secure.”"
+    },
+    {
+      "id": "mkt:01a29b30-f382-7ccf-8625-b5c91b995fd3",
+      "time": "2026-12-22 08:40:05",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【RBA minutes: Policy may need to remain restrictive for some time】After five rate hikes this year, the RBA’s MPC judged policy may now be restrictive enough to curb inflation, though the 2027 economic outlook faces two-sided risks. Minutes of the December meeting showed all nine members saw merit in holding the cash rate at an 18-year high of 4.85%, as the full effects of earlier tightening had yet to emerge. That marked a shift from November, when six members backed a 25-bp hike. Members had some confidence the current rate would deliver disinflation, but stressed that policy may need to remain restrictive for some time to ensure inflation returns to target within a reasonable timeframe. They agreed that some plausible scenarios could require further tightening, while others could call for easing."
+    },
     {
       "id": "5295249",
       "time": "2026-12-22 08:38:30",
