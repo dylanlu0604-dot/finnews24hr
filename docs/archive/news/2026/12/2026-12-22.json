@@ -1,7 +1,60 @@
 {
   "date": "2026-12-22",
-  "count": 837,
+  "count": 843,
   "items": [
+    {
+      "id": "mkt:01a29c18-cb13-7ccf-8628-f67918fc3ca1",
+      "time": "2026-12-22 12:53:19",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "cenc measured a magnitude-3.3 earthquake at 12:47 on Dec. 22 in Zhongba County, Shigatse, Tibet, at a depth of 10 km. Coordinates: 30.24°N, 84.04°E."
+    },
+    {
+      "id": "5295790",
+      "time": "2026-12-22 12:53:08",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【傑富瑞下調歐洲三大奢侈品巨頭目標價】12月22日電，傑富瑞（Jefferies）釋出研究報告，下調多家歐洲頭部奢侈品集團目標價：將開雲集團（Kering）目標價從200歐元下調至165歐元，將愛馬仕（Hermès）目標價從1600歐元下調至1350歐元，將路威酩軒集團（LVMH）目標價從380歐元下調至370歐元。"
+    },
+    {
+      "id": "5295789",
+      "time": "2026-12-22 12:53:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國地震臺網正式測定：12月22日12時47分在西藏日喀則市仲巴縣（北緯30.24度，東經84.04度）發生3.3級地震，震源深度10千米。（"
+    },
+    {
+      "id": "mkt:01a29c18-3d19-7ccf-8628-ed66d9f57d9f",
+      "time": "2026-12-22 12:52:42",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Russia's Defense Ministry said Russian forces struck two cargo ships at Ukraine's port of Chornomorsk, Russian news agencies reported."
+    },
+    {
+      "id": "5295784",
+      "time": "2026-12-22 12:52:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯新聞社援引國防部訊息稱，俄羅斯軍方襲擊了烏克蘭切爾諾莫爾斯克港的兩艘貨船。"
+    },
+    {
+      "id": "5295778",
+      "time": "2026-12-22 12:51:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯新聞社援引國防部訊息稱，俄羅斯軍方襲擊了烏克蘭扎波羅熱的一座橋樑。"
+    },
     {
       "id": "mkt:01a29c15-c4f5-7ccf-8628-e34466ba6305",
       "time": "2026-12-22 12:50:01",
