@@ -1,7 +1,89 @@
 {
-  "updated": "2026-12-22 20:30:41",
-  "count": 9250,
+  "updated": "2026-12-22 20:34:28",
+  "count": 9259,
   "items": [
+    {
+      "id": "mkt:01a29dbe-1acc-7ccf-8630-ee7539c62cf3",
+      "time": "2026-12-22 20:33:30",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish"
+      ],
+      "text": "【Safe-haven demand lifts yen, franc; Japan intervention bets rise】The yen and Swiss franc outperformed major peers as risk aversion drove demand for havens. Despite the yen’s gains, it remains weak against the dollar, raising expectations that Tokyo could intervene before the Christmas holiday to support the currency, XM analyst Achilleas Georgolopoulos said. Japan has typically intervened during periods of thin liquidity; markets are watching whether intervention can stabilize the yen."
+    },
+    {
+      "id": "5297049",
+      "time": "2026-12-22 20:32:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "12月22日，全球基金淨賣出價值253億印度盧比的印度股票。"
+    },
+    {
+      "id": "5297048",
+      "time": "2026-12-22 20:32:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "內塔尼亞胡將於美國時間今天上午在福克斯電視臺露面，數小時後，總理艾森科特將與美國總統特朗普會面。"
+    },
+    {
+      "id": "5297047",
+      "time": "2026-12-22 20:31:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "【大華繼顯披露網路安全事件新進展 受影響人數升至9.5萬】大華繼顯控股有限公司釋出網路安全事件最新進展。大華繼顯控股有限公司表示，與開戶服務相關的更多受影響客戶已被識別。沒有證據表明登入ID、密碼或一次性密碼遭到洩露。此次事件可能影響的個人總數已增至9.5萬人。大華繼顯表示，根據迄今的調查結果，沒有證據表明登入ID、密碼或一次性密碼遭到洩露。"
+    },
+    {
+      "id": "mkt:01a29dbc-5d61-7ccf-8630-e7aa68135dae",
+      "time": "2026-12-22 20:31:37",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "GBPUSD",
+        "Impact mixed"
+      ],
+      "text": "【Analyst: Resilient UK economy may face pressure in 2027】Quilter analyst Kit Rees said final data showed UK GDP grew 0.6% in Q3, just below the previous estimate of 0.7%, pointing to continued economic resilience. But higher household energy bills in January and possible Bank of England rate hikes in coming months could weigh on the economy in 2027."
+    },
+    {
+      "id": "5297046",
+      "time": "2026-12-22 20:31:32",
+      "tags": [
+        "公司"
+      ],
+      "text": "【朗高科技：中國證監會同意公司首次公開發行股票註冊】朗高科技公告，中國證監會收到深圳證券交易所報送的關於公司首次公開發行股票並在創業板上市的稽核意見及註冊申請檔案，經審閱，同意公司首次公開發行股票的註冊申請。本批覆自同意註冊之日起12個月內有效。"
+    },
+    {
+      "id": "mkt:01a29dbc-4916-7ccf-8630-dd531e06fa62",
+      "time": "2026-12-22 20:31:31",
+      "tags": [
+        "MKT News",
+        "GILD.O",
+        "Impact bullish"
+      ],
+      "text": "Gilead Sciences (GILD.O) rose 5.2% premarket after its new blood cancer drug was approved in the U.S."
+    },
+    {
+      "id": "mkt:01a29dbc-1235-7ccf-8630-d6b89090aa08",
+      "time": "2026-12-22 20:31:17",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukrainian President ZELENSKIY appointed ambassadors to 13 countries, including Austria and Brazil, under decrees published on his website. Some diplomats were given new diplomatic ranks."
+    },
+    {
+      "id": "5297045",
+      "time": "2026-12-22 20:30:20",
+      "tags": [
+        "公司"
+      ],
+      "text": "【綠地控股：同意廣西建工增資擴股及不再納入合併報表】綠地控股公告稱，公司第十一屆董事會第十二次會議審議透過相關議案，同意全資子公司綠地控股集團有限公司放棄對控股子公司廣西建工集團有限責任公司本次增資的優先認繳權，同意按廣西建工股東會2026年第三次會議決議確定的增資擴股方案實施本次增資，同意廣西建工章程相關表決事項的修訂，並授權公司管理層辦理全部後續事宜。本次事項不構成關聯交易及重大資產重組，無需提交股東會審議。"
+    },
     {
       "id": "5297044",
       "time": "2026-12-22 20:29:39",
