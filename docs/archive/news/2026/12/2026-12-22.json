@@ -1,7 +1,57 @@
 {
   "date": "2026-12-22",
-  "count": 862,
+  "count": 868,
   "items": [
+    {
+      "id": "mkt:01a29c26-5c3a-7ccf-8629-449d795635c1",
+      "time": "2026-12-22 13:08:09",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "002916.SZ",
+        "Impact bearish",
+        "300502.SZ",
+        "300308.SZ"
+      ],
+      "text": "China’s A-share computing-hardware stocks broadly fell in afternoon trading. Lianxun Instruments and Shennan Circuits dropped more than 8%, while RoboTechnik, YOFC, Eoptolink and Innolight also declined."
+    },
+    {
+      "id": "5295877",
+      "time": "2026-12-22 13:07:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "【算力硬體股午後全線走弱，聯訊儀器、深南電路跌超8%】算力硬體股午後全線走弱，聯訊儀器、深南電路跌超8%，羅博特科、長飛光纖、新易盛、中際旭創紛紛走低。"
+    },
+    {
+      "id": "mkt:01a29c25-4960-7ccf-8629-3b5010552b50",
+      "time": "2026-12-22 13:06:58",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "The Financial Times reports that Anthropic expects self-improving AI to emerge by next summer, with systems able to build and upgrade themselves without human intervention within six months."
+    },
+    {
+      "id": "5295869",
+      "time": "2026-12-22 13:06:57",
+      "tags": [
+        "公司"
+      ],
+      "text": "青島城投房地產開發有限公司於12月22日以9.59億元底價（樓面價7370元/㎡）競得市北區歡樂濱海城片區一宗商住用地（SF1002043-1地塊）。該地塊規劃建面約13.05萬㎡、商住比3:7，並附帶養老服務站及社群服務配套要求。"
+    },
+    {
+      "id": "5295868",
+      "time": "2026-12-22 13:06:00",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "恒生科技指數跌超2%，現報3569.760點；恒生指數現漲0.093%。"
+    },
     {
       "id": "mkt:01a29c23-8c50-7ccf-8629-30464bd984c1",
       "time": "2026-12-22 13:05:04",
@@ -13,6 +63,16 @@
         "Greater China"
       ],
       "text": "【Central China’s largest standalone AI computing center completed】The main structure of phase two of Wudang Yungu Data Center in Hubei was completed on Dec. 21, marking the completion of Central China’s largest standalone AI computing center and Hubei’s first water-cooled, hydropower-powered data center. The project is expected to strengthen Danjiangkou’s digital infrastructure and establish a regional hub for R&D, industrial incubation and ecosystem development."
+    },
+    {
+      "id": "5295865",
+      "time": "2026-12-22 13:05:03",
+      "tags": [
+        "公司",
+        "其他",
+        "焦點"
+      ],
+      "text": "【Anthropic：預計具備自我改進能力的AI將在明年夏季問世】據英國金融時報報道，Anthropic預計具備自我改進能力的AI將在明年夏季問世，未來六個月內AI系統將能在無人干預下自行構建和升級。"
     },
     {
       "id": "5295855",
