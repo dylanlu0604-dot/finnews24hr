@@ -1,7 +1,55 @@
 {
   "date": "2026-12-22",
-  "count": 456,
+  "count": 461,
   "items": [
+    {
+      "id": "5295235",
+      "time": "2026-12-22 08:27:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "【昨日ETF資金整體淨流入131.33億元】2026年12月21日，ETF資金整體淨流入131.33億元，股票型淨流入206.26億元，寬基型淨流入169.25億元。當日ETF資金淨流入榜單排名前3依次為：南方中證500ETF（510500）淨流入35.51億元，華泰柏瑞滬深300ETF（510300）淨流入32.45億元，華夏上證科創板50成份ETF（588000）淨流入22.22億元。"
+    },
+    {
+      "id": "5295234",
+      "time": "2026-12-22 08:27:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【厄瓜多總統：許多家庭因厄爾尼諾“失去一切”】厄瓜多總統丹尼爾·諾沃亞21日表示，厄爾尼諾現象引發的強降雨已對該國造成嚴重影響，許多受災家庭失去住房和生計，甚至“失去一切”。諾沃亞當天接受媒體採訪時說，他20日走訪沿海地區瓜亞斯省、聖埃倫娜省和馬納維省多個受災點，“災情慘重”，一些人已失去所有，一些受災家庭在臨時定居點落腳，還有許多人下落不明。諾沃亞指出，有些市鎮缺乏對厄爾尼諾災情的應急方案。（新華社）"
+    },
+    {
+      "id": "5295233",
+      "time": "2026-12-22 08:26:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "【澳官方：澳大利亞並非網路攻擊的蓄意目標】澳大利亞訊號局（ASD）局長阿比蓋爾·布拉德肖（Abigail Bradshaw）表示，澳大利亞當局不認為近期網路攻擊的增加是針對該國的蓄意戰略。布拉德肖在簡報會上指出，網路犯罪分子具有投機性。他們通常圍繞已知漏洞或弱點（無論是人員層面還是技術層面）制定攻擊手段，隨後透過廣泛的偵察活動來尋找目標。"
+    },
+    {
+      "id": "mkt:01a29b24-5a4b-7ccf-8625-20efff818554",
+      "time": "2026-12-22 08:26:20",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "Treasury Yields",
+        "US Economy",
+        "DXY",
+        "Impact bullish",
+        "US10Y",
+        "Impact mixed"
+      ],
+      "text": "【CITIC Securities expects Fed to raise rates by 25 bps again in January 2027】CITIC Securities said sticky, broad-based U.S. core inflation remains the main concern for markets and policymakers, keeping overseas liquidity from easing despite the pullback in oil prices. It estimates core inflation needs to fall about 0.5 percentage point from current levels to align with the Fed’s 2% target. Oil-price shocks and AI supply-chain price increases currently add about 0.6-0.7 percentage point to core PCE inflation, with their impact expected to fade in 2027; tariffs may add less than 0.2 percentage point that year. Rent inflation appears to be stabilizing, not reaccelerating, while labor costs are no longer the main driver of elevated services inflation; indirect pass-through of higher nonlabor costs by downstream services firms is more explanatory. CITIC expects the Fed to raise rates by 25 bps again in January 2027. The 10-year Treasury yield may remain range-bound near term but edge lower in 2027."
+    },
+    {
+      "id": "5295232",
+      "time": "2026-12-22 08:25:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "【日本民眾集會 反對政府加速推進軍事擴張】據日本方面12月20日訊息，日本防衛省預計將於明年在沖繩縣北大東島啟動航空自衛隊機動式警戒管制雷達基地的主體建設工程。此前，日本政府召開內閣會議，正式透過旨在進一步擴軍備武的新版“安保三檔案”，提出推動“防衛力變革”，增強持續作戰能力。21日晚，部分日本民眾在東京新橋車站前集會，反對高市早苗政府無視民意，加速推進軍事擴張。（央視）"
+    },
     {
       "id": "5295231",
       "time": "2026-12-22 08:23:46",
