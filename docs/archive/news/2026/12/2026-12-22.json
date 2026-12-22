@@ -1,7 +1,80 @@
 {
   "date": "2026-12-22",
-  "count": 420,
+  "count": 428,
   "items": [
+    {
+      "id": "mkt:01a29b0d-efc9-7ccf-8624-f9022931ed0f",
+      "time": "2026-12-22 08:01:51",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's KOSPI opened down 17.99 points, or 0.34%, at 5,272.35 on Tuesday, Dec. 22."
+    },
+    {
+      "id": "mkt:01a29b0d-e11c-7ccf-8624-f46f47ef1636",
+      "time": "2026-12-22 08:01:47",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【CAR-T medical service fees brought within China’s medical insurance payment system】China’s National Healthcare Security Administration has issued a notice to standardize charges for CAR-T services and accelerate clinical use of new technologies and products. It will trial four medical-service pricing items: CAR-T treatment assessment and plan development; standard and special autologous T-cell infusion treatment; and CAR-T blood-sample cryopreservation and storage. T-cell collection will be charged under the existing blood-cell apheresis fee based on actual costs."
+    },
+    {
+      "id": "5295208",
+      "time": "2026-12-22 08:01:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "Anthropic試行14天等待期，用於新前沿AI模型能力研究。"
+    },
+    {
+      "id": "mkt:01a29b0d-54bf-7ccf-8624-eb8a8070bf2a",
+      "time": "2026-12-22 08:01:11",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bearish"
+      ],
+      "text": "Japan's Nikkei index opened down 15.93 points, or 0.03%, at 61,422.83 on Tuesday, Dec. 22."
+    },
+    {
+      "id": "5295207",
+      "time": "2026-12-22 08:00:41",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "韓國綜合股價指數（KOSPI）開盤下跌0.5%，至5261.63點。"
+    },
+    {
+      "id": "5295206",
+      "time": "2026-12-22 08:00:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "【事關腫瘤治療 CAR-T醫療服務費用納入醫保支付】國家醫保局今天印發通知，要求理順嵌合抗原受體T細胞治療，也就是“CAR-T細胞治療”相關醫療服務收費渠道，推動新技術、新產品加快臨床應用。CAR-T目前主要獲批用於治療血液系統腫瘤。通知明確，結合CAR-T細胞治療各環節診療服務，在血液系統醫療服務價格專案立項指南基礎上，試行新增“細胞治療評估和方案制定費（CAR-T）”“自體T細胞回輸治療費（常規）”“自體T細胞回輸治療費（特殊）”“血液樣本冷凍儲存費（CAR-T）”價格專案。T細胞採集按照現有“血細胞單採費”價格專案據實計價收費。合理制定醫療服務價格水平。“細胞治療評估和方案制定費（CAR-T）”“自體T細胞回輸治療費（常規）”“自體T細胞回輸治療費（特殊）”“血液樣本冷凍儲存費（CAR-T）”價格專案實行政府指導價。各省級醫保部門要制定全省統一的價格基準，指導有價格管理許可權的統籌地區對照全省價格基準浮動，確定具體價格水平。"
+    },
+    {
+      "id": "5295205",
+      "time": "2026-12-22 08:00:19",
+      "tags": [
+        "市場"
+      ],
+      "text": "【日韓股市開盤】日經225指數上午開盤報61397.15點，跌幅0.07％。韓國綜合股價指數（KOSPI）開盤下跌0.5％，至5261.63點。"
+    },
+    {
+      "id": "5295204",
+      "time": "2026-12-22 07:58:57",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【摩根大通稱AI晶片融資或為2027年投資級債券市場最大挑戰】摩根大通認為，尋找新的途徑為人工智慧(AI)晶片的鉅額資本需求提供融資，可能成為明年投資級債券市場面臨的最大挑戰。根據彭博看到的摩根大通面向債券承銷業務企業客戶釋出的2027年展望報告，明年與AI相關的投資級債券發行額預計將從2026年的近3000億美元增至4500億美元，其中圖形處理器(GPU)相關融資將貢獻很大一部分增量。摩根大通投資級融資業務全球聯席主管John Servidea在接受採訪時表示，“進入2027年，最大的問題將是市場的承接能力。”該行指出，龐大的融資需求將考驗投資者購買期限相對較短債券的意願，並促使華爾街繼續探索新的融資結構，以滿足相關需求。“許多此類融資所採用的模式，都建立在銀行資本能夠迅速透過資本市場迴圈利用這一設想之上，”Servidea表示。“2027年部分交易的推進情況及其獲得的市場需求，將是關鍵觀察點。”"
+    },
     {
       "id": "5295203",
       "time": "2026-12-22 07:57:57",
