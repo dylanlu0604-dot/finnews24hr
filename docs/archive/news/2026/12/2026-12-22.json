@@ -1,7 +1,109 @@
 {
   "date": "2026-12-22",
-  "count": 846,
+  "count": 855,
   "items": [
+    {
+      "id": "mkt:01a29c20-1192-7ccf-8629-23cafa6e8082",
+      "time": "2026-12-22 13:01:16",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Europe & UK",
+        "600104.SS",
+        "Impact bullish",
+        "9863.HK"
+      ],
+      "text": "ACEA: SAIC Motor’s new-car registrations in Europe rose 50% in November, while Leapmotor’s more than doubled."
+    },
+    {
+      "id": "5295830",
+      "time": "2026-12-22 13:01:12",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【歐洲11月汽車銷量增長7.3% 達到116萬輛】根據歐洲汽車製造商協會（ACEA）的資料，歐盟11月份汽車註冊量同比增長7.8%，達到956,606輛。歐洲（歐盟、歐洲自由貿易聯盟和英國）汽車註冊量同比增長7.3%，達到116萬輛。大眾汽車集團同比下降4.1%；年初至今下降0.7%。Stellantis同比下跌0.1%；年初至今上漲3.2%。現代集團同比下跌5.4%；年初至今下跌3.4%。雷諾集團同比下降8.6%；年初至今下降4.1%。寶馬集團同比下降3.6%；年初至今上漲3.1%。豐田集團同比增長6.9%；年初至今增長1.2%。梅賽德斯-賓士同比增長10.4%；年初至今增長4.1%。福特汽車股價同比下跌14.8%；年初至今下跌15.6%。日產汽車同比下降7.2%；年初至今下降9.7%。特斯拉股價同比上漲70.7%；年初至今上漲53.3%。比亞迪同比增長99.0%；今年迄今上漲 128.3%奇瑞汽車同比上漲140.6%；年初至今上漲226.1%。Leapmotor 股價同比上漲 129.3%；年初至今上漲 332.9%。"
+    },
+    {
+      "id": "mkt:01a29c1f-c90d-7ccf-8629-189645165a82",
+      "time": "2026-12-22 13:00:57",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Europe & UK",
+        "1211.HK",
+        "Impact bullish"
+      ],
+      "text": "ACEA: BYD's new-car registrations in Europe rose 99% in November."
+    },
+    {
+      "id": "mkt:01a29c1f-b142-7ccf-8629-17aae85ea4f9",
+      "time": "2026-12-22 13:00:52",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Tesla",
+        "Market Regions",
+        "Europe & UK",
+        "Market Themes",
+        "Magnificent 7",
+        "TSLA.O",
+        "Impact bullish"
+      ],
+      "text": "ACEA: Tesla's new-car registrations in Europe rose 71% in November."
+    },
+    {
+      "id": "mkt:01a29c1f-62f9-7ccf-8629-0a5faa91c1c3",
+      "time": "2026-12-22 13:00:31",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "ACEA: New-car registrations in Europe rose 6.1% in January-November to 12.84 million."
+    },
+    {
+      "id": "mkt:01a29c1f-373d-7ccf-8629-0247aa1d5c06",
+      "time": "2026-12-22 13:00:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "DAX",
+        "Impact bullish"
+      ],
+      "text": "ACEA: European new-car registrations rose 7.3% to 1,158,280 in November."
+    },
+    {
+      "id": "5295821",
+      "time": "2026-12-22 12:59:27",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "日本經濟產業大臣赤澤亮正：我們目前正在調查美國將三家日本公司列入實體清單的原因。"
+    },
+    {
+      "id": "5295810",
+      "time": "2026-12-22 12:58:00",
+      "tags": [
+        "公司"
+      ],
+      "text": "【浩通科技成立金屬貿易子公司】企查查APP顯示，近日，徐州浩通金屬貿易有限公司成立，經營範圍包含：有色金屬合金銷售；高效能有色金屬及合金材料銷售；新型金屬功能材料銷售等。企查查股權穿透顯示，該公司由浩通科技全資持股。"
+    },
+    {
+      "id": "5295807",
+      "time": "2026-12-22 12:57:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "【上海1宗涉宅用地溢價30%成交】12月22日，上海出讓1宗青浦區涉宅用地，土地出讓面積57285.91㎡（合85.93畝），規劃建築面積97386.05㎡，其中住宅82624.08㎡，商業服務業10211.97㎡，公共服務設施4550㎡，容積率1.7，起始價24.90億元，起始樓面價25569元/㎡。該地塊吸引了4家競買人參與競拍，經過159輪競價，最終由中建壹品投資發展有限公司以32.37億元競得，成交樓面價33239元/㎡，溢價率30%。"
+    },
     {
       "id": "mkt:01a29c1c-bdea-7ccf-8628-fb2bbed2f107",
       "time": "2026-12-22 12:57:38",
