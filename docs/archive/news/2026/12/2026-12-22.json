@@ -1,7 +1,108 @@
 {
   "date": "2026-12-22",
-  "count": 480,
+  "count": 491,
   "items": [
+    {
+      "id": "mkt:01a29b2b-e8e4-7ccf-8625-afe00d2f679f",
+      "time": "2026-12-22 08:34:35",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "AUD/USD was flat at 0.64915 after the Reserve Bank of Australia released its meeting minutes."
+    },
+    {
+      "id": "mkt:01a29b2b-5b26-7ccf-8625-a44a930dfdc9",
+      "time": "2026-12-22 08:33:59",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Reserve Bank of Australia minutes: House prices are falling faster than expected, posing a modest additional risk to the economy."
+    },
+    {
+      "id": "mkt:01a29b2b-517b-7ccf-8625-9adec663bf35",
+      "time": "2026-12-22 08:33:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "The Reserve Bank of Australia’s minutes said business credit was very strong, with data centre financing accounting for one-fifth of this year’s increase."
+    },
+    {
+      "id": "5295247",
+      "time": "2026-12-22 08:33:49",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【索尼放棄收購鏡頭製造商騰龍，折射消費市場波動】索尼集團已放棄對日本鏡頭製造商騰龍（Tamron Co.）的收購提案。這一轉變反映出，這家業務涵蓋遊戲到電影的娛樂巨頭在消費電子領域正面臨市場波動。週二早盤，騰龍股價一度下跌17%，而索尼股價則一度上漲3.1%。騰龍在一份宣告中表示，索尼已決定撤回將其納為全資子公司的提案。雙方均未披露該交易的具體條款。作為索尼E卡口系統鏡頭的製造商，騰龍目前的市值約為2300億日元（合14億美元）。索尼的相機與佳能（Canon Inc.）和尼康（Nikon Corp.）的產品一樣，是全球使用最廣泛的品牌之一。但索尼目前一直將重心放在擴大其娛樂部門上，同時削減在硬體開發上的投資，以為收購以及動漫、音樂和遊戲特許經營權提供資金。"
+    },
+    {
+      "id": "mkt:01a29b2a-f8fb-7ccf-8625-914f9adf65fb",
+      "time": "2026-12-22 08:33:34",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Reserve Bank of Australia minutes: The Australian dollar is broadly in line with fundamentals and is playing its usual shock-absorber role."
+    },
+    {
+      "id": "mkt:01a29b2a-71c5-7ccf-8625-8d996daa016f",
+      "time": "2026-12-22 08:32:59",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "RBA minutes: Inflation risks may keep inflation above target for longer than expected."
+    },
+    {
+      "id": "mkt:01a29b2a-67ae-7ccf-8625-872c9d39f638",
+      "time": "2026-12-22 08:32:57",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Reserve Bank of Australia minutes: Members saw significant risks to both inf and unemployment forecasts."
+    },
+    {
+      "id": "mkt:01a29b2a-1c57-7ccf-8625-7b713dfcb0f6",
+      "time": "2026-12-22 08:32:37",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "The weak housing market also poses a risk that the economy could slow more quickly."
+    },
+    {
+      "id": "mkt:01a29b2a-0f3a-7ccf-8625-772e660e9b44",
+      "time": "2026-12-22 08:32:34",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Reserve Bank of Australia minutes: The C.BANK will remain forward-looking and be prepared to adjust policy in either direction as needed."
+    },
+    {
+      "id": "5295246",
+      "time": "2026-12-22 08:32:26",
+      "tags": [
+        "市場",
+        "央行"
+      ],
+      "text": "澳元兌美元匯率在澳洲聯儲會議紀要公佈後持平於0.64915美元。"
+    },
     {
       "id": "5295245",
       "time": "2026-12-22 08:32:02",
@@ -56,6 +157,15 @@
         "其他"
       ],
       "text": "澳大利亞聯儲：澳元與基本面基本一致，正在發揮其作為衝擊吸收器的常規作用。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612223960864525",
+      "time": "2026-12-22 08:31:38",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【上週美國戰略石油儲備原油庫存減少約370萬桶 為1982年有記錄以來最低水平】12月22日路透社報道，美國能源部資料顯示，上週美國戰略石油儲備（SPR）原油庫存減少約370萬桶，至2.594億桶，這是自1982年有記錄以來的最低水平。"
     },
     {
       "id": "5295242",
