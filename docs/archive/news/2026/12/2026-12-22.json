@@ -1,7 +1,63 @@
 {
   "date": "2026-12-22",
-  "count": 446,
+  "count": 452,
   "items": [
+    {
+      "id": "5295228",
+      "time": "2026-12-22 08:20:40",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "日本光學鏡頭製造商騰龍（Tamron）股價一度下跌17%；此前索尼撤回收購提案。"
+    },
+    {
+      "id": "mkt:01a29b1e-9e37-7ccf-8625-13b93581fb6d",
+      "time": "2026-12-22 08:20:04",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "The Reserve Bank of Australia will release minutes of its December monetary policy meeting in 10 minutes."
+    },
+    {
+      "id": "5295227",
+      "time": "2026-12-22 08:19:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國地震臺網正式測定：12月22日08時13分在西藏那曲市巴青縣（北緯32.31度，東經93.85度）發生3.8級地震，震源深度10千米。"
+    },
+    {
+      "id": "mkt:01a29b1d-ace4-7ccf-8625-0a236cbc063c",
+      "time": "2026-12-22 08:19:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's KOSPI fell 1.00% intraday."
+    },
+    {
+      "id": "5295226",
+      "time": "2026-12-22 08:18:20",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "韓國KOSPI指數下跌1%。"
+    },
+    {
+      "id": "5295225",
+      "time": "2026-12-22 08:17:59",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【馬來西亞林吉特上漲 總理安瓦爾仍在國會保持多數席位】馬來西亞林吉特兌美元漲0.1%至4.1833，儘管國民陣線退出政府，但總理安瓦爾領導的聯盟仍在國會保有多數席位。"
+    },
     {
       "id": "mkt:01a29b1c-108d-7ccf-8625-01661c468323",
       "time": "2026-12-22 08:17:17",
