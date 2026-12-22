@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-22 12:42:53",
-  "count": 8806,
+  "updated": "2026-12-22 12:46:39",
+  "count": 8809,
   "items": [
+    {
+      "id": "5295760",
+      "time": "2026-12-22 12:44:12",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【邁科科技完成億元級A+輪融資 加大先進玻璃封裝基板的研發及生產】近日，邁科科技完成億元級A+輪融資，本輪投資方包括：長江長飛鐳射智造創投、中金榕投新興產投、亨通光電、泓諾兆峰創投、成都未來產業創投等。本輪資金將重點用於加大先進玻璃封裝基板的研發及生產，尤其以玻璃基封裝載板（Glass Core Substrate）以及玻璃基中介層（Glass Interposer）兩種新型先進封裝基板產品形態，重點佈局高算力晶片、超節點交換機等人工智慧領域。"
+    },
+    {
+      "id": "5295759",
+      "time": "2026-12-22 12:43:46",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【澳大利亞資料中心運營商NextDC股價下跌 因資訊披露違規遭集體訴訟】在連續四個交易日累計上漲近8%後，資料中心運營商NextDC股價回落，盤中最大跌幅1.5%，至13.17澳元。賠償法律服務公司Gordon Legal於週一對這家資料中心運營商提起集體訴訟。訴訟指控NextDC未能及時報告其知悉的問題，違反了資訊披露義務並誤導了股東。此次訴訟涉及其墨爾本旗艦專案M3資料中心擴建工程遭遇的挫折，該事件曾導致公司股價在10月份暴跌42%。計入本交易日的變動，該股年初至今累計上漲約7%。"
+    },
+    {
+      "id": "mkt:01a29c0f-9a4a-7ccf-8628-d9b0eb0bc71a",
+      "time": "2026-12-22 12:43:17",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Market sources said Indonesia’s Pertamina bought 9 million barrels of crude via tender for delivery in February-March next year, including a rare cargo of Saudi Jafurah condensate."
+    },
     {
       "id": "5295758",
       "time": "2026-12-22 12:42:20",
