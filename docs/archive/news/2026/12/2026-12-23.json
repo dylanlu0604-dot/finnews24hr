@@ -1,7 +1,92 @@
 {
   "date": "2026-12-23",
-  "count": 485,
+  "count": 493,
   "items": [
+    {
+      "id": "mkt:01a2a02f-6d5c-7ccf-863b-0f0514dc780f",
+      "time": "2026-12-23 07:56:32",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish",
+        "Nikkei 225"
+      ],
+      "text": "Bank of Japan meeting minutes: One member said the neutral interest rate could be significantly above 1%."
+    },
+    {
+      "id": "mkt:01a2a02f-6506-7ccf-863b-04af27057789",
+      "time": "2026-12-23 07:56:30",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish",
+        "Nikkei 225"
+      ],
+      "text": "Bank of Japan meeting minutes: One member said the BOJ’s estimate of the neutral interest rate range may be biased downward."
+    },
+    {
+      "id": "mkt:01a2a02f-4120-7ccf-863a-ff956d68fbc0",
+      "time": "2026-12-23 07:56:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish",
+        "Nikkei 225"
+      ],
+      "text": "Bank of Japan minutes: Some members said the central bank must quickly raise its policy rate to a neutral level."
+    },
+    {
+      "id": "5297661",
+      "time": "2026-12-23 07:56:08",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行會議紀要：一位委員表示，中性利率可能遠高於1%。"
+    },
+    {
+      "id": "5297660",
+      "time": "2026-12-23 07:55:48",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行會議紀要：一位委員表示，日本央行估計的中性利率區間可能存在向下的偏差。"
+    },
+    {
+      "id": "mkt:01a2a02e-be22-7ccf-863a-f128ad32f4cb",
+      "time": "2026-12-23 07:55:47",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Bank of Japan minutes: Members unanimously agreed the BOJ must focus on stabilizing underlying inflation around its target."
+    },
+    {
+      "id": "5297659",
+      "time": "2026-12-23 07:55:23",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行會議紀要：部分委員表示，日本央行必須迅速將政策利率上調至中性水平。"
+    },
+    {
+      "id": "5297658",
+      "time": "2026-12-23 07:55:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普稱如果發現古巴在製造武器，情況可能會發生變化。"
+    },
     {
       "id": "mkt:01a2a02d-fae0-7ccf-863a-e86cd0916e01",
       "time": "2026-12-23 07:54:57",
