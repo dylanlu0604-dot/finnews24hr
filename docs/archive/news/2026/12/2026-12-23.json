@@ -1,7 +1,203 @@
 {
   "date": "2026-12-23",
-  "count": 466,
+  "count": 485,
   "items": [
+    {
+      "id": "mkt:01a2a02d-fae0-7ccf-863a-e86cd0916e01",
+      "time": "2026-12-23 07:54:57",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY"
+      ],
+      "text": "Bank of Japan meeting minutes: Members unanimously agreed that the timing and pace of future rate hikes should be determined by assessing the likelihood of the baseline scenario materializing and the associated risks."
+    },
+    {
+      "id": "5297657",
+      "time": "2026-12-23 07:54:47",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行會議紀要：委員們一致認為，日本央行必須致力於將潛在通脹穩定在目標水平附近。"
+    },
+    {
+      "id": "5297656",
+      "time": "2026-12-23 07:54:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "據POLITICO：特朗普淡化對古巴立即採取行動的可能性。"
+    },
+    {
+      "id": "mkt:01a2a02d-4828-7ccf-863a-e413205caad7",
+      "time": "2026-12-23 07:54:11",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bullish",
+        "Nikkei 225"
+      ],
+      "text": "Bank of Japan minutes: One member said the policy rate is within the estimated neutral-rate range, warranting caution that further hikes could weigh on underlying inf."
+    },
+    {
+      "id": "5297655",
+      "time": "2026-12-23 07:54:05",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行會議紀要：委員們一致認為，未來加息的時機和節奏應透過仔細審查基準情景實現的可能性以及風險來決定。"
+    },
+    {
+      "id": "5297654",
+      "time": "2026-12-23 07:53:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普談艾森科特： 他可不是那種一來就說“哦，我們要立即撤走”的人。 他是個鬥士。他是一名戰士，也是一名將軍，而且是一位備受尊敬的將軍，你們都知道。"
+    },
+    {
+      "id": "5297653",
+      "time": "2026-12-23 07:53:35",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行會議紀要：一位委員表示，日本央行的政策利率目前處於其預估的中性利率區間內，因此必須注意未來加息可能會對潛在通脹造成壓力的風險。"
+    },
+    {
+      "id": "mkt:01a2a02c-a65d-7ccf-863a-dd6785418370",
+      "time": "2026-12-23 07:53:30",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish",
+        "Nikkei 225"
+      ],
+      "text": "Bank of Japan meeting minutes: Members unanimously agreed the central bank should continue raising interest rates."
+    },
+    {
+      "id": "mkt:01a2a02c-71fb-7ccf-863a-d16bd1d7a915",
+      "time": "2026-12-23 07:53:16",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bullish",
+        "Nikkei 225"
+      ],
+      "text": "Bank of Japan minutes: Some members said it was appropriate to keep policy rates steady at the meeting to assess the impact of previous rate hikes on the economic and price outlook."
+    },
+    {
+      "id": "5297652",
+      "time": "2026-12-23 07:53:04",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行會議紀要：委員們一致認為日本央行應繼續加息。"
+    },
+    {
+      "id": "5297651",
+      "time": "2026-12-23 07:52:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普：目前尚無對伊朗立即採取行動的計劃】當地時間12月22日，美國總統特朗普在與到訪的以色列總理埃森科特討論伊朗問題後表示，美國目前在伊朗問題上“沒有立即採取行動的計劃”。（央視）"
+    },
+    {
+      "id": "mkt:01a2a02b-ad62-7ccf-863a-caf1a7078beb",
+      "time": "2026-12-23 07:52:26",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "WTI",
+        "Impact bearish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Trump says no immediate plan to act against Iran】U.S. President Trump said on Dec. 22, after meeting visiting Israeli Prime Minister Eisenkot, that Washington had no immediate plan to act against Iran and would make a decision if Tehran did not materially surrender. Trump said Iran was in dire shape, with inflation at 301% and no money, and had enough oil for only another week."
+    },
+    {
+      "id": "5297650",
+      "time": "2026-12-23 07:52:19",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行會議紀要：部分委員表示，在本次會議上保持政策利率不變是合適的，以確認過去加息對經濟和物價前景的影響。"
+    },
+    {
+      "id": "mkt:01a2a02b-7cef-7ccf-863a-c38102ab6a47",
+      "time": "2026-12-23 07:52:13",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bullish",
+        "Nikkei 225"
+      ],
+      "text": "Bank of Japan minutes: Several members said consecutive rate hikes were unnecessary, as the risk of an accelerating wage-inflation spiral was unlikely to rise sharply."
+    },
+    {
+      "id": "5297649",
+      "time": "2026-12-23 07:52:05",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行會議紀要：幾位委員表示，由於工資-通脹螺旋加速的風險較小，無需連續加息。"
+    },
+    {
+      "id": "mkt:01a2a02b-55c2-7ccf-863a-bde67b56ab36",
+      "time": "2026-12-23 07:52:03",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bullish",
+        "Nikkei 225"
+      ],
+      "text": "Bank of Japan minutes: Several members said more time was needed to assess risks to the economy and prices, as well as financial conditions."
+    },
+    {
+      "id": "5297648",
+      "time": "2026-12-23 07:51:57",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行一位委員：如果可能的話，應該再次加息。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612233961788379",
+      "time": "2026-12-23 07:51:42",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【美聯儲明年1月加息25個基點的機率為85%】據CME“美聯儲觀察”，美聯儲明年1月維持利率不變的機率為15%，加息25個基點的機率為85%。美聯儲到明年3月維持利率不變的機率為4.3%，累計加息25個基點的機率為34.9%，累計加息50個基點的機率為60.8%。"
+    },
+    {
+      "id": "5297647",
+      "time": "2026-12-23 07:51:29",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行10月會議紀要：多位委員表示，需要花更多時間仔細研究經濟、價格風險以及金融環境。"
+    },
     {
       "id": "5297646",
       "time": "2026-12-23 07:50:51",
