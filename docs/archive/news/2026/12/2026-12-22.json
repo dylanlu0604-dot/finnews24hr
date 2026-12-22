@@ -1,7 +1,30 @@
 {
   "date": "2026-12-22",
-  "count": 822,
+  "count": 824,
   "items": [
+    {
+      "id": "5295754",
+      "time": "2026-12-22 12:35:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際貨幣基金組織稱，塞內加爾到2029年將面臨113億美元的融資缺口。"
+    },
+    {
+      "id": "mkt:01a29c08-3e2f-7ccf-8628-d3ac420e7d31",
+      "time": "2026-12-22 12:35:15",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "Treasury Yields",
+        "US Economy",
+        "DXY",
+        "Impact bullish",
+        "US10Y"
+      ],
+      "text": "【MUFG: Trading likely to cool sharply this week, with PCE the only potential catalyst】The dollar index rebounded above 106 in Tuesday’s Asian session after closing lower in the previous session, though bulls may wait for U.S. inf data before adding positions. MUFG said the dollar has risen against all other G10 currencies so far this month, while expectations for a December Fed rate hike and signals of further tightening have kept Treasury yields elevated, with the 10-year near 5.00%. Trading volumes are likely to drop sharply this week, leaving FX and rates markets rangebound without clear macro drivers. With no Fed speakers scheduled, PCE inf data is likely the only potential macro catalyst."
+    },
     {
       "id": "5295753",
       "time": "2026-12-22 12:34:08",
