@@ -1,7 +1,99 @@
 {
-  "updated": "2026-12-22 21:05:34",
-  "count": 9346,
+  "updated": "2026-12-22 21:09:30",
+  "count": 9355,
   "items": [
+    {
+      "id": "mkt:01a29dde-6ca9-7ccf-8631-8f67058c2699",
+      "time": "2026-12-22 21:08:49",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "Brent crude rose to $94 a barrel, up 3.60% on the day."
+    },
+    {
+      "id": "5297127",
+      "time": "2026-12-22 21:08:38",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "乙二醇連續主力合約日內漲3%，現報5150.00元。"
+    },
+    {
+      "id": "5297126",
+      "time": "2026-12-22 21:08:17",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "液化石油氣連續主力合約日內漲4%，現報6039.00元。"
+    },
+    {
+      "id": "5297125",
+      "time": "2026-12-22 21:06:39",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國電信在現網實現量子與光網路空芯共纖傳輸】據人民郵電報，近日，中國電信與科大國盾量子技術股份有限公司、華為技術有限公司共同在運營商現網完成量子與光網路融合空芯共纖工程驗證，實現大容量密集波長分波多工光通訊業務與商用量子金鑰分發系統在真實網路環境下的穩定共纖傳輸，為經典與量子訊號共纖技術從試驗走向工程應用積累了實踐經驗。"
+    },
+    {
+      "id": "mkt:01a29ddc-6bb1-7ccf-8631-82b45cdd5243",
+      "time": "2026-12-22 21:06:37",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China Tech Giants",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China Telecom demonstrates quantum and optical network transmission over shared hollow-core fiber】China Telecom, QuantumCTek and Huawei completed an engineering trial in a live carrier network, demonstrating stable transmission over shared hollow-core fiber of high-capacity DWDM traffic and a commercial quantum key distribution system. The trial advances co-transmission of classical and quantum signals from testing toward deployment."
+    },
+    {
+      "id": "5297124",
+      "time": "2026-12-22 21:06:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "Circle可選擇以現金支付Vela出資的一部分。"
+    },
+    {
+      "id": "5297123",
+      "time": "2026-12-22 21:06:15",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "布倫特原油、美國西德克薩斯中質原油期貨價格因胡塞武裝再次發動襲擊以及中東油輪遇襲事件而上漲逾3%。"
+    },
+    {
+      "id": "mkt:01a29ddb-f516-7ccf-8631-7ab53c52ac30",
+      "time": "2026-12-22 21:06:07",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Greater China",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "China’s Shanghai crude oil futures main contract rose 4.00% intraday to 604.10 yuan per barrel."
+    },
+    {
+      "id": "5297122",
+      "time": "2026-12-22 21:06:06",
+      "tags": [
+        "公司"
+      ],
+      "text": "【胡塞武裝稱襲擊沙特多個目標】當地時間22日，葉門胡塞武裝發表宣告稱，為回應沙特主導的聯軍實施的襲擊，胡塞武裝實施了三輪軍事行動，分別打擊沙特東部地區的奧斯曼尼亞天然氣處理廠、沙特首都利雅得的沙特阿美公司以及吉贊港。胡塞武裝稱，第一輪行動針對沙特東部地區的奧斯曼尼亞天然氣廠，引發大規模火災；第二輪行動針對沙特首都利雅得的沙特阿美公司；第三輪行動針對吉贊港，對港口造成重大損失。（央視新聞）"
+    },
     {
       "id": "mkt:01a29dda-fb5a-7ccf-8631-70d2615661e6",
       "time": "2026-12-22 21:05:03",
