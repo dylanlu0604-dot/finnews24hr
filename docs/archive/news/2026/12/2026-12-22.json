@@ -1,7 +1,68 @@
 {
   "date": "2026-12-22",
-  "count": 875,
+  "count": 881,
   "items": [
+    {
+      "id": "mkt:01a29c31-638d-7ccf-8629-678f12f81499",
+      "time": "2026-12-22 13:20:11",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "【Anthropic sees self-improving AI as soon as next summer, report says】Anthropic expects AI systems capable of significant self-improvement without human intervention as soon as next summer, the Financial Times reported Tuesday, citing internal forecasts. The company expects recursive self-improvement (RSI) to produce models able to perform the most economically valuable tasks by mid-next year. If progress meets expectations, some staff believe urgent discussions with lawmakers and the public will be needed on the impact on jobs and society. CEO Dario Amodei has proposed a “speed limit” on RSI to prevent new models from immediately developing successors. Some senior staff argue RSI could improve safety by automating alignment checks, with AI monitoring training and misconduct."
+    },
+    {
+      "id": "5295933",
+      "time": "2026-12-22 13:19:55",
+      "tags": [
+        "市場"
+      ],
+      "text": "【華為算力概念區域性異動 榮聯科技3天2板】午後華為算力概念區域性異動，榮聯科技直線漲停，走出3天2板，常山北明開啟跌停快速翻紅，慧博雲通、卡萊特、拓維資訊、四川長虹、浙大網新等跌幅顯著收窄。"
+    },
+    {
+      "id": "mkt:01a29c2f-8a26-7ccf-8629-5a5f589ea45c",
+      "time": "2026-12-22 13:18:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "300308.SZ",
+        "Impact bearish",
+        "300502.SZ",
+        "300394.SZ"
+      ],
+      "text": "China's A-share CPO stocks fell, with Lianxun Instruments down nearly 10% and TFC Optical, RoboTechnik, T&S Communications, Yuanjie Semiconductor, Eoptolink and Innolight each losing more than 5%."
+    },
+    {
+      "id": "mkt:01a29c2f-69b1-7ccf-8629-52294c45f8c9",
+      "time": "2026-12-22 13:18:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "000560.SZ",
+        "Impact bullish",
+        "002244.SZ",
+        "001979.SZ"
+      ],
+      "text": "China A-share property stocks rebound selectively, with I Love My Home nearing the 10% daily limit; Binjiang Group, China Merchants Shekou, Poly Developments, Seazen Holdings and Greenland Holdings also rise."
+    },
+    {
+      "id": "5295915",
+      "time": "2026-12-22 13:17:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【韓國百億美元規模養老基金擬增配另類資產】韓國一家大型養老基金正尋求向另類資產投資約4億美元，以分散風險，降低對受美國政治和人工智慧（AI）發展主導的市場的依賴。韓國公務員年金公團（Government Employees Pension Service，截至9月管理資產規模達12.7萬億韓元，約合95億美元）首席投資官（CIO）孫永鎮（Youngzinn Sohn，音譯）在接受採訪時表示，該基金計劃在未來幾周內就一項多元另類資產組合發出投資委託。他透露，此舉可能涉及選聘兩家投資管理機構，將資金配置於私募股權、私募信貸、基礎設施和房地產等資產類別。"
+    },
+    {
+      "id": "5295914",
+      "time": "2026-12-22 13:16:59",
+      "tags": [
+        "公司"
+      ],
+      "text": "【新餘國科：公司恢復軍隊物資工程服務採購活動資格有利於公司積極參與相關市場活動】有投資者在互動平臺向新餘國科（300722.SZ）提問，公司今年恢復軍隊採購資格，為什麼軍品收入反而大幅下降？12月22日，公司回答表示，公司恢復軍隊物資工程服務採購活動資格有利於公司積極參與相關市場活動。由於相關訂單和收入情況受採購計劃、專案週期、交付和驗收節點等因素影響，存在一定不確定性。後續，公司將積極參與投標對接，把握市場機會，具體請以公司定期報告為準。"
+    },
     {
       "id": "5295897",
       "time": "2026-12-22 13:13:46",
