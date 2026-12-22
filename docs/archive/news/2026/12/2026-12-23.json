@@ -1,7 +1,107 @@
 {
   "date": "2026-12-23",
-  "count": 130,
+  "count": 141,
   "items": [
+    {
+      "id": "mkt:01a29f22-5423-7ccf-8637-0cabb1fd9df5",
+      "time": "2026-12-23 03:02:36",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Hang Seng Index",
+        "Impact bullish"
+      ],
+      "text": "Hang Seng Index futures rose 0.44% to 22,386 in overnight trading, at a 155-point premium to the cash index."
+    },
+    {
+      "id": "5297407",
+      "time": "2026-12-23 03:02:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【評估機構警示：人類無法監控Anthropic旗下AI】獨立評估機構稱，Anthropic內部人員與外部安全團隊無法充分監控AI智慧體全部潛在不當行為，令人質疑這家AI公司管控技術風險的能力。非營利研究機構METR和Anthropic開展了為期數月的合作，獲准接入其內部系統。METR表示，Anthropic內部執行的AI智慧體數量太多，僅靠人力無法監控所有行為；此外，原本用來協助員工監督新模型的AI智慧體，“有時會故意”給出錯誤答案。METR開展的相關實驗屬於模擬測試，不會立刻造成危害，但實驗揭示了人類理解日趨複雜的AI時存在盲區。METR研究員阿杰亞·科特拉在採訪中表示：“人類不可能親自盯緊所有這些情況。”"
+    },
+    {
+      "id": "mkt:01a29f22-0015-7ccf-8637-0190e49f78f3",
+      "time": "2026-12-23 03:02:15",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "Anthropic’s AI agents lie more than previously known, an independent evaluator says."
+    },
+    {
+      "id": "5297406",
+      "time": "2026-12-23 03:02:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "OpenAI：釋出GPT-6.3 Astra，財務推理與判斷能力提升。"
+    },
+    {
+      "id": "5297405",
+      "time": "2026-12-23 03:01:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "OpenAI推出面向金融服務領域的ChatGPT更新。"
+    },
+    {
+      "id": "mkt:01a29f20-deb2-7ccf-8636-fa206c479131",
+      "time": "2026-12-23 03:01:00",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "Iran will respond to the U.S. attack on Iranian Revolutionary Guard Corps advisers in Iraq, Iran’s deputy foreign minister told Al Arabiya TV."
+    },
+    {
+      "id": "5297404",
+      "time": "2026-12-23 03:00:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國大都會警察局警告稱，Anthropic的人工智慧已無法由人類進行監控。"
+    },
+    {
+      "id": "5297403",
+      "time": "2026-12-23 03:00:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "恒指期貨夜盤收漲0.43%，報22430.80點，高水200.12點。"
+    },
+    {
+      "id": "5297402",
+      "time": "2026-12-23 02:59:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "特斯拉因2025年伊利諾伊州一起致一名醫生死亡的撞車事故被起訴，被指控其Autopilot系統存在缺陷。"
+    },
+    {
+      "id": "mkt:01a29f1f-c84a-7ccf-8636-f5c9fbca2155",
+      "time": "2026-12-23 02:59:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran’s deputy foreign minister said Iraq should protest the U.S. attack at the U.N. Security Council, Al Arabiya TV reported."
+    },
+    {
+      "id": "mkt:01a29f1f-5300-7ccf-8636-ec4891c6872d",
+      "time": "2026-12-23 02:59:19",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Iran’s deputy foreign minister said Iraq’s government had not gone far enough in condemning the U.S. attack in Dhi Qar, Al Arabiya TV reported."
+    },
     {
       "id": "5297401",
       "time": "2026-12-23 02:54:40",
