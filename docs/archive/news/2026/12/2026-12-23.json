@@ -1,7 +1,181 @@
 {
   "date": "2026-12-23",
-  "count": 412,
+  "count": 433,
   "items": [
+    {
+      "id": "mkt:01a2a020-55a9-7ccf-863a-63066d3fa94a",
+      "time": "2026-12-23 07:40:02",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact mixed",
+        "Brent"
+      ],
+      "text": "Trump said Eisenkot was very tough on Hamas and expressed hope the group would disarm, saying he believed it was possible. Eisenkot would decide how to handle Hamas, Trump said, adding that he would support Israel if the group did not disarm."
+    },
+    {
+      "id": "5297625",
+      "time": "2026-12-23 07:39:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廣發證券家用電器2027年度策略：向確定性要溢價】廣發證券家用電器2027年度策略指出，預計2027年行業需求端或仍承壓，但是建議把握供給側產業鏈出海、上游成本緩解、競爭格局最佳化、產品結構升級等細分增長邏輯。向確定性要溢價，長週期來看，高且穩定的綜合股東回報有望獲得更高的估值認同，建議把握家電板塊穩健增長和高股東回報帶來的估值體系重塑機會。"
+    },
+    {
+      "id": "5297624",
+      "time": "2026-12-23 07:39:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：艾森科特對哈馬斯的態度非常強硬。希望他們會解除武裝，我認為這是有可能的。我們拭目以待。哈馬斯的命運將由艾森科特決定。"
+    },
+    {
+      "id": "mkt:01a2a01f-d687-7ccf-863a-5eb78a45c87c",
+      "time": "2026-12-23 07:39:30",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli Prime Minister Eisenkot said his meeting with U.S. President Trump went very well and covered a range of issues, adding that he looked forward to working together for the future of the two countries and the region."
+    },
+    {
+      "id": "5297623",
+      "time": "2026-12-23 07:39:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：如何處理哈馬斯將由艾森科特決定。"
+    },
+    {
+      "id": "mkt:01a2a01e-970b-7ccf-863a-541f8fe66154",
+      "time": "2026-12-23 07:38:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Syria wants Israel to withdraw from its territory."
+    },
+    {
+      "id": "mkt:01a2a01e-7918-7ccf-863a-4ef0eb13b36e",
+      "time": "2026-12-23 07:38:00",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "U.S. President Trump says he believes Israel will return territory to Syria."
+    },
+    {
+      "id": "mkt:01a2a01e-584a-7ccf-863a-476f4b37c51b",
+      "time": "2026-12-23 07:37:52",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said many other countries are also set to join the Abraham Accords."
+    },
+    {
+      "id": "5297622",
+      "time": "2026-12-23 07:37:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：相信以色列將把領土歸還給敘利亞。"
+    },
+    {
+      "id": "mkt:01a2a01e-139d-7ccf-863a-3aa1a052ef98",
+      "time": "2026-12-23 07:37:35",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump says he believes Saudi Arabia is close to joining the Abraham Accords."
+    },
+    {
+      "id": "5297621",
+      "time": "2026-12-23 07:37:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：以色列會與敘利亞相處融洽。"
+    },
+    {
+      "id": "5297620",
+      "time": "2026-12-23 07:37:17",
+      "tags": [
+        "公司"
+      ],
+      "text": "訊息人士稱， 私募股權公司 GTCR即將達成收購Applied Systems的交易。"
+    },
+    {
+      "id": "mkt:01a2a01d-8b66-7ccf-863a-35e3e7b3d26d",
+      "time": "2026-12-23 07:37:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said Eisenkot respects Netanyahu, as does he."
+    },
+    {
+      "id": "5297619",
+      "time": "2026-12-23 07:36:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普談《亞伯拉罕協議》：我認為沙烏地阿拉伯離達成協議很近了。"
+    },
+    {
+      "id": "mkt:01a2a01d-5103-7ccf-863a-2b3aaf0c6262",
+      "time": "2026-12-23 07:36:45",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "The ACCC expects gas supply to remain tight across Australia’s southern states for the rest of winter as heating demand rises."
+    },
+    {
+      "id": "5297618",
+      "time": "2026-12-23 07:36:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "艾森科特：與特朗普會面很愉快，討論了很多問題。"
+    },
+    {
+      "id": "5297617",
+      "time": "2026-12-23 07:35:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特感謝特朗普為以色列安全作出的美國貢獻。"
+    },
+    {
+      "id": "5297616",
+      "time": "2026-12-23 07:35:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "澳大利亞競爭與消費者委員會（ACCC）：澳大利亞未來天然氣需求的構成和趨勢仍存在重大不確定性。"
+    },
+    {
+      "id": "mkt:01a2a01c-177b-7ccf-863a-219af60d9402",
+      "time": "2026-12-23 07:35:24",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Israeli Prime Minister Netanyahu has great respect for Eisenkot."
+    },
+    {
+      "id": "mkt:01a2a01b-f9cd-7ccf-863a-19589f51e993",
+      "time": "2026-12-23 07:35:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said the United States is in a favorable position on Iran."
+    },
+    {
+      "id": "5297615",
+      "time": "2026-12-23 07:35:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：內塔尼亞胡尊重艾森科特。"
+    },
     {
       "id": "5297614",
       "time": "2026-12-23 07:34:29",
