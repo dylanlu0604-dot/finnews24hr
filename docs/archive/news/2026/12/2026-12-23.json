@@ -1,0 +1,1121 @@
+{
+  "date": "2026-12-23",
+  "count": 117,
+  "items": [
+    {
+      "id": "mkt:01a29f05-cac0-7ccf-8636-b095f7706848",
+      "time": "2026-12-23 02:31:26",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Energy",
+        "Market Regions",
+        "Greater China",
+        "XAUUSD",
+        "Impact bearish",
+        "WTI",
+        "Impact bullish"
+      ],
+      "text": "【Night-session futures close】At the 2:30 a.m. close, the most-active Shanghai gold contract fell 0.83% to 778 yuan/g, Shanghai silver fell 1.84% to 9,859 yuan/kg, and the most-active SC crude oil contract rose 2.96% to 598 yuan/bbl."
+    },
+    {
+      "id": "mkt:01a29f05-8053-7ccf-8636-aca3643dc653",
+      "time": "2026-12-23 02:31:07",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Greater China",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "Shanghai Gold Exchange gold T+D fell 0.65% to 775.5 yuan/gram in Tuesday evening trading. Silver T+D fell 0.61% to 9,949 yuan/kg."
+    },
+    {
+      "id": "5297394",
+      "time": "2026-12-23 02:30:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "上期所原油期貨夜盤收漲2.96%，報598.00元人民幣/桶。滬金夜盤收跌0.83%，滬銀收跌1.84%。"
+    },
+    {
+      "id": "5297393",
+      "time": "2026-12-23 02:29:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "瑞銀預計能源行業將在2027年放緩。"
+    },
+    {
+      "id": "mkt:01a29f03-d478-7ccf-8636-a538b9c4dfcb",
+      "time": "2026-12-23 02:29:17",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "UBS expects energy-sector growth to slow in 2027 as investors anticipate lower oil prices."
+    },
+    {
+      "id": "em:jjsj_mgsj:202612233961629473",
+      "time": "2026-12-23 02:27:15",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【美國20年期國債發行中標收益率為5.440% 略高於發行前交易水平】美國財政部130億美元20年期國債續髮結果穩健，中標收益率較美東時間下午1點的發行前交易水平僅高出0.1個基點。各項投標指標表現強勁，一級交易商獲配比例僅為6.2%。發行結果公佈後市場反應平淡，基準20年期國債日內仍基本持平。"
+    },
+    {
+      "id": "mkt:01a29f00-2c81-7ccf-8636-9f3d9940a77b",
+      "time": "2026-12-23 02:25:17",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. military: CENTCOM chief Gen. Michael Kurilla concluded his latest Middle East visit on Dec. 22, traveling to Bahrain, Kuwait, Jordan and Israel to meet senior civilian and military officials and visit U.S. troops."
+    },
+    {
+      "id": "mkt:01a29efe-d060-7ccf-8636-952349d295da",
+      "time": "2026-12-23 02:23:48",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "S&P500",
+        "Impact bullish"
+      ],
+      "text": "【Goldman: Pension funds, systematic funds and hedge funds likely to keep supporting U.S. equity rally】Goldman Sachs’ trading desk said pension funds, systematic trading funds and hedge funds have become key buyers of U.S. equities, supporting the recent rally. Its model projects pension funds will buy about $32 bln in U.S. stocks by month-end, a flow forecast in the 95th percentile of the buy-sell distribution since 2000. CTAs are expected to buy about $2.75 bln this week in a flat-market scenario and as much as $16.5 bln over the next month. Lower volatility could also prompt systematic funds to increase equity allocations. Hedge fund short-covering drove a sharp gain last week in Goldman’s basket of heavily shorted stocks, while retail investors have bought a net $336.4 bln in equities so far this year, surpassing the $289.5 bln total for all of 2025. Goldman cautioned that a near-term pullback is possible after the sharp recent gains, but expects a gradual market advance through year-end."
+    },
+    {
+      "id": "5297392",
+      "time": "2026-12-23 02:17:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿根廷眾議院投票批准超級RIGI計劃。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612233961629297",
+      "time": "2026-12-23 02:16:53",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "美聯儲週二隔夜逆回購協議（RRP）使用規模為2.62億美元。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612233961629297",
+      "time": "2026-12-23 02:16:53",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美聯儲週二隔夜逆回購協議（RRP）使用規模為2.62億美元。"
+    },
+    {
+      "id": "5297391",
+      "time": "2026-12-23 02:16:18",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "週三（8月6日），美聯儲隔夜逆回購協議（RRP）使用規模為2.62億美元（交易對手4家），上個交易日報2.96億美元。"
+    },
+    {
+      "id": "mkt:01a29ef7-c3c2-7ccf-8636-8e54ceaa008d",
+      "time": "2026-12-23 02:16:06",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)"
+      ],
+      "text": "The Fed accepted $262 million from four counterparties in its fixed-rate overnight reverse repo operation."
+    },
+    {
+      "id": "mkt:01a29ef7-7420-7ccf-8636-85d2041cf560",
+      "time": "2026-12-23 02:15:46",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Report: Trump to assess Israel's new prime minister's positions and government stability at first meeting】Trump plans to meet Israeli Prime Minister Eisenkot for the first time at Mar-a-Lago, focusing on his positions on key Middle East issues and the stability of his new government, Axios reported, citing U.S. officials. Trump hopes to build a working relationship with Eisenkot and advance diplomacy on Gaza, Lebanon, Syria and Saudi Arabia. Less than two weeks into Eisenkot's tenure, former Prime Minister Benjamin Netanyahu has organized protests against the new government. Trump has asked advisers how the protests could affect its stability. Trump expects Eisenkot to take a hard line on Iran, but Eisenkot opposes using war to topple the Iranian government and instead prioritizes preventing Iran from acquiring nuclear weapons. Trump also plans to press Eisenkot to reach an agreement with Syria's new government."
+    },
+    {
+      "id": "5297390",
+      "time": "2026-12-23 02:15:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "【個人養老金基金增至355只 “固收+”產品達30只】資料顯示，截至12月22日，個人養老金基金數量已達355只，包括218只FOF、108只指數型基金、18只二級債基和11只偏債混合型基金。近日，嘉實基金、景順長城基金等為旗下債券基金增設Y份額，加上9月首批26只產品，個人養老金“固收+”基金數量已達30只。景順長城基金人士表示，“固收+”基金填補了養老FOF與指數基金之間的產品缺口，完善了個人投資者基金品類的風險梯度。（上海證券報）"
+    },
+    {
+      "id": "5297389",
+      "time": "2026-12-23 02:15:14",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【券商展望2027年AI投資 國產算力產業鏈受青睞】12月以來多家券商舉行2027年度策略會，AI仍是2027年A股投資主線。國投證券林榮雄團隊預計，2027年五大雲廠商資本開支同比增速由今年126%回落至50%，規模由8000億美元增至1.2萬億美元，按此測算仍比今年多4000億美元。光大證券張宇生認為AI板塊仍有較大機率取得超額收益，先進製程受限下先進封裝是提升國產晶片效能的關鍵路徑。多家券商看好國產AI晶片出貨放量、先進封裝擴產及半導體裝置國產化機會。（上海證券報）"
+    },
+    {
+      "id": "5297388",
+      "time": "2026-12-23 02:15:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "【指數集中調樣後估值股息率重置 機構看好跨年紅利資產表現】12月11日收市後，中證紅利、中證紅利低波、上證紅利等指數新一輪樣本調整正式生效。天風證券測算，以11月30日為基準，12月14日調樣後中證紅利低波加權市盈率由8.41倍降至7.76倍，加權市淨率由0.80倍降至0.66倍；中證紅利與中證紅利低波加權三年平均股息率分別由5.05%和4.60%升至5.39%和4.92%。天弘基金黃子函建議繼續關注紅利股機會，鑫元基金認為“消費紅利”與“港股紅利”值得重視。（上海證券報）"
+    },
+    {
+      "id": "5297387",
+      "time": "2026-12-23 02:13:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以軍稱在加沙地帶中部打死一名哈馬斯軍事指揮人員】以色列國防軍22日發表宣告稱，以軍於21日在加沙地帶中部代爾拜拉赫地區發動空襲，打死巴勒斯坦伊斯蘭抵抗運動（哈馬斯）軍事派別一名指揮人員穆罕默德·薩拉赫·阿里·艾迪。以軍稱，艾迪參與哈馬斯的資金轉移網路，並參與策劃襲擊及恢復哈馬斯的作戰能力。以軍指稱，這些活動系統性違反了停火協議。哈馬斯對此暫無回應。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a29ef5-9ecc-7ccf-8636-7f5f5c683fae",
+      "time": "2026-12-23 02:13:46",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Yemen’s Houthi movement said it would respond to a Saudi attack on a camp for civilians."
+    },
+    {
+      "id": "5297386",
+      "time": "2026-12-23 02:13:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國科創債存量規模達3.19萬億元 今年新發1.83萬億元】資料顯示，截至12月22日，2026年科創債新發規模為1.83萬億元，存量規模達到3.19萬億元。今年科創債覆蓋範圍進一步擴大至AI以及算力、商業航天等新興領域；民營企業發行1927.63億元、209只，規模和只數同比分別增長40%和14%。西部證券固定收益首席分析師姜珮珊表示，2026年是科創債發行維持高位、結構持續最佳化的一年，科創債正在從“量的擴張”走向“質的提升”。（上海證券報）"
+    },
+    {
+      "id": "mkt:01a29ef2-b92c-7ccf-8636-73ddfddc0842",
+      "time": "2026-12-23 02:10:36",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Brazilian finance minister-designate Trabuco is expected to name George Santoro deputy finance minister."
+    },
+    {
+      "id": "mkt:01a29ef2-501c-7ccf-8636-6e32f0f10421",
+      "time": "2026-12-23 02:10:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "CENC: A magnitude 5.2 earthquake struck Iceland at 01:43 on Dec. 23 (64.65°N, 17.25°W), at a depth of 10 km."
+    },
+    {
+      "id": "5297385",
+      "time": "2026-12-23 02:09:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國地震臺網正式測定：12月23日01時43分在冰島（北緯64.65度，西經17.25度）發生5.2級地震，震源深度10千米。"
+    },
+    {
+      "id": "5297384",
+      "time": "2026-12-23 02:08:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：巴西候任財長Trabuco即將在本週宣佈其團隊成員。預計將任命George Santoro為副財長，料將任命Samuel Pessoa為經濟政策秘書、料將任命Felipe Salto為國庫秘書。"
+    },
+    {
+      "id": "mkt:01a29eee-fcba-7ccf-8636-64596f4c416f",
+      "time": "2026-12-23 02:06:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Musk: Starship is about to re-enter the atmosphere and attempt a catch by the launch tower."
+    },
+    {
+      "id": "5297383",
+      "time": "2026-12-23 02:06:13",
+      "tags": [
+        "市場",
+        "觀點"
+      ],
+      "text": "【高盛交易員預計養老基金和CTA買盤將支撐標普500指數反彈】高盛的交易部門表示，養老基金、系統化交易策略基金和對沖基金正成為美股買家，為勢頭減弱的市場反彈提供支撐。紐約時間週二中午前後，標普500指數下跌0.9%，較12月中旬低點的反彈幅度收窄至約6%。不過，高盛交易部門上週五在一份報告中援引其模型稱，養老基金可能在月底前買入320億美元美股，按金額計算，這一規模在2000年以來的歷次買賣預測中處於第95百分位。高盛資料顯示，這些投資者自上週中期以來就參與此輪反彈。高盛發言人表示，報告中提及的因素週二依然存在。高盛交易部門表示，價格波動趨緩也可能為所謂的系統化交易策略基金增持股票創造空間。備受關注的衡量股市波動性的VIX指數目前接近11月初以來最低水平。"
+    },
+    {
+      "id": "mkt:01a29eed-c7de-7ccf-8636-5fd3a8eead77",
+      "time": "2026-12-23 02:05:12",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "DAX",
+        "Impact bearish"
+      ],
+      "text": "Ukraine's President Volodymyr Zelenskiy said Russia aims to destroy all bridges and first seeks to cut off logistical supply lines to Zaporizhzhia, Dnipro, Kyiv and Cherkasy. Ukraine is doing everything possible to strengthen its defenses, with partners providing assistance."
+    },
+    {
+      "id": "mkt:01a29eec-77c6-7ccf-8636-55cbbb9cbda5",
+      "time": "2026-12-23 02:03:46",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "US10Y",
+        "Impact bullish"
+      ],
+      "text": "The U.S. 20-year Treasury yield held a slight gain after a $13 bln auction, up 0.3 bp at 5.44%."
+    },
+    {
+      "id": "5297382",
+      "time": "2026-12-23 02:03:28",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "130億美元國債拍賣後，20年期美國國債收益率維持小幅上漲，最新上漲0.3個基點，報5.44%。"
+    },
+    {
+      "id": "mkt:01a29eec-08e7-7ccf-8636-4f73947c64d1",
+      "time": "2026-12-23 02:03:18",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Yemen’s Houthi movement said Saudi warplanes had carried out 160 airstrikes on civilian targets in Sanaa and elsewhere over the past 24 hours, bringing the total number of airstrikes and missile attacks by the Saudi-U.S. coalition since the escalation began to 8,860."
+    },
+    {
+      "id": "mkt:01a29eeb-f7fc-7ccf-8636-459ebea9c4c2",
+      "time": "2026-12-23 02:03:13",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "US10Y",
+        "Impact bullish"
+      ],
+      "text": "At the U.S. 20-year Bond auction on Dec. 22, 19.58% of awards were allocated at the high yield, down from 70.87% previously."
+    },
+    {
+      "id": "mkt:01a29eeb-f4cd-7ccf-8636-39f075b609a5",
+      "time": "2026-12-23 02:03:12",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "US10Y",
+        "Impact bearish"
+      ],
+      "text": "U.S. 20-year Bond auction bid-cover ratio: 2.8, vs. 2.63 previously."
+    },
+    {
+      "id": "mkt:01a29eeb-f2f3-7ccf-8636-334aa6bdca5d",
+      "time": "2026-12-23 02:03:12",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "US10Y",
+        "Impact bearish"
+      ],
+      "text": "U.S. 20-year Treasury auction yield: 5.44%, down from 5.46% previously."
+    },
+    {
+      "id": "5297381",
+      "time": "2026-12-23 02:02:16",
+      "tags": [
+        "宏觀",
+        "市場",
+        "國際"
+      ],
+      "text": "美國財政部拍賣20年期國債，得標利率5.44%，投標倍數2.8。"
+    },
+    {
+      "id": "5297380",
+      "time": "2026-12-23 02:01:43",
+      "tags": [
+        "宏觀",
+        "市場",
+        "國際"
+      ],
+      "text": "美國財政部20年期國債收益率在130億美元拍賣前報5.439%。"
+    },
+    {
+      "id": "mkt:01a29eea-9266-7ccf-8636-2cc2ec45af9a",
+      "time": "2026-12-23 02:01:42",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | 20-Year Bond Auction Accepted at High (Dec.22) | actual 19.58% | previous 70.87%"
+    },
+    {
+      "id": "mkt:01a29eea-9253-7ccf-8636-21fa55d98c33",
+      "time": "2026-12-23 02:01:42",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | 20-Year Bond Auction High Yield Rate (Dec.22) | actual 5.44% | previous 5.46%"
+    },
+    {
+      "id": "mkt:01a29eea-923b-7ccf-8636-1a44261fe695",
+      "time": "2026-12-23 02:01:42",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | 20-Year Bond Auction Bid/Cover Ratio (Dec.22) | actual 2.8 | previous 2.63"
+    },
+    {
+      "id": "mkt:01a29ee9-7bb8-7ccf-8636-14c1db2f00ae",
+      "time": "2026-12-23 02:00:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. officials said Trump hopes to use tonight’s first meeting with Israeli Prime Minister Eisenkot to assess his position on key regional issues and the stability of his new government, Axios reported."
+    },
+    {
+      "id": "5297379",
+      "time": "2026-12-23 01:59:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "Anthropic釋出名為《Claude會發現暗物質嗎？不會，但它能幫上大忙》的研究文章。"
+    },
+    {
+      "id": "mkt:01a29ee8-06fb-7ccf-8636-08a89a43cb9f",
+      "time": "2026-12-23 01:58:55",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "ANT.O"
+      ],
+      "text": "Anthropic (ANT.O) published a research article titled “Will Claude Discover Dark Matter? No, But It Can Help a Lot.”"
+    },
+    {
+      "id": "5297378",
+      "time": "2026-12-23 01:57:58",
+      "tags": [
+        "市場"
+      ],
+      "text": "鈀金期貨日內跌2%，現報895.50美元/盎司。"
+    },
+    {
+      "id": "5297377",
+      "time": "2026-12-23 01:56:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "LME期銅跌0.7%，報11936.50美元/噸。LME期鋁跌1.01%，報2682.50美元/噸。LME期鋅漲0.35%，報3554美元/噸。LME期鉛收跌0.53%，報1871美元/噸。LME期鎳收跌0.9%，報14880美元/噸。LME期錫收跌2.42%，報41105美元/噸。"
+    },
+    {
+      "id": "mkt:01a29ee5-c753-7ccf-8636-0287abae0c7a",
+      "time": "2026-12-23 01:56:28",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukrainian President Zelenskiy: We thank the U.S. and Ukrainian negotiating teams for securing such a major prisoner exchange."
+    },
+    {
+      "id": "5297376",
+      "time": "2026-12-23 01:51:06",
+      "tags": [
+        "市場"
+      ],
+      "text": "【10年期的債收益率漲超3個基點，法債、意債、希債收益率至多漲超9個基點】週二（12月22日）歐市尾盤，德國10年期國債收益率漲3.3個基點，報3.234%，日內交投於3.203%-3.238%區間，早盤高走，絕大部分時間持穩於3.225%上方。兩年期德債收益率漲2.2個基點，報3.043%，日內交投於3.028%-3.060%區間；30年期德債收益率漲3.7個基點，重新整理日高至3.699%。2/10年期德債收益率利差漲1.408個基點，報+18.932個基點。法國10年期國債收益率漲9.2個基點，重新整理日高至4.657%；兩年期法債收益率漲3.8個基點，30年期法債收益率漲8.3個基點。義大利10年期國債收益率漲7.4個基點，重新整理日高至4.286%。西班牙10年期國債收益率漲5.2個基點，重新整理日高至3.802%。希臘10年期國債收益率漲7.4個基點，重新整理日高至4.142%。"
+    },
+    {
+      "id": "mkt:01a29edf-93c5-7ccf-8635-fba2247e2cf6",
+      "time": "2026-12-23 01:49:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Zelenskiy: U.S. air-defense interceptors expected soon after call with Trump】Ukraine expects U.S.-supplied air-defense interceptors to arrive soon, President Volodymyr Zelenskiy said after speaking with U.S. President Donald Trump, adding that delivery efforts had made further progress. Ukraine has been pressing for 48 Patriot interceptors purchased with funding from European allies. The leaders also discussed major proposals to advance diplomacy, with some ideas worth pursuing, Zelenskiy said. The call was more positive and pragmatic than one earlier this month, people familiar with the matter said. Ukraine is seeking more air-defense systems and missiles to counter continued Russian strikes on energy infrastructure."
+    },
+    {
+      "id": "5297375",
+      "time": "2026-12-23 01:44:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國疾控中心：恢復麻疹消除狀態計劃】美國疾病控制與預防中心（CDC）釋出了一項詳細的五點計劃，旨在恢復該國的麻疹消除狀態，重點在於改進疫情監測、擴大疫苗接種範圍以及加強公共衛生應對措施。由於該病毒持續傳播，泛美衛生組織上月撤銷了美國近三十年來一直保持的麻疹消除狀態。"
+    },
+    {
+      "id": "mkt:01a29eda-11de-7ccf-8635-f49999c34fad",
+      "time": "2026-12-23 01:43:40",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "Macro & Rates",
+        "US Economy",
+        "WTI",
+        "Impact bearish",
+        "Brent",
+        "S&P500",
+        "Impact bullish"
+      ],
+      "text": "【Trump says Iran is fighting for survival, while US is “not even really involved”】Trump said the US was close to resolving the Iran conflict, claiming Iran was now fighting for its survival and that US military exchanges had occurred during only a small part of the past eight months of confrontation. He called the US naval blockade one of the most successful operations in naval history and said the Venezuela operation had generated returns 20 times its cost. Trump also said the US economy and stock market were at record highs and that prices were falling after rising under the previous administration."
+    },
+    {
+      "id": "5297374",
+      "time": "2026-12-23 01:42:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "土耳其勞工部長表示，土耳其將2027年每月最低工資淨額上調30%。"
+    },
+    {
+      "id": "5297373",
+      "time": "2026-12-23 01:42:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "土耳其勞工部長表示，土耳其將2027年淨月最低工資提高至36521里拉。"
+    },
+    {
+      "id": "5297372",
+      "time": "2026-12-23 01:39:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "訊息人士稱，由於國家支援的企業猶豫不決，義大利爭取歐盟支援的AI超級工廠的計劃面臨風險。"
+    },
+    {
+      "id": "mkt:01a29ed5-b727-7ccf-8635-e8c9784c8244",
+      "time": "2026-12-23 01:38:55",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Italy’s bid to host an EU-backed AI gigafactory is at risk as state-owned companies are reluctant, sources say."
+    },
+    {
+      "id": "mkt:01a29ed3-38ad-7ccf-8635-e7e218cb350a",
+      "time": "2026-12-23 01:36:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump said Democrats criticized further U.S. funding for Iran but had spent hundreds of times more and suffered thousands of times more military deaths in their own wars, which they ultimately lost."
+    },
+    {
+      "id": "mkt:01a29ed1-a627-7ccf-8635-de7de119aa73",
+      "time": "2026-12-23 01:34:29",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Trump: Iran is fighting for its survival, while we have not even really entered the war — we are just “hanging around,” as we have for 90% of the eight months this so-called conflict has lasted."
+    },
+    {
+      "id": "mkt:01a29ed0-87d7-7ccf-8635-d4c6cd97e7d8",
+      "time": "2026-12-23 01:33:15",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bearish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "U.S. President Trump said the Iran issue was “very close” to being resolved."
+    },
+    {
+      "id": "5297371",
+      "time": "2026-12-23 01:32:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：非常接近結束伊朗問題。"
+    },
+    {
+      "id": "mkt:01a29ece-cd79-7ccf-8635-c918f3ca04be",
+      "time": "2026-12-23 01:31:22",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals"
+      ],
+      "text": "Spot palladium fell below $900/oz, down 1.93% on the day."
+    },
+    {
+      "id": "5297370",
+      "time": "2026-12-23 01:28:52",
+      "tags": [
+        "市場",
+        "觀點",
+        "國際"
+      ],
+      "text": "【花旗：標普500反彈後投資者仍看空】花旗表示：儘管標普500指數反彈，投資者仍看空。花旗在其股票市場倉位報告中表示，此前做空美股的投資者在截至12月18日的一週內進行了約160億美元的回補操作，買回了此前做空的頭寸，但他們仍持有大量押注標普500指數將下跌的頭寸。花旗估計，目前針對該指數的做空頭寸仍有約770億美元未平倉。 “全球股市頭寸仍以看跌為主，”花旗策略師表示，若市場延續反彈勢頭，剩餘的看跌頭寸將使標普500指數和羅素2000指數面臨進一步被擠壓的風險。這兩個指數在花旗的頭寸評分中均為-2.8，該評分範圍從-5（重倉做空）到+5（重倉做多）。花旗表示，納斯達克指數的持倉狀況接近中性。花旗將亞洲列為表現最弱的地區，其中韓國綜合股價指數(KOSPI) 的倉位評分為-4.1。該行指出，KOSPI空頭頭寸接近三年高點，其中46%處於虧損狀態，存在潛在的逼空風險。"
+    },
+    {
+      "id": "mkt:01a29ecb-3391-7ccf-8635-c3194578bcff",
+      "time": "2026-12-23 01:27:26",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "【S&P cuts NVIDIA credit rating to AA-】S&P Global Ratings downgraded NVIDIA’s long-term credit rating one notch to AA- from AA and assigned a negative outlook, citing credit risks from potential export-control violations and related investigations, as well as weaknesses in executive oversight. A further downgrade is possible if the investigations show significant damage to the company’s reputation or business prospects. NVIDIA remains near the top of investment-grade ratings. Its shares briefly fell about 5% after the announcement."
+    },
+    {
+      "id": "5297369",
+      "time": "2026-12-23 01:25:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "法國總統馬克龍：法國支援黎巴嫩的主權、和平、穩定以及地區所有人的安全。"
+    },
+    {
+      "id": "5297368",
+      "time": "2026-12-23 01:20:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列前總理內塔尼亞胡：哈馬斯解除武裝、加沙實現非軍事化是取得實質性進展的前提。以方同意有限規模國際穩定部隊進入加沙，任務僅限解除哈馬斯武裝，若任務失敗，以色列將自行採取行動。"
+    },
+    {
+      "id": "mkt:01a29ec4-f2d0-7ccf-8635-bf263096871b",
+      "time": "2026-12-23 01:20:36",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact mixed",
+        "XAUUSD"
+      ],
+      "text": "Former Israeli Prime Minister Benjamin Netanyahu said Israel agreed to allow a limited international stabilization force into Gaza, with its mission restricted to disarming Hamas. If the mission fails, Israel will act on its own."
+    },
+    {
+      "id": "mkt:01a29ec4-4c41-7ccf-8635-b3a0c6e64b02",
+      "time": "2026-12-23 01:19:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli caretaker Prime Minister Benjamin Netanyahu said Hamas must disarm and Gaza must be demilitarized before substantive progress can be made."
+    },
+    {
+      "id": "mkt:01a29ec2-e0ce-7ccf-8635-a859f77b36fe",
+      "time": "2026-12-23 01:18:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukraine's ZELENSKIY said the United States is a true partner, adding that Americans understand Ukrainians and that this helps Ukraine's defense."
+    },
+    {
+      "id": "5297367",
+      "time": "2026-12-23 01:16:23",
+      "tags": [
+        "市場"
+      ],
+      "text": "週三（8月6日）歐市尾盤，英國10年期國債收益率漲0.7個基點，報5.034%。兩年期英債收益率漲0.4個基點，報4.666%。30年期英債收益率漲0.5個基點，50年期英債收益率漲0.2個基點。2/10年期英債收益率利差漲0.425個基點，報+36.860個基點。"
+    },
+    {
+      "id": "mkt:01a29ebf-2bfe-7ccf-8635-a251cc600d98",
+      "time": "2026-12-23 01:14:17",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "Putin met Kazakh President Tokayev after a meeting of the Supreme Eurasian Economic Council in St. Petersburg."
+    },
+    {
+      "id": "mkt:01a29ebe-0adc-7ccf-8635-9badd6a14577",
+      "time": "2026-12-23 01:13:04",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Copper",
+        "Impact bearish"
+      ],
+      "text": "Chile's mining minister said available information does not indicate an imminent failure at Anglo American's Los Bronces copper mine tailings dam."
+    },
+    {
+      "id": "5297366",
+      "time": "2026-12-23 01:12:53",
+      "tags": [
+        "公司"
+      ],
+      "text": "智利礦業部長稱，現有資訊並未顯示英美資源集團洛斯布朗塞斯銅礦的尾礦庫即將發生潰壩。"
+    },
+    {
+      "id": "mkt:01a29ebd-d320-7ccf-8635-915b49e76df5",
+      "time": "2026-12-23 01:12:49",
+      "tags": [
+        "MKT News",
+        "ORCL.N"
+      ],
+      "text": "Oracle (ORCL) will release a new currency application in January."
+    },
+    {
+      "id": "5297365",
+      "time": "2026-12-23 01:11:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "甲骨文將於1月份釋出新的應用貨幣申請。"
+    },
+    {
+      "id": "5297364",
+      "time": "2026-12-23 01:09:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯總統普京在聖彼得堡舉行的歐亞經濟最高理事會會議結束後會見了託卡耶夫。"
+    },
+    {
+      "id": "mkt:01a29eb9-75fc-7ccf-8635-8a3ac3762ede",
+      "time": "2026-12-23 01:08:03",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "S&P: Questions remain over whether NVIDIA’s ability to identify and manage regulatory and national security risks matches its pivotal position."
+    },
+    {
+      "id": "mkt:01a29eb9-6f4c-7ccf-8635-84a928cc3fd5",
+      "time": "2026-12-23 01:08:02",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "S&P currently expects the governance issues at NVIDIA not to materially affect its operating performance or credit metrics."
+    },
+    {
+      "id": "mkt:01a29eb9-3da5-7ccf-8635-7e6bb65de628",
+      "time": "2026-12-23 01:07:49",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "NVIDIA shares fall nearly 5%."
+    },
+    {
+      "id": "5297363",
+      "time": "2026-12-23 01:07:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "標普：目前預計治理問題不會實質性損害英偉達的運營表現或信用指標。"
+    },
+    {
+      "id": "5297362",
+      "time": "2026-12-23 01:06:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "標普：英偉達識別和管理監管及國家安全風險的能力是否與其重要地位相稱，仍存疑問。"
+    },
+    {
+      "id": "5297361",
+      "time": "2026-12-23 01:06:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "標普：如果對正在進行的調查的進一步評估顯示英偉達的聲譽或業務前景受到損害，其評級展望可能被下調。"
+    },
+    {
+      "id": "mkt:01a29eb7-da49-7ccf-8635-74a87dc614e4",
+      "time": "2026-12-23 01:06:18",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "S&P: The outlook could be lowered if further assessments in the ongoing investigation find that NVIDIA's reputation or business prospects have been damaged."
+    },
+    {
+      "id": "mkt:01a29eb7-9dfa-7ccf-8635-6af5ae79d063",
+      "time": "2026-12-23 01:06:03",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "S&P: NVIDIA's outlook reflects the evolving nature of recent developments."
+    },
+    {
+      "id": "5297360",
+      "time": "2026-12-23 01:05:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "標普：英偉達的評級展望反映了近期事態發展的演變性質。"
+    },
+    {
+      "id": "mkt:01a29eb7-85de-7ccf-8635-6009c97aacfe",
+      "time": "2026-12-23 01:05:56",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "S&P: NVIDIA’s business and financial fundamentals are strong, but potential export-control violations and ongoing investigations pose downside credit risks."
+    },
+    {
+      "id": "mkt:01a29eb7-1ef0-7ccf-8635-598617dbf5ce",
+      "time": "2026-12-23 01:05:30",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "S&P downgraded NVIDIA to AA- on rising M&A and integration risks; outlook negative."
+    },
+    {
+      "id": "mkt:01a29eb6-d1a5-7ccf-8635-5228c79c68bf",
+      "time": "2026-12-23 01:05:10",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Alphabet",
+        "Market Themes",
+        "Magnificent 7"
+      ],
+      "text": "Web-scraping firm SerpApi said Google voluntarily withdrew its lawsuit on Dec. 17, covering all claims in its second amended complaint. The withdrawal does not preclude Google from filing suit again."
+    },
+    {
+      "id": "5297359",
+      "time": "2026-12-23 01:05:09",
+      "tags": [
+        "公司",
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "標普：英偉達的業務和財務基本面強勁，但潛在的出口管制違規及正在進行的調查構成信用下行風險。"
+    },
+    {
+      "id": "5297358",
+      "time": "2026-12-23 01:04:16",
+      "tags": [
+        "公司",
+        "焦點",
+        "國際"
+      ],
+      "text": "標普將英偉達公司評級下調至“AA-”，理由是併購風險上升，展望為負面。"
+    },
+    {
+      "id": "mkt:01a29eb4-c766-7ccf-8635-4f6aad31bdb9",
+      "time": "2026-12-23 01:02:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "French President Macron: We must find a sustainable solution, including a phased withdrawal of Israeli forces, respect for Lebanon’s sovereignty and the gradual return of Lebanese security forces across the country."
+    },
+    {
+      "id": "5297357",
+      "time": "2026-12-23 01:02:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "【應對厄爾尼諾 秘魯延長漁業和水產養殖業緊急狀態150天】秘魯生產部12月22日宣佈，自當天起將漁業和水產養殖業緊急狀態延長150天，以應對厄爾尼諾現象帶來的影響，繼續實施應急處置和經濟復甦措施，增強相關產業鏈抵禦風險的能力。秘魯自今年8月23日起對漁業和水產養殖業實施緊急狀態。秘魯國家厄爾尼諾現象多部門研究委員會目前仍維持沿岸厄爾尼諾現象預警，預計此次沿岸厄爾尼諾現象可能以前所未有的超強等級持續至2027年3月，於4月至5月減弱至強等級，並於7月至8月結束。（央視新聞）"
+    },
+    {
+      "id": "5297356",
+      "time": "2026-12-23 01:02:45",
+      "tags": [
+        "公司"
+      ],
+      "text": "SerpApi：谷歌的駁回通知涵蓋其第二次修訂訴狀中的所有主張。"
+    },
+    {
+      "id": "mkt:01a29eb3-936f-7ccf-8635-46666ce91d31",
+      "time": "2026-12-23 01:01:38",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Explosions heard in Ukrainian capital Kyiv】Multiple explosions were heard in Kyiv on Dec. 22 local time."
+    },
+    {
+      "id": "5297355",
+      "time": "2026-12-23 01:01:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "谷歌自願撤訴，放棄對SerpApi的訴訟。"
+    },
+    {
+      "id": "mkt:01a29eb2-fc01-7ccf-8635-3bb507b51d48",
+      "time": "2026-12-23 01:00:59",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "【NVIDIA Has Emergency Succession Plan, but Huang Says He Is Far From Stepping Down】NVIDIA CEO Jensen Huang said he recently worked with the board on an emergency succession plan that would establish an interim executive team to keep the company operating if it suddenly lost its CEO. The team would oversee sales, supply chain management and finance. Huang said he would not designate a successor to avoid internal competition, leaving the board to choose the best candidate from inside or outside the company. He said he has a long time before stepping down and cannot yet identify who would be best suited to lead NVIDIA over the next 10 to 20 years."
+    },
+    {
+      "id": "5297354",
+      "time": "2026-12-23 01:00:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "【夜盤期貨收盤】國際銅夜盤收跌0.32%，滬銅收跌0.72%，滬鋁收跌0.13%，滬鋅收漲0.40%，滬鉛收跌0.61%，滬鎳收跌0.38%，滬錫收漲0.15%。氧化鋁夜盤收跌1.04%，鋁合金收漲0.42%。不鏽鋼夜盤收跌0.22%。"
+    },
+    {
+      "id": "5297353",
+      "time": "2026-12-23 00:59:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "【烏克蘭首都基輔響起爆炸聲】當地時間12月22日，烏克蘭首都基輔市響起多次爆炸聲。(央視新聞)"
+    },
+    {
+      "id": "5297352",
+      "time": "2026-12-23 00:52:06",
+      "tags": [
+        "公司"
+      ],
+      "text": "【英偉達制定CEO應急繼任計劃，黃仁勳暗示離任尚早】英偉達執行長黃仁勳表示：“萬一我被公交車撞了——最近我感覺自己真的就像被撞了一樣——而公司並沒有設立臨時管理機構。因此，我最近與董事會合作，提出了一個新構想，叫作臨時首席運營團隊。”他在No Priors播客節目中解釋說，這個團隊能夠確保英偉達繼續執行其業務計劃，涵蓋銷售、供應鏈管理和財務等職能。黃仁勳暗示，自己卸任執行長的那一天可能還很遙遠。他說：“今天沒有人能夠確定多年以後，甚至僅僅幾年以後，誰會是最適合領導公司未來10至20年的執行長。”"
+    },
+    {
+      "id": "5297351",
+      "time": "2026-12-23 00:50:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "【秘魯普諾大區發生泥石流災害 已致23人死亡】當地時間12月21日23時左右，秘魯東南部普諾大區卡拉巴亞省聖加班區發生大規模泥石流災害。秘魯農業發展和灌溉部長馬爾科·維內利在新聞釋出會上報告稱，此次災害已造成23人死亡、38人受傷，5輛汽車被毀，其中包括兩輛長途客車。據悉，兩輛長途客車各載有40至45名乘客，受災人數或進一步增加。目前，受傷人員已被送往當地醫療機構救治，事發路段交通已中斷，現場救援工作仍在進行中。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a29ea8-648a-7ccf-8635-30d199a606c1",
+      "time": "2026-12-23 00:49:25",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O"
+      ],
+      "text": "U.S. Senator Lisa Blunt Rochester called on the FBI to seize devices belonging to NVIDIA CEO Jensen Huang."
+    },
+    {
+      "id": "mkt:01a29ea7-e514-7ccf-8635-2e008ae16913",
+      "time": "2026-12-23 00:48:52",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump said he told his son Eric that this was a great thing for future presidents, the White House and the country."
+    },
+    {
+      "id": "5297350",
+      "time": "2026-12-23 00:46:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，他曾向兒子埃裡克·特朗普建議，認為這對未來的總統、白宮和美國都將是一件好事。"
+    },
+    {
+      "id": "5297349",
+      "time": "2026-12-23 00:46:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參議員布倫特·羅切斯特要求聯邦調查局扣押英偉達黃仁勳的裝置。"
+    },
+    {
+      "id": "5297348",
+      "time": "2026-12-23 00:45:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，特朗普圖書館及博物館剛剛簽署合同，購買緊鄰白宮的美國紅十字會大樓。"
+    },
+    {
+      "id": "5297347",
+      "time": "2026-12-23 00:40:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "美銀執行長：該行在人工智慧相關交易中對交易對手保持“謹慎”。"
+    },
+    {
+      "id": "5297346",
+      "time": "2026-12-23 00:40:13",
+      "tags": [
+        "公司"
+      ],
+      "text": "美銀執行長：預計國會將在新一年提出更多質詢。該行在擴大資料中心業務方面“專注且積極”。"
+    },
+    {
+      "id": "5297345",
+      "time": "2026-12-23 00:38:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "馬斯克：特斯拉年產量從零增至200萬輛，SpaceX承擔了地球約90%的入軌載荷，並將很快實現每月超過200萬臺相控陣星鏈終端。"
+    },
+    {
+      "id": "5297344",
+      "time": "2026-12-23 00:37:16",
+      "tags": [
+        "公司"
+      ],
+      "text": "美銀執行長：儘管存在可負擔性問題，信貸質量仍保持穩健。"
+    },
+    {
+      "id": "5297343",
+      "time": "2026-12-23 00:35:31",
+      "tags": [
+        "公司"
+      ],
+      "text": "美銀執行長：紐約市以外市場的租金正趨於平穩。"
+    },
+    {
+      "id": "5297342",
+      "time": "2026-12-23 00:34:37",
+      "tags": [
+        "公司"
+      ],
+      "text": "美銀執行長：儘管受到人工智慧的影響，勞動力市場狀況依然良好。"
+    },
+    {
+      "id": "5297341",
+      "time": "2026-12-23 00:34:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "美銀執行長：建設性增長使經濟處於良好狀態。"
+    },
+    {
+      "id": "5297340",
+      "time": "2026-12-23 00:32:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "德國DAX 30指數初步收漲0.77%，報25986.27點。法國股指初步收漲0.7%，義大利股指初步收漲0.89%，英國股指初步收漲0.59%。"
+    },
+    {
+      "id": "5297339",
+      "time": "2026-12-23 00:32:01",
+      "tags": [
+        "宏觀",
+        "市場",
+        "國際"
+      ],
+      "text": "美國財政部拍賣六週期國債，得標利率4.22%，投標倍數2.76。拍賣52週期國債，得標利率4.515%，投標倍數3.25。"
+    },
+    {
+      "id": "5297338",
+      "time": "2026-12-23 00:20:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國上訴法院責令美國交通部重新審議2024年裡根國家機場部分航班分配決定。"
+    },
+    {
+      "id": "5297337",
+      "time": "2026-12-23 00:09:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "【深圳軌道交通11月客運量突破3億人次】近日，交通運輸部發布2026年11月城市軌道交通運營資料速報，深圳城市軌道交通11月客運量達到30162.3萬人次，進站量達17174.1萬人次，日均客運強度為每公里1.54萬人次。今年，軌道交通繼7月客運量突破3億，8月以3.192億人次首次登頂全國之後，深圳在非暑運月份再度站上3億客流臺階，與上海、北京共同組成城軌客運量“3億俱樂部”。（深圳新聞網）"
+    },
+    {
+      "id": "5297336",
+      "time": "2026-12-23 00:06:26",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【俄稱烏打擊扎波羅熱核電站千餘次】12月21日，俄羅斯國家原子能公司與國際原子能機構在加里寧格勒舉行新一輪會談。俄國家原子能公司執行長稱，過去8個月內，烏軍使用無人機和火炮對扎波羅熱核電站、廠區及埃涅爾戈達爾市發動了上千次打擊。同一天，烏克蘭總統澤連斯基稱，已批准新的對俄遠端打擊行動。（CCTV國際時訊）"
+    },
+    {
+      "id": "5297335",
+      "time": "2026-12-23 00:03:21",
+      "tags": [
+        "市場"
+      ],
+      "text": "【巴克萊調查：近四分之三投資者預計AI基礎設施支出將在2028年底前見頂】巴克萊的一項調查顯示，多數投資者預計，推動股市屢創新高、同時也不時引發市場劇烈波動的人工智慧(AI)支出熱潮將在2028年底前見頂。在接受調查的近300名投資者中，近四分之三預計AI基礎設施支出將在兩年內見頂，超過三分之一預計支出將在2027年底前達到峰值。處於AI熱潮核心的企業正斥巨資建設資料中心，但投資者對這些支出能夠帶來的回報存在分歧。由於擔憂建設進度延誤、晶片出口限制以及供應鏈出現融資壓力，費城半導體指數已較6月高點下跌逾30%。巴克萊調查顯示，約57%的受訪投資者預計AI基礎設施投資回報率將超過資本成本。逾40%的受訪者認為，需求和商業變現是盈利能力面臨的主要風險。“總體來看，投資者對AI基礎設施投資回報仍持建設性態度”，但“對這一投資週期的規模和可持續性持謹慎態度，”以William Thompson為首的分析師團隊寫道。"
+    },
+    {
+      "id": "5297334",
+      "time": "2026-12-23 00:02:55",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "俄羅斯天然氣工業股份公司表示，預計該集團2027年息稅折舊攤銷前利潤至少為3.5萬億盧布。2027年投資計劃為1.1萬億盧布。"
+    },
+    {
+      "id": "5297333",
+      "time": "2026-12-23 00:02:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "谷歌表示，2027款凱迪拉克Lyriq將成為首款搭載由Gemini支援的OnStar人工智慧助手的車型，2027年通用汽車旗下更多車型也將陸續配備該助手。"
+    },
+    {
+      "id": "5297332",
+      "time": "2026-12-23 00:02:22",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "美國財政部將招標發行900億美元四周期國庫券。"
+    },
+    {
+      "id": "5297331",
+      "time": "2026-12-23 00:02:06",
+      "tags": [
+        "公司"
+      ],
+      "text": "谷歌表示，通用汽車正利用谷歌雲和Gemini打造其新的車載OnStar助手。"
+    }
+  ]
+}
