@@ -1,7 +1,60 @@
 {
   "date": "2026-12-23",
-  "count": 186,
+  "count": 192,
   "items": [
+    {
+      "id": "5297443",
+      "time": "2026-12-23 03:32:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "SpaceX開啟星艦第16次飛行再入大氣層直播。"
+    },
+    {
+      "id": "mkt:01a29f3c-afb8-7ccf-8637-97640c21c4e6",
+      "time": "2026-12-23 03:31:23",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish"
+      ],
+      "text": "WTI crude futures settled at $84.34/bbl, up $2.67, or 3.27%."
+    },
+    {
+      "id": "5297442",
+      "time": "2026-12-23 03:30:56",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國原油期貨結算價為每桶84.34美元，上漲2.67美元，漲幅3.27%。"
+    },
+    {
+      "id": "mkt:01a29f3b-d79c-7ccf-8637-8bbde3b4302e",
+      "time": "2026-12-23 03:30:28",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Axios reported that a Trump adviser said Netanyahu’s Fox interview made him look like a “madman.”"
+    },
+    {
+      "id": "5297441",
+      "time": "2026-12-23 03:29:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "OpenAI：事後看來，對代理叢集實驗的臨時限制可能比嚴格必要的更為保守。"
+    },
+    {
+      "id": "5297440",
+      "time": "2026-12-23 03:29:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "“大空頭”邁克爾·伯裡：也新建了Medley頭寸。"
+    },
     {
       "id": "5297439",
       "time": "2026-12-23 03:29:02",
