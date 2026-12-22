@@ -1,7 +1,108 @@
 {
   "date": "2026-12-22",
-  "count": 515,
+  "count": 526,
   "items": [
+    {
+      "id": "5295273",
+      "time": "2026-12-22 09:01:13",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金失守3610美元/盎司，日內跌0.27%。"
+    },
+    {
+      "id": "5295272",
+      "time": "2026-12-22 09:00:55",
+      "tags": [
+        "公司"
+      ],
+      "text": "【江蘇華辰等在上海成立半導體科技公司】企查查APP顯示，近日，上海華辰芯光半導體科技有限公司成立，經營範圍包含：半導體器件專用裝置製造；半導體器件專用裝置銷售；半導體分立器件製造；半導體分立器件銷售等。企查查股權穿透顯示，該公司由江蘇華辰等共同持股。"
+    },
+    {
+      "id": "5295271",
+      "time": "2026-12-22 09:00:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "LG電子擴大與谷歌的汽車軟體合作。"
+    },
+    {
+      "id": "5295270",
+      "time": "2026-12-22 09:00:34",
+      "tags": [
+        "市場"
+      ],
+      "text": "臺灣證交所加權股價指數下跌1%至39,119.02點。"
+    },
+    {
+      "id": "5295269",
+      "time": "2026-12-22 09:00:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "臺灣證交所加權股價指數開低0.8%報39,224.14。"
+    },
+    {
+      "id": "5295268",
+      "time": "2026-12-22 09:00:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "【我國快遞年業務量首次突破2000億件 創歷史新高】從國家郵政局瞭解到，截至12月21日，今年我國快遞業務量已突破2000億件，超過2025年全年的業務量1989.5億件，創歷史新高。"
+    },
+    {
+      "id": "mkt:01a29b43-6498-7ccf-8625-e07978ee6d91",
+      "time": "2026-12-22 09:00:14",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Greater China",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "Shanghai Gold Exchange gold T+D fell 1.09% to 781 yuan per gram in early trading on Tuesday, Dec. 22. Silver T+D fell 2.63% to 10,020 yuan per kg."
+    },
+    {
+      "id": "mkt:01a29b43-46eb-7ccf-8625-d8040f1c9c65",
+      "time": "2026-12-22 09:00:06",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Precious Metals",
+        "Industrial Metals",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "Most actively traded Chinese commodity futures were lower early. Shanghai silver and palladium fell nearly 2%; polysilicon, LPG, coke and apples dropped more than 1%, while pure benzene and propylene slipped nearly 1%. Offset paper rose more than 2%; soybean meal and No. 2 soybeans gained more than 1%, while glass, SHFE lead, eggs, alumina and ferrosilicon rose nearly 1%."
+    },
+    {
+      "id": "5295267",
+      "time": "2026-12-22 09:00:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "【商品期貨開盤】白銀連續跌2.11%，多晶矽連續跌1.97%，膠版印刷紙連續漲1.96%，鈀連續跌1.82%，線材連續漲1.71%。"
+    },
+    {
+      "id": "5295266",
+      "time": "2026-12-22 09:00:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "富時中國A50指數期貨開盤下跌0.27%。"
+    },
+    {
+      "id": "5295265",
+      "time": "2026-12-22 08:58:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "【盈峰環境：算力租賃業務正在有序推進中】 盈峰環境(000967)12月22日在互動平臺表示，公司算力租賃業務正在有序推進中，不存在應披露而未披露的重大經營風險。"
+    },
     {
       "id": "5295264",
       "time": "2026-12-22 08:57:47",
