@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-23 02:44:16",
-  "count": 9602,
+  "updated": "2026-12-23 02:48:01",
+  "count": 9599,
   "items": [
+    {
+      "id": "mkt:01a29f11-9886-7ccf-8636-cb3707b0f3b5",
+      "time": "2026-12-23 02:44:19",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Serbian court orders up to 30 days’ detention for former PM Vucevic】A court in Novi Sad ordered former Serbian Prime Minister and Serbian Progressive Party deputy leader Milos Vucevic held for up to 30 days to prevent him from influencing witnesses, the court said on Dec. 22. Vucevic and eight others were arrested on Dec. 21 on suspicion of abuse of office, self-dealing, money laundering and tax evasion, the prosecutor’s office said."
+    },
     {
       "id": "5297399",
       "time": "2026-12-23 02:42:31",
@@ -85848,38 +85858,6 @@
         "觀點"
       ],
       "text": "摩根大通將瓦萊羅能源目標價從每股447.00美元下調至400.00美元，維持對瓦萊羅能源的增持評級。"
-    },
-    {
-      "id": "5282991",
-      "time": "2026-12-16 02:45:56",
-      "tags": [
-        "其他"
-      ],
-      "text": "惠譽：美伊緊張局勢緩和的時機和性質仍不確定。"
-    },
-    {
-      "id": "5282990",
-      "time": "2026-12-16 02:45:19",
-      "tags": [
-        "公司"
-      ],
-      "text": "檔案顯示，義大利將從2027年預算中取消對銀行和保險公司使用稅收優惠的限制，此前預計此舉將帶來超過10億歐元的額外收入。"
-    },
-    {
-      "id": "5282989",
-      "time": "2026-12-16 02:44:53",
-      "tags": [
-        "其他"
-      ],
-      "text": "加拿大總理卡尼：剛剛啟動了與巴西的自由貿易協定談判。"
-    },
-    {
-      "id": "5282988",
-      "time": "2026-12-16 02:44:41",
-      "tags": [
-        "其他"
-      ],
-      "text": "惠譽預計，在基準情景假設下，美伊緊張局勢緩和將在2027年減輕地緣政治壓力對全球信貸狀況的影響。"
     }
   ]
 }

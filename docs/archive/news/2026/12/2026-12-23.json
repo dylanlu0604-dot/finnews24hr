@@ -1,7 +1,17 @@
 {
   "date": "2026-12-23",
-  "count": 124,
+  "count": 125,
   "items": [
+    {
+      "id": "mkt:01a29f11-9886-7ccf-8636-cb3707b0f3b5",
+      "time": "2026-12-23 02:44:19",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Serbian court orders up to 30 days’ detention for former PM Vucevic】A court in Novi Sad ordered former Serbian Prime Minister and Serbian Progressive Party deputy leader Milos Vucevic held for up to 30 days to prevent him from influencing witnesses, the court said on Dec. 22. Vucevic and eight others were arrested on Dec. 21 on suspicion of abuse of office, self-dealing, money laundering and tax evasion, the prosecutor’s office said."
+    },
     {
       "id": "5297399",
       "time": "2026-12-23 02:42:31",
