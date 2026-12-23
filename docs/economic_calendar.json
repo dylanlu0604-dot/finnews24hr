@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 02:02:06",
+  "updated": "2026-12-24 02:05:49",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
@@ -7189,8 +7189,8 @@
               "importance": 1,
               "previous": "126",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "127",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179814",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -7305,8 +7305,8 @@
               "importance": 1,
               "previous": "612",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "614",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179813",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -23339,8 +23339,8 @@
       "importance": 1,
       "previous": "126",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "127",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179814",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -23455,8 +23455,8 @@
       "importance": 1,
       "previous": "612",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "614",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179813",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [

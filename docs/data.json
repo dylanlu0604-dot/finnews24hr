@@ -1,7 +1,149 @@
 {
-  "updated": "2026-12-24 02:01:59",
-  "count": 10127,
+  "updated": "2026-12-24 02:05:43",
+  "count": 10140,
   "items": [
+    {
+      "id": "mkt:01a2a414-0622-7ccf-864e-88a40c47cb7d",
+      "time": "2026-12-24 02:05:05",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "NVDA.O",
+        "Impact bullish"
+      ],
+      "text": "NVIDIA (NVDA.O) rose to an intraday high, up 3%."
+    },
+    {
+      "id": "mkt:01a2a412-e82c-7ccf-864e-81848ca76a85",
+      "time": "2026-12-24 02:03:51",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Alphabet",
+        "Market Themes",
+        "Magnificent 7",
+        "GOOG.O",
+        "Impact bearish"
+      ],
+      "text": "The U.S. Federal Trade Commission will require Google (GOOG.O) to pay a record $1 bln to settle allegations that it violated children’s privacy law."
+    },
+    {
+      "id": "mkt:01a2a412-531d-7ccf-864e-7ac7960e6e97",
+      "time": "2026-12-24 02:03:13",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "U.S. energy firms added rigs for a third straight week, Baker Hughes says."
+    },
+    {
+      "id": "5299314",
+      "time": "2026-12-24 02:03:09",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "貝克休斯：美國能源公司連續第三週增加鑽井平臺數量。"
+    },
+    {
+      "id": "mkt:01a2a412-45a2-7ccf-864e-733ca3dbb816",
+      "time": "2026-12-24 02:03:09",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "The U.S. total rig count was 614 for the week ended Dec. 25, up from 612 previously."
+    },
+    {
+      "id": "mkt:01a2a412-44d5-7ccf-864e-6fa1ba852bf5",
+      "time": "2026-12-24 02:03:09",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals"
+      ],
+      "text": "Access to the LBMA portal, including historical LBMA precious metals price data, has been temporarily suspended as a precaution."
+    },
+    {
+      "id": "mkt:01a2a412-4409-7ccf-864e-60fec7fa4711",
+      "time": "2026-12-24 02:03:09",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "U.S. natural gas rigs totaled 127 in the week ended Dec. 25, up from 126 previously."
+    },
+    {
+      "id": "mkt:01a2a412-41bc-7ccf-864e-5c4f2d5eea35",
+      "time": "2026-12-24 02:03:01",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals"
+      ],
+      "text": "The London Bullion Market Association is investigating suspicious activity affecting its website."
+    },
+    {
+      "id": "mkt:01a2a412-1172-7ccf-864e-50d791b7f745",
+      "time": "2026-12-24 02:02:38",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "WTI"
+      ],
+      "text": "U.S. oil rig count rose to 477 in the week ended Dec. 25, from 476 previously."
+    },
+    {
+      "id": "5299313",
+      "time": "2026-12-24 02:02:35",
+      "tags": [
+        "宏觀",
+        "市場",
+        "國際"
+      ],
+      "text": "美國財政部拍賣240億美元五年期通脹保值國債，得標利率2.712%，投標倍數2.62。"
+    },
+    {
+      "id": "5299312",
+      "time": "2026-12-24 02:02:20",
+      "tags": [
+        "公司",
+        "焦點",
+        "國際"
+      ],
+      "text": "美國聯邦貿易委員會將要求谷歌支付創紀錄的10億美元，以了結其違反兒童隱私法的指控，該指控稱谷歌預設向兒童開放其Gemini服務。"
+    },
+    {
+      "id": "5299311",
+      "time": "2026-12-24 02:01:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "貝克休斯：美國鑽井平臺總數為614臺。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612243962678028",
+      "time": "2026-12-24 02:01:30",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國至12月25日當週石油鑽井總數報477口，前值476口。"
+    },
     {
       "id": "mkt:01a2a410-7b38-7ccf-864e-4d16df9e50b8",
       "time": "2026-12-24 02:01:13",
