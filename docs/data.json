@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-24 02:24:22",
-  "count": 10148,
+  "updated": "2026-12-24 02:28:07",
+  "count": 10145,
   "items": [
+    {
+      "id": "mkt:01a2a426-49ed-7ccf-864e-ba45846bcf13",
+      "time": "2026-12-24 02:25:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Macron condemned Russia's attack on the International Committee of the Red Cross headquarters in central Kyiv."
+    },
     {
       "id": "5299323",
       "time": "2026-12-24 02:23:45",
@@ -73,6 +83,15 @@
       "tags": [
         "經濟數據",
         "美國"
+      ],
+      "text": "美聯儲週三隔夜逆回購協議（RRP）使用規模為14.15億美元。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612243962679858",
+      "time": "2026-12-24 02:16:25",
+      "tags": [
+        "央行",
+        "美聯儲"
       ],
       "text": "美聯儲週三隔夜逆回購協議（RRP）使用規模為14.15億美元。"
     },
@@ -90760,57 +90779,6 @@
         "其他"
       ],
       "text": "委內瑞拉臨時總統表示，該國在石油改革後已簽署91項油氣合同。"
-    },
-    {
-      "id": "5285183",
-      "time": "2026-12-17 02:27:59",
-      "tags": [
-        "其他"
-      ],
-      "text": "參議院民主黨領袖舒默：參議員Ron Wyden將擔任參議院財政委員會主席，參議員Mark Warner將擔任參議院情報特別委員會主席，參議員Sheldon Whitehouse將擔任參議院司法委員會主席。"
-    },
-    {
-      "id": "mkt:01a2801b-bd59-7449-b9c8-62207a20a561",
-      "time": "2026-12-17 02:27:11",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish",
-        "Brent"
-      ],
-      "text": "Venezuela’s interim president said the country has signed 91 oil and gas contracts following its oil-sector reform."
-    },
-    {
-      "id": "mkt:01a2801b-9ff5-7449-b9c8-58f5f42a03b5",
-      "time": "2026-12-17 02:27:03",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Market Regions",
-        "Emerging Markets",
-        "WTI",
-        "Brent"
-      ],
-      "text": "Venezuela's interim president says oil projects in the Orinoco Heavy Oil Belt will require about $7 billion in investment."
-    },
-    {
-      "id": "5285182",
-      "time": "2026-12-17 02:26:06",
-      "tags": [
-        "其他"
-      ],
-      "text": "舒默宣佈第120屆國會委員會主席人選。"
-    },
-    {
-      "id": "5285181",
-      "time": "2026-12-17 02:24:50",
-      "tags": [
-        "其他"
-      ],
-      "text": "舒默：參議員沃倫將擔任參議院銀行委員會主席。"
     }
   ]
 }

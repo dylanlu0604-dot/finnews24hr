@@ -1,7 +1,17 @@
 {
   "date": "2026-12-24",
-  "count": 174,
+  "count": 176,
   "items": [
+    {
+      "id": "mkt:01a2a426-49ed-7ccf-864e-ba45846bcf13",
+      "time": "2026-12-24 02:25:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Macron condemned Russia's attack on the International Committee of the Red Cross headquarters in central Kyiv."
+    },
     {
       "id": "5299323",
       "time": "2026-12-24 02:23:45",
@@ -66,6 +76,15 @@
         "國際"
       ],
       "text": "週三（12月23日），美聯儲隔夜逆回購協議（RRP）使用規模為14.15億美元（交易對手2家），上個交易日報2.62億美元。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612243962679858",
+      "time": "2026-12-24 02:16:25",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "美聯儲週三隔夜逆回購協議（RRP）使用規模為14.15億美元。"
     },
     {
       "id": "em:jjsj_mgsj:202612243962679858",
