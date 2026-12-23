@@ -1,7 +1,23 @@
 {
   "date": "2026-12-24",
-  "count": 163,
+  "count": 165,
   "items": [
+    {
+      "id": "mkt:01a2a41a-855e-7ccf-864e-9e7173dfe73f",
+      "time": "2026-12-24 02:12:10",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Peruvian President Keiko Fujimori will not attend the Shield of the Americas meeting."
+    },
+    {
+      "id": "5299318",
+      "time": "2026-12-24 02:10:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "秘魯總統藤森慶子稱，不會出席“美洲之盾”會議。"
+    },
     {
       "id": "mkt:01a2a417-bf42-7ccf-864e-94d355ac9867",
       "time": "2026-12-24 02:09:08",
