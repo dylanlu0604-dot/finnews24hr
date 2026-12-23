@@ -1,7 +1,1286 @@
 {
-  "updated": "2026-12-24 03:02:09",
-  "count": 10164,
+  "updated": "2026-12-24 06:24:44",
+  "count": 10112,
   "items": [
+    {
+      "id": "5299438",
+      "time": "2026-12-24 06:23:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：眾議院民主黨領袖傑弗里斯今天與美國總統特朗普通話，商議明年 1 月舉行面談。"
+    },
+    {
+      "id": "mkt:01a2a4fd-7924-7ccf-8651-61b33fa04be4",
+      "time": "2026-12-24 06:20:04",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "【Trump signs major farm bill allowing year-round E15 sales】The law allows nationwide, year-round sales of gasoline containing up to 15% ethanol, a boost for farm groups and biofuel producers. Refiners opposed the changes for months, seeking broader revisions to rules requiring them to blend rising volumes of ethanol and other alternative fuels."
+    },
+    {
+      "id": "5299437",
+      "time": "2026-12-24 06:18:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "標普道瓊斯指數公司正就道瓊斯伊斯蘭債券投資級精選10%上限指數總回報指數的潛在調整與市場參與者進行諮詢。"
+    },
+    {
+      "id": "5299436",
+      "time": "2026-12-24 06:18:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美CIA局長當眾手戳一美國高官胸口 揚言：我會毀了你】據Politico報道，美國中央情報局（CIA）局長拉特克利夫當地時間週二晚在位於佛州的特朗普海湖莊園內，與聯邦住房金融局局長、前代理國家情報總監普爾特發生激烈衝突。據知情人士描述，拉特克利夫突然衝進了房間——當時屋內正聚集著多位內閣高官、軍方人士以及海湖莊園的會員等約30人。據兩位知情者稱，當時動靜極大，整個房間裡的人都聽得清清楚楚。拉特克利夫當面質問普爾特，為何聲稱是自己撤銷了其安全許可，普爾特回應稱：“我說的是CIA撤的”。拉特克利夫還多次用手指戳普爾特胸口，並至少兩次威脅稱“我會毀了你”，隨後離開現場。一位高階情報官員透露，按照標準程式，當普爾特卸任代理國家情報總監職務時，其安全許可也將隨之失效。報道稱，這並非普爾特首次遭到特朗普政府其他官員當面質問，2025年9月，他也曾與財長貝森特發生激烈口角。貝森特聽說普爾特曾向特朗普說自己的壞話，隨後威脅要“狠狠揍他的臉”。"
+    },
+    {
+      "id": "mkt:01a2a4fb-454d-7ccf-8651-59d72caf9818",
+      "time": "2026-12-24 06:17:39",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "【CIA director jabs senior U.S. official in chest, threatens 'I'll destroy you'】CIA Director John Ratcliffe confronted Federal Housing Finance Agency Director Bill Pulte at Mar-a-Lago on Tuesday night, Politico reported, citing people familiar with the incident. In front of about 30 people, including cabinet officials and military personnel, Ratcliffe challenged Pulte over his claim that Ratcliffe had revoked his security clearance. Pulte said he had claimed the CIA revoked it. Ratcliffe repeatedly jabbed Pulte in the chest and threatened at least twice, 'I'll destroy you,' before leaving. A senior intelligence official said Pulte's clearance would have expired under standard procedures when he left the post of acting director of national intelligence. Pulte also had a heated exchange with Treasury Secretary Scott Bessent in September 2025, after Bessent heard he had spoken ill of him to President Donald Trump; Bessent threatened to punch him in the face, Politico reported."
+    },
+    {
+      "id": "em:jjsj_mgsj:202612243962705336",
+      "time": "2026-12-24 06:16:31",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "週四你需要知道的隔夜全球要聞：美股三大指數集體收漲 Anthropic漲超10%；俄羅斯國防部宣佈24日至26日特別軍事行動全線臨時停火；特斯拉首次向個人客戶交付Cybercab。"
+    },
+    {
+      "id": "5299435",
+      "time": "2026-12-24 06:15:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參議院Gallego喊話馬斯克：多張傳票來了。"
+    },
+    {
+      "id": "mkt:01a2a4f1-bc56-7ccf-8651-568b4c557376",
+      "time": "2026-12-24 06:07:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump: In addition to the farm bill, I signed an executive order directing a “comprehensive federal effort” to crack down on food stamp fraud."
+    },
+    {
+      "id": "mkt:01a2a4f1-b081-7ccf-8651-4f5386b992fb",
+      "time": "2026-12-24 06:07:12",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Under my administration, we will protect farmers, not fraudsters."
+    },
+    {
+      "id": "mkt:01a2a4f1-af24-7ccf-8651-4611baed990f",
+      "time": "2026-12-24 06:07:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said, “We no longer want to be fools. We have been fools for years.”"
+    },
+    {
+      "id": "mkt:01a2a4f1-ae4b-7ccf-8651-3945fdacc5be",
+      "time": "2026-12-24 06:07:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: Our military strength will deliver economic benefits to the American people."
+    },
+    {
+      "id": "5299434",
+      "time": "2026-12-24 06:06:22",
+      "tags": [
+        "市場"
+      ],
+      "text": "【鋼市冬儲轉向“風險共擔” 產業鏈聚焦明年需求兌現】年末冬儲視窗期來臨，相較往年，本輪冬儲落地偏晚、成交難以放量，鋼廠普遍採用點價、後結算等風險共擔方案，市場主動囤貨意願回落，價格博弈轉向按需定儲。伴隨成本偏強、需求減弱，近年來鋼企利潤持續承壓，煤鋼焦產業鏈傳統貿易環節的蓄水池功能逐步弱化，建材市場步入減量博弈新階段。企業及分析師普遍認為，今年冬儲規模大機率低於往年同期水平，難以走出趨勢性上漲行情，僅對現貨價格形成區間底部支撐，產業鏈博弈重心轉向明年一季度需求兌現。(證券時報)"
+    },
+    {
+      "id": "5299433",
+      "time": "2026-12-24 06:05:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "【估值迴歸擁擠度降溫 小微盤ETF份額逆市抬升】下半年以來，在部分賽道交易擁擠度較高的背景下，不少資金悄然轉向“低擁擠”領域。據證券時報記者統計，小微盤特徵顯著的36只中證1000、中證2000相關ETF下半年以來獲資金踴躍認購，其中35只實現份額增長，龍頭產品南方中證1000ETF份額更是大增逾293億份。近期，隨著微盤股估值水平明顯回落、機構“籌碼乾淨”優勢凸顯，多名公募人士均表達較為樂觀的後市展望。有分析指出，微盤股對流動性環境較為敏感，如果市場整體風險偏好逐步修復、成交環境趨於穩定，可能為小市值股票的價格表現提供一定支援。(證券時報)"
+    },
+    {
+      "id": "5299432",
+      "time": "2026-12-24 06:03:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普簽署美國農業法案，使其成為法律。"
+    },
+    {
+      "id": "5299431",
+      "time": "2026-12-24 06:02:08",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【美聯儲明年1月加息25個基點的機率為85%】據CME“美聯儲觀察”：美聯儲明年1月維持利率不變的機率為15%，加息25個基點的機率為85%。美聯儲到明年3月維持利率不變的機率為3.7%，累計加息25個基點的機率為32%，累計加息50個基點的機率為64.3%。"
+    },
+    {
+      "id": "5299430",
+      "time": "2026-12-24 05:59:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：各州必須核實食品券申領人的資格。"
+    },
+    {
+      "id": "5299429",
+      "time": "2026-12-24 05:58:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：將簽署行政令，開展專項行動打擊食品券欺詐。"
+    },
+    {
+      "id": "mkt:01a2a4e8-a4f6-7ccf-8651-36acee6cf4a1",
+      "time": "2026-12-24 05:57:19",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【OpenAI expands Canadian footprint】OpenAI plans to lease more than 8,000 square feet of office space in Toronto to expand its Canadian operations and hire local talent, people familiar with the matter said. The site search leaves open the possibility of further expansion. The company is hiring support engineers and risk management professionals in Toronto, according to its website."
+    },
+    {
+      "id": "mkt:01a2a4e6-0b9e-7ccf-8651-2c03e60b4a0a",
+      "time": "2026-12-24 05:54:28",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "Chip Wars",
+        "The Trump Trade",
+        "NVDA.O",
+        "Impact bearish"
+      ],
+      "text": "【Trump: Keep most advanced chips for U.S., export other high-quality chips globally】U.S. President Trump said the policy is to make chips in the United States, keep the most advanced chips, such as Blackwell, for domestic use and export other high-quality chips worldwide. He said he wants the world to rely on the United States, rather than other countries, for chipmaking."
+    },
+    {
+      "id": "5299428",
+      "time": "2026-12-24 05:52:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "Neuralink完成Link關鍵性研究的首例手術。"
+    },
+    {
+      "id": "5299427",
+      "time": "2026-12-24 05:51:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普： 我們的晶片政策很簡單。我們要在美國本土生產晶片，把Blackwell這類最尖端晶片留給自己，同時向全球各地出口其他非常優質的晶片。"
+    },
+    {
+      "id": "mkt:01a2a4e2-6904-7ccf-8651-25e3a412bdd5",
+      "time": "2026-12-24 05:50:30",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said he spoke today with Senate Democratic Leader Chuck Schumer and House Minority Leader Hakeem Jeffries."
+    },
+    {
+      "id": "mkt:01a2a4e1-ec52-7ccf-8651-1c1c1a86416e",
+      "time": "2026-12-24 05:49:58",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "U.S. President Trump: We shipped more oil out of the Strait of Hormuz last week than before the war."
+    },
+    {
+      "id": "mkt:01a2a4e0-bc28-7ccf-8651-144c2cee0cd5",
+      "time": "2026-12-24 05:48:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: We have not done what the previous administration did—give billions of dollars to people who already had a lot of money."
+    },
+    {
+      "id": "5299426",
+      "time": "2026-12-24 05:48:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：從霍爾木茲海峽運出的石油比戰前更多。"
+    },
+    {
+      "id": "mkt:01a2a4e0-50f7-7ccf-8651-0dae69be8822",
+      "time": "2026-12-24 05:48:13",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "Trump: If we are to protect other countries militarily, they must buy our products."
+    },
+    {
+      "id": "mkt:01a2a4df-e110-7ccf-8651-0320cc31661e",
+      "time": "2026-12-24 05:47:45",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump said he would work with Democrats and expected to accomplish a lot, adding that although he could veto everything they did, he did not want to."
+    },
+    {
+      "id": "mkt:01a2a4de-ddee-7ccf-8650-fa5f5f3a3cd7",
+      "time": "2026-12-24 05:46:38",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: We need to communicate better. If people knew what we had achieved over the past two years, we should have won the midterms with 90% of the vote."
+    },
+    {
+      "id": "5299425",
+      "time": "2026-12-24 05:46:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：我們出口的晶片規格會略低一些。"
+    },
+    {
+      "id": "5299424",
+      "time": "2026-12-24 05:44:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：今天剛與傑弗里斯交談過。"
+    },
+    {
+      "id": "5299423",
+      "time": "2026-12-24 05:44:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：我們正在擴大對農民的信貸，將農業貸款上限提高至100%，並在美國農業部內永久設立海鮮辦公室，這是非常新的舉措。等我完成這一切時，我們的國家將變得強大、自立，且完全不可阻擋。當然，我們現在就已經很強大了。"
+    },
+    {
+      "id": "mkt:01a2a4dc-2ffe-7ccf-8650-f4948c487af9",
+      "time": "2026-12-24 05:43:43",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "Trump said the U.S. is expanding credit to farmers by raising the agricultural loan guarantee limit to 100% and permanently establishing a seafood office within the USDA."
+    },
+    {
+      "id": "mkt:01a2a4d8-3341-7ccf-8650-ee04c8ffd08a",
+      "time": "2026-12-24 05:39:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said House Speaker Johnson and House Minority Leader Jeffries had both done an excellent job on passage of the farm bill."
+    },
+    {
+      "id": "5299422",
+      "time": "2026-12-24 05:37:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國擬建立針對外國製造電網裝置的審查機制】根據美國能源部透過電子郵件釋出的宣告，該部門提議制定一項規則，旨在“保護美國電力基礎設施免受外國威脅及供應鏈薄弱環節帶來的風險”。美國能源部表示，擬議規則旨在建立一套機制，以識別和審查涉及由對美國國家安全構成風險的外國實體生產的大容量電力系統（bulk-power system）電氣裝置的交易。"
+    },
+    {
+      "id": "mkt:01a2a4d6-a24e-7ccf-8650-e6b79260456f",
+      "time": "2026-12-24 05:37:39",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: I’m doing what no president has done in 40 years—getting a second farm bill passed."
+    },
+    {
+      "id": "5299421",
+      "time": "2026-12-24 05:37:07",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "特朗普：將出臺多項措施降低化肥成本。"
+    },
+    {
+      "id": "5299420",
+      "time": "2026-12-24 05:36:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，將降低化肥成本，並在美國生產化肥。"
+    },
+    {
+      "id": "mkt:01a2a4d5-86cb-7ccf-8650-df147ba03c66",
+      "time": "2026-12-24 05:36:26",
+      "tags": [
+        "MKT News",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100",
+        "Dow"
+      ],
+      "text": "President Trump said stocks rallied after Commerce Secretary Lutnick testified."
+    },
+    {
+      "id": "mkt:01a2a4d4-a7b3-7ccf-8650-d23c22746e9f",
+      "time": "2026-12-24 05:35:29",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "U.S. President Trump: Tariffs are making us rich."
+    },
+    {
+      "id": "5299419",
+      "time": "2026-12-24 05:32:49",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "特朗普：自盧特尼克作證以來，股市出現上漲。"
+    },
+    {
+      "id": "5299418",
+      "time": "2026-12-24 05:32:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普稱讚眾議院民主黨領袖傑弗里斯。"
+    },
+    {
+      "id": "mkt:01a2a4cd-cbae-7ccf-8650-c8357a72a514",
+      "time": "2026-12-24 05:27:59",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "U.S. President Trump: I hope Iran behaves. Otherwise, we’ll deal with them once and for all. They’re at the end of the line."
+    },
+    {
+      "id": "5299417",
+      "time": "2026-12-24 05:23:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：伊朗已處於“窮途末路”。"
+    },
+    {
+      "id": "5299416",
+      "time": "2026-12-24 05:23:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：希望伊朗能夠守規矩。"
+    },
+    {
+      "id": "5299415",
+      "time": "2026-12-24 05:15:58",
+      "tags": [
+        "市場"
+      ],
+      "text": "富時A50期指連續夜盤收漲0.3%，報12770點。"
+    },
+    {
+      "id": "mkt:01a2a4bf-2342-7ccf-8650-c1cf5a5a3db9",
+      "time": "2026-12-24 05:11:59",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "【OpenAI says it is slowing AI capability gains, calls for uniform limits】OpenAI founder Altman said AI models now outperform humans in several important areas, a qualitative shift that warrants U.S. federal attention. OpenAI said its safety commitment does not depend on whether or how governments regulate AI, and that it is sharply slowing model capability gains to focus on safety and security. The company proposed a federal regulator tasked with both risk mitigation and wider access to the technology, focused on a small number of frontier AI developers whose systems could pose catastrophic risks. It also called for uniform AI capability limits, mandatory safety assessments before companies exceed them, and authority to inspect relevant R&D; future limits on AI intelligence relative to humans to ensure people retain control; a unified national regulatory framework; and international AI safety standards."
+    },
+    {
+      "id": "5299414",
+      "time": "2026-12-24 05:11:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【烏拉圭將於2027年1月1日起對中國公民免籤】據烏拉圭政府23日發表宣告，從2027年1月1日起，對持有帶電子晶片普通護照、從該國5個主要口岸入境的中國公民實施免籤政策。根據宣告，從烏拉圭的卡拉斯科國際機場、拉古納-德爾紹斯國際機場、蒙得維的亞港、科洛尼亞-德爾薩克拉門託港和卡梅洛港入境、持有帶電子晶片普通護照的中國公民，可免簽入境停留最長90天，並可申請延長停留90天。宣告還說，該機制不適用於前往烏拉圭參加各類會議，或在烏拉圭居住、學習或工作的中國公民。上述人員仍需按規定辦理簽證。（新華社）"
+    },
+    {
+      "id": "5299413",
+      "time": "2026-12-24 05:11:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國能源部提議制定規則，以保護美國電力基礎設施。"
+    },
+    {
+      "id": "mkt:01a2a4bd-5bc4-7ccf-8650-ba12e25610fd",
+      "time": "2026-12-24 05:10:02",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bearish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Russian Defence Ministry: Russian forces are observing the ceasefire now in effect and will respond if they detect any Ukrainian violations."
+    },
+    {
+      "id": "5299412",
+      "time": "2026-12-24 05:09:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯國防部表示，其部隊正在遵守現已生效的停火，並承諾若發現烏克蘭方面違反停火，將作出回應。"
+    },
+    {
+      "id": "5299411",
+      "time": "2026-12-24 05:07:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "Freedom Holding Corp計劃部署432臺英偉達B300伺服器，並於2027年推出GPU雲服務。"
+    },
+    {
+      "id": "5299410",
+      "time": "2026-12-24 05:06:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "Freedom Holding Corp.披露計劃向英偉達下達4億美元裝置訂單，並在哈薩克建設人工智慧基礎設施。"
+    },
+    {
+      "id": "mkt:01a2a4b8-f4a1-7ccf-8650-b4d8ac695e77",
+      "time": "2026-12-24 05:05:14",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "WOLF.N",
+        "Impact bullish"
+      ],
+      "text": "An SEC filing shows Micron held a passive 9.6% stake in Wolfspeed as of Dec. 18, 2026."
+    },
+    {
+      "id": "5299409",
+      "time": "2026-12-24 05:04:20",
+      "tags": [
+        "市場"
+      ],
+      "text": "鈀金期貨日內漲3%，現報923.00美元/盎司。"
+    },
+    {
+      "id": "mkt:01a2a4b7-a970-7ccf-8650-ad34305a8ffa",
+      "time": "2026-12-24 05:03:49",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bearish",
+        "XAUUSD",
+        "DAX",
+        "Impact bullish"
+      ],
+      "text": "【Russian Defence Ministry announces temporary ceasefire across entire front line from 24th to 26th】Russian forces will observe a temporary ceasefire across the entire front line from midnight Moscow time on the 24th to midnight on the 26th, the Russian Defence Ministry said early on the 24th."
+    },
+    {
+      "id": "5299408",
+      "time": "2026-12-24 05:03:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國證券交易委員會檔案顯示，截至2026年12月18日，美光科技持有Wolfspeed Inc 9.6%的被動股權。"
+    },
+    {
+      "id": "mkt:01a2a4b7-46c0-7ccf-8650-a0b6910c2739",
+      "time": "2026-12-24 05:03:24",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "Dow",
+        "Impact bullish",
+        "S&P500",
+        "Nasdaq100"
+      ],
+      "text": "The Dow Jones Industrial Average rose 324.81 points, or 0.65%, to 50,106.04 on Wednesday, Dec. 23. The S&P 500 gained 60.36 points, or 0.82%, to 7,378.43, while the Nasdaq Composite advanced 282.98 points, or 1.14%, to 25,028.96."
+    },
+    {
+      "id": "5299407",
+      "time": "2026-12-24 05:03:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "【俄羅斯國防部宣佈24日至26日特別軍事行動全線臨時停火】俄羅斯國防部24日凌晨通報說，自莫斯科時間24日零時至26日零時，俄軍在特別軍事行動的整條交火線上實施臨時停火。(新華社)"
+    },
+    {
+      "id": "mkt:01a2a4b6-1112-7ccf-8650-9c5bf31088d5",
+      "time": "2026-12-24 05:02:04",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "OpenAI founder Altman proposed creating an agency to protect people from potentially severe AI-related harms and ensure access to the technology and its benefits."
+    },
+    {
+      "id": "5299406",
+      "time": "2026-12-24 05:02:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "ANTHROPIC股價收盤上漲11%，結束兩連跌。"
+    },
+    {
+      "id": "mkt:01a2a4b5-ffd7-7ccf-8650-94d4c0a861da",
+      "time": "2026-12-24 05:02:00",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "OpenAI founder Altman: A federal AI agency should set uniform capability limits for powerful AI systems and require safety justification for exceeding them."
+    },
+    {
+      "id": "mkt:01a2a4b5-eac3-7ccf-8650-8c8087615909",
+      "time": "2026-12-24 05:01:54",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "OpenAI founder Altman says the company has significantly slowed the pace of AI capability improvements to focus on safety and security."
+    },
+    {
+      "id": "5299405",
+      "time": "2026-12-24 05:01:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯和烏克蘭開始為期48小時的節日停火。"
+    },
+    {
+      "id": "5299404",
+      "time": "2026-12-24 05:01:44",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期金突破3640美元/盎司，日內漲0.91%。"
+    },
+    {
+      "id": "mkt:01a2a4b5-acd6-7ccf-8650-8176c600c1de",
+      "time": "2026-12-24 05:01:39",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Wall Street (US)",
+        "Star Stocks",
+        "NVIDIA",
+        "Market Themes",
+        "Magnificent 7",
+        "Dow",
+        "Impact bullish",
+        "S&P500",
+        "Nasdaq100"
+      ],
+      "text": "【U.S. stocks close higher; rare-earth shares plunge late】U.S. stocks closed higher Wednesday, with the Dow up 0.65%, the S&P 500 up 0.82% and the Nasdaq up 1.14%, preliminary data showed. NVIDIA rose 4.3%, CoreWeave gained 6.6% and Anthropic climbed 10.9%. Rare-earth shares slumped late; USA Rare Earth closed up 4.3% after rising more than 25% intraday. The Nasdaq Golden Dragon China Index fell 0.03%, while NIO dropped more than 4%."
+    },
+    {
+      "id": "mkt:01a2a4b4-f4b1-7ccf-8650-7e83db0615ce",
+      "time": "2026-12-24 05:00:51",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "OpenAI founder Altman said a federal AI agency should focus only on a handful of companies developing the most advanced AI systems."
+    },
+    {
+      "id": "5299403",
+      "time": "2026-12-24 05:00:48",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【美股收盤：三大股指集體收漲】道指漲0.65%，標普500指數漲0.82%，納指漲1.14%。Anthropic漲10.92%，超微電腦漲5.47%，Coherent Corp漲5.27%，BE漲5.03%。“七姐妹”方面：英偉達漲4.36%，特斯拉漲0.47%，微軟漲0.28%，蘋果漲0.26%，亞馬遜漲0.15%，谷歌跌0.18%，Meta Platforms跌0.25%。"
+    },
+    {
+      "id": "5299402",
+      "time": "2026-12-24 05:00:39",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "韓國央行：12月消費者對未來12個月的中位通脹預期為2.7%，11月為2.6%。"
+    },
+    {
+      "id": "5299401",
+      "time": "2026-12-24 05:00:29",
+      "tags": [
+        "資料",
+        "央行",
+        "國際"
+      ],
+      "text": "韓國央行：12月消費者信心指數為102.0，11月為103.1。"
+    },
+    {
+      "id": "mkt:01a2a4b4-4d1c-7ccf-8650-77007092a3fa",
+      "time": "2026-12-24 05:00:08",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "OpenAI founder Altman proposed a federal agency with a dual mandate to protect people from potential AI harms and ensure access to the technology."
+    },
+    {
+      "id": "mkt:01a2a4b4-4164-7ccf-8650-6f059da635a3",
+      "time": "2026-12-24 05:00:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's consumer confidence index fell to 102 in December from 103.1 previously."
+    },
+    {
+      "id": "5299400",
+      "time": "2026-12-24 05:00:03",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【納斯達克中國金龍指數收跌0.07%】中進醫療跌18.22%，XHG跌15.21%，FXHO跌9.05%，老虎證券跌8.43%，叮咚買菜跌6.13%。"
+    },
+    {
+      "id": "mkt:01a2a4b4-2a88-7ccf-8650-60f8724fc968",
+      "time": "2026-12-24 05:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "South Korea | Consumer Confidence Index (Dec) | actual 102 | previous 103.1"
+    },
+    {
+      "id": "5299399",
+      "time": "2026-12-24 04:59:57",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "OpenAI執行長薩姆·奧爾特曼：我們提出如下原則。\n1、該機構應只針對少數研發最先進人工智慧系統的企業，並且僅監管那些具備造成災難性傷害潛力的系統。\n2、為頂尖人工智慧系統設定統一的能力上限；若要突破上限，必須提交安全論證（評估維度可包含模型綜合智慧水平、特定能力指標、模型對齊可信度以及資料中心安全狀況）。機構有權對被監管企業的研發過程開展核查，並配套相應保障機制，保證評估人員客觀中立、可追責。\n3、長遠來看，我們認為該機構需要設定人工智慧相對人類的智慧上限，確保人類始終掌握未來的主導權（隨著人類能力提升，這類上限可逐步上調）。之所以傾向設立專門機構，是因為技術與基礎科學迭代速度極快，固定成文的立法很難形成長期有效的規則，當然其他立法路徑也具備可行性。\n4、我們堅定認為，全國統一框架優於各州各自為政。在缺少聯邦統一框架的情況下，鑑於當下的關鍵形勢，我們會繼續與加州及其他州溝通，制定可行方案，同時尊重聯邦政府對美國核心經濟領域以及國家安全事務的管轄權。\n5、這家聯邦機構最終應當牽頭制定國際標準，推動超級智慧的安全、可靠發展，讓其紅利廣泛普惠。"
+    },
+    {
+      "id": "5299398",
+      "time": "2026-12-24 04:58:34",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "OpenAI執行長薩姆·奧爾特曼： 隨著超級智慧問世，聯邦政府給出清晰指引，將惠及美國民眾以及整個行業。統一的安全標準尤其重要，能夠引導前沿領域的決策與風險管理，讓產業生態的執行更具可預期性。為此，我們提議設立一家聯邦機構，承擔雙重職責：保護民眾免受人工智慧可能帶來的重大傷害，同時確保世界各地的人們能夠充分獲取這項技術及其紅利。"
+    },
+    {
+      "id": "mkt:01a2a4b2-b6cf-7ccf-8650-5ad736618d1c",
+      "time": "2026-12-24 04:58:24",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "Altman said he firmly believes a national framework is preferable to a state-by-state approach."
+    },
+    {
+      "id": "5299397",
+      "time": "2026-12-24 04:58:13",
+      "tags": [
+        "公司"
+      ],
+      "text": "OpenAI執行長薩姆·奧爾特曼： OpenAI 的安全承諾並不取決於政府是否、以及如何監管人工智慧。我們主動大幅放緩能力迭代速度，優先聚焦安全保障。我們認為，無論是 OpenAI 還是整個行業，繼續研發更高智慧的模型，核心前提是其安全論證具備可信度。"
+    },
+    {
+      "id": "mkt:01a2a4b1-91ac-7ccf-8650-55c5dce5ae7f",
+      "time": "2026-12-24 04:57:09",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "OpenAI founder Altman: OpenAI's commitment to safety does not depend on whether or how governments regulate AI."
+    },
+    {
+      "id": "5299395",
+      "time": "2026-12-24 04:56:57",
+      "tags": [
+        "市場"
+      ],
+      "text": "【費城半導體指數日內漲2%】費城半導體指數日內漲2.01%，現報9856.90點。英偉達漲4.58%，博通漲2.88%，美光漲0.11%，英特爾漲2.61%，AMD漲2.99%，高通漲1.83%，臺積電漲0.83%，阿斯麥漲1.32%。"
+    },
+    {
+      "id": "5299394",
+      "time": "2026-12-24 04:56:30",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨白銀突破42美元/盎司，日內漲1.08%。"
+    },
+    {
+      "id": "mkt:01a2a4b0-eca8-7ccf-8650-48ef5137daa2",
+      "time": "2026-12-24 04:56:27",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals"
+      ],
+      "text": "Spot silver rises 1.02% to above $42/oz."
+    },
+    {
+      "id": "mkt:01a2a4b0-3941-7ccf-8650-41b25fdf950a",
+      "time": "2026-12-24 04:55:41",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Industrial Metals",
+        "USAR.O",
+        "Impact bearish",
+        "MP.N"
+      ],
+      "text": "U.S. rare-earth stocks fell sharply. USA Rare Earth (USAR.O) pared gains to 3%, while MP Materials (MP.N) turned lower."
+    },
+    {
+      "id": "5299393",
+      "time": "2026-12-24 04:55:01",
+      "tags": [
+        "市場"
+      ],
+      "text": "紐約期銀日內漲2%，現報42.17美元/盎司。"
+    },
+    {
+      "id": "5299392",
+      "time": "2026-12-24 04:53:39",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國稀土股漲幅大幅收窄。"
+    },
+    {
+      "id": "mkt:01a2a4ae-29ca-7ccf-8650-39a265d903a3",
+      "time": "2026-12-24 04:53:26",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "Nasdaq100",
+        "Impact bullish"
+      ],
+      "text": "The Nasdaq gained more than 1% late in the session."
+    },
+    {
+      "id": "5299391",
+      "time": "2026-12-24 04:52:36",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "納指漲1.00%，現報24993.909點；道指漲0.64%，現報50097.629點；標普500指數漲0.73%，現報7371.260點。"
+    },
+    {
+      "id": "5299390",
+      "time": "2026-12-24 04:46:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "【隨著剛果限制出口，嘉能可正研究建設鈷金屬冶煉廠】瑞士礦業巨頭嘉能可（Glencore）正計劃將其在剛果民主共和國（DRC）的穆坦達（Mutanda）礦現有的銅加工設施改造為獨立的鈷金屬冶煉廠，預計2028年產能可達2.8萬噸。這一戰略轉型旨在規避剛果（金）政府自2025年以來實施的嚴苛鈷出口配額與禁令，同時迎合特朗普政府重塑關鍵礦產供應鏈等政治訴求。該專案不僅契合剛果（金）總統齊塞克迪推動本土礦產增值的願景，更將直接填補美國本土缺乏鈷精煉產能的戰略空白。"
+    },
+    {
+      "id": "5299389",
+      "time": "2026-12-24 04:44:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【阿爾諾家族將以每股426歐元收購克里斯汀·迪奧剩餘股份】法國億萬富翁伯納德·阿爾諾（Bernard Arnault）家族計劃以每股426歐元的價格，收購其尚未持有的克里斯汀·迪奧（Christian Dior）剩餘股份。此舉旨在透過吸收合併控股公司Agache，簡化其對LVMH集團的控制架構。合併完成後，上市實體將直接持有LVMH 49.76%的股份和65.55%的投票權。此次要約不設強制擠出條款（Squeeze-out），少數股東可自主選擇保留股份。要約檔案預計於2027年1月提交法國金融市場管理局（AMF），並有望在第一季度正式啟動。"
+    },
+    {
+      "id": "mkt:01a2a4a3-e712-7ccf-8650-32cb2891b732",
+      "time": "2026-12-24 04:42:13",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【El Nifio intensifies, putting Peru’s power supply under pressure】Peru is bracing for severe impacts from an unusually strong El Nifio. Two landslides killed more than 70 people over the past week, while extreme heat drove electricity demand up 14% YoY, raising the risk of grid overload. The government will activate emergency power measures next January, allowing distributors to bring in generators and buy electricity. El Nifio has also disrupted fishing and damaged crops, pushing inflation to its highest since 2023; its impact is expected to worsen in Q1 2027. President Fujimori declared a state of emergency in parts of the country and declined an invitation to attend next week’s Shield of the Americas meeting in the United States."
+    },
+    {
+      "id": "mkt:01a2a4a3-2394-7ccf-8650-2874dd18f963",
+      "time": "2026-12-24 04:41:24",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "Treasury Yields",
+        "US10Y",
+        "Impact bearish",
+        "DXY"
+      ],
+      "text": "【MUFG: U.S. 2-year Bond yield may fall to 3.75% next year as Fed pivots to rate cuts】MUFG expects the Fed to pivot to rate cuts as financial conditions remain tight and growth slows, pushing U.S. Bond yields lower. Financial conditions may be tighter than the Fed expects, and markets’ pricing for two rate hikes next year may not be realized, the bank’s strategists said in a Tuesday report. The Fed may hike at least once in the first quarter before pivoting to cuts later in the year. MUFG forecasts the U.S. 2-year Bond yield at 3.75% and the 10-year yield at 4.375% by end-2027, contrary to expectations at most major Wall Street banks. Swaps markets still fully price in two hikes by next summer. MUFG said prolonged Fed tightening, combined with fading AI investment and stock-market wealth effects, could deepen the slowdown and force more aggressive easing than markets expect."
+    },
+    {
+      "id": "5299388",
+      "time": "2026-12-24 04:35:28",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）：12月22日當週，投機者所持CBOT玉米空頭頭寸創兩年新高。所持ICE棉花淨多頭頭寸創14周新高。所持橙汁淨空頭頭寸創一年新高。所持紐約可可淨空頭頭寸創兩個月新低。"
+    },
+    {
+      "id": "5299387",
+      "time": "2026-12-24 04:34:56",
+      "tags": [
+        "市場"
+      ],
+      "text": "現貨白銀日內漲1%，現報41.97美元/盎司。"
+    },
+    {
+      "id": "mkt:01a2a49c-b4e4-7ccf-8650-25c7f3c4bd1b",
+      "time": "2026-12-24 04:34:22",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "【Oil prices fall sharply on the 23rd】At settlement, February WTI crude futures fell $3.05 to $81.29 a barrel, down 3.62%, while February Brent crude futures dropped $3.25 to $90.65 a barrel, down 3.46%."
+    },
+    {
+      "id": "5299386",
+      "time": "2026-12-24 04:33:25",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金突破3620美元/盎司，日內漲0.58%。"
+    },
+    {
+      "id": "mkt:01a2a49b-5299-7ccf-8650-1c41c4d88663",
+      "time": "2026-12-24 04:32:51",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Afghanistan says it launched retaliatory airstrikes in Pakistan】Afghan forces launched retaliatory airstrikes late on the 23rd in North Waziristan, Khyber Pakhtunkhwa, in response to Pakistani military strikes on Barmal district in Afghanistan’s Paktika province, the Afghan Defense Ministry said. The ministry said the target was jointly used by Pakistani intelligence and Islamic State and held about 60 people, most of whom were killed or injured."
+    },
+    {
+      "id": "mkt:01a2a49a-0ee3-7ccf-8650-10ef8f7fb8f8",
+      "time": "2026-12-24 04:31:29",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish"
+      ],
+      "text": "CFTC: Oil speculators increased net long WTI positions by 14,900 contracts to 54,072 in the week ended Dec. 21."
+    },
+    {
+      "id": "mkt:01a2a499-d4f1-7ccf-8650-0f1793c782d9",
+      "time": "2026-12-24 04:31:14",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "The U.S. Commodity Futures Trading Commission said speculative net short positions in natural gas across four major NYMEX and ICE markets fell by 19,813 contracts to 252,431 in the week ended Dec. 21."
+    },
+    {
+      "id": "mkt:01a2a499-8a5b-7ccf-8650-046b688a5b9f",
+      "time": "2026-12-24 04:30:55",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Copper",
+        "Impact bullish"
+      ],
+      "text": "The CFTC said speculators’ net long position in COMEX copper rose by 1,844 contracts to 24,546 in the week ended Dec. 21."
+    },
+    {
+      "id": "mkt:01a2a499-43a1-7ccf-864f-f961d7e90321",
+      "time": "2026-12-24 04:30:37",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals"
+      ],
+      "text": "CFTC: Speculators cut net short positions in COMEX silver by 125 contracts to 4,343 in the week ended Dec. 21."
+    },
+    {
+      "id": "5299385",
+      "time": "2026-12-24 04:30:31",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會：截至12月21日當週，石油投機者將WTI淨多頭頭寸增加14,900份合約至54,072份。"
+    },
+    {
+      "id": "5299384",
+      "time": "2026-12-24 04:30:27",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月21日當週，COMEX白銀投機者將淨空頭頭寸削減125手至4343手。"
+    },
+    {
+      "id": "5299383",
+      "time": "2026-12-24 04:30:20",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月21日當週，COMEX黃金投機者淨多頭頭寸減少1,867手，至106,699手。"
+    },
+    {
+      "id": "5299382",
+      "time": "2026-12-24 04:30:13",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月21日當週，COMEX銅投機者淨多頭頭寸增加1,844份合約，至24,546份。"
+    },
+    {
+      "id": "5299381",
+      "time": "2026-12-24 04:30:05",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國商品期貨交易委員會：截至12月21日當週，紐約商品交易所和洲際交易所四大市場的天然氣投機者淨空頭頭寸減少19,813份合約，至252,431份合約。"
+    },
+    {
+      "id": "mkt:01a2a498-c511-7ccf-864f-f19da1245489",
+      "time": "2026-12-24 04:30:04",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "The U.S. Commodity Futures Trading Commission said speculators cut net long COMEX gold positions by 1,867 contracts to 106,699 in the week ended Dec. 21."
+    },
+    {
+      "id": "5299380",
+      "time": "2026-12-24 04:29:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "知名投資者Michael Burry做多博通股票及長期期權，稱其“正進入營收超高速增長階段”。"
+    },
+    {
+      "id": "mkt:01a2a497-a714-7ccf-864f-e9cbef285e5a",
+      "time": "2026-12-24 04:28:51",
+      "tags": [
+        "MKT News",
+        "AVGO.O",
+        "Impact bullish"
+      ],
+      "text": "Big Short investor Burry is long Broadcom shares and LEAPS, betting the company is entering a period of revenue hypergrowth."
+    },
+    {
+      "id": "mkt:01a2a496-e4d7-7ccf-864f-e52ea3f9b244",
+      "time": "2026-12-24 04:28:01",
+      "tags": [
+        "MKT News",
+        "DXY",
+        "Impact bullish",
+        "EURUSD",
+        "Impact bearish",
+        "USDJPY"
+      ],
+      "text": "【Dollar index rises on June 23】The dollar index, which measures the U.S. currency against six major peers, rose 0.24% to 106.37 at the New York close. The euro slipped to $1.07 from $1.07 and sterling to $1.27 from $1.28. The dollar rose to 161.86 yen from 161.67, 0.8658 Swiss francs from 0.8649 and C$1.44 from C$1.43. It edged up to 10.51 Swedish crowns from 10.51."
+    },
+    {
+      "id": "5299379",
+      "time": "2026-12-24 04:25:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "納斯達克指數期貨漲1.00%，現報28093.250點；道瓊斯指數期貨漲0.49%，現報50418.800點；標普500指數期貨漲0.64%，現報7430.560點。"
+    },
+    {
+      "id": "5299378",
+      "time": "2026-12-24 04:24:48",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【SpaceX稱曾對烏克蘭境內“星鏈”服務限速】當地時間12月23日，美國太空探索技術公司（SpaceX）在一份宣告中表示，在10月中旬獲悉其網路服務可能被用於無人機作戰後，該公司對烏克蘭境內的“星鏈”服務實施了限速。宣告表示，為了防止濫用，該公司將烏克蘭境內所有基於“星鏈”的通訊速度限制在每小時80英里。SpaceX還表示，根據其與美國空軍簽訂的合同，向烏克蘭提供的“星盾”服務，僅限用於陸地和海上行動，不得用於航空器。“星盾”由SpaceX研發，是“星鏈”系統的軍用版本，主要為美國政府和軍方服務。烏方10月起多次通報，搭載“星盾”終端的航空器時速一旦超過160公里就會遭遇“斷網”，導致烏軍多項任務中斷。SpaceX執行長馬斯克表示，“星盾”由美國政府控制，執行速度或用途的限制由美國軍方決定，最終取決於美國總統特朗普。特朗普則否認自己與限速有關。（央視新聞）"
+    },
+    {
+      "id": "5299377",
+      "time": "2026-12-24 04:24:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "【倫敦金銀市場協會調查其網站可疑活動 暫停歷史貴金屬價格資料訪問】倫敦金銀市場協會（LBMA）12月23日釋出通知稱，正在調查其網站遭遇的可疑活動。作為預防措施，協會已暫時暫停LBMA入口網站訪問，包括歷史貴金屬價格資料服務，目前正努力在確保安全的前提下儘快恢復服務。此外，該協會還提醒會員警惕釣魚郵件。"
+    },
+    {
+      "id": "mkt:01a2a493-c194-7ccf-864f-daefa2f88dde",
+      "time": "2026-12-24 04:24:35",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD"
+      ],
+      "text": "【LBMA investigates suspicious website activity, suspends access to historical precious metals price data】LBMA said on Dec. 23 it was investigating suspicious activity on its website and had temporarily suspended access to its portal, including historical precious metals price data, as a precaution. It is working to restore services securely and warned members about phishing emails."
+    },
+    {
+      "id": "5299376",
+      "time": "2026-12-24 04:20:28",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美元指數23日上漲】美元指數23日上漲。衡量美元對六種主要貨幣的美元指數當天上漲0.24%，在匯市尾市收於106.37。截至紐約匯市尾市，1歐元兌換1.07美元，低於前一交易日的1.07美元；1英鎊兌換1.27美元，低於前一交易日的1.28美元。1美元兌換161.86日元，高於前一交易日的161.67日元；1美元兌換0.8658瑞士法郎，高於前一交易日的0.8649瑞士法郎；1美元兌換1.44加元，高於前一交易日的1.43加元；1美元兌換10.51瑞典克朗，高於前一交易日的10.51瑞典克朗。(新華社)"
+    },
+    {
+      "id": "5299375",
+      "time": "2026-12-24 04:17:27",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期銀突破42美元/盎司，日內漲1.61%。"
+    },
+    {
+      "id": "5299374",
+      "time": "2026-12-24 04:16:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "【聯大任命波拉德為代理秘書長】當地時間12月23日下午，北京時間今天（12月24日）凌晨，第81屆聯合國大會透過決議，任命凱瑟琳·波拉德為聯合國代理秘書長，任期2027年1月1日至2月28日。決議強調，遴選和任命下一任秘書長的程式將繼續進行。安理會12月21日透過決議，建議聯大任命波拉德為聯合國代理秘書長，同時明確不考慮任命代理秘書長為下一任聯合國秘書長。（CCTV國際時訊）"
+    },
+    {
+      "id": "5299373",
+      "time": "2026-12-24 04:16:11",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期金突破3630美元/盎司，日內漲0.63%。"
+    },
+    {
+      "id": "5299372",
+      "time": "2026-12-24 04:15:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "納斯達克100指數漲幅擴大至1%。"
+    },
+    {
+      "id": "5299371",
+      "time": "2026-12-24 04:06:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "【阿富汗稱對巴基斯坦實施報復性空襲】阿富汗國防部24日凌晨在社交媒體發文說，為回應巴基斯坦軍方對阿富汗帕克提卡省巴爾馬爾地區的轟炸，阿富汗軍方23日晚對巴基斯坦開伯爾－普什圖省北瓦濟里斯坦地區發動報復性空襲，有人員在空襲中傷亡。（新華社）"
+    },
+    {
+      "id": "5299370",
+      "time": "2026-12-24 04:06:16",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "烏拉圭央行將基準利率上調25個基點，由6%升至6.25%。"
+    },
+    {
+      "id": "5299369",
+      "time": "2026-12-24 04:03:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國農業部：2026年12月1日，美國生豬存欄量為去年同期的101%（貿易預估為98.9%）。"
+    },
+    {
+      "id": "5299368",
+      "time": "2026-12-24 04:00:18",
+      "tags": [
+        "公司"
+      ],
+      "text": "【金州勇士隊母公司股權掛牌出售 估值約達110億美元】金州集團（Golden State Group）一筆7%的有限合夥權益據悉正以約7億美元的價格對外出售。金州集團旗下擁有NBA金州勇士隊、WNBA瓦爾基里隊，以及兩支球隊的主場場館大通中心。本次出售完成後，負債約10億美元的金州集團整體估值約為110億美元。"
+    },
+    {
+      "id": "5299367",
+      "time": "2026-12-24 04:00:12",
+      "tags": [
+        "市場"
+      ],
+      "text": "【芝加哥大豆期貨漲約1.4%，豆粕漲1.6%】週三（12月23日）紐約尾盤，彭博穀物分類指數漲1.1%，報29.2905點。CBOT玉米期貨漲1.02%，報4.4725美元/蒲式耳。CBOT小麥期貨漲1.1%，報5.5350美元/蒲式耳。CBOT大豆期貨漲1.38%，報12.84美元/蒲式耳，幾乎全天處於上漲狀態，亞太早盤以來持穩於12.70美元附近、北京時間23:23短暫微幅轉跌，隨後持續上漲；豆粕期貨漲1.61%，豆油期貨漲0.09%。"
+    },
+    {
+      "id": "5299366",
+      "time": "2026-12-24 03:50:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特主導的聯軍表示，已攔截並摧毀葉門胡塞武裝向利雅得地區發射的4架無人機。"
+    },
+    {
+      "id": "5299365",
+      "time": "2026-12-24 03:40:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿富汗國防部稱，據報道，事發地點在場人員大多死傷。"
+    },
+    {
+      "id": "5299364",
+      "time": "2026-12-24 03:39:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿富汗國防部：該據點內有約60名巴基斯坦情報人員、武裝分子以及其他組織成員。"
+    },
+    {
+      "id": "5299363",
+      "time": "2026-12-24 03:38:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿富汗國防部：其部隊在巴基斯坦開伯爾-普赫圖赫瓦省對巴基斯坦情報機構及相關組織實施空襲。"
+    },
+    {
+      "id": "5299362",
+      "time": "2026-12-24 03:30:59",
+      "tags": [
+        "市場"
+      ],
+      "text": "WTI 2月原油期貨收報81.29美元/桶。NYMEX 1月天然氣期貨收報3.5430美元/百萬英熱單位。NYMEX 1月汽油期貨收報2.4771美元/加侖，NYMEX 1月取暖油期貨收報3.2865美元/加侖。"
+    },
+    {
+      "id": "5299361",
+      "time": "2026-12-24 03:27:41",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【橡樹資本正為史上最大規模的垃圾債“到期牆”做準備】橡樹資本管理公司（Oaktree Capital Management）表示，隨著1.7萬億美元債務到期且融資成本居高不下，美國垃圾級評級企業在未來三年將面臨日益加劇的壓力。該公司機會主義信貸策略聯席主管Jared Parker表示，“我們將看到違約率的上升”，並且“我認為我們將看到更多的破產”，原因就是有大量債務到期。陷入困境的企業已著手削減債務並重組資產負債表，但隨著借貸成本持續高企，“報應現在已至”。"
+    },
+    {
+      "id": "5299360",
+      "time": "2026-12-24 03:26:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：美國總統特朗普表示，他已要求俄方在聖誕節前不要升級衝突。"
+    },
+    {
+      "id": "5299359",
+      "time": "2026-12-24 03:25:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：烏克蘭總統澤連斯基表示，美國總統特朗普承諾加快向烏克蘭交付愛國者攔截導彈。"
+    },
+    {
+      "id": "5299358",
+      "time": "2026-12-24 03:24:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：烏克蘭總統澤連斯基表示，烏克蘭已向特朗普政府提議將烏俄停火延長至1月8日之後。"
+    },
+    {
+      "id": "5299357",
+      "time": "2026-12-24 03:22:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "【澤連斯基稱烏方將採取一切必要措施確保停火】烏克蘭總統澤連斯基當地時間23日表示，烏俄第一階段停火預計於基輔時間當天23時開始實施。停火計劃分為三個階段，分別安排在歲末年初不同時間，每個階段持續48小時，總計144小時。澤連斯基表示，烏克蘭準備採取一切必要措施確保停火。如果俄羅斯方面違反停火安排，烏方將採取對等回應。澤連斯基還表示，烏方希望近期按照此前達成的安排推進新一輪戰俘交換，目前相關準備工作正在進行。（央視新聞）"
+    },
+    {
+      "id": "5299356",
+      "time": "2026-12-24 03:13:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國耐用品製造業增長範圍擴大至49個州 創有記錄以來最高】過去一年，美國耐用品製造業的增長勢頭幾乎遍及所有州，凸顯人工智慧(AI)投資和國防生產帶來的經濟收益惠及全美各地。美國經濟分析局週三公佈的資料顯示，在截至9月底的四個季度，美國50個州中有49個州的耐用品製造業增加值實現增長，為有資料記錄以來最多。肯塔基州是唯一未實現增長的州。在美國經歷史上最大規模投資熱潮之一的背景下，上述資料揭示了全美各地製造商從AI和國防領域受益的程度。經濟學家預計，這輪投資熱潮在2027年仍將是推動經濟增長的關鍵動力。美國經濟分析局的資料顯示，愛達荷州和康涅狄格州從各自的耐用品製造業獲得的提振最大。從全美來看，耐用品製造業中增長最快的是機械製造業，以及涵蓋航空航天產品和船舶製造的運輸裝置製造細分行業。"
+    },
+    {
+      "id": "5299355",
+      "time": "2026-12-24 03:05:43",
+      "tags": [
+        "市場"
+      ],
+      "text": "在岸人民幣兌美元（CNY）北京時間03:00收報6.7040元，較週二夜盤收盤漲39點。成交量352.66億美元。"
+    },
+    {
+      "id": "5299354",
+      "time": "2026-12-24 03:05:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理辦公室：以色列總理艾森科特今晚首次與英國首相伯納姆通話。通話中，艾森科特強調了以色列與英國戰略關係的重要性，並表示他打算致力於深化和加強這一關係。"
+    },
+    {
+      "id": "5299353",
+      "time": "2026-12-24 03:03:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：日產與本田將重啟投資談判。"
+    },
+    {
+      "id": "5299352",
+      "time": "2026-12-24 03:02:21",
+      "tags": [
+        "觀點",
+        "國際"
+      ],
+      "text": "Payward與花旗合作，簡化美國Krak客戶的資金轉移流程。"
+    },
+    {
+      "id": "5299351",
+      "time": "2026-12-24 03:02:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "【聯合國：今年約旦河西岸以色列定居者發動襲擊數量創新高】當地時間23日，聯合國人道主義事務協調廳公佈的資料顯示，今年以色列定居者在約旦河西岸發動的針對巴勒斯坦人襲擊數量達到歷史新高。截至上週，該機構已記錄到超過2650起由定居者發動的、造成人員傷亡或財產損失的襲擊事件，為自約二十年前開始記錄以來最高值。（央視新聞）"
+    },
+    {
+      "id": "5299350",
+      "time": "2026-12-24 03:01:45",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "【塞爾維亞央行前行長紹什基奇被提名為總理候選人】當地時間12月23日，塞爾維亞代總統丘皮奇提名塞國家銀行前行長德揚·紹什基奇為總理候選人。（央視新聞）"
+    },
     {
       "id": "5299349",
       "time": "2026-12-24 03:00:03",
@@ -89213,1734 +90492,6 @@
         "國際"
       ],
       "text": "【美韓將公佈戰時指揮權移交目標年份】美韓聯合宣告稱，美國與韓國預計將在 2027 年初於美國舉辦的第 58 屆安保協商會議上，公佈戰時作戰指揮權移交的目標年份。美國戰爭部長皮特·赫格塞斯與韓國國防部長姜信哲於 12 月 15 日在五角大樓會面，就朝鮮半島安全域性勢與地區形勢交換意見。雙方重申共同承諾，確保同盟能夠應對當前各類威脅，並計劃繼續推進同盟現代化相關討論。"
-    },
-    {
-      "id": "5285340",
-      "time": "2026-12-17 06:22:56",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：伊朗實際上已經“死亡”。"
-    },
-    {
-      "id": "5285339",
-      "time": "2026-12-17 06:19:43",
-      "tags": [
-        "國際"
-      ],
-      "text": "【以軍誤擊致在敘維和人員傷亡 聯合國發聲、敘利亞譴責】當地時間12月16日，以軍在敘利亞南部開展軍事行動期間，一枚炮彈誤擊聯合國脫離接觸觀察員部隊一處設施，造成維和人員傷亡。以方稱對此“深表遺憾”，並已成立調查委員會；聯合國方面稱已獲悉相關事件；敘利亞方面則予以強烈譴責。聯合國秘書長古特雷斯16日對此次事件表示“深切悲痛”，向遇難者家屬致以誠摯慰問，並祝願傷者早日康復。古特雷斯還稱，另有12名尼泊爾籍維和人員在這次襲擊中受傷。敘利亞過渡政府外交部16日發表宣告，強烈譴責以軍襲擊敘南部赫爾蒙山附近聯合國脫離接觸觀察員部隊一處設施。（央視新聞）"
-    },
-    {
-      "id": "5285338",
-      "time": "2026-12-17 06:18:36",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國國土安全部和司法部就休斯頓禁止配合移民與海關執法局一事提起訴訟。"
-    },
-    {
-      "id": "5285337",
-      "time": "2026-12-17 06:16:02",
-      "tags": [
-        "其他"
-      ],
-      "text": "Meta首席AI官Alexandr Wang：Muse Video 2 和 Muse Image 2 今日起在 Muse 中逐步推出。同時將為 Instagram、Edits 和 WhatsApp 的新功能提供支援。Muse現已成為頂級創作助手。"
-    },
-    {
-      "id": "em:qqyh_mlc:202612173957279881",
-      "time": "2026-12-17 06:15:22",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "【美聯儲明年1月加息25個基點的機率為80.4%】據CME“美聯儲觀察”：美聯儲明年1月維持利率不變的機率為19.6%，加息25個基點的機率為80.4%。美聯儲到明年3月維持利率不變的機率為6.6%，累計加息25個基點的機率為40.2%，累計加息50個基點的機率為53.2%。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612173957279881",
-      "time": "2026-12-17 06:15:22",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "【美聯儲明年1月加息25個基點的機率為80.4%】據CME“美聯儲觀察”：美聯儲明年1月維持利率不變的機率為19.6%，加息25個基點的機率為80.4%。美聯儲到明年3月維持利率不變的機率為6.6%，累計加息25個基點的機率為40.2%，累計加息50個基點的機率為53.2%。"
-    },
-    {
-      "id": "5285336",
-      "time": "2026-12-17 06:13:45",
-      "tags": [
-        "央行",
-        "焦點",
-        "國際"
-      ],
-      "text": "【德科斯正式獲任歐洲央行新任行長】當地時間12月16日，歐盟領導人在布魯塞爾舉行的歐洲理事會會議上正式任命西班牙經濟學家巴勃羅·埃爾南德斯·德科斯為歐洲中央銀行下一任行長，任期八年，不可連任。他將於2027年2月8日接替現任行長克里斯蒂娜·拉加德。（央視新聞）"
-    },
-    {
-      "id": "5285335",
-      "time": "2026-12-17 06:13:16",
-      "tags": [
-        "其他"
-      ],
-      "text": "國際貨幣基金組織（IMF）的審查結果允許向獅子山撥付約7690萬美元。"
-    },
-    {
-      "id": "5285334",
-      "time": "2026-12-17 06:12:43",
-      "tags": [
-        "其他"
-      ],
-      "text": "國際貨幣基金組織完成對獅子山的擴充套件信貸安排和韌性及可持續性融資工具審查。"
-    },
-    {
-      "id": "5285333",
-      "time": "2026-12-17 06:12:05",
-      "tags": [
-        "其他"
-      ],
-      "text": "SpaceXSI：期待與提案起草方以及國會開展合作。歡迎委員會的人工智慧提案，將其作為討論起點。"
-    },
-    {
-      "id": "5285332",
-      "time": "2026-12-17 06:10:00",
-      "tags": [
-        "國際"
-      ],
-      "text": "加拿大總理卡尼：儘管受美國關稅影響較大的行業面臨壓力，但自去年年初以來，加拿大私營部門新增就業超過25萬個，遠高於美國水平。此外，加拿大失業率已降至兩年來的最低水平。"
-    },
-    {
-      "id": "5285331",
-      "time": "2026-12-17 06:07:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙烏地阿拉伯吉贊一座發電廠遭襲，未造成人員傷亡，襲擊導致吉贊地區部分使用者停電。"
-    },
-    {
-      "id": "5285330",
-      "time": "2026-12-17 06:07:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "加拿大總理卡尼：團結並非整齊劃一。我們是一個多元化的國家，這種多樣性值得培育與尊重，是我們的優勢所在。將我們凝聚在一起的是共同的責任感。"
-    },
-    {
-      "id": "5285329",
-      "time": "2026-12-17 06:07:01",
-      "tags": [
-        "國際"
-      ],
-      "text": "加拿大總理卡尼：國防與安全領域的諸多事務將高度依賴太空衛星。因此，是繼續依賴美國的Starlink和Starshield系統，還是尋求多元化並尋找合作伙伴？我們的戰略正是後者。韓國、歐洲及其他國家也在採取同樣的做法。"
-    },
-    {
-      "id": "5285328",
-      "time": "2026-12-17 06:04:51",
-      "tags": [
-        "公司"
-      ],
-      "text": "【協鑫集團董事長助理釋出多張照片，顯示朱共山在車間調研】12月17日訊息，協鑫集團董事長助理王根榮今日凌晨釋出多張照片，照片顯示董事長朱共山正在車間調研。12月15日晚，“協鑫系”兩家上市公司協鑫整合、協鑫能科雙雙公告，因涉嫌資訊披露違法違規，證監會對協鑫集團及實控人朱共山進行立案調查。隨後有市場傳聞稱朱共山被帶走。（新浪科技）"
-    },
-    {
-      "id": "em:qqyh_mlc:202612173957277351",
-      "time": "2026-12-17 06:03:35",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "週四你需要知道的隔夜全球要聞：貝森特談近期美國股市下跌原因，週三美科技股大漲，SpaceX與博通將合作開發自研AI晶片，蘋果縮減Vision Pro銷售。"
-    },
-    {
-      "id": "5285327",
-      "time": "2026-12-17 06:02:34",
-      "tags": [
-        "其他"
-      ],
-      "text": "Meta推出Muse Video 2和Muse Image 2模型。"
-    },
-    {
-      "id": "5285326",
-      "time": "2026-12-17 05:58:32",
-      "tags": [
-        "公司"
-      ],
-      "text": "谷歌在危機工具中新增疫情應急韌性相關功能。"
-    },
-    {
-      "id": "5285325",
-      "time": "2026-12-17 05:53:13",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "歐盟領導人任命西班牙的巴勃羅·埃爾南德斯·德科斯為歐洲央行行長，將於2月接替克里斯蒂娜·拉加德。"
-    },
-    {
-      "id": "5285324",
-      "time": "2026-12-17 05:48:37",
-      "tags": [
-        "國際"
-      ],
-      "text": "截至12月15日當週，美國貨幣市場基金資產減少576.3億美元。"
-    },
-    {
-      "id": "5285323",
-      "time": "2026-12-17 05:48:20",
-      "tags": [
-        "其他"
-      ],
-      "text": "紐西蘭元在第三季度GDP不及預期後跌幅擴大。"
-    },
-    {
-      "id": "5285322",
-      "time": "2026-12-17 05:45:20",
-      "tags": [
-        "其他"
-      ],
-      "text": "紐西蘭第三季度GDP環比增長0.3%；預估0.5%。"
-    },
-    {
-      "id": "5285321",
-      "time": "2026-12-17 05:37:30",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列國防部長利伯曼與美國國防部長赫格塞思就伊朗威脅及地區穩定問題舉行會談，雙方同意近期會面。"
-    },
-    {
-      "id": "5285320",
-      "time": "2026-12-17 05:34:24",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國情報評估顯示，真主黨正準備在未來幾天內發動大規模行動。"
-    },
-    {
-      "id": "5285319",
-      "time": "2026-12-17 05:17:40",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國紐約州總檢察長就英偉達及黃仁勳醜聞展開調查。"
-    },
-    {
-      "id": "5285318",
-      "time": "2026-12-17 05:17:06",
-      "tags": [
-        "其他"
-      ],
-      "text": "【SpaceX正與博通合作開發自研AI晶片】SpaceX正與博通合作開發自研人工智慧(AI)晶片，SpaceX計劃最早於2028年年中推出這款晶片。SpaceX和博通也可能要到2029年才能完成可交付製造的晶片設計。此前，馬斯克稱Terafab工廠最終有望造出全球最好的晶片。"
-    },
-    {
-      "id": "5285317",
-      "time": "2026-12-17 05:16:08",
-      "tags": [
-        "其他",
-        "焦點"
-      ],
-      "text": "OpenAI最新一輪融資仍未完成。"
-    },
-    {
-      "id": "5285316",
-      "time": "2026-12-17 05:07:25",
-      "tags": [
-        "其他"
-      ],
-      "text": "SpaceX計劃最早於2028年年中生產晶片。"
-    },
-    {
-      "id": "5285315",
-      "time": "2026-12-17 05:07:09",
-      "tags": [
-        "市場"
-      ],
-      "text": "怡安客戶三季度網路保險理賠申請同比增加50%。怡安網路安全業務負責人預計，隨著理賠量上升，疊加AI輔助駭客攻擊等因素，2027年保費將上漲。"
-    },
-    {
-      "id": "5285314",
-      "time": "2026-12-17 05:06:02",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "特朗普媒體與科技集團與TAE Technologies完成合並。"
-    },
-    {
-      "id": "5285313",
-      "time": "2026-12-17 05:02:15",
-      "tags": [
-        "市場"
-      ],
-      "text": "輝瑞股價兩日下跌8.9%，創2020年3月以來最大跌幅。"
-    },
-    {
-      "id": "5285312",
-      "time": "2026-12-17 05:02:09",
-      "tags": [
-        "其他"
-      ],
-      "text": "Meta尚未敲定月度token配額。"
-    },
-    {
-      "id": "5285311",
-      "time": "2026-12-17 05:00:53",
-      "tags": [
-        "市場"
-      ],
-      "text": "費城半導體指數上漲6%，創三週多來最大漲幅。"
-    },
-    {
-      "id": "5285310",
-      "time": "2026-12-17 05:00:48",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "【美股收盤：三大股指集體收漲】道指漲0.42%，標普500指數漲1.16%，納指漲1.37%。捷普漲20.88%，CoreWeave漲14.29%，Ciena科技漲13.64%，Everpure漲11.96%，閃迪漲11.87%，希捷漲11.14%。“七姐妹”方面：英偉達漲3.41%，Meta Platforms漲3.11%，谷歌漲1.16%，微軟跌0.07%，蘋果跌0.31%，亞馬遜跌0.35%，特斯拉跌0.76%。"
-    },
-    {
-      "id": "5285309",
-      "time": "2026-12-17 05:00:47",
-      "tags": [
-        "其他"
-      ],
-      "text": "Meta將於1月推出AI token額度預算機制。"
-    },
-    {
-      "id": "5285308",
-      "time": "2026-12-17 05:00:02",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "【納斯達克中國金龍指數收跌0.48%】DCX跌26.95%，愛奇藝跌13.44%，文遠知行跌9.83%，億航跌8.10%，名創優品跌7.97%。"
-    },
-    {
-      "id": "5285307",
-      "time": "2026-12-17 05:00:01",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "美國財政部：截至12月15日，美國政府距離41.1萬億美元的借款上限還差4174億美元。"
-    },
-    {
-      "id": "mkt:01a280a2-faf2-7449-b9ca-af94ebd16a48",
-      "time": "2026-12-17 04:54:53",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "Chip Wars",
-        "Market Regions",
-        "Wall Street (US)",
-        "Nasdaq100",
-        "Impact bullish"
-      ],
-      "text": "The Philadelphia Semiconductor Index extended gains to 7% late in the session."
-    },
-    {
-      "id": "mkt:01a280a2-74ba-7449-b9ca-a7b114474516",
-      "time": "2026-12-17 04:54:19",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "Chip Wars",
-        "2330.TW",
-        "Impact bullish"
-      ],
-      "text": "Sources say SpaceX plans to use a chip made by TSMC."
-    },
-    {
-      "id": "5285306",
-      "time": "2026-12-17 04:54:06",
-      "tags": [
-        "其他"
-      ],
-      "text": "訊息人士透露，SpaceX正與博通合作開發內部人工智慧晶片，並計劃由臺積電負責製造該晶片。"
-    },
-    {
-      "id": "mkt:01a280a2-3abe-7449-b9ca-9b8a524964cb",
-      "time": "2026-12-17 04:54:05",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "Chip Wars"
-      ],
-      "text": "Sources say SpaceX aims to complete the chip design as early as 2028."
-    },
-    {
-      "id": "mkt:01a280a1-ebff-7449-b9ca-9415e4e9db25",
-      "time": "2026-12-17 04:53:44",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Chip Wars",
-        "AVGO.O",
-        "Impact bullish"
-      ],
-      "text": "Sources: SpaceX is working with Broadcom to develop its own AI chip."
-    },
-    {
-      "id": "5285305",
-      "time": "2026-12-17 04:53:37",
-      "tags": [
-        "市場"
-      ],
-      "text": "【費城半導體指數日內漲7%】費城半導體指數日內漲7.00%，現報9459.40點。英偉達漲3.88%，博通漲4.50%，美光漲8.94%，英特爾漲5.37%，AMD漲10.59%，高通漲8.54%，臺積電漲5.68%，阿斯麥漲5.29%。"
-    },
-    {
-      "id": "5285304",
-      "time": "2026-12-17 04:48:15",
-      "tags": [
-        "其他"
-      ],
-      "text": "優步擬為Uber One會員推出現金返現信用卡，同步金融、第一資本等機構正在角逐優步信用卡合作專案。"
-    },
-    {
-      "id": "mkt:01a2809c-2862-7449-b9ca-892c9f5faa66",
-      "time": "2026-12-17 04:47:26",
-      "tags": [
-        "MKT News",
-        "UBER.N",
-        "Impact bullish"
-      ],
-      "text": "Uber plans to launch another credit card for loyal members, the Wall Street Journal reports."
-    },
-    {
-      "id": "5285303",
-      "time": "2026-12-17 04:47:13",
-      "tags": [
-        "其他"
-      ],
-      "text": "優步正與銀行洽談推出聯名信用卡。"
-    },
-    {
-      "id": "5285302",
-      "time": "2026-12-17 04:46:57",
-      "tags": [
-        "其他"
-      ],
-      "text": "優步計劃推出一款信用卡，面向其忠實會員。"
-    },
-    {
-      "id": "mkt:01a2809b-b62a-7449-b9ca-8775da2f64bc",
-      "time": "2026-12-17 04:46:57",
-      "tags": [
-        "MKT News",
-        "Star Stocks",
-        "NVIDIA",
-        "Market Themes",
-        "Magnificent 7"
-      ],
-      "text": "U.S. Representative Meeks releases transcript of Jensen Huang’s testimony."
-    },
-    {
-      "id": "5285301",
-      "time": "2026-12-17 04:45:00",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特新一輪對葉門的襲擊已造成20餘人死亡，數十人受傷。"
-    },
-    {
-      "id": "mkt:01a28098-4743-7449-b9ca-7f85738c95c6",
-      "time": "2026-12-17 04:43:12",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK",
-        "XAUUSD",
-        "Impact bullish",
-        "DXY"
-      ],
-      "text": "【Nordic countries form secret cyberwar alliance to target Russia】A report says several Nordic countries have formed a secret cyberwar alliance to disrupt Moscow’s war effort in support of Ukraine. The membership is classified, and it is unclear whether the UK is involved. The operation is codenamed Operation Legoland, also a nickname for MI6’s London headquarters. Last month, the head of the UK’s cyber force publicly acknowledged that Britain had conducted offensive cyber operations against Russia."
-    },
-    {
-      "id": "5285300",
-      "time": "2026-12-17 04:42:44",
-      "tags": [
-        "國際"
-      ],
-      "text": "【沃納：計劃開展為期60天的“AI衝刺”，制定監管規則】美國參議員馬克·沃納表示，在出任參議院情報委員會負責人後，他計劃開展“為期60天的密集聽證會、情況通報，並聯合專家，制定切實可行的AI監管約束規則”。沃納在社交媒體平臺發文，將這項計劃稱為“AI衝刺”，並稱國會目前推進速度不夠快。"
-    },
-    {
-      "id": "mkt:01a28091-4f01-7449-b9ca-74d1fce4c42f",
-      "time": "2026-12-17 04:35:36",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "The Telegraph reports that the UK has set up a secret intelligence unit, codenamed Operation Legoland, to target Russia."
-    },
-    {
-      "id": "5285299",
-      "time": "2026-12-17 04:33:43",
-      "tags": [
-        "其他"
-      ],
-      "text": "美國參議員華納：計劃開展為期60天的衝刺，以制定實際的AI護欄。"
-    },
-    {
-      "id": "5285298",
-      "time": "2026-12-17 04:33:24",
-      "tags": [
-        "國際"
-      ],
-      "text": "英國設立秘密情報小組，行動代號“樂高樂園”，針對俄羅斯開展行動。"
-    },
-    {
-      "id": "5285297",
-      "time": "2026-12-17 04:32:48",
-      "tags": [
-        "其他"
-      ],
-      "text": "法國最高法院在一份宣告中拒絕移交案件。"
-    },
-    {
-      "id": "5285296",
-      "time": "2026-12-17 04:31:15",
-      "tags": [
-        "其他"
-      ],
-      "text": "法國極右翼總統候選人勒龐推動將腐敗案裁決推遲至選舉後的請求未獲批准。"
-    },
-    {
-      "id": "5285295",
-      "time": "2026-12-17 04:29:54",
-      "tags": [
-        "市場"
-      ],
-      "text": "【國際油價16日上漲】截至當天收盤，紐約商品交易所1月交貨的輕質原油期貨價格上漲2.26美元，收於每桶78.34美元，漲幅為2.97%；2月交貨的倫敦布倫特原油期貨價格上漲3.01美元，收於每桶86.18美元，漲幅為3.62%。"
-    },
-    {
-      "id": "mkt:01a2808b-c656-7449-b9ca-68999a9c598e",
-      "time": "2026-12-17 04:29:33",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bullish",
-        "Brent"
-      ],
-      "text": "【Oil prices rise on the 16th】At settlement, January WTI crude futures rose $2.26 to $78.34 a barrel, up 2.97%. February Brent futures gained $3.01 to $86.18 a barrel, up 3.62%."
-    },
-    {
-      "id": "mkt:01a2808b-7e48-7449-b9ca-65e615e79de0",
-      "time": "2026-12-17 04:29:14",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Iranian President Pezeshkian said the U.S. recognizes it cannot force Iran to submit militarily and is now seeking to foment division and economic hardship, Press TV reported."
-    },
-    {
-      "id": "5285294",
-      "time": "2026-12-17 04:26:04",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【多國企業攜手開發委內瑞拉重油專案】雷普索爾、信實工業和印度石油天然氣公司與委內瑞拉政府簽署協議，共同開發奧裡諾科重油帶的一個石油專案。委內瑞拉臨時總統表示，奧裡諾科重油帶專案預計需要約70億美元投資，並補充稱該國在實施石油改革後已簽署91份油氣合同。委內瑞拉國家石油公司（PDVSA）執行長埃克托爾·奧佈雷貢表示，今年委內瑞拉平均每月出口2200萬桶原油。"
-    },
-    {
-      "id": "mkt:01a28087-644f-7449-b9ca-5e0da356522a",
-      "time": "2026-12-17 04:24:46",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "The U.S. Air Force unveiled a new plan for the Sentinel intercontinental ballistic missile program; deployment could be delayed by five years, with costs reaching $185 billion."
-    },
-    {
-      "id": "mkt:01a28086-c615-7449-b9ca-50d7435efe86",
-      "time": "2026-12-17 04:24:05",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "【Macron hopes Russia-Ukraine holiday ceasefire can lead to lasting truce】French President Emmanuel Macron said he hoped an upcoming holiday ceasefire between Russia and Ukraine could lead to a lasting truce."
-    },
-    {
-      "id": "5285293",
-      "time": "2026-12-17 04:23:08",
-      "tags": [
-        "市場"
-      ],
-      "text": "諾斯羅普·格魯曼股價下跌，因洲際彈道導彈部署可能推遲。"
-    },
-    {
-      "id": "5285292",
-      "time": "2026-12-17 04:22:52",
-      "tags": [
-        "國際"
-      ],
-      "text": "【馬克龍：希望俄烏節日停火轉化為持久休戰】法國總統馬克龍16日表示，希望俄羅斯和烏克蘭即將實施的節日停火能轉化為“持久的休戰”。 馬克龍當天在巴黎與到訪的烏克蘭總統澤連斯基出席“反彈道導彈聯盟”會議，在會後共同會見記者時作出上述表態。（新華社）"
-    },
-    {
-      "id": "5285291",
-      "time": "2026-12-17 04:21:27",
-      "tags": [
-        "其他",
-        "焦點"
-      ],
-      "text": "納斯達克100指數漲幅擴大至2%。"
-    },
-    {
-      "id": "5285290",
-      "time": "2026-12-17 04:21:11",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "美國空軍表示，諾斯羅普·格魯曼公司的“哨兵”洲際彈道導彈專案成本可能升至1850億美元。"
-    },
-    {
-      "id": "5285289",
-      "time": "2026-12-17 04:21:05",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國“哨兵”洲際彈道導彈專案的部署可能推遲五年。"
-    },
-    {
-      "id": "5285288",
-      "time": "2026-12-17 04:19:47",
-      "tags": [
-        "其他"
-      ],
-      "text": "阿根廷眾議院以139票贊成、113票反對透過米萊的選舉改革法案。"
-    },
-    {
-      "id": "5285287",
-      "time": "2026-12-17 04:19:37",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "【貝森特稱將聯合萬斯、魯比奧重點佈局拉美】美國財政部長斯科特·貝森特表示，包括副總統萬斯、國務卿魯比奧以及他本人在內的美方官員，將在拉美投入大量精力。他認為該地區格局正朝著有利於美國的方向重塑。貝森特在邁阿密美洲商業論壇上發言稱：“我會花很多時間在當地，助力這些國家走上穩健的財政軌道。最糟糕的情況，就是一箇中右翼政府上臺之後治理失敗。”"
-    },
-    {
-      "id": "5285286",
-      "time": "2026-12-17 04:18:23",
-      "tags": [
-        "宏觀",
-        "央行",
-        "國際"
-      ],
-      "text": "【貝森特稱美聯儲政策目光滯後，相關預期打壓股市】美國財政部長斯科特·貝森特表示，美聯儲在設定利率時沒有采用前瞻性思路，市場擔心加息幅度過大，是近期股市拋售的誘因之一。貝森特週三在邁阿密的一場活動上稱：“我希望美聯儲不要過度緊縮。我們已經看到汽車、房地產這類對利率敏感的板塊，開始顯現一些放緩跡象，市場也已經對此做出反應。”他認為股市下挫有兩方面原因：一是民主黨在中期選舉獲勝，投資者在預判未來可能出現增稅、監管加碼、擴容最高法院等不利局面，“市場在用腳投票，反對這類政策”；二是美聯儲政策層面的擔憂。貝森特提出，貨幣政策決策者應當考量當下經濟現狀，而不是一直依賴簡單粗暴的政策工具。美聯儲本月早些時候將基準利率上調25個基點，官員們同時預計2027年還會進一步加息。貝森特表示：“美聯儲現在或許過多盯著後視鏡。”他批評美聯儲在拜登政府時期高通脹階段失職、辜負美國民眾，如今又只顧盯著過往資料，容易再次失誤。"
-    },
-    {
-      "id": "mkt:01a28080-9872-7449-b9ca-4eff312f1567",
-      "time": "2026-12-17 04:17:20",
-      "tags": [
-        "MKT News",
-        "ARM.O",
-        "Impact bullish"
-      ],
-      "text": "Arm shares extend intraday gains to 10%."
-    },
-    {
-      "id": "5285285",
-      "time": "2026-12-17 04:15:38",
-      "tags": [
-        "其他"
-      ],
-      "text": "加拿大不列顛哥倫比亞省預計2026-27財年赤字為140億加元。"
-    },
-    {
-      "id": "5285284",
-      "time": "2026-12-17 04:14:14",
-      "tags": [
-        "其他"
-      ],
-      "text": "吉米·坎摩爾深夜脫口秀節目延長一年。"
-    },
-    {
-      "id": "5285283",
-      "time": "2026-12-17 04:13:56",
-      "tags": [
-        "國際"
-      ],
-      "text": "墨西哥總統辛鮑姆回應特朗普針對其芭蕾背景的言論，表示自己同時擁有能源工程博士學位，並有二十年教學經歷。"
-    },
-    {
-      "id": "5285282",
-      "time": "2026-12-17 04:09:34",
-      "tags": [
-        "市場",
-        "央行",
-        "國際"
-      ],
-      "text": "【美國財長貝森特發言要點一覽】\n1. 預計美國2026年GDP增速3%，增長除AI外整體均衡。\n2. 美元未來25年仍將是全球儲備貨幣。\n3. 支援向其他國家出售低端AI晶片，讓美國企業得以投入下一代晶片研發。\n4. 伊朗戰事是“為長期收益採取的短期行動”。\n5. 呼籲本土迴流醫藥產能。\n6. 美股下跌也源於市場對美聯儲政策的擔憂。\n7. AI投資放緩或是良性調整，暫無由AI引發的即時金融穩定風險。"
-    },
-    {
-      "id": "mkt:01a28078-0068-7449-b9ca-45dc6a73a1e1",
-      "time": "2026-12-17 04:07:57",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bullish"
-      ],
-      "text": "Brent crude is up 4.00% on the day at $86.63 a barrel."
-    },
-    {
-      "id": "mkt:01a28077-8492-7449-b9ca-3fa3ee8a767f",
-      "time": "2026-12-17 04:07:25",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Themes",
-        "Chip Wars",
-        "Market Regions",
-        "Wall Street (US)",
-        "AMD.O",
-        "Impact bullish",
-        "ARM.O",
-        "MU.O"
-      ],
-      "text": "【Philadelphia Semiconductor Index gains extend to 6%】The Philadelphia Semiconductor Index is up 6% intraday, with AMD and Arm each gaining more than 9%, Micron up more than 7% and Qualcomm up more than 6%."
-    },
-    {
-      "id": "mkt:01a28076-407e-7449-b9ca-35c5b422685b",
-      "time": "2026-12-17 04:06:02",
-      "tags": [
-        "MKT News",
-        "Star Stocks",
-        "Alphabet",
-        "Market Themes",
-        "Magnificent 7"
-      ],
-      "text": "Google also launched LiveAV-Bench."
-    },
-    {
-      "id": "5285281",
-      "time": "2026-12-17 04:03:07",
-      "tags": [
-        "公司"
-      ],
-      "text": "谷歌：宣佈推出Gemini Live 1和Gemini Live Duplex 1。"
-    },
-    {
-      "id": "mkt:01a28073-2210-7449-b9ca-2c76d4031666",
-      "time": "2026-12-17 04:02:38",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "U.S. Treasury Secretary Bessent said he will devote significant time to Latin America, with Vice President Vance and Secretary of State Rubio also involved, to help countries in the region address fiscal problems."
-    },
-    {
-      "id": "mkt:01a28072-c5e4-7449-b9ca-20dca38e310e",
-      "time": "2026-12-17 04:02:14",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Magnificent 7",
-        "Star Stocks",
-        "Alphabet",
-        "GOOG.O",
-        "Impact bullish"
-      ],
-      "text": "Google (GOOG.O) announces the launch of GEMINI Live 1 and GEMINI Live Duplex 1."
-    },
-    {
-      "id": "mkt:01a28072-4725-7449-b9ca-1ed9b11e08ef",
-      "time": "2026-12-17 04:01:42",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: The U.S. and Argentina renewed their currency swap line as a show of confidence."
-    },
-    {
-      "id": "5285280",
-      "time": "2026-12-17 04:00:49",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：（拉美）最糟糕的情況是中間偏右政府執政失敗。"
-    },
-    {
-      "id": "mkt:01a28071-70a3-7449-b9ca-161d5a2826e7",
-      "time": "2026-12-17 04:00:47",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "UKMTO: Crew status remains unconfirmed; no environmental impact has been reported."
-    },
-    {
-      "id": "mkt:01a28071-2d90-7449-b9ca-090f3cfda8e3",
-      "time": "2026-12-17 04:00:30",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "UKMTO: A verified source reports that a tanker was struck by an unknown projectile."
-    },
-    {
-      "id": "mkt:01a28071-21cf-7449-b9ca-00b09b20bff4",
-      "time": "2026-12-17 04:00:27",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact bullish"
-      ],
-      "text": "UKMTO received a delayed report of an incident near the Port of Basra."
-    },
-    {
-      "id": "5285279",
-      "time": "2026-12-17 04:00:16",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：旨在幫助拉美國家改善其財政狀況軌跡。"
-    },
-    {
-      "id": "5285278",
-      "time": "2026-12-17 03:59:24",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：萬斯和魯比奧也將在拉丁美洲停留一段時間。"
-    },
-    {
-      "id": "5285277",
-      "time": "2026-12-17 03:58:59",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：我打算在拉丁美洲待很長時間。"
-    },
-    {
-      "id": "mkt:01a2806f-214a-7449-b9c9-fd30da8bea92",
-      "time": "2026-12-17 03:58:16",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "US Economy",
-        "US10Y",
-        "Impact bearish",
-        "DXY",
-        "S&P500",
-        "Impact bullish"
-      ],
-      "text": "【Bessent says Fed overweights lagging data, risks curbing growth with tight policy】U.S. Treasury Secretary Scott Bessent said Wednesday the Fed is too focused on lagging data, risking excessive tightening. He said the central bank failed to do its job under President Joe Biden and is still looking too much at past economic performance, risking another policy mistake. Bessent expects U.S. growth of 3% this year and hopes the Fed avoids further rate hikes that could curb growth. On AI, he said infrastructure investment may slow and that a cooling in the sector could be positive, comparing current conditions with the 1990s tech speculation bubble. He said he is not concerned about AI-related financial stability risks or debt."
-    },
-    {
-      "id": "5285276",
-      "time": "2026-12-17 03:56:46",
-      "tags": [
-        "公司"
-      ],
-      "text": "康帕斯集團拿下美軍八個基地的合同。"
-    },
-    {
-      "id": "5285275",
-      "time": "2026-12-17 03:54:45",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國國家運輸安全委員會：這架利爾噴氣飛機未搭載飛行資料記錄器；飛機在佛羅里達墜毀前，下降速度達到每分鐘5萬英尺。"
-    },
-    {
-      "id": "5285274",
-      "time": "2026-12-17 03:54:05",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國國家運輸安全委員會（NTSB）釋出佛羅里達州致命噴氣機墜毀事故初步報告。"
-    },
-    {
-      "id": "5285273",
-      "time": "2026-12-17 03:53:35",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：絕對認為美元將在25年內成為世界貨幣。"
-    },
-    {
-      "id": "mkt:01a2806a-aba8-7449-b9c9-f7d0c9a74959",
-      "time": "2026-12-17 03:53:23",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "U.S. Treasury Secretary Bessent again criticized AI companies for poor public relations."
-    },
-    {
-      "id": "mkt:01a2806a-33fd-7449-b9c9-efe40ff82acd",
-      "time": "2026-12-17 03:52:53",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "US Economy",
-        "DXY",
-        "Impact bullish"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: The dollar will remain the world’s reserve currency 25 years from now."
-    },
-    {
-      "id": "5285270",
-      "time": "2026-12-17 03:51:58",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "美國財長貝森特再次批評人工智慧公司公共關係做得不好。"
-    },
-    {
-      "id": "5285269",
-      "time": "2026-12-17 03:47:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "澳大利亞總理阿爾巴尼斯在邁阿密G20峰會期間舉行新聞釋出會時，一塊天花板面板掉落並砸中一名現場觀眾。"
-    },
-    {
-      "id": "mkt:01a28065-6116-7449-b9c9-e3fe4535957b",
-      "time": "2026-12-17 03:47:37",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: We must bring the pharmaceutical industry back to the United States."
-    },
-    {
-      "id": "mkt:01a28064-9af0-7449-b9c9-d9065916a971",
-      "time": "2026-12-17 03:46:46",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "The Saudi-led coalition says it will respond to systematic attacks by the Houthi terrorist group targeting civilians and civilian infrastructure."
-    },
-    {
-      "id": "5285268",
-      "time": "2026-12-17 03:46:09",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：我們必須把製藥業遷回國內。"
-    },
-    {
-      "id": "mkt:01a28063-4a7f-7449-b9c9-d0b5b781e406",
-      "time": "2026-12-17 03:45:20",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "Bessent: If anything happens, U.S. AI companies will tell us."
-    },
-    {
-      "id": "5285267",
-      "time": "2026-12-17 03:45:17",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特主導的聯軍稱，胡塞武裝襲擊了吉讚的一座發電廠。"
-    },
-    {
-      "id": "mkt:01a28063-0321-7449-b9c9-cc8e3d130185",
-      "time": "2026-12-17 03:45:01",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: Glitches can occur during system patching."
-    },
-    {
-      "id": "5285266",
-      "time": "2026-12-17 03:44:18",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "標普500指數漲幅擴大至1%。"
-    },
-    {
-      "id": "5285265",
-      "time": "2026-12-17 03:44:11",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：美國實驗室正在履行良好的企業公民責任。"
-    },
-    {
-      "id": "5285264",
-      "time": "2026-12-17 03:44:04",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：如果發生任何情況，美國人工智慧企業會向我們通報。"
-    },
-    {
-      "id": "mkt:01a28061-da80-7449-b9c9-c61ee4b666b0",
-      "time": "2026-12-17 03:43:46",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bullish"
-      ],
-      "text": "Brent crude futures settled at $86.18 a barrel, up $3.01, or 3.62%."
-    },
-    {
-      "id": "mkt:01a28061-c5bd-7449-b9c9-beef832425c6",
-      "time": "2026-12-17 03:43:40",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "U.S. Treasury Secretary Bessent said AI labs are acting as “good corporate citizens” on safety issues."
-    },
-    {
-      "id": "5285263",
-      "time": "2026-12-17 03:43:39",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特就係統中斷髮表評論稱，在修補漏洞過程中可能會出現故障。"
-    },
-    {
-      "id": "5285262",
-      "time": "2026-12-17 03:43:26",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：不擔心人工智慧引發的債務和金融穩定問題。"
-    },
-    {
-      "id": "mkt:01a28061-4128-7449-b9c9-b134e2cc77ad",
-      "time": "2026-12-17 03:43:06",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Nasdaq100",
-        "Impact bearish"
-      ],
-      "text": "Bessent: An AI slowdown could even be a good thing. The 1990s saw a speculative bubble in tech."
-    },
-    {
-      "id": "mkt:01a28060-541d-7449-b9c9-a9b4a21a6797",
-      "time": "2026-12-17 03:42:06",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: I know no more about AI buildout than the CEOs of major hyperscalers."
-    },
-    {
-      "id": "5285261",
-      "time": "2026-12-17 03:42:03",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特談人工智慧建設放緩：認為這甚至可能是健康的。"
-    },
-    {
-      "id": "mkt:01a28060-268e-7449-b9c9-a332f1add6b2",
-      "time": "2026-12-17 03:41:54",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "US Economy",
-        "Nasdaq100",
-        "Impact bullish",
-        "S&P500"
-      ],
-      "text": "U.S. Treasury Secretary Bessent said he is not concerned about debt or AI-related financial stability risks."
-    },
-    {
-      "id": "mkt:01a2805f-f967-7449-b9c9-9f37f1b797a5",
-      "time": "2026-12-17 03:41:42",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "The Saudi-led coalition said a Houthi-launched projectile struck a power plant in Jizan."
-    },
-    {
-      "id": "mkt:01a2805f-ce4b-7449-b9c9-953285325f57",
-      "time": "2026-12-17 03:41:31",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Nasdaq100",
-        "Impact bearish"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: AI buildout could slow."
-    },
-    {
-      "id": "5285260",
-      "time": "2026-12-17 03:41:26",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：上世紀90年代，那是科技行業的投機泡沫。"
-    },
-    {
-      "id": "5285259",
-      "time": "2026-12-17 03:41:17",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：同意人工智慧發展放緩，認為這甚至可能是件好事。"
-    },
-    {
-      "id": "5285258",
-      "time": "2026-12-17 03:40:55",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：人工智慧建設可能會放緩。"
-    },
-    {
-      "id": "mkt:01a2805f-24b9-7449-b9c9-8b4521ab2800",
-      "time": "2026-12-17 03:40:48",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. Treasury Secretary Bessent had breakfast with Democratic Senator Warren. Both agreed that prices need to come down."
-    },
-    {
-      "id": "5285256",
-      "time": "2026-12-17 03:40:12",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美國財長貝森特：美聯儲在拜登任期內應對通脹的表現“糟糕透頂”。"
-    },
-    {
-      "id": "mkt:01a2805e-7e3f-7449-b9c9-8766ed9e5eda",
-      "time": "2026-12-17 03:40:05",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Israeli shell mistakenly hits UN position, causing casualties; preliminary findings released】Israel’s military said a preliminary inquiry found that a shell fired by a reserve artillery company in the 810th Brigade strayed from its target and hit a UN facility earlier on the 16th, causing casualties. Chief of Staff Eyal Zamir ordered an in-depth investigation by a committee led by a brigadier general."
-    },
-    {
-      "id": "5285255",
-      "time": "2026-12-17 03:39:49",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美國財長貝森特：美聯儲應該思考一下現在是什麼在驅動我們的經濟。"
-    },
-    {
-      "id": "5285254",
-      "time": "2026-12-17 03:39:32",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美國財長貝森特：美聯儲不應總是採取簡單粗暴的手段。"
-    },
-    {
-      "id": "mkt:01a2805d-b8e4-7449-b9c9-7ebfa32c9ac1",
-      "time": "2026-12-17 03:39:15",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Sources say a UN Security Council vote showed members had failed to agree on a candidate for the next secretary-general."
-    },
-    {
-      "id": "mkt:01a2805d-652e-7449-b9c9-7024588033c6",
-      "time": "2026-12-17 03:38:53",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "U.S. Treasury Secretary Bessent said the Federal Reserve performed “extremely poorly” on inflation during former President Biden’s term."
-    },
-    {
-      "id": "5285252",
-      "time": "2026-12-17 03:37:47",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：由於美國總統特朗普擁有否決權，不擔心民主黨近期會加稅。"
-    },
-    {
-      "id": "5285251",
-      "time": "2026-12-17 03:37:20",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美國財長貝森特：美聯儲可能過於關注過去的資料。"
-    },
-    {
-      "id": "5285250",
-      "time": "2026-12-17 03:36:54",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：稅法中存在一些不經濟的規定，對此可以達成共識。"
-    },
-    {
-      "id": "mkt:01a2805b-6710-7449-b9c9-6d5a21ced239",
-      "time": "2026-12-17 03:36:43",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "US Economy"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: Reducing the U.S. deficit requires spending cuts and growth."
-    },
-    {
-      "id": "5285249",
-      "time": "2026-12-17 03:36:39",
-      "tags": [
-        "市場",
-        "央行",
-        "國際"
-      ],
-      "text": "美國財長貝森特認為，對美聯儲的擔憂也導致了股市下跌。"
-    },
-    {
-      "id": "5285247",
-      "time": "2026-12-17 03:36:25",
-      "tags": [
-        "國際"
-      ],
-      "text": "【以軍誤擊聯合國哨所致人死傷 以方披露初步調查結果】當地時間16日晚，以色列國防軍發表宣告說，以軍總參謀長扎米爾當天主持召開初步調查會，宣佈成立一個由准將級高階軍官領導的調查委員會，對當天早些時候以軍炮彈意外擊中聯合國部隊設施並造成人員傷亡的事件展開深入調查。初步調查結果顯示，隸屬於以軍第810旅的一支預備役炮兵連發射的一枚炮彈偏離目標，擊中了該聯合國部隊設施。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a2805b-012e-7449-b9c9-66548adc04a8",
-      "time": "2026-12-17 03:36:16",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Wall Street (US)"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: Markets are voting against the Democratic agenda."
-    },
-    {
-      "id": "mkt:01a2805a-e53b-7449-b9c9-5b0a0b73fcd5",
-      "time": "2026-12-17 03:36:09",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "US Economy"
-      ],
-      "text": "U.S. Treasury Secretary Bessent said he was not concerned about near-term tax increases by Democrats because President Trump has veto power."
-    },
-    {
-      "id": "em:qqyh_mlc:202612173957258747",
-      "time": "2026-12-17 03:35:45",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "美國財長貝森特表示，美國股市大跌是兩個因素共同作用的結果，希望美聯儲不要過度收緊政策。"
-    },
-    {
-      "id": "mkt:01a2805a-5cda-7449-b9c9-56527d842102",
-      "time": "2026-12-17 03:35:35",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "DXY",
-        "Impact bearish",
-        "US10Y"
-      ],
-      "text": "U.S. Treasury Secretary Bessent said he hopes the Fed will not over-tighten policy."
-    },
-    {
-      "id": "mkt:01a2805a-42b4-7449-b9c9-48a1b5639665",
-      "time": "2026-12-17 03:35:28",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: The Fed may be too wedded to the past."
-    },
-    {
-      "id": "5285245",
-      "time": "2026-12-17 03:35:20",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "美國財長貝森特：股市下跌是兩方面因素共同作用的結果。"
-    },
-    {
-      "id": "5285244",
-      "time": "2026-12-17 03:35:11",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：市場正在投票反對民主黨議程。"
-    },
-    {
-      "id": "5285243",
-      "time": "2026-12-17 03:34:57",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美國財長貝森特：希望美聯儲不要過度緊縮。"
-    },
-    {
-      "id": "5285241",
-      "time": "2026-12-17 03:32:18",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：今年美國經濟增長並非僅靠人工智慧，而是呈現均衡態勢。"
-    },
-    {
-      "id": "mkt:01a28057-5c89-7449-b9c9-40deadd657ae",
-      "time": "2026-12-17 03:32:18",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "US Economy"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: We can reduce the deficit-to-GDP ratio."
-    },
-    {
-      "id": "mkt:01a28057-221c-7449-b9c9-3e98526acec4",
-      "time": "2026-12-17 03:32:03",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "US Economy"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: U.S. economic growth this year is balanced, not driven solely by AI."
-    },
-    {
-      "id": "5285238",
-      "time": "2026-12-17 03:31:53",
-      "tags": [
-        "國際"
-      ],
-      "text": "摩托羅拉旗下D-Fend獲得美國國防部為期三年、金額最高達2億美元的合同。"
-    },
-    {
-      "id": "5285237",
-      "time": "2026-12-17 03:31:41",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：同意沃倫參議員關於降低物價的觀點。"
-    },
-    {
-      "id": "5285236",
-      "time": "2026-12-17 03:31:04",
-      "tags": [
-        "市場"
-      ],
-      "text": "WTI原油期貨結算價為每桶78.34美元，上漲2.26美元，漲幅2.97%。"
-    },
-    {
-      "id": "mkt:01a28056-1393-7449-b9c9-367761ad01a3",
-      "time": "2026-12-17 03:30:53",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bullish"
-      ],
-      "text": "WTI crude futures settled at $78.34/bbl, up $2.26, or 2.97%."
-    },
-    {
-      "id": "5285235",
-      "time": "2026-12-17 03:30:49",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "美國財長貝森特：與沃倫參議員在財政部共進早餐。"
-    },
-    {
-      "id": "mkt:01a28055-d44a-7449-b9c9-2a26db197348",
-      "time": "2026-12-17 03:30:37",
-      "tags": [
-        "MKT News",
-        "Important",
-        "WTI",
-        "Impact bullish",
-        "Brent",
-        "XAUUSD"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: The Iran war is a “short-term action for long-term gain.”"
-    },
-    {
-      "id": "mkt:01a28054-9f40-7449-b9c9-2583385afe00",
-      "time": "2026-12-17 03:29:18",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "US Economy",
-        "DXY",
-        "Impact bullish",
-        "US10Y",
-        "Impact bearish",
-        "S&P500"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: U.S. economic growth will reach 3% in 2026."
-    },
-    {
-      "id": "5285234",
-      "time": "2026-12-17 03:28:53",
-      "tags": [
-        "焦點",
-        "國際"
-      ],
-      "text": "美國財長貝森特：伊朗戰爭是“為長期利益而採取的短期行動”。"
-    },
-    {
-      "id": "5285233",
-      "time": "2026-12-17 03:28:36",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：美國2026年經濟增長率將達到3%。"
-    },
-    {
-      "id": "mkt:01a28053-ac12-7449-b9c9-1dd1dcfc280a",
-      "time": "2026-12-17 03:28:16",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. Treasury Secretary Bessent: The G20 summit will be held in Edinburgh next year."
-    },
-    {
-      "id": "5285232",
-      "time": "2026-12-17 03:27:55",
-      "tags": [
-        "其他"
-      ],
-      "text": "【義大利禁止15歲以下未成年人獨立開設社媒賬號】義大利議會參議院當地時間12月16日以106票贊成、62票反對、1票棄權的表決結果，最終透過公共安全法案，對未成年人使用社交媒體作出限制。根據新規，未成年人須年滿15歲方可獨立註冊社交媒體及影片分享平臺的個人賬號。"
-    },
-    {
-      "id": "5285231",
-      "time": "2026-12-17 03:26:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特：G20峰會將於明年在愛丁堡舉行。"
-    },
-    {
-      "id": "mkt:01a28052-0da7-7449-b9c9-16d7032a0bc8",
-      "time": "2026-12-17 03:26:30",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "US Economy"
-      ],
-      "text": "U.S. Treasury Secretary Bessent said the U.S.-led G7 will continue to focus on growing its way out of debt."
-    },
-    {
-      "id": "5285227",
-      "time": "2026-12-17 03:26:01",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "美國財長貝森特：美國擔任七國集團輪值主席國期間將繼續聚焦透過增長化解債務問題。"
-    },
-    {
-      "id": "5285226",
-      "time": "2026-12-17 03:25:34",
-      "tags": [
-        "公司"
-      ],
-      "text": "加拿大總理卡尼與Anthropic執行長阿莫代伊、OpenAI執行長奧特曼就人工智慧發展速度進行了交談。"
-    },
-    {
-      "id": "mkt:01a28050-cb38-7449-b9c9-0f1f79f9f467",
-      "time": "2026-12-17 03:25:07",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "Perplexity launched Guardian 1 Decider, a cybersecurity decision model available through its Decisions API and Batch API, and on OpenRouter. It is priced the same as Decider V1.3 at $0.02 per 1 mln input tokens."
-    },
-    {
-      "id": "5285225",
-      "time": "2026-12-17 03:24:54",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特在邁阿密出席活動並發表講話。"
-    },
-    {
-      "id": "5285224",
-      "time": "2026-12-17 03:24:45",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總統澤連斯基：我們嚮往歐洲、法國、義大利和英國，那裡的人們可以按自己想要的方式生活。我們不願投向俄羅斯，這是我們的選擇。"
-    },
-    {
-      "id": "mkt:01a2804f-97dc-7449-b9c9-05ba2b1397d9",
-      "time": "2026-12-17 03:23:49",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "French President Macron said he discussed the situations in Lebanon, Syria, the West Bank and Iran with Israeli Prime Minister Eisenkot by phone."
-    },
-    {
-      "id": "5285223",
-      "time": "2026-12-17 03:23:00",
-      "tags": [
-        "國際"
-      ],
-      "text": "荷蘭首相耶滕：俄羅斯正在輸掉這場衝突，與此同時每天都有大量無辜民眾傷亡。"
-    },
-    {
-      "id": "mkt:01a2804e-3ef4-7449-b9c8-fd32ff4c2253",
-      "time": "2026-12-17 03:22:21",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "Dutch Prime Minister: We will stand with Ukraine until the 11th hour of this terrible conflict. We need to provide funding so it can continue protecting its citizens."
-    },
-    {
-      "id": "5285222",
-      "time": "2026-12-17 03:21:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總統澤連斯基：烏克蘭將堅守前線，這一點毋庸置疑。最重要的是我們的人民能夠堅持住，我們的孩子能夠生存下來，這才是關鍵所在。無論面臨多大困難，我們計程車兵都將堅守陣地。"
-    },
-    {
-      "id": "5285221",
-      "time": "2026-12-17 03:21:29",
-      "tags": [
-        "國際"
-      ],
-      "text": "荷蘭首相耶滕：我們將與烏克蘭站在一起，直到這場衝突的最後時刻，我們需要為其提供資金，以便他們能夠繼續保護本國公民。"
-    },
-    {
-      "id": "5285218",
-      "time": "2026-12-17 03:18:58",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "烏克蘭總統澤連斯基：未來，作為歐盟一部分的烏克蘭軍隊將擁有100或150架法國“陣風”戰機。我認為每一位法國政客都應去該公司詢問，這對法國經濟意味著多少數十億歐元的收益，以及創造了多少個就業崗位。"
-    },
-    {
-      "id": "mkt:01a2804a-e60e-7449-b9c8-f43aa0b3807b",
-      "time": "2026-12-17 03:18:41",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【UN Security Council holds 11th straw poll to select next secretary-general】The UN Security Council held its 11th straw poll on Dec. 16 to select the next secretary-general, chaired by Liberia, which holds the council presidency this month."
-    },
-    {
-      "id": "5285216",
-      "time": "2026-12-17 03:13:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國海事貿易行動辦公室（UKMTO）證實，一艘油輪在亞丁灣、吉布提海岸附近的曼德海峽附近遭不明彈體擊中後沉沒，造成多名船員死亡。"
-    },
-    {
-      "id": "5285215",
-      "time": "2026-12-17 03:13:36",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總統澤連斯基：我們正與法國總統馬克龍討論反彈道導彈系統。我們將擁有一套比美國“愛國者”更便宜且為歐洲製造的系統。我們將共同擁有該系統，而非簡單出售。最重要的是，我們將保護歐洲。"
-    },
-    {
-      "id": "5285214",
-      "time": "2026-12-17 03:13:27",
-      "tags": [
-        "其他"
-      ],
-      "text": "【安理會就下任聯合國秘書長遴選舉行第11輪意向性投票】當地時間12月16日下午，安理會就下一任聯合國秘書長遴選舉行第11輪意向性投票。本輪投票由安理會12月輪值主席國賴比瑞亞主持。本次將再次使用彩色選票，以區分安理會五個常任理事國和十個非常任理事國的選票。（央視新聞）"
-    },
-    {
-      "id": "5285213",
-      "time": "2026-12-17 03:13:00",
-      "tags": [
-        "公司"
-      ],
-      "text": "大眾汽車集團批准在佐治亞州建設價值40億美元的奧迪工廠。"
-    },
-    {
-      "id": "mkt:01a28045-9e53-7449-b9c8-ef148c136f88",
-      "time": "2026-12-17 03:12:55",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "Ukrainian President Zelenskiy: It would be great if Canada wanted to be part of Europe today. Ukraine must also be admitted."
-    },
-    {
-      "id": "5285212",
-      "time": "2026-12-17 03:12:06",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總統澤連斯基：如果加拿大希望成為當今歐洲的一部分，那很好。烏克蘭也必須被接納。"
-    },
-    {
-      "id": "mkt:01a28044-a3df-7449-b9c8-e2340d9e7350",
-      "time": "2026-12-17 03:11:51",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "Ukraine's President Volodymyr Zelenskiy: No country can withstand Russian attacks alone; no European country can. But united, Europe is too large for Russia to swallow."
-    },
-    {
-      "id": "mkt:01a28044-1241-7449-b9c8-dbe0f1f1644c",
-      "time": "2026-12-17 03:11:14",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "The IMF said it will continue discussions with Mozambique on a possible Fund-supported program following a staff mission visit from Dec. 2 to 15."
-    },
-    {
-      "id": "mkt:01a28044-1174-7449-b9c8-d276bf2472d0",
-      "time": "2026-12-17 03:11:13",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "The IMF said it held productive discussions with Mozambican authorities on restoring macroeconomic stability and debt sustainability."
-    },
-    {
-      "id": "5285211",
-      "time": "2026-12-17 03:10:50",
-      "tags": [
-        "國際"
-      ],
-      "text": "皮尤研究中心資料顯示：截至6月，49%的美國成年人曾使用過AI聊天機器人，高於2024年的33%；搜尋仍是最常見的應用場景，工作任務緊隨其後。"
-    },
-    {
-      "id": "5285210",
-      "time": "2026-12-17 03:10:32",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總統澤連斯基：沒有任何一個國家能夠單獨抵禦俄羅斯的進攻，歐洲也沒有任何一個國傢俱備這種能力。但是，如果團結起來，就沒有哪個俄羅斯能夠吞下這樣一個歐洲。"
-    },
-    {
-      "id": "5285208",
-      "time": "2026-12-17 03:09:10",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國眾議院道德委員會認定，眾議員亨利·庫利亞爾因接受外國實體以向其妻子支付報酬形式提供的60萬美元不當禮物，違反了眾議院規則。"
-    },
-    {
-      "id": "5285206",
-      "time": "2026-12-17 03:07:21",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗外交部發言人巴加埃：美國已至少14次承認五個波斯灣國家及約旦參與了對伊朗的侵略行為，這些國家必須承擔法律責任並支付賠償，伊朗提出的七項條件是恢復地區安全的關鍵。"
-    },
-    {
-      "id": "5285205",
-      "time": "2026-12-17 03:05:30",
-      "tags": [
-        "其他"
-      ],
-      "text": "加拿大總理卡尼：目前沒有任何其他國家與華盛頓達成零關稅貿易協議。"
-    },
-    {
-      "id": "5285204",
-      "time": "2026-12-17 03:05:14",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總統澤連斯基：我認為曾有人試圖暗殺我。我不願透露細節，因為在一個有士兵犧牲的國家，我不應頻繁談論針對我生命的企圖。我們的相關部門正在處理此事，情報機構深知保留總統職位的重要性，這也關乎國家的韌性。"
-    },
-    {
-      "id": "mkt:01a2803e-3b05-7449-b9c8-cb5de59d63ce",
-      "time": "2026-12-17 03:04:51",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "The Trump Trade"
-      ],
-      "text": "Canadian Prime Minister Carney: There are no zero-tariff trade agreements between the U.S. and other countries."
-    },
-    {
-      "id": "mkt:01a2803d-b97c-7449-b9c8-c5f7254dbf35",
-      "time": "2026-12-17 03:04:18",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. lawmakers call for an investigation into Commerce Secretary Lutnick."
-    },
-    {
-      "id": "5285203",
-      "time": "2026-12-17 03:03:34",
-      "tags": [
-        "國際"
-      ],
-      "text": "加拿大與美國貿易談判將在未來幾天繼續進行。"
-    },
-    {
-      "id": "mkt:01a2803c-2b6b-7449-b9c8-ba5b0dd80174",
-      "time": "2026-12-17 03:02:36",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Canadian Prime Minister Carney: Canadian and U.S. officials have held detailed discussions on a potential trade deal."
-    },
-    {
-      "id": "mkt:01a2803c-1910-7449-b9c8-b7e038142350",
-      "time": "2026-12-17 03:02:31",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Canadian Prime Minister Carney: The two sides will hold further talks."
-    },
-    {
-      "id": "mkt:01a2803c-103a-7449-b9c8-ae44a2b0edf3",
-      "time": "2026-12-17 03:02:29",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Canadian Prime Minister Carney: U.S. and Canadian officials will hold in-depth trade talks in the coming days."
-    },
-    {
-      "id": "mkt:01a2803b-ecaf-7449-b9c8-a0e30b8ba23c",
-      "time": "2026-12-17 03:02:20",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "Hang Seng Index",
-        "Impact bearish"
-      ],
-      "text": "Hang Seng Index futures fell 0.44% to 21,846 in overnight trading, trading 111 points below spot."
     }
   ]
 }
