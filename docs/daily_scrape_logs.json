@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23 11:06:56",
+  "updated": "2026-12-23 11:59:25",
   "items": [
     {
       "id": "2026122311",
       "date": "2026-12-23",
       "run_hour": 11,
-      "started_at": "2026-12-23 11:06:08",
-      "finished_at": "2026-12-23 11:06:56",
+      "started_at": "2026-12-23 11:59:06",
+      "finished_at": "2026-12-23 11:59:25",
       "status": "PARTIAL",
       "total_sources": 12,
       "success_count": 6,
@@ -15,7 +15,7 @@
         "cnyes",
         "taishin",
         "nomura",
-        "jin10",
+        "fx678",
         "investrade",
         "mizuho"
       ],
@@ -23,7 +23,7 @@
         "cathay",
         "edwardjones",
         "factset",
-        "fx678",
+        "jin10",
         "westpac",
         "uob"
       ],
@@ -90,23 +90,23 @@
         },
         {
           "source": "jin10",
+          "ok": false,
+          "status": "DATE_MISMATCH",
+          "reason": "jin10 日期不符：頁面最新日期是 2026-12-24，預期日期是 2026-12-23",
+          "title": "",
+          "url": "",
+          "expected_date": "2026-12-23",
+          "actual_date": "2026-12-24"
+        },
+        {
+          "source": "fx678",
           "ok": true,
           "status": "SUCCESS",
           "reason": "",
           "title": "",
-          "url": "https://xnews.jin10.com/details/238179",
+          "url": "https://news.fx678.com/202612230715112466.shtml",
           "expected_date": "2026-12-23",
           "actual_date": "2026-12-23"
-        },
-        {
-          "source": "fx678",
-          "ok": false,
-          "status": "NETWORK_ERROR",
-          "reason": "網路或 HTTP 請求失敗：HTTPSConnectionPool(host='news.fx678.com', port=443): Read timed out. (read timeout=30)",
-          "title": "",
-          "url": "",
-          "expected_date": "2026-12-23",
-          "actual_date": ""
         },
         {
           "source": "investrade",
