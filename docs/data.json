@@ -1,7 +1,116 @@
 {
-  "updated": "2026-12-23 07:59:01",
-  "count": 9608,
+  "updated": "2026-12-23 08:02:42",
+  "count": 9620,
   "items": [
+    {
+      "id": "5297669",
+      "time": "2026-12-23 08:01:44",
+      "tags": [
+        "公司"
+      ],
+      "text": "華聯控股：公司收到加拿大出具的不得實施本次交易的書面決定。"
+    },
+    {
+      "id": "mkt:01a2a034-2f3d-7ccf-863b-2429729ec7f8",
+      "time": "2026-12-23 08:01:43",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bearish"
+      ],
+      "text": "【South Korean shares rise, Japan's Nikkei falls at open】South Korea's KOSPI opened up 0.56% at 5,202.63 on Wednesday, Dec. 23. Japan's Nikkei Index opened down 0.40% at 60,772.45."
+    },
+    {
+      "id": "mkt:01a2a033-e985-7ccf-863b-1c03d1cd6bce",
+      "time": "2026-12-23 08:01:26",
+      "tags": [
+        "MKT News",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "The largest U.S. grid regulator has called for a pause on data center connections amid a widening imbalance between electricity supply and demand, foreign media reported."
+    },
+    {
+      "id": "5297668",
+      "time": "2026-12-23 08:00:47",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【澳大利亞樓市跌跌不休 虧本賣房者越來越多】澳大利亞房地產市場持續大跌，住宅和公寓價值大幅縮水，越來越多的澳大利亞人不得不虧本出售房產。根據房地產諮詢公司Cotality的報告，截至9月的三個月裡，超過5%的房產成交價低於當初的買入價。資料顯示，悉尼這一比例約為9%，墨爾本為13.1%，堪培拉為11%。隨著房價跌勢加速，今年第四季度虧本賣房的情況可能進一步加劇。澳大利亞目前正經歷至少40年來最嚴重的房地產市場低迷，上個月房價較峰值下跌8.5%，預計跌勢將持續至2027年。"
+    },
+    {
+      "id": "5297667",
+      "time": "2026-12-23 08:00:37",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "韓國綜合股價指數（KOSPI）開盤上漲0.5%，至5200.64點。"
+    },
+    {
+      "id": "mkt:01a2a032-fea2-7ccf-863b-15550d17d006",
+      "time": "2026-12-23 08:00:25",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225"
+      ],
+      "text": "BANK OF JAPAN minutes: Several members said the central bank must communicate appropriately to markets to avoid concerns that it may reassess the pace of ETF sales again in the near term."
+    },
+    {
+      "id": "5297666",
+      "time": "2026-12-23 08:00:24",
+      "tags": [
+        "市場"
+      ],
+      "text": "【日韓股市開盤】日經225指數上午開盤報60842.49點，跌幅0.28％。韓國綜合股價指數（KOSPI）開盤上漲0.5％，至5200.64點。"
+    },
+    {
+      "id": "5297665",
+      "time": "2026-12-23 07:59:53",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行會議紀要：多位委員表示，日本央行與市場溝通時，必須避免引發市場擔憂其可能在不久的將來再次審視其ETF出售步伐。"
+    },
+    {
+      "id": "5297664",
+      "time": "2026-12-23 07:59:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "華聯控股：終止收購 ARGENTUM LITHIUM S.A.100%股份。"
+    },
+    {
+      "id": "5297663",
+      "time": "2026-12-23 07:59:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普淡化立即對古巴動武可能性 稱外交努力仍在進行】據美國政治新聞網站 POLITICO 報道，美國總統唐納德·特朗普在採訪中淡化了美國立即對古巴採取軍事行動的可能性。特朗普表示，目前不存在需要動用武力的“緊迫局勢”，相關外交磋商仍在推進，包括部分古巴領導人可能接受美方提議移居至土耳其等第三國。不過他同時警告，若美方認定古巴生產或擁有武器，仍可能採取軍事行動。"
+    },
+    {
+      "id": "5297662",
+      "time": "2026-12-23 07:59:18",
+      "tags": [
+        "公司"
+      ],
+      "text": "【網宿科技：網宿安全從邊緣安全平臺升級到邊緣AI原生安全平臺，來應對新挑戰】網宿科技12月22日在機構調研時表示，AI普及帶來新挑戰、出現新場景，網宿安全從邊緣安全平臺升級到邊緣AI原生安全平臺，來應對新挑戰。一方面，使用AI提高公司自身安全對抗能力和運營效率；另外，釋出LLM WAF、UAG（Unified AI Governance）等新產品，後續根據市場需求進行產品升級。公司安全演武實驗室也持續做AI前沿研究。"
+    },
+    {
+      "id": "em:qqyh_rbyh:202612233961838293",
+      "time": "2026-12-23 07:58:01",
+      "tags": [
+        "央行",
+        "日本央行"
+      ],
+      "text": "日本央行釋出10月政策會議紀要顯示，一位委員表示條件允許時應再次加息。利率目前處於估測的中性利率區間內。"
+    },
     {
       "id": "mkt:01a2a02f-6d5c-7ccf-863b-0f0514dc780f",
       "time": "2026-12-23 07:56:32",
