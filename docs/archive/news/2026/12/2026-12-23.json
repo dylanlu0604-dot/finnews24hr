@@ -1,7 +1,115 @@
 {
   "date": "2026-12-23",
-  "count": 1294,
+  "count": 1305,
   "items": [
+    {
+      "id": "mkt:01a2a2a6-ba90-7ccf-8646-255ff5aa083c",
+      "time": "2026-12-23 19:26:04",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "DXY",
+        "Impact bearish"
+      ],
+      "text": "【Analyst sees limited further dollar upside as Fed hike expectations are priced in】XS.com analyst Simon-Peter Massabni said the dollar has limited near-term upside as markets have fully priced in Fed rate hikes. LSEG data show markets expect about 60 bps of cumulative Fed hikes in 2027, equivalent to at least two increases. The dollar index may need markets to price in three hikes next year to break above last week’s 21-month high of 106.650."
+    },
+    {
+      "id": "mkt:01a2a2a6-7987-7ccf-8646-1b04558b07e7",
+      "time": "2026-12-23 19:25:48",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Russian central bank: Price growth will ease to 4% in 1H 2027."
+    },
+    {
+      "id": "5298839",
+      "time": "2026-12-23 19:25:45",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "俄羅斯央行：當前價格增長率將在2027年上半年恢復至4%。"
+    },
+    {
+      "id": "5298838",
+      "time": "2026-12-23 19:25:41",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【斯迪克：擬向子公司增資合計10億元 滿足磁儲存介質、高階MLCC離型膜等重點專案資金需求】斯迪克公告，公司磁儲存介質、高階MLCC離型膜、高階功能性BOPET基膜擴產等重點專案的實施主體，分別為共躍星辰、斯迪克江蘇、興遠泰。為保障前述專案建設資金供給、最佳化主體資產負債結構，公司擬以自有資金向控股子公司共躍星辰增資1億元，以債權轉股權形式向全資子公司斯迪克江蘇增資4億元、向興遠泰增資5億元，同時將高分子薄膜材料業務相關生產裝置及附屬設施劃轉至興遠泰並以其增資。"
+    },
+    {
+      "id": "mkt:01a2a2a6-149e-7ccf-8646-132d16d30081",
+      "time": "2026-12-23 19:25:22",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Chip Wars",
+        "Magnificent 7",
+        "Star Stocks",
+        "NVIDIA",
+        "NVDA.O",
+        "Impact bearish",
+        "Nasdaq100",
+        "S&P500"
+      ],
+      "text": "【Analyst: S&P downgrade of NVIDIA credit rating deepens investor concerns】AJ Bell analyst Russ Mould said S&P’s downgrade of NVIDIA’s credit rating has heightened caution toward the AI sector and put a year-end Santa rally in U.S. stocks at risk. With the U.S. potentially tightening chip export restrictions, the move adds to market concerns. While the rationale was unsurprising, the downgrade has broader implications for AI investment and challenges NVIDIA’s position as a cornerstone of the sector."
+    },
+    {
+      "id": "5298837",
+      "time": "2026-12-23 19:25:15",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【萊茵金屬掌門人押注自家公司虧損430萬歐元】歐洲軍工企業萊茵金屬股價較2025年9月曆史高點下跌超過一半，過去11個月累計釋出五次銷售或利潤預警。其CEO今年以來斥資1460萬歐元，分九次買入自家公司股票。然而，隨著股價持續回落，其賬面浮虧約430萬歐元。"
+    },
+    {
+      "id": "5298836",
+      "time": "2026-12-23 19:24:26",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【武漢公積金出臺新規：初婚初育、多子女家庭貨款額度上浮30%】12月21日，武漢住房公積金管理中心官網釋出《武漢住房公積金管理中心關於助力生育友好型社會建設有關事項的通知》，符合條件的初婚初育家庭、多子女家庭申請公積金貸款，最高貸款額度可上浮30%；其中多子女家庭在購房貸款套數認定時還可核減1套，該政策自發布之日起實施。"
+    },
+    {
+      "id": "5298835",
+      "time": "2026-12-23 19:24:11",
+      "tags": [
+        "公司"
+      ],
+      "text": "【宏盛股份：擬發行不超2.45億元可轉換公司債券】宏盛股份公告，公司披露向不特定物件發行可轉換公司債券預案，本次可轉換公司債券發行總額不超過人民幣2.45億元（含本數），按面值發行，每張面值為人民幣100元，期限為自發行之日起6年。募集資金扣除發行費用後，將全部投資於冷源模組生產線建設專案，專案投資總額3.5億元，擬投入募集資金金額2.45億元。本次發行尚待公司股東會審議、上海證券交易所發行上市稽核並報經中國證監會同意註冊後方可實施。"
+    },
+    {
+      "id": "5298834",
+      "time": "2026-12-23 19:23:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【京東上線追覓促銷活動，部分產品降價超千元】12月23日訊息，京東APP上線“追覓爆款”促銷活動，多款產品參加補貼，其中部分單品降價超千元。活動頁面顯示，追覓X50 Pro、S50均補貼1100元。追覓京東自營旗艦店對財聞表示，目前活動優惠力度較大，使用補貼下單即1999元，無需以舊換新、不需舊品，商品為現貨，付款後會儘快發貨。財聞注意到，當收貨地設定為杭州、北京等地，商品詳情頁的到貨時間顯示為“明日達”。"
+    },
+    {
+      "id": "5298833",
+      "time": "2026-12-23 19:23:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "【京東擬20-30億元注資追覓：部分可轉債、部分可能是貨款】從接近交易的人士處獲悉，京東預計按約50億元投前估值，投資20-30億元。截至發稿，京東、追覓雙方未回應。京東給追覓的TS（投資意向書）已籤，整體盡職調查也已完成。雙方還在商談後續具體投資金額、估值和持股比例，投資形式可能一部分是可轉債，一部分是折價採購庫存商品。據我們瞭解，京東預計在12月31日前以可轉債形式先給追覓提供一筆錢，幫助它爭取恢復生產和備貨的時間。目前，京東已經摺價採購了一批追覓的庫存商品，貨款約6億元，最近上架了追覓清倉銷售專題頁。20-30億元相當於追覓2025年時一個多月的營收額。（晚點LatePost）"
+    },
+    {
+      "id": "5298832",
+      "time": "2026-12-23 19:22:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美副總統萬斯的通訊主管將於年底離開白宮】   一名高階官員透露，美國副總統萬斯的通訊主管、也是其任職時間最長的助手之一泰勒·範·柯克，將於年底離開白宮，轉入私營部門。範·柯克曾在萬斯俄亥俄州聯邦參議員競選勝出的競選團隊中擔任通訊主管，並在2024年特朗普—萬斯競選期間擔任隨行新聞秘書。"
+    },
     {
       "id": "mkt:01a2a2a3-81e4-7ccf-8646-087e162321cc",
       "time": "2026-12-23 19:22:33",
