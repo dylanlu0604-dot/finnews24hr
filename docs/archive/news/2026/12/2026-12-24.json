@@ -1,7 +1,40 @@
 {
   "date": "2026-12-24",
-  "count": 159,
+  "count": 163,
   "items": [
+    {
+      "id": "mkt:01a2a417-bf42-7ccf-864e-94d355ac9867",
+      "time": "2026-12-24 02:09:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukrainian President ZELENSKIY discussed Russian attacks, a holiday ceasefire and an upcoming new round of Russia-Ukraine prisoner-of-war exchanges with Pope Leo."
+    },
+    {
+      "id": "5299317",
+      "time": "2026-12-24 02:06:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "當地政府稱，秘魯週一夜間山體滑坡造成的死亡人數升至54人，另有60人失蹤。"
+    },
+    {
+      "id": "5299316",
+      "time": "2026-12-24 02:05:47",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國5年期國債收益率下降2.712%，低於預售時的2.725%。"
+    },
+    {
+      "id": "5299315",
+      "time": "2026-12-24 02:05:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "英偉達漲超3%。"
+    },
     {
       "id": "mkt:01a2a414-0622-7ccf-864e-88a40c47cb7d",
       "time": "2026-12-24 02:05:05",
