@@ -1,7 +1,26 @@
 {
-  "updated": "2026-12-24 02:46:47",
-  "count": 10166,
+  "updated": "2026-12-24 02:50:29",
+  "count": 10164,
   "items": [
+    {
+      "id": "5299342",
+      "time": "2026-12-24 02:47:23",
+      "tags": [
+        "公司",
+        "觀點",
+        "國際"
+      ],
+      "text": "【高盛將收購美國金瑞基金旗下主題ETF 進一步擴充產品陣容】高盛集團將收購美國金瑞基金(KraneShares)投資顧問業務旗下的一系列主題ETF。這項交易將為高盛資產管理規模達1460億美元的ETF平臺增添投資於全球增長主題和新興技術的ETF。"
+    },
+    {
+      "id": "mkt:01a2a43a-2a88-7ccf-864f-36d9fc2e0571",
+      "time": "2026-12-24 02:46:44",
+      "tags": [
+        "MKT News",
+        "Macro & Rates"
+      ],
+      "text": "【BOC minutes: Officials unanimously backed December rate hike】BOC policymakers unanimously supported a 25-bp hike to 2.75%, saying growth was above potential, most economic slack had been absorbed and stimulus introduced in spring 2025 was no longer needed. They said higher rates would help limit the risk of rising energy prices spreading through the economy and pushing up inf. The economy was more resilient than expected, while lower energy prices had improved the near-term inf outlook since October. But the timing and extent of energy-cost pass-through to consumer prices remain uncertain; some businesses still plan to pass higher costs on to customers. Future rate moves will depend on economic data, the growth and inf outlook, and risk assessments. Most economists and money markets expect rates to hold at 2.75% through mid-next year, with a possible 25-bp hike around June."
+    },
     {
       "id": "5299341",
       "time": "2026-12-24 02:45:10",
@@ -90922,43 +90941,6 @@
         "市場"
       ],
       "text": "【費城半導體指數日內漲6%】費城半導體指數日內漲6.04%，現報9374.19點。英偉達漲3.28%，博通漲3.83%，美光漲7.81%，英特爾漲4.18%，AMD漲10.18%，高通漲6.95%，臺積電漲4.85%，阿斯麥漲4.86%。"
-    },
-    {
-      "id": "5285196",
-      "time": "2026-12-17 02:49:56",
-      "tags": [
-        "市場"
-      ],
-      "text": "納斯達克指數期貨漲2.00%，現報26536.750點；道瓊斯指數期貨漲0.59%，現報48426.000點；標普500指數期貨漲1.19%，現報7042.778點。"
-    },
-    {
-      "id": "5285193",
-      "time": "2026-12-17 02:47:32",
-      "tags": [
-        "市場"
-      ],
-      "text": "標普500指數期貨漲1.01%，現報7030.000點；道瓊斯指數期貨漲0.42%，現報48345.340點；納斯達克指數期貨漲1.76%，現報26475.158點。"
-    },
-    {
-      "id": "mkt:01a2802e-5fe1-7449-b9c8-887fa11bb9e3",
-      "time": "2026-12-17 02:47:31",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Wall Street (US)",
-        "S&P500",
-        "Impact bullish"
-      ],
-      "text": "The S&P 500 extends gains to 1%."
-    },
-    {
-      "id": "5285192",
-      "time": "2026-12-17 02:47:13",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "標普500指數漲1.01%，現報6963.140點；道指漲0.47%，現報47937.219點；納指漲1.26%，現報23397.737點。"
     }
   ]
 }

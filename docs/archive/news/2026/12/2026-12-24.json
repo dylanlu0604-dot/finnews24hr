@@ -1,7 +1,26 @@
 {
   "date": "2026-12-24",
-  "count": 209,
+  "count": 211,
   "items": [
+    {
+      "id": "5299342",
+      "time": "2026-12-24 02:47:23",
+      "tags": [
+        "公司",
+        "觀點",
+        "國際"
+      ],
+      "text": "【高盛將收購美國金瑞基金旗下主題ETF 進一步擴充產品陣容】高盛集團將收購美國金瑞基金(KraneShares)投資顧問業務旗下的一系列主題ETF。這項交易將為高盛資產管理規模達1460億美元的ETF平臺增添投資於全球增長主題和新興技術的ETF。"
+    },
+    {
+      "id": "mkt:01a2a43a-2a88-7ccf-864f-36d9fc2e0571",
+      "time": "2026-12-24 02:46:44",
+      "tags": [
+        "MKT News",
+        "Macro & Rates"
+      ],
+      "text": "【BOC minutes: Officials unanimously backed December rate hike】BOC policymakers unanimously supported a 25-bp hike to 2.75%, saying growth was above potential, most economic slack had been absorbed and stimulus introduced in spring 2025 was no longer needed. They said higher rates would help limit the risk of rising energy prices spreading through the economy and pushing up inf. The economy was more resilient than expected, while lower energy prices had improved the near-term inf outlook since October. But the timing and extent of energy-cost pass-through to consumer prices remain uncertain; some businesses still plan to pass higher costs on to customers. Future rate moves will depend on economic data, the growth and inf outlook, and risk assessments. Most economists and money markets expect rates to hold at 2.75% through mid-next year, with a possible 25-bp hike around June."
+    },
     {
       "id": "5299341",
       "time": "2026-12-24 02:45:10",
