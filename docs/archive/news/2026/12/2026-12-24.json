@@ -1,7 +1,17 @@
 {
   "date": "2026-12-24",
-  "count": 402,
+  "count": 403,
   "items": [
+    {
+      "id": "mkt:01a2a532-9d22-7ccf-8651-cdf09b7c9b4a",
+      "time": "2026-12-24 07:18:06",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "The SEC is pressuring Anthropic to comply with U.S. President Trump’s order to rename AI as SI (superintelligence), the Washington Post reports."
+    },
     {
       "id": "5299471",
       "time": "2026-12-24 07:16:24",
