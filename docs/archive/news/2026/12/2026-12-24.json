@@ -1,7 +1,69 @@
 {
   "date": "2026-12-24",
-  "count": 139,
+  "count": 146,
   "items": [
+    {
+      "id": "mkt:01a2a410-7b38-7ccf-864e-4d16df9e50b8",
+      "time": "2026-12-24 02:01:13",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Weekly Total Natural Gas Rig Count (Dec.25) | actual 127 | previous 126"
+    },
+    {
+      "id": "mkt:01a2a410-6d8f-7ccf-864e-46734358add6",
+      "time": "2026-12-24 02:01:09",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Weekly Total Rig Count (Dec.25) | actual 614 | previous 612"
+    },
+    {
+      "id": "5299309",
+      "time": "2026-12-24 02:01:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "貝克休斯：截至12月23日當週，美國天然氣鑽井平臺數量增加1臺，至127臺。"
+    },
+    {
+      "id": "mkt:01a2a410-50a8-7ccf-864e-3f10ae9439be",
+      "time": "2026-12-24 02:01:02",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Weekly Total Oil Rig Count (Dec.25) | actual 477 | previous 476"
+    },
+    {
+      "id": "5299308",
+      "time": "2026-12-24 02:01:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國貝克休斯：截至12月23日當週，美國石油鑽井數增加1臺，至477臺（同比增加68臺）。"
+    },
+    {
+      "id": "5299307",
+      "time": "2026-12-24 01:59:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "倫敦金銀市場協會：目前正在調查影響其網站的可疑活動。"
+    },
+    {
+      "id": "5299306",
+      "time": "2026-12-24 01:59:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "倫敦金銀市場協會：作為預防措施，倫敦金銀市場協會入口網站的訪問許可權，包括歷史倫敦金銀市場協會貴金屬價格資料，已被暫時暫停。"
+    },
     {
       "id": "5299305",
       "time": "2026-12-24 01:57:17",
