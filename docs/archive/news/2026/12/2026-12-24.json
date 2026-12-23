@@ -1,7 +1,104 @@
 {
   "date": "2026-12-24",
-  "count": 188,
+  "count": 200,
   "items": [
+    {
+      "id": "mkt:01a2a42e-cac1-7ccf-864f-0a750949f9a8",
+      "time": "2026-12-24 02:34:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "BOC minutes: Officials focused on whether to raise the policy rate at the December meeting or wait for more information before deciding in January."
+    },
+    {
+      "id": "mkt:01a2a42e-096f-7ccf-864f-062fc926b16c",
+      "time": "2026-12-24 02:33:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "BOC minutes: Officials no longer expect inf to keep rising in 2026."
+    },
+    {
+      "id": "mkt:01a2a42d-be5c-7ccf-864e-fa6e158fe1c1",
+      "time": "2026-12-24 02:33:10",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "BOC minutes: Officials are prepared to assess incoming data before considering further monetary policy adjustments."
+    },
+    {
+      "id": "mkt:01a2a42d-8a7f-7ccf-864e-f5904fd8c91d",
+      "time": "2026-12-24 02:32:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "BOC meeting minutes: Officials unanimously agreed the current CPI outlook is lower than previously expected."
+    },
+    {
+      "id": "mkt:01a2a42d-4efe-7ccf-864e-ec99cda986f4",
+      "time": "2026-12-24 02:32:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "BOC minutes: The economy is expected to rebound in Q1, but the growth outlook remains highly uncertain."
+    },
+    {
+      "id": "mkt:01a2a42d-2a68-7ccf-864e-e4fb8f72d682",
+      "time": "2026-12-24 02:32:32",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "BOC minutes: Prices of non-energy producer goods remain elevated, as do import prices."
+    },
+    {
+      "id": "mkt:01a2a42d-1262-7ccf-864e-d8e760f338f9",
+      "time": "2026-12-24 02:32:26",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Inf remains too high, while economic slack has narrowed further, BOC minutes show."
+    },
+    {
+      "id": "5299336",
+      "time": "2026-12-24 02:32:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "【險資機構年內調研超過1.5萬次 積極佈局春季行情】記者近日調研瞭解到，今年以來，共有200多家險資機構累計調研超過1.55萬次，主要關注科技、銀行、消費等行業。機構預計2027年險企“開門紅”保費收入有望雙位數增長，分紅險銷售有利於險資機構春季配置權益資產。（上證報）"
+    },
+    {
+      "id": "mkt:01a2a42c-f834-7ccf-864e-d23838023a4b",
+      "time": "2026-12-24 02:32:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "BOC minutes: Officials remain concerned that businesses will raise prices to offset costs."
+    },
+    {
+      "id": "mkt:01a2a42c-a41e-7ccf-864e-c9b1df12de4a",
+      "time": "2026-12-24 02:31:58",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "BOC minutes cover discussions before the Dec. 9 rate hike to 2.75%."
+    },
+    {
+      "id": "mkt:01a2a42c-5dbc-7ccf-864e-c3959b8e9b2a",
+      "time": "2026-12-24 02:31:40",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "BOC minutes: Policymakers reached a clear consensus on cutting rates to reduce inf risks."
+    },
+    {
+      "id": "em:qqyh_jndyh:202612243962680251",
+      "time": "2026-12-24 02:31:09",
+      "tags": [
+        "央行",
+        "加拿大央行"
+      ],
+      "text": "加拿大央行不再預計通脹將在2026年繼續上升。加拿大央行表示，自10月貨幣政策報告發布以來，近期通脹前景有所改善。"
+    },
     {
       "id": "5299335",
       "time": "2026-12-24 02:30:52",
