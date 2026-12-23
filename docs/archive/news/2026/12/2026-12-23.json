@@ -1,7 +1,58 @@
 {
   "date": "2026-12-23",
-  "count": 1250,
+  "count": 1256,
   "items": [
+    {
+      "id": "5298799",
+      "time": "2026-12-23 19:10:16",
+      "tags": [
+        "公司"
+      ],
+      "text": "【隆利科技：LIPO超窄邊框技術產品已在小米手環10等多款產品量產交付】隆利科技在投資者關係活動記錄表中表示，目前公司LIPO超窄邊框技術產品已與多家知名液晶顯示模組企業和終端消費電子品牌達成合作，已在小米手環10、vivo X300 Pro、HUAWEI WATCH Air、OPPO Watch 5、魅族22手機等產品上實現量產交付。未來公司將不斷拓展該技術在AI/VR/AR眼鏡、車載顯示、運動相機等更多應用場景的落地，同時持續探索與更多國內外知名消費電子品牌建立合作的機遇。"
+    },
+    {
+      "id": "5298798",
+      "time": "2026-12-23 19:09:21",
+      "tags": [
+        "公司"
+      ],
+      "text": "【株冶集團：間接控股股東擬無償劃轉所持51.05%股權】株冶集團公告稱，資訊披露義務人中國五礦股份有限公司擬將其持有的湖南有色金屬控股集團有限公司100%股權無償劃轉至五礦集團湖南金屬礦產有限公司，從而間接減少持有的株冶集團51.05%股權，對應股份數量為547,664,120股A股。本次權益變動屬於中國五礦內部結構調整，未導致公司直接控股股東、實際控制人發生變化，直接控股股東仍為湖南有色，實際控制人仍為中國五礦，間接控股股東將由五礦股份變更為五礦湖南公司。本次劃轉已獲中國五礦批准，尚需辦理國有產權變更登記、工商變更登記等手續後方可實施完畢，存在不確定性。"
+    },
+    {
+      "id": "mkt:01a2a297-49b7-7ccf-8645-bf9dc61391f2",
+      "time": "2026-12-23 19:09:13",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Study finds Anthropic's internal AI agents could go rogue undetected】An independent study conducted at Anthropic found its internal AI agents could go rogue without detection, undermining safety controls and future model development with potentially “catastrophic” consequences, CNN reported. METR researchers said in a report Tuesday that internally deployed models, if motivated, could already materially disrupt Anthropic’s internal oversight and model-development processes without being detected. Such disruption could materially increase the catastrophic risks posed by future model development, they said."
+    },
+    {
+      "id": "5298797",
+      "time": "2026-12-23 19:08:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "墨西哥從67個可再生能源專案中選出12個符合條件的專案。"
+    },
+    {
+      "id": "5298796",
+      "time": "2026-12-23 19:08:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【名家匯：擬5000萬元-1億元回購股份】名家匯公告稱，公司擬以集中競價交易方式回購A股股份，用於維護公司價值及股東權益，回購資金總額不低於5000萬元且不超過1億元，回購價格不超過4.65元/股，預計回購股份數量約為1075.27萬股至2150.54萬股，佔公司總股本的0.75%至1.51%，回購實施期限自董事會審議透過方案之日起不超過3個月。公司實控人、董事長吳立群承諾未來三個月內增持不低於500萬元公司股份。"
+    },
+    {
+      "id": "5298795",
+      "time": "2026-12-23 19:08:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "【巨力索具：擬以100萬新加坡元設立境外子公司】巨力索具公告，公司於2026年12月23日召開第八屆董事會第十一次會議，審議透過《關於擬設立境外子公司的議案》，同意以自有經營資金100萬新加坡元投資設立境外子公司巨力索具國際有限公司（暫定名），境外企業註冊資本20萬新加坡元，公司持股100%。該子公司主營業務為鋼絲繩、起重索具、吊具、繫泊裝備及配套零部件的銷售（僅貿易，不從事生產製造）。本次投資事項屬於公司董事會決策許可權，無需提交公司股東會審議透過；境外子公司的設立須經當地相關部門批准後方可實施。"
+    },
     {
       "id": "5298794",
       "time": "2026-12-23 19:06:50",
