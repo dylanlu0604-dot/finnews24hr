@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-24 02:43:01",
-  "count": 10167,
+  "updated": "2026-12-24 02:46:47",
+  "count": 10166,
   "items": [
+    {
+      "id": "5299341",
+      "time": "2026-12-24 02:45:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "聯合國秘書長古特雷斯：呼籲對以色列境內針對阿拉伯公民的種族主義暴力採取“零容忍”態度。"
+    },
     {
       "id": "5299340",
       "time": "2026-12-24 02:41:07",
@@ -90951,26 +90959,6 @@
         "焦點"
       ],
       "text": "標普500指數漲1.01%，現報6963.140點；道指漲0.47%，現報47937.219點；納指漲1.26%，現報23397.737點。"
-    },
-    {
-      "id": "mkt:01a2802c-6fde-7449-b9c8-83768cec4ed8",
-      "time": "2026-12-17 02:45:25",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "Venezuela's state oil company chief Héctor Obregón said the country has exported an average of 22 million barrels of oil a month this year."
-    },
-    {
-      "id": "5285191",
-      "time": "2026-12-17 02:44:29",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國財長貝森特將於當地時間下午2點在邁阿密論壇發表講話。"
     }
   ]
 }
