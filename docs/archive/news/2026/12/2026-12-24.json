@@ -1,7 +1,34 @@
 {
   "date": "2026-12-24",
-  "count": 370,
+  "count": 373,
   "items": [
+    {
+      "id": "5299448",
+      "time": "2026-12-24 06:49:29",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【韓國央行工會宣佈與政府“全面開戰” 上千員工集會抗議搬遷】據報道，韓國政府23日公佈第二次公共機構地方遷移計劃，決定將首都圈340家納入搬遷評估範圍機構中的174家遷往地方，其中包括韓國銀行。韓國銀行工會當天發表宣告，批評政府的搬遷決定缺乏明確的原則和標準，並宣佈與政府“全面開戰”。23日晚，韓國銀行上千名員工在位於首爾的韓國銀行貨幣博物館前舉行抗議集會，兩名工會幹部現場剃髮，隨後抗議人員向青瓦臺方向行進，要求政府撤回搬遷決定、保障央行獨立性。（環球時報）"
+    },
+    {
+      "id": "5299447",
+      "time": "2026-12-24 06:48:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "【Citadel Securities就美國SEC廢除交易穿透規則提出挑戰】Citadel Securities正在挑戰華爾街監管機構廢除一項旨在保證股票交易以最佳公開報價執行的規則的決定。這家做市商周三向美國聯邦上訴法院提交請願書，要求審查證券交易委員會（SEC）12月18日廢除所謂“交易穿透規則（trade-through rule）”的決定。SEC的兩名委員表示，該要求導致了過度複雜且碎片化的交易執行市場。"
+    },
+    {
+      "id": "mkt:01a2a515-f240-7ccf-8651-9501335906e9",
+      "time": "2026-12-24 06:46:48",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Poland signs contract to buy 46 fire-control radars】Poland’s Armament Agency signed an 8.3 billion zloty ($2 billion) contract on the 23rd for 46 multifunction fire-control radars for the Narew air defense system. A Polish defense industry company will fulfill the contract, with deliveries scheduled for 2030-2036."
+    },
     {
       "id": "mkt:01a2a514-fb18-7ccf-8651-8b2562399039",
       "time": "2026-12-24 06:45:44",
