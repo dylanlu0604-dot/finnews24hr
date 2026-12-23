@@ -1,7 +1,35 @@
 {
   "date": "2026-12-24",
-  "count": 361,
+  "count": 364,
   "items": [
+    {
+      "id": "5299443",
+      "time": "2026-12-24 06:38:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "SK海力士：投資將以現金方式進行。"
+    },
+    {
+      "id": "5299442",
+      "time": "2026-12-24 06:38:05",
+      "tags": [
+        "公司",
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "SK海力士將於2027年向人工智慧及晶片基金投資100億美元。"
+    },
+    {
+      "id": "mkt:01a2a50d-5f86-7ccf-8651-74888e121b9e",
+      "time": "2026-12-24 06:37:26",
+      "tags": [
+        "MKT News",
+        "FFIE.O"
+      ],
+      "text": "FARADAY FUTURE announced an 80-for-1 reverse stock split, effective at the open on Dec. 29, 2026."
+    },
     {
       "id": "5299441",
       "time": "2026-12-24 06:31:52",
