@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-24 02:39:18",
+  "updated": "2026-12-24 02:43:01",
   "count": 10167,
   "items": [
+    {
+      "id": "5299340",
+      "time": "2026-12-24 02:41:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭總統澤連斯基：烏方談判小組今天與美方保持接觸，停火第一階段定於基輔時間今晚11時開始。第一階段是聖誕節期間的48小時靜默，第二階段是新年，第三階段是按舊曆計算的聖誕節，總計三個48小時時段。烏克蘭已準備好盡一切必要努力確保停火，如果俄羅斯方面出現任何違反停火的行為，烏方將作出對等回應。他還表示，非常希望近期能夠落實雙方商定的下一階段換俘，目前正在籌備。"
+    },
+    {
+      "id": "mkt:01a2a434-b7c8-7ccf-864f-2b8cc328e31b",
+      "time": "2026-12-24 02:40:47",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bearish",
+        "XAUUSD",
+        "DAX",
+        "Impact bullish"
+      ],
+      "text": "Ukrainian President Zelenskiy: Our negotiating team was in contact with the U.S. side today. The first phase of the ceasefire plan begins tonight at 11 p.m. Kyiv time."
+    },
     {
       "id": "mkt:01a2a432-6f40-7ccf-864f-25fad046e5c0",
       "time": "2026-12-24 02:38:18",
@@ -90950,23 +90971,6 @@
         "國際"
       ],
       "text": "美國財長貝森特將於當地時間下午2點在邁阿密論壇發表講話。"
-    },
-    {
-      "id": "mkt:01a28028-d0dd-7449-b9c8-7b38591d2a73",
-      "time": "2026-12-17 02:41:27",
-      "tags": [
-        "MKT News",
-        "UAL.O"
-      ],
-      "text": "United Airlines (UAL.O) will launch its CRJ450 premium regional jet this Friday."
-    },
-    {
-      "id": "5285190",
-      "time": "2026-12-17 02:40:05",
-      "tags": [
-        "其他"
-      ],
-      "text": "標普將Icahn Enterprises的信用評級從B+下調至B-。"
     }
   ]
 }

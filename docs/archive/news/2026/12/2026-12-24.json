@@ -1,7 +1,28 @@
 {
   "date": "2026-12-24",
-  "count": 206,
+  "count": 208,
   "items": [
+    {
+      "id": "5299340",
+      "time": "2026-12-24 02:41:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭總統澤連斯基：烏方談判小組今天與美方保持接觸，停火第一階段定於基輔時間今晚11時開始。第一階段是聖誕節期間的48小時靜默，第二階段是新年，第三階段是按舊曆計算的聖誕節，總計三個48小時時段。烏克蘭已準備好盡一切必要努力確保停火，如果俄羅斯方面出現任何違反停火的行為，烏方將作出對等回應。他還表示，非常希望近期能夠落實雙方商定的下一階段換俘，目前正在籌備。"
+    },
+    {
+      "id": "mkt:01a2a434-b7c8-7ccf-864f-2b8cc328e31b",
+      "time": "2026-12-24 02:40:47",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bearish",
+        "XAUUSD",
+        "DAX",
+        "Impact bullish"
+      ],
+      "text": "Ukrainian President Zelenskiy: Our negotiating team was in contact with the U.S. side today. The first phase of the ceasefire plan begins tonight at 11 p.m. Kyiv time."
+    },
     {
       "id": "mkt:01a2a432-6f40-7ccf-864f-25fad046e5c0",
       "time": "2026-12-24 02:38:18",
