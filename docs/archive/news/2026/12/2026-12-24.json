@@ -1,7 +1,74 @@
 {
   "date": "2026-12-24",
-  "count": 200,
+  "count": 206,
   "items": [
+    {
+      "id": "mkt:01a2a432-6f40-7ccf-864f-25fad046e5c0",
+      "time": "2026-12-24 02:38:18",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "Former Serbian central bank governor Soskic nominated as prime ministerial candidate"
+    },
+    {
+      "id": "5299339",
+      "time": "2026-12-24 02:38:00",
+      "tags": [
+        "公司"
+      ],
+      "text": "智利礦業部長：英美資源集團未能在期限內落實整改措施，洛斯布朗塞（Los Bronces）銅礦因安全隱患，將面臨無固定期限的停產。"
+    },
+    {
+      "id": "mkt:01a2a431-8143-7ccf-864f-18382db1fa7f",
+      "time": "2026-12-24 02:37:17",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Energy",
+        "Market Regions",
+        "Greater China",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "【China night-session futures close】At the 2:30 a.m. close, the most-active Shanghai gold contract rose 0.22% to 781 yuan/g, silver gained 1.30% to 9,981 yuan/kg, and SC crude oil fell 4.41% to 572 yuan/bbl."
+    },
+    {
+      "id": "mkt:01a2a431-6b6c-7ccf-864f-156871f2b2da",
+      "time": "2026-12-24 02:37:11",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Greater China",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "Shanghai Gold Exchange gold T+D rose 0.23% to 778.99 yuan/gram at Wednesday’s evening close. Silver T+D gained 1.19% to 9,976 yuan/kg."
+    },
+    {
+      "id": "5299338",
+      "time": "2026-12-24 02:36:42",
+      "tags": [
+        "央行",
+        "其他",
+        "焦點"
+      ],
+      "text": "塞爾維亞央行前行長紹什基奇被提名為總理候選人。"
+    },
+    {
+      "id": "5299337",
+      "time": "2026-12-24 02:35:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "塞爾維亞議會議長授權德揚·索斯基奇組建政府。"
+    },
     {
       "id": "mkt:01a2a42e-cac1-7ccf-864f-0a750949f9a8",
       "time": "2026-12-24 02:34:19",
