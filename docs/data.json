@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-24 06:43:10",
-  "count": 10116,
+  "updated": "2026-12-24 06:46:53",
+  "count": 10115,
   "items": [
+    {
+      "id": "mkt:01a2a514-fb18-7ccf-8651-8b2562399039",
+      "time": "2026-12-24 06:45:44",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "【Trump signals interest in bipartisan cooperation after call with House Democratic leader】President Trump spoke with House Democratic Leader Hakeem Jeffries and signaled interest in bipartisan cooperation, Semafor reported. Trump said he did not want to use his veto power to block Democratic bills and hoped to reach major agreements with Democrats. The two also discussed healthcare and immigration, without details, and may meet in person after the holidays once new members of Congress are sworn in."
+    },
+    {
+      "id": "5299446",
+      "time": "2026-12-24 06:44:54",
+      "tags": [
+        "公司"
+      ],
+      "text": "【山西新絳化工廠爆炸5人失聯】昨晚22時10分左右，山西省新絳經濟技術開發區德鑫化工有限公司發生爆炸，造成該工廠工人5人失聯。目前現場救援、醫療救治仍在進行，事故原因正在進一步調查中。(央視新聞)"
+    },
     {
       "id": "mkt:01a2a511-ae27-7ccf-8651-8732a3f3ee77",
       "time": "2026-12-24 06:42:08",
@@ -90506,31 +90524,6 @@
         "國際"
       ],
       "text": "哥倫比亞總統佩特羅：美國將把部分哥倫比亞商品的關稅下調至10%。"
-    },
-    {
-      "id": "5285349",
-      "time": "2026-12-17 06:46:48",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國將取消對部分哥倫比亞商品徵收的12.5%關稅。"
-    },
-    {
-      "id": "em:qqyh_ozyh:202612173957284243",
-      "time": "2026-12-17 06:45:09",
-      "tags": [
-        "央行",
-        "歐洲央行"
-      ],
-      "text": "【德科斯正式獲任歐洲央行新任行長】當地時間12月16日，歐盟領導人在布魯塞爾舉行的歐洲理事會會議上正式任命西班牙經濟學家巴勃羅·埃爾南德斯·德科斯為歐洲中央銀行下一任行長，任期八年，不可連任。他將於2027年2月8日接替現任行長克里斯蒂娜·拉加德。"
-    },
-    {
-      "id": "5285348",
-      "time": "2026-12-17 06:43:34",
-      "tags": [
-        "其他"
-      ],
-      "text": "【塞爾維亞爆炸軍工廠明火已被撲滅】塞爾維亞內務部16日證實，位於首都貝爾格萊德西南郊巴里奇地區的“第一火花”軍工廠發生爆炸4天后，現場明火已被內務部應急管理部門人員撲滅。（新華社）"
     }
   ]
 }
