@@ -1,7 +1,81 @@
 {
   "date": "2026-12-23",
-  "count": 890,
+  "count": 897,
   "items": [
+    {
+      "id": "mkt:01a2a113-95ac-7ccf-863e-8e29a7fa25c7",
+      "time": "2026-12-23 12:05:44",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Japanese Prime Minister Sanae Takaichi said tax revenue could approach 100 trillion yen next year."
+    },
+    {
+      "id": "mkt:01a2a113-5be4-7ccf-863e-84fbfe2c3ceb",
+      "time": "2026-12-23 12:05:29",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bullish",
+        "USDJPY"
+      ],
+      "text": "Japanese Prime Minister Takaichi: Japan will compile a budget of about 151.7 trillion yen for the next fiscal year."
+    },
+    {
+      "id": "5297990",
+      "time": "2026-12-23 12:05:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本首相高市早苗：明年稅收可能接近100萬億日元。"
+    },
+    {
+      "id": "5297989",
+      "time": "2026-12-23 12:04:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本首相高市早苗：將編制約151.7萬億日元的下一財年預算。"
+    },
+    {
+      "id": "5297988",
+      "time": "2026-12-23 12:04:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "泰國工業聯合會：泰國11月汽車出口同比增長0.03%（10月為下降34.38%）。"
+    },
+    {
+      "id": "mkt:01a2a112-05e8-7ccf-863e-79781ca6c890",
+      "time": "2026-12-23 12:04:02",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China Tech Giants",
+        "Star Stocks",
+        "Tencent",
+        "Alibaba",
+        "Market Regions",
+        "Greater China",
+        "Hang Seng Index",
+        "Impact bullish",
+        "0700.HK",
+        "9988.HK"
+      ],
+      "text": "【Hong Kong stocks: Hang Seng and Hang Seng Tech rise more than 2% at midday as internet leaders rally】Hong Kong stocks rallied through the morning, with the Hang Seng Index up 2.15% at 22,707.79 and the Hang Seng Tech Index up 2.02% at 3,617.36 at the midday break. Market turnover was HK$102.614 bln. Mobile gaming, leading internet stocks and media and entertainment shares outperformed, while application software, physical AI and energy stocks lagged. KE Holdings rose more than 5%; Tencent and NetEase gained more than 4% each; Alibaba and Meituan added more than 3% each. Zhipu fell more than 8%, Zhongji Innolight more than 5%, Shenghong Technology more than 4% and Luxshare Precision more than 2%."
+    },
+    {
+      "id": "5297986",
+      "time": "2026-12-23 12:02:36",
+      "tags": [
+        "資料"
+      ],
+      "text": "【調查：澳大利亞2027年經濟增速預期下調至1.4%，通脹預期上調】隨著經濟學家上調通脹和失業率預期，澳大利亞經濟預計2027年將增長1.4%，低於媒體上一次調查預測的1.5%。2027年消費物價通脹預期從上一次調查的3.1%上調至3.2%；失業率預期從5.0%上調至5.1%。市場預計，澳大利亞儲備銀行的現金利率將在2027年第二季度之前維持在4.85%，隨後在2027年底前降至4.35%。"
+    },
     {
       "id": "mkt:01a2a10f-e4e8-7ccf-863e-719bd9feb474",
       "time": "2026-12-23 12:01:42",
