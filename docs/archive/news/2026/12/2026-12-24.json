@@ -1,7 +1,25 @@
 {
   "date": "2026-12-24",
-  "count": 375,
+  "count": 377,
   "items": [
+    {
+      "id": "5299450",
+      "time": "2026-12-24 06:56:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "【報道：香港金管局要求銀行增派人手應對假期網路安全風險】據《香港經濟日報》報道，針對日益增長的與人工智慧相關的網路安全風險及潛在詐騙，香港金融管理局（HKMA）要求銀行在聖誕和新年假期期間確保配備充足的人員。香港金管局已致函要求銀行董事會和管理層確保在IT、網路安全和客戶服務運營方面配備充足的人手。"
+    },
+    {
+      "id": "mkt:01a2a51d-8893-7ccf-8651-a6b6721f7007",
+      "time": "2026-12-24 06:55:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Brazil issues highest-level heat alert】Brazil’s National Institute of Meteorology issued its highest-level heat alert for southeastern Brazil and parts of the Center-West, effective through the 28th. Temperatures in the affected areas are expected to exceed seasonal averages by more than 5°C over the next five days."
+    },
     {
       "id": "5299449",
       "time": "2026-12-24 06:52:25",
