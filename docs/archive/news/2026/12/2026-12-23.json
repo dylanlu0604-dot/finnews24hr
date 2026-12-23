@@ -1,7 +1,45 @@
 {
   "date": "2026-12-23",
-  "count": 537,
+  "count": 541,
   "items": [
+    {
+      "id": "mkt:01a2a04f-da1a-7ccf-863b-6172d40b42c7",
+      "time": "2026-12-23 08:31:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Train derails on Tokyo rail line】A train derailed on the Keisei Oshiage Line between Oshiage and Keisei-Hikifune stations in Tokyo, suspending service, Japanese reports said on the 23rd. Injuries were also reported."
+    },
+    {
+      "id": "mkt:01a2a04f-6a4d-7ccf-863b-59bac79c59d5",
+      "time": "2026-12-23 08:31:28",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Bolivia floods kill 6, leave 35 miners trapped】Flooding caused by heavy rain in Bolivia’s La Paz department has killed six people, trapped 35 miners and affected more than 450 households, Civil Defense Vice Minister Roberto Rivero said on Dec. 22. An overflowing river and debris blocked a mine exit in Sorata, northern La Paz. The government has deployed an air force helicopter and specialist rescue teams."
+    },
+    {
+      "id": "5297697",
+      "time": "2026-12-23 08:30:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "【玻利維亞洪災已致6人死亡 35名礦工被困】當地時間12月22日，玻利維亞國防部民防副部長羅伯託·裡韋羅表示，該國西部拉巴斯省多地因強降雨引發洪災，已造成6人死亡、35名礦工被困，450多戶家庭受災。裡韋羅透露，拉巴斯省北部索拉塔市境內一條河流因暴雨漫溢，洪水及其裹挾的雜物堵塞一處礦井出口，導致35名礦工被困井下。目前，玻利維亞政府已調配一架空軍直升機，並派出專業救援隊伍，赴拉巴斯省北部受災地區開展搶險救援工作。"
+    },
+    {
+      "id": "mkt:01a2a04d-db42-7ccf-863b-51602370da87",
+      "time": "2026-12-23 08:29:46",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China auto chip alliance signs strategic cooperation deal with RISC-V International】China’s Auto Chip Industry Innovation Strategic Alliance signed a strategic cooperation agreement with RISC-V International at its annual meeting in Shanghai on Dec. 17, 2026. Automakers including FAW Group, Dongfeng Motor, Changan Automobile, GAC Group, Great Wall Motor, Li Auto, Xiaomi Auto, Arcfox and BMW Group held closed-door talks on automotive-grade deployment of the open instruction-set architecture."
+    },
     {
       "id": "5297696",
       "time": "2026-12-23 08:27:39",
