@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-23 08:06:24",
-  "count": 9629,
+  "updated": "2026-12-23 08:10:04",
+  "count": 9636,
   "items": [
+    {
+      "id": "mkt:01a2a03a-a49a-7ccf-863b-41e08a2af030",
+      "time": "2026-12-23 08:08:47",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "【U.S. grid regulator calls for pause on new data center connections】An independent regulator for the U.S. power market has called for a pause on new data center grid connections as electricity supply struggles to keep pace with demand. The call follows PJM Interconnection’s failure to secure enough supply commitments to meet projected peak demand for the year starting June 2029. Tuesday’s auction showed a 16.3-GW shortfall across the grid, which serves more than 67 million people from Chicago to Washington. Data center growth is straining grids nationwide as demand outpaces new power plant construction."
+    },
+    {
+      "id": "5297682",
+      "time": "2026-12-23 08:08:41",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "三星電子股價上漲3%。"
+    },
+    {
+      "id": "5297681",
+      "time": "2026-12-23 08:08:35",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【中信證券：創新藥首發價格機制正式落地，源頭創新有望獲得更高定價】中信證券研報稱，2026年12月21日，國家醫保局正式釋出創新藥等新上市藥品首發價格形成機制，並確定10家省級醫保部門作為首發價格受理單位，自2027年1月1日起試行。本次政策透過量化評價藥品創新程度及臨床價值，給予高水平創新藥更大的定價自主權、3-6年首發價格穩定期及全國協同掛網支援。中信證券認為，新政有望改善國產創新藥上市初期的商業化回報，加速創新藥行業供給側結構最佳化，具備全球首創新藥研發能力及高質量臨床證據的企業有望優先受益。"
+    },
+    {
+      "id": "5297680",
+      "time": "2026-12-23 08:08:22",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "10年期日本國債收益率上升1.5個基點，至2.725%。"
+    },
+    {
+      "id": "5297679",
+      "time": "2026-12-23 08:07:56",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "韓國綜合股價指數（KOSPI）上漲2%，至5277.58點。"
+    },
+    {
+      "id": "mkt:01a2a039-c749-7ccf-863b-39ff3cb0ceb1",
+      "time": "2026-12-23 08:07:49",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's KOSPI rises 2.00% intraday."
+    },
+    {
+      "id": "5297678",
+      "time": "2026-12-23 08:06:07",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【華泰證券：2027年電新投資的主題為“防守”和“反轉”】華泰證券指出，2027年電新投資的主題為“防守”和“反轉”。走向2027，認為AI的不確定性將在硬體、應用、地緣等多重環節共振，也有望向電力端傳導，電新板塊將迎來結構性分化。投資策略上，認為電新投資者更應當關注變化中的不變數，一方面佈局電新板塊中的防守標的穿越低谷，去捕獲低熵資產，尋找穩定增長的EPS和DPS，關注穩健增長的電網裝置和紅利標的等；另一方面佈局存在潛在反轉行情的環節，關注供需存在預期差的煤炭等環節。"
+    },
     {
       "id": "5297677",
       "time": "2026-12-23 08:05:39",
