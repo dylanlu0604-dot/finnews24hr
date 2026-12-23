@@ -1,7 +1,2726 @@
 {
-  "updated": "2026-12-23 20:09:54",
-  "count": 9995,
+  "updated": "2026-12-24 01:50:36",
+  "count": 10126,
   "items": [
+    {
+      "id": "mkt:01a2a404-8a5c-7ccf-864e-2ecb4d86290f",
+      "time": "2026-12-24 01:48:09",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "OpenAI is offering select businesses and research institutions early access to Voyager, aiming to lower barriers to animation production and enable individual creators and small teams to deliver projects previously requiring large production crews."
+    },
+    {
+      "id": "mkt:01a2a404-3042-7ccf-864e-2341a9ef9665",
+      "time": "2026-12-24 01:47:47",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "OpenAI: The model also supports generating sound effects synchronized with on-screen action."
+    },
+    {
+      "id": "mkt:01a2a404-0854-7ccf-864e-1d79aa19c3d3",
+      "time": "2026-12-24 01:47:36",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "OpenAI says GPT-Ada can simulate physical effects including cloth movement, fluids, gravity and light reflections, continuously adjust animations based on text prompts, and turn animated scenes into interactive games."
+    },
+    {
+      "id": "mkt:01a2a403-931e-7ccf-864e-14c657db9356",
+      "time": "2026-12-24 01:47:06",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "OpenAI says its GPT-Ada model can use code and professional 3D tools to create animated characters, scenes and camera movements."
+    },
+    {
+      "id": "mkt:01a2a402-c3b4-7ccf-864e-0d2c54794860",
+      "time": "2026-12-24 01:46:13",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "OpenAI released a new animation technology preview showcasing the animation capabilities of its GPT-Ada model in the Voyager project."
+    },
+    {
+      "id": "5299302",
+      "time": "2026-12-24 01:45:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "OpenAI：一部影片中可能有幾秒鐘的鏡頭，你願意花一個月去打磨，而這幾秒鐘或許正是你想拍這部片子的原因。OpenAI希望藝術家能夠就圍繞這些時刻的工作尋求幫助，同時仍可選擇親手製作每一幀畫面。隨著這項研究的繼續，OpenAI希望瞭解這些能力如何幫助個人藝術家和小團隊承接此前力所不及的專案，並讓藝術家在製作過程中擁有更多實驗自由。"
+    },
+    {
+      "id": "5299301",
+      "time": "2026-12-24 01:45:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "惠譽評級：2027年全球信貸前景看似平穩，實則暗藏深層不確定性。"
+    },
+    {
+      "id": "mkt:01a2a401-7bcb-7ccf-864e-00edd754b8eb",
+      "time": "2026-12-24 01:44:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Fitch Ratings: The 2027 global credit outlook is broadly benign, but deep-seated uncertainty remains."
+    },
+    {
+      "id": "mkt:01a2a401-6817-7ccf-864d-fcf44338a866",
+      "time": "2026-12-24 01:44:44",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukraine’s Foreign Minister Sybiha said Russian forces attacked the International Committee of the Red Cross’s premises in Kyiv."
+    },
+    {
+      "id": "5299300",
+      "time": "2026-12-24 01:44:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "OpenAI：GPT-Ada幫助藝術家使用專業3D工具構建場景，讓藝術家能夠控制從攝像機穿過場景的路徑到網格上單個點的位置等一切內容。"
+    },
+    {
+      "id": "mkt:01a2a3ff-31a3-7ccf-864d-f546662aae80",
+      "time": "2026-12-24 01:42:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "TASS: Russian Security Council Secretary Sergei Shoigu said Russia is exploring opportunities to expand cooperation with Egypt on the peaceful use of nuclear energy."
+    },
+    {
+      "id": "5299299",
+      "time": "2026-12-24 01:40:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗國防部發言人否認有關伊朗尋求化學武器的指控，稱這些指控是為失敗的好戰行徑尋找藉口。"
+    },
+    {
+      "id": "5299298",
+      "time": "2026-12-24 01:38:50",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【民主黨即將掌控國會前夕，阿聯酋相關投資方退出特朗普關聯加密企業】週三披露的訊息顯示，阿聯酋關聯投資者退出了對 World Liberty Financial 的投資，並將這筆股份捐贈給由前民主黨參議員湯姆·哈金監管的慈善信託。該加密企業由特朗普及其兒子聯合創立。這筆阿聯酋投資佔 World Liberty 49% 股份，初始價值為5億美元。1月民主黨將接管國會、獲得傳票權，可調查特朗普盈利豐厚的加密業務，本次變動就在這一時間點的數週前發生。牽頭這筆投資的主體由阿聯酋國家安全顧問塔努恩·本·扎耶德·阿勒納哈揚掌管，民主黨此前已點名要求加強對該投資的審查。國會強制海外外籍人士作證或提交檔案的權力有限，但仍可發起問詢，並在美國境內開展大範圍調查。"
+    },
+    {
+      "id": "mkt:01a2a3fa-6fee-7ccf-864d-ebea4b81533f",
+      "time": "2026-12-24 01:37:07",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "【Fewer Ukrainian attacks help Russian refineries recover; gasoline price rise slows to five-week low】Fewer Ukrainian attacks have allowed some damaged Russian refineries to resume processing, slowing retail gasoline price gains. In the week ended Dec. 21, the average price rose 0.4% week on week to 76.68 rubles per liter, its smallest increase in five weeks. Prices fell for the first time in six weeks in the Southern Federal District and five weeks in the North Caucasus Federal District. Only five refineries have been attacked in December; processing capacity is recovering but remains below the level for the same period before the attacks. Russian gasoline prices are up nearly 19% this year, versus about 7.8% inf. Deputy Prime Minister Novak said Russia plans to continue importing gasoline in January 2027 to ensure domestic supply."
+    },
+    {
+      "id": "5299297",
+      "time": "2026-12-24 01:36:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國民主黨參議員尋求對聯邦統計系統進行審查。"
+    },
+    {
+      "id": "5299296",
+      "time": "2026-12-24 01:35:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國法官暫時阻止特朗普政府將索馬利亞難民驅逐出美國的行動。"
+    },
+    {
+      "id": "mkt:01a2a3f8-bcb2-7ccf-864d-e61756b75d8c",
+      "time": "2026-12-24 01:35:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "A U.S. judge temporarily blocked the Trump administration’s effort to deport Somali refugees."
+    },
+    {
+      "id": "mkt:01a2a3f7-9109-7ccf-864d-da55d8106dc3",
+      "time": "2026-12-24 01:34:00",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Finland says it shot down unidentified object near eastern border】Finland’s air force shot down an unidentified object in Finnish airspace near the eastern border on the 23rd, the Finnish Defence Forces said. The object may have been a drone or missile; its type and origin are unknown, and it is unclear whether it carried explosives. It was flying in clouds and difficult to identify visually. Finnish media said it was the first aerial target shot down in Finnish airspace since World War II."
+    },
+    {
+      "id": "mkt:01a2a3f6-6706-7ccf-864d-d436090f8bc4",
+      "time": "2026-12-24 01:32:43",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bearish",
+        "WTI"
+      ],
+      "text": "Libya's National Oil Corp. chairman said the Az Zawiyah-Hamada oil pipeline has reopened and resumed operations."
+    },
+    {
+      "id": "5299295",
+      "time": "2026-12-24 01:32:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "利比亞國家石油公司總裁表示，Az Zawiyah-Hamada輸油管道已重新開放，運營已經恢復。"
+    },
+    {
+      "id": "5299294",
+      "time": "2026-12-24 01:31:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "【芬蘭稱在東部邊境領空擊落一個不明飛行物】芬蘭國防軍23日說，芬蘭空軍當天在芬東部邊境領空擊落一個不明飛行物，該飛行物可能是無人機或導彈。芬蘭國防軍當天釋出的最新通報說，該飛行物於當地時間11時18分進入芬蘭領空，芬蘭空軍戰鬥機隨即升空追蹤，並在芬蘭中部皮赫蒂普達斯市東北約20公里處將其擊落。芬蘭空軍在當天舉行的新聞釋出會上說，該飛行物在雲層中飛行，難以目視辨認。其具體型別和來源尚未查明，也無法確定其是否攜帶爆炸物。芬蘭邊防部門已就此事件涉嫌侵犯芬蘭領土啟動調查，並與俄羅斯邊防部門取得聯絡。芬蘭警方和軍方正在繼續搜尋飛行物殘骸。芬蘭總統斯圖布當天在社交媒體上發文表示，他已就此與芬蘭盟國取得聯絡。“戰爭正在我們周邊發生，其影響也波及芬蘭。”他說，此次事件再次表明芬蘭始終保持警惕並已做好應對準備。據芬蘭媒體報道，這是第二次世界大戰結束以來芬蘭首次在本國領空擊落空中目標。(新華社)"
+    },
+    {
+      "id": "5299293",
+      "time": "2026-12-24 01:30:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "卡達外交部表示，伊朗針對天然氣油輪Al Shamal的行為屬於敵對行為。"
+    },
+    {
+      "id": "5299292",
+      "time": "2026-12-24 01:30:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭外長：俄羅斯在對烏克蘭平民進行一晝夜的持續襲擊後，又襲擊了紅十字國際委員會駐烏克蘭代表團位於基輔市中心的辦公場所。"
+    },
+    {
+      "id": "5299291",
+      "time": "2026-12-24 01:28:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱兩艘油輪在霍爾木茲海峽觸雷起火】當地時間23日，伊朗伊斯蘭革命衛隊海軍表示，兩艘分別位於霍爾木茲海峽以東和以西的油輪，在進行原油船對船轉運作業時觸雷爆炸，並引發猛烈火災。伊朗伊斯蘭革命衛隊海軍警告，凡選擇未經授權的航線透過霍爾木茲海峽，且未與海上交通管制中心進行協調的船隻，都將面臨果斷的處置行動。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2a3f2-069c-7ccf-864d-caa48fedad4c",
+      "time": "2026-12-24 01:27:57",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bearish"
+      ],
+      "text": "Saudi state news agency: An Iraqi investigative committee said it had determined that the attack on the tanker was not launched from Iraqi territory."
+    },
+    {
+      "id": "5299290",
+      "time": "2026-12-24 01:27:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克調查委員會表示，已確定對油輪的襲擊並非從伊拉克境內發起。"
+    },
+    {
+      "id": "5299289",
+      "time": "2026-12-24 01:27:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯國防部：莫斯科時間8時至20時，防空部隊值班人員全天在別爾哥羅德州、布良斯克州、沃羅涅日州、沃洛格達州、卡盧加州、斯摩稜斯克州、羅斯托夫州、特維爾州、雅羅斯拉夫爾州、莫斯科州上空以及黑海上空攔截並摧毀了207架烏克蘭固定翼無人機。"
+    },
+    {
+      "id": "mkt:01a2a3f0-6f87-7ccf-864d-c38ff1cb5ffb",
+      "time": "2026-12-24 01:26:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Explosion at Shanxi chemical plant; 9 of 15 workers rescued】An explosion occurred at Dexin Chemical Co. in Xinjing County, Yuncheng, Shanxi province. Nine of the 15 workers on shift have been rescued, with rescue efforts ongoing."
+    },
+    {
+      "id": "5299288",
+      "time": "2026-12-24 01:24:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗議會議長卡利巴夫在瞻仰伊朗前最高領袖哈梅內伊陵墓時失聲痛哭。"
+    },
+    {
+      "id": "mkt:01a2a3ee-ebb6-7ccf-864d-ba1fdcef5c1c",
+      "time": "2026-12-24 01:24:33",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Russian Defence Ministry: Russian air defenses shot down 207 Ukrainian drones in multiple regions of Russia in one day."
+    },
+    {
+      "id": "5299287",
+      "time": "2026-12-24 01:24:19",
+      "tags": [
+        "市場"
+      ],
+      "text": "日產汽車ADR在有關其與本田進行談判的報道釋出後迅速上漲14%。"
+    },
+    {
+      "id": "5299286",
+      "time": "2026-12-24 01:23:59",
+      "tags": [
+        "公司"
+      ],
+      "text": "【山西新絳化工廠爆炸 目前已救出9人】記者從山西省運城市新絳縣相關部門瞭解到，德鑫化工有限公司發生爆炸，工廠當班15人，目前已救出9人。救援正在緊張進行。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2a3ee-3179-7ccf-864d-b10ed536687d",
+      "time": "2026-12-24 01:23:45",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "7201.T",
+        "Impact bearish",
+        "7203.T",
+        "Impact mixed",
+        "7267.T"
+      ],
+      "text": "The Financial Times reported that Nissan, facing worsening cash flow, is seeking help from rivals including Toyota and Honda to sustain operations. Nissan has revived previously collapsed merger talks with Honda and held preliminary discussions with Toyota on using its hybrid engine technology in Nissan models. Toyota is also considering investing in Nissan."
+    },
+    {
+      "id": "5299285",
+      "time": "2026-12-24 01:22:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "卡達外交部譴責對液化天然氣運輸船Al Shamal的襲擊，並呼籲伊朗停止敵對行動。"
+    },
+    {
+      "id": "5299284",
+      "time": "2026-12-24 01:22:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列旅遊部預計，12月將有約14萬名遊客前往以色列。"
+    },
+    {
+      "id": "5299283",
+      "time": "2026-12-24 01:20:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "惠譽：新興歐洲和中亞地區2027年信用前景總體中性。"
+    },
+    {
+      "id": "5299282",
+      "time": "2026-12-24 01:19:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "日產重啟與本田合併談判。"
+    },
+    {
+      "id": "5299281",
+      "time": "2026-12-24 01:19:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國參議員懷特豪斯致信英偉達黃仁勳，問詢稅收減免事宜，詢問英偉達對Megaspeed的銷售是否享受稅收優惠。"
+    },
+    {
+      "id": "mkt:01a2a3e9-4b1c-7ccf-864d-afd0a9630300",
+      "time": "2026-12-24 01:18:24",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Macro & Rates",
+        "Treasury Yields"
+      ],
+      "text": "FITCH Ratings: North American credit outlook balances AI-driven growth against rising interest rates."
+    },
+    {
+      "id": "mkt:01a2a3e8-599c-7ccf-864d-a25f4e59bba5",
+      "time": "2026-12-24 01:17:22",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Meta Platforms",
+        "Alphabet",
+        "Market Themes",
+        "Magnificent 7"
+      ],
+      "text": "U.S. Senator Richard Blumenthal wrote to the CEOs of Meta Platforms, Google, OpenAI and SpaceX, warning them not to retaliate against whistleblowers."
+    },
+    {
+      "id": "5299280",
+      "time": "2026-12-24 01:15:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "塞內加爾獲得非洲開發銀行3億歐元預算支援。"
+    },
+    {
+      "id": "5299279",
+      "time": "2026-12-24 01:15:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "David O'Neil可能將美國眾議院法律辦公室的規模擴大一倍以上。"
+    },
+    {
+      "id": "5299278",
+      "time": "2026-12-24 01:14:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "加拿大公共僱員工會：加拿大北方航空協議將飛行信貸費率恢復至最低工資的約三倍。"
+    },
+    {
+      "id": "5299277",
+      "time": "2026-12-24 01:14:29",
+      "tags": [
+        "公司",
+        "焦點",
+        "國際"
+      ],
+      "text": "美國參議員布盧門撒爾致信Meta、谷歌、OpenAI和SpaceXSI的執行長，警告不要對舉報人進行報復。"
+    },
+    {
+      "id": "5299276",
+      "time": "2026-12-24 01:14:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗革命衛隊稱，四艘參與未經授權石油轉運的油輪週三在霍爾木茲海峽附近觸雷起火。"
+    },
+    {
+      "id": "5299275",
+      "time": "2026-12-24 01:14:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克石油部負責天然氣事務的副部長在伊拉克電視臺就石油出口問題發表評論時表示，針對伊拉克港口油輪的襲擊影響了石油收入。伊拉克11月原油出口量為每日380萬桶。"
+    },
+    {
+      "id": "5299274",
+      "time": "2026-12-24 01:13:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "加拿大公共僱員工會(CUPE)：加拿大北方航空乘務員批准新合同，首年平均工資漲幅達30%。"
+    },
+    {
+      "id": "5299273",
+      "time": "2026-12-24 01:10:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國眾議院民主黨領袖傑弗里斯聘請David O'Neil擔任眾議院議事廳首席律師。"
+    },
+    {
+      "id": "mkt:01a2a3e1-c4a4-7ccf-864d-9c8eeb583438",
+      "time": "2026-12-24 01:10:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Wall Street Journal reported, citing sources, that House Democrats are expanding their legal team to prepare for clashes with the White House."
+    },
+    {
+      "id": "5299272",
+      "time": "2026-12-24 01:10:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國眾議院民主黨人擴充法律辦公室。"
+    },
+    {
+      "id": "5299271",
+      "time": "2026-12-24 01:09:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭國家緊急情況局：扎波羅熱發生無人機襲擊，造成9人受傷，其中包括一名兒童。"
+    },
+    {
+      "id": "5299270",
+      "time": "2026-12-24 01:08:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯總統新聞秘書佩斯科夫表示，俄羅斯希望前往阿勒頗的人道主義車隊能在新年前派出。"
+    },
+    {
+      "id": "mkt:01a2a3e0-015c-7ccf-864d-931a06887012",
+      "time": "2026-12-24 01:08:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Peskov: Russia hopes to send a humanitarian convoy to Aleppo before the New Year."
+    },
+    {
+      "id": "5299269",
+      "time": "2026-12-24 01:08:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯總統新聞秘書佩斯科夫：俄羅斯預計美國談判代表不會在今年年底前抵達莫斯科。"
+    },
+    {
+      "id": "mkt:01a2a3df-c17e-7ccf-864d-881b286c36db",
+      "time": "2026-12-24 01:07:59",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Russia does not expect U.S. negotiators to arrive in Moscow before year-end, Kremlin spokesman Peskov said."
+    },
+    {
+      "id": "5299268",
+      "time": "2026-12-24 01:07:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯阿迪格共和國負責人穆拉特·昆皮洛夫稱，一枚烏克蘭導彈在邁科普郊區被攔截並摧毀。初步資訊顯示，事件未造成人員傷亡和財產損失。"
+    },
+    {
+      "id": "mkt:01a2a3de-f85e-7ccf-864d-87514c1d6f9d",
+      "time": "2026-12-24 01:07:07",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Kremlin spokesman Peskov said Russia would abide by the Christmas and New Year ceasefire agreement with Ukraine, but would respond immediately if Ukraine violated it."
+    },
+    {
+      "id": "5299267",
+      "time": "2026-12-24 01:06:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "加拿大政府表示，在加拿大一座外交建築於基輔遭襲後，已召見俄羅斯大使。"
+    },
+    {
+      "id": "mkt:01a2a3de-4ab6-7ccf-864d-7fb32dbeef58",
+      "time": "2026-12-24 01:06:23",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli Prime Minister Eisenkot will convene the national security cabinet tomorrow after returning from a U.S. visit, Israeli media report."
+    },
+    {
+      "id": "5299266",
+      "time": "2026-12-24 01:05:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特從美國返回後，國家安全內閣將於明天召開會議。"
+    },
+    {
+      "id": "5299265",
+      "time": "2026-12-24 01:05:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯總統新聞秘書佩斯科夫：俄羅斯將遵守與烏克蘭達成的聖誕和新年停火協議，但若基輔違反協議，莫斯科將立即作出回應。"
+    },
+    {
+      "id": "5299264",
+      "time": "2026-12-24 01:04:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗：霍爾木茲海峽第四艘違規油輪起火。"
+    },
+    {
+      "id": "5299263",
+      "time": "2026-12-24 01:03:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "【A股分紅連續五年超2萬億元 長效回報機制日趨成熟】元旦臨近，A股上市公司年末派息仍在有序落地。資料顯示（下同），尚有23家A股上市公司將於元旦前完成派息，合計現金分紅總額將達62.09億元，進一步增強股東回報。從全年來看，截至12月23日，以股權登記日計算，年內A股上市公司現金分紅規模達到2.51萬億元，繼續保持高位，連續第五年站上2萬億元臺階。與此同時，A股分紅的節奏、結構也同步發生深刻轉變，常態化、制度化的股東回報生態正在加速形成。接受記者採訪的專家表示，政策持續引導疊加上市公司盈利基本面改善，A股上市公司從過去的年度一次性分紅逐步轉向全年多次派息；未來中期分紅覆蓋面有望持續拓寬，更多科技製造類企業加入分紅行列，可持續的股東回報體系將持續鞏固，推動市場向重回報轉型。(證券日報)"
+    },
+    {
+      "id": "5299262",
+      "time": "2026-12-24 01:03:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "【兩大紅利指數編制方案修訂 涉及640億元規模ETF】近期，上證紅利指數、中證紅利指數、中證紅利低波動指數等完成定期調樣。其中，上證紅利指數、中證紅利低波動指數新版編制方案已於近期實施，引入與個股市值、成交活躍度掛鉤的可投資權重上限機制。資料顯示，跟蹤上述已實施修訂編制方案的兩大指數的ETF（交易型開放式指數基金）共有9只，截至12月23日，合計規模約640億元。其中，紅利低波ETF華泰柏瑞、紅利ETF華泰柏瑞、紅利低波ETF易方達規模均超過100億元。(證券日報)"
+    },
+    {
+      "id": "5299261",
+      "time": "2026-12-24 01:03:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特在抵達以色列後不久，向執政聯盟夥伴通報了他與美國總統特朗普的會談情況。"
+    },
+    {
+      "id": "5299260",
+      "time": "2026-12-24 01:02:29",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國天然氣期貨擴大跌幅，下跌1.8%，此前EIA公佈的庫存降幅符合預期。"
+    },
+    {
+      "id": "5299259",
+      "time": "2026-12-24 01:00:54",
+      "tags": [
+        "市場"
+      ],
+      "text": "鈀金期貨日內漲2%，現報914.00美元/盎司。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612243962666385",
+      "time": "2026-12-24 01:00:29",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國至12月18日當週EIA天然氣庫存減少1010億立方英尺。"
+    },
+    {
+      "id": "5299258",
+      "time": "2026-12-24 01:00:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國能源資訊署稱，上週美國天然氣庫存下降1010億立方英尺。"
+    },
+    {
+      "id": "mkt:01a2a3d8-9448-7ccf-864d-742dbc57af61",
+      "time": "2026-12-24 01:00:08",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "U.S. EIA natural gas inventories fell by 101 bcf in the week ended Dec. 18, versus an expected 102 bcf decline and a prior 55 bcf draw."
+    },
+    {
+      "id": "5299257",
+      "time": "2026-12-24 01:00:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "【夜盤期貨收盤】國際銅夜盤收平，滬銅收跌0.15%，滬鋁收跌2.10%，滬鋅收漲0.25%，滬鉛收跌0.45%，滬鎳收跌0.99%，滬錫收跌0.36%。氧化鋁夜盤收跌1.66%，鋁合金收跌2.33%。不鏽鋼夜盤收跌0.51%。"
+    },
+    {
+      "id": "mkt:01a2a3d8-79a4-7ccf-864d-68b05b593105",
+      "time": "2026-12-24 01:00:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Explosion at chemical plant in Shanxi kills at least 2】An explosion at Dexin Chemical in the Economic and Technological Development Zone of Xinjiang County, Yuncheng, Shanxi, occurred at about 10:10 p.m. on Dec. 23, killing at least 2 people, local authorities said."
+    },
+    {
+      "id": "mkt:01a2a3d8-7463-7ccf-864d-66fbc3ae4f1d",
+      "time": "2026-12-24 01:00:01",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | EIA Weekly Natural Gas Storage Change (Dec.18) | actual -101000000000B | consensus -102000000000B | previous -55000000000B"
+    },
+    {
+      "id": "mkt:01a2a3d7-7670-7ccf-864d-5d1d9a0a02d1",
+      "time": "2026-12-24 00:58:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Brazilian President Lula appointed Rui Costa as Brazil's minister of mines and energy."
+    },
+    {
+      "id": "mkt:01a2a3d5-c0a8-7ccf-864d-531d9e83b917",
+      "time": "2026-12-24 00:57:03",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "ASML.AS",
+        "Impact bearish"
+      ],
+      "text": "【ASML to lobby for changes to U.S. MATCH Act】ASML plans to lobby U.S. lawmakers to change how the MATCH Act is implemented, seeking to continue servicing equipment already installed overseas and obtain export licenses case by case rather than face a blanket sales ban, CNBC reported, citing people familiar with the matter. The proposed law would restrict sales of some lower-end chipmaking equipment overseas and bar maintenance of existing tools. Analysts say losing the ability to service installed equipment could pose a greater risk than limits on future sales. ASML shares fell more than 4% on Tuesday and are down over 25% in the fourth quarter."
+    },
+    {
+      "id": "mkt:01a2a3d2-d84a-7ccf-864d-4ab76836d959",
+      "time": "2026-12-24 00:53:53",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "U.S. refinery utilization rose to its highest level since September 1998 in the latest week, the EIA said."
+    },
+    {
+      "id": "mkt:01a2a3d1-9aca-7ccf-864d-461975e1656a",
+      "time": "2026-12-24 00:52:32",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "The Islamic Revolutionary Guard Corps said two tankers exploded and caught fire after hitting mines while conducting unauthorized ship-to-ship crude transfers. The incidents bring the number of tankers to have exploded in the waterway to four."
+    },
+    {
+      "id": "mkt:01a2a3cf-5a90-7ccf-864d-3bdc7a2245c4",
+      "time": "2026-12-24 00:50:04",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "U.S. EIA natural gas inventories for the week ended Dec. 18 are due in 10 minutes."
+    },
+    {
+      "id": "5299256",
+      "time": "2026-12-24 00:45:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國參議員要求審查聯邦統計機構 指特朗普政府損害經濟資料公信力】美國參議員伊麗莎白·沃倫要求國會無黨派監督機構對美國負責釋出就業資料、人口普查資料及其他重要經濟資料的政府機構的“獨立性、能力和誠信”進行審查。沃倫與另外兩名民主黨參議員在致美國政府問責局(GAO)的信函中表示：“自2025年1月以來，多個統計機構和辦公室經歷了大幅裁員、可疑且不透明的政策變動以及資料收集規模的縮減，所有這些都損害了聯邦統計資料的可信度。”"
+    },
+    {
+      "id": "mkt:01a2a3ca-f520-7ccf-864d-31052e875b71",
+      "time": "2026-12-24 00:45:16",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Meta Platforms",
+        "Market Themes",
+        "Magnificent 7"
+      ],
+      "text": "Meta Platforms urged peers including YouTube to adopt equally robust protections for teenagers."
+    },
+    {
+      "id": "5299255",
+      "time": "2026-12-24 00:44:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "米其林將收購 Impreg Group，交易預計於2027年上半年交割，採用現金方式出資。"
+    },
+    {
+      "id": "mkt:01a2a3c9-59af-7ccf-864d-2818e504d066",
+      "time": "2026-12-24 00:43:31",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "The New York Times reports that the U.S. is stepping up planning for a possible covert strike on Cuba."
+    },
+    {
+      "id": "5299254",
+      "time": "2026-12-24 00:42:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國媒體：美國加強了在古巴附近的偵察飛行。"
+    },
+    {
+      "id": "5299253",
+      "time": "2026-12-24 00:41:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "Meta敦促YouTube等採取同等力度的青少年保護措施。"
+    },
+    {
+      "id": "mkt:01a2a3c7-a9b6-7ccf-864d-2458e586d544",
+      "time": "2026-12-24 00:41:40",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Belarusian President Lukashenko signed a decree approving the 2027 legislative drafting plan."
+    },
+    {
+      "id": "5299252",
+      "time": "2026-12-24 00:41:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國媒體：美國加緊籌劃可能對古巴發動的秘密襲擊。"
+    },
+    {
+      "id": "5299251",
+      "time": "2026-12-24 00:41:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "Meta：針對青少年的調整源於與52個州總檢察長達成的協議。"
+    },
+    {
+      "id": "5299250",
+      "time": "2026-12-24 00:41:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "Meta將於2月為青少年賬戶在Instagram上設定預設每日2小時使用上限。"
+    },
+    {
+      "id": "mkt:01a2a3c6-b4f7-7ccf-864d-1a59ded1dfdf",
+      "time": "2026-12-24 00:40:37",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "DAX",
+        "Impact bullish",
+        "FTSE100"
+      ],
+      "text": "European stocks rose on Wednesday, Dec. 23: Germany’s DAX gained 1.36% to 26,305.01, the UK’s FTSE 100 rose 0.99% to 10,909.54, France’s CAC 40 added 1.07% to 8,355.68, the EUROSTOXX 50 advanced 1.14% to 6,243.15, Spain’s IBEX 35 climbed 0.90% to 19,472.66 and Italy’s FTSE MIB gained 1.08% to 51,181.00."
+    },
+    {
+      "id": "5299249",
+      "time": "2026-12-24 00:39:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國能源資訊署（EIA）稱，最新一週成品車用汽油出口量降至2025年8月以來最低水平。"
+    },
+    {
+      "id": "mkt:01a2a3c5-2971-7ccf-864d-170fe13553f6",
+      "time": "2026-12-24 00:38:56",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Venezuelan shipping magnate Lupetti said he plans to run for governor of La Guaira state if elections are held."
+    },
+    {
+      "id": "mkt:01a2a3c5-0917-7ccf-864d-0cc7fcbe63c3",
+      "time": "2026-12-24 00:38:48",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "Venezuelan shipping magnate Lupetti said monthly petroleum coke exports have fallen to 50,000-100,000 tonnes, from 600,000 tonnes when his company led the trade."
+    },
+    {
+      "id": "5299248",
+      "time": "2026-12-24 00:38:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "委內瑞拉航運巨頭威爾默·魯佩爾蒂稱，如果舉行選舉，他計劃參選拉瓜伊拉州州長。"
+    },
+    {
+      "id": "mkt:01a2a3c4-de95-7ccf-864d-07c0eabaa046",
+      "time": "2026-12-24 00:38:37",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Venezuelan shipping magnate Wilmer Ruperti said he was detained by intelligence police in March after trying to recover $610 million owed to him by state oil company PDVSA."
+    },
+    {
+      "id": "mkt:01a2a3c4-b4bf-7ccf-864c-fb1c159cf369",
+      "time": "2026-12-24 00:38:27",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish"
+      ],
+      "text": "EIA: Finished motor gasoline exports fell to their lowest level since August 2025 in the latest week."
+    },
+    {
+      "id": "5299247",
+      "time": "2026-12-24 00:38:25",
+      "tags": [
+        "公司"
+      ],
+      "text": "委內瑞拉航運巨頭威爾默·魯佩爾蒂稱，委內瑞拉石油焦月度出口量降至5萬至10萬噸；在他的公司主導這項貿易時，月出口量曾達60萬噸。"
+    },
+    {
+      "id": "5299246",
+      "time": "2026-12-24 00:38:03",
+      "tags": [
+        "公司"
+      ],
+      "text": "委內瑞拉航運巨頭威爾默·魯佩爾蒂稱，他在3月遭到情報部門拘留，起因是他向委內瑞拉國家石油公司（PDVSA）追討6.1億美元款項。"
+    },
+    {
+      "id": "5299245",
+      "time": "2026-12-24 00:37:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "市場資訊：阿斯麥公司尋求的具體變更，與其維修價值數億美元裝置的能力有關。"
+    },
+    {
+      "id": "mkt:01a2a3c3-8b4f-7ccf-864c-f7eb0e8d93a7",
+      "time": "2026-12-24 00:37:10",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "ASML.O"
+      ],
+      "text": "CNBC reports that the specific changes ASML is seeking concern its ability to repair equipment worth hundreds of millions of dollars."
+    },
+    {
+      "id": "mkt:01a2a3c2-5d1c-7ccf-864c-ebd2c06d459e",
+      "time": "2026-12-24 00:35:53",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "NVIDIA",
+        "NVDA.O",
+        "Impact bearish",
+        "ASML.O"
+      ],
+      "text": "CNBC: ASML has launched a lobbying campaign against a U.S. AI chip bill targeting NVIDIA."
+    },
+    {
+      "id": "5299244",
+      "time": "2026-12-24 00:35:25",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "阿斯麥計劃遊說反對美國針對英偉達的人工智慧晶片法案。"
+    },
+    {
+      "id": "5299243",
+      "time": "2026-12-24 00:34:57",
+      "tags": [
+        "公司"
+      ],
+      "text": "【官方通報山西新絳爆炸：事故原因正在進一步核查】2026年12月23日22時10分左右，山西省運城市新絳縣經濟技術開發區德鑫化工有限公司發生爆炸。事故發生後，縣委、縣政府啟動應急響應，消防、應急、公安、衛健、生態環境等部門趕赴現場開展搶險救援、人員核查、群眾疏散和環境監測等工作。目前，現場處置正在有序進行，相關人員情況、事故原因正在進一步核查。請廣大群眾遠離警戒區域，注意自身安全。後續相關情況將及時向社會公佈。（央視新聞）"
+    },
+    {
+      "id": "5299242",
+      "time": "2026-12-24 00:34:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "孟加拉國前總理哈西娜將於週六經陸路回國。"
+    },
+    {
+      "id": "mkt:01a2a3c0-c55c-7ccf-864c-e5d342433996",
+      "time": "2026-12-24 00:34:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "An aide told AFP that former Bangladeshi Prime Minister Sheikh Hasina will return home by land on Saturday."
+    },
+    {
+      "id": "mkt:01a2a3bf-dd55-7ccf-864c-dfc3c2fa34b7",
+      "time": "2026-12-24 00:33:09",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "US10Y",
+        "Impact bullish"
+      ],
+      "text": "U.S. 4-month Treasury bill auction bid-cover ratio was 2.96, down from 3.14 previously."
+    },
+    {
+      "id": "mkt:01a2a3bf-c4c0-7ccf-864c-d7a66e7db1aa",
+      "time": "2026-12-24 00:33:03",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields"
+      ],
+      "text": "U.S. 4-month bill auction: 25.65% of awards were at the high rate, down from 34.79% previously."
+    },
+    {
+      "id": "mkt:01a2a3bf-c391-7ccf-864c-ca9a2ae0f3e1",
+      "time": "2026-12-24 00:33:03",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | 4-Month Bill Auction Bid/Cover Ratio (Dec.23) | actual 2.96 | previous 3.14"
+    },
+    {
+      "id": "mkt:01a2a3bf-ae46-7ccf-864c-c3ed4555a04f",
+      "time": "2026-12-24 00:32:57",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | 4-month Treasury bill auction allotment percentage at the high rate (Dec.23) | actual 25.65% | previous 34.79%"
+    },
+    {
+      "id": "mkt:01a2a3bf-a239-7ccf-864c-bf67134ec0e2",
+      "time": "2026-12-24 00:32:54",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "DXY",
+        "Impact bullish",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "U.S. 4-month Treasury bill auction: high rate 4.435%, up from 4.37% previously."
+    },
+    {
+      "id": "mkt:01a2a3bf-8869-7ccf-864c-b02358f450ea",
+      "time": "2026-12-24 00:32:48",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | 4-Month Bill Auction High Yield Rate (Dec.23) | actual 4.435% | previous 4.37%"
+    },
+    {
+      "id": "5299241",
+      "time": "2026-12-24 00:32:42",
+      "tags": [
+        "市場",
+        "焦點",
+        "國際"
+      ],
+      "text": "【歐洲主要股指收盤普漲】歐洲STOXX 600指數上漲1.02%，歐洲斯托克指數上漲1.07%，歐元區藍籌股上漲1.11%。英國富時100指數上漲0.96%，德國DAX指數上漲1.44%，法國CAC40指數上漲1.05%，西班牙IBEX指數上漲0.95%。"
+    },
+    {
+      "id": "mkt:01a2a3bf-2e93-7ccf-864c-a852843e9c26",
+      "time": "2026-12-24 00:32:24",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UKMTO: Crew are safe and all accounted for; the vessel sustained only minor damage and remains operational."
+    },
+    {
+      "id": "mkt:01a2a3bf-239c-7ccf-864c-a0c1ada57ec7",
+      "time": "2026-12-24 00:32:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UKMTO: No environmental impact reports have been received so far."
+    },
+    {
+      "id": "5299240",
+      "time": "2026-12-24 00:32:09",
+      "tags": [
+        "宏觀",
+        "市場",
+        "國際"
+      ],
+      "text": "美國財政部拍賣四個月期國債，得標利率4.435%，投標倍數2.96。"
+    },
+    {
+      "id": "5299239",
+      "time": "2026-12-24 00:32:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海事貿易行動辦公室：一艘油輪被一枚不明發射物擊中。"
+    },
+    {
+      "id": "5299238",
+      "time": "2026-12-24 00:31:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海事貿易行動辦公室：收到伊拉克巴士拉以南發生事件的報告。"
+    },
+    {
+      "id": "5299237",
+      "time": "2026-12-24 00:31:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國1年期10個月浮動利率票據貼現利潤率為0.075%。"
+    },
+    {
+      "id": "5299236",
+      "time": "2026-12-24 00:30:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "【新絳爆炸至少造成2人死亡】12月23日22時10分左右，新絳經濟技術開發區新絳德鑫化工有限公司發生爆炸，目前造成2人死亡。（新華社）"
+    },
+    {
+      "id": "5299235",
+      "time": "2026-12-24 00:28:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國能源資訊署（EIA）稱，墨西哥灣沿岸煉廠最新一週開工率升至歷史最高水平。"
+    },
+    {
+      "id": "5299234",
+      "time": "2026-12-24 00:27:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "加拿大外交部：所有在基輔的加拿大工作人員均安全，已全部確認下落。"
+    },
+    {
+      "id": "5299233",
+      "time": "2026-12-24 00:27:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "加拿大外交部：俄羅斯週二發動的無人機襲擊損壞了基輔一棟安置加拿大政府人員的建築。"
+    },
+    {
+      "id": "5299232",
+      "time": "2026-12-24 00:25:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "訊息人士：伊拉克巴士拉港附近第三艘油輪遇襲。"
+    },
+    {
+      "id": "5299231",
+      "time": "2026-12-24 00:25:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國能源資訊署（EIA）稱，最新一週美國煉油廠原油淨投入量升至2019年12月以來最高水平。"
+    },
+    {
+      "id": "5299230",
+      "time": "2026-12-24 00:22:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭國家緊急情況局：俄羅斯再次發動襲擊，造成至少2人受傷，其中1人住院。"
+    },
+    {
+      "id": "5299229",
+      "time": "2026-12-24 00:19:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克方面稱，週三在巴士拉港以南有兩艘油輪遭到襲擊。"
+    },
+    {
+      "id": "5299228",
+      "time": "2026-12-24 00:11:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "【百度百舸披露具身訓練評測提速 5000回合評測壓縮至1.77小時】12月23日，在百度智慧雲超級智慧體大會上，百度智慧雲披露面向智慧體的AI雲基礎設施最新進展。百度百舸透過程序解耦、1：N併發排程及消除冗餘渲染，實現4.1至23.2倍評測提速，將原本需40餘小時的5000回合評測壓縮至1.77小時。百度百舸將資料生產經驗沉澱為可跨團隊複用的標準化工作流，探索由AI Agent自主完成資料管線構建，並依託百舸多模態資料湖實現資料資產的可檢索、可復現、可複用。（北京商報）"
+    },
+    {
+      "id": "5299227",
+      "time": "2026-12-24 00:11:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "【烏稱俄軍持續襲擊基輔 已致6死多傷】當地時間23日，烏克蘭基輔市市長克利奇科通報稱，自22日晚以來，俄軍使用各類無人機和導彈持續襲擊烏克蘭首都基輔，當地住宅樓及其他基礎設施等遭到破壞。克利奇科稱，僅23日白天，俄軍襲擊已導致基輔6人死亡，另有10人受傷。（央視新聞）"
+    },
+    {
+      "id": "5299226",
+      "time": "2026-12-24 00:10:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "一名以色列官員表示，預計未來幾周不會發生涉及伊朗的打擊行動。"
+    },
+    {
+      "id": "5299225",
+      "time": "2026-12-24 00:09:35",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【日本執政陣營強推削減議席相關法案引擔憂】日本參議院全體會議23日投票透過削減眾議院31個議席的相關法案，該法案此前已在眾議院獲得透過。此次調整後，眾議院中的比例代表席位數將從176個減至145個，總議席數也將從465個減至434個。日本眾議院選舉採取小選區制與比例代表制並立的選舉制度。小選區由選民直接對候選人投票，得票最多者當選；比例代表選區則由選民對各政黨投票，根據得票多少，議席按一定比例分配給各政黨。據日媒報道，削減31個席位是第二次世界大戰結束後日本國會最大規模的削減。據日媒測算，眾議院總議席數削減後，雖然執政黨自民黨的議席數也會減少，但其議席佔比卻會提高。此次削減議席的法案在眾參兩院均遭到多個在野黨強烈反對，在野黨擔憂此舉將“削弱國會反映多元民意的功能”。但自民黨及其執政夥伴日本維新會，仍協同國民民主黨以多數票強行促其透過，相關法案預計將於2027年內施行。自民黨與日本維新會於2025年10月在聯合政權協議書中明確寫入了“削減席位”的內容，但並未就“為何有必要削減席位”給出令人信服的解釋。共同社當日報道指出，相關法案在眾參兩院的審議時間均十分短暫，很難說進行了充分討論。在審議中，大多數受邀專家對削減議席持否定態度。然而，在仍存異議的情況下，三個政黨仍“預設結論”，並憑藉“數量優勢”強行推動選舉制度改革，此舉將給未來埋下隱患。(新華社)"
+    },
+    {
+      "id": "5299223",
+      "time": "2026-12-24 00:03:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門武裝部隊：已對胡塞武裝實施913次打擊，其中包括80次空襲。在最近的打擊中已消滅649名胡塞武裝領導人和成員。"
+    },
+    {
+      "id": "5299222",
+      "time": "2026-12-24 00:02:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "【應對惡劣天氣 美國新澤西州將進入緊急狀態】當地時間12月23日，美國新澤西州州長米姬·謝里爾宣佈，該州將於當天22時起進入全州緊急狀態，以應對未來兩天可能出現的強降雨、大風及洪水等惡劣天氣。（央視新聞）"
+    },
+    {
+      "id": "5299221",
+      "time": "2026-12-24 00:01:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "SpaceX：已就烏克蘭“星鏈”相關事宜，在兩黨基礎上向國會兩院及相關委員會成員進行了全面通報。"
+    },
+    {
+      "id": "5299220",
+      "time": "2026-12-24 00:01:35",
+      "tags": [
+        "資料",
+        "市場",
+        "國際"
+      ],
+      "text": "俄羅斯截至12月21日當週的消費者價格指數（CPI）上漲7.82%。"
+    },
+    {
+      "id": "5299219",
+      "time": "2026-12-24 00:01:26",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "俄羅斯消費者價格指數在2021年12月當週環比上漲0.26%。"
+    },
+    {
+      "id": "5299218",
+      "time": "2026-12-24 00:00:18",
+      "tags": [
+        "宏觀",
+        "市場",
+        "國際"
+      ],
+      "text": "美國財政部：12月28日的5年期國債拍賣，若拍賣最高收益率介於4.500%-4.624%，可能導致7年期國債的未計劃重新發行。"
+    },
+    {
+      "id": "5299217",
+      "time": "2026-12-23 23:59:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "SpaceX：在發現線路中存在未經授權的無人機使用後，自願解除了烏克蘭UGSP線路的80英里/小時限速。"
+    },
+    {
+      "id": "5299216",
+      "time": "2026-12-23 23:58:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "SpaceX：在俄羅斯控制的烏克蘭地區，UGSP線路仍維持80英里/小時限速，以防止透過星鏈網路進行進攻性無人機操作。"
+    },
+    {
+      "id": "5299215",
+      "time": "2026-12-23 23:58:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【法國2027年總統選舉將提前一週舉行】法國總統府愛麗捨宮23日宣佈，法國2027年總統選舉投票將提前一週舉行。法國總統任期5年，選舉採用“多數兩輪投票制”。愛麗捨宮表示，經過與各方政治力量磋商，原定於2027年4月18日舉行的總統選舉第一輪投票最終確定於4月11日舉行，原定於5月2日舉行的第二輪投票定於4月25日舉行。據法國媒體報道，這一安排是因為原定第二輪投票日期緊鄰“五一”國際勞動節，引發部分總統選舉候選人反對。(新華社)"
+    },
+    {
+      "id": "5299214",
+      "time": "2026-12-23 23:57:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "SpaceX：對烏克蘭境內所有基於星鏈的通訊速度所做的更改，並未影響美國政府單獨控制的SDN。"
+    },
+    {
+      "id": "5299213",
+      "time": "2026-12-23 23:57:45",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "愛立信股價上漲3%。"
+    },
+    {
+      "id": "5299212",
+      "time": "2026-12-23 23:57:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "SpaceX：烏克蘭和美國政府均未採購星盾的任何航空用途，SpaceX也從未同意提供該服務。"
+    },
+    {
+      "id": "5299211",
+      "time": "2026-12-23 23:57:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "SpaceX：在烏克蘭所有基於星鏈的通訊速度發生變化後，發現未經授權的無人機在相關線路上使用的情況十分普遍。"
+    },
+    {
+      "id": "5299210",
+      "time": "2026-12-23 23:57:08",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "SpaceX：2026年10月中旬，SpaceX獲悉烏克蘭集團服務計劃的相關線路可能被用於無人機作戰。"
+    },
+    {
+      "id": "5299209",
+      "time": "2026-12-23 23:56:20",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "SpaceX：為防止濫用，SpaceX已更改烏克蘭境內所有基於星鏈的通訊速度，將預設速度設定為每小時80英里。"
+    },
+    {
+      "id": "5299208",
+      "time": "2026-12-23 23:55:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗最高領袖穆傑塔巴已簽發書面命令，授權向女性發放摩托車駕照。"
+    },
+    {
+      "id": "5299207",
+      "time": "2026-12-23 23:46:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯國防部：打擊了黑海一艘向烏克蘭切爾諾莫斯克港運送軍事物資的船隻。"
+    },
+    {
+      "id": "5299206",
+      "time": "2026-12-23 23:46:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯國防部：打擊了基輔的軍工設施。"
+    },
+    {
+      "id": "5299205",
+      "time": "2026-12-23 23:44:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國眾議院民主黨領袖傑弗里斯敦促特朗普簽署限制先進晶片出口的法案。"
+    },
+    {
+      "id": "5299204",
+      "time": "2026-12-23 23:43:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "聯合國安理會呼籲索馬利亞衝突各方，保障人道援助能夠送達所有有需要的民眾，並保護平民與援助人員。"
+    },
+    {
+      "id": "5299203",
+      "time": "2026-12-23 23:43:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "哈馬斯：滅絕戰爭並未停止，無論是簽署停火協議還是佔領政府更迭都未能使其停止，佔領政府反而升級了侵略。"
+    },
+    {
+      "id": "5299202",
+      "time": "2026-12-23 23:42:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "哈馬斯：以色列佔領當局持續封鎖、阻止避難物資進入並襲擊流離失所者的帳篷，正在加劇加沙的人道主義災難。"
+    },
+    {
+      "id": "5299201",
+      "time": "2026-12-23 23:42:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "哈馬斯：譴責國際社會的沉默以及安理會對佔領方罪行的漠視，這為佔領方繼續侵犯平民提供了掩護。"
+    },
+    {
+      "id": "5299200",
+      "time": "2026-12-23 23:41:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "科威特挫敗了一起針對重要設施的襲擊圖謀。"
+    },
+    {
+      "id": "5299199",
+      "time": "2026-12-23 23:39:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗國防部：將對近期暗殺事件的實施者予以懲罰。"
+    },
+    {
+      "id": "5299198",
+      "time": "2026-12-23 23:38:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場資訊：美國開源人工智慧相關組織結成聯盟，以期影響新一屆美國國會。"
+    },
+    {
+      "id": "5299197",
+      "time": "2026-12-23 23:38:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "葡萄牙總統簽署2027年預算案，並尋求法院審查。"
+    },
+    {
+      "id": "5299196",
+      "time": "2026-12-23 23:37:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "【EIA：美國上週原油庫存增加82.8萬桶 預估中值為減少100萬桶】美國能源資訊管理局(EIA)庫存報告還顯示，上週其他變動如下：汽油庫存增加87.7萬桶，預估為增加200萬桶。餾分油庫存增加166.1萬桶，預估為增加100萬桶。庫欣原油庫存增加121.8萬桶。煉油廠產能利用率上升1.3個百分點，預估為下降0.1個百分點。煉油廠原油日加工量增加31.3萬桶。原油日進口量增加95.3萬桶。原油日產量減少0.8萬桶。"
+    },
+    {
+      "id": "5299195",
+      "time": "2026-12-23 23:36:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "幣安就P2P功能問題表示：正在積極解決中。"
+    },
+    {
+      "id": "5299194",
+      "time": "2026-12-23 23:36:31",
+      "tags": [
+        "市場"
+      ],
+      "text": "【SpaceX盤中漲幅明顯 分析師上調其評級和目標價】SpaceX股價週三盤中一度上漲5.9%，觸及10月下旬以來的盤中最高水平，分析師上調了評級和目標價，市場關注其未來增長。分析師Stephan Lingnau寫道：“管理層正專注於迅速擴大AI算力、提高星艦火箭系統的可重複使用性，並保持全球星鏈衛星網際網路網路的增長，認為SpaceX的營收前景強勁。”另外，Yorkville Ives將其目標價從225美元上調至250美元。"
+    },
+    {
+      "id": "5299193",
+      "time": "2026-12-23 23:35:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "幣安：已知悉影響部分P2P功能的問題。"
+    },
+    {
+      "id": "5299192",
+      "time": "2026-12-23 23:32:33",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "俄羅斯天然氣工業石油公司再次任命久科夫為執行長，任期五年。"
+    },
+    {
+      "id": "5299191",
+      "time": "2026-12-23 23:30:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國能源資訊署表示，汽油庫存增加87.7萬桶。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612233962650326",
+      "time": "2026-12-23 23:30:35",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【美國上週EIA原油庫存增加82.8萬桶 前值減少207.4萬桶】美國上週EIA原油庫存增加82.8萬桶，前值減少207.4萬桶；汽油庫存增加87.7萬桶，預估為增加200萬桶；餾分油庫存增加166.1萬桶，預估為增加100萬桶；庫欣原油庫存增加121.8萬桶；煉油廠產能利用率上升1.3個百分點，預估為下降0.1個百分點；煉油廠原油日加工量增加31.3萬桶；原油日進口量增加95.3萬桶；原油日產量減少0.8萬桶。"
+    },
+    {
+      "id": "5299190",
+      "time": "2026-12-23 23:30:10",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國能源資訊署表示，原油庫存增加82.8萬桶。"
+    },
+    {
+      "id": "5299189",
+      "time": "2026-12-23 23:29:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "科威特表示已挫敗針對重要機構的襲擊圖謀。"
+    },
+    {
+      "id": "5299188",
+      "time": "2026-12-23 23:29:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "【我國節水產業產值規模超8600億元】記者23日從水利部瞭解到，當前我國節水產業產值規模已超過8600億元。(新華社)"
+    },
+    {
+      "id": "5299187",
+      "time": "2026-12-23 23:28:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗最高領袖駐革命衛隊代表：（就近期多起暗殺事件）伊朗在戰場上的回擊，會比敵人預期的更強、更猛烈。"
+    },
+    {
+      "id": "5299186",
+      "time": "2026-12-23 23:25:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "【法巴銀行制定新戰略 將有形股本回報率目標定在15%以上】法國巴黎銀行計劃在新戰略下上調關鍵盈利目標，新的戰略將側重於資產聚集和投資銀行業務的增長，同時推出新的成本控制措施。這家法國銀行正考慮到2030年實現有形股本回報率15%以上的目標，成本收入比目標定在53%至50%。該行目前的目標是到2028年效率比率低於56%，有形股本回報率高於13%。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612233962648054",
+      "time": "2026-12-23 23:23:45",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【美國11月新屋銷售大幅下滑 創逾四年來最低水平】美國11月新屋銷售降幅超預期，降至2022年9月以來最低水平，持續高企的抵押貸款利率令潛在購房者望而卻步。週三公佈的政府資料顯示，11月新建單戶型住宅銷售下降11.1%，摺合年率為56.2萬套。這低於調查中所有經濟學家的預期。"
+    },
+    {
+      "id": "5299185",
+      "time": "2026-12-23 23:23:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列議會議長馬坦·卡哈納表示，必須對司法系統進行改革。"
+    },
+    {
+      "id": "5299184",
+      "time": "2026-12-23 23:20:18",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "標普500指數回吐日內漲幅。"
+    },
+    {
+      "id": "5299183",
+      "time": "2026-12-23 23:18:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "【法國總統選舉將於明年4月11日和25日舉行兩輪投票】根據法國總統府透過電子郵件釋出的宣告，法國總統選舉首輪投票將於4月11日舉行，第二輪投票將於4月25日舉行。"
+    },
+    {
+      "id": "5299182",
+      "time": "2026-12-23 23:18:05",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金失守3570美元/盎司，日內跌0.82%。"
+    },
+    {
+      "id": "5299181",
+      "time": "2026-12-23 23:17:44",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "日本計劃吸引更多零售國債買家，設定低至約6美元的最低購買門檻，同時提高利率。"
+    },
+    {
+      "id": "5299180",
+      "time": "2026-12-23 23:17:01",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【11月27日以來滬市共79家公司新增披露回購計劃，擬回購金額上限合計超125億元】11月27日以來，滬市共有79家公司新增披露回購計劃，擬回購金額上限合計超125億元。其中，科創板公司34家、擬回購金額上限超52億元。本輪迴購不僅“下得快”，更“落得實”。截至12月23日，79單新方案中已有53單進入實施階段，佔比約三分之二，大批迴購資金正加快從“紙面承諾”變為“真金白銀”。與此同時，另有7家滬市公司披露了董事長或控股股東提議回購的公告，更多回購力量正在跟進醞釀，穩預期、強信心的積極效應有望持續釋放。"
+    },
+    {
+      "id": "5299179",
+      "time": "2026-12-23 23:16:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特：與美國總統特朗普進行了兩小時“非常成功”的安全會談，並將於下週向議員通報情況。"
+    },
+    {
+      "id": "5299178",
+      "time": "2026-12-23 23:13:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度證券上訴法庭（SAT）撤銷印度證券交易委員會（SEBI）針對富蘭克林鄧普頓一案的裁決。"
+    },
+    {
+      "id": "5299177",
+      "time": "2026-12-23 23:12:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯國防部報告稱，俄羅斯武裝力量打擊了基輔的北橋和波多爾-沃斯克列先斯基橋。"
+    },
+    {
+      "id": "5299176",
+      "time": "2026-12-23 23:12:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "聯合國安理會開始就英國起草的一項決議進行表決，該決議旨在延長非洲聯盟駐索馬利亞支助和穩定特派團的任期。"
+    },
+    {
+      "id": "5299175",
+      "time": "2026-12-23 23:11:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "瑞安航空：此次關閉將導致36.5萬個低價座位和3條航線（卡托維茲、倫敦斯坦斯特德和維爾紐斯）被取消。"
+    },
+    {
+      "id": "5299174",
+      "time": "2026-12-23 23:11:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "瑞安航空：因機場費用飆升，將自2027年3月起取消所有奧斯陸加勒穆恩機場航班。"
+    },
+    {
+      "id": "5299173",
+      "time": "2026-12-23 23:10:52",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "Anthropic股價上漲9.5%，報150.961美元/股，盤中市值2萬億美元。"
+    },
+    {
+      "id": "5299172",
+      "time": "2026-12-23 23:09:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "倫敦金銀市場協會：注意到部分會員可能收到冒充該協會的可疑郵件。"
+    },
+    {
+      "id": "5299170",
+      "time": "2026-12-23 23:08:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "【日本宣佈將發射太空領域感知衛星】日本共同社今天（12月23日）報道，日本防衛省昨天（12月22日）宣佈，將於明年2月發射首顆由防衛省和自衛隊獨立運營的“太空領域感知衛星”，該衛星旨在強化太空監控能力。若發射成功，這將是自衛隊首次獨立運用的衛星。日本政府上週透過新版“安保三檔案”。其中，新版《防衛力整備計劃》中將太空列為防衛力建設重點領域之一，並計劃投入約1萬億日元強化所謂的太空領域防衛能力。有分析認為，日本所謂的太空“防禦”，暴露了日本強烈的進攻意圖，實質是突破和平憲法約束、謀求進攻性軍事能力，實現“再軍事化”野心的縮影。(CCTV國際時訊)"
+    },
+    {
+      "id": "5299169",
+      "time": "2026-12-23 23:08:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "聯合國秘書長古特雷斯：未向繼任者凱瑟琳·波拉德提供任何建議。"
+    },
+    {
+      "id": "5299168",
+      "time": "2026-12-23 23:08:16",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "布倫特原油失守88美元/桶，日內跌3.67%。"
+    },
+    {
+      "id": "5299167",
+      "time": "2026-12-23 23:07:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "【山西運城新絳縣一廠區發生爆炸 救援力量赴現場處置】記者從山西省運城市相關部門獲悉，12月23日22時許，運城市新絳縣一廠區發生爆炸，現場伴隨較大火勢與濃煙，周圍多個建築窗戶被震碎，當地消防應急部門調集周邊救援力量趕赴現場增援。（央視新聞）"
+    },
+    {
+      "id": "5299166",
+      "time": "2026-12-23 23:06:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "聯合國秘書長古特雷斯：由於資金短缺，3100萬人未能獲得所需援助。"
+    },
+    {
+      "id": "5299165",
+      "time": "2026-12-23 23:05:10",
+      "tags": [
+        "市場"
+      ],
+      "text": "WTI原油日內跌4%，現報80.96美元/桶。"
+    },
+    {
+      "id": "5299164",
+      "time": "2026-12-23 23:04:38",
+      "tags": [
+        "資料",
+        "市場",
+        "國際"
+      ],
+      "text": "【美國11月份新建住宅摺合年率銷量下降11.1%至56.2萬套】美國11月份新建住宅摺合年率銷量預估為65.0萬套。42位經濟學家的預估區間為59.5萬套-71.7萬套。新建住宅價格中值較上年同期上漲2.3%至411800美元。11月份房屋庫存可供銷售10.1個月，10月份為8.9個月。"
+    },
+    {
+      "id": "5299163",
+      "time": "2026-12-23 23:03:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "【馬來西亞巫統總秘書：來自巫統的部長均提交辭呈】馬來西亞馬來民族統一機構（巫統）總秘書23日晚在社交媒體發文說，馬來西亞團結政府中所有來自巫統的部長和副部長均已向總理安瓦爾提交辭呈。(新華社)"
+    },
+    {
+      "id": "5299162",
+      "time": "2026-12-23 23:03:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "愛麗捨宮：法國總統選舉第二輪投票將於4月25日舉行。"
+    },
+    {
+      "id": "5299161",
+      "time": "2026-12-23 23:03:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "愛麗捨宮：法國總統選舉首輪投票將於4月11日舉行。"
+    },
+    {
+      "id": "5299160",
+      "time": "2026-12-23 23:03:03",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "WTI原油失守81美元/桶，日內跌3.97%。"
+    },
+    {
+      "id": "5299159",
+      "time": "2026-12-23 23:02:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "即將卸任的聯合國秘書長古特雷斯：歡迎俄羅斯與烏克蘭之間的戰俘交換。"
+    },
+    {
+      "id": "5299158",
+      "time": "2026-12-23 23:02:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國新屋銷售實際為56.2萬套，預期65萬套，前值70.1萬套。"
+    },
+    {
+      "id": "5299157",
+      "time": "2026-12-23 23:02:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國新屋銷售環比下降11.1%，預期為下降7.3%，前值為增長14.2%。"
+    },
+    {
+      "id": "5299156",
+      "time": "2026-12-23 23:01:07",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "俄羅斯央行：將12月24日官方盧布匯率定為1美元兌82.3316盧布（前值為82.7624）。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612233962636492",
+      "time": "2026-12-23 23:00:23",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國11月新建住宅銷量摺合年率562,000套，預估為650,000套。"
+    },
+    {
+      "id": "5299155",
+      "time": "2026-12-23 23:00:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "【夜盤期貨收盤】低硫燃料油連續跌3.74%，苯乙烯連續跌3.32%，燃料油連續跌3.25%，液化石油氣連續跌3.23%，焦煤連續漲3.00%。"
+    },
+    {
+      "id": "5299154",
+      "time": "2026-12-23 22:58:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國地質調查局：西南印度洋海嶺發生5.0級地震。"
+    },
+    {
+      "id": "5299153",
+      "time": "2026-12-23 22:58:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱一船隻在霍爾木茲海峽以東海域觸雷起火】當地時間23日，伊朗海軍表示，當天下午，一艘載有天然氣的船隻在霍爾木茲海峽以東海域（阿曼灣入口處）附近觸雷起火。伊朗海軍強調，近期接連發生的油輪及其他船隻起火事件，反映了霍爾木茲海峽當前的實際情況，各船東應認真對待伊朗發出的相關警告。（央視新聞）"
+    },
+    {
+      "id": "5299152",
+      "time": "2026-12-23 22:58:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "希臘公共債務管理局表示，希臘計劃在2027年發行70億歐元債券。"
+    },
+    {
+      "id": "5299151",
+      "time": "2026-12-23 22:55:08",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "SpaceX股價上漲5.5%，創下10月21日以來的最高水平。"
+    },
+    {
+      "id": "5299150",
+      "time": "2026-12-23 22:52:33",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "Anthropic股價上漲7%，此前兩個交易日累計下跌超過11%。"
+    },
+    {
+      "id": "5299149",
+      "time": "2026-12-23 22:52:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "雷諾集團表示，未參與任何有關豐田與日產結盟的專案或討論，也不知情。"
+    },
+    {
+      "id": "5299148",
+      "time": "2026-12-23 22:52:15",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【Altria與日本菸草將收購Imperial的報價提高至300億英鎊 稱為最終報價】Altria Group Inc.和日本菸草提出約300億英鎊（383億美元）的最終收購報價，擬收購英國菸草公司Imperial Brands Plc，這可能成為菸草行業十年來規模最大的交易。根據週三釋出的一份宣告，這家美國公司和日本公司擬以每股40英鎊的價格收購這家生產雲斯頓香菸和Rizla捲菸紙的企業。兩家公司表示，這是其最優且最終報價，並要求Imperial延長英國收購規則規定的12月24日最後期限，以便考慮該收購提議。最新報價公佈後，Imperial股價在倫敦市場一度上漲7.1%，至36.72英鎊。今年以來，該股已上漲約17%。這一報價較Imperial 11月25日的收盤價溢價約32%。當時，彭博於次日報道稱，日本菸草正在研究一項收購交易。Imperial此前已拒絕四次收購報價，最近一次為每股38.50英鎊，稱這些報價嚴重低估了公司的價值及未來發展前景。"
+    },
+    {
+      "id": "5299147",
+      "time": "2026-12-23 22:49:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "可口可樂安迪納公司批准派發610億智利比索股息。"
+    },
+    {
+      "id": "5299146",
+      "time": "2026-12-23 22:47:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度譴責巴基斯坦對阿富汗領土的空襲。"
+    },
+    {
+      "id": "5299145",
+      "time": "2026-12-23 22:45:55",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "納斯達克100指數上漲0.5%，創盤中新高；標普500指數上漲0.4%。"
+    },
+    {
+      "id": "5299144",
+      "time": "2026-12-23 22:45:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "【數字家庭將落地6城 1.6萬億元增量市場來了】在國家發展改革委公佈的136項標誌性重大應用場景專案清單中，“數字家庭全產業鏈培育和開放場景”位列其中，建設專案為期三年，將在深圳、青島、寧波、合肥、東莞、金華6個城市先行落地。 什麼是“數字家庭”？ 數字家庭是以住宅為載體，利用物聯網、雲端計算、大資料、行動通訊、人工智慧等新一代資訊科技，實現系統平臺、家居產品的互聯互通，滿足使用者資訊獲取和使用的數字化家庭生活服務系統。 在深圳市龍崗區一小區，外賣員將包裹放進小區的外賣機器人。機器人穿過閘機，緩行上坡，進入對應樓棟並上了電梯，最後將外賣送到居民家門口。這套順暢的送餐流程背後，是這個小區一系列的設施智慧化改造。小區入口的門禁閘機、單元樓棟的大門、所有的電梯，全部加裝了物聯感知裝置。 在青島市城陽區溝角社群，居民家中安裝的各類物聯感知裝置會實時監測屋內狀態，並將資料實時傳輸至社群智慧物業平臺。這套系統實現了對小區居民家庭全覆蓋。投入執行以來，已成功處置了10多起公共區域和居民家中的各類險情。 業內人士介紹：“透過數字家庭的建設，要培育1.6萬億元的增量市場，帶動產業鏈釋放10萬億元左右的消費潛力。” （央視財經）"
+    },
+    {
+      "id": "5299142",
+      "time": "2026-12-23 22:44:13",
+      "tags": [
+        "市場"
+      ],
+      "text": "【COMEX鋁期貨跌超3%】COMEX鋁期貨跌超3%，現報2655.25美元/公噸。"
+    },
+    {
+      "id": "5299141",
+      "time": "2026-12-23 22:41:47",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【美國擬向剛果（金）銅鈷礦商Chemaf提供最高2.5億美元貸款】美國國際開發金融公司（DFC）公佈的檔案顯示，該機構正考慮向剛果（金）銅鈷礦商Chemaf提供最高約2.5億美元的貸款，以支援其礦山恢復生產。其中約2億美元將用於現有貸款的再融資，其餘資金將用於推進Etoile礦山的開發。今年3月，美國Virtus Minerals與印度Lloyds Metals聯合收購Chemaf，以3000萬美元取得其股權，並承擔約8億美元債務。剛果（金）約佔全球鈷供應量的70%，同時也是非洲最大的銅生產國。上述融資是美國推動落實與剛果（金）關鍵礦產合作協議的最新舉措。"
+    },
+    {
+      "id": "5299140",
+      "time": "2026-12-23 22:41:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "【沙特主導聯軍稱攔截一架胡塞武裝發射的無人機】當地時間23日中午，沙烏地阿拉伯主導的多國聯軍發言人圖爾基·馬利基表示，沙特防空部隊攔截並摧毀了胡塞武裝向利雅得地區發射的一架無人機。（央視新聞）"
+    },
+    {
+      "id": "5299139",
+      "time": "2026-12-23 22:37:36",
+      "tags": [
+        "市場"
+      ],
+      "text": "板塊層面，美股半導體ETF跌超1.3%，在美股盤初領跌行業ETF，科技行業ETF、全球科技股指數ETF、能源業ETF跌約0.5%，醫療業ETF、生物科技指數ETF、全球航空業ETF漲約0.8%。在標普500指數，科技板塊跌超0.4%，能源板塊跌超0.3%，可選消費板塊跌超0.2%，保健板塊漲約0.8%。"
+    },
+    {
+      "id": "5299138",
+      "time": "2026-12-23 22:35:27",
+      "tags": [
+        "市場"
+      ],
+      "text": "Hub Group股價開盤暴跌21%，創2016年以來新低。"
+    },
+    {
+      "id": "5299137",
+      "time": "2026-12-23 22:34:55",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【特朗普計劃簽署農業法案 擬為農戶兜底】美國總統特朗普計劃於週三簽署農業法案，該法案將允許更高乙醇含量的汽油全年銷售，更新農業補貼政策，並重新授權營養救助專案，同時附帶若干調整。 美國官員透露，簽字儀式將於當地時間下午4點在海湖莊園舉行。這是特朗普位於棕櫚灘的私人俱樂部，他正在此地度假。這將是特朗普任內第二份農業法案。 這類法案一次性確定五年農業與營養相關政策，法案涵蓋專案預計十年總支出近1.4萬億美元。上一份農業法案已於2023年到期，之後多次延期。新法為農戶設定兜底保障，防範農作物價格大幅下跌，同時提供更穩定的貸款支援，助力鄉村發展。"
+    },
+    {
+      "id": "5299136",
+      "time": "2026-12-23 22:32:34",
+      "tags": [
+        "市場"
+      ],
+      "text": "施樂股價上漲4.8%，此前四個交易日累計漲幅超過127%。"
+    },
+    {
+      "id": "5299135",
+      "time": "2026-12-23 22:31:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "安永辭任審計師後，Hub Group股價暴跌19%。"
+    },
+    {
+      "id": "5299134",
+      "time": "2026-12-23 22:31:34",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "USA RARE EARTH股價上漲13%；MP MATERIALS上漲8.7%。"
+    },
+    {
+      "id": "5299133",
+      "time": "2026-12-23 22:30:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美股太空概念股盤初普跌】SpaceX漲2.31%，Rocket Lab跌0.65%，Planet Labs跌0.38%，AST SpaceMobile跌1.06%，Intuitive Machines跌1.18%。"
+    },
+    {
+      "id": "5299132",
+      "time": "2026-12-23 22:30:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美股光通訊股開盤普跌】Lumentum跌1.89%，康寧跌1.79%，Coherent跌2.75%，應用光電跌1.80%，Ciena跌0.69%，博通跌0.91%，邁威爾科技跌1.74%。"
+    },
+    {
+      "id": "5299131",
+      "time": "2026-12-23 22:30:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美股儲存板塊盤初普跌】美光跌1.58%，閃迪跌1.41%，SK海力士跌1.32%，西部資料漲0.16%，希捷科技跌0.30%。"
+    },
+    {
+      "id": "5299130",
+      "time": "2026-12-23 22:30:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美股算力雲相關股票盤初普跌】甲骨文跌1.83%，CoreWeave跌1.87%，Nebius跌1.90%，IREN跌3.57%，Applied Digital跌2.56%。"
+    },
+    {
+      "id": "5299129",
+      "time": "2026-12-23 22:30:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "【美股生物科技板塊盤初普漲】禮來漲0.48%，強生漲0.38%，Moderna跌0.55%，諾和諾德漲1.16%，艾伯維漲0.72%，默沙東漲0.71%。"
+    },
+    {
+      "id": "5299128",
+      "time": "2026-12-23 22:30:48",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【美股開盤：三大股指漲跌不一】道指漲0.17%，標普500指數跌0.09%，納指跌0.23%。Coherent Corp跌2.75%，Strategy跌2.67%，戴爾跌2.05%，Astera Labs Inc跌2.05%，Anthropic漲2.72%，SpaceX漲2.31%，雅保化工漲1.75%。“七姐妹”方面：Meta Platforms漲0.09%，蘋果跌0.28%，亞馬遜跌0.47%，英偉達跌0.53%，谷歌跌0.70%，微軟跌0.72%，特斯拉跌0.82%。"
+    },
+    {
+      "id": "5299127",
+      "time": "2026-12-23 22:27:11",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國家電網公司制定22項舉措更好服務算電協同發展】近日，國家電網公司印發更好服務算電協同發展工作舉措，立足電網功能定位，健全全鏈條算電協同工作體系，推出7方面22項舉措，統籌做好新型電網、算力網協同規劃建設和排程執行，暢通綠色通道服務算力使用者高效接電，保障算力中心涉網安全，加強算電協同市場機制建設，更好滿足高比例綠電需求，積極服務綠色算力產業發展。"
+    },
+    {
+      "id": "5299126",
+      "time": "2026-12-23 22:27:07",
+      "tags": [
+        "公司"
+      ],
+      "text": "【華為與青島新力通簽署合作協議】12月23日，青島新力通工業有限責任公司（簡稱“青島新力通”）與華為技術有限公司（簡稱“華為”）簽署合作協議。雙方將聚焦數智化轉型、關鍵基礎設施建設、人工智慧與智慧體應用、資料治理、AI能碳智控管理、人才培養、全球營銷體系共建七大核心領域開展深度協同，持續推進生產製造、工業軟體、自動化裝備、資訊系統、資料治理及智慧化應用的軟硬體升級改造與數字化場景落地。"
+    },
+    {
+      "id": "5299125",
+      "time": "2026-12-23 22:26:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國防部長赫格塞思：“正前往得克薩斯州布利斯堡，慰問我們封鎖邊境的部隊。”"
+    },
+    {
+      "id": "5299124",
+      "time": "2026-12-23 22:22:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "南非監管機構批准電力交易規則。"
+    },
+    {
+      "id": "5299123",
+      "time": "2026-12-23 22:22:16",
+      "tags": [
+        "央行",
+        "市場",
+        "國際"
+      ],
+      "text": "【黃金今年恐以近17%跌幅收官】經歷了慘烈的一年，黃金或將創下2013年以來最差年度表現。儘管中東衝突不斷、地緣局勢不穩，一向被視為避險資產的黃金，今年年內跌幅卻接近17%。這也是黃金四年以來首次年度收跌，2025年金價曾大漲64%。 金價走弱主要受美元走強拖累。去年市場押注美元貶值，推高了一大批以美元計價的資產；而今年該交易邏輯反轉。同時，各國央行持續加息，以應對伊朗戰爭引發的通脹，也壓制金價。"
+    },
+    {
+      "id": "5299122",
+      "time": "2026-12-23 22:21:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【金海通：擬發行8.50億元可轉換公司債券】金海通公告稱，公司向不特定物件發行可轉換公司債券已獲證監會同意註冊，本次發行可轉債簡稱為“金海轉債”，程式碼113714，募集資金總額8.50億元，按面值發行，每張面值100元，期限6年，票面利率逐年遞增，第一年0.10%至第六年1.80%，每年付息一次，到期歸還未轉股本金及最後一年利息。股權登記日為2026年12月25日，原股東可優先配售，配售程式碼753061，優先配售比例為每股0.009873手，可配售上限85萬手；原股東優先配售後餘額面向社會公眾投資者網上發行，申購程式碼754061，單賬戶申購上限1000手，申購及原股東配售繳款日均為2026年12月28日。"
+    },
+    {
+      "id": "5299121",
+      "time": "2026-12-23 22:21:06",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "燃料油連續主力合約日內跌3%，現報3644.00元。"
+    },
+    {
+      "id": "5299120",
+      "time": "2026-12-23 22:18:41",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "苯乙烯連續主力合約日內跌3%，現報8587.00元。"
+    },
+    {
+      "id": "5299119",
+      "time": "2026-12-23 22:18:08",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗軍方稱，一艘運載天然氣的船隻在霍爾木茲島觸雷。"
+    },
+    {
+      "id": "5299118",
+      "time": "2026-12-23 22:17:37",
+      "tags": [
+        "公司",
+        "市場",
+        "央行",
+        "國際"
+      ],
+      "text": "【美債窄幅波動 PCE通脹資料強化美聯儲進一步加息預期】美國國債窄幅波動，此前美聯儲青睞的通脹指標略高於經濟學家預期，進一步鞏固了債券市場對美聯儲明年繼續加息的預期。各期限美債收益率變化不大，基準10年期國債收益率徘徊在5.02%左右。此前公佈的資料顯示，剔除食品和能源的個人消費支出(PCE)價格指數同比上漲3.4%，創2023年底以來最大漲幅，高於彭博調查所得3.3%的平均預期。美元和主要股指的波動也較為有限。作為美國今年最後一項重磅經濟資料，該資料進一步印證了令美聯儲官員擔憂的通脹壓力。交易員維持對美聯儲下月再次加息的押注，並預計到2027年年中還將至少加息一次。“這一資料基本符合預期，或許略高於預期，”惠靈頓管理公司投資組合經理Brij Khurana表示。“美聯儲仍會認為核心PCE價格指數的同比漲幅過高。”儘管汽油價格下跌有助於抑制整體通脹，但今年早些時候戰爭引發的能源成本飆升所帶來的後續影響仍令政策制定者擔憂。在12月會議上，幾乎所有美聯儲官員都預計2027年將加息兩至三次，此次會議的紀要將於12月30日公佈。進一步加息的預期給短期美國國債收益率帶來上行壓力，推動收益率曲線趨平。週三，2年期與10年期美債收益率之差約為17個基點。"
+    },
+    {
+      "id": "5299117",
+      "time": "2026-12-23 22:16:41",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "上海原油連續主力合約日內跌4%，現報574.30元。"
+    },
+    {
+      "id": "5299116",
+      "time": "2026-12-23 22:16:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "國際銅業研究組織（ICSG）資料顯示，2026年10月全球精煉銅市場供應過剩2.6萬公噸。"
+    },
+    {
+      "id": "5299115",
+      "time": "2026-12-23 22:15:26",
+      "tags": [
+        "公司"
+      ],
+      "text": "【平陸運河通航過貨量突破500萬噸】今年9月16日，平陸運河建成通航。記者從平陸運河集團獲悉，截至12月23日21時05分，平陸運河累計通航過貨量突破500萬噸，旅遊客船累計載客超10萬人次。（央視）"
+    },
+    {
+      "id": "em:jjsj_jndsj:202612233962608841",
+      "time": "2026-12-23 22:14:54",
+      "tags": [
+        "經濟數據",
+        "加拿大"
+      ],
+      "text": "【加拿大經濟10月實現增長 11月料再度萎縮】加拿大經濟11月料萎縮0.1%，此前10月在採礦、採石及油氣開採業的帶動下增長0.2%。加拿大統計局週三公佈的資料顯示，10月商品生產行業的增長超過了服務業萎縮造成的拖累。"
+    },
+    {
+      "id": "5299114",
+      "time": "2026-12-23 22:13:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "【加拿大經濟10月實現增長 11月料再度萎縮】加拿大經濟11月料萎縮0.1%，此前10月在採礦、採石及油氣開採業的帶動下增長0.2%。加拿大統計局週三公佈的資料顯示，10月商品生產行業的增長超過了服務業萎縮造成的拖累。當月實際國內生加拿大經濟11月料萎縮0.1%，此前10月在採礦、採石及油氣開採業的帶動下增長0.2%。加拿大統計局週三公佈的資料顯示，10月商品生產行業的增長超過了服務業萎縮造成的拖累。當月實際國內生產總值(GDP)增長主要得益於採礦、採石及油氣開採業增長3.2%，創2020年12月以來最大增幅。受機械製造業反彈推動，製造業也增長1.3%，創4月以來最大增幅。加拿大經濟9月萎縮0.3%，10月增幅符合查中經濟學家的預期。與此同時，11月初步資料顯示，採礦、採石及油氣開採業和公用事業的下滑被建築業、批發貿易和零售貿易的增長部分抵消。"
+    },
+    {
+      "id": "5299113",
+      "time": "2026-12-23 22:12:20",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【摩根士丹利預計2050年全球機器人硬體銷售額將達25萬億美元】近日，摩根士丹利具身智慧團隊在《2027年機器人年鑑》第一卷中預計，全球機器人硬體銷售額將從2030年的約4500億美元增至2040年的8.6萬億美元，並於2050年達到約25萬億美元。屆時全球機器人年銷量預計約14億臺，在運機器人數量將達到65億臺。樂觀情景下，2050年硬體銷售額可能達到39萬億美元，悲觀情景下則約為10萬億美元。報告預計，機器人產業擴張將大幅推高上游零部件及原材料需求。以2050年機器人年銷量14億臺為基準，減速器需求將較2026年增長323倍，稀土磁體需求增長502倍，電池需求增長1160倍。電機、軸承和鐳射雷達需求也將分別增長229倍、192倍和241倍。摩根士丹利認為，執行器及關鍵礦產供應可能成為產業擴張的主要瓶頸。"
+    },
+    {
+      "id": "5299112",
+      "time": "2026-12-23 22:10:02",
+      "tags": [
+        "公司",
+        "市場",
+        "焦點"
+      ],
+      "text": "【劍橋科技：擬變更H股募資用途用於800G/1.6T等光模組產品產能擴張 】劍橋科技公告稱，公司擬將合計17.69億港元H股未使用募資，從原定寬頻、無線產品產能及部分研發、營銷用途，變更為用於800G/1.6T等光模組產品產能擴張，該事項尚需股東會審議。此外，公司擬向中國銀行間市場交易商協會申請註冊發行不超過20億元中期票據，期限不超過5年，募集資金擬用於償還有息債務、補充流動資金等，該事項亦尚需股東會審議。"
+    },
+    {
+      "id": "5299111",
+      "time": "2026-12-23 22:09:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "芬蘭空軍表示，雷達影象顯示，一個飛行物體越過芬蘭東部邊境，該物體可能是無人機或導彈。"
+    },
+    {
+      "id": "5299110",
+      "time": "2026-12-23 22:09:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "倫敦法院法官維持對Radiant World的資產凍結令，直至審判或另行命令，並駁回解除凍結令的申請。"
+    },
+    {
+      "id": "5299109",
+      "time": "2026-12-23 22:08:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "【西藏江孜縣康卓水庫工程大壩順利封頂】12月23日，隨著最後一方填築料被碾壓成型，西藏自治區日喀則市江孜縣康卓水庫工程大壩順利封頂。作為西藏“十四五”水安全保障規劃重點水利工程，這一工程設計灌溉面積4.65萬畝，覆蓋3個鄉11個行政村。(新華社)"
+    },
+    {
+      "id": "5299108",
+      "time": "2026-12-23 22:07:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "ICE資料顯示，英國近月批發天然氣合約價格下跌5%，至164.22便士/撒姆。"
+    },
+    {
+      "id": "5299107",
+      "time": "2026-12-23 22:07:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "【劍橋科技：擬以1.78億元競拍收購浙江劍橋通訊裝置33.33%股權】劍橋科技公告，公司董事會審議透過關於購買股權資產的議案，同意以1.78億元在浙江產權交易所嘉興分中心透過公開競拍方式，收購嘉善縣中新產業發展投資有限公司所持有的浙江劍橋通訊裝置有限公司全部33.33%股權。同時，董事會審議透過關於2026年第一次臨時股東會取消部分議案的議案，擬暫緩提請股東會審議《關於出售參股公司股權資產的議案》。"
+    },
+    {
+      "id": "5299106",
+      "time": "2026-12-23 22:03:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "據報道，蘋果搭載OLED觸控屏的新款MacBook Pro自上月釋出以來銷量低迷。"
+    },
+    {
+      "id": "5299105",
+      "time": "2026-12-23 22:02:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國將提名貝絲·貝克多爾擔任下一任聯合國糧農組織總幹事。"
+    },
+    {
+      "id": "5299104",
+      "time": "2026-12-23 22:02:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "Panmnesia與AMD合作，為AI資料中心開發基於CXL的記憶體擴充套件方案。"
+    },
+    {
+      "id": "5299103",
+      "time": "2026-12-23 22:02:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "【烏總統稱俄六輪導彈襲烏，烏缺少攔截彈】烏克蘭總統澤連斯基今天（12月23日）在社交平臺發文稱，俄軍對烏克蘭發動了六輪導彈襲擊，共使用36枚彈道導彈、40枚巡航和空射導彈以及240多架無人機。他表示，俄軍試圖儘可能破壞烏克蘭能源設施、基輔供水設施以及橫跨第聶伯河的橋樑，基輔水電站大壩也是俄軍襲擊目標之一，襲擊已造成死亡和數十人受傷。所有遭襲地區均已啟動恢復工作。澤連斯基還表示，由於攔截彈短缺，烏方攔截彈道導彈面臨困難，此次襲擊中僅擊落少數彈道導彈。目前，俄羅斯尚未對此進行回應。（CCTV國際時訊）"
+    },
+    {
+      "id": "5299102",
+      "time": "2026-12-23 22:02:28",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【12月23日增減持彙總】12月23日盤後，據不完全統計，包括酒鋼宏興、綠地控股、北辰實業、北方稀土在內的4家A股上市公司披露擬增持情況，當日暫無A股上市公司披露擬減持情況。"
+    },
+    {
+      "id": "5299101",
+      "time": "2026-12-23 22:00:47",
+      "tags": [
+        "公司"
+      ],
+      "text": "惠譽確認土耳其金融公司Katilim Bankasi A.S.評級為BB-，展望穩定。"
+    },
+    {
+      "id": "5299100",
+      "time": "2026-12-23 22:00:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "Palo Alto Networks將收購Terra Security。"
+    },
+    {
+      "id": "5299099",
+      "time": "2026-12-23 21:59:39",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "美聯儲資料顯示，12月22日，美國有效聯邦基金利率為4.14%，交易額為860億美元；12月21日，利率為4.14%，交易額為840億美元。"
+    },
+    {
+      "id": "5299098",
+      "time": "2026-12-23 21:58:44",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期金失守3590美元/盎司，日內跌0.48%。"
+    },
+    {
+      "id": "5299097",
+      "time": "2026-12-23 21:58:39",
+      "tags": [
+        "公司"
+      ],
+      "text": "【日聯科技：調整購買菲萊測試84.8924%股權方案，交易價格8.11億元】日聯科技公告，公司第四屆董事會第二十九次會議審議透過調整發行股份、可轉換公司債券及支付現金購買資產並募集配套資金方案，薛銀飛不再參與本次交易，交易對方調整為菲光管理、張華等10名，購買其合計持有的菲萊測試84.8924%股權，交易價格8.11億元；募集配套資金總額不超過2.78億元。"
+    },
+    {
+      "id": "5299095",
+      "time": "2026-12-23 21:58:16",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨黃金失守3580美元/盎司，日內跌0.61%。"
+    },
+    {
+      "id": "5299094",
+      "time": "2026-12-23 21:55:02",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【雷鳥CEO李宏偉發文斥“預熱訴訟”，AR眼鏡頭部博弈盡顯】12月23日晚，記者獲悉，雷鳥創新創始人兼CEO李宏偉在朋友圈發文，直接指向一次尚未進入司法程式的行業專利輿論動作。李宏偉稱，近期收到多位朋友提醒，有同行正在到處找人，試圖給雷鳥“扣帽子”，並評論“見過預熱新品的，沒見過預熱訴訟的。靠這種公關手段，聲量再大，也做不大這個行業”。隨文附出的聊天截圖顯示，有公關公司向媒體傳遞訊息稱，某AR眼鏡企業計劃在中國和美國對雷鳥提起專利訴訟，並已投入資金尋找媒體撰寫攻擊性的專利訴訟報道，甚至提出可給予流量支援。（21財經）"
+    },
+    {
+      "id": "5299093",
+      "time": "2026-12-23 21:53:33",
+      "tags": [
+        "市場"
+      ],
+      "text": "ICE資料顯示，荷蘭近月批發天然氣合約價格下跌5%，至每兆瓦時66.58歐元。"
+    },
+    {
+      "id": "5299092",
+      "time": "2026-12-23 21:53:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍擊斃加沙地帶伊斯蘭聖戰組織海軍部隊負責人。"
+    },
+    {
+      "id": "5299091",
+      "time": "2026-12-23 21:52:04",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【冰輪環境：訂單交付壓力下 已啟動三地產能協同的擴產佈局】關於公司如何應對產能瓶頸的問題，冰輪環境(000811)近日在路演活動中表示，在訂單交付重壓下，公司已啟動“中國煙臺+馬來西亞+北美”三地產能協同的系統性擴產佈局。在北美採用廠房租賃模式，計劃2027年初投產。在馬來西亞採取新建工廠模式，一期建設計劃於2027年末完成。"
+    },
+    {
+      "id": "5299090",
+      "time": "2026-12-23 21:51:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "【白宮：特朗普重返白宮以來，約350萬非法移民已離開美國】據美國白宮公佈的最新資料，自特朗普重返白宮以來，已有超過300萬非法移民離開美國，其中近130萬人被驅逐出境，約220萬人主動離境。此前，美國人口普查局公佈的資料顯示，美國國際淨移民人數已降至72年來最低水平。"
+    },
+    {
+      "id": "5299089",
+      "time": "2026-12-23 21:51:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "【知情人士稱網傳混元裁員40%系謠言】12月23日，社交平臺流傳訊息稱，騰訊混元團隊開啟大裁員，裁員比例達40%以上。 對此，知情人士向觀察者網否認了這一說法，並稱該訊息為“謠言”，混元此前確實進行了一輪組織架構調整，涉及部分員工崗位變化；同時團隊持續存在正常人員流動，有流入也有流出。兩者疊加涉及的崗位仍為少數，遠未達到網傳的40%。 知情人士還提到，混元團隊近期仍在持續招人，此前外界關注的多模態團隊也仍在正常釋出招聘JD。（觀察者網）"
+    },
+    {
+      "id": "5299088",
+      "time": "2026-12-23 21:49:37",
+      "tags": [
+        "公司"
+      ],
+      "text": "【成都先導：與輝瑞簽署研究合作與許可協議，單個專案潛在付款總額超2.5億美元】成都先導公告，公司近日與輝瑞公司達成一項研究合作與許可協議，公司將在多個研究專案中利用其專有技術平臺，與輝瑞共同發現和最佳化針對多個靶點的潛在臨床前候選化合物（PCC），輝瑞將負責後續的臨床開發、生產及商業化相關工作。合同包含合計數百萬美元的首付款，且每個專案有資格獲得後續研究、開發和銷售里程碑付款，以及基於淨銷售額的分級特許權使用費，單個專案的潛在付款總額超過2.5億美元。"
+    },
+    {
+      "id": "5299087",
+      "time": "2026-12-23 21:46:30",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【印度法院撤銷富蘭克林退費令】印度一家法院撤銷了市場監管機構此前針對富蘭克林·坦普爾頓印度資產管理部門的命令，該命令要求其向投資者退還51.2億盧比（5,524萬美元）的管理費和顧問費。印度證券上訴法庭（SAT）負責處理針對金融監管機構命令的上訴。該法庭在一項口頭裁決中，雖然維持了富蘭克林·坦普爾頓旗下多家實體的某些監管違規認定，但將針對這些實體的總罰款金額從5,000萬盧比下調至500萬盧比。"
+    },
+    {
+      "id": "5299086",
+      "time": "2026-12-23 21:45:54",
+      "tags": [
+        "市場"
+      ],
+      "text": "紐約期銀日內跌1%，現報40.92美元/盎司。"
+    },
+    {
+      "id": "5299085",
+      "time": "2026-12-23 21:45:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "【農業農村部部長張柱：抓緊抓實冬春糧食生產 做足防災減災準備】農業農村部黨組書記、部長張柱22日-23日在江蘇調研糧食生產、鄉村產業發展、鄉村建設和漁業安全生產等工作。張柱強調，要切實抓好糧食等重要農產品穩產保供，紮實推進高標準農田建設，抓緊抓實冬春糧食生產，強化苗情監測和田管技術指導，培育冬前壯苗，做足防災減災準備，打牢明年夏糧豐收基礎。要深入學習運用“千萬工程”經驗，因地制宜推進宜居宜業和美鄉村建設，立足在地產業推動鄉村產業轉型升級，健全聯農帶農機制，讓農民群眾更多分享產業發展紅利，突出農民群眾可感可及，紮實推進鄉村建設、鄉村治理，提高“產值”和“顏值”，協同推進產業興、村莊美、農民富。"
+    },
+    {
+      "id": "5299084",
+      "time": "2026-12-23 21:44:43",
+      "tags": [
+        "公司",
+        "觀點",
+        "國際"
+      ],
+      "text": "高盛銀行歐洲公司出售144萬股Sillverton股票。"
+    },
+    {
+      "id": "5299083",
+      "time": "2026-12-23 21:44:05",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【濟高發展：將被實施其他風險警示 12月24日停牌一日】濟高發展公告稱，因公司及控股股東訴訟相關事項，截至目前公司銀行賬戶累計被凍結6.71億元，佔公司最近一期經審計貨幣資金餘額的82.41%，觸及主要銀行賬戶被凍結情形，上交所將對公司股票實施其他風險警示。公司股票將於2026年12月24日停牌一日，12月25日復牌後實施其他風險警示，股票簡稱由“濟高發展”變更為“ST高發”，程式碼仍為600807。被實施其他風險警示期間，公司將至少每月披露1次提示性公告。"
+    },
+    {
+      "id": "5299082",
+      "time": "2026-12-23 21:42:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "【濟高發展：新增銀行賬戶凍結6.7億元，累計凍結6.71億元】濟高發展公告，公司及控股子公司東營藍開置業有限公司、山東濟安企業發展有限公司、濟南吉瑞資產運營有限公司近日新增部分銀行賬戶因涉及訴訟被凍結，新增凍結金額6.7億元。截至目前，公司銀行賬戶累計被凍結資金合計6.71億元，佔公司最近一期經審計歸屬於上市公司股東淨資產的223.05%，佔公司最近一期經審計貨幣資金餘額的82.41%。其中，吉瑞資產被凍結銀行賬戶資金6.69億元，系控股股東濟南高新城市建設發展股份有限公司支付的富奧康案件賠償保證金；其他訴訟凍結公司及控股子公司銀行賬戶資金172.38萬元。因公司及控股股東訴訟相關事項，銀行賬戶累計被凍結6.71億元，佔公司最近一期經審計貨幣資金餘額的82.41%，觸及《股票上市規則》第9.8.1條第一款第（五）項規定“主要銀行賬戶被凍結”情形，上交所將對公司股票實施其他風險警示。"
+    },
+    {
+      "id": "5299081",
+      "time": "2026-12-23 21:41:22",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【歐盟向匈牙利撥付約100億歐元解凍資金】匈牙利媒體23日援引歐盟委員會發表的宣告報道說，歐盟委員會當天已向匈牙利撥付90.8億歐元解凍資金，加上此前撥付的約9.2億歐元預付款，已累計向匈撥付解凍資金約100億歐元。匈牙利總理毛焦爾同日在社交媒體上發文證實，匈牙利財政部長卡爾曼·安德拉什告知他，歐盟撥付的資金已匯入匈牙利賬戶。此前，歐盟委員會以法治和腐敗問題為由，在歐爾班政府執政期間凍結了這筆資金。匈牙利政府17日發表宣告說，經過數月談判和立法改革，歐盟委員會於11月底確認，匈牙利已滿足歐盟資金撥付所需127項條件中的126項。此次解凍的資金中，約65億歐元為無償撥款，約35億歐元為歐盟復甦基金專案下優惠貸款。預計2027年還將有64億歐元資金解凍。匈牙利政府表示，相關資金將主要用於交通、教育、醫療衛生、數字基礎設施、節能、可再生能源、水資源管理以及欠發達地區建設等。(新華社)"
+    },
+    {
+      "id": "5299080",
+      "time": "2026-12-23 21:41:05",
+      "tags": [
+        "市場",
+        "央行",
+        "焦點",
+        "國際"
+      ],
+      "text": "【美國PCE資料速評】11月份美國消費者支出有所回升，同時一項衡量潛在通脹的指標有所降溫，這表明穩健的假日購物季幫助美國經濟在今年最後幾周保持了增長動能。得益於汽油價格下跌，消費者繼續保持強勁的消費勢頭，美國經濟有望以穩健的態勢結束2026年。市場普遍預計，美聯儲將在未來幾個月繼續加息，以期將通脹率降回2%的目標水平。"
+    },
+    {
+      "id": "5299079",
+      "time": "2026-12-23 21:40:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "穆迪首次授予哈薩克電信公司（Kazakhtelecom）Baa2發行人評級，展望穩定。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612233962571762",
+      "time": "2026-12-23 21:40:22",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國11月份耐用品訂單較前月下降1.6%；預估為下降0.7%。"
+    },
+    {
+      "id": "5299078",
+      "time": "2026-12-23 21:40:10",
+      "tags": [
+        "公司"
+      ],
+      "text": "【廣汽傳祺內部招募總裁】12月23日，第一財經獲悉，廣汽釋出內部招聘公告，招聘傳祺BU總裁1名。公告內容稱：為貫徹“事業選人、組織管人、業績留人”的幹部管理原則，深化幹部體制機制改革，進一步拓寬選人用人渠道，現面向廣汽集團系統內公開招聘部分空缺的崗位，誠邀有志之士投身改革發展，共赴新程、共創價值、共築企業高質量發展未來。今日，根據廣汽集團整體工作部署，廣汽集團戰略執行委員會委員、傳祺BU原總裁李勇調任廣汽本田汽車有限公司執行副總經理。 （第一財經）"
+    },
+    {
+      "id": "5299077",
+      "time": "2026-12-23 21:39:33",
+      "tags": [
+        "市場"
+      ],
+      "text": "【泰勒斯美股盤前漲超10%】泰勒斯美股盤前漲超10%，現報10.95美元。"
+    },
+    {
+      "id": "em:jjsj_jndsj:202612233962568858",
+      "time": "2026-12-23 21:38:06",
+      "tags": [
+        "經濟數據",
+        "加拿大"
+      ],
+      "text": "加拿大10月GDP同比增長1.9%，符合預期，前值1.30%。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612233962566094",
+      "time": "2026-12-23 21:37:33",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國11月個人收入環比增長0.3%，預期0.3%，前值0.7%。"
+    },
+    {
+      "id": "5299076",
+      "time": "2026-12-23 21:37:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "參議員沃納表示，將繼續對英偉達進行調查。"
+    },
+    {
+      "id": "5299075",
+      "time": "2026-12-23 21:36:48",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【天馬微電子：終端廠商需透過顯示體驗升級支撐產品售價變化】天馬微電子負責人在接受證券時報記者採訪時表示，隨著儲存等元器件價格上漲，手機整機成本結構發生變化，螢幕價格差異對整機定價的影響相較過去有所減弱，終端廠商也更需要透過顯示體驗升級來支撐產品售價。天馬微電子判斷，LCD不會完全退出手機市場，隨著行業迴歸理性，LCD仍將在部分入門級產品中保有市場空間；關於OLED的升級迭代情況，公司認為，柔性OLED透過整合化設計、提高國產材料使用比例等方式仍有進一步最佳化成本的空間。"
+    },
+    {
+      "id": "5299074",
+      "time": "2026-12-23 21:35:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "【三峽新材：調整重大資產重組方案 配套募資增至12億元】三峽新材公告稱，公司董事會審議透過重組方案調整相關議案，本次調整將募集配套資金總額由不超過10億元調增至不超過12億元，發行股份購買資產定價基準日調整為本次董事會決議公告日，該調整構成重組方案重大調整。本次交易為發行股份及支付現金購買標的公司100%股份，同時向不超過35名特定投資者募資，發行價為2.50元/股，不設定業績承諾。相關議案尚需提交股東會審議，交易需經上交所稽核透過及證監會註冊後方可實施。"
+    },
+    {
+      "id": "5299073",
+      "time": "2026-12-23 21:35:26",
+      "tags": [
+        "公司"
+      ],
+      "text": "【三峽新材：擬收購珠海賽緯100%股份並募集配套資金】三峽新材公告稱，公司擬發行股份及支付現金購買珠海市賽緯電子材料股份有限公司100%股份，交易對方為戴曉兵等21名主體；同時向包括控股股東當陽城投在內的不超過35名特定投資者發行股份募集配套資金。本次交易構成關聯交易及重大資產重組，截至預案簽署日，相關審計、評估工作尚未完成，標的資產相關資料未經審計及評估。本次交易尚需公司董事會再次審議、股東會批准、上交所稽核透過、中國證監會註冊及其他有權監管機構批准，能否透過審批及實施尚存在不確定性。"
+    },
+    {
+      "id": "5299072",
+      "time": "2026-12-23 21:35:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "標普500指數期貨漲幅擴大至0.3%。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612233962561269",
+      "time": "2026-12-23 21:34:19",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國11月PCE價格指數同比上漲3.8%，預期上漲3.7%；核心PCE價格指數同比上漲3.4%，預期上漲3.3%。"
+    },
+    {
+      "id": "5299071",
+      "time": "2026-12-23 21:33:06",
+      "tags": [
+        "市場"
+      ],
+      "text": "加拿大元在GDP資料公佈後穩定在約1.4375兌1美元，當日下跌0.2%。"
+    },
+    {
+      "id": "5299070",
+      "time": "2026-12-23 21:32:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "【航行警告！南海海域軍事訓練】據中國海事局網站訊息，三亞海事局釋出航行警告，2026年12月23日至2027年1月5日，南海部分海域進行軍事訓練，禁止駛入。"
+    },
+    {
+      "id": "5299069",
+      "time": "2026-12-23 21:32:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "【烏稱基輔遭襲已致4人死亡 多輛汽車起火】當地時間23日，烏克蘭基輔市市長克利奇科通報，俄軍對基輔市發動新一波襲擊，波迪爾區一處路面被擊中，造成14輛汽車起火。"
+    },
+    {
+      "id": "5299068",
+      "time": "2026-12-23 21:32:40",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國兩年期國債收益率最新上漲1.4個基點，至4.86%。兩年期和10年期美國國債收益率差最後為正16.7個基點。美國30年期國債收益率上升1.1個基點，至5.42%。"
+    },
+    {
+      "id": "5299067",
+      "time": "2026-12-23 21:32:17",
+      "tags": [
+        "市場",
+        "央行",
+        "焦點",
+        "國際"
+      ],
+      "text": "經濟資料公佈後，美國短期利率期貨變化不大，交易員繼續押注美聯儲1月加息。"
+    },
+    {
+      "id": "5299066",
+      "time": "2026-12-23 21:32:07",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "現貨黃金<XAU=>在美國經濟資料公佈後擴大漲幅，上漲0.3%，報3,606.98美元/盎司。"
+    },
+    {
+      "id": "5299065",
+      "time": "2026-12-23 21:32:02",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國PCE資料公佈後，美元變動不大，美元指數最新上漲0.22%，報106.32。"
+    },
+    {
+      "id": "5299064",
+      "time": "2026-12-23 21:31:56",
+      "tags": [
+        "市場"
+      ],
+      "text": "英鎊下跌0.31%，報1.2755美元<GBP=>。"
+    },
+    {
+      "id": "5299063",
+      "time": "2026-12-23 21:31:50",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國國債收益率在資料公佈後小幅擴大漲幅，10年期國債收益率最新上漲1.7個基點，報5.03%。"
+    },
+    {
+      "id": "5299062",
+      "time": "2026-12-23 21:31:39",
+      "tags": [
+        "市場"
+      ],
+      "text": "受經濟資料提振，標普500指數期貨漲幅擴大至0.3%。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612233962552432",
+      "time": "2026-12-23 21:31:07",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國11月份個人消費支出環比增長0.4%，預估為0.3%。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612233962552145",
+      "time": "2026-12-23 21:30:34",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國第三季度GDP季調後環比折年率終值增長4.3%，預估為4.3%，修正值為4.3%。"
+    },
+    {
+      "id": "5299061",
+      "time": "2026-12-23 21:30:27",
+      "tags": [
+        "資料",
+        "焦點",
+        "國際"
+      ],
+      "text": "【美國第三季度GDP增速維持4.3% 核心PCE上修至2.6%】美國經濟分析局（BEA）公佈的第三季度GDP第三次估算顯示，美國實際GDP按年化季率計算增長4.3%，與第二次估算持平。第三季度名義GDP增長6.3%，實際私人國內最終銷售增長5.5%，實際國內總收入（GDI）增長4.6%。第三季度PCE價格指數增長2.2%，核心PCE價格指數增長2.6%，均較此前估算上修0.1個百分點。"
+    },
+    {
+      "id": "5299060",
+      "time": "2026-12-23 21:30:23",
+      "tags": [
+        "資料",
+        "國際"
+      ],
+      "text": "美國第三季度實際個人消費支出季率終值 3.9%，前值4.2%。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612233962551725",
+      "time": "2026-12-23 21:30:20",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【美國上週首次申領失業救濟人數為18.1萬人 預估為18.8萬人】美國上週首次申領失業救濟人數為18.1萬人，預估為18.8萬人，前值為18.1萬人。"
+    },
+    {
+      "id": "5299059",
+      "time": "2026-12-23 21:30:18",
+      "tags": [
+        "資料",
+        "國際"
+      ],
+      "text": "【美國11月核心PCE價格指數環比增長0.2% 符合市場預期】美國第三季度核心PCE物價指數年化季率終值 2.6%，預期2.50%，前值2.50%。  環比增長0.2%，預估為0.2%，前值為0.3%。"
+    },
+    {
+      "id": "5299058",
+      "time": "2026-12-23 21:30:16",
+      "tags": [
+        "資料",
+        "國際"
+      ],
+      "text": "美國第三季度實際GDP年化季率終值 4.3%，預期4.30%，前值4.30%。"
+    },
+    {
+      "id": "5299057",
+      "time": "2026-12-23 21:30:08",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【美國上週首次申領失業救濟人數為18.1萬人 不及市場預期】美國上週首次申領失業救濟人數為18.1萬人，預估為18.8萬人，前值為18.1萬人。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612233962551176",
+      "time": "2026-12-23 21:30:07",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【美國11月核心PCE價格指數環比增長0.2% 符合市場預期】美國11月個人消費支出核心價格指數環比增長0.2%，預估為0.2%，前值為0.3%。美國11月PCE價格指數環比上漲0.1%，預期為持平。"
+    },
+    {
+      "id": "5299056",
+      "time": "2026-12-23 21:30:00",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "帝國品牌股價上漲5.9%，觸及盤中高點，此前奧馳亞和日本菸草提出收購要約。"
+    },
+    {
+      "id": "5299055",
+      "time": "2026-12-23 21:29:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍總參謀長暗示，近期可能執行“決定性”任務。"
+    },
+    {
+      "id": "5299054",
+      "time": "2026-12-23 21:27:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克安全資訊部門表示，其中一艘油輪無人員傷亡，損失有限。"
+    },
+    {
+      "id": "5299053",
+      "time": "2026-12-23 21:24:50",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "伊拉克國家通訊社援引安全部門訊息稱，兩艘油輪在巴士拉港附近海域遇襲。"
+    },
+    {
+      "id": "5299052",
+      "time": "2026-12-23 21:24:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "迪拜投資公司與阿聯酋國民銀行簽署協議，阿聯酋國民銀行將收購迪拜投資公司所持迪拜伊斯蘭銀行全部股份。"
+    },
+    {
+      "id": "5299051",
+      "time": "2026-12-23 21:23:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST華誼：擬與張漢生與挖金客簽署AI電影《狄仁傑之持械入唐》片單合作協議】ST華誼(300027.SZ)公告稱，公司全資子公司華誼電影與張漢生、挖金客簽署《片單合作協議》，擬投資1500萬元至2000萬元，基於《狄仁傑》影視系列IP改編制作AI電影《狄仁傑之持械入唐》(暫定名)。該事項已獲董事會審議透過，無需提交股東大會審議。張漢生（網名“老十一”）是河北石家莊井陘礦區人，以擔任 AI 短劇《持械入宋》總策劃、創辦“老十一劇場”而走紅。"
+    },
+    {
+      "id": "5299050",
+      "time": "2026-12-23 21:22:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "奧馳亞與日本菸草宣佈，對帝國品牌每股提出40英鎊現金收購要約。在最佳且最終報價下，帝國品牌每股總價值最高達41.70英鎊。"
+    },
+    {
+      "id": "5299049",
+      "time": "2026-12-23 21:20:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：俄羅斯12月油氣收入預計同比增長63%。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612233962531576",
+      "time": "2026-12-23 21:02:31",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "美國11月建築許可終值環比下降6.4%，初值下降8.2%。"
+    },
     {
       "id": "5298929",
       "time": "2026-12-23 20:08:28",
@@ -87859,1542 +90578,6 @@
         "國際"
       ],
       "text": "以色列總理艾森科特首次與法國總統馬克龍通話。"
-    },
-    {
-      "id": "5285158",
-      "time": "2026-12-17 01:50:26",
-      "tags": [
-        "其他"
-      ],
-      "text": "【吉布提東北海域一油輪遭襲沉沒 多人傷亡】當地時間12月16日，英國海上貿易行動辦公室通報稱，一艘油輪在吉布提東北方向約33海里處遭到襲擊，船舶嚴重受損並最終沉沒，造成多人傷亡。目前，相關部門正在調查該事件。英國海上貿易行動辦公室提醒過往船舶提高警惕、謹慎航行，並及時報告任何可疑活動。（央視新聞）"
-    },
-    {
-      "id": "5285157",
-      "time": "2026-12-17 01:50:13",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "上海原油連續主力合約日內漲5%，現報561.90元。"
-    },
-    {
-      "id": "5285156",
-      "time": "2026-12-17 01:50:05",
-      "tags": [
-        "市場"
-      ],
-      "text": "布倫特原油日內漲4%，現報86.52美元/桶。"
-    },
-    {
-      "id": "5285155",
-      "time": "2026-12-17 01:47:53",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗稱四艘油輪在霍爾木茲海峽附近海域爆炸起火】伊朗伊斯蘭革命衛隊海軍當地時間16日表示，當天下午，四艘油輪在霍爾木茲海峽東西兩側海域發生爆炸並起火。其中兩艘油輪在該海峽以東進行原油“船對船”轉運作業時遭遇爆炸；另有兩艘船隻在海峽西側海域發生劇烈爆炸並引發大火。伊朗伊斯蘭革命衛隊海軍宣佈，霍爾木茲海峽的海上交通管理、智慧監控及管控工作已進入新階段。船東和船長有責任確保船舶遵守相關法規與安全要求。油輪船東必須認清，任何軍事保護、政治承諾或所謂的新航線，都無法替代海上安全與合規經營。（央視新聞）"
-    },
-    {
-      "id": "5285154",
-      "time": "2026-12-17 01:45:52",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：美國國會議員們釋出人工智慧（AI）安全立法草案。"
-    },
-    {
-      "id": "5285153",
-      "time": "2026-12-17 01:44:19",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "WTI原油突破78美元/桶，日內漲3.05%。"
-    },
-    {
-      "id": "5285152",
-      "time": "2026-12-17 01:43:30",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：美國正調查G20峰會後多拉爾附近出現的未經授權無人機。"
-    },
-    {
-      "id": "5285151",
-      "time": "2026-12-17 01:43:03",
-      "tags": [
-        "其他"
-      ],
-      "text": "路威酩軒：暫無證據表明諾悠翩雅的機密敏感資訊遭到洩露。"
-    },
-    {
-      "id": "5285150",
-      "time": "2026-12-17 01:41:13",
-      "tags": [
-        "市場"
-      ],
-      "text": "WTI原油日內漲3%，現報77.97美元/桶。"
-    },
-    {
-      "id": "5285147",
-      "time": "2026-12-17 01:39:28",
-      "tags": [
-        "公司"
-      ],
-      "text": "谷歌將在Workspace套餐中納入Gemini for Business。"
-    },
-    {
-      "id": "5285146",
-      "time": "2026-12-17 01:33:52",
-      "tags": [
-        "其他"
-      ],
-      "text": "【即將卸任 古特雷斯肯定中國對多邊主義和聯合國的支援】當地時間12月16日，聯合國秘書長古特雷斯在任期內最後一場記者會上就中國與聯合國的合作表示，中國始終是支援多邊主義和聯合國的重要力量，也是聯合國維和行動最重要的出兵國之一。中國始終致力於和平，其貢獻極其重要。古特雷斯指出，中國還在不同領域積極開展國際合作。聯合國尤其關注中國在可再生能源領域所作的努力，以及中國為推動世界各地從化石燃料向可再生能源快速轉型所作出的貢獻。（央視新聞）"
-    },
-    {
-      "id": "5285145",
-      "time": "2026-12-17 01:32:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "這份原則檔案要求：美國資料中心開發商須向工人支付現行標準工資，並優先聘用工會勞工。先進人工智慧模型在向公眾釋出前必須透過獨立安全測試。美國政府應禁止企業使用人工智慧驅動的監控定價。對人工智慧系統徵收代幣費用可產生稅收收入。"
-    },
-    {
-      "id": "5285144",
-      "time": "2026-12-17 01:31:24",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "巴西央行：截至12月11日的當月，巴西資本淨流入總額為2.08億美元。"
-    },
-    {
-      "id": "5285143",
-      "time": "2026-12-17 01:31:13",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "巴西央行：上週巴西資本淨流出15.15億美元。"
-    },
-    {
-      "id": "5285142",
-      "time": "2026-12-17 01:30:29",
-      "tags": [
-        "其他"
-      ],
-      "text": "市場訊息：眾議院民主黨領袖傑弗里斯釋出“人工智慧權利法案”。該檔案將被轉化為一項眾議院決議案，並將於1月提交眾議院全體會議審議。該決議案包含10大支柱，涵蓋從人工智慧安全到消費者、勞動者、學生及創作者權益保護等內容。"
-    },
-    {
-      "id": "5285141",
-      "time": "2026-12-17 01:26:09",
-      "tags": [
-        "其他"
-      ],
-      "text": "即將上任的參議院情報委員會主席沃納表示，他計劃調查與庫什納、威特科夫等非政府僱員相關的反情報威脅。"
-    },
-    {
-      "id": "5285140",
-      "time": "2026-12-17 01:25:36",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "法院檔案顯示，谷歌將與美國聯邦貿易委員會達成和解，支付10億美元罰款，並向學校和家長提供人工智慧控制許可權。"
-    },
-    {
-      "id": "5285139",
-      "time": "2026-12-17 01:16:44",
-      "tags": [
-        "國際"
-      ],
-      "text": "俄羅斯國防部：莫斯科時間8:00至20:00期間，值班防空部隊在別爾哥羅德、布良斯克、庫爾斯克和利佩茨克地區上空擊落20架烏克蘭固定翼無人機。"
-    },
-    {
-      "id": "5285138",
-      "time": "2026-12-17 01:16:25",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總統澤連斯基支援在假期後延長停火。"
-    },
-    {
-      "id": "5285137",
-      "time": "2026-12-17 01:14:13",
-      "tags": [
-        "公司"
-      ],
-      "text": "依視路陸遜梯卡集團與阿瑪尼集團將合作關係延長至2042年。"
-    },
-    {
-      "id": "5285136",
-      "time": "2026-12-17 01:13:50",
-      "tags": [
-        "其他"
-      ],
-      "text": "Perplexity：我們將釋出開源權重研究模型Hydra 1 Flash。"
-    },
-    {
-      "id": "5285135",
-      "time": "2026-12-17 01:12:53",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "布倫特原油突破86美元/桶，日內漲3.40%。"
-    },
-    {
-      "id": "5285134",
-      "time": "2026-12-17 01:12:10",
-      "tags": [
-        "其他"
-      ],
-      "text": "Anthropic在全部付費套餐中推出Claude for Outlook。"
-    },
-    {
-      "id": "5285133",
-      "time": "2026-12-17 01:11:56",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總統澤連斯基表示，可以在烏克蘭、俄羅斯和白俄羅斯以外的地方與俄羅斯總統普京會面。"
-    },
-    {
-      "id": "5285132",
-      "time": "2026-12-17 01:10:05",
-      "tags": [
-        "國際"
-      ],
-      "text": "歐盟理事會發言人表示，烏克蘭總統澤連斯基將於週三晚間在布魯塞爾向歐盟領導人發表講話。"
-    },
-    {
-      "id": "5285131",
-      "time": "2026-12-17 01:09:46",
-      "tags": [
-        "公司"
-      ],
-      "text": "依視路陸遜梯卡：歐萊雅將收購 10% 股份並獲得董事會席位；阿瑪尼繼承人收購 3%，依視路陸遜梯卡收購 2%。"
-    },
-    {
-      "id": "5285130",
-      "time": "2026-12-17 01:08:59",
-      "tags": [
-        "公司"
-      ],
-      "text": "歐萊雅執行長：我們的職責是維護阿瑪尼的獨立性，並支援其未來發展。"
-    },
-    {
-      "id": "5285129",
-      "time": "2026-12-17 01:08:39",
-      "tags": [
-        "其他"
-      ],
-      "text": "商品貨幣紐元/美元日內跌幅達1.0%，報0.531。"
-    },
-    {
-      "id": "5285128",
-      "time": "2026-12-17 01:07:59",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總統澤連斯基表示，俄羅斯總統普京提出的在莫斯科舉行會談的建議不可接受。"
-    },
-    {
-      "id": "5285127",
-      "time": "2026-12-17 01:07:47",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國銀行散戶客戶仍然不願意抄底。"
-    },
-    {
-      "id": "5285126",
-      "time": "2026-12-17 01:06:48",
-      "tags": [
-        "公司"
-      ],
-      "text": "歐萊雅執行長就阿瑪尼交易表示，對阿瑪尼給予歐萊雅的信任深感榮幸。"
-    },
-    {
-      "id": "5285125",
-      "time": "2026-12-17 01:06:39",
-      "tags": [
-        "其他"
-      ],
-      "text": "Giorgio Armani基金會宣佈將Giorgio Armani S.p.A.的15%股權出售給歐萊雅、依視路陸遜梯卡及阿瑪尼家族。"
-    },
-    {
-      "id": "5285124",
-      "time": "2026-12-17 01:04:22",
-      "tags": [
-        "其他"
-      ],
-      "text": "委內瑞拉債權人委員會在一份宣告中表示，儘早展開對話符合所有利益相關方的利益。"
-    },
-    {
-      "id": "5285123",
-      "time": "2026-12-17 01:04:05",
-      "tags": [
-        "其他"
-      ],
-      "text": "委內瑞拉債權人委員會包括54家機構，持有政府、PDVSA和Elecar歐元債券約41%的面值。"
-    },
-    {
-      "id": "5285122",
-      "time": "2026-12-17 01:03:56",
-      "tags": [
-        "其他"
-      ],
-      "text": "委內瑞拉債權人委員會在一份宣告中表示，對當局為“協調和處理”公共部門內部債務索賠所作的努力感到“鼓舞”。"
-    },
-    {
-      "id": "5285121",
-      "time": "2026-12-17 01:02:06",
-      "tags": [
-        "公司"
-      ],
-      "text": "谷歌：在2027年1月31日之前，任何擁有個人Google或Google Workspace賬戶的使用者均可在Google Vids中免費生成最多25個AI影片。"
-    },
-    {
-      "id": "5285120",
-      "time": "2026-12-17 01:00:44",
-      "tags": [
-        "其他"
-      ],
-      "text": "【離任在即 古特雷斯呼籲維護國際法以促進和平】當地時間12月16日，聯合國秘書長古特雷斯在紐約聯合國總部舉行任內最後一次記者會。他表示，離任之際，世界局勢讓他深感憂慮。古特雷斯說，沒有原則的外交，永遠無法帶來持久和平，而促進和平最可靠的方式就是不要挑起戰爭。（央視新聞）"
-    },
-    {
-      "id": "5285119",
-      "time": "2026-12-17 01:00:16",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗伊斯蘭革命衛隊稱，週三在霍爾木茲海峽有四艘油輪觸雷。"
-    },
-    {
-      "id": "5285118",
-      "time": "2026-12-17 01:00:02",
-      "tags": [
-        "市場"
-      ],
-      "text": "【夜盤期貨收盤】國際銅夜盤收漲0.59%，滬銅收漲0.56%，滬鋁收跌0.08%，滬鋅收漲0.33%，滬鉛收漲0.65%，滬鎳收跌0.63%，滬錫收漲0.04%。氧化鋁夜盤收漲0.49%，鋁合金收漲0.32%。不鏽鋼夜盤收漲0.26%。"
-    },
-    {
-      "id": "5285117",
-      "time": "2026-12-17 00:58:02",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：美國司法部遭人工智慧驅動的網路攻擊浪潮。"
-    },
-    {
-      "id": "5285116",
-      "time": "2026-12-17 00:56:05",
-      "tags": [
-        "觀點",
-        "國際"
-      ],
-      "text": "日本貿易保險（NEXI）將為摩根大通和美國銀行在該融資中的份額提供擔保，以最大限度降低損失風險。預計將很快宣佈向特殊目的載體發放首筆貸款。融資預計將由美國貸款方與國有日本國際協力銀行平均分擔。"
-    },
-    {
-      "id": "5285115",
-      "time": "2026-12-17 00:54:34",
-      "tags": [
-        "觀點",
-        "國際"
-      ],
-      "text": "市場訊息：摩根大通、美國銀行將為日本出資的紐約晶片工廠提供合計 210 億美元融資。兩家公司將參與紐約州兩座半導體工廠的貸款專案，該專案屬於日本在關稅協議下承諾的對美5500億美元投資的一部分。"
-    },
-    {
-      "id": "5285114",
-      "time": "2026-12-17 00:51:50",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國政府：該措施將於2026年12月17日起生效。"
-    },
-    {
-      "id": "5285113",
-      "time": "2026-12-17 00:51:27",
-      "tags": [
-        "國際"
-      ],
-      "text": "英國政府：對一種廣泛使用的美國塑膠產品進口徵收最高 48.16% 的臨時反傾銷稅。"
-    },
-    {
-      "id": "5285112",
-      "time": "2026-12-17 00:50:45",
-      "tags": [
-        "其他"
-      ],
-      "text": "【OpenAI 高管討論春季 IPO】據知情人士透露，部分 OpenAI 高管已探討最早在 2 月底公開 IPO 申報檔案，有望於春季完成上市。部分訊息人士表示，相關計劃仍存在變數，OpenAI 正在評估不同的上市方案與時間視窗。IPO 計劃會受宏觀事件、尤其是股市行情影響，可能快速發生變動。"
-    },
-    {
-      "id": "5285111",
-      "time": "2026-12-17 00:47:35",
-      "tags": [
-        "其他"
-      ],
-      "text": "訊息人士透露，OpenAI高管曾討論過2月進行IPO的事宜。"
-    },
-    {
-      "id": "5285110",
-      "time": "2026-12-17 00:37:23",
-      "tags": [
-        "公司"
-      ],
-      "text": "【Anthropic攜手Arm開發軟體標準 助力AI智慧體遠端操控實體裝置】Anthropic PBC正與Arm Holdings Plc合作開發一項軟體標準，讓Claude等人工智慧工具能夠更好地與機器人、科研、製造業及其他領域的硬體裝置協同工作，推動AI技術能夠控制不同行業的實體裝置。兩家公司週三宣佈，雙方一直在共同開發Anthropic今年早些時候推出的MHS標準，旨在幫助AI智慧體遠端操作製造裝置、實驗室儀器等機械裝置。透過Arm的參與，雙方希望讓AI智慧體能夠操作多種裝置，例如控制工廠車間的多個攝像頭，並在更小型的裝置上執行。"
-    },
-    {
-      "id": "5285109",
-      "time": "2026-12-17 00:34:03",
-      "tags": [
-        "市場"
-      ],
-      "text": "鈀金期貨日內跌4%，現報861.00美元/盎司。"
-    },
-    {
-      "id": "5285108",
-      "time": "2026-12-17 00:32:25",
-      "tags": [
-        "其他"
-      ],
-      "text": "德國DAX 30指數初步收跌1.41%，報24786.33點。法國股指初步收跌1.45%，義大利股指初步收跌0.88%、銀行指數跌1.19%，英國股指初步收跌0.96%。希臘股市反彈1%。"
-    },
-    {
-      "id": "5285107",
-      "time": "2026-12-17 00:32:23",
-      "tags": [
-        "國際"
-      ],
-      "text": "歐洲STOXX 600指數初步收跌0.91%，報628.92點。歐元STOXX 50指數初步收跌1.01%，報5947.76點。富時泛歐績優300指數初步收跌0.9%，報2502.82點。"
-    },
-    {
-      "id": "5285106",
-      "time": "2026-12-17 00:32:10",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭方面訊息：俄軍襲擊了赫梅利尼茨基州卡緬涅茨-波多利斯基區的一處能源設施。"
-    },
-    {
-      "id": "5285105",
-      "time": "2026-12-17 00:31:58",
-      "tags": [
-        "宏觀",
-        "市場",
-        "國際"
-      ],
-      "text": "美國財政部拍賣四個月期國債，得標利率4.365%，投標倍數3.14。"
-    },
-    {
-      "id": "5285104",
-      "time": "2026-12-17 00:28:56",
-      "tags": [
-        "其他"
-      ],
-      "text": "倫敦金屬交易所（LME）三個月期鋁價格跌至每噸2640美元，創2025年9月以來新低，最新跌幅為1.2%。"
-    },
-    {
-      "id": "5285103",
-      "time": "2026-12-17 00:27:41",
-      "tags": [
-        "國際"
-      ],
-      "text": "北約秘書長呂特將於週四在布魯塞爾會見烏克蘭總統澤連斯基。"
-    },
-    {
-      "id": "5285102",
-      "time": "2026-12-17 00:27:24",
-      "tags": [
-        "其他"
-      ],
-      "text": "法國計劃於4月禁止15歲以下未成年人使用社交媒體。"
-    },
-    {
-      "id": "5285101",
-      "time": "2026-12-17 00:25:29",
-      "tags": [
-        "公司"
-      ],
-      "text": "谷歌表示，基於教育工作者、家長和政策制定者的反饋以及與聯邦貿易委員會達成的協議，將賦予學校和家庭對學生人工智慧產品更多的控制權。"
-    },
-    {
-      "id": "5285100",
-      "time": "2026-12-17 00:24:20",
-      "tags": [
-        "公司"
-      ],
-      "text": "【KGHM預計2027年電解銅產量為59.2萬噸】KGHM Polska Miedź的2027年預算目標為電解銅產量達到59.2萬噸。KGHM預計2027年可支付銅（payable copper）銷量為60.83萬噸。KGHM預計母公司2027年的資本支出（capital expenditures）為41億茲羅提。KGHM預計自產銅精礦的單位銅生產成本為35,287茲羅提/噸。按55%的權益比例計算，Sierra Gorda（塞拉戈達）礦2027年的可支付銅產量預計為10.22萬噸。KGHM國際公司（KGHM International）預計2027年可支付銅產量為3.57萬噸。"
-    },
-    {
-      "id": "5285099",
-      "time": "2026-12-17 00:24:04",
-      "tags": [
-        "國際"
-      ],
-      "text": "聯合國秘書長古特雷斯：完成加沙和平計劃兩個階段至關重要。"
-    },
-    {
-      "id": "5285097",
-      "time": "2026-12-17 00:23:39",
-      "tags": [
-        "市場"
-      ],
-      "text": "紐約期銀日內跌4%，現報41.60美元/盎司。"
-    },
-    {
-      "id": "5285096",
-      "time": "2026-12-17 00:21:25",
-      "tags": [
-        "觀點"
-      ],
-      "text": "【高盛、阿波羅等磋商為 Anthropic 安排 170 億美元晶片債務融資】市場訊息稱，Anthropic 正與放貸機構洽談融資約 170 億美元，用於向英偉達採購晶片，這筆交易是黃仁勳今年早些時候宣佈的 5000 億美元合作框架下首單相關融資。知情人士稱，高盛、阿波羅全球管理、黑石正在洽談安排該筆晶片融資，目前融資尚處於早期階段，談判仍在進行，規模與結構等細節仍可能變動。"
-    },
-    {
-      "id": "5285095",
-      "time": "2026-12-17 00:20:01",
-      "tags": [
-        "公司",
-        "觀點",
-        "焦點",
-        "國際"
-      ],
-      "text": "高盛與阿波羅擬為Anthropic考慮一筆170億美元的晶片債務融資交易。"
-    },
-    {
-      "id": "5285094",
-      "time": "2026-12-17 00:19:53",
-      "tags": [
-        "公司"
-      ],
-      "text": "谷歌：家長可透過Family Link禁用谷歌搜尋中的AI功能。"
-    },
-    {
-      "id": "5285093",
-      "time": "2026-12-17 00:19:06",
-      "tags": [
-        "公司"
-      ],
-      "text": "谷歌表示，未來幾個月內，全球K-12學校管理員可選擇一種不包含AI概覽、AI模式或Lens功能的搜尋版本。"
-    },
-    {
-      "id": "5285092",
-      "time": "2026-12-17 00:18:44",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗總統：伊朗正與美國和歐盟處於經濟戰爭之中。"
-    },
-    {
-      "id": "5285091",
-      "time": "2026-12-17 00:18:14",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國終止對蘇丹的臨時保護身份認定。"
-    },
-    {
-      "id": "5285090",
-      "time": "2026-12-17 00:17:09",
-      "tags": [
-        "其他"
-      ],
-      "text": "Stellantis發言人：此次宣佈的產量調整是為使汽車產量更好地適應市場狀況而採取的審慎且必要的舉措。"
-    },
-    {
-      "id": "5285089",
-      "time": "2026-12-17 00:16:52",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗總統：該國75%至80%的貿易透過海運進行。"
-    },
-    {
-      "id": "5285088",
-      "time": "2026-12-17 00:16:41",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗總統：正致力於透過鄰國開闢貿易通道。"
-    },
-    {
-      "id": "5285087",
-      "time": "2026-12-17 00:07:19",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【帝國品牌獲奧馳亞和日煙每股38英鎊收購提議】奧馳亞集團（Altria）表示，該公司已與日本菸草公司（Japan Tobacco）共同向英國菸草企業帝國品牌（Imperial Brands）提交了三份收購提議，其中最後一份提議對這家英國公司的估值為每股38英鎊。"
-    },
-    {
-      "id": "5285086",
-      "time": "2026-12-17 00:06:19",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：美國啟動一項旨在監測人工智慧如何影響經濟的舉措。美國勞工部將與Anthropic、英偉達等企業合作。"
-    },
-    {
-      "id": "5285085",
-      "time": "2026-12-17 00:05:24",
-      "tags": [
-        "市場"
-      ],
-      "text": "英偉達股價轉跌，此前盤中一度上漲3.9%。"
-    },
-    {
-      "id": "5285084",
-      "time": "2026-12-17 00:03:28",
-      "tags": [
-        "公司"
-      ],
-      "text": "谷歌：Gemini Titanium定價為每百萬輸入詞元6美元，每百萬輸出詞元30美元。"
-    },
-    {
-      "id": "5285083",
-      "time": "2026-12-17 00:03:02",
-      "tags": [
-        "資料",
-        "市場",
-        "國際"
-      ],
-      "text": "俄羅斯統計局：俄羅斯11月CPI同比上漲7.29%，環比上漲0.81%。"
-    },
-    {
-      "id": "5285082",
-      "time": "2026-12-17 00:02:32",
-      "tags": [
-        "公司"
-      ],
-      "text": "谷歌：推出Gemini Titanium，這是一款面向網路防禦、效能處於前沿水平的網路安全模型。透過新的Fairwind Beacon層級，經批准的合作伙伴可使用Titanium。"
-    },
-    {
-      "id": "5285081",
-      "time": "2026-12-17 00:00:33",
-      "tags": [
-        "其他"
-      ],
-      "text": "法國國家統計與經濟研究所（INSEE）預計，2026年第四季度法國經濟將增長0.3%。"
-    },
-    {
-      "id": "5285080",
-      "time": "2026-12-17 00:00:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "法國國家統計與經濟研究所（INSEE）預計，到2027年年中，法國失業率將升至8.5%。"
-    },
-    {
-      "id": "5285079",
-      "time": "2026-12-17 00:00:07",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "美元指數突破106關口，日內漲0.65%。"
-    },
-    {
-      "id": "5285078",
-      "time": "2026-12-16 23:59:12",
-      "tags": [
-        "市場"
-      ],
-      "text": "現貨白銀日內跌3%，現報41.47美元/盎司。"
-    },
-    {
-      "id": "5285077",
-      "time": "2026-12-16 23:58:47",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "現貨黃金失守3620美元/盎司，日內跌2.26%。"
-    },
-    {
-      "id": "5285076",
-      "time": "2026-12-16 23:58:42",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "紐約期金失守3640美元/盎司，日內跌2.65%。"
-    },
-    {
-      "id": "5285075",
-      "time": "2026-12-16 23:55:52",
-      "tags": [
-        "其他"
-      ],
-      "text": "Arm：正與合作伙伴共同推進模型硬體標準在更多裝置及開發者工具中的應用，併為開源該標準做準備。"
-    },
-    {
-      "id": "5285074",
-      "time": "2026-12-16 23:55:22",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國首相伯納姆辦公室：這兩項夥伴關係將推動至少九家大型國有企業在未來三年內於倫敦證券交易所上市。"
-    },
-    {
-      "id": "5285073",
-      "time": "2026-12-16 23:55:08",
-      "tags": [
-        "公司"
-      ],
-      "text": "英國首相伯納姆辦公室：預計首家哈薩克公司將於2027年初在倫敦啟動首次公開募股（IPO）。"
-    },
-    {
-      "id": "5285072",
-      "time": "2026-12-16 23:54:56",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國首相伯納姆辦公室：與哈薩克和烏茲別克達成的協議將推動大型國有企業在倫敦證券交易所上市。"
-    },
-    {
-      "id": "5285071",
-      "time": "2026-12-16 23:54:45",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國首相伯納姆辦公室： 倫敦被選定作為哈薩克與烏茲別克標誌性上市專案的上市地，兩項上市規模合計最高可達 650 億英鎊。"
-    },
-    {
-      "id": "5285070",
-      "time": "2026-12-16 23:54:00",
-      "tags": [
-        "其他"
-      ],
-      "text": "Arm表示，Anthropic與HHMI Janelia研究園區正將科學研究拓展至機器人、工業自動化及其他物理AI應用領域。"
-    },
-    {
-      "id": "5285069",
-      "time": "2026-12-16 23:52:30",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【意法半導體擴大與亞馬遜雲科技合作 再籤數十億美元供應協議】意法半導體擴大了與亞馬遜雲科技(AWS)的合作關係，與這家美國科技公司簽署第二份價值數十億美元的供應協議，為人工智慧資料中心提供鐳射器。意法半導體週三在宣告中表示，協議包含認股權證，給予亞馬遜旗下AWS最多購買1,360萬股該公司股票的權利，相關權證將分批歸屬。認股權證的初始行權價約為40.80美元，歸屬期為七年。意法半導體微控制器業務集團總裁Remi el-Ouazzane在媒體電話會議上表示，這項價值數十億美元的協議是在今年2月宣佈的協議基礎上進一步擴大合作，預計從2028年開始對公司業績產生影響。公司拒絕進一步透露協議的具體金額或期限。"
-    },
-    {
-      "id": "5285068",
-      "time": "2026-12-16 23:52:04",
-      "tags": [
-        "其他"
-      ],
-      "text": "Arm Holdings：Arm與Anthropic攜手合作，將AI智慧體連線至物理世界。"
-    },
-    {
-      "id": "5285067",
-      "time": "2026-12-16 23:48:39",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列總理艾森科特對聯合國駐敘利亞辦事處遭襲事件表示深切遺憾。以色列總理艾森科特下令調查聯合國駐黎巴嫩臨時部隊（聯黎部隊）遇襲事件的相關情況，下令提供所有必要的醫療援助。"
-    },
-    {
-      "id": "5285066",
-      "time": "2026-12-16 23:47:27",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國金融行為監管局（FCA）官員 Rathi 表示，將在2月16日前爭取與儘可能多的貸款機構就汽車金融賠償的結構化時間表達成一致。"
-    },
-    {
-      "id": "5285065",
-      "time": "2026-12-16 23:46:57",
-      "tags": [
-        "國際"
-      ],
-      "text": "【遭美方扣押的俄羅斯記者獲釋回國】據俄羅斯方面16日訊息，此前在美國被扣押的俄羅斯第一頻道電視臺記者米哈伊爾·阿金琴科已獲釋，正在乘機返回俄羅斯。（央視新聞）"
-    },
-    {
-      "id": "5285064",
-      "time": "2026-12-16 23:45:41",
-      "tags": [
-        "國際"
-      ],
-      "text": "敘利亞外交部：譴責以色列襲擊該國南部一處聯合國設施。"
-    },
-    {
-      "id": "5285063",
-      "time": "2026-12-16 23:44:10",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "達拉斯聯儲調查顯示，得克薩斯州、路易斯安那州和新墨西哥州的油氣活動在第四季度增速放緩。"
-    },
-    {
-      "id": "5285062",
-      "time": "2026-12-16 23:44:01",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "達拉斯聯儲調查：第四季度石油和天然氣產量增速加快。"
-    },
-    {
-      "id": "5285061",
-      "time": "2026-12-16 23:42:58",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "納斯達克中國金龍指數跌超1%，DCX跌25.30%，愛奇藝跌11.52%，億航跌10.45%，JDZG跌9.19%，文遠知行跌7.24%。"
-    },
-    {
-      "id": "5285060",
-      "time": "2026-12-16 23:42:07",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國商務部長盧特尼克表示，《紐約時報》準備問及 Natcast相關的問題屬於不實問題。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612163957229917",
-      "time": "2026-12-16 23:42:07",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "【美國住宅建築商信心下降 追平15年來最低水平】美國住宅建築商信心降至15年來最低水平，抵押貸款利率和建築材料成本高企的局面看來將持續至2027年。根據週三公佈的資料，美國全國住宅建築商協會(NAHB)與富國編制的整體市場指數12月下降1點，至24，追平2011年12月以來的最低水平。經濟學家此前預期為25。"
-    },
-    {
-      "id": "5285059",
-      "time": "2026-12-16 23:40:53",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：獲釋的第一頻道記者隨俄羅斯外長拉夫羅夫從美國返回俄羅斯。"
-    },
-    {
-      "id": "5285058",
-      "time": "2026-12-16 23:40:06",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "市場訊息：美國聯邦貿易委員會一名官員表示，谷歌將在與FTC的和解協議中允許學校選擇退出AI模式。谷歌將支付10億美元以就涉及人工智慧和兒童資料的指控達成和解。"
-    },
-    {
-      "id": "5285057",
-      "time": "2026-12-16 23:38:36",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "市場訊息：亞馬遜針對美國國家勞動關係委員會（NLRB）強制參會規則發起的司法挑戰敗訴。"
-    },
-    {
-      "id": "5285056",
-      "time": "2026-12-16 23:36:13",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國海事貿易行動辦公室（UKMTO）：有船隻報告稱，不明拋射物墜落至其甲板，造成輕微損壞。"
-    },
-    {
-      "id": "5285055",
-      "time": "2026-12-16 23:36:04",
-      "tags": [
-        "宏觀",
-        "公司",
-        "國際"
-      ],
-      "text": "【報道：美國議員剔除AI監管立法草案，建議設立類似FDA的獨立機構監管AI行業】據媒體報道，美國俄亥俄州民主黨眾議員格雷格・蘭茲曼將提交立法草案，計劃設立獨立聯邦委員會，專門監管通用人工智慧（AI）大模型。這項法案名為《聯邦AI監管者法案》（FAIR Act，Federal AI Regulator Act）。委員會由總統提名的五名委員組成，有權發放、吊銷模型牌照、處以民事罰款，並移送案件啟動刑事追責。 該提案出臺背景：國會議員與科技高管都呼籲給AI加上更強約束；OpenAI CEO週二正在華盛頓遊說，支援新建聯邦機構監管這項技術。"
-    },
-    {
-      "id": "5285054",
-      "time": "2026-12-16 23:35:48",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國海事貿易行動辦公室（UKMTO）：已收到來自多個可靠訊息源的報告，稱阿聯酋富查伊拉錨地發生一起事件。"
-    },
-    {
-      "id": "5285053",
-      "time": "2026-12-16 23:35:21",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "上海原油連續主力合約日內漲4%，現報556.20元。"
-    },
-    {
-      "id": "5285052",
-      "time": "2026-12-16 23:35:20",
-      "tags": [
-        "其他"
-      ],
-      "text": "【四項不信任動議同日表決 法國政府再次全部過關】當地時間12月16日，法國國民議會否決了當天針對政府的第四項不信任動議。該動議由社會黨議員提出，獲得167票贊成，未達到透過所需的288票。至此，針對法國總理勒科爾尼14日動用憲法第49條第3款，強行推動2027年國家預演算法案支出部分及全案透過而提出的兩項不信任動議均遭否決。該法案在國民議會重新審議階段被視為透過。（央視新聞）"
-    },
-    {
-      "id": "5285051",
-      "time": "2026-12-16 23:34:43",
-      "tags": [
-        "其他"
-      ],
-      "text": "【國際足聯維持2030年世界盃48支參賽隊規模】當地時間16日，國際足聯已決定維持由西班牙、葡萄牙和摩洛哥聯合主辦的2030年男足世界盃採用48支參賽隊的規模方案。據悉，國際足聯在統籌評估全球足球賽歷負荷、賽事組織保障及各聯合主辦國場館承接能力後，明確2030年世界盃將繼續沿用48支球隊參賽的既有賽制框架。（央視新聞）"
-    },
-    {
-      "id": "5285050",
-      "time": "2026-12-16 23:33:38",
-      "tags": [
-        "焦點",
-        "國際"
-      ],
-      "text": "美國至12月11日當週EIA戰略石油儲備庫存 -396.4萬桶，前值-338.6萬桶。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612163957222687",
-      "time": "2026-12-16 23:30:35",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "美國上週EIA原油庫存減少207.4萬桶，預期增加45.3萬桶，前值增加236.1萬桶。"
-    },
-    {
-      "id": "5285049",
-      "time": "2026-12-16 23:30:20",
-      "tags": [
-        "焦點",
-        "國際"
-      ],
-      "text": "美國至12月11日當週EIA原油庫存 -207.4萬桶，預期45.3萬桶，前值236.1萬桶。"
-    },
-    {
-      "id": "5285048",
-      "time": "2026-12-16 23:30:05",
-      "tags": [
-        "其他"
-      ],
-      "text": "倫敦金屬交易所（LME）三個月期鎳價格跌至每噸14,915美元，創12個月以來新低，最新跌幅為0.6%。"
-    },
-    {
-      "id": "5285047",
-      "time": "2026-12-16 23:29:19",
-      "tags": [
-        "其他"
-      ],
-      "text": "加州車輛管理局：特斯拉無人駕駛許可申請正在稽核中。"
-    },
-    {
-      "id": "5285046",
-      "time": "2026-12-16 23:29:08",
-      "tags": [
-        "其他"
-      ],
-      "text": "特斯拉申請在加利福尼亞州進行無人駕駛汽車測試許可。"
-    },
-    {
-      "id": "5285045",
-      "time": "2026-12-16 23:27:41",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：威特科夫與特朗普女婿庫什納乘坐的飛機已從戈梅利起飛。"
-    },
-    {
-      "id": "5285044",
-      "time": "2026-12-16 23:27:00",
-      "tags": [
-        "其他"
-      ],
-      "text": "參議員沃倫：聯邦政府需要加強人工智慧立法。"
-    },
-    {
-      "id": "5285043",
-      "time": "2026-12-16 23:26:44",
-      "tags": [
-        "其他"
-      ],
-      "text": "參議員沃倫：黃仁勳向國會所作的證詞前後不一致，這表明他不可信。"
-    },
-    {
-      "id": "5285042",
-      "time": "2026-12-16 23:25:26",
-      "tags": [
-        "其他"
-      ],
-      "text": "加拿大至10月1日12個月的總人口增長0.3%，增速創1947年以來最慢，至4190萬。"
-    },
-    {
-      "id": "5285041",
-      "time": "2026-12-16 23:25:18",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "比特幣跌破43000美元，日內跌3.00%。"
-    },
-    {
-      "id": "5285040",
-      "time": "2026-12-16 23:22:12",
-      "tags": [
-        "其他"
-      ],
-      "text": "瑞銀將Spotify的目標價從675美元上調至725美元。"
-    },
-    {
-      "id": "5285039",
-      "time": "2026-12-16 23:22:04",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "美國30年期國債收益率上升6個基點，至當日高點5.29%。"
-    },
-    {
-      "id": "5285038",
-      "time": "2026-12-16 23:21:29",
-      "tags": [
-        "國際"
-      ],
-      "text": "德國和法國行業團體發表聯合宣告，呼籲歐洲採取統一應對措施，以阻止美國《硬體技術控制多邊協同法案》。"
-    },
-    {
-      "id": "5285037",
-      "time": "2026-12-16 23:20:43",
-      "tags": [
-        "其他"
-      ],
-      "text": "市場訊息：紐約總檢察長對英偉達展開調查。"
-    },
-    {
-      "id": "5285036",
-      "time": "2026-12-16 23:20:08",
-      "tags": [
-        "公司",
-        "焦點",
-        "國際"
-      ],
-      "text": "三星電子將得克薩斯州投資額提高至1330億美元，將在得克薩斯州再建三座晶片工廠。新建的晶圓廠將採用2奈米或更先進製程生產先進晶片。"
-    },
-    {
-      "id": "5285035",
-      "time": "2026-12-16 23:19:43",
-      "tags": [
-        "國際"
-      ],
-      "text": "參議員沃倫：美國商務部長盧特尼克明天將面臨尖銳質詢。"
-    },
-    {
-      "id": "5285034",
-      "time": "2026-12-16 23:16:57",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "以色列國防軍16日發表宣告說，以軍當天在敘利亞南部開展軍事行動時發射的一枚炮彈誤擊一處聯合國設施，造成人員傷亡。據以色列公共廣播公司報道，事件造成至少2人死亡。（新華社）"
-    },
-    {
-      "id": "5285033",
-      "time": "2026-12-16 23:16:08",
-      "tags": [
-        "國際"
-      ],
-      "text": "俄羅斯總統新聞秘書佩斯科夫稱俄烏之間的囚犯交換是積極的程序。"
-    },
-    {
-      "id": "5285032",
-      "time": "2026-12-16 23:15:03",
-      "tags": [
-        "其他"
-      ],
-      "text": "市場訊息：影象資料顯示，雖然輪船遇襲的頻率激增，但沙特石油裝貨量上升。"
-    },
-    {
-      "id": "5285031",
-      "time": "2026-12-16 23:14:14",
-      "tags": [
-        "其他"
-      ],
-      "text": "Claude宣佈，現在可透過連結向非賬戶持有人開放文件。"
-    },
-    {
-      "id": "5285030",
-      "time": "2026-12-16 23:13:58",
-      "tags": [
-        "其他"
-      ],
-      "text": "尼泊爾國家減少災害風險管理局16日釋出通報說，今年8月發生在該國北部的泥石流災害已造成4627人死亡。（新華社）"
-    },
-    {
-      "id": "5285029",
-      "time": "2026-12-16 23:12:45",
-      "tags": [
-        "國際"
-      ],
-      "text": "韓國與印度已向墨西哥申請，希望獲得部分墨西哥關稅的豁免。"
-    },
-    {
-      "id": "5285028",
-      "time": "2026-12-16 23:11:15",
-      "tags": [
-        "國際"
-      ],
-      "text": "印度貿易秘書：印度已獲得保證，歐盟對其他國家的碳稅減免也將適用於印度。"
-    },
-    {
-      "id": "5285027",
-      "time": "2026-12-16 23:10:54",
-      "tags": [
-        "國際"
-      ],
-      "text": "印度貿易秘書：印度與歐盟簽署初步協議，並致力於在印度推進碳減排工作。"
-    },
-    {
-      "id": "5285026",
-      "time": "2026-12-16 23:10:45",
-      "tags": [
-        "國際"
-      ],
-      "text": "印度貿易秘書：歐盟將在兩年內提供5億歐元，用於幫助印度工業和供應鏈實現碳減排。"
-    },
-    {
-      "id": "5285025",
-      "time": "2026-12-16 23:10:38",
-      "tags": [
-        "國際"
-      ],
-      "text": "印度貿易秘書：歐盟的碳邊境稅是自由貿易協定談判中的“重要部分”，協議包含關於該機制的單獨附件。"
-    },
-    {
-      "id": "5285024",
-      "time": "2026-12-16 23:10:32",
-      "tags": [
-        "國際"
-      ],
-      "text": "印度貿易秘書：印度與歐盟繼續就雙邊投資協定進行單獨談判，相關談判已進入“高階階段”。"
-    },
-    {
-      "id": "5285023",
-      "time": "2026-12-16 23:09:03",
-      "tags": [
-        "國際"
-      ],
-      "text": "歐盟與印度簽署自由貿易協定。"
-    },
-    {
-      "id": "5285022",
-      "time": "2026-12-16 23:08:37",
-      "tags": [
-        "宏觀",
-        "公司",
-        "焦點",
-        "國際"
-      ],
-      "text": "【王毅談習近平主席赴美國出席二十國集團領導人第二十一次峰會】2026年12月13日至16日，國家主席習近平應邀赴美國出席二十國集團（G20）領導人第二十一次峰會。行程結束之際，中共中央政治局委員、外交部長王毅向隨行記者介紹此訪情況。王毅說，繼今年9月成功對美國進行國事訪問後，時隔不到3個月，習近平主席再次跨越太平洋，赴美國邁阿密出席G20峰會並同特朗普總統舉行年內第4次會晤。邁阿密3天時間裡，習近平主席密集出席一系列重要多雙邊活動，把脈世界經濟，促進大國互動，共商全球治理，共謀發展合作，充分彰顯了以人類前途為懷、以人民福祉為念的世界級領袖擔當。習近平主席此訪牽動全球目光，國內外輿論普遍認為中國在世界經濟承壓時傳遞信心，在國際分歧加劇時凝聚共識，在全球治理變革時堅守公道，在地緣衝突延宕時守護和平，成為應對全球性挑戰、維護世界穩定繁榮的中堅力量。（央視新聞）"
-    },
-    {
-      "id": "5285021",
-      "time": "2026-12-16 23:08:05",
-      "tags": [
-        "公司",
-        "觀點"
-      ],
-      "text": "花旗集團將寶潔公司列為首選股，目標價上調至205美元，創市場最高水平。"
-    },
-    {
-      "id": "5285020",
-      "time": "2026-12-16 23:04:38",
-      "tags": [
-        "公司",
-        "其他",
-        "焦點",
-        "國際"
-      ],
-      "text": "市場訊息：OpenAI在擴大信貸額度方面遭遇部分銀行的抵制。OpenAI近幾周已接洽多家銀行，尋求擴大信貸額度。一些銀行對涉足盈利前景尚不明朗的人工智慧公司持謹慎態度。"
-    },
-    {
-      "id": "5285019",
-      "time": "2026-12-16 23:04:22",
-      "tags": [
-        "資料",
-        "國際"
-      ],
-      "text": "【美國企業活動增速降至九個月最低 多重因素構成壓力】受高物價、經濟不確定性、金融市場波動以及利率上升影響，美國企業活動增速放緩至九個月來最低水平。根據週三公佈的資料，標普全球美國12月綜合採購經理指數(PMI)初值下降2.4點，至51.3，為3月以來最低水平。指數高於50表明擴張。儘管製造業整體活動仍處於擴張區間，但製造業PMI及新訂單指標均降至2月以來最低水平。製造業產出自2025年5月以來首次下降。服務業活動指標降至6月以來最低水平。“沒有任何單一因素能夠解釋這次放緩，”標普全球市場財智首席商業經濟學家Chris Williamson在宣告中表示。"
-    },
-    {
-      "id": "5285018",
-      "time": "2026-12-16 23:03:45",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "俄羅斯央行：將12月17日的官方盧布匯率定為每美元83.7233盧布（前一交易日匯率為83.3603）。"
-    },
-    {
-      "id": "5285017",
-      "time": "2026-12-16 23:01:55",
-      "tags": [
-        "資料",
-        "國際"
-      ],
-      "text": "美國12月NAHB房產市場指數 24，預期25，前值25。\n美國10月商業庫存月率 0.7%，預期0.7%，前值由0.50%修正為0.7%。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612163957208941",
-      "time": "2026-12-16 23:01:41",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "【美國企業活動增速降至九個月最低 多重因素構成壓力】受高物價、經濟不確定性、金融市場波動以及利率上升影響，美國企業活動增速放緩至九個月來最低水平。根據週三公佈的資料，標普全球美國12月綜合採購經理指數(PMI)初值下降2.4點，至51.3，為3月以來最低水平。指數高於50表明擴張。"
-    },
-    {
-      "id": "5285016",
-      "time": "2026-12-16 23:01:17",
-      "tags": [
-        "公司",
-        "焦點"
-      ],
-      "text": "【習近平圓滿結束出席二十國集團領導人第二十一次峰會】當地時間12月16日上午，國家主席習近平結束出席二十國集團領導人第二十一次峰會，離開邁阿密返回北京。（央視新聞）"
-    },
-    {
-      "id": "5285015",
-      "time": "2026-12-16 23:01:04",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲理事鮑曼：逐步調整貨幣政策很重要，並應儘可能避免大幅變動。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612163957209149",
-      "time": "2026-12-16 23:00:49",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "美國10月份商業庫存增加0.7%，預估為0.7%。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612163957208825",
-      "time": "2026-12-16 23:00:33",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "美國12月份NAHB住宅建築商指數降至24，預估25。"
-    },
-    {
-      "id": "5285014",
-      "time": "2026-12-16 23:00:03",
-      "tags": [
-        "市場"
-      ],
-      "text": "【夜盤期貨收盤】燃料油連續漲3.23%，液化石油氣連續漲2.24%，低硫燃料油連續漲2.22%，甲醇連續漲2.16%，棕櫚油連續漲2.07%。"
-    },
-    {
-      "id": "5285013",
-      "time": "2026-12-16 22:59:56",
-      "tags": [
-        "公司"
-      ],
-      "text": "【軟通動力與遠洋集團達成戰略合作 推動IDC資產提質增效】12月15日，軟通動力與遠洋集團控股有限公司（簡稱“遠洋集團”）簽署戰略合作協議。雙方將整合遠洋集團全國IDC資產與軟通動力AI工廠全棧服務能力，以“詞元工廠”為重要載體，透過多元化合作方式，聯合打造行業領先的規模化詞元工廠產業體系，共建“IDC基礎設施+詞元工廠全棧能力”一體化算力生態，推動IDC資產提質增效。"
-    },
-    {
-      "id": "5285012",
-      "time": "2026-12-16 22:59:49",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列媒體報道，以色列軍方在敘利亞向聯合國設施開火，造成兩人死亡。"
-    },
-    {
-      "id": "5285011",
-      "time": "2026-12-16 22:57:17",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲監管副主席鮑曼：我們在調整政策時，循序漸進很重要。"
-    },
-    {
-      "id": "5285010",
-      "time": "2026-12-16 22:56:18",
-      "tags": [
-        "其他"
-      ],
-      "text": "納斯達克100指數漲幅收窄至不足0.7%。"
-    },
-    {
-      "id": "5285009",
-      "time": "2026-12-16 22:56:09",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "歐洲STOXX 600指數跌幅擴大，最新下跌1%。。"
-    },
-    {
-      "id": "5285008",
-      "time": "2026-12-16 22:55:56",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【OpenAI 稱 ChatGPT 智慧體遭網站攔截比例下降過半】OpenAI 表示，11 月短短數週內，全球前 1000 家網站對 ChatGPT AI 智慧體的攔截率下降超過 50%。公司正推動 ChatGPT 智慧體更廣泛用於購物、預訂和線上交易。亞馬遜、eBay、聯合航空等大型平臺仍限制第三方 AI 智慧體訪問。OpenAI 還在和 Shopify 合作，開發 AI 結賬環節的使用者授權驗證機制。麥肯錫估算，到 2030 年，AI 購物智慧體有望為美國帶來 1 萬億美元經濟增量。"
-    },
-    {
-      "id": "5285007",
-      "time": "2026-12-16 22:55:47",
-      "tags": [
-        "公司"
-      ],
-      "text": "【鍋圈：1.09億股購回股份已完成登出】12月16日晚間，鍋圈在港交所公告，公司於2024年11月7日至2026年7月14日期間，依據購回授權於香港聯交所實施一系列股份購回，合共購回209,076,000股股份。經公司審慎評估，其中109,076,000股購回股份不會用於2026年H股股權激勵計劃，該等股份已於2026年12月16日完成登出。於本次登出完成後，公司已發行股份總數由2,747,360,400股減少至2,638,284,400股。於本次登出後，公司仍符合香港聯交所證券上市規則項下有關最低公眾持股量之規定。"
-    },
-    {
-      "id": "5285006",
-      "time": "2026-12-16 22:55:41",
-      "tags": [
-        "市場"
-      ],
-      "text": "標普500指數轉跌。"
-    },
-    {
-      "id": "5285005",
-      "time": "2026-12-16 22:55:15",
-      "tags": [
-        "其他"
-      ],
-      "text": "鮑曼表示，我們無法收集所有關於人工智慧債務的資料。"
-    },
-    {
-      "id": "5285004",
-      "time": "2026-12-16 22:54:50",
-      "tags": [
-        "市場"
-      ],
-      "text": "【Anthropic漲超4%再創新高，IPO以來累計漲幅超60%】Anthropic漲超4%，最高觸及134.46美元，再創歷史新高，11月19日上市以來已累計上漲超60%。總市值接近1.8萬億美元，位列美股市值第七位。有使用者於X上稱，Anthropic的新模型Fable-Next展開大規模灰度測試，大量使用者在使用Fable 5.2的時候被轉切Fable-Next。另外，使用者在使用Claude Code 2.1.348版本的時候亦發現，Anthropic將/code-review功能的適配模型描述由Opus 5.5 and Fable改成Fable and Opus 5.5 or later，市場在推測Anthropic在部署推出另一個模型。市場分析機構Vantage Global Prime分析師Hebe Chen表示：“Anthropic重新引發的市場熱情表明，AI樂觀情緒的火焰仍未熄滅，但投資者對於投注方向正變得越來越挑剔。”"
-    },
-    {
-      "id": "5285003",
-      "time": "2026-12-16 22:53:43",
-      "tags": [
-        "其他"
-      ],
-      "text": "OpenAI表示，更多網站已向ChatGPT人工智慧代理開放訪問許可權。"
-    },
-    {
-      "id": "5285002",
-      "time": "2026-12-16 22:53:19",
-      "tags": [
-        "資料",
-        "國際"
-      ],
-      "text": "【美國商業活動擴張速度意外地創九個月來最慢】美國12月標普全球綜合PMI初值51.3，創3月份以來新低，預期會從53.7上揚至54.2。"
-    },
-    {
-      "id": "5285001",
-      "time": "2026-12-16 22:51:43",
-      "tags": [
-        "公司"
-      ],
-      "text": "【雲知聲與海光資訊達成戰略合作 加速醫療政務AI規模化落地】近日，雲知聲智慧科技股份有限公司（簡稱“雲知聲”）與海光資訊簽署戰略合作協議。雙方將圍繞國產算力、大模型與行業場景的協同創新，共同打造“國產算力+國產大模型+行業應用”全棧自主可控人工智慧解決方案，加速AI技術在醫療、政務、教育等重點行業的規模化落地。"
-    },
-    {
-      "id": "5285000",
-      "time": "2026-12-16 22:51:29",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "美國國債收益率小幅走低，因股市回落，2年期國債收益率降至4.65%。"
-    },
-    {
-      "id": "5284999",
-      "time": "2026-12-16 22:50:55",
-      "tags": [
-        "市場"
-      ],
-      "text": "墨西哥股市下跌逾1%。"
-    },
-    {
-      "id": "5284998",
-      "time": "2026-12-16 22:48:31",
-      "tags": [
-        "公司"
-      ],
-      "text": "【海南省與中國鐵建簽署深化戰略合作協議】據海南日報，12月16日，海南省政府與中國鐵建股份有限公司在海口簽署深化戰略合作協議。根據協議，雙方將在基礎設施建設、城市綜合開發與建設、人才交流等領域開展合作。"
-    },
-    {
-      "id": "5284997",
-      "time": "2026-12-16 22:48:23",
-      "tags": [
-        "公司"
-      ],
-      "text": "英國金融行為監管局執行長就撤回汽車貸款賠償計劃表示“抱歉”。"
-    },
-    {
-      "id": "5284996",
-      "time": "2026-12-16 22:48:05",
-      "tags": [
-        "市場"
-      ],
-      "text": "交易員：阿根廷國家風險指數跌破900個基點，為近一個月來最低水平。"
-    },
-    {
-      "id": "5284995",
-      "time": "2026-12-16 22:46:59",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭總統澤連斯基表示，他與法國總統馬克龍一同向媒體介紹了反導聯盟會議的具體情況。在當天以多種形式舉行的會議上，各方確定了每個參與國和參與企業需要為FREYJA明年投入執行提供哪些支援。烏克蘭還在為其他國家——國際關係中的其他重要參與者——加入反導聯盟準備機會。澤連斯基強調，當天與各國領導人（領導人線上參會，也有國家代表出席）討論了向烏克蘭提供更多作戰飛機和更多攔截彈的問題，以擊落俄羅斯每天用來恐嚇烏克蘭民眾的“沙赫德”無人機和導彈。他表示，烏方正努力確保其他國家也提供防空支援，而不僅限於傳統上幫助烏克蘭的國家。"
-    },
-    {
-      "id": "5284994",
-      "time": "2026-12-16 22:46:43",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列有報道稱，聯合國維和部隊至少2人死亡。"
-    },
-    {
-      "id": "5284993",
-      "time": "2026-12-16 22:46:13",
-      "tags": [
-        "資料",
-        "市場"
-      ],
-      "text": "標普500指數和納斯達克指數在標普全球12月PMI初值資料公佈後小幅波動。"
-    },
-    {
-      "id": "5284992",
-      "time": "2026-12-16 22:46:04",
-      "tags": [
-        "其他"
-      ],
-      "text": "【成都都市圈攜783個合作專案走進大灣區】據成都發布訊息，12月14日至16日，成都都市圈走進粵港澳大灣區投資促進系列活動在廣州、深圳舉行。一場投資合作推介會，三場圍繞新能源新材料、低空經濟、現代服務業展開的產業對接活動，成都、德陽、眉山、資陽四市帶來了783個合作專案、102項低空經濟應用場景需求、990條次現代服務業合作機會。"
-    },
-    {
-      "id": "5284991",
-      "time": "2026-12-16 22:45:05",
-      "tags": [
-        "焦點",
-        "國際"
-      ],
-      "text": "美國12月份製造業採購經理指數初值報52.2 分析師預估54。"
-    },
-    {
-      "id": "em:qqyh_mlc:202612163957187874",
-      "time": "2026-12-16 22:34:42",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "美聯儲理事米歇爾·鮑曼表示，不會反對調整或棄用點陣圖。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612163957179654",
-      "time": "2026-12-16 22:28:00",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "【美國製造業產值三個月來首次下降 遜於經濟學家預期】美國11月製造業產值三個月來首次下降，打斷了今年以來美國製造業的復甦勢頭。美聯儲週三公佈的資料顯示，製造業產值下降0.2%，前一個月經修正後為增長0.4%。經濟學家預測中值為增長0.1%。與上年同期相比，製造業產值增長2%。包括採礦業和公用事業在內的工業總產值下降0.1%。公用事業產值下降2.2%，採礦業產值增長2.1%。"
-    },
-    {
-      "id": "em:qqyh_mlc:202612163957177146",
-      "time": "2026-12-16 22:25:06",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "美聯儲理事米歇爾·鮑曼表示，應給予能源市場足夠時間進行調整，並在再次加息前密切關注經濟狀況。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612163957174035",
-      "time": "2026-12-16 22:15:42",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "【美國11月份工業產值下降0.1% 預估為0.1%】美國11月份工業產值下降0.1%，預估為0.1%。美國11月製造業產值環比下降0.2%，預期增長0.1%。"
-    },
-    {
-      "id": "em:qqyh_mlc:202612163957162348",
-      "time": "2026-12-16 22:06:54",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "【美聯儲理事鮑曼：美國最大的銀行雖然面臨人工智慧風險 但資本充足】美聯儲理事鮑曼表示，美國最大的銀行雖然面臨人工智慧風險，但資本充足。更具限制性的政策可能會減緩人工智慧的建設速度。人工智慧融資對金融穩定構成風險。"
-    },
-    {
-      "id": "em:jjsj_oyqsj:202612163957144842",
-      "time": "2026-12-16 22:01:30",
-      "tags": [
-        "經濟數據",
-        "歐元區"
-      ],
-      "text": "【歐盟10月自俄羅斯進口天然氣金額創5月以來新高 達15.6億歐元】歐盟統計局資料顯示，今年10月，歐盟自俄羅斯進口天然氣金額創今年5月以來新高，達15.6億歐元。10月，歐盟自俄羅斯進口天然氣金額環比增長22%，同比增長80%。其中，液化天然氣（LNG）進口額達7.701億歐元，創7月以來新高，環比增長50%，同比幾乎翻番。"
-    },
-    {
-      "id": "em:qqyh_mlc:202612163957145570",
-      "time": "2026-12-16 22:00:58",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "美聯儲鮑曼表示，降低通脹仍然是她的首要任務。"
-    },
-    {
-      "id": "em:qqyh_mlc:202612163957130073",
-      "time": "2026-12-16 21:40:22",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "據美國紐約聯儲資料，上個交易日（12月15日）擔保隔夜融資利率（SOFR）報4.20%，之前一天報4.14%。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612163957130073",
-      "time": "2026-12-16 21:40:22",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "據美國紐約聯儲資料，上個交易日（12月15日）擔保隔夜融資利率（SOFR）報4.20%，之前一天報4.14%。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612163957125810",
-      "time": "2026-12-16 21:38:10",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "12月紐約聯儲轄區服務業商業活動指數從前一個月的-10.6升至-8.3。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612163957125910",
-      "time": "2026-12-16 21:35:31",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "【美國11月非實體店零售銷售額同比增長11.7%】美國11月非實體店零售銷售額環比增長0.9%，同比增長11.7%；體育用品、業餘愛好、樂器及書店銷售額環比增長1.9%，同比增長10.6%。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612163957125570",
-      "time": "2026-12-16 21:34:58",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "【美國11月剔除汽車後的零售銷售額同比增長7.5%】美國11月剔除機動車及零部件經銷商後的零售銷售額環比持平，同比增長7.5%；剔除加油站後的零售銷售額環比增長0.5%，同比增長5.1%。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612163957106891",
-      "time": "2026-12-16 21:30:46",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "美國11月零售銷售環比持平，預估持平，前值為0.2%。"
     }
   ]
 }
