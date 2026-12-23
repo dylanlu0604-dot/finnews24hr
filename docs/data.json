@@ -1,7 +1,48 @@
 {
-  "updated": "2026-12-24 02:16:53",
-  "count": 10142,
+  "updated": "2026-12-24 02:20:38",
+  "count": 10145,
   "items": [
+    {
+      "id": "mkt:01a2a421-bd30-7ccf-864e-b38ecac32a65",
+      "time": "2026-12-24 02:20:03",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact mixed",
+        "Brent"
+      ],
+      "text": "Oil exports from southern Iraqi terminals continue despite tanker attacks, oil and port sources say."
+    },
+    {
+      "id": "mkt:01a2a421-bccb-7ccf-864e-a9784131afe0",
+      "time": "2026-12-24 02:20:03",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "The BOC will release minutes of its monetary policy meeting in 10 minutes."
+    },
+    {
+      "id": "mkt:01a2a41f-3156-7ccf-864e-a1bd2d50dae2",
+      "time": "2026-12-24 02:17:16",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)"
+      ],
+      "text": "The Fed accepted $1.415 bln from two counterparties in its fixed-rate reverse repo operation."
+    },
+    {
+      "id": "5299320",
+      "time": "2026-12-24 02:17:15",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "週三（12月23日），美聯儲隔夜逆回購協議（RRP）使用規模為14.15億美元（交易對手2家），上個交易日報2.62億美元。"
+    },
     {
       "id": "5299319",
       "time": "2026-12-24 02:13:57",
@@ -90745,14 +90786,6 @@
         "國際"
       ],
       "text": "美國參議院多數黨領袖圖恩就伊朗戰爭資金限制問題表示，目前沒有可行的推進路徑。"
-    },
-    {
-      "id": "5285179",
-      "time": "2026-12-17 02:19:40",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：美國參議員布朗當選下一任農業委員會主席。"
     }
   ]
 }
