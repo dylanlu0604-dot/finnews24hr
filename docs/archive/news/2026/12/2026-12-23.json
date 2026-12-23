@@ -1,7 +1,41 @@
 {
   "date": "2026-12-23",
-  "count": 546,
+  "count": 550,
   "items": [
+    {
+      "id": "mkt:01a2a056-75eb-7ccf-863b-68e99a6faf3b",
+      "time": "2026-12-23 08:39:10",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Trump says Israel will no longer need U.S. aid】Trump said on Dec. 22 that Israel would no longer need or expect U.S. funding, after discussing the issue with former Prime Minister Benjamin Netanyahu and current Prime Minister Eisenkot. He called Israel a highly successful country."
+    },
+    {
+      "id": "5297705",
+      "time": "2026-12-23 08:38:13",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【Kakao娛樂擬分拆故事業務部門為Kakao Page】韓國娛樂巨頭Kakao Entertainment（Kakao娛樂）計劃分拆旗下故事（Story）業務部門，獨立成立為Kakao Page。此前，該公司已將Kakao Webtoon與Kakao Page進行“單一平臺”整合，集中約1.6萬部原創網漫及網文IP資源。此次分拆旨在理順故事IP與音樂、影視等業務板塊的邊界，配合母公司Kakao集團整體的組織架構重組。"
+    },
+    {
+      "id": "5297704",
+      "time": "2026-12-23 08:36:45",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【日本央行會議紀要：部分委員敦促迅速將利率調整至中性水平】日本央行10月政策會議記錄顯示，儘管央行當時維持基準利率不變，但部分委員認為隨著潛在通脹率達到2%目標，有必要迅速將政策利率調整至中性水平。10月29日至30日的政策會議紀要顯示，一位委員稱，央行應在時機成熟時加息，無需過於謹慎。一位委員表示，鑑於政策利率已進入日本央行估測的中性利率區間，貨幣政策的寬鬆程度正逐步減弱。一些委員表示，應從三方面評估貨幣政策的寬鬆程度：實際利率缺口、企業融資和銀行信貸渠道、資產價格。委員們一致認為，有必要關注自夏季以來全球貨幣政策緊縮的趨勢可能對日本經濟和物價產生的影響。許多委員認為，9月加息之後，有必要進一步評估經濟和通脹風險以及金融狀況。一些委員表示，當前形勢尚不支援連續加息。注：日本央行在10月會議上維持基準利率在1.25%不變。"
+    },
+    {
+      "id": "5297703",
+      "time": "2026-12-23 08:35:54",
+      "tags": [
+        "公司"
+      ],
+      "text": "守益控股有限公司在香港暫停交易。"
+    },
     {
       "id": "5297702",
       "time": "2026-12-23 08:35:25",
