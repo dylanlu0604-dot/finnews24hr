@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-23 19:27:02",
-  "count": 9878,
+  "updated": "2026-12-23 19:30:56",
+  "count": 9883,
   "items": [
+    {
+      "id": "5298842",
+      "time": "2026-12-23 19:29:53",
+      "tags": [
+        "公司"
+      ],
+      "text": "【芯源微：股東華夏基金持股比例增至7.97%】芯源微(688037.SH)公告稱，公司持股5%以上股東華夏基金管理有限公司(代表科創半導體ETF華夏)於2026年12月11日至12月23日透過集中競價方式累計淨增持公司股份137.39萬股，持股比例由7.29%增至7.97%。本次權益變動未觸及要約收購，不會導致公司控股股東變化。"
+    },
+    {
+      "id": "5298841",
+      "time": "2026-12-23 19:29:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國外交大臣公開表示，伊朗拘留英國夫婦的行為是武斷的。"
+    },
+    {
+      "id": "mkt:01a2a2a9-2495-7ccf-8646-32e321fe0f30",
+      "time": "2026-12-23 19:28:43",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "The Russian military will respond immediately and decisively to any Ukrainian armed forces violations of the Christmas ceasefire, the Kremlin said."
+    },
+    {
+      "id": "5298840",
+      "time": "2026-12-23 19:28:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭基輔傳出爆炸聲。"
+    },
+    {
+      "id": "mkt:01a2a2a8-cdee-7ccf-8646-2d6534df0fe3",
+      "time": "2026-12-23 19:28:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "XAUUSD",
+        "Impact bullish",
+        "DXY"
+      ],
+      "text": "Explosions heard in Kyiv, Ukraine."
+    },
     {
       "id": "mkt:01a2a2a6-ba90-7ccf-8646-255ff5aa083c",
       "time": "2026-12-23 19:26:04",
