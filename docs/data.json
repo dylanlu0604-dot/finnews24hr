@@ -1,7 +1,90 @@
 {
-  "updated": "2026-12-24 17:36:50",
-  "count": 9907,
+  "updated": "2026-12-24 17:40:41",
+  "count": 9915,
   "items": [
+    {
+      "id": "mkt:01a2a76c-19b8-7dd3-b285-17b8bf0af5dc",
+      "time": "2026-12-24 17:40:08",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "As rising fuel prices squeeze earnings, Thailand’s food-delivery riders are urging the government to set minimum pay and introduce regulations to ensure better incomes."
+    },
+    {
+      "id": "5300887",
+      "time": "2026-12-24 17:40:03",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【南向資金今日淨買入6.64億港元】港股通（滬）方面，騰訊控股、滙豐控股分別獲淨買入4.83億港元、3.73億港元；中芯國際淨賣出額居首，金額為1.41億港元；港股通（深）方面，MINIMAX-W、智譜分別獲淨買入7782.10萬港元、4800.58萬港元；中芯國際淨賣出額居首，金額為2.25億港元。"
+    },
+    {
+      "id": "mkt:01a2a76b-cef7-7dd3-b285-0b2ce3bece03",
+      "time": "2026-12-24 17:39:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【French Interior Ministry's mobile communications system hit by cyberattack】France's Interior Ministry said its HESPERIS mobile device management system, used mainly by administrative staff, was cyberattacked on Thursday, resulting in unauthorized access to some emails. Police operations were unaffected. The French National Cybersecurity Agency and Paris prosecutor's office are investigating the source and scope of the attack."
+    },
+    {
+      "id": "5300886",
+      "time": "2026-12-24 17:39:43",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【定向培養，畢業即可入職三星、SK海力士，首爾大學聯手兩企業“定製”半導體人才】韓國首爾大學正籌備開設半導體合同系（即定向培養），計劃在2028學年首次招生，擬招約40人。按目前討論的方案，學生入學後可在大二時從三星電子和SK海力士中選定一家，畢業後到所選企業工作。"
+    },
+    {
+      "id": "5300884",
+      "time": "2026-12-24 17:37:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "【茉莉奶白聯合優必選開設首傢俱身智慧機器人茶飲旗艦店】近日，茉莉奶白宣佈聯合人形機器人第一股優必選，打造的全球首家茉莉奶白具身智慧機器人茶飲旗艦店，將於12月28日正式開業。旗艦店採用優必選及商業生態公司優海創新提供的具身智慧機器人茶飲一站式解決方案，顧客可以現場體驗機器人迎賓、點單、表演、互動、製茶等服務。"
+    },
+    {
+      "id": "mkt:01a2a769-71f8-7dd3-b285-03c5a73cec07",
+      "time": "2026-12-24 17:37:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CNH"
+      ],
+      "text": "【PBOC's Pan meets HKMA Chief Executive Yue Mon】On Dec. 24, 2026, PBOC's Pan met Hong Kong Monetary Authority Chief Executive Yue Mon. They discussed developing Hong Kong's offshore yuan market and deepening financial market connectivity between mainland China and Hong Kong."
+    },
+    {
+      "id": "5300883",
+      "time": "2026-12-24 17:37:13",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【洲際交易所：2026年歐洲基準天然氣期貨及期權成交量創歷史新高】洲際交易所（ICE）表示，截至12月23日，今年荷蘭TTF天然氣期貨及期權累計成交量達1.461億手，超過2025年全年創下的1.128億手紀錄。TTF天然氣期貨及期權的日均成交量分別同比增長32%和31%。隨著TTF交易時間延長至每日21小時，亞洲基準JKM液化天然氣期貨及美元計價的TTF天然氣期貨（TFU）在亞洲交易時段的交易活動也有所提前。"
+    },
+    {
+      "id": "5300882",
+      "time": "2026-12-24 17:37:02",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "【中國人民銀行行長潘功勝會見香港金融管理局總裁餘偉文】2026年12月24日，中國人民銀行行長潘功勝會見了香港金融管理局總裁餘偉文。雙方就促進香港離岸人民幣市場發展、深化內地與香港金融市場互聯互通等共同關心的議題交換了意見。(央行)"
+    },
+    {
+      "id": "5300881",
+      "time": "2026-12-24 17:36:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "【成都：12月25日起部分割槽域試行按分鐘計費停車】12月24日，成都市發展改革委、成都市公安局交通管理局等4部門聯合印發《成都市“5+1”區域機動車停放服務收費計費方式最佳化試點方案》。根據方案，將在成都高新區、錦江區、青羊區、金牛區、武侯區、成華區部分具備條件及一定代表性的道路臨時停車泊位（白天時段）開展試點。據悉，試點期限為2026年12月25日—2027年3月25日，主要包括“精確計費”和“延長免費停車時限”。其中，成都部分割槽域試點將現行收費標準的計時單位調整，計價單位折算為“元/分鐘”或“元/10分鐘”。"
+    },
     {
       "id": "5300880",
       "time": "2026-12-24 17:35:47",
@@ -88552,15 +88635,6 @@
         "中國"
       ],
       "text": "【國家統計局釋出2026年11月份分年齡組失業率資料】12月17日，國家統計局釋出2026年11月份分年齡組失業率資料。11月份，全國城鎮調查失業率5.1%，全國城鎮16~24歲勞動力失業率為16.7%，25~29歲勞動力失業率為7.4%，30~59歲勞動力失業率為3.9%。"
-    },
-    {
-      "id": "em:jjsj_zgsj:202612173957996723",
-      "time": "2026-12-17 17:38:00",
-      "tags": [
-        "經濟數據",
-        "中國"
-      ],
-      "text": "【前11月天津市規模以上工業增加值同比增長4.0% 工業機器人產量增長22.6%】據天津市統計局訊息，1—11月份，規模以上工業增加值同比增長4.0%。其中，高技術製造業增加值增長8.0%，快於規模以上工業4.0個百分點。"
     }
   ]
 }
