@@ -1,7 +1,46 @@
 {
   "date": "2026-12-24",
-  "count": 759,
+  "count": 763,
   "items": [
+    {
+      "id": "mkt:01a2a605-9aec-7ccf-8655-638aae2efe46",
+      "time": "2026-12-24 11:08:34",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China Tech Giants",
+        "AI Revolution",
+        "Star Stocks",
+        "Tencent",
+        "0700.HK",
+        "Impact bearish"
+      ],
+      "text": "【Tencent's QClaw shuts down today】QClaw, Tencent's local AI assistant known as its version of “Lobster,” has ceased operations. Data migration to WorkBuddy has ended; the client now only allows users to download local backups. Users can export settings, chat histories and agent personas until midnight on March 24, 2027, after which all user data will be deleted except information required to be retained by law."
+    },
+    {
+      "id": "5300236",
+      "time": "2026-12-24 11:08:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "【聚焦代謝基礎研究等領域，國產人體代謝艙艙群落地啟用】近日，國產人體代謝艙艙群在中國科學院深圳先進技術研究院落地並啟動執行。該艙群由4臺人體能量代謝艙組成，聚焦代謝基礎研究、臨床轉化等領域，為我國慢性代謝性疾病防控研究提供全新的關鍵實驗平臺。後續，深圳先進院將統籌管理執行該代謝艙群平臺，逐步面向國內科研單位、醫療機構開展科研合作，持續完善平臺實驗能力，打通基礎研究到臨床應用的創新鏈路，推動我國人體代謝科學與自主科研裝備協同發展。（央視新聞）"
+    },
+    {
+      "id": "5300235",
+      "time": "2026-12-24 11:07:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "【長虹電子控股集團成立企管公司，含品牌管理業務】企查查APP顯示，近日，四川華富昌企業管理有限公司成立，經營範圍包含：企業管理；品牌管理；企業管理諮詢；諮詢策劃服務。企查查股權穿透顯示，該公司由四川長虹電子控股集團有限公司全資持股。"
+    },
+    {
+      "id": "5300234",
+      "time": "2026-12-24 11:07:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "小米集團港股漲3.16%，報25.48港元。"
+    },
     {
       "id": "5300233",
       "time": "2026-12-24 11:07:05",
