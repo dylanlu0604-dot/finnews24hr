@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-25 06:49:41",
-  "count": 9520,
+  "updated": "2026-12-25 06:53:30",
+  "count": 9517,
   "items": [
+    {
+      "id": "mkt:01a2aa41-3979-7dd3-b28b-ee2c5287ed75",
+      "time": "2026-12-25 06:52:10",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "U.S. President Trump: We now have control of Greenland — you can call it ownership if you like. We have full control."
+    },
+    {
+      "id": "5301563",
+      "time": "2026-12-25 06:51:19",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【特朗普：將在幾周內決定是否對古巴動武】美國總統特朗普12月24日表示，美國將評估是否對古巴採取軍事行動，並在未來幾周內作出決定。特朗普在接受美國全國廣播公司電話採訪時作出上述表態。被問及美國軍事介入古巴的可能性時，特朗普說，“我們目前還不清楚，但在接下來的幾周內我們會弄清楚的”。他還說，古巴問題在日程安排上“還有點早”，暗示軍事行動並非迫在眉睫。據美國媒體22日披露，美國政府正加緊策劃對古巴實施軍事打擊或秘密襲擊。美軍南方司令部發言人21日說，美軍在加勒比海地區舉行了一系列海上與兩棲演習，地點包括位於古巴關塔那摩的美國海軍基地附近。美國長期對古巴實施經濟、金融封鎖和貿易禁運。今年，美國對委內瑞拉、伊朗相繼發起軍事行動後，特朗普多次威脅稱，“下一個是古巴”。（新華社）"
+    },
     {
       "id": "mkt:01a2aa3e-9f62-7dd3-b28b-e7c2cab066ca",
       "time": "2026-12-25 06:49:19",
@@ -84783,59 +84804,6 @@
         "國際"
       ],
       "text": "【報道：美軍正籌劃對古巴採取軍事行動 或主要動用特種部隊】媒體援引三名現任及一名前任美國官員報道，美國正為可能對古巴採取的軍事行動擬定計劃，但行動目標及時間仍不明朗。報道稱美國國防部長赫格塞思的幕僚長本週主持了一場會議，討論可能對古巴採取的軍事行動，美軍南方司令部及聯合特種作戰司令部的首長均出席了會議。相關軍事行動計劃主要著眼於動用特種作戰部隊。"
-    },
-    {
-      "id": "mkt:01a28635-474f-7449-b9ef-68b955456ae0",
-      "time": "2026-12-18 06:52:48",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bullish",
-        "Brent",
-        "XAUUSD"
-      ],
-      "text": "【U.S. Navy extends USS George H.W. Bush deployment in Middle East for third time】MSNOW, citing a command letter to service members’ families, reported that the U.S. Navy has extended the USS George H.W. Bush’s Middle East deployment for a third time. A Dec. 17 letter signed by the carrier’s commander, Capt. Justin Isler, said the crew had been formally notified of another extension, delaying the ship’s return to its home port."
-    },
-    {
-      "id": "5288388",
-      "time": "2026-12-18 06:52:33",
-      "tags": [
-        "其他"
-      ],
-      "text": "國際貨幣基金組織：完成對玻利維亞36個月中期貸款工具的首次審查，可立即發放約2.14億美元資金。"
-    },
-    {
-      "id": "5288387",
-      "time": "2026-12-18 06:52:09",
-      "tags": [
-        "公司",
-        "市場",
-        "央行",
-        "焦點",
-        "國際"
-      ],
-      "text": "【12月18日隔夜要聞一覽】\n1、美國國會議員要求英偉達多名董事及該公司總法律顧問Tim Teter在未來六週內出席國會公開聽證會。\n2、美國總統特朗普表示，他對美聯儲非常失望。\n3、繼眾議院之後，美國參議院也以壓倒性多數票推翻了特朗普對旨在公開愛潑斯坦案檔案的法案的否決。\n4、美國11月進口價格意外上漲，反映資本品價格單月漲幅創紀錄，凸顯人工智慧（AI）基礎設施建設帶來的通脹壓力。\n5、截至7月1日的一年內，美國人口增長大幅放緩，原因是在總統特朗普的嚴厲移民管控措施下，移民人數72年來首次出現下降。\n6、在儲存晶片需求持續暴漲的背景下，美光財報的盈利與營收均超出市場預期，將股票回購計劃規模擴大360億美元。該股盤後交易時段走低。\n7、據一份Meta首席產品官克里斯·考克斯（Chris Cox）的內部備忘錄披露，Meta計劃在2027年上半年面向大型企業推出企業版Muse AI助手。\n8、耐克公佈季度財報，盈利與營收均小幅不及預期，各大主要市場銷售額全線下滑。\n9、克利夫蘭聯儲行長哈馬克表示，她預計決策者明年需要再加息數次，以遏制持續高企的通脹。"
-    },
-    {
-      "id": "5288386",
-      "time": "2026-12-18 06:51:54",
-      "tags": [
-        "其他"
-      ],
-      "text": "國際貨幣基金組織：執董會完成對玻利維亞36個月擴充套件基金安排的首次審查。"
-    },
-    {
-      "id": "mkt:01a28633-1b3a-7449-b9ef-60d3f5e96612",
-      "time": "2026-12-18 06:50:25",
-      "tags": [
-        "MKT News",
-        "Star Stocks",
-        "Alphabet",
-        "Market Themes",
-        "Magnificent 7",
-        "GOOGL.O"
-      ],
-      "text": "Google: The Google Finance app has launched on iOS, offering real-time market data, investment tracking and insights."
     }
   ]
 }
