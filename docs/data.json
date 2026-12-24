@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-25 05:52:37",
-  "count": 9507,
+  "updated": "2026-12-25 05:56:28",
+  "count": 9506,
   "items": [
+    {
+      "id": "mkt:01a2aa0a-94d4-7dd3-b28b-78b467183ed3",
+      "time": "2026-12-25 05:52:29",
+      "tags": [
+        "MKT News",
+        "DAL.N"
+      ],
+      "text": "The U.S. Federal Aviation Administration is investigating an incident involving Delta Air Lines Flight 868."
+    },
     {
       "id": "mkt:01a2a9f8-2af3-7dd3-b28b-76e35a5f2b9a",
       "time": "2026-12-25 05:32:22",
@@ -84720,23 +84729,6 @@
         "Impact mixed"
       ],
       "text": "Netflix has secured exclusive U.S. broadcast rights to the 2030 and 2034 FIFA World Cups."
-    },
-    {
-      "id": "5288350",
-      "time": "2026-12-18 05:56:07",
-      "tags": [
-        "其他"
-      ],
-      "text": "Netflix表示，已獲得世界盃西班牙語轉播權。"
-    },
-    {
-      "id": "em:qqyh_rbyh:202612183958347942",
-      "time": "2026-12-18 05:55:43",
-      "tags": [
-        "央行",
-        "日本央行"
-      ],
-      "text": "【週五（12月18日）重點關注財經事件和經濟資料】①待定日本央行公佈利率決議；②07:30 日本11月核心CPI年率；③08:01 英國12月Gfk消費者信心指數。"
     }
   ]
 }
