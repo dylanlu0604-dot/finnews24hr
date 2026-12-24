@@ -1,7 +1,86 @@
 {
   "date": "2026-12-24",
-  "count": 741,
+  "count": 749,
   "items": [
+    {
+      "id": "5300228",
+      "time": "2026-12-24 11:02:30",
+      "tags": [
+        "資料",
+        "其他"
+      ],
+      "text": "【國家能源局：截至11月底，全國累計發電裝機容量42.0億千瓦，同比增長10.8%】國家能源局釋出1-11月份全國電力統計資料。截至11月底，全國累計發電裝機容量42.0億千瓦，同比增長10.8%。其中，太陽能發電裝機容量13.4億千瓦，同比增長15.7%；風電裝機容量7.2億千瓦，同比增長20.0%。1-11月份，全國發電裝置累計平均利用2633小時，比上年同期降低224小時。"
+    },
+    {
+      "id": "mkt:01a2a600-00a1-7ccf-8655-2b22fcdd4a90",
+      "time": "2026-12-24 11:02:27",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China’s installed power generation capacity reached 4.20 bln kW at end-November, up 10.8% YoY, the National Energy Administration said."
+    },
+    {
+      "id": "5300227",
+      "time": "2026-12-24 11:01:53",
+      "tags": [
+        "公司"
+      ],
+      "text": "【倪立任雲南農村商業銀行股份有限公司董事長】近日，雲南省人民政府釋出的一批任免職通知顯示，省人民政府決定：倪立任雲南農村商業銀行股份有限公司董事長；陳建軍任雲南農村商業銀行股份有限公司行長；納瑞華任雲南農村商業銀行股份有限公司副行長；張金斌任雲南農村商業銀行股份有限公司副行長；楊虹任雲南農村商業銀行股份有限公司副行長；張雲峰任雲南農村商業銀行股份有限公司副行長；趙一蘢任雲南農村商業銀行股份有限公司副行長。"
+    },
+    {
+      "id": "mkt:01a2a5ff-490c-7ccf-8655-24d265b3b248",
+      "time": "2026-12-24 11:01:40",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Wall Street (US)"
+      ],
+      "text": "New York silver futures are up more than 2% intraday at $42.65/oz."
+    },
+    {
+      "id": "5300226",
+      "time": "2026-12-24 11:01:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "隔夜SHIBOR報1.2380%，下降1.50個基點。7天SHIBOR報1.2600%，下降0.90個基點。3個月SHIBOR報1.3790%，下降0.10個基點。"
+    },
+    {
+      "id": "5300225",
+      "time": "2026-12-24 11:01:29",
+      "tags": [
+        "市場"
+      ],
+      "text": "紐約期銀日內漲2%，現報42.65美元/盎司。"
+    },
+    {
+      "id": "mkt:01a2a5fe-01cf-7ccf-8655-1d402a80110b",
+      "time": "2026-12-24 11:00:16",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "The most-active fuel oil futures contract is down 4.00% at 3,606 yuan per tonne."
+    },
+    {
+      "id": "5300224",
+      "time": "2026-12-24 11:00:01",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "燃料油連續主力合約日內跌4%，現報3606.00元。"
+    },
     {
       "id": "5300223",
       "time": "2026-12-24 10:59:44",
