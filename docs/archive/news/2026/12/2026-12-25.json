@@ -1,7 +1,41 @@
 {
   "date": "2026-12-25",
-  "count": 257,
+  "count": 261,
   "items": [
+    {
+      "id": "mkt:01a2aa3e-9f62-7dd3-b28b-e7c2cab066ca",
+      "time": "2026-12-25 06:49:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said he will soon sign the Sports Act and several other major bills."
+    },
+    {
+      "id": "mkt:01a2aa3d-e215-7dd3-b28b-debbbb983fb3",
+      "time": "2026-12-25 06:48:31",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Japanese Foreign Minister MOTEGI will visit the United States in mid-January."
+    },
+    {
+      "id": "5301562",
+      "time": "2026-12-25 06:48:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，將很快簽署其他一些重大法案。"
+    },
+    {
+      "id": "5301561",
+      "time": "2026-12-25 06:48:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普表示，將很快簽署《體育法案》。"
+    },
     {
       "id": "5301558",
       "time": "2026-12-25 06:44:12",
