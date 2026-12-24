@@ -1,7 +1,53 @@
 {
   "date": "2026-12-25",
-  "count": 81,
+  "count": 84,
   "items": [
+    {
+      "id": "mkt:01a2a939-731e-7dd3-b28a-47648daccb92",
+      "time": "2026-12-25 02:04:03",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100",
+        "Dow"
+      ],
+      "text": "This week, the S&P 500 rose 1.78%, the Nasdaq gained 1.20% and the Dow advanced 0.95%."
+    },
+    {
+      "id": "mkt:01a2a939-5097-7dd3-b28a-3a1737e5c06d",
+      "time": "2026-12-25 02:03:54",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Wall Street (US)",
+        "Greater China",
+        "Star Stocks",
+        "NVIDIA",
+        "Alphabet",
+        "JD.com",
+        "Alibaba",
+        "Market Themes",
+        "Magnificent 7",
+        "Dow",
+        "Impact bullish",
+        "S&P500",
+        "Nasdaq100"
+      ],
+      "text": "【U.S. stocks close higher】U.S. stocks rose on Thursday, with the Dow up a preliminary 0.86%, the S&P 500 up 0.71% and the Nasdaq Composite up 0.63%. Anthropic gained 2.71% to a record high; NVIDIA rose 0.72%, Alphabet Class A 1.21% and SanDisk 0.17%. The Nasdaq Golden Dragon China Index climbed 2.04%, with JD.com up 1.34%, NIO up 0.95% and Alibaba up 0.28%."
+    },
+    {
+      "id": "5301440",
+      "time": "2026-12-25 02:00:48",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【美股收盤：三大股指集體收漲】道指漲0.86%，標普500指數漲0.71%，納指漲0.63%。Strategy漲7.31%，Generac控股漲6.38%，Tapestry  Inc.漲5.81%，金沙集團漲4.00%，Axon Enterprise漲3.92%，Coinbase Global漲3.55%。“七姐妹”方面：微軟漲1.40%，谷歌漲1.30%，蘋果漲0.95%，Meta Platforms漲0.91%，英偉達漲0.72%，亞馬遜漲0.35%，特斯拉跌0.13%。"
+    },
     {
       "id": "5301439",
       "time": "2026-12-25 02:00:03",

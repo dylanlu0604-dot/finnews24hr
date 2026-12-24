@@ -1,7 +1,53 @@
 {
-  "updated": "2026-12-25 02:00:48",
-  "count": 9682,
+  "updated": "2026-12-25 02:04:24",
+  "count": 9680,
   "items": [
+    {
+      "id": "mkt:01a2a939-731e-7dd3-b28a-47648daccb92",
+      "time": "2026-12-25 02:04:03",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "S&P500",
+        "Impact bullish",
+        "Nasdaq100",
+        "Dow"
+      ],
+      "text": "This week, the S&P 500 rose 1.78%, the Nasdaq gained 1.20% and the Dow advanced 0.95%."
+    },
+    {
+      "id": "mkt:01a2a939-5097-7dd3-b28a-3a1737e5c06d",
+      "time": "2026-12-25 02:03:54",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Wall Street (US)",
+        "Greater China",
+        "Star Stocks",
+        "NVIDIA",
+        "Alphabet",
+        "JD.com",
+        "Alibaba",
+        "Market Themes",
+        "Magnificent 7",
+        "Dow",
+        "Impact bullish",
+        "S&P500",
+        "Nasdaq100"
+      ],
+      "text": "【U.S. stocks close higher】U.S. stocks rose on Thursday, with the Dow up a preliminary 0.86%, the S&P 500 up 0.71% and the Nasdaq Composite up 0.63%. Anthropic gained 2.71% to a record high; NVIDIA rose 0.72%, Alphabet Class A 1.21% and SanDisk 0.17%. The Nasdaq Golden Dragon China Index climbed 2.04%, with JD.com up 1.34%, NIO up 0.95% and Alibaba up 0.28%."
+    },
+    {
+      "id": "5301440",
+      "time": "2026-12-25 02:00:48",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【美股收盤：三大股指集體收漲】道指漲0.86%，標普500指數漲0.71%，納指漲0.63%。Strategy漲7.31%，Generac控股漲6.38%，Tapestry  Inc.漲5.81%，金沙集團漲4.00%，Axon Enterprise漲3.92%，Coinbase Global漲3.55%。“七姐妹”方面：微軟漲1.40%，谷歌漲1.30%，蘋果漲0.95%，Meta Platforms漲0.91%，英偉達漲0.72%，亞馬遜漲0.35%，特斯拉跌0.13%。"
+    },
     {
       "id": "5301439",
       "time": "2026-12-25 02:00:03",
@@ -86367,56 +86413,6 @@
         "MKT News"
       ],
       "text": "Ukraine's President Zelenskiy said he had a good first exchange with Israeli Prime Minister Eisenkot and invited him to visit Ukraine."
-    },
-    {
-      "id": "5288026",
-      "time": "2026-12-18 02:04:04",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【億萬富翁德拉希將於破產中失去Optimum控制權】隨著這家美國寬頻和影片服務提供商於週三深夜申請破產保護以推進180億美元的債務重組，億萬富翁德拉希（Patrick Drahi）即將失去對Optimum Communications的控制權。Optimum在得克薩斯州休斯敦申請了《破產法》第11章保護，其融資債務超過250億美元，這使其成為過去十年中規模最大的破產案件之一。該公司的重組計劃獲得了三分之二債權人的支援，將使總債務減少179億美元，降至74億美元。"
-    },
-    {
-      "id": "mkt:01a2852c-e749-7449-b9ea-4f3317fa1999",
-      "time": "2026-12-18 02:04:01",
-      "tags": [
-        "MKT News",
-        "T.N",
-        "Impact bearish"
-      ],
-      "text": "AT&T reached a $59 million settlement with several U.S. states over a data breach."
-    },
-    {
-      "id": "mkt:01a2852c-0146-7449-b9ea-40befdd07108",
-      "time": "2026-12-18 02:03:03",
-      "tags": [
-        "MKT News",
-        "Star Stocks",
-        "Microsoft",
-        "Market Themes",
-        "AI Revolution",
-        "Magnificent 7",
-        "MSFT.O",
-        "Impact bearish"
-      ],
-      "text": "【Microsoft Copilot paid-seat growth reportedly slows sharply; latest figure not disclosed】Microsoft had about 38 mln paid Microsoft 365 Copilot seats at end-September, up about 15% from 33 mln at end-June, the slowest quarterly growth since it began reporting the figure in January, The Information reported. The company omitted updated seat data in its October earnings report after disclosing it for three consecutive quarters. CFO Amy Hood privately blamed the slowdown on the sales team, according to people familiar with the matter. Microsoft had offered large customers discounts as steep as $1 per user per month, versus a usual $30 list price, but scaled back deep discounts after June. The company is shifting toward usage-based pricing to lift revenue per user and has set a target for the business to grow at least 20% YoY by early 2027. Despite slower paid-seat growth, usage is rising: weekly Copilot users, including free users, reached 80 mln, double the level a year earlier."
-    },
-    {
-      "id": "5288025",
-      "time": "2026-12-18 02:02:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "SPOTIFY 跌幅擴大至 5%，創 8 月初以來最大跌幅。"
-    },
-    {
-      "id": "5288024",
-      "time": "2026-12-18 02:01:06",
-      "tags": [
-        "其他"
-      ],
-      "text": "【哥倫比亞西南部軍方巡邏隊遭襲致1死3傷】哥倫比亞軍方17日發表宣告說，該國西南部考卡山谷省雲博市當天發生一起針對軍方巡邏隊的襲擊事件，造成1名軍人死亡、3名軍人受傷。（新華社）"
     }
   ]
 }
