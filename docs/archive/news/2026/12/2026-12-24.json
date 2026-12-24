@@ -1,7 +1,199 @@
 {
   "date": "2026-12-24",
-  "count": 802,
+  "count": 822,
   "items": [
+    {
+      "id": "mkt:01a2a62c-8a4d-7ccf-8655-ed86e67bd739",
+      "time": "2026-12-24 11:51:06",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "BOJ Governor Kazuo Ueda said the central bank must carefully assess how major changes in the economic and social environment affect key variables for monetary policy, including the natural rate of interest and potential inflation."
+    },
+    {
+      "id": "5300288",
+      "time": "2026-12-24 11:51:04",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行行長植田和男： 我們將根據經濟、價格和金融狀況調整加息和寬鬆的程度。人工智慧的發展趨勢是決定加息時機和速度時需要考慮的重要因素。"
+    },
+    {
+      "id": "5300287",
+      "time": "2026-12-24 11:50:54",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行行長植田和男：央行認為，仔細評估經濟和社會環境的重大變化將如何影響貨幣政策執行的關鍵經濟變數，如自然利率和潛在通脹，至關重要。"
+    },
+    {
+      "id": "mkt:01a2a62c-00cf-7ccf-8655-e7fc3b66a552",
+      "time": "2026-12-24 11:50:31",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China's 2026 grain purchases reach 400 mln tonnes】China's grain purchases totaled 400 mln tonnes in 2026, according to the latest data from the National Food and Strategic Reserves Administration."
+    },
+    {
+      "id": "mkt:01a2a62b-faf1-7ccf-8655-d955843eb04f",
+      "time": "2026-12-24 11:50:29",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "USDJPY",
+        "Impact bearish"
+      ],
+      "text": "Bank of Japan Governor Kazuo Ueda: AI-related demand could further accelerate inf."
+    },
+    {
+      "id": "mkt:01a2a62b-e704-7ccf-8655-d5012387eee5",
+      "time": "2026-12-24 11:50:24",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bullish"
+      ],
+      "text": "BOJ Governor Kazuo Ueda says rising global AI-related demand is boosting Japanese exports and corporate fixed investment."
+    },
+    {
+      "id": "5300286",
+      "time": "2026-12-24 11:50:17",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行行長植田和男：全球人工智慧相關需求的增長已導致日本出口和企業固定投資擴大。"
+    },
+    {
+      "id": "mkt:01a2a62b-be29-7ccf-8655-cd7de975d744",
+      "time": "2026-12-24 11:50:13",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish"
+      ],
+      "text": "Bank of Japan Governor Kazuo Ueda: Global AI demand has pushed up chip and other goods prices, while yen weakness has further fueled increases in business-to-business transaction prices."
+    },
+    {
+      "id": "5300285",
+      "time": "2026-12-24 11:49:58",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行行長植田和男：全球人工智慧需求推高了晶片及其他商品價格，再加上日元疲軟，共同推高了企業對企業價格。"
+    },
+    {
+      "id": "5300284",
+      "time": "2026-12-24 11:49:47",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行行長植田和男：為有效應對人工智慧相關問題並充分獲取人工智慧帶來的經濟效益，公共部門與私營部門之間的密切合作不可或缺。"
+    },
+    {
+      "id": "mkt:01a2a62b-2910-7ccf-8655-c2cb3745f31e",
+      "time": "2026-12-24 11:49:35",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bullish"
+      ],
+      "text": "Bank of Japan Governor Ueda: Over the medium to long term, AI adoption could boost productivity, expand the economy’s overall supply capacity, raise potential growth and put downward pressure on inflation."
+    },
+    {
+      "id": "mkt:01a2a62a-eec4-7ccf-8655-bd29da5cac7f",
+      "time": "2026-12-24 11:49:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Suzhou’s industrial output at above-designated-size firms rose 7.3% in January-November】Suzzhou’s above-designated-size industrial output rose 7.3% year on year to 4.785 trillion yuan in January-November 2026, while industrial value added increased 9.1%, according to the Suzhou Statistics Bureau. Output in the six largest industries grew 8.9% to 3.162 trillion yuan, contributing 79.7% of total growth. Electronics and information technology, electrical machinery and equipment, and specialized equipment manufacturing output rose 10.8%, 11.5% and 11.3%, respectively. High-tech industrial output increased 12.3% to 2.759 trillion yuan, accounting for 57.7% of the total, up 1.7 percentage points year on year. Pharmaceutical, electronic and communications equipment, and instrumentation manufacturing output rose 17.6%, 19.8% and 20.4%, respectively."
+    },
+    {
+      "id": "em:jjsj_zgsj:202612243963219550",
+      "time": "2026-12-24 11:49:18",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【蘇州：1—11月全市實現規模以上工業總產值47848.9億元 同比增長7.3%】蘇州市統計局釋出2026年1—11月蘇州市經濟執行情況，1—11月，全市實現規模以上工業總產值47848.9億元，同比增長7.3%。規模以上工業增加值增長9.1%。"
+    },
+    {
+      "id": "5300283",
+      "time": "2026-12-24 11:49:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "【蘇州：1—11月全市實現社會消費品零售總額8351.0億元】蘇州市統計局釋出2026年1—11月蘇州市經濟執行情況，1—11月，全市實現社會消費品零售總額8351.0億元，同比下降0.5%；扣除汽車類商品後的消費品零售額增長2.4%。民生剛性消費增長平穩。限額以上單位糧油食品類、服裝鞋帽針紡織品類商品零售額分別增長4.5%和4.7%。品質類消費增勢良好。限額以上單位智慧手機、高能效等級家電零售額分別增長81.3%和55.0%。網路消費保持活躍。限額以上批發零售業透過公共網路實現零售額同比增長5.8%，拉動社會消費品零售總額增長0.8個百分點。服務消費持續擴容。限額以上住宿業和餐飲業營業額同比分別增長6.2%和8.9%。1—10月規模以上服務業中旅遊遊覽和娛樂服務業營業收入同比增長10.6%。"
+    },
+    {
+      "id": "5300282",
+      "time": "2026-12-24 11:49:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "【蘇州：1—11月全市完成固定資產投資4943.7億元】蘇州市統計局釋出2026年1—11月蘇州市經濟執行情況，1—11月，全市完成固定資產投資4943.7億元，同比下降9.2%；扣除房地產開發的固定資產投資下降2.3%。工業投資佔比提升。工業投資2204.2億元，同比增長4.6%，佔固定資產投資比重達44.6%，同比提高5.9個百分點。其中通用裝置製造業、電氣機械和器材製造業、電子資訊業投資分別增長11.0%、19.9%和8.4%。工業裝置投資、工業技改投資分別增長12.1%和5.9%。高技術製造業投資同比增長6.6%，佔工業投資的比重達41.2%，同比提高0.8個百分點。"
+    },
+    {
+      "id": "mkt:01a2a629-f639-7ccf-8655-b315dcb3d8b4",
+      "time": "2026-12-24 11:48:17",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "BOJ Governor Kazuo Ueda said the BOJ will implement monetary policy appropriately while assessing AI’s impact on the overall economy."
+    },
+    {
+      "id": "5300281",
+      "time": "2026-12-24 11:48:10",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行行長植田和男：日本央行將在審視人工智慧對整體經濟影響的同時，適當實施貨幣政策。"
+    },
+    {
+      "id": "mkt:01a2a629-d7ce-7ccf-8655-aeecbe1f04e9",
+      "time": "2026-12-24 11:48:09",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "【Kuwait foils two planned terrorist attacks】Kuwait's Interior Ministry said on the 23rd that security forces foiled two separate attack plots and arrested two Kuwaiti citizens affiliated with Islamic State and al-Qaeda. One suspect allegedly planned to attack a religious venue in Kuwait; the other was arrested before carrying out an attack. Both were referred for further investigation."
+    },
+    {
+      "id": "5300280",
+      "time": "2026-12-24 11:47:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "【科威特挫敗兩起恐怖襲擊圖謀】科威特內政部23日發表宣告說，該國安全部門挫敗兩起獨立的恐怖襲擊圖謀，逮捕了兩名已分別加入極端組織“伊斯蘭國”和“基地”組織的科威特公民。宣告說，第一名嫌疑人企圖襲擊科威特境內一處宗教活動場所。調查顯示，該嫌疑人已加入極端組織“伊斯蘭國”，併為實施恐怖活動接受過相關訓練。第二名嫌疑人已加入“基地”組織，在實施恐怖襲擊前被抓獲。目前，兩名嫌疑人均已被移交至相關部門作進一步調查。宣告說，國家安全是不可逾越的“紅線”，安全部門將繼續開展預防性行動，並依法有力應對有關威脅。"
+    },
     {
       "id": "mkt:01a2a629-27cc-7ccf-8655-a7c2f8468349",
       "time": "2026-12-24 11:47:24",
@@ -31,6 +223,15 @@
         "Impact mixed"
       ],
       "text": "【Japan investors cut overseas bond holdings by most in three months as U.S. rate outlook shifts】Japanese investors sold overseas long-term bonds at the fastest pace in three months in the week ended Dec. 19, lifting this year's net sales to their highest since 2022. Expectations of further U.S. rate hikes and rising domestic bond yields curbed demand for overseas debt. Investors net sold ¥1.36 trillion ($8.4 billion) of overseas long-term bonds, the most since the week ended Sept. 19, while buying ¥144.6 billion of short-term overseas bonds, Ministry of Finance data showed. Net sales of overseas bonds so far this year reached ¥5.88 trillion, reinforcing expectations that Japanese investors will shift funds into domestic assets."
+    },
+    {
+      "id": "em:qqyh_rbyh:202612243963219368",
+      "time": "2026-12-24 11:46:37",
+      "tags": [
+        "央行",
+        "日本央行"
+      ],
+      "text": "【日本央行行長植田和男：日本經濟已溫和復甦】日本央行行長植田和男表示，日本經濟已溫和復甦。全球人工智慧需求強勁，利好日本出口和企業利潤。"
     },
     {
       "id": "5300279",
