@@ -1,7 +1,80 @@
 {
-  "updated": "2026-12-25 06:23:18",
-  "count": 9507,
+  "updated": "2026-12-25 06:27:02",
+  "count": 9511,
   "items": [
+    {
+      "id": "5301544",
+      "time": "2026-12-25 06:25:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：我們掌控著伊朗的一切。"
+    },
+    {
+      "id": "mkt:01a2aa28-7f85-7dd3-b28b-9bdb510f041a",
+      "time": "2026-12-25 06:25:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump says he hopes the Russia-Ukraine ceasefire will hold."
+    },
+    {
+      "id": "mkt:01a2aa28-28cf-7dd3-b28b-914cad7778e2",
+      "time": "2026-12-25 06:24:48",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Asked about regime change, U.S. President Trump said he would see what happens in Cuba and monitor developments there in the coming period."
+    },
+    {
+      "id": "5301543",
+      "time": "2026-12-25 06:24:33",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國總統特朗普：如果伊朗不守規矩，它存在不了多久。"
+    },
+    {
+      "id": "5301542",
+      "time": "2026-12-25 06:24:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：被問及“政權更迭”時表示，將觀察古巴局勢的發展。"
+    },
+    {
+      "id": "mkt:01a2aa27-c670-7dd3-b28b-8e5f666995b7",
+      "time": "2026-12-25 06:24:22",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump said Secretary of State Rubio has made numerous comments about Cuba."
+    },
+    {
+      "id": "5301541",
+      "time": "2026-12-25 06:24:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普談烏克蘭衝突：俄羅斯和烏克蘭都遭受了巨大損失，傷亡慘重。"
+    },
+    {
+      "id": "5301540",
+      "time": "2026-12-25 06:23:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普談古巴：他們不能擁有任何具有攻擊性的東西。"
+    },
+    {
+      "id": "5301539",
+      "time": "2026-12-25 06:23:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普談古巴：我們將看看接下來一段時間會發生什麼。"
+    },
     {
       "id": "5301538",
       "time": "2026-12-25 06:22:49",
@@ -84691,48 +84764,6 @@
         "其他"
       ],
       "text": "諾和諾德就 Glemway 推出優惠方案：0.25 mg/0.25 mg 或 0.5 mg/0.5 mg 規格首針售價 149 美元，之後所有規格定價為 299 美元。"
-    },
-    {
-      "id": "5288373",
-      "time": "2026-12-18 06:26:57",
-      "tags": [
-        "公司"
-      ],
-      "text": "美光科技執行長預計，晶片短缺將持續至2028年。"
-    },
-    {
-      "id": "5288372",
-      "time": "2026-12-18 06:26:39",
-      "tags": [
-        "其他"
-      ],
-      "text": "美光科技：目前尚無法判斷DRAM供應何時能追上需求。"
-    },
-    {
-      "id": "5288371",
-      "time": "2026-12-18 06:25:25",
-      "tags": [
-        "其他"
-      ],
-      "text": "耐克首席財務官表示，實現可持續增長的路徑需要在產品組合、市場渠道及成本結構方面持續保持嚴格的執行力。"
-    },
-    {
-      "id": "mkt:01a2861b-63ca-7449-b9ef-337b0e07a10b",
-      "time": "2026-12-18 06:24:31",
-      "tags": [
-        "MKT News",
-        "NVO.N",
-        "Impact bullish"
-      ],
-      "text": "Novo Nordisk (NVO.N) received U.S. approval for its next-generation weight-loss injection Glemway and plans to launch it in early January 2027."
-    },
-    {
-      "id": "5288370",
-      "time": "2026-12-18 06:23:56",
-      "tags": [
-        "其他"
-      ],
-      "text": "【首入指數樣本，商業不動產REITs踏出“重要一步”】近日，3只商業不動產REITs被調入中證REITs全收益指數樣本，這是自今年6月首批商業不動產REITs上市以來，該品類首次躋身指數樣本。部分業內人士認為，這標誌著商業不動產REITs邁出了“重要一步”，為後續資金開展指數化佈局開啟空間。（上證報）"
     }
   ]
 }
