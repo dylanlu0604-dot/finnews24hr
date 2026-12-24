@@ -1,7 +1,59 @@
 {
-  "updated": "2026-12-25 06:30:48",
-  "count": 9509,
+  "updated": "2026-12-25 06:34:35",
+  "count": 9511,
   "items": [
+    {
+      "id": "mkt:01a2aa2e-ed5a-7dd3-b28b-cacfb5fe57c3",
+      "time": "2026-12-25 06:32:11",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "U.S. President Trump: Russia and Ukraine have both suffered enormous losses and heavy casualties."
+    },
+    {
+      "id": "5301548",
+      "time": "2026-12-25 06:31:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：我們已經接管了委內瑞拉。委內瑞拉曾經支援古巴，但現在不再支援了。坦白說，我們在委內瑞拉賺了數十億、數百億美元。伊朗戰爭沒花多少錢。跟我們從委內瑞拉賺的錢比起來，根本不值一提。"
+    },
+    {
+      "id": "mkt:01a2aa2e-49cb-7dd3-b28b-c08556c0662b",
+      "time": "2026-12-25 06:31:29",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "U.S. President Trump: We control everything in Iran. If the Iranians don't behave, they won't last long."
+    },
+    {
+      "id": "mkt:01a2aa2e-238c-7dd3-b28b-b94c9ab49fb1",
+      "time": "2026-12-25 06:31:19",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "U.S. President Trump: The Iran war has cost little compared with what we have made from Venezuela."
+    },
+    {
+      "id": "mkt:01a2aa2d-b73b-7dd3-b28b-b6777cacfb66",
+      "time": "2026-12-25 06:30:52",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "WTI",
+        "Impact mixed",
+        "Brent"
+      ],
+      "text": "U.S. President Trump: We have taken over Venezuela. Venezuela used to support Cuba but no longer does. Frankly, we have made tens of billions, even hundreds of billions of dollars in Venezuela."
+    },
     {
       "id": "5301547",
       "time": "2026-12-25 06:29:43",
@@ -84717,30 +84769,6 @@
         "其他"
       ],
       "text": "【原材料成本高企，碳纖維、焦炭產品漲價】受原材料採購成本被動上升影響，碳纖維龍頭企業今年以來多次上調產品售價。同樣受到原材料成本擠壓的還有焦化企業，在利潤被壓至極低、庫存又處於低位的背景下，焦炭價格在經歷“三連跌”後迎來了首輪漲價。此外，碳酸鋰價格近期止跌回升，主要是受供給收縮預期升溫推動，能否站穩仍要回到供需關係與庫存變化。（上證報）"
-    },
-    {
-      "id": "5288380",
-      "time": "2026-12-18 06:33:58",
-      "tags": [
-        "其他"
-      ],
-      "text": "Claude的資料認證查詢與實時共享功能現已全面開放。"
-    },
-    {
-      "id": "5288379",
-      "time": "2026-12-18 06:32:51",
-      "tags": [
-        "公司"
-      ],
-      "text": "美光科技：其他公司已彌補了相關缺口。"
-    },
-    {
-      "id": "5288378",
-      "time": "2026-12-18 06:32:32",
-      "tags": [
-        "其他"
-      ],
-      "text": "美光科技：來自東南亞雲客戶的訂單需求受到影響。"
     }
   ]
 }
