@@ -1,7 +1,117 @@
 {
   "date": "2026-12-24",
-  "count": 1193,
+  "count": 1204,
   "items": [
+    {
+      "id": "5300915",
+      "time": "2026-12-24 18:02:19",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【標普500ETF國泰：因交易價格溢價 12月25日起臨時停牌】標普500ETF國泰公告稱，基金二級市場交易價格明顯高於基金份額參考淨值，出現較大幅度溢價。2026年12月24日，基金二級市場收盤價為2.028元，收盤時基金份額參考淨值為1.8354元。為保護投資者利益，基金將於2026年12月25日開市起停牌，當日10:30起復牌，停牌期間贖回業務照常辦理。若當日溢價幅度未有效回落，基金有權申請盤中臨時停牌、延長停牌時間及連續停牌等措施。"
+    },
+    {
+      "id": "mkt:01a2a77f-88f0-7dd3-b285-436a899bfe07",
+      "time": "2026-12-24 18:01:22",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite",
+        "SZSE Component"
+      ],
+      "text": "【PBOC's Pan Gongsheng and CSRC Chairman Wu Qing meet】PBOC Governor Pan Gongsheng and CSRC Chairman Wu Qing discussed the joint use of two capital-market support tools, enhancing Central Huijin's quasi-stabilization fund role, ensuring ample liquidity, strengthening market-stabilization mechanisms, deepening capital-market reforms, and improving bond-market connectivity and coordinated oversight on Dec. 24, 2026."
+    },
+    {
+      "id": "mkt:01a2a77f-6e40-7dd3-b285-3fd2ac2f6235",
+      "time": "2026-12-24 18:01:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Kremlin said it was unaware of the U.S. launch of a Ukraine ceasefire monitoring mechanism. Three ceasefire agreements have been reached, with no other decisions made."
+    },
+    {
+      "id": "mkt:01a2a77f-26d6-7dd3-b285-34e0c15146e2",
+      "time": "2026-12-24 18:00:57",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "PBOC Governor Pan Gongsheng meets Wu Qing"
+    },
+    {
+      "id": "5300914",
+      "time": "2026-12-24 18:00:51",
+      "tags": [
+        "央行",
+        "其他",
+        "焦點"
+      ],
+      "text": "【中國人民銀行行長潘功勝與中國證監會主席吳清舉行會談】2026年12月24日，中國人民銀行行長潘功勝與中國證監會主席吳清舉行會談。雙方就共同推動用好支援資本市場兩項工具，進一步最佳化中央匯金公司的類“平準基金”功能，提供充足流動性保障，完善資本市場穩市機制，深化資本市場改革，推動債券市場互聯互通和協同監管等議題進行了深入討論。中國人民銀行副行長鄒瀾、中國證監會副主席陳華平及中國人民銀行、中國證監會有關部門負責同志參加會談。(央行)"
+    },
+    {
+      "id": "5300913",
+      "time": "2026-12-24 18:00:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "克里姆林宮表示，已達成三項停火協議，未作出其他決定。"
+    },
+    {
+      "id": "5300912",
+      "time": "2026-12-24 18:00:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "【青海省人大常委會原黨組成員、副主任鳥成雲被查】青海省人大常委會原黨組成員、副主任鳥成雲涉嫌嚴重違紀違法，目前正接受中央紀委國家監委紀律審查和監察調查。（央視新聞）"
+    },
+    {
+      "id": "5300911",
+      "time": "2026-12-24 18:00:15",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印度Nifty指數初步收盤下跌1%，報25,263.65點。"
+    },
+    {
+      "id": "em:qqyh_zgyh:202612243963442692",
+      "time": "2026-12-24 18:00:12",
+      "tags": [
+        "央行",
+        "中國央行"
+      ],
+      "text": "【中國人民銀行行長潘功勝與中國證監會主席吳清舉行會談】2026年12月24日，中國人民銀行行長潘功勝與中國證監會主席吳清舉行會談。雙方就共同推動用好支援資本市場兩項工具，進一步最佳化中央匯金公司的類“平準基金”功能，提供充足流動性保障，完善資本市場穩市機制，深化資本市場改革，推動債券市場互聯互通和協同監管等議題進行了深入討論。中國人民銀行副行長鄒瀾、中國證監會副主席陳華平及中國人民銀行、中國證監會有關部門負責同志參加會談。"
+    },
+    {
+      "id": "mkt:01a2a77e-32d7-7dd3-b285-2f2050a00aa9",
+      "time": "2026-12-24 17:59:55",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China",
+        "SZSE Component",
+        "Impact bullish",
+        "CSI300"
+      ],
+      "text": "【Guangdong targets AI adoption across all above-designated-size industrial firms by end-2028】Guangdong aims for all above-designated-size industrial firms to complete digital transformation by end-2027 and adopt AI by end-2028. The province will support AI integration across manufacturing, including industry-specific and vertical large models, industrial AI agents, cloud adoption and company-level AI assessments linked to implementation and subsidies."
+    },
+    {
+      "id": "mkt:01a2a77e-0a48-7dd3-b285-27e441005784",
+      "time": "2026-12-24 17:59:44",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israel’s Foreign Ministry said Israel has worked with the international community since the ceasefire began to coordinate the entry of more than 33,000 tonnes of medical supplies into Gaza."
+    },
     {
       "id": "5300910",
       "time": "2026-12-24 17:58:02",
