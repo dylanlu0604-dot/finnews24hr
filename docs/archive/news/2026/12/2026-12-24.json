@@ -1,7 +1,37 @@
 {
   "date": "2026-12-24",
-  "count": 787,
+  "count": 791,
   "items": [
+    {
+      "id": "5300272",
+      "time": "2026-12-24 11:39:42",
+      "tags": [
+        "公司"
+      ],
+      "text": "【量子等技術進管網拉動1500億投資】國家管網集團牽頭的戰略基礎設施場景入選國家發展改革委首批標誌性重大應用場景。量子測量、量子通訊、工業世界模型等前沿技術已在管網試驗場完成真實工況驗證，管網排程預測精度達98%。在國家管網戰略基礎設施應用場景中，多項前沿技術正在協同發揮作用：量子測量實現廣覆蓋洩漏監測與地質災害預警，人工智慧實現秒級預測性維護與排程，量子通訊提供加密指令傳輸，再加上工業世界模型和國產工業作業系統，共同構建起覆蓋感知、決策、控制和傳輸的安全體系。按規劃，戰略基礎設施應用場景將攻關28項新技術、研發21項新產品，直接帶動光纖網路、網路安全裝置、資料中心、智慧感知終端等領域投資約330億元，間接激發上下游配套產業活力，形成有效投資拉動超1500億元，推動前沿技術從行業試驗場走向廣闊產業大市場。 (央視財經)"
+    },
+    {
+      "id": "5300271",
+      "time": "2026-12-24 11:38:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外交部長阿拉格齊週四上午啟程前往塔什干，開始對烏茲別克的正式訪問。 訪問期間，他預計將與烏茲別克高階官員會晤，討論雙邊關係以及地區和國際局勢的最新發展。"
+    },
+    {
+      "id": "mkt:01a2a61f-b73f-7ccf-8655-8023adf3a657",
+      "time": "2026-12-24 11:37:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "SSE Composite",
+        "Impact bearish",
+        "SZSE Component",
+        "Impact bullish"
+      ],
+      "text": "【A-share midday: major indexes retreat from intraday highs; humanoid robotics leads】China’s major A-share indexes were mixed in morning trade. The Shanghai Composite recovered from an early dip to briefly turn higher, while the Shenzhen Composite Index and ChiNext stayed in positive territory. All three indexes pared gains after rising intraday; ChiNext and the STAR 50 briefly gained more than 1%. At the midday break, the Shanghai Composite was down 0.1%, the Shenzhen Composite Index was up 0.21% and ChiNext was up 0.1%. Turnover on the Shanghai and Shenzhen exchanges totaled 780.6 bln yuan, with more than 2,600 stocks advancing. Humanoid robotics led gains, with Slinge Intelligent Drive, Henggong Precision and Xianglou New Materials hitting their 20% limit-up; several others, including Lianyu, Zhenghe Industrial, Beite Technology and Jack Technology, hit their daily limit. Data security stocks also outperformed, while rare-earth and permanent-magnet shares fell, with Zhangyuan Tungsten down more than 8%."
+    },
     {
       "id": "5300257",
       "time": "2026-12-24 11:35:42",
@@ -10,6 +40,15 @@
         "國際"
       ],
       "text": "日本2年期國債拍賣投標倍數3.72，低於12個月平均值3.81。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612243963217719",
+      "time": "2026-12-24 11:35:09",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【三菱日聯：美聯儲明年不大可能加息兩次 年末可能轉向降息】三菱日聯金融集團最新預測，隨著美聯儲被迫降息，兩年期美國國債收益率將在明年年底前降至3.75%。該行策略師在週二的一份報告中寫道，金融狀況的收緊程度“超出了美聯儲可能願意接受的水平”。他們表示，美聯儲明年不大可能如市場所定價的那樣加息兩次，而是可能會選擇在第一季度至少加息一次，隨後於全年晚些時候轉向降息。"
     },
     {
       "id": "5300256",
