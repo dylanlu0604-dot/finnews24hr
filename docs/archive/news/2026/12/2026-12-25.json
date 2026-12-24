@@ -1,7 +1,34 @@
 {
   "date": "2026-12-25",
-  "count": 78,
+  "count": 81,
   "items": [
+    {
+      "id": "5301439",
+      "time": "2026-12-25 02:00:03",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【納斯達克中國金龍指數收漲2.03%】MAAS漲18.72%，億航漲17.46%，ANL漲9.61%，迅雷漲8.22%，禾賽科技漲5.71%。"
+    },
+    {
+      "id": "mkt:01a2a935-b405-7dd3-b28a-36c0a31c858a",
+      "time": "2026-12-25 01:59:58",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【Magnitude 6.0 earthquake strikes waters south of the Philippines】A magnitude 6.0 earthquake struck waters south of Mindanao at about 10:37 p.m. local time on the 24th, the Philippine Institute of Volcanology and Seismology said."
+    },
+    {
+      "id": "5301438",
+      "time": "2026-12-25 01:57:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "【菲律賓以南海域發生6.0級地震】菲律賓火山地震研究所24日釋出訊息說，該國棉蘭老島以南海域當地時間24日22時37分許（北京時間22時37分許）發生6.0級地震。（新華社）"
+    },
     {
       "id": "mkt:01a2a932-5b60-7dd3-b28a-286e85a85b80",
       "time": "2026-12-25 01:56:19",
