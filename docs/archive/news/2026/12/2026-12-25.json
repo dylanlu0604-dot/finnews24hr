@@ -1,7 +1,39 @@
 {
   "date": "2026-12-25",
-  "count": 70,
+  "count": 73,
   "items": [
+    {
+      "id": "mkt:01a2a92b-8e1a-7dd3-b28a-2185832b7cbb",
+      "time": "2026-12-25 01:48:53",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "Chip Wars",
+        "The Trump Trade",
+        "Market Regions",
+        "Wall Street (US)",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "【Report: Trump says he will sign chip export controls bill】U.S. President Trump said Thursday he would sign the Export Control Modernization Act, passed unanimously by Congress this week, despite concerns about its potential impact. He said the bill could cause numerous problems but would not veto it and would sign it as soon as it reaches him, MSNBC reported. Trump had warned the new controls could hurt the U.S. chip industry and trigger a large-scale trade war. The bill has faced opposition from the semiconductor industry and U.S. allies in Europe because it seeks to extend U.S. export control rules to other countries."
+    },
+    {
+      "id": "5301433",
+      "time": "2026-12-25 01:48:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "加拿大統計局初步估計，11月批發貿易環比可能增長1.3%。"
+    },
+    {
+      "id": "mkt:01a2a928-c755-7dd3-b28a-186c97ad0f2b",
+      "time": "2026-12-25 01:45:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UKMTO: Crew are safe and accounted for; no reports of environmental impact."
+    },
     {
       "id": "mkt:01a2a928-b754-7dd3-b28a-14f1fab35c88",
       "time": "2026-12-25 01:45:47",

@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-25 01:46:07",
+  "updated": "2026-12-25 01:49:45",
   "count": 9682,
   "items": [
+    {
+      "id": "mkt:01a2a92b-8e1a-7dd3-b28a-2185832b7cbb",
+      "time": "2026-12-25 01:48:53",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "Chip Wars",
+        "The Trump Trade",
+        "Market Regions",
+        "Wall Street (US)",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "【Report: Trump says he will sign chip export controls bill】U.S. President Trump said Thursday he would sign the Export Control Modernization Act, passed unanimously by Congress this week, despite concerns about its potential impact. He said the bill could cause numerous problems but would not veto it and would sign it as soon as it reaches him, MSNBC reported. Trump had warned the new controls could hurt the U.S. chip industry and trigger a large-scale trade war. The bill has faced opposition from the semiconductor industry and U.S. allies in Europe because it seeks to extend U.S. export control rules to other countries."
+    },
+    {
+      "id": "5301433",
+      "time": "2026-12-25 01:48:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "加拿大統計局初步估計，11月批發貿易環比可能增長1.3%。"
+    },
+    {
+      "id": "mkt:01a2a928-c755-7dd3-b28a-186c97ad0f2b",
+      "time": "2026-12-25 01:45:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UKMTO: Crew are safe and accounted for; no reports of environmental impact."
+    },
     {
       "id": "mkt:01a2a928-b754-7dd3-b28a-14f1fab35c88",
       "time": "2026-12-25 01:45:47",
@@ -86382,32 +86414,6 @@
         "其他"
       ],
       "text": "LME期銅收漲360美元，報11998美元/噸。LME期鋁收漲63美元，報2706美元/噸。LME期鋅收漲116美元，報3508美元/噸。"
-    },
-    {
-      "id": "5288015",
-      "time": "2026-12-18 01:48:36",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列總理艾森科特今晚將會見美國中央司令部司令，為即將到來的美國之行做準備。"
-    },
-    {
-      "id": "5288014",
-      "time": "2026-12-18 01:48:20",
-      "tags": [
-        "其他"
-      ],
-      "text": "惠譽評級：2026年下半年擔保債券評級緩衝保持穩定。"
-    },
-    {
-      "id": "5288013",
-      "time": "2026-12-18 01:46:50",
-      "tags": [
-        "市場",
-        "觀點",
-        "國際"
-      ],
-      "text": "【花旗在美股風向轉變前預警風險，稱 AI 泡沫或進入破裂初期】花旗在華爾街主流觀點轉向之前就已發現股市的風險訊號。該行目前警示，AI 泡沫可能處在破裂早期階段，對本輪快速反彈行情提出質疑。在上週題為 “聖誕十二筆交易” 的研報中，分析師指出，美股自 2025 年 6 月起逐步形成泡沫，反轉訊號不斷累積：韓國綜合指數、費城半導體指數走弱；追蹤大型雲廠商的 “龍頭指標” 出現波動，意味著行情領漲板塊開始鬆動；防禦板塊相對週期板塊大幅走強、價值股顯著跑贏成長股。"
     }
   ]
 }
