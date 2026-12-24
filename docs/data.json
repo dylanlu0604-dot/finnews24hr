@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-25 06:12:02",
-  "count": 9498,
+  "updated": "2026-12-25 06:15:47",
+  "count": 9501,
   "items": [
+    {
+      "id": "5301527",
+      "time": "2026-12-25 06:13:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "【美債收益率漲跌不一】週四（12月24日），美債收益率漲跌不一，2年期美債收益率漲0.31個基點報4.851%，3年期美債收益率跌0.56個基點報4.847%，5年期美債收益率漲0.76個基點報4.864%，10年期美債收益率漲1.82個基點報5.032%，30年期美債收益率漲2.24個基點報5.433%。"
+    },
+    {
+      "id": "mkt:01a2aa1c-c7bb-7dd3-b28b-849026ed9fe6",
+      "time": "2026-12-25 06:12:22",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "Musk: We chose a 1.8T recurrent model for Grok 4.8 because it substantially outperforms the 1.7T non-recurrent model. The 1.8T model is undergoing reinforcement learning and continues to improve; we expect to release its beta shortly after Christmas. Training has begun on a 3.6T recurrent model with more unique training data, and is expected to take about 20 days."
+    },
     {
       "id": "5301526",
       "time": "2026-12-25 06:10:30",
@@ -9,6 +27,15 @@
         "其他"
       ],
       "text": "馬斯克：我們決定為Grok 4.8採用1.8T迴圈模型，因為它的表現遠超1.7T非迴圈模型。1.8T模型目前正在進行強化學習，效能仍在提升。我們將在聖誕節後不久至少釋出其測試版。3.6T迴圈模型已開始訓練，擁有更多獨特的訓練資料，預計約20天后完成。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612253963723490",
+      "time": "2026-12-25 06:10:26",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【週五你需要知道的隔夜全球要聞：美股提前收盤三大指數集體收漲；以色列據稱正籌劃對伊軍事行動；美國貨幣市場基金資產升至8.08萬億美元】1、配合美國封鎖措施，以色列據稱正籌劃對伊軍事行動；2、美國總統特朗普24日表示，美國將評估是否對古巴採取軍事行動，並在未來幾周內作出決定；3、俄羅斯外交部24日宣佈，為回應日方對俄製裁，俄方無限期禁止15名日企日籍高管和1名日企英國籍高管進入俄羅斯聯邦境內。"
     },
     {
       "id": "5301525",
