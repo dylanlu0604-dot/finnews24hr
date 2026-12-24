@@ -1,7 +1,33 @@
 {
   "date": "2026-12-25",
-  "count": 49,
+  "count": 52,
   "items": [
+    {
+      "id": "5301423",
+      "time": "2026-12-25 01:01:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "房地美：美國上週30年期按揭貸款/抵押貸款利率7.21%，前值7.15%。"
+    },
+    {
+      "id": "mkt:01a2a8ff-f35e-7dd3-b289-d0292f12ec99",
+      "time": "2026-12-25 01:01:15",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "Freddie Mac: The average U.S. rate on a 30-year fixed-rate mortgage was 7.21% in the week ended Dec. 24, up from 7.15% the previous week."
+    },
+    {
+      "id": "5301422",
+      "time": "2026-12-25 01:00:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "【夜盤期貨收盤】國際銅夜盤收跌0.02%，滬銅收漲0.49%，滬鋁收跌1.42%，滬鋅收漲0.75%，滬鉛收漲0.36%，滬鎳收跌0.02%，滬錫收漲1.04%。氧化鋁夜盤收跌0.38%，鋁合金收跌1.81%。不鏽鋼夜盤收跌0.11%。"
+    },
     {
       "id": "mkt:01a2a8fc-0055-7dd3-b289-cc6682735a5d",
       "time": "2026-12-25 00:56:56",
