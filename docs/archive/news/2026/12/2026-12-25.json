@@ -1,7 +1,33 @@
 {
   "date": "2026-12-25",
-  "count": 58,
+  "count": 61,
   "items": [
+    {
+      "id": "5301427",
+      "time": "2026-12-25 01:31:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮：美國總統特朗普簽署總統備忘錄，指示其政府確定可用於保護美國白領崗位免受外包影響的總統許可權。"
+    },
+    {
+      "id": "5301426",
+      "time": "2026-12-25 01:31:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "聯合健康保險與傑斐遜醫療續簽合作，簽署多年協議，擴大賓夕法尼亞州的醫療服務獲取渠道。"
+    },
+    {
+      "id": "mkt:01a2a91b-8080-7dd3-b289-f0204314c187",
+      "time": "2026-12-25 01:31:21",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "The White House said President Trump signed a memorandum directing his administration to review available presidential powers to protect U.S. white-collar jobs from being sent offshore."
+    },
     {
       "id": "mkt:01a2a913-757a-7dd3-b289-eaa678331047",
       "time": "2026-12-25 01:22:34",
