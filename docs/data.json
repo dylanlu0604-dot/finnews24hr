@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-25 06:04:29",
-  "count": 9500,
+  "updated": "2026-12-25 06:08:14",
+  "count": 9498,
   "items": [
+    {
+      "id": "5301525",
+      "time": "2026-12-25 06:06:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【實測AI影片去標識：最低5元 4個平臺中2個未識別】記者調查發現，AI內容“去標識、反檢測”灰色產業鏈明碼標價，最低僅需數元錢。記者以合規工具生成“雙標識齊全”的AI影片，在某二手交易平臺支付5元后，賣家十幾分鍾內抹除畫面中“影片由AI生成”提示，並刪掉後設資料中與AI生成相關欄位。上傳至4個平臺且均選擇“不新增自主宣告”，其中2個平臺觸發風險提示並標註“含AI生成內容”，另2個未能識別。寧波軟體行業協會秘書長金勵君稱，“去AI標識”技術門檻不高，主要手段包括消除顯式標識和篡改檔案後設資料。（錢江晚報）"
+    },
     {
       "id": "5301524",
       "time": "2026-12-25 06:03:03",
@@ -84652,32 +84660,6 @@
         "其他"
       ],
       "text": "黑莓預計全年調整後EBITDA 1.71億美元至1.79億美元。預計全年經調整基本每股收益0.25美元至0.26美元，預估0.19美元。第三季度經調整毛利率81.1％，預估78.4％。"
-    },
-    {
-      "id": "mkt:01a2860c-5e1b-7449-b9ef-27b03307f218",
-      "time": "2026-12-18 06:08:06",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Saudi Civil Defense says the threat in Najran province has passed."
-    },
-    {
-      "id": "5288364",
-      "time": "2026-12-18 06:08:04",
-      "tags": [
-        "其他"
-      ],
-      "text": "黑莓第三季度營收1.637億美元，預估1.516億美元。"
-    },
-    {
-      "id": "mkt:01a28609-7335-7449-b9ef-1ef8b0be968d",
-      "time": "2026-12-18 06:04:55",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "The Trump Trade"
-      ],
-      "text": "【Trump administration proposes repealing nuclear radiation-protection rule】The DOE on Thursday proposed phasing out a 1994 rule requiring radiation exposure to be kept as low as reasonably achievable, which protects workers on nuclear energy and weapons projects. The move is part of the Trump administration’s broader push to ease regulation and expand nuclear power. Energy Minister Chris Wright said the rule created policy uncertainty and unclear standards for nuclear development, weapons programs and Cold War-era sites. He told Refinitiv the industry had been hampered for 40 years by uncertainty over approvals and regulatory requirements."
     }
   ]
 }
