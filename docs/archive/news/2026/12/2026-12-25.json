@@ -1,7 +1,77 @@
 {
   "date": "2026-12-25",
-  "count": 63,
+  "count": 70,
   "items": [
+    {
+      "id": "mkt:01a2a928-b754-7dd3-b28a-14f1fab35c88",
+      "time": "2026-12-25 01:45:47",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "UKMTO: A tanker experienced a maritime security incident while completing its outbound transit of the Strait of Hormuz, the master reported."
+    },
+    {
+      "id": "5301432",
+      "time": "2026-12-25 01:44:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海事貿易行動辦公室：船長報告稱，一艘油輪在完成霍爾木茲海峽出境航行時發生海上安全事件。"
+    },
+    {
+      "id": "mkt:01a2a927-690f-7dd3-b28a-0be608c47fcc",
+      "time": "2026-12-25 01:44:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UKMTO received a report of an incident 19 nautical miles northeast of Seeb, Oman."
+    },
+    {
+      "id": "mkt:01a2a927-2c69-7dd3-b28a-03ad755fb539",
+      "time": "2026-12-25 01:44:06",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "The Philadelphia Semiconductor Index extends losses to 0.72%."
+    },
+    {
+      "id": "5301431",
+      "time": "2026-12-25 01:43:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動辦公室收到報告稱，阿曼海塞卜東北方向19海里處發生一起事件。"
+    },
+    {
+      "id": "5301430",
+      "time": "2026-12-25 01:42:38",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【報道：特朗普將簽署晶片出口管制法案以使其生效】特朗普將簽署範圍廣泛的晶片出口管制法案，儘管他對此持有保留意見。特朗普週四接受 NBC 新聞採訪時表示，雖然心存疑慮，但他會簽署國會本週全票透過的新版大範圍出口管制法規。“我認為這項法案會引發很多問題，但我還是會簽署，” 特朗普在佛羅里達透過電話告訴 NBC，“我不會行使否決權。”特朗普稱法案送達後，他很快就會簽署。白宮此前數日對法案能否簽署幾乎保持沉默。特朗普此前批評這套更嚴格的規則，稱其會損害美國經濟，美國近期增長很大程度依靠科技行業。他週三凌晨發文稱 “晶片市場正在崩盤！”，並表示新出口規則 “很可能引發大規模貿易戰，後果會更糟”。特朗普表示，他擔心法案帶來的反彈，但並不擔心來自歐洲盟友的反對。"
+    },
+    {
+      "id": "mkt:01a2a925-898e-7dd3-b289-f9d3c387a531",
+      "time": "2026-12-25 01:42:18",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "Chip Wars",
+        "Nasdaq100",
+        "Impact bearish",
+        "Hang Seng Index"
+      ],
+      "text": "MSNBC reports that President Trump said he would sign the chip export controls bill passed by Congress into law “soon.”"
+    },
     {
       "id": "5301429",
       "time": "2026-12-25 01:40:30",
