@@ -1,7 +1,64 @@
 {
-  "updated": "2026-12-25 06:27:02",
-  "count": 9511,
+  "updated": "2026-12-25 06:30:48",
+  "count": 9509,
   "items": [
+    {
+      "id": "5301547",
+      "time": "2026-12-25 06:29:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普談伊朗：如果我們想走那條路，就會從伊朗獲利。我們掌控著伊朗的石油。"
+    },
+    {
+      "id": "5301546",
+      "time": "2026-12-25 06:29:18",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，將簽署出口管制法案，但部分細節由他決定。"
+    },
+    {
+      "id": "mkt:01a2aa2b-82ca-7dd3-b28b-a968c4abe7c7",
+      "time": "2026-12-25 06:28:27",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: We don’t want Cuba to have an army or weapons."
+    },
+    {
+      "id": "mkt:01a2aa2b-7b0f-7dd3-b28b-a5d6e9fe67c3",
+      "time": "2026-12-25 06:28:25",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "The Trump Trade",
+        "Hang Seng Index",
+        "Impact bearish",
+        "CSI300"
+      ],
+      "text": "U.S. President Trump said he will review the chip export control bill tonight and sign it."
+    },
+    {
+      "id": "5301545",
+      "time": "2026-12-25 06:26:34",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【美聯儲明年1月加息25個基點的機率為85%】據CME“美聯儲觀察”：美聯儲明年1月維持利率不變的機率為15%，加息25個基點的機率為85%。美聯儲到明年3月維持利率不變的機率為4%，累計加息25個基點的機率為33.6%，累計加息50個基點的機率為62.4%。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612253963728076",
+      "time": "2026-12-25 06:26:01",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【美聯儲明年1月加息25個基點的機率為85%】據CME“美聯儲觀察”：美聯儲明年1月維持利率不變的機率為15%，加息25個基點的機率為85%。美聯儲到明年3月維持利率不變的機率為4%，累計加息25個基點的機率為33.6%，累計加息50個基點的機率為62.4%。"
+    },
     {
       "id": "5301544",
       "time": "2026-12-25 06:25:09",
@@ -84684,86 +84741,6 @@
         "其他"
       ],
       "text": "美光科技：來自東南亞雲客戶的訂單需求受到影響。"
-    },
-    {
-      "id": "5288377",
-      "time": "2026-12-18 06:30:19",
-      "tags": [
-        "資料",
-        "央行",
-        "國際"
-      ],
-      "text": "【週五重要財經資訊提醒（以下均為北京時間）】\n① 07:30 日本11月CPI；\n② 時間待定 第九屆全球人工智慧與機器人大會（GAIR）在深圳舉行，全球人工智慧開發與應用大會（AICon）北京站舉行；\n③ 時間待定 日本央行公佈利率決議；\n④ 14:30 日本央行行長植田和男召開貨幣政策新聞釋出會；\n⑤ 15:00 英國11月零售銷售；\n⑥ 16:30 歐洲央行管委Kocher在維也納新聞釋出會上介紹（12月17日的）利率決定；\n⑦ 18:00 德國央行釋出最新經濟預期，歐洲央行管委Ante Zigman在克羅埃西亞央行舉辦年度新聞釋出會；\n⑧ 18:30 俄羅斯央行公佈利利率決定；\n⑨ 19:00 歐洲央行管委Moulin、Simkus在法國央行講話；\n⑩ 20:00 歐洲央行管委Wunsch在布魯塞爾舉行新聞釋出會；\n21:30 美國三季度經常帳，加拿大10月零售銷售；時間待定 美國參議院休會，MATCH晶片法案表決視窗關閉；\n23:00 美國12月密歇根大學消費者信心指數終值，11月諮商會領先指標；\n次日00:00 美聯儲理事兼負責金融監管事務的副主席鮑曼談論監督管理；\n週六 第十屆中國汽車產業數智峰會在北京舉行，蔚來2026 NIO Day釋出全新ET5T。"
-    },
-    {
-      "id": "mkt:01a28620-ac9b-7449-b9ef-534d694cae5f",
-      "time": "2026-12-18 06:30:17",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "Chip Wars",
-        "MU.O",
-        "Impact bullish"
-      ],
-      "text": "Micron CEO: 2027 HBM pricing will be significantly higher than in 2026, and full-year capacity is sold out."
-    },
-    {
-      "id": "mkt:01a2861f-dce2-7449-b9ef-4eca4df8236b",
-      "time": "2026-12-18 06:29:24",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "Chip Wars",
-        "MU.O",
-        "Impact bearish"
-      ],
-      "text": "Micron CEO: Export controls, data center regulations and weak consumer demand are expected to reduce the industry's total addressable market by a single-digit percentage in 2027-28."
-    },
-    {
-      "id": "mkt:01a2861f-0d92-7449-b9ef-47387c537ec0",
-      "time": "2026-12-18 06:28:31",
-      "tags": [
-        "MKT News",
-        "NVO.N",
-        "Impact mixed"
-      ],
-      "text": "Novo Nordisk: GLEMWAY promotional pricing starts at $149 for a one-time fill of either the 0.25 mg/0.25 mg or 0.5 mg/0.5 mg dose; all subsequent doses cost $299."
-    },
-    {
-      "id": "5288376",
-      "time": "2026-12-18 06:28:26",
-      "tags": [
-        "公司"
-      ],
-      "text": "美光科技執行長： 出口管制、資料中心監管規則以及消費端需求走弱，將造成 2027 年、2028 年行業整體潛在市場規模需求出現個位數比例的縮減。"
-    },
-    {
-      "id": "mkt:01a2861e-9842-7449-b9ef-3e726c43c866",
-      "time": "2026-12-18 06:28:01",
-      "tags": [
-        "MKT News",
-        "NVO.N",
-        "Impact bullish",
-        "LLY.N",
-        "Impact bearish"
-      ],
-      "text": "【FDA approves Novo Nordisk’s next-generation weight-loss injection Glemway】Novo Nordisk (NVO.N) won U.S. FDA approval to market Glemway, its next-generation weight-loss injection, offering patients seeking greater weight loss than with blockbuster Wegovy a new option. The approval, announced Thursday, advances a key business launch for the coming year. Novo Nordisk will compete with Lilly’s Zepbound while seeking to limit cannibalization of Wegovy sales."
-    },
-    {
-      "id": "5288375",
-      "time": "2026-12-18 06:27:47",
-      "tags": [
-        "公司"
-      ],
-      "text": "【市場震盪不改中長期價值，部分頭部私募持倉不動】近日，萬華化學回購相關公告顯示，截至12月14日，高毅曉峰鴻遠集合資金信託計劃位列該公司第十大流通股股東，持股數量相較於三季度末保持不變。同樣，思特威回購公告也顯示，截至12月11日，裘國根執掌的重陽戰略投資旗下產品持有該公司755.4萬股，相較於10月12日持股數量不變。在部分業內人士看來，儘管地緣政治擾動、海外流動性收緊與交易結構再平衡帶來短期波動，但不少企業的盈利修復仍在逐步兌現，疊加政策積極訊號的持續釋放，A股結構性機會豐富。（上證報）"
-    },
-    {
-      "id": "5288374",
-      "time": "2026-12-18 06:27:12",
-      "tags": [
-        "其他"
-      ],
-      "text": "諾和諾德就 Glemway 推出優惠方案：0.25 mg/0.25 mg 或 0.5 mg/0.5 mg 規格首針售價 149 美元，之後所有規格定價為 299 美元。"
     }
   ]
 }
