@@ -1,7 +1,113 @@
 {
-  "updated": "2026-12-24 11:44:16",
-  "count": 10088,
+  "updated": "2026-12-24 11:47:56",
+  "count": 10098,
   "items": [
+    {
+      "id": "mkt:01a2a629-27cc-7ccf-8655-a7c2f8468349",
+      "time": "2026-12-24 11:47:24",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bullish"
+      ],
+      "text": "Business sentiment among small and regional firms has improved on strong demand for AI-related products, Bank of Japan Governor Kazuo Ueda says."
+    },
+    {
+      "id": "mkt:01a2a628-d8ca-7ccf-8655-99690c8ab3df",
+      "time": "2026-12-24 11:47:04",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "Market Regions",
+        "Japan & APAC",
+        "US10Y",
+        "Impact bullish",
+        "USDJPY",
+        "Impact mixed"
+      ],
+      "text": "【Japan investors cut overseas bond holdings by most in three months as U.S. rate outlook shifts】Japanese investors sold overseas long-term bonds at the fastest pace in three months in the week ended Dec. 19, lifting this year's net sales to their highest since 2022. Expectations of further U.S. rate hikes and rising domestic bond yields curbed demand for overseas debt. Investors net sold ¥1.36 trillion ($8.4 billion) of overseas long-term bonds, the most since the week ended Sept. 19, while buying ¥144.6 billion of short-term overseas bonds, Ministry of Finance data showed. Net sales of overseas bonds so far this year reached ¥5.88 trillion, reinforcing expectations that Japanese investors will shift funds into domestic assets."
+    },
+    {
+      "id": "5300279",
+      "time": "2026-12-24 11:46:21",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行行長植田和男：人工智慧需求正向周邊行業擴散。"
+    },
+    {
+      "id": "mkt:01a2a627-ea34-7ccf-8655-95c0824bffa7",
+      "time": "2026-12-24 11:46:03",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Beijing expects 191,000 cross-border passenger trips during 2027 New Year holiday】Beijing expects 191,000 inbound and outbound passenger trips from Jan. 1-3, 2027, including 138,000 at Capital International Airport and 53,000 at Daxing International Airport."
+    },
+    {
+      "id": "mkt:01a2a627-cfeb-7ccf-8655-8dd945626b7f",
+      "time": "2026-12-24 11:45:55",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bullish"
+      ],
+      "text": "Bank of Japan Governor Kazuo Ueda said Japan’s economy has recovered moderately. Strong global demand for AI is supporting Japanese exports and corporate profits."
+    },
+    {
+      "id": "5300278",
+      "time": "2026-12-24 11:45:46",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行行長植田和男表示，人工智慧需求持續上升，正在影響日本出口和收益。"
+    },
+    {
+      "id": "5300277",
+      "time": "2026-12-24 11:45:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2027年元旦假期北京口岸出入境客流預計19.1萬人次】從北京邊檢總站瞭解到，2027年元旦假期（1月1日至3日），北京口岸出入境人員總流量預計19.1萬人次。其中首都機場口岸預計出入境人員數量為13.8萬人次；大興機場口岸預計出入境人員數量為5.3萬人次。"
+    },
+    {
+      "id": "5300276",
+      "time": "2026-12-24 11:45:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【劉強東父母被曝冬至現身京東食堂，為員工煮餃子】據媒體報道，12月22日冬至當天，劉強東的父母現身京東公司食堂後廚，親手為員工煮餃子，這一幕被現場人員拍下，引發網友關注。網友拍攝的圖片中，兩位老人衣著樸素，身穿圍裙，在食堂裡忙前忙後。而在此之前，京東員工在京東宿遷食堂曾多次偶遇劉強東的父母。據網友透露，二老一個摘韭菜、一個煮餃子，都忙得不亦樂乎。有人來合影，劉強東媽媽也是來者不拒，為人低調、隨和。（新浪科技）"
+    },
+    {
+      "id": "5300275",
+      "time": "2026-12-24 11:44:47",
+      "tags": [
+        "市場",
+        "原創"
+      ],
+      "text": "【12月24日午間漲停分析】創業板指衝高回落半日微漲0.10%，人形機器人概念股全線爆發。粵宏遠A6連板，一圖看懂>>"
+    },
+    {
+      "id": "5300274",
+      "time": "2026-12-24 11:44:01",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "日本央行行長植田和男：日本經濟已溫和復甦。"
+    },
     {
       "id": "5300273",
       "time": "2026-12-24 11:43:37",
