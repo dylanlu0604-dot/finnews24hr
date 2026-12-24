@@ -1,7 +1,26 @@
 {
   "date": "2026-12-25",
-  "count": 52,
+  "count": 54,
   "items": [
+    {
+      "id": "5301424",
+      "time": "2026-12-25 01:06:30",
+      "tags": [
+        "其他"
+      ],
+      "text": "科威特軍方稱正在應對敵方無人機襲擊。"
+    },
+    {
+      "id": "mkt:01a2a904-74f3-7dd3-b289-df3e7e62a8cf",
+      "time": "2026-12-25 01:06:10",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Kuwait's military says it is responding to an enemy drone attack."
+    },
     {
       "id": "5301423",
       "time": "2026-12-25 01:01:31",
