@@ -1,7 +1,110 @@
 {
-  "updated": "2026-12-24 11:04:09",
-  "count": 10046,
+  "updated": "2026-12-24 11:07:49",
+  "count": 10056,
   "items": [
+    {
+      "id": "5300233",
+      "time": "2026-12-24 11:07:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "【上海市出租汽車行業協會與高德打車釋出“上海計程車”叫車入口】上海市出租汽車暨汽車租賃行業協會與高德打車共同釋出“上海計程車”，將由上海市出租汽車暨汽車租賃行業協會牽頭，聯合強生、錦江、大眾、銀建等骨幹計程車企業和藍色聯盟、法蘭紅企業共同推進；作為聚合平臺，高德打車為“上海計程車”設定了獨立的叫車入口，彙集上海多家計程車企業的線上服務。參與專案的計程車司機可根據自身需要，自主切換打表計價和線上計價兩種模式。"
+    },
+    {
+      "id": "mkt:01a2a604-2647-7ccf-8655-5b9a5363a983",
+      "time": "2026-12-24 11:06:59",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China",
+        "SZSE Component",
+        "Impact bullish"
+      ],
+      "text": "【Guangdong targets AI adoption at all above-designated-size industrial firms by end-2028】Guangdong aims for full digital transformation at all above-designated-size industrial firms by end-2027 and AI adoption across all such firms by end-2028, a provincial government briefing said on Dec. 24."
+    },
+    {
+      "id": "5300232",
+      "time": "2026-12-24 11:06:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廣東：到2028年底規上工業企業實現AI應用全覆蓋】12月24日，廣東省新聞辦舉行《關於加快推進傳統製造業最佳化升級的意見》新聞釋出會。會上透露，全省規模以上工業企業到2027年底實現數字化轉型全覆蓋，到2028年底實現人工智慧應用全覆蓋。"
+    },
+    {
+      "id": "mkt:01a2a603-e009-7ccf-8655-50f21a21d7b0",
+      "time": "2026-12-24 11:06:41",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China-developed human metabolic chamber cluster begins operation】A cluster of four China-developed human energy metabolism chambers has begun operation at the Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences, supporting basic metabolism research, clinical translation and studies on chronic metabolic disease prevention."
+    },
+    {
+      "id": "mkt:01a2a602-dfef-7ccf-8655-4fdf84a43435",
+      "time": "2026-12-24 11:05:35",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China's installed power generation capacity stood at 4,203.22 GW through November, up from 4,160.93 GW previously."
+    },
+    {
+      "id": "mkt:01a2a602-cb8c-7ccf-8655-41a0cf96667c",
+      "time": "2026-12-24 11:05:30",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "China | Installed Power Capacity (Year-to-Date) (Nov) | actual 4203220000M | previous 4160930000M"
+    },
+    {
+      "id": "mkt:01a2a602-b1fe-7ccf-8655-3caade6e33f1",
+      "time": "2026-12-24 11:05:23",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China's installed power generation capacity rose 10.8% YoY in January-November, versus 10.9% previously."
+    },
+    {
+      "id": "mkt:01a2a602-9998-7ccf-8655-35aefde60d0a",
+      "time": "2026-12-24 11:05:17",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "China | Installed Power Capacity (Year-to-Date) (YoY) (Nov) | actual 10.8% | previous 10.9%"
+    },
+    {
+      "id": "5300231",
+      "time": "2026-12-24 11:04:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "惠譽：澳大利亞房價下跌不太可能影響擔保債券。"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612243963203487",
+      "time": "2026-12-24 11:03:24",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【國家能源局：截至11月底全國累計發電裝機容量42.0億千瓦 同比增長10.8%】國家能源局12月24日釋出1-11月份全國電力統計資料。截至11月底，全國累計發電裝機容量42.0億千瓦，同比增長10.8%。其中，太陽能發電裝機容量13.4億千瓦，同比增長15.7%；風電裝機容量7.2億千瓦，同比增長20.0%。1-11月份，全國發電裝置累計平均利用2633小時，比上年同期降低224小時。"
+    },
     {
       "id": "5300228",
       "time": "2026-12-24 11:02:30",

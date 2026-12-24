@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-24 11:04:13",
+  "updated": "2026-12-24 11:07:55",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
-  "count": 278,
+  "count": 280,
   "history_summary": {
     "cached": 278,
-    "fetched": 0,
+    "fetched": 2,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -18,7 +18,7 @@
       "interval": "this_week",
       "label": "本週",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-      "count": 152,
+      "count": 154,
       "dates": [
         {
           "date": "2026-12-21",
@@ -6942,8 +6942,124 @@
         },
         {
           "date": "2026-12-24",
-          "count": 20,
+          "count": 22,
           "events": [
+            {
+              "id": "capital:1185420",
+              "fid": "1185420",
+              "interval": "this_week",
+              "date": "2026-12-24",
+              "time": "00:00",
+              "datetime": "2026-12-24 00:00:00",
+              "display_time": "12/24 00:00",
+              "country": "中國",
+              "title": "中國11月本年迄今全國發電裝機容量(萬千瓦)",
+              "importance": 2,
+              "previous": "416093",
+              "forecast": "--",
+              "actual": "420322",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1185420",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "11/25",
+                  "actual": "416093",
+                  "forecast": "-",
+                  "previous": "413214"
+                },
+                {
+                  "date": "10/26",
+                  "actual": "413214",
+                  "forecast": "-",
+                  "previous": "410302"
+                },
+                {
+                  "date": "09/24",
+                  "actual": "410302",
+                  "forecast": "-",
+                  "previous": "407820"
+                },
+                {
+                  "date": "08/25",
+                  "actual": "407820",
+                  "forecast": "-",
+                  "previous": "404252"
+                },
+                {
+                  "date": "07/22",
+                  "actual": "404252",
+                  "forecast": "-",
+                  "previous": "400745"
+                },
+                {
+                  "date": "06/25",
+                  "actual": "400745",
+                  "forecast": "-",
+                  "previous": "398547"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-24 11:07:53"
+            },
+            {
+              "id": "capital:1185421",
+              "fid": "1185421",
+              "interval": "this_week",
+              "date": "2026-12-24",
+              "time": "00:00",
+              "datetime": "2026-12-24 00:00:00",
+              "display_time": "12/24 00:00",
+              "country": "中國",
+              "title": "中國11月本年迄今全國發電裝機容量年率",
+              "importance": 2,
+              "previous": "10.9 %",
+              "forecast": "-- %",
+              "actual": "10.8 %",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1185421",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "11/25",
+                  "actual": "10.9",
+                  "forecast": "-",
+                  "previous": "11.2"
+                },
+                {
+                  "date": "10/26",
+                  "actual": "11.2",
+                  "forecast": "-",
+                  "previous": "11.1"
+                },
+                {
+                  "date": "09/24",
+                  "actual": "11.1",
+                  "forecast": "-",
+                  "previous": "11"
+                },
+                {
+                  "date": "08/25",
+                  "actual": "11",
+                  "forecast": "-",
+                  "previous": "10.8"
+                },
+                {
+                  "date": "07/22",
+                  "actual": "10.8",
+                  "forecast": "-",
+                  "previous": "11"
+                },
+                {
+                  "date": "06/25",
+                  "actual": "11",
+                  "forecast": "-",
+                  "previous": "14.2"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-24 11:07:53"
+            },
             {
               "id": "capital:1190674",
               "fid": "1190674",
@@ -23093,6 +23209,122 @@
       ],
       "history_status": "cached",
       "history_checked_at": "2026-12-13 10:28:24"
+    },
+    {
+      "id": "capital:1185420",
+      "fid": "1185420",
+      "interval": "this_week",
+      "date": "2026-12-24",
+      "time": "00:00",
+      "datetime": "2026-12-24 00:00:00",
+      "display_time": "12/24 00:00",
+      "country": "中國",
+      "title": "中國11月本年迄今全國發電裝機容量(萬千瓦)",
+      "importance": 2,
+      "previous": "416093",
+      "forecast": "--",
+      "actual": "420322",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1185420",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "11/25",
+          "actual": "416093",
+          "forecast": "-",
+          "previous": "413214"
+        },
+        {
+          "date": "10/26",
+          "actual": "413214",
+          "forecast": "-",
+          "previous": "410302"
+        },
+        {
+          "date": "09/24",
+          "actual": "410302",
+          "forecast": "-",
+          "previous": "407820"
+        },
+        {
+          "date": "08/25",
+          "actual": "407820",
+          "forecast": "-",
+          "previous": "404252"
+        },
+        {
+          "date": "07/22",
+          "actual": "404252",
+          "forecast": "-",
+          "previous": "400745"
+        },
+        {
+          "date": "06/25",
+          "actual": "400745",
+          "forecast": "-",
+          "previous": "398547"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-24 11:07:53"
+    },
+    {
+      "id": "capital:1185421",
+      "fid": "1185421",
+      "interval": "this_week",
+      "date": "2026-12-24",
+      "time": "00:00",
+      "datetime": "2026-12-24 00:00:00",
+      "display_time": "12/24 00:00",
+      "country": "中國",
+      "title": "中國11月本年迄今全國發電裝機容量年率",
+      "importance": 2,
+      "previous": "10.9 %",
+      "forecast": "-- %",
+      "actual": "10.8 %",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1185421",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "11/25",
+          "actual": "10.9",
+          "forecast": "-",
+          "previous": "11.2"
+        },
+        {
+          "date": "10/26",
+          "actual": "11.2",
+          "forecast": "-",
+          "previous": "11.1"
+        },
+        {
+          "date": "09/24",
+          "actual": "11.1",
+          "forecast": "-",
+          "previous": "11"
+        },
+        {
+          "date": "08/25",
+          "actual": "11",
+          "forecast": "-",
+          "previous": "10.8"
+        },
+        {
+          "date": "07/22",
+          "actual": "10.8",
+          "forecast": "-",
+          "previous": "11"
+        },
+        {
+          "date": "06/25",
+          "actual": "11",
+          "forecast": "-",
+          "previous": "14.2"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-24 11:07:53"
     },
     {
       "id": "capital:1190674",
