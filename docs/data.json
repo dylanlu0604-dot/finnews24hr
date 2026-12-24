@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-25 06:00:42",
-  "count": 9504,
+  "updated": "2026-12-25 06:04:29",
+  "count": 9500,
   "items": [
+    {
+      "id": "5301524",
+      "time": "2026-12-25 06:03:03",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "訊息人士稱，印度稅務部門傳喚三星西南亞區執行長及其他人員。"
+    },
     {
       "id": "mkt:01a2aa0a-94d4-7dd3-b28b-78b467183ed3",
       "time": "2026-12-25 05:52:29",
@@ -84669,48 +84678,6 @@
         "The Trump Trade"
       ],
       "text": "【Trump administration proposes repealing nuclear radiation-protection rule】The DOE on Thursday proposed phasing out a 1994 rule requiring radiation exposure to be kept as low as reasonably achievable, which protects workers on nuclear energy and weapons projects. The move is part of the Trump administration’s broader push to ease regulation and expand nuclear power. Energy Minister Chris Wright said the rule created policy uncertainty and unclear standards for nuclear development, weapons programs and Cold War-era sites. He told Refinitiv the industry had been hampered for 40 years by uncertainty over approvals and regulatory requirements."
-    },
-    {
-      "id": "em:qqyh_mlc:202612183958350048",
-      "time": "2026-12-18 06:03:49",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "【週五你需要知道的隔夜全球要聞：美股大漲 英偉達單日市值增加3520億美元 美光科技將回購計劃擴大360億美元 特朗普重申美聯儲應該降息】1、美聯儲哈馬克表示，2027年還需再加息幾次，以遏制持續高企的通脹；2、美聯儲古爾斯比表示，加息步伐取決於通脹降溫速度，預計明年可能至少再加息兩次；3、特朗普重申美聯儲應降低利率表示，美國應該擁有最低的利率。"
-    },
-    {
-      "id": "mkt:01a28608-1cad-7449-b9ef-1699dabc3168",
-      "time": "2026-12-18 06:03:28",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Saudi Civil Defense issues alert over potential danger in the Najran region."
-    },
-    {
-      "id": "5288363",
-      "time": "2026-12-18 06:03:17",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特民防部門釋出納季蘭地區潛在危險預警。"
-    },
-    {
-      "id": "5288361",
-      "time": "2026-12-18 06:02:38",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "【美聯儲明年1月加息25個基點的機率為87.3%】據CME“美聯儲觀察”：美聯儲明年1月維持利率不變的機率為12.7%，加息25個基點的機率為87.3%。美聯儲到明年3月維持利率不變的機率為3.6%，累計加息25個基點的機率為33.6%，累計加息50個基點的機率為62.8%。"
-    },
-    {
-      "id": "5288360",
-      "time": "2026-12-18 06:01:25",
-      "tags": [
-        "其他"
-      ],
-      "text": "澳大利亞審慎監管局（APRA）釋出2026年銀行業壓力測試報告：澳大利亞銀行業系統仍然具有韌性。"
     }
   ]
 }
