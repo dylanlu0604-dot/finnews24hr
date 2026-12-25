@@ -1,7 +1,25 @@
 {
   "date": "2026-12-26",
-  "count": 74,
+  "count": 76,
   "items": [
+    {
+      "id": "mkt:01a2af29-4548-7dd3-b295-60ce521b1a93",
+      "time": "2026-12-26 05:44:06",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Germany culls about 250,000 poultry after bird flu outbreak】Germany culled about 250,000 poultry at a large broiler farm in Mecklenburg-Western Pomerania on Dec. 25 after H5N1 highly pathogenic avian influenza was detected. Authorities established protection and surveillance zones around the farm, east of Neubrandenburg."
+    },
+    {
+      "id": "5303305",
+      "time": "2026-12-26 05:41:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "【德國梅前州暴發禽流感 撲殺約25萬隻家禽】當地時間12月25日，總檯記者獲悉，由於暴發禽流感疫情，德國東北部梅克倫堡-前波美拉尼亞州（梅前州）的一家大型肉雞養殖場撲殺約25萬隻家禽。涉事養殖場位於梅前州新勃蘭登堡以東，在檢測出H5N1型高致病性禽流感病毒後，有關部門已在該養殖場周邊設立了保護區和監測區。按照計劃，12月23日已撲殺約6萬隻家禽，24日再次撲殺約19萬隻。德國聯邦動物健康研究所弗里德里希·勒夫勒研究院（FLI）曾在12月9日釋出的一份風險評估報告中表示，預計12月份在家禽和野生鳥類中檢測到高致病性H5型禽流感病毒的病例將進一步增加。（央視新聞）"
+    },
     {
       "id": "mkt:01a2af1f-49b1-7dd3-b295-5c47f42a3c43",
       "time": "2026-12-26 05:33:12",
