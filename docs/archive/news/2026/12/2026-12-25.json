@@ -1,7 +1,78 @@
 {
   "date": "2026-12-25",
-  "count": 640,
+  "count": 647,
   "items": [
+    {
+      "id": "mkt:01a2ab22-d045-7dd3-b28e-c0f6267b2ecd",
+      "time": "2026-12-25 10:58:34",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "300340.SZ",
+        "Impact bullish",
+        "002882.SZ",
+        "603906.SS"
+      ],
+      "text": "A-share solid-state battery stocks rose again intraday, with Keheng Co. hitting the 20% daily limit. Jinlongyu and Longpan Technology also hit their daily limits earlier, while Veken Technology, Xiamen Tungsten New Energy, Shengyang, Nako, and Ningxin New Materials advanced."
+    },
+    {
+      "id": "5301863",
+      "time": "2026-12-25 10:58:14",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【固態電池概念再度拉昇 科恆股份20cm漲停】固態電池概念盤中再度拉昇，科恆股份20cm漲停，此前金龍羽、龍蟠科技漲停，維科技術、廈鎢新能、聖陽股份、納科諾爾、寧新新材等跟漲。"
+    },
+    {
+      "id": "mkt:01a2ab21-ca99-7dd3-b28e-b98816ccb42a",
+      "time": "2026-12-25 10:57:27",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "SZSE Component",
+        "Impact bearish",
+        "SSE Composite"
+      ],
+      "text": "The ChiNext Index and Shenzhen Composite Index fell more than 1%, while the Shanghai Composite slipped 0.34%. Film and cinema, physical AI and robotics stocks led losses."
+    },
+    {
+      "id": "mkt:01a2ab21-93b0-7dd3-b28e-b3abc70cca7f",
+      "time": "2026-12-25 10:57:13",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Japanese Prime Minister Sanae Takaichi: The second supplementary budget will not require new bond issuance."
+    },
+    {
+      "id": "5301862",
+      "time": "2026-12-25 10:57:12",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【GENMA獲印尼客戶4臺門座機及4臺料斗訂單】12月25日，據潤邦股份訊息，近日，GENMA成功獲得印尼WIKA公司4臺四連桿門座機及4臺料斗訂單。該批裝置將服務於業主位於蘇拉威西的配套碼頭，專案整體週期為12個月，計劃於2027年底完成交付。"
+    },
+    {
+      "id": "5301861",
+      "time": "2026-12-25 10:56:38",
+      "tags": [
+        "公司"
+      ],
+      "text": "【武漢天源在雲南西疇成立風力發電子公司】企查查APP顯示，近日，西疇昌源風力發電有限公司成立，經營範圍包含：供電業務；發電業務、輸電業務、供（配）電業務；風力發電技術服務等。企查查股權穿透顯示，該公司由武漢天源全資持股。"
+    },
+    {
+      "id": "5301860",
+      "time": "2026-12-25 10:54:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本經濟產業大臣赤澤亮正表示，Sakana AI被選為物理AI研發運營方。"
+    },
     {
       "id": "5301859",
       "time": "2026-12-25 10:54:35",
