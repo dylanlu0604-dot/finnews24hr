@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-26",
+  "count": 3,
+  "items": [
+    {
+      "id": "mkt:01a2adf0-b0e5-7dd3-b294-71b76f121e42",
+      "time": "2026-12-26 00:02:41",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "UKMTO: A tanker was struck by a projectile, sparking a fire; crew are safe."
+    },
+    {
+      "id": "mkt:01a2adf0-944d-7dd3-b294-6b4a74929c9f",
+      "time": "2026-12-26 00:02:34",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "UKMTO reports an incident 66 nautical miles northeast of Jubail, Saudi Arabia."
+    },
+    {
+      "id": "5302898",
+      "time": "2026-12-26 00:02:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯外貿銀行：增發股票總額達3749億盧布。"
+    }
+  ]
+}
