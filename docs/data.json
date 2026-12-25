@@ -1,7 +1,456 @@
 {
-  "updated": "2026-12-26 01:20:06",
-  "count": 9138,
+  "updated": "2026-12-26 05:22:14",
+  "count": 8909,
   "items": [
+    {
+      "id": "5303201",
+      "time": "2026-12-26 05:15:32",
+      "tags": [
+        "市場"
+      ],
+      "text": "富時A50期指連續夜盤收漲0.06%，報12691點。"
+    },
+    {
+      "id": "5303196",
+      "time": "2026-12-26 05:12:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "【據悉美國藉助巴基斯坦與塔利班建立秘密溝通渠道】據Axios援引訊息人士透露，今年4月，美國與伊朗在伊斯蘭堡舉行和平談判期間，美國中東問題特使威特科夫曾會見巴基斯坦特使烏默爾·法魯克。法魯克是巴基斯坦陸軍參謀長、陸軍元帥阿西姆·穆尼爾的親信。幾個月前，威特科夫曾請求法魯克協助處理阿富汗商人哈比比案件。同年秋季，法魯克在威特科夫與塔利班領導層之間建立了一條秘密溝通渠道。自10月以來，法魯克至少三次在塔利班情報官員與白宮官員之間傳遞書面資訊。這為另外兩名仍被阿富汗拘押的美國人爭取獲釋創造了溝通渠道，反映出巴基斯坦在美國與塔利班之間的外交協調作用有所擴大。"
+    },
+    {
+      "id": "mkt:01a2af0c-6738-7dd3-b295-539e44fd1539",
+      "time": "2026-12-26 05:12:34",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. reportedly used Pakistan to establish secret channel with Taliban】The U.S. established a secret channel to the Taliban through Pakistan, Axios reported, citing sources. In April, during U.S.-Iran peace talks in Islamabad, U.S. Middle East envoy Steve Witkoff met Pakistani envoy Umer Farooq, a close aide to army chief Asim Munir. Witkoff had earlier asked Farooq to help with the case of Afghan businessman Habibi. Farooq later facilitated at least three exchanges of written messages between Taliban intelligence officials and White House officials since October, opening a channel aimed at securing the release of two other Americans still detained in Afghanistan and expanding Pakistan’s role in U.S.-Taliban diplomacy."
+    },
+    {
+      "id": "mkt:01a2af05-39e8-7dd3-b295-481f4c58f616",
+      "time": "2026-12-26 05:04:44",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "Al Jazeera reports that Qatar’s Foreign Ministry has written to the United Nations and Security Council over Iran’s attack on the Qatari gas carrier Al Shamal, demanding that Iran immediately halt all hostile actions against neighboring countries."
+    },
+    {
+      "id": "5303166",
+      "time": "2026-12-26 05:01:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱兩艘油輪在霍爾木茲海峽以東海域起火】伊朗軍隊海軍稱當天21時40分至22時45分之間，兩艘油輪在霍爾木茲海峽以東海域起火。伊朗海軍強調，維護霍爾木茲海峽的海上安全、遵守既定法規與指令，是一項不可推卸的責任。伊朗軍方敦促各船隻避免進入禁航區，並確保其航線與武裝部隊保持協調，同時符合相關法規要求。（央視新聞）"
+    },
+    {
+      "id": "5303165",
+      "time": "2026-12-26 04:57:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊拉克民兵武裝稱對美軍駐科威特基地發動襲擊】當地時間25日，伊拉克民兵武裝“伊斯蘭抵抗組織”發表宣告稱，為回應美軍近期從科威特境內軍事基地針對伊拉克實施的侵略行為，該組織24日對位於科威特的美軍基地發動了襲擊。科威特外交部當天早些時候表示，24日晚針對科威特境內的無人機襲擊由伊拉克境內民兵組織發動，科方予以譴責，並保留自衛權。（央視）"
+    },
+    {
+      "id": "mkt:01a2aefe-9a80-7dd3-b295-47176f273037",
+      "time": "2026-12-26 04:57:30",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "【Iraqi militia group says it attacked U.S. base in Kuwait】The Islamic Resistance in Iraq said it attacked a U.S. military base in Kuwait on June 24 in response to what it called recent U.S. aggression against Iraq from bases in Kuwait. Kuwait’s Foreign Ministry said earlier that day that Iraqi militias carried out a drone attack in Kuwait on the evening of June 24, condemned the attack and reserved the right to defend itself."
+    },
+    {
+      "id": "mkt:01a2aefc-89bd-7dd3-b295-3eb6d1555491",
+      "time": "2026-12-26 04:55:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish",
+        "DAX",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "【Finland says Russian military aircraft suspected of violating its airspace】Finland’s Defence Ministry said a Russian military aircraft was suspected of violating Finnish airspace near Porvoo on the evening of Dec. 25. Defence Minister Antti Häkkänen said the incident was being taken seriously and an investigation had begun. The Finnish Border Guard is investigating; Russia has not commented."
+    },
+    {
+      "id": "5303164",
+      "time": "2026-12-26 04:53:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "【芬蘭稱一俄羅斯軍機涉嫌侵犯芬領空】當地時間12月25日，芬蘭國防部通報稱，當日晚間，一架俄羅斯武裝部隊飛機涉嫌在波羅的海波爾沃附近侵犯了芬蘭領空。據芬蘭國防部長海凱寧稱，芬蘭對此次涉嫌的領空侵犯事件予以高度重視，並已立即展開調查。他還表示，芬蘭邊防部門負責調查此次涉嫌的領空侵犯事件，並負責該事件後續資訊的釋出。目前，俄羅斯方面對此暫無回應。（央視新聞）"
+    },
+    {
+      "id": "5303161",
+      "time": "2026-12-26 04:48:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗Press TV報道，伊朗稱又有兩艘油輪在霍爾木茲海峽附近觸雷。"
+    },
+    {
+      "id": "5303122",
+      "time": "2026-12-26 04:37:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "【伊拉克軍方查獲74枚“伊斯蘭國”遺留火箭彈】伊拉克國防部發言人葉海亞·拉蘇爾25日發表宣告說，伊軍方在北部薩拉赫丁省查獲一處極端組織“伊斯蘭國”遺留的武器彈藥庫，共收繳74枚火箭彈。（新華社）"
+    },
+    {
+      "id": "mkt:01a2aeeb-dfcf-7dd3-b295-32d3b94e1f14",
+      "time": "2026-12-26 04:37:02",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iraqi military seizes 74 rockets left by Islamic State】Iraqi forces seized 74 rockets from an Islamic State weapons cache in northern Salah al-Din province, Defense Ministry spokesman Yahya Rasool said on the 25th."
+    },
+    {
+      "id": "mkt:01a2aee9-604b-7dd3-b295-29b72d7385d5",
+      "time": "2026-12-26 04:34:19",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Finland’s Defence Ministry said a Russian military aircraft may have violated Finnish airspace over the Gulf of Finland on Friday."
+    },
+    {
+      "id": "mkt:01a2aee8-dd7b-7dd3-b295-2055788d4a89",
+      "time": "2026-12-26 04:33:45",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "NVIDIA",
+        "NVDA.O",
+        "Impact bullish"
+      ],
+      "text": "【Musk: SpaceX AI training efficiency has significant room to improve】SpaceX founder Elon Musk said the company can train a 3.6-trln-parameter model on 220,000 NVIDIA GB300 GPUs in 20 days using about 130 tln tokens. An Epoch AI researcher estimated the compute required at several times that of Microsoft’s MAI-Base-2 model; Musk later raised his estimate. Training currently uses BF16 as its lowest compute precision. NVFP4 quantization and improvements to NVLink and Ethernet could further cut training time. Compute capacity is relatively ample, while inter-GPU communication, network bandwidth and fault handling in large clusters remain key bottlenecks. SpaceX’s Starlink team applied satellite-network optimization techniques to the AI training network, addressing unstable connections and packet overhead."
+    },
+    {
+      "id": "5303101",
+      "time": "2026-12-26 04:32:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "芬蘭國防部稱，俄羅斯軍用飛機疑似於週五在芬蘭灣上空侵犯芬蘭領空。"
+    },
+    {
+      "id": "mkt:01a2aecc-9a13-7dd3-b295-1fe6ec40bfe7",
+      "time": "2026-12-26 04:02:53",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "TASNIM NEWS reported that Iran’s Revolutionary Guard said two oil tankers operating in violation of regulations with their navigation systems switched off struck sea mines and caught fire in the eastern Strait of Hormuz."
+    },
+    {
+      "id": "mkt:01a2aecb-6c7d-7dd3-b295-10e2514e1028",
+      "time": "2026-12-26 04:01:36",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Nikkei reports that Japan plans to invest 600 bln yen ($3.71 bln) in public and private funds by fiscal 2037 to restart domestic LNG carrier construction and strengthen energy security."
+    },
+    {
+      "id": "5302981",
+      "time": "2026-12-26 03:57:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本內閣週五獲批的一項增長戰略方案顯示，日本目標到 2037 財年合計撬動 6000 億日元（約 37.1 億美元）的公私資金，重啟國內液化天然氣（LNG）運輸船建造業務。"
+    },
+    {
+      "id": "mkt:01a2aeb3-6913-7dd3-b295-0fc75cd3b535",
+      "time": "2026-12-26 03:35:22",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Iraq's Kataib Hezbollah said it attacked a U.S. military base in Kuwait on Thursday."
+    },
+    {
+      "id": "5302929",
+      "time": "2026-12-26 03:34:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克真主黨旅：該組織週四襲擊了位於科威特的一處美軍基地。"
+    },
+    {
+      "id": "mkt:01a2aeaf-3111-7dd3-b295-01eac4c576cb",
+      "time": "2026-12-26 03:30:46",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Serbian presidential contender says Russia should not be blamed prematurely for blast】Serbian presidential frontrunner Radomir Sajcic said the cause of a deadly explosion at an arms plant near Belgrade remains unknown and it would be irresponsible to blame Russia before the investigation is complete. Media reports said U.S. intelligence agencies had concluded that Russia's military intelligence agency, the GRU, orchestrated the blast; Moscow denied involvement. Sajcic said any confirmed foreign involvement would severely damage Serbia's relations with the country responsible."
+    },
+    {
+      "id": "mkt:01a2aea8-8684-7dd3-b294-fa07b2ca1586",
+      "time": "2026-12-26 03:23:29",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Three-vehicle crash in Ghana kills 10, injures about 50】At least 10 people were killed and about 50 injured in a three-vehicle crash in Ghana’s Bono East Region on the 25th, Ghanaian media reported."
+    },
+    {
+      "id": "5302928",
+      "time": "2026-12-26 03:21:11",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【蘇州累計進出口超4萬億元 AI成核心拉動力】海關總署資料顯示，今年前11個月，我國貨物貿易進出口總值49.8萬億元，同比增長20.8%。其中蘇州累計進出口4.01萬億元，同比增長57.5%，增速遠超全國平均水平，接連跨過3萬億元、4萬億元兩個臺階。蘇州海關資料進一步顯示，前11個月全市高新技術產品進出口2.74萬億元，增長103.3%，其中電子技術產品進出口增長1.7倍。拉動這輪躍升的核心力量，正是人工智慧。蘇州市發改委副主任何寧介紹，在AI產業鏈上，蘇州從晶片到光模組、PCB，再到配套零部件和伺服器整機，都有較大體量規模。蘇州工業企業超過16萬家，覆蓋製造業35個大類、176箇中類、515個小類，齊全的門類與密集的產線，為AI落地提供了場景和資料優勢。(央視新聞)"
+    },
+    {
+      "id": "5302927",
+      "time": "2026-12-26 03:21:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "【迦納發生三車相撞事故致10死約50傷】據迦納媒體25日報道，迦納中部博諾東省當日發生一起三車相撞事故，造成至少10人死亡、約50人受傷。一名地方官員證實，一輛客運巴士從迦納第二大城市庫馬西駛往上東省，途中與一輛迎面駛來的貨車和一輛同向行駛的長型卡車相撞。該官員說，傷者已被送往醫院接受救治。據目擊者稱，三車相撞或因長型卡車司機危險超車引發。迦納警方和消防部門人員已趕赴現場，救援被困乘客並對事故原因展開調查。因違規駕駛和路況車況不佳等原因，迦納交通事故頻發。12月16日，迦納東部省一輛載有至少36人的卡車據信因剎車失靈而墜入山谷，造成至少18人死亡、10人受傷。(新華社)"
+    },
+    {
+      "id": "5302926",
+      "time": "2026-12-26 03:19:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "援引伊朗伊斯蘭革命衛隊發言人：伊朗誓言，若戰爭重啟，將摧毀美國人工智慧基礎設施。"
+    },
+    {
+      "id": "mkt:01a2aea4-2cf8-7dd3-b294-f024571f0511",
+      "time": "2026-12-26 03:18:44",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "【Iran war forces flight diversions, global airlines’ annual fuel bill seen hitting record】Iran war risks in Middle East airspace have forced airlines to reroute. From March through October, flights to or through the Persian Gulf added a combined 46 million miles, with some rerouted over Afghanistan. Longer routes and higher fuel prices are driving up operating costs. IATA forecasts global airline fuel spending will reach a record $438 bln in 2027, up 18% YoY. Airspace disruptions are also affecting Europe-Asia routes, while some European carriers are adding India services to capture connecting traffic."
+    },
+    {
+      "id": "5302925",
+      "time": "2026-12-26 03:11:42",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【伊朗戰爭迫使航司繞飛，行業年度燃油賬單激增1200億美元】報道稱，為避開衝突區域，航空公司累計額外飛行4600萬英里，相當於繞地球逾1800圈。"
+    },
+    {
+      "id": "5302924",
+      "time": "2026-12-26 03:11:18",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【Ilya旗下SSI被曝在歐盟申請三個商標】據媒體報道，Ilya Sutskever的公司SSI近期在歐盟申請了“法國安全超級智慧”“德國安全超級智慧”和“瑞典安全超級智慧”三個商標，SSI尚未就此作出解釋。加上美國和英國的申請，SSI近兩年已提交十來份商標申請，均指向將超越人類智慧的AI作為服務售賣的業務。"
+    },
+    {
+      "id": "5302923",
+      "time": "2026-12-26 03:10:18",
+      "tags": [
+        "市場"
+      ],
+      "text": "在岸人民幣兌美元（CNY）北京時間03:00收報6.6809元，較週四夜盤收盤跌24點。成交量326.07億美元。"
+    },
+    {
+      "id": "mkt:01a2ae99-a1b3-7dd3-b294-e8ba4d2f32aa",
+      "time": "2026-12-26 03:07:13",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Serbian presidential frontrunner Sajić said the cause of the explosion remains unclear and it is too early to blame Russia."
+    },
+    {
+      "id": "5302922",
+      "time": "2026-12-26 03:06:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "塞爾維亞總統熱門候選人薩伊契奇表示，爆炸原因仍不清楚，現在歸咎俄羅斯為時過早。"
+    },
+    {
+      "id": "mkt:01a2ae92-39d7-7dd3-b294-e167b539e86e",
+      "time": "2026-12-26 02:59:07",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Israel sets April 15 deadline for Hamas to disarm, report says】Israel has set April 15 as the deadline for Hamas to disarm, Channel 13 reported. Prime Minister Eisenkot and Defense Minister Lieberman conveyed the demand this week to Tony Blair and Nikolay Mladenov, officials of U.S. President Trump’s Peace Board. Israel said the deadline sets a timetable for the next phase of the Gaza ceasefire deal and that its military reserves the right to resume operations in Gaza if the stated objectives are not met."
+    },
+    {
+      "id": "5302921",
+      "time": "2026-12-26 02:47:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "埃隆·馬斯克解釋了SpaceX為何需要建造星艦。雖然獵鷹9號的助推器可以重複飛行，但其價值1000萬美元的上面級在每次飛行後仍會損失。相比之下，星艦被設計為可完全、快速重複使用。"
+    },
+    {
+      "id": "mkt:01a2ae80-3941-7dd3-b294-df174f8b5cc9",
+      "time": "2026-12-26 02:39:27",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "TSLA.O"
+      ],
+      "text": "Musk, responding to doubts about his AI capabilities, asked whether existing superintelligence (SI) companies could build SpaceX and Tesla from scratch. He said he founded OpenAI because he believed Google co-founder Larry Page did not take AI safety seriously enough; Page had called him a speciesist for advocating a human-centric approach. Anthropic later split from OpenAI."
+    },
+    {
+      "id": "mkt:01a2ae79-d07d-7dd3-b294-d24769a14276",
+      "time": "2026-12-26 02:32:28",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Energy",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "【Night-session most-active contracts settle】At the 2:30 a.m. close, Shanghai gold futures rose 0.45% to 788 yuan per gram, Shanghai silver futures gained 1.42% to 10,281 yuan per kg, and the most-active SC crude oil contract rose 1.06% to 573 yuan per barrel."
+    },
+    {
+      "id": "mkt:01a2ae79-ad01-7dd3-b294-c99b1342ba6e",
+      "time": "2026-12-26 02:32:19",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Greater China",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "Shanghai Gold Exchange gold T+D closed the Dec. 25 evening session up 0.51% at 785.35 yuan/gram. Silver T+D rose 1.96% to 10,270 yuan/kg."
+    },
+    {
+      "id": "5302920",
+      "time": "2026-12-26 02:30:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "【Meta新聞授權合同曝光 僅一家媒體的年費就超1億元】《Entrepreneur》雜誌出版商EntrepreneurMedia在與Meta的版權訴訟中披露了後者一份新聞授權合同的部分條款。原告於12月23日向美國加州北區聯邦地區法院提交的檔案顯示，按照這份合同，Meta每年需向一家未具名的新聞機構支付1559萬美元（約合人民幣1.04億元）的授權費。"
+    },
+    {
+      "id": "5302919",
+      "time": "2026-12-26 02:30:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "上期所原油期貨夜盤收漲1.06%，報573.10元人民幣/桶。滬金夜盤收漲0.45%，滬銀收漲1.42%。"
+    },
+    {
+      "id": "5302918",
+      "time": "2026-12-26 02:26:54",
+      "tags": [
+        "市場"
+      ],
+      "text": "【上期能源：本月29日結算時起國債作為保證金業務的折扣比率調整為90%】上海國際能源交易中心釋出關於有價證券作為保證金業務有關事項的通知，根據《上海國際能源交易中心結算細則》規定，就有價證券作為保證金業務通知如下： 一、自2026年12月29日起，標準倉單和國債作為保證金業務的手續費標準調整為0。 二、自2026年12月29日結算時起，國債作為保證金業務的折扣比率調整為90%，標準倉單作為保證金業務的折扣比率維持80%不變。 請各會員單位持續強化有價證券作為保證金業務管理，按照客戶的實際交易情況引導其合規、有序參與，切實發揮該業務在降本增效方面的積極作用，保障業務長期健康穩定發展。"
+    },
+    {
+      "id": "5302917",
+      "time": "2026-12-26 02:23:26",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "白銀連續主力合約日內漲1%，現報10242.00元。"
+    },
+    {
+      "id": "mkt:01a2ae6f-3c1d-7dd3-b294-c0e2bf99d782",
+      "time": "2026-12-26 02:20:54",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Pakistan revokes Al Jazeera’s permit for Islamabad office】Pakistan revoked Al Jazeera’s operating permit for its Islamabad office after it failed to secure a renewal, AFP reported. The move followed Pakistani objections to the outlet describing armed men involved in a Balochistan mine attack as “fighters” and “separatists.” Authorities had previously blocked Al Jazeera’s English-language website over its coverage of Pakistan-administered Kashmir."
+    },
+    {
+      "id": "5302916",
+      "time": "2026-12-26 02:05:37",
+      "tags": [
+        "公司"
+      ],
+      "text": "【報告：培育鑽石價格暴跌30%，準新娘們盯上5000美元以內的五克拉鑽戒】隨著三克拉培育鑽石（實驗室合成鑽石）的價格在過去一年裡暴跌30%，準新娘們正把目光投向如今5000美元以內就能拿下的五克拉大鑽戒。根據獨立鑽石行業分析師Paul Zimnisky提供的資料，一顆三克拉、在實驗室裡培育出來的鑽石，中位零售價僅為2400美元——而與之可比的天然鑽石價格高達52500美元。就在不久前的2020年，一顆同等克拉數的培育鑽石還要賣到將近30000美元。谷歌趨勢（Google Trends）資料顯示，今年三克拉鑽石超越一克拉，成為谷歌上搜尋量第二高的鑽石尺寸，僅次於兩克拉；而對“5克拉培育鑽石戒指”的搜尋興趣則跳漲了50%。Frank Darling的執行長Kegan Fisher說，她們公司今年賣出了“一大批”八克拉、九克拉甚至十克拉的鑽石。"
+    },
+    {
+      "id": "mkt:01a2ae56-08d4-7dd3-b294-befe6f077804",
+      "time": "2026-12-26 01:53:23",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Representative Ro Khanna: Cuba poses no threat to the United States; there is no need to fight another war."
+    },
+    {
+      "id": "5302915",
+      "time": "2026-12-26 01:47:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦眾議員卡納表示，古巴對美國不構成威脅，不需要再打一場戰爭。"
+    },
+    {
+      "id": "mkt:01a2ae50-6223-7dd3-b294-b61f9f15ec1a",
+      "time": "2026-12-26 01:47:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Putin signs decree to conscript 286,000 Russians】Putin signed a decree on the 25th ordering the conscription of 286,000 Russian citizens for military service in 2027. The decree covers men aged 18 to 30 who are not in the reserves and also provides for the discharge of soldiers, sergeants and senior sergeants whose service terms have ended. It took effect upon signing."
+    },
+    {
+      "id": "5302914",
+      "time": "2026-12-26 01:46:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "【普京簽署總統令徵兵28.6萬人】俄羅斯總統普京25日簽署總統令，徵召28.6萬俄公民參軍服役，同時安排服役期滿的一些軍人退役。據俄法律資訊網站當天公佈的這份總統令，俄聯邦政府、俄聯邦各主體的執行機關和徵兵委員會，須在2027年全年確保完成徵召28.6萬名年齡18歲至30歲、且未列入預備役的俄公民參軍服役；為服役期滿計程車兵、中士和軍士長辦理退役。該總統令自簽署之日起生效。（新華社）"
+    },
+    {
+      "id": "mkt:01a2ae3b-923d-7dd3-b294-a87dbd07e7dd",
+      "time": "2026-12-26 01:24:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Lieberman seeks probe into Netanyahu's alleged Iran strike order before leaving office】Lieberman asked Israel's attorney general to investigate whether former Prime Minister Netanyahu broke the law by ordering a strike on Iran one day before leaving office, according to the Times of Israel. Netanyahu allegedly ordered the military to act within three days, even without U.S. backing, without formal government or security cabinet authorization. Lieberman called for scrutiny of the order's legality and motives and consideration of a criminal investigation. Netanyahu has accused Lieberman and current Prime Minister Eisenkot of canceling the plan. IDF Chief of Staff Zamir said the military lacked time to carry it out and that the operation required coordination with the United States."
+    },
     {
       "id": "5302913",
       "time": "2026-12-26 01:14:48",
@@ -78625,2474 +79074,6 @@
         "國際"
       ],
       "text": "美國總統特朗普談人工智慧護欄：我們將以兩黨合作的方式推進。"
-    },
-    {
-      "id": "mkt:01a28b08-8ff6-7449-ba0c-a754831bf315",
-      "time": "2026-12-19 05:22:03",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "The Trump Trade"
-      ],
-      "text": "U.S. President Donald Trump: We don't want to run a trade deficit with any country."
-    },
-    {
-      "id": "mkt:01a28b08-7c01-7449-ba0c-9bf0737c878b",
-      "time": "2026-12-19 05:21:58",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "The Trump Trade"
-      ],
-      "text": "U.S. President Trump: Will discuss trade and the deficit with South Korean President Lee."
-    },
-    {
-      "id": "5290699",
-      "time": "2026-12-19 05:19:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普表示，我們不希望與任何國家出現逆差。"
-    },
-    {
-      "id": "5290698",
-      "time": "2026-12-19 05:19:42",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國總統特朗普表示，他和李在明將討論貿易和逆差問題。"
-    },
-    {
-      "id": "5290697",
-      "time": "2026-12-19 05:19:29",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國總統特朗普：我們與韓國的關係非常好。"
-    },
-    {
-      "id": "5290696",
-      "time": "2026-12-19 05:19:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "LifeMD：諾和諾德自費方案為Glemway首月149美元，此後每月299美元。"
-    },
-    {
-      "id": "5290694",
-      "time": "2026-12-19 05:18:21",
-      "tags": [
-        "其他"
-      ],
-      "text": "LifeMD擴大與諾和諾德的合作，提供新獲批的Glemway®。"
-    },
-    {
-      "id": "mkt:01a28b04-43aa-7449-ba0c-9637285f54ed",
-      "time": "2026-12-19 05:17:21",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "U.S. President Trump: I want to talk business with South Korean President Lee."
-    },
-    {
-      "id": "5290693",
-      "time": "2026-12-19 05:16:08",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普表示，希望與韓國總統李在明談生意。"
-    },
-    {
-      "id": "5290692",
-      "time": "2026-12-19 05:15:59",
-      "tags": [
-        "市場"
-      ],
-      "text": "【Anthropic在納入納斯達克100指數前一交易日大漲】人工智慧企業Anthropic PBC股價週五上揚，在即將納入重要指數之前延續近期上漲行情。 該股收盤上漲13%，連續第六個交易日收漲。ANT在這六輪上漲中累計漲幅超30%，自上月上市以來漲幅接近90%。 Anthropic將在納斯達克100指數年度調編中被納入該指數，調整於12月21日開盤前生效。 在其他AI個股劇烈波動、遭遇拋售壓力的市場環境中，該股走勢格外亮眼。除指數納入利好之外，市場對其下一代人工智慧模型的樂觀預期也支撐股價。"
-    },
-    {
-      "id": "5290691",
-      "time": "2026-12-19 05:15:28",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "貝恩資本私人信貸：根據美國證券交易委員會檔案，在11月要約收購中，1.5957萬股I類股份被提交收購，佔截至2026年9月30日已發行股份的0.04%。"
-    },
-    {
-      "id": "5290690",
-      "time": "2026-12-19 05:15:15",
-      "tags": [
-        "市場"
-      ],
-      "text": "富時A50期指連續夜盤收漲0.21%，報12803點。"
-    },
-    {
-      "id": "mkt:01a28b01-dfc4-7449-ba0c-8b43f044cd50",
-      "time": "2026-12-19 05:14:45",
-      "tags": [
-        "MKT News",
-        "Star Stocks",
-        "NVIDIA",
-        "Market Themes",
-        "Magnificent 7",
-        "NVDA.O"
-      ],
-      "text": "U.S. Senator Scott urged agencies to preserve records related to NVIDIA (NVDA.O)."
-    },
-    {
-      "id": "5290687",
-      "time": "2026-12-19 05:14:01",
-      "tags": [
-        "其他"
-      ],
-      "text": "週五（12月18日），美股行業ETF普遍收漲，能源業ETF漲2.32%，網路股指數ETF、可選消費ETF漲2%，科技行業ETF漲1.69%，半導體ETF漲0.5%表現靠後。"
-    },
-    {
-      "id": "mkt:01a28b00-50c0-7449-ba0c-82f9e6fa3513",
-      "time": "2026-12-19 05:13:02",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "U.S. President Trump: I have a good relationship with South Korean President Lee."
-    },
-    {
-      "id": "em:qqyh_mlc:202612193959486229",
-      "time": "2026-12-19 05:12:58",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "美國總統特朗普表示，想解僱美聯儲理事庫克。"
-    },
-    {
-      "id": "5290686",
-      "time": "2026-12-19 05:12:44",
-      "tags": [
-        "其他"
-      ],
-      "text": "斯科特參議員要求各機構儲存英偉達的記錄。"
-    },
-    {
-      "id": "5290684",
-      "time": "2026-12-19 05:12:35",
-      "tags": [
-        "公司"
-      ],
-      "text": "法拉第未來（FFAI）旗下機器人子公司FF Robotics (FFR) 因股價連續30個交易日低於1美元，收到納斯達克最低買盤價不合規通知。與常規情況不同，由於FFR在今年7月剛完成150合1的反向拆股，根據納斯達克新規，其不再享有常規的180天合規寬限期，面臨直接退市風險。公司表示將繼續推進業務執行以恢復合規。"
-    },
-    {
-      "id": "mkt:01a28aff-e2df-7449-ba0c-7aef9d52ec51",
-      "time": "2026-12-19 05:12:35",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. President Trump: Negotiations with Canada still have some way to go."
-    },
-    {
-      "id": "mkt:01a28aff-cbc8-7449-ba0c-76c71c69f63b",
-      "time": "2026-12-19 05:12:29",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "DXY",
-        "Impact bearish",
-        "XAUUSD",
-        "Impact bullish"
-      ],
-      "text": "U.S. President Trump says he wants to fire Fed Governor Cook."
-    },
-    {
-      "id": "mkt:01a28aff-93fe-7449-ba0c-6c626a62d0d4",
-      "time": "2026-12-19 05:12:14",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "The Trump Trade"
-      ],
-      "text": "U.S. President Trump: Canada has nothing we need."
-    },
-    {
-      "id": "5290683",
-      "time": "2026-12-19 05:12:01",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普談加拿大：我們被坑了，我們想扯平。"
-    },
-    {
-      "id": "5290682",
-      "time": "2026-12-19 05:11:56",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普表示，美國可以與加拿大達成協議，但必須是一份合適的協議。"
-    },
-    {
-      "id": "5290681",
-      "time": "2026-12-19 05:11:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普表示，與加拿大的談判仍有一段路要走。"
-    },
-    {
-      "id": "5290679",
-      "time": "2026-12-19 05:11:23",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國總統特朗普：加拿大沒有任何我們需要的東西。"
-    },
-    {
-      "id": "mkt:01a28afe-8982-7449-ba0c-65e48da0869f",
-      "time": "2026-12-19 05:11:06",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish",
-        "Brent",
-        "Impact bullish"
-      ],
-      "text": "【Oil prices mixed on the 18th】U.S. crude futures for January delivery fell 26 cents to $81.25 a barrel, down 0.32%. Brent futures for February delivery rose 36 cents to $90.02 a barrel, up 0.4%."
-    },
-    {
-      "id": "mkt:01a28afe-5924-7449-ba0c-5e948d7fe107",
-      "time": "2026-12-19 05:10:54",
-      "tags": [
-        "MKT News",
-        "DXY",
-        "Impact bullish",
-        "EURUSD",
-        "Impact bearish",
-        "USDJPY"
-      ],
-      "text": "【Dollar index rises 0.23% on the 18th】The dollar index rose 0.23% to 106.292 at the New York close. EUR/USD fell to 1.0685 from 1.0727, GBP/USD to 1.2786 from 1.2794, and USD/JPY rose to 161.67 from 161.45. USD/CHF gained to 0.8681 from 0.8670, while USD/CAD fell to 1.4419 from 1.4441 and USD/SEK to 10.5289 from 10.5449."
-    },
-    {
-      "id": "5290678",
-      "time": "2026-12-19 05:10:42",
-      "tags": [
-        "市場"
-      ],
-      "text": "歐元兌美元EUR/USD日內跌超0.50%，現報1.0670。"
-    },
-    {
-      "id": "5290677",
-      "time": "2026-12-19 05:10:33",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普：想解僱麗莎·庫克。"
-    },
-    {
-      "id": "mkt:01a28afd-e82a-7449-ba0c-527ba13f4353",
-      "time": "2026-12-19 05:10:25",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【House Democrats unveil agenda for next Congress】House Democratic leader Hakeem Jeffries on Dec. 18 outlined priorities for the first 100 hours of the next Congress, including reversing Republican cuts to Medicaid, ending the war with Iran and repealing U.S. tariffs. Jeffries is expected to become House speaker when the new Congress convenes on Jan. 3, 2027. Democrats also plan to restore Affordable Care Act premium tax credits and advance an AI Bill of Rights in the first month, and to raise the federal minimum wage, expand the child tax credit and reverse Republican cuts to food assistance within the first 100 days."
-    },
-    {
-      "id": "5290676",
-      "time": "2026-12-19 05:10:20",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普：與李在明保持良好關係。"
-    },
-    {
-      "id": "5290674",
-      "time": "2026-12-19 05:09:59",
-      "tags": [
-        "市場"
-      ],
-      "text": "週五（12月18日），彭博電動汽車價格回報指數漲0.41%，報2695.80點，本週累計上漲2.82%，期內維持上漲狀態，12月14日美股盤初顯著上漲，17日再次擴大漲幅。"
-    },
-    {
-      "id": "mkt:01a28afd-6308-7449-ba0c-499e3e8dbba6",
-      "time": "2026-12-19 05:09:51",
-      "tags": [
-        "MKT News",
-        "EURUSD",
-        "Impact bearish"
-      ],
-      "text": "EUR/USD is down more than 0.50% intraday at 1.0670."
-    },
-    {
-      "id": "mkt:01a28afa-f31e-7449-ba0c-42b063625207",
-      "time": "2026-12-19 05:07:11",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Wall Street (US)",
-        "S&P500",
-        "Impact bullish",
-        "Nasdaq100",
-        "Dow"
-      ],
-      "text": "【U.S. stocks rebound, with S&P and Nasdaq posting biggest three-day gains in over a year】The S&P 500 rose 5.9% over three sessions, its biggest three-day gain since April 2025. The Nasdaq gained 7.7% over the same period, also its biggest three-day advance since April 2025. For the week, the S&P 500 rose 3.3%, the Dow added 1.2% and the Nasdaq gained 5.5%."
-    },
-    {
-      "id": "5290662",
-      "time": "2026-12-19 05:06:15",
-      "tags": [
-        "其他"
-      ],
-      "text": "Gap獲得10億紐西蘭元信貸額度。"
-    },
-    {
-      "id": "mkt:01a28af8-aa8d-7449-ba0c-3bf58776051b",
-      "time": "2026-12-19 05:04:41",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Wall Street (US)",
-        "Dow",
-        "Impact bullish",
-        "S&P500",
-        "Nasdaq100"
-      ],
-      "text": "The Dow Jones Industrial Average rose 601.13 points, or 1.23%, to 49,574.92 on Friday, Dec. 18. The S&P 500 gained 104.94 points, or 1.46%, to 7,301.54, while the Nasdaq Composite added 468 points, or 1.92%, to 24,888.18."
-    },
-    {
-      "id": "5290660",
-      "time": "2026-12-19 05:04:20",
-      "tags": [
-        "公司"
-      ],
-      "text": "巴西石油公司在一起針對少數股東的仲裁案中勝訴。"
-    },
-    {
-      "id": "5290659",
-      "time": "2026-12-19 05:04:07",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "納斯達克指數三天內上漲 7.7%，創下自 2025 年 4 月以來最大的三日漲幅。標普500指數三天內上漲5.9%，創下2025年4月以來最大的三日漲幅。"
-    },
-    {
-      "id": "5290658",
-      "time": "2026-12-19 05:04:00",
-      "tags": [
-        "市場"
-      ],
-      "text": "本週，標普500指數上漲3.3%，道瓊斯指數上漲1.2%，納斯達克指數上漲5.5%。"
-    },
-    {
-      "id": "mkt:01a28af7-fdd5-7449-ba0c-379bd92b0242",
-      "time": "2026-12-19 05:03:57",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Themes",
-        "AI Revolution",
-        "ANT.O"
-      ],
-      "text": "ANTHROPIC (ANT.O) had a market capitalization above $2 tln at Friday’s close."
-    },
-    {
-      "id": "mkt:01a28af6-b7e1-7449-ba0c-2dccd06e057c",
-      "time": "2026-12-19 05:02:33",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Wall Street (US)",
-        "Star Stocks",
-        "Tesla",
-        "NVIDIA",
-        "Market Themes",
-        "Magnificent 7",
-        "S&P500",
-        "Impact bullish",
-        "Nasdaq100",
-        "Dow"
-      ],
-      "text": "【U.S. stocks close higher; Anthropic rises more than 12%】U.S. stocks closed higher Friday, with the Dow up 1.23%, the S&P 500 up 1.46% and the Nasdaq up 1.92%, according to preliminary data. Anthropic surged 12.78%, its biggest one-day gain since Dec. 3. Tesla rose 4.6% and NVIDIA gained 2.5%, while Micron fell 6.22% and Sandisk dropped 4.38%. The Nasdaq Golden Dragon China Index rose more than 0.6%; iQIYI gained 3.25% and NetEase rose 0.98%."
-    },
-    {
-      "id": "5290657",
-      "time": "2026-12-19 05:02:28",
-      "tags": [
-        "其他"
-      ],
-      "text": "Quest Diagnostics表示，保險覆蓋了部分資料洩露相關費用。"
-    },
-    {
-      "id": "5290656",
-      "time": "2026-12-19 05:02:22",
-      "tags": [
-        "其他"
-      ],
-      "text": "Quest Diagnostics表示，此次資料洩露未對運營造成實質性影響。"
-    },
-    {
-      "id": "5290655",
-      "time": "2026-12-19 05:01:53",
-      "tags": [
-        "其他"
-      ],
-      "text": "Quest Diagnostics表示，約245萬名患者受到資料洩露影響。"
-    },
-    {
-      "id": "5290654",
-      "time": "2026-12-19 05:01:44",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國聯邦通訊委員會取消調幅和調頻廣播的子上限。"
-    },
-    {
-      "id": "5290651",
-      "time": "2026-12-19 05:01:05",
-      "tags": [
-        "其他"
-      ],
-      "text": "ADVISORSHARES大麻ETF暴跌25%，創一年來最大單日跌幅。"
-    },
-    {
-      "id": "5290650",
-      "time": "2026-12-19 05:01:01",
-      "tags": [
-        "其他"
-      ],
-      "text": "耐克股價收跌6.7%，創2013年8月以來最低水平。"
-    },
-    {
-      "id": "5290649",
-      "time": "2026-12-19 05:00:55",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國聯邦通訊委員會修訂地方廣播所有權規則。"
-    },
-    {
-      "id": "5290648",
-      "time": "2026-12-19 05:00:50",
-      "tags": [
-        "其他"
-      ],
-      "text": "Volaris完成最高2億美元信貸融資。"
-    },
-    {
-      "id": "5290647",
-      "time": "2026-12-19 05:00:48",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "【美股收盤：三大股指集體收漲】道指漲1.23%，標普500指數漲1.46%，納指漲1.90%。APP AppLovin漲9.25%，CoreWeave漲7.52%，Reddit漲7.28%，挪威郵輪漲6.91%，嘉年華漲6.42%，Axon Enterprise漲6.38%。“七姐妹”方面：特斯拉漲4.51%，微軟漲3.00%，蘋果漲2.72%，英偉達漲2.55%，亞馬遜漲1.89%，谷歌漲1.29%，Meta Platforms漲1.25%。"
-    },
-    {
-      "id": "5290645",
-      "time": "2026-12-19 05:00:03",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "【納斯達克中國金龍指數收漲0.55%】億航漲17.61%，AIFU漲9.70%，文遠知行漲6.62%，小鵬汽車漲6.24%，蔚來漲5.34%。"
-    },
-    {
-      "id": "5290644",
-      "time": "2026-12-19 04:59:44",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "美國財政部：截至12月17日，美國政府距離41.1萬億美元的借款上限還差4487億美元。"
-    },
-    {
-      "id": "5290643",
-      "time": "2026-12-19 04:59:34",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美國眾議院民主黨領袖公佈新一屆國會議程】央視記者當地時間12月18日獲悉，美國國會眾議院民主黨領袖傑弗里斯公佈了新一屆國會開始運作後首個100小時的議程，包括撤銷共和黨對醫療補助計劃的削減措施、結束對伊朗戰事以及廢除美政府實施的關稅措施等。傑弗里斯預計將於2027年1月3日新一屆國會開啟後出任眾議院議長。他表示，民主黨掌控眾議院後首月的工作重點還包括恢復《平價醫療法案》下的醫保稅收抵免、推進人工智慧“權利法案”等。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a28af2-e269-7449-ba0c-20fedd182fde",
-      "time": "2026-12-19 04:58:23",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. Secretary of State Rubio: Sanctions imposed on five individuals and 11 entities in Cuba’s financial services, manufacturing and energy sectors."
-    },
-    {
-      "id": "5290641",
-      "time": "2026-12-19 04:58:14",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "【美股Anthropic盤中漲超10% 市值突破2萬億美元】美股Anthropic盤中漲超12.2%，現報154.28美元，總市值為2.06萬億美元。Anthropic將於2026年12月21日（週一）美股開盤前正式納入納斯達克100指數，機構測算有望帶來120億至187億美元的被動配置資金需求。"
-    },
-    {
-      "id": "5290640",
-      "time": "2026-12-19 04:57:21",
-      "tags": [
-        "公司",
-        "市場",
-        "央行",
-        "國際"
-      ],
-      "text": "【熱門美債交易押注10年期收益率即將跌破4%】一項瞄準10年期美債收益率在1月美聯儲政策會議前跌破4%的看漲交易，本週躍升為市場最熱門的頭寸之一。芝加哥商品交易所集團（CME Group Inc.）的未平倉合約資料顯示，市場對2027年2月到期的三個10年期美債期貨期權的需求激增，這些期權將在1月27日美聯儲利率決議公佈前一週到期。截至週四，這三個看漲期權是持倉量最大的合約，其行權價大致對應10年期美債收益率較當前近5%的水平下降約110個基點。據列出這些合約的CME稱，市場對這三個行權價頭寸的需求，推動了10年期美債期貨期權未平倉合約出現自2007年有記錄以來的最大單日增幅。"
-    },
-    {
-      "id": "5290639",
-      "time": "2026-12-19 04:57:13",
-      "tags": [
-        "市場"
-      ],
-      "text": "ANTHROPIC 股價迅速延續漲勢，上漲 13%。"
-    },
-    {
-      "id": "5290638",
-      "time": "2026-12-19 04:57:09",
-      "tags": [
-        "其他"
-      ],
-      "text": "Chatgpt：Windows和Mac平臺上的Plus和Business Standard使用者每週可免費體驗Skydive最多一小時（使用量已包含在內），活動持續至1月2日。"
-    },
-    {
-      "id": "5290637",
-      "time": "2026-12-19 04:55:50",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國國務卿魯比奧：今天，我對古巴金融服務、製造業和能源行業的5名個人和11個實體實施制裁。"
-    },
-    {
-      "id": "5290636",
-      "time": "2026-12-19 04:54:21",
-      "tags": [
-        "其他"
-      ],
-      "text": "穆迪評級在哥倫比亞主權評級行動後對八家哥倫比亞金融機構採取評級行動。"
-    },
-    {
-      "id": "5290633",
-      "time": "2026-12-19 04:51:53",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "美國商品期貨交易委員會（CFTC）：12月15日當週，投機者所持墨西哥比索多頭頭寸創2025年7月份以來新低。"
-    },
-    {
-      "id": "5290630",
-      "time": "2026-12-19 04:51:02",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國眾議院議長約翰遜表示，尚未決定是否完成2027年1月開始的新一屆兩年任期，不排除提前離開國會。"
-    },
-    {
-      "id": "5290627",
-      "time": "2026-12-19 04:49:35",
-      "tags": [
-        "市場"
-      ],
-      "text": "週五（12月18日）紐約尾盤，歐元兌美元跌0.43%，報1.0678，本週累計下跌1.02%。英鎊兌美元跌0.11%，報1.2778，本週累跌1.12%。美元兌瑞郎漲0.18%，報0.8687，本週累漲0.68%。"
-    },
-    {
-      "id": "mkt:01a28aea-cd8b-7449-ba0c-1adcc6c6fdf6",
-      "time": "2026-12-19 04:49:33",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Johnson undecided on future after leaving House speakership, may exit Congress early】House Speaker Mike Johnson has not decided whether to serve the full two-year term beginning in January 2027 and may leave Congress early, CBS reported. He will step down as speaker on Jan. 3, with his immediate priority helping Republicans transition to the House minority. Johnson declined to rule out a 2028 presidential run, saying he is weighing whether he can make a greater contribution in Congress or elsewhere."
-    },
-    {
-      "id": "5290626",
-      "time": "2026-12-19 04:49:29",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國食品藥品監督管理局（FDA）訊息：貝朗醫療（B. Braun Medical）在FDA釋出早期警報後召回低容量血液管路。"
-    },
-    {
-      "id": "5290625",
-      "time": "2026-12-19 04:48:52",
-      "tags": [
-        "其他"
-      ],
-      "text": "Vinci預計，法國交通稅將在2026年帶來約4.6億歐元費用。"
-    },
-    {
-      "id": "5290624",
-      "time": "2026-12-19 04:47:59",
-      "tags": [
-        "其他"
-      ],
-      "text": "Vinci仍表示，2026年自由現金流可能達到60億歐元。"
-    },
-    {
-      "id": "5290623",
-      "time": "2026-12-19 04:47:39",
-      "tags": [
-        "其他"
-      ],
-      "text": "Vinci預計2026年淨利潤和營業利潤將下降，此前曾預計增長。"
-    },
-    {
-      "id": "5290622",
-      "time": "2026-12-19 04:45:53",
-      "tags": [
-        "其他"
-      ],
-      "text": "Vinci因法國稅負調整2026年盈利指引。"
-    },
-    {
-      "id": "5290621",
-      "time": "2026-12-19 04:45:47",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國國家航空航天局支援的一項任務將在軌測試低溫流體管理技術。"
-    },
-    {
-      "id": "5290620",
-      "time": "2026-12-19 04:44:27",
-      "tags": [
-        "其他"
-      ],
-      "text": "魯比奧就進一步制裁古巴發表宣告。"
-    },
-    {
-      "id": "5290619",
-      "time": "2026-12-19 04:44:14",
-      "tags": [
-        "公司"
-      ],
-      "text": "SB能源公司：公司在得克薩斯州的資料中心專案獲得ERCOT的6.1吉瓦零批次分類。"
-    },
-    {
-      "id": "5290618",
-      "time": "2026-12-19 04:44:05",
-      "tags": [
-        "其他"
-      ],
-      "text": "阿爾諾家族將於2027年1月對Christian Dior股票發起現金收購要約。"
-    },
-    {
-      "id": "5290617",
-      "time": "2026-12-19 04:43:58",
-      "tags": [
-        "其他"
-      ],
-      "text": "Christian Dior：關於Agache合併的股東大會定於2026年12月30日舉行。"
-    },
-    {
-      "id": "5290616",
-      "time": "2026-12-19 04:43:51",
-      "tags": [
-        "其他"
-      ],
-      "text": "Christian Dior和Arnault家族獲得法國金融市場管理局（AMF）對Agache合併的豁免。Christian Dior和Arnault家族將持有Agache 98.04%的股本和97.87%的投票權。要約收購預計將於2027年第一季度啟動。"
-    },
-    {
-      "id": "5290615",
-      "time": "2026-12-19 04:43:21",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "【美國法官否決放寬大麻監管，大麻股應聲暴跌】在美國緝毒局（DEA）一名法官建議將非醫用大麻保留在限制最嚴格的毒品類別中後，大麻股遭遇重挫，這一決定對總統特朗普構成了駁斥。法官Derek Julius的這項建議現已提交給DEA局長Terrance Cole，由其決定是接受還是拒絕法院的這一觀點。特朗普此前一直支援重新分類，長期以來，將所有型別的大麻產品重新分類被視為釋放大麻市場增長潛力的關鍵。在有關法院表示非醫用大麻應保留為附表I物質、從而否決了政府將其列為附表III（Schedule III）提議的報道傳出後，Trulieve Cannabis Corp.、Curaleaf Holdings Inc.、Green Thumb Industries Inc. 和 Verano Holdings Corp. 的股價均下跌超過20%。"
-    },
-    {
-      "id": "5290614",
-      "time": "2026-12-19 04:41:58",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗稱又一艘油輪在霍爾木茲海峽以東海域觸雷】當地時間18日晚，伊朗海軍表示，不久前，又一艘油輪在霍爾木茲海峽以東的限制區域內航行時觸雷，隨後被迫停航。這是當晚在霍爾木茲海峽以東海域，第二艘因觸雷起火的油輪。（央視新聞）"
-    },
-    {
-      "id": "5290613",
-      "time": "2026-12-19 04:40:41",
-      "tags": [
-        "公司"
-      ],
-      "text": "【中國駐英國大使鄭澤光訪問英國葛蘭素史克集團】2026年12月17日，中國駐英國大使鄭澤光訪問英國知名製藥企業葛蘭素史克集團，與集團主席司明麒等公司高層座談交流。鄭澤光重點介紹中國“十五五”規劃實施情況以及支援生物醫藥產業高質量發展、擴大高水平對外開放政策舉措，歡迎葛蘭素史克進一步擴大在華投資合作，更好實現互利共贏。（中國駐英國大使館）"
-    },
-    {
-      "id": "5290612",
-      "time": "2026-12-19 04:40:36",
-      "tags": [
-        "其他"
-      ],
-      "text": "路易吉·曼焦內表示，他對槍殺布萊恩·湯普森感到抱歉。"
-    },
-    {
-      "id": "5290611",
-      "time": "2026-12-19 04:40:27",
-      "tags": [
-        "其他"
-      ],
-      "text": "曼吉奧內表示，除了他自己，沒有人可以責怪。"
-    },
-    {
-      "id": "5290610",
-      "time": "2026-12-19 04:39:33",
-      "tags": [
-        "其他"
-      ],
-      "text": "微軟：Muse Wonder、Muse Spark 1.3和Muse Ember 1.1三款模型現已透過Microsoft Foundry提供公開預覽。"
-    },
-    {
-      "id": "5290607",
-      "time": "2026-12-19 04:32:36",
-      "tags": [
-        "其他"
-      ],
-      "text": "【法國政府連續化解多項不信任動議 兩項重要預演算法案終獲透過】當地時間12月18日晚，法國國民議會先後否決了左翼黨派提出的四項針對政府的不信任動議。至此，法國2027年國家預演算法案和社會保障預演算法案均獲最終透過。其中，針對社會保障預演算法案提出的兩項不信任動議分別獲得119票和149票贊成，均未達到透過所需的288票。隨後，針對國家預演算法案提出的兩項不信任動議也遭否決，其中由社會黨議員團提出的最後一項不信任動議獲得142票贊成。16日晚，法國總理勒科爾尼在國民議會最終審議上述兩項預演算法案時，兩次動用法國憲法第49條第3款，繞過議會投票推動法案透過。法國左翼政黨“不屈的法蘭西”、生態黨等黨派議員隨後共提交四項針對政府的不信任動議。（央視新聞）"
-    },
-    {
-      "id": "5290606",
-      "time": "2026-12-19 04:32:24",
-      "tags": [
-        "其他"
-      ],
-      "text": "惠譽評級：國家級網路攻擊擾亂運營；信貸影響有限。"
-    },
-    {
-      "id": "5290605",
-      "time": "2026-12-19 04:32:09",
-      "tags": [
-        "其他"
-      ],
-      "text": "CFTC：截至12月16日當週，WTI原油投機者將WTI原油淨多頭頭寸削減1,318手，至39,173手。"
-    },
-    {
-      "id": "5290604",
-      "time": "2026-12-19 04:31:40",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "【美國10年期國債收益率本週漲超8個基點】週五（12月18日）紐約尾盤，美國10年期國債收益率跌1.42個基點，報4.9752%，本週累計上漲8.41個基點，12月6-17日持續上揚。兩年期美債收益率跌0.16個基點，報4.8131%，本週累漲5.20個基點；30年期美債收益率累漲9.49個基點，報5.3683%。2/10年期美債收益率利差累漲2.990個基點，報+16.193個基點。10年期通脹保值國債（TIPS）收益率累漲4.38個基點，至2.8240%；兩年期TIPS收益率累漲4個基點，至2.8316%；30年期TIPS收益率漲5.17個基點，至3.2341%。"
-    },
-    {
-      "id": "5290603",
-      "time": "2026-12-19 04:31:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特官方媒體援引能源部訊息人士的話報道，吉贊一處配電站發生火災，未報告人員傷亡。"
-    },
-    {
-      "id": "5290601",
-      "time": "2026-12-19 04:30:28",
-      "tags": [
-        "其他"
-      ],
-      "text": "CFTC：COMEX銅投機者在截至12月16日的一週內將淨多頭頭寸削減1,241手至22,703手。"
-    },
-    {
-      "id": "5290600",
-      "time": "2026-12-19 04:30:22",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "美國商品期貨交易委員會(CFTC)：COMEX黃金投機者截至12月16日當週將淨多頭頭寸減少993手，至108,566手。"
-    },
-    {
-      "id": "5290598",
-      "time": "2026-12-19 04:30:08",
-      "tags": [
-        "其他"
-      ],
-      "text": "CFTC：截至12月16日當週，NYMEX和ICE四大市場的天然氣投機者將淨空頭頭寸增加493手，至272,244手。"
-    },
-    {
-      "id": "5290597",
-      "time": "2026-12-19 04:30:00",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "美國商品期貨交易委員會（CFTC）：截至12月16日當週，COMEX白銀投機者將淨空頭頭寸減少1199份，至4468份。"
-    },
-    {
-      "id": "5290596",
-      "time": "2026-12-19 04:29:52",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "美國商品期貨交易委員會（CFTC）資料顯示，截至12月16日當週，洲際交易所（ICE）原糖投機者淨多頭頭寸減少7660手，至43498手。"
-    },
-    {
-      "id": "5290594",
-      "time": "2026-12-19 04:29:39",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "美國商品期貨交易委員會：截至12月16日當週，洲際交易所可可期貨投機者將淨空頭頭寸增加1,281手，至24,380手。"
-    },
-    {
-      "id": "5290593",
-      "time": "2026-12-19 04:28:52",
-      "tags": [
-        "其他"
-      ],
-      "text": "【法國議會表決透過2027年預算案，總理勒科爾尼挺過不信任投票】法國議會透過2027年預算最終版本。總理塞巴斯蒂安·勒科爾尼在當地時間週五晚間接連迎來不信任動議表決，最終順利過關，為這場持續數月、圍繞政府控債方案的不確定性畫上句號。左翼議員針對財政法案提出的最後四項不信任動議均未獲透過。勒龐領導的極右翼政黨國民聯盟選擇投棄權票，保障勒科爾尼得以留任，預算案順利走完審批流程。"
-    },
-    {
-      "id": "5290588",
-      "time": "2026-12-19 04:26:00",
-      "tags": [
-        "其他"
-      ],
-      "text": "得克薩斯州州長阿博特表示，特斯拉的擴建代表80億美元的資本投資。"
-    },
-    {
-      "id": "5290587",
-      "time": "2026-12-19 04:25:52",
-      "tags": [
-        "其他"
-      ],
-      "text": "得克薩斯州州長阿博特表示，特斯拉的擴建將創造500個就業崗位。"
-    },
-    {
-      "id": "5290584",
-      "time": "2026-12-19 04:21:44",
-      "tags": [
-        "公司",
-        "其他",
-        "焦點"
-      ],
-      "text": "得克薩斯州向特斯拉提供4000萬美元半導體創新基金撥款。"
-    },
-    {
-      "id": "5290582",
-      "time": "2026-12-19 04:20:35",
-      "tags": [
-        "其他"
-      ],
-      "text": "法國2027年預算案獲得透過。"
-    },
-    {
-      "id": "5290581",
-      "time": "2026-12-19 04:19:31",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國參議院銀行委員會就出口管制問題傳喚證人。"
-    },
-    {
-      "id": "5290580",
-      "time": "2026-12-19 04:18:09",
-      "tags": [
-        "市場"
-      ],
-      "text": "週五（12月18日）紐約尾盤，美元兌日元漲0.1%，報161.68日元，本週累計上漲0.19%，交投區間為162.26-160.78日元，12月17日北京時間20:30顯著跳水。本週，歐元兌日元累跌0.73%，英鎊兌日元累跌0.87%，日元兌離岸人民幣累漲0.18%。"
-    },
-    {
-      "id": "5290579",
-      "time": "2026-12-19 04:17:14",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "【韓國總統：政策獨立性不能作為央行豁免搬遷的理由】韓國總統李在明在X平臺發帖稱，包括利率決策在內的韓國央行政策獨立性，不能成為其豁免執行政府的公共機構搬遷政策的理由。他表示，韓國央行的獨立性將得到充分保障。李在明呼籲配合政府政策。韓國央行官員稱，若總部遷出首爾，恐削弱貨幣和外匯政策公信力。"
-    },
-    {
-      "id": "5290576",
-      "time": "2026-12-19 04:13:47",
-      "tags": [
-        "其他"
-      ],
-      "text": "巴西政府與BRB銀行的協議包括Caixa銀行提供的30億雷亞爾貸款。"
-    },
-    {
-      "id": "5290575",
-      "time": "2026-12-19 04:13:08",
-      "tags": [
-        "市場"
-      ],
-      "text": "週五（12月18日）紐約尾盤，ICE美元指數漲0.23%，報106.293點，本週累漲0.75%，交投區間為105.450-106.650點。彭博美元指數漲0.23%，報1269.30點，本週累漲0.68%，日內交投區間為1260.01-1272.87點。"
-    },
-    {
-      "id": "5290572",
-      "time": "2026-12-19 04:09:26",
-      "tags": [
-        "市場"
-      ],
-      "text": "【芝加哥小麥期貨本週跌超1.5%，大豆油漲超3.1%】週五（12月18日）紐約尾盤，彭博穀物分類指數漲0.3%，報29.0123點，本週累計下跌0.45%。CBOT玉米期貨累跌0.45%，報4.42美元/蒲式耳。CBOT小麥期貨累跌1.52%，報5.5175美元/蒲式耳。CBOT大豆期貨累漲0.67%，報12.6975美元/蒲式耳，豆粕期貨累跌0.38%，豆油期貨累漲3.16%。"
-    },
-    {
-      "id": "5290571",
-      "time": "2026-12-19 04:08:52",
-      "tags": [
-        "其他"
-      ],
-      "text": "阿聯酋航空將波音777X從2027年航班計劃中移除。"
-    },
-    {
-      "id": "5290567",
-      "time": "2026-12-19 04:04:07",
-      "tags": [
-        "其他"
-      ],
-      "text": "巴西最高法院批准BRB資產拆分協議。"
-    },
-    {
-      "id": "5290566",
-      "time": "2026-12-19 04:03:58",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國地質調查局：中大西洋海嶺發生5.5級地震。"
-    },
-    {
-      "id": "5290565",
-      "time": "2026-12-19 04:03:53",
-      "tags": [
-        "其他"
-      ],
-      "text": "惠譽評級：2027年拉美紙漿和造紙行業展望保持中性。"
-    },
-    {
-      "id": "5290562",
-      "time": "2026-12-19 04:03:10",
-      "tags": [
-        "其他"
-      ],
-      "text": "巴克萊銀行：維持2027年布倫特原油每桶88美元的價格預測面臨的風險偏向上行。"
-    },
-    {
-      "id": "5290559",
-      "time": "2026-12-19 04:02:27",
-      "tags": [
-        "其他"
-      ],
-      "text": "eBay：卡森城資料中心將於2027年初開工建設，2029年初投入運營。"
-    },
-    {
-      "id": "5290558",
-      "time": "2026-12-19 04:02:20",
-      "tags": [
-        "其他"
-      ],
-      "text": "eBay：卡森城資料中心初始容量將為24.9兆瓦。eBay將為卡森城開發專案出資建設一座300萬加侖的儲水罐。"
-    },
-    {
-      "id": "5290557",
-      "time": "2026-12-19 04:02:12",
-      "tags": [
-        "其他"
-      ],
-      "text": "eBay與Bagwell市長宣佈在卡森城建設無水設計資料中心。"
-    },
-    {
-      "id": "5290555",
-      "time": "2026-12-19 04:02:03",
-      "tags": [
-        "其他"
-      ],
-      "text": "eBay的資料中心將支援最多1000個建築崗位和45個全職崗位。"
-    },
-    {
-      "id": "5290553",
-      "time": "2026-12-19 04:00:43",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國農業部：美國11月肉牛存欄量同比增長95.0%（市場預估為102.5%）。"
-    },
-    {
-      "id": "5290552",
-      "time": "2026-12-19 04:00:40",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國農業部：美國11月牛銷售量為99.0%（市場預估為99.3%）。"
-    },
-    {
-      "id": "5290551",
-      "time": "2026-12-19 04:00:22",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗外交部發言人：歐洲無法透過指責伊朗獲得安全，也不能依靠順從美國來重塑自身地位】伊朗外交部發言人表示，卡婭・卡拉斯指責伊朗 “輸出動盪”，但歐洲也必須為自身不當行徑與共謀行為承擔責任。歐盟這種不負責任的做法，恰恰助長了歐洲口中想要反對的動盪。歐洲無法透過指責伊朗獲得安全，也不能依靠順從美國來重塑自身地位。這些政策本身就是問題所在，而非解決辦法。"
-    },
-    {
-      "id": "5290545",
-      "time": "2026-12-19 03:57:07",
-      "tags": [
-        "其他"
-      ],
-      "text": "羅馬尼亞預計2027年預算赤字目標為佔GDP的5.3%。"
-    },
-    {
-      "id": "5290542",
-      "time": "2026-12-19 03:55:44",
-      "tags": [
-        "其他"
-      ],
-      "text": "玻利維亞頒佈旨在吸引外資的投資法。"
-    },
-    {
-      "id": "5290540",
-      "time": "2026-12-19 03:52:15",
-      "tags": [
-        "市場"
-      ],
-      "text": "【機構：2026 年手機系統晶片漲價，旗艦機型高價或將常態化】Counterpoint Research表示，2026 年智慧手機系統晶片價格走高，旗艦機型更高售價或成常態。全球智慧手機系統晶片出貨量預計 2026 年同比下滑 20%，但晶片價格持續上漲，廠商策略由追求規模轉向優先保障盈利。入門級、中端系統晶片出貨量預計今年各同比下滑約 30%；旗艦晶片出貨量僅下降 3%，出貨佔比升至 39%。"
-    },
-    {
-      "id": "mkt:01a28ab6-113e-7449-ba0b-794f574d5bec",
-      "time": "2026-12-19 03:51:57",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "South Korea's Lee: Independence is not grounds for an exemption from relocation."
-    },
-    {
-      "id": "5290538",
-      "time": "2026-12-19 03:50:37",
-      "tags": [
-        "其他"
-      ],
-      "text": "劍橋大學表示，已就有關校長克里斯·史密斯行為不當的指控展開調查。"
-    },
-    {
-      "id": "mkt:01a28ab4-ac1e-7449-ba0b-7646b2913be1",
-      "time": "2026-12-19 03:50:25",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "South Korea's Lee: Will safeguard the Bank of Korea's independence in setting interest rates."
-    },
-    {
-      "id": "5290536",
-      "time": "2026-12-19 03:49:06",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "韓國總統李在明表示，韓國央行獨立性並非搬遷例外的依據。"
-    },
-    {
-      "id": "5290535",
-      "time": "2026-12-19 03:48:49",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "韓國總統李在明表示，將保障韓國央行的利率政策獨立性。"
-    },
-    {
-      "id": "5290534",
-      "time": "2026-12-19 03:48:28",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗稱霍爾木茲海峽以東一艘油輪起火】當地時間18日晚，伊朗軍隊海軍表示，一艘油輪在霍爾木茲海峽以東海域，關閉了識別裝置並無視相關警告，發生觸雷起火事故並導致停航。伊朗軍隊強調，船隻經由這一戰略水道的航行，必須遵守伊朗制定的相關規定，並與伊朗武裝部隊進行協調。（央視新聞）"
-    },
-    {
-      "id": "5290532",
-      "time": "2026-12-19 03:46:51",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "電池智慧公司Battery Smart已透過DRHP檔案申請在印度IPO。"
-    },
-    {
-      "id": "5290531",
-      "time": "2026-12-19 03:46:35",
-      "tags": [
-        "國際"
-      ],
-      "text": "【末端配送商 UniUni 在假日物流高峰突然暫停美國境內攬件】假日配送旺季，一家主要末端物流商突然暫停美國業務。發給零售商的通知顯示，末端配送企業 UniUni 已臨時暫停承接發往美國的新貨，恢復時間另行通知。此次美國攬收業務驟然停擺正值假日物流高峰期。"
-    },
-    {
-      "id": "5290528",
-      "time": "2026-12-19 03:43:28",
-      "tags": [
-        "其他"
-      ],
-      "text": "巴西針對BRB的計劃包括由Caixa提供30億雷亞爾貸款。"
-    },
-    {
-      "id": "mkt:01a28aae-2a95-7449-ba0b-6b13e3bc2f75",
-      "time": "2026-12-19 03:43:19",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bullish"
-      ],
-      "text": "Brent crude futures settled at $90.02 a barrel, up 36 cents, or 0.4%."
-    },
-    {
-      "id": "5290527",
-      "time": "2026-12-19 03:41:32",
-      "tags": [
-        "國際"
-      ],
-      "text": "【參議院高票透過五年農業法案 暫緩糧食救助計劃新規兩年】美國參議院週五以壓倒性票數透過一項為期五年的農業法案。法案旨在鞏固面向農戶的聯邦保障體系，同時將去年共和黨重大稅改法案中涉及全國營養救助專案、即將落地的調整延後兩年實施。這份農業法案在參眾兩院均獲得跨黨派廣泛支援。不過部分共和黨人反對推遲各州分擔補充營養援助計劃福利成本的要求——該附加條件是，各州必須把出錯率控制在標準以內。但延期安排是爭取民主黨支援、拿到至少60名參議員票數推進法案的關鍵。法案最終以88票贊成、9票反對獲得透過，現已送交特朗普總統簽署生效。"
-    },
-    {
-      "id": "mkt:01a28aac-2f76-7449-ba0b-6531f4581a7e",
-      "time": "2026-12-19 03:41:09",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bullish"
-      ],
-      "text": "Goldman Sachs still sees some net upside risk to Brent prices in 1H 2027."
-    },
-    {
-      "id": "mkt:01a28aab-dfc6-7449-ba0b-5b1a5b728984",
-      "time": "2026-12-19 03:40:49",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bearish"
-      ],
-      "text": "Goldman Sachs expects Brent crude to fall to the upper end of the $70s per barrel, around $77-$79, by end-2027."
-    },
-    {
-      "id": "5290520",
-      "time": "2026-12-19 03:39:27",
-      "tags": [
-        "觀點"
-      ],
-      "text": "高盛對布倫特原油的看法：仍認為2027年上半年市場價格存在一些淨上行風險。"
-    },
-    {
-      "id": "5290519",
-      "time": "2026-12-19 03:38:19",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國聯邦通訊委員會提議修訂衛星市場準入規則。"
-    },
-    {
-      "id": "5290518",
-      "time": "2026-12-19 03:38:08",
-      "tags": [
-        "觀點"
-      ],
-      "text": "高盛：預計到2027年底，布倫特原油價格將降至每桶70多美元的高位。"
-    },
-    {
-      "id": "5290517",
-      "time": "2026-12-19 03:36:41",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國聯邦通訊委員會審查外國衛星系統在美運營框架。"
-    },
-    {
-      "id": "5290516",
-      "time": "2026-12-19 03:34:03",
-      "tags": [
-        "市場",
-        "央行",
-        "國際"
-      ],
-      "text": "【美元勢創逾兩年來最長周連漲紀錄】美元週五上漲，勢將連續第八週錄得周漲幅，創逾兩年來最長連漲紀錄。日元基本持平，此前日本央行如預期所料加息25個基點至1.5%，為1995年以來最高水平。Macro Hive策略師Viresh Kanabar表示：“臨近年底，我們仍然看漲美元。現階段沒有理由認為走勢會發生逆轉。”"
-    },
-    {
-      "id": "mkt:01a28aa3-0432-7449-ba0b-52b5e8709132",
-      "time": "2026-12-19 03:31:08",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish"
-      ],
-      "text": "WTI crude futures settled at $81.25/bbl, down 26 cents, or 0.32%."
-    },
-    {
-      "id": "5290515",
-      "time": "2026-12-19 03:30:52",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "美國原油期貨結算價為每桶81.25美元，下跌26美分，跌幅0.32%。"
-    },
-    {
-      "id": "5290514",
-      "time": "2026-12-19 03:30:35",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美國航空管理部門新AI工具遭舉報 被指增加飛機相撞風險】一名舉報人稱，美國聯邦航空管理局(FAA)匆忙推出一款旨在減少航班延誤的新型人工智慧工具，正在令空中交通管制員感到困惑，並危及航空旅客的安全。據空中交通管理專家Michael Rejent稱，這款名為SMART的工具曾多次出現問題，包括推薦的航線違反氣象警告，或者未遵循適當通訊規程的情況。“直言不諱地說，如果任由SMART系統繼續給空中交通管理流程製造混亂，並迫使空中交通管制員澄清或糾正其指令，從而增加他們的工作量，飛機相撞的風險將大幅上升，” 代表Rejent的Government Accountability Project的律師週五在向美國國會提交的舉報材料中表示。"
-    },
-    {
-      "id": "mkt:01a28aa1-f7c4-7449-ba0b-4a63554ae9db",
-      "time": "2026-12-19 03:30:00",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact mixed",
-        "WTI"
-      ],
-      "text": "【Eight foreign ministers urge efforts to prevent further escalation in Gulf】The foreign ministers of Egypt, Pakistan, Saudi Arabia, Türkiye, France, Germany, Italy and the United Kingdom expressed concern over the conflict involving the United States, Israel and Iran and reaffirmed support for diplomatic efforts to prevent further escalation in the Gulf. They said freedom, continuity and safety of navigation through the Strait of Hormuz and the Bab el-Mandeb Strait, in accordance with international law, are vital."
-    },
-    {
-      "id": "5290513",
-      "time": "2026-12-19 03:29:53",
-      "tags": [
-        "其他"
-      ],
-      "text": "國際貨幣基金組織根據擴充套件信貸安排向甘比亞撥付約2760萬美元，相關評估由韌性與可持續性信託進行。"
-    },
-    {
-      "id": "mkt:01a28aa1-3798-7449-ba0b-4523ea092eae",
-      "time": "2026-12-19 03:29:10",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "Iran’s Revolutionary Guard said a tanker accused of violating regulations caught fire east of the Strait of Hormuz, Fars News reported."
-    },
-    {
-      "id": "5290512",
-      "time": "2026-12-19 03:28:49",
-      "tags": [
-        "國際"
-      ],
-      "text": "【八國外長髮表聯合宣告 呼籲防止海灣地區局勢進一步升級】當地時間12月18日，埃及、巴基斯坦、沙烏地阿拉伯、土耳其、法國、德國、義大利和英國八國外長在德國柏林舉行會議並就海灣地區局勢發表聯合宣告。八國外長在聯合宣告中對美國、以色列與伊朗之間的衝突現狀表示關切，並重申支援當前旨在防止海灣地區局勢進一步升級的外交努力。聯合宣告還強調，依據國際法保障霍爾木茲海峽和曼德海峽航行自由、暢通和安全至關重要。（央視新聞）"
-    },
-    {
-      "id": "5290511",
-      "time": "2026-12-19 03:27:55",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國聯邦通訊委員會提議為7125-7400兆赫頻段許可證制定規則。"
-    },
-    {
-      "id": "5290510",
-      "time": "2026-12-19 03:27:32",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國聯邦通訊委員會啟動程式，為7 GHz頻段拍賣做準備。"
-    },
-    {
-      "id": "mkt:01a28a9b-8579-7449-ba0b-3b7b4d704911",
-      "time": "2026-12-19 03:22:57",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Precious Metals",
-        "Macro & Rates",
-        "Treasury Yields",
-        "The Fed (FOMC)",
-        "XAUUSD",
-        "Impact bearish",
-        "DXY",
-        "Impact bullish",
-        "US10Y"
-      ],
-      "text": "【Dollar, Treasury yields rise, keeping gold and silver under pressure for second straight week】Gold fell more than 1% on Friday and was down about 2% for the week, on track for a second straight weekly loss, as a stronger dollar, higher Treasury yields and hawkish Fed rate expectations weighed. Cleveland Fed President Beth Hammack said further rate hikes may be needed, while Chicago Fed President Austan Goolsbee said inf remains the Fed’s main policy focus. Markets put the probability of a January hike at 85%, according to FedWatch. The dollar was on track for its longest winning streak in more than three years, raising gold costs for holders of other currencies. Volatility and seasonal holidays also curbed demand in major markets. Spot silver fell 1.27% and was also headed for a second straight weekly loss."
-    },
-    {
-      "id": "5290509",
-      "time": "2026-12-19 03:21:26",
-      "tags": [
-        "國際"
-      ],
-      "text": "【特朗普政府放鬆重型卡車空氣汙染管控 或抬升排放水平】特朗普政府放鬆針對巴士、半掛牽引車等新型重型卡車的空氣汙染管控。該舉措或降低車企成本，但有可能推高排放水平。 美國環境保護署週五表示，將把拜登政府定下的卡車質保要求由10年縮短至5年。該機構還為車企延後數年落實新車使用年限相關規定，並允許部分廠商繼續出售排放水平更高的舊款車型，前提是繳納罰金，且罰金標準將逐年上調。"
-    },
-    {
-      "id": "5290505",
-      "time": "2026-12-19 03:19:10",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美國能源部長：今天為Lux超級計算機剪綵】美國能源部長賴特表示，今天為這臺Lux超級計算機剪綵。這臺計算機從美國能源部、AMD和HPE達成協議到建成不到12個月，並在9個月內建成了全球頂尖的人工智慧超級計算機之一，將大幅加快科學發現的步伐。"
-    },
-    {
-      "id": "5290502",
-      "time": "2026-12-19 03:18:12",
-      "tags": [
-        "其他"
-      ],
-      "text": "惠譽評級：併購活動與穩定基本面並存，醫療供應鏈評級餘量喜憂參半。"
-    },
-    {
-      "id": "5290495",
-      "time": "2026-12-19 03:13:17",
-      "tags": [
-        "國際"
-      ],
-      "text": "澤連斯基：我還與北約秘書長呂特會面，詳細討論了哪些其他國家可以為我們提供額外防空支援。我們正在推進所有這些工作。"
-    },
-    {
-      "id": "5290494",
-      "time": "2026-12-19 03:13:07",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "澤連斯基：二十國集團峰會期間，歐洲領導人全力支援烏克蘭。我們將交通免籤制度再延長兩年，並與歐盟委員會主席馮德萊恩簽署了無人機協議。"
-    },
-    {
-      "id": "5290491",
-      "time": "2026-12-19 03:11:47",
-      "tags": [
-        "其他"
-      ],
-      "text": "委內瑞拉公佈赦免名單，其中包括反對派人士。"
-    },
-    {
-      "id": "5290490",
-      "time": "2026-12-19 03:11:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "中國地震臺網正式測定：12月19日03時05分在西藏那曲市巴青縣（北緯32.31度，東經93.87度）發生3.0級地震，震源深度10千米。"
-    },
-    {
-      "id": "5290487",
-      "time": "2026-12-19 03:09:57",
-      "tags": [
-        "其他"
-      ],
-      "text": "委內瑞拉在官方公報上公佈赦免法令。"
-    },
-    {
-      "id": "5290484",
-      "time": "2026-12-19 03:08:53",
-      "tags": [
-        "宏觀",
-        "市場"
-      ],
-      "text": "【巴西預計2027年聯邦債務最高將攀升16%】巴西財政部預測，由於高昂的借貸成本持續給拉美最大經濟體的財政帶來壓力，2027年該國聯邦公共債務規模最高將攀升16%，達到11.5萬億雷亞爾（約合2.03萬億美元）。在其年度融資計劃中，財政部設定了明年年底債務餘額的目標區間為10.9萬億至11.5萬億雷亞爾，高於2026年預計的9.9萬億雷亞爾。在明年到期的2.1萬億雷亞爾國內債務中，有56.7%是與巴西基準利率（Selic）掛鉤的浮動利率證券，目前該基準利率為13.75%。這凸顯了在旨在控制通脹的限制性貨幣政策下，債務再融資所面臨的成本壓力。財政部計劃明年將浮動利率債務的佔比從2026年底預計的51.3%降至47%-51%之間。"
-    },
-    {
-      "id": "5290483",
-      "time": "2026-12-19 03:08:46",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國環保署最終確定放寬拜登重型卡車排放要求的規定。"
-    },
-    {
-      "id": "5290482",
-      "time": "2026-12-19 03:08:14",
-      "tags": [
-        "公司"
-      ],
-      "text": "凱雷集團授予執行長施瓦茨價值5600萬美元的新股票獎勵。"
-    },
-    {
-      "id": "5290481",
-      "time": "2026-12-19 03:08:07",
-      "tags": [
-        "其他"
-      ],
-      "text": "市場訊息：英偉達正要求AI雲服務商加強下游客戶審查，持續核查租用算力的企業，並向英偉達報告已知或疑似違反出口管制規定的行為。新增合規程式可能導致部分英偉達晶片交付延遲。"
-    },
-    {
-      "id": "mkt:01a28a8c-d539-7449-ba0b-328788036318",
-      "time": "2026-12-19 03:06:54",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Iraq seizes 181 drones in Baghdad suburbs】Iraq’s Counter Terrorism Service said on the 18th that it seized three large warehouses in operations across Baghdad’s outskirts, recovering 181 drones of various types, several missiles, three ground-control stations and large quantities of drone airframes, components, combat supplies and equipment. The statement did not identify who owned the seized materiel."
-    },
-    {
-      "id": "5290480",
-      "time": "2026-12-19 03:05:39",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國證券交易委員會工作人員已為參與Equiniti股票重新格式化計劃的發行人提供不採取行動豁免。"
-    },
-    {
-      "id": "mkt:01a28a8b-8716-7449-ba0b-28d755a716c6",
-      "time": "2026-12-19 03:05:29",
-      "tags": [
-        "MKT News",
-        "Star Stocks",
-        "NVIDIA",
-        "Market Themes",
-        "AI Revolution",
-        "Magnificent 7",
-        "NVDA.O",
-        "Impact bearish",
-        "Nasdaq100"
-      ],
-      "text": "【NVIDIA requires AI cloud providers to tighten screening, risking chip delivery delays】NVIDIA (NVDA.O) is requiring AI cloud providers to strengthen screening of downstream customers, continuously monitor companies renting computing capacity and report known or suspected export-control violations, CNBC reported. Providers must retain screening records and submit them to NVIDIA on request. New compliance procedures could delay some chip deliveries, two people familiar with the matter said. Buyers also face additional customer checks and on-site data-center inspections, adding pressure to procurement lead times of 8-12 months for some smaller computing clusters."
-    },
-    {
-      "id": "5290479",
-      "time": "2026-12-19 03:05:15",
-      "tags": [
-        "其他"
-      ],
-      "text": "【沙特主導多國聯軍稱吉贊省一配電站遭胡塞武裝襲擊】當地時間12月18日晚，沙烏地阿拉伯主導的多國聯軍發表宣告稱，位於沙特西南部吉贊省馬達亞地區的一座配電站遭葉門胡塞武裝襲擊。當天稍早，葉門胡塞武裝釋出宣告稱打擊沙特境內多個能源、電力設施及軍事目標，打擊範圍涉及沙特首都利雅得的煉油廠、蒸餾塔和第九電站，吉贊一座電站，以及沙特東部地區的哈維亞天然氣處理廠。（央視新聞）"
-    },
-    {
-      "id": "5290478",
-      "time": "2026-12-19 03:05:01",
-      "tags": [
-        "市場"
-      ],
-      "text": "在岸人民幣兌美元（CNY）北京時間03:00收報6.7030元，較週四夜盤收盤漲31點。成交量429.59億美元。"
-    },
-    {
-      "id": "5290477",
-      "time": "2026-12-19 03:04:58",
-      "tags": [
-        "其他"
-      ],
-      "text": "Coinbase任命Luuk Strijers負責領導交易所業務。"
-    },
-    {
-      "id": "5290476",
-      "time": "2026-12-19 03:04:51",
-      "tags": [
-        "其他"
-      ],
-      "text": "EQUINITI與BULLISH宣佈推出首個將傳統股票實時轉換為數字股票的機制。"
-    },
-    {
-      "id": "5290475",
-      "time": "2026-12-19 03:04:45",
-      "tags": [
-        "國際"
-      ],
-      "text": "【澤連斯基：與特朗普討論了停火事宜 試圖將停火延長至1月8日之後】澤連斯基表示：我們與美國總統特朗普討論了停火事宜，隨後在談判代表層面進行了討論，今天又在軍事層面進行了討論。停火的第一階段將於12月24日開始，第二階段於12月31日開始，第三階段將於1月6日開始。軍方將討論細節。我們相信這次停火完全有可能奏效。我們討論了覆蓋我們全部領土的全面停火，包括黑海海域。至於我方，我們將嚴格按照商定的內容行事。至於俄羅斯方面，我們拭目以待。但無論如何，烏克蘭始終會對等回應。我們還與特朗普總統討論了延長停火的可能性，試圖將停火延長至1月8日之後。我們拭目以待。"
-    },
-    {
-      "id": "5290474",
-      "time": "2026-12-19 03:03:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "【參議員哈桑就人工智慧與資料中心事宜質詢美國內政部長】新罕布什爾州民主黨參議員瑪吉·哈桑將內政部長道格·伯古姆列為其針對特朗普政府首批調查物件之一，重點關注被曝光的伯古姆在人工智慧領域的投資，以及內政部的資料中心審批流程。哈桑即將出任參議院國土安全與政府事務委員會主席，該職位擁有獨立簽發傳票的權力。她要求伯古姆就ProPublica近期一項調查作出說明。該調查稱，伯古姆持有最高價值6400萬美元的人工智慧行業投資。內政部發言人當時對ProPublica表示，伯古姆“已履行聯邦倫理申報與財務披露相關義務”。"
-    },
-    {
-      "id": "5290473",
-      "time": "2026-12-19 03:01:54",
-      "tags": [
-        "其他"
-      ],
-      "text": "哈桑考慮讓伯古姆負責調查人工智慧和資料中心問題。"
-    },
-    {
-      "id": "mkt:01a28a87-f8a7-7449-ba0b-24c2c8b9133a",
-      "time": "2026-12-19 03:01:36",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "Hang Seng Index",
-        "Impact bullish"
-      ],
-      "text": "Hang Seng Index futures rose 0.04% to 22,055 in overnight trading, a 48-point premium to the cash index."
-    },
-    {
-      "id": "5290472",
-      "time": "2026-12-19 03:01:28",
-      "tags": [
-        "其他"
-      ],
-      "text": "阿根廷11月貿易順差32.59億美元。"
-    },
-    {
-      "id": "5290471",
-      "time": "2026-12-19 03:01:18",
-      "tags": [
-        "其他"
-      ],
-      "text": "奧普雷亞表示，羅馬尼亞正就黑海事件與北約保持聯絡。"
-    },
-    {
-      "id": "5290470",
-      "time": "2026-12-19 03:01:16",
-      "tags": [
-        "其他"
-      ],
-      "text": "譯文：阿根廷第三季度失業率為8.3%。"
-    },
-    {
-      "id": "5290469",
-      "time": "2026-12-19 03:01:08",
-      "tags": [
-        "其他"
-      ],
-      "text": "阿根廷11月出口額為92.02億美元；預計為97億美元。"
-    },
-    {
-      "id": "5290468",
-      "time": "2026-12-19 03:00:02",
-      "tags": [
-        "市場"
-      ],
-      "text": "恒指期貨夜盤收漲0.09%，報22066.12點，高水59.48點。"
-    },
-    {
-      "id": "mkt:01a28a85-4b25-7449-ba0b-1d81a3428c64",
-      "time": "2026-12-19 02:58:40",
-      "tags": [
-        "MKT News",
-        "Macro & Rates"
-      ],
-      "text": "Colombia does not necessarily have to follow the Fed's rate path, the central bank governor said."
-    },
-    {
-      "id": "5290465",
-      "time": "2026-12-19 02:54:21",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "哥倫比亞央行行長：哥倫比亞可能需要採取額外措施來解決赤字問題。哥倫比亞短期內可能面臨失業率上升。"
-    },
-    {
-      "id": "5290464",
-      "time": "2026-12-19 02:53:54",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "哥倫比亞央行行長：哥倫比亞不一定跟隨美聯儲的利率路徑。"
-    },
-    {
-      "id": "5290462",
-      "time": "2026-12-19 02:50:13",
-      "tags": [
-        "公司"
-      ],
-      "text": "市場訊息：網路安全初創公司Cato Networks考慮2027年IPO。"
-    },
-    {
-      "id": "5290461",
-      "time": "2026-12-19 02:47:38",
-      "tags": [
-        "其他"
-      ],
-      "text": "【伊拉克反恐局在巴格達郊區查獲181架無人機】伊拉克反恐局18日發表宣告說，該局在巴格達郊區多地開展專項行動，查獲3座大型倉庫，繳獲181架無人機、多枚導彈及一批作戰物資和裝備。 宣告說，繳獲的無人機涵蓋多種型號。此外，行動還繳獲多枚導彈、3套地面控制站，以及大量無人機機體、零部件和控制制導裝置。宣告未提及查獲物資的具體歸屬。所有繳獲物資已被查扣並妥善處置，防止其被用於危害民眾安全和國家穩定的活動。反恐局表示，將繼續履行安全和情報職責，打擊各類威脅源頭，在其危及民眾安全之前挫敗相關企圖。（新華社）"
-    },
-    {
-      "id": "5290460",
-      "time": "2026-12-19 02:43:20",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特領導的聯軍稱，葉門胡塞武裝襲擊了吉讚的一處配電設施。"
-    },
-    {
-      "id": "mkt:01a28a77-0df9-7449-ba0b-14521e528898",
-      "time": "2026-12-19 02:43:07",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "Saudi-led coalition: Yemen's Houthi forces attacked a power distribution substation in Jizan."
-    },
-    {
-      "id": "mkt:01a28a75-58ca-7449-ba0b-0bbac08cdeb0",
-      "time": "2026-12-19 02:41:15",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "Chip Wars"
-      ],
-      "text": "The Information: Qatar-based telecom operator Ooredoo has paused talks to acquire a group of data centers in Indonesia because of new U.S. restrictions on advanced AI chip exports."
-    },
-    {
-      "id": "5290459",
-      "time": "2026-12-19 02:38:24",
-      "tags": [
-        "其他"
-      ],
-      "text": "【法國在格陵蘭島開展極寒軍事訓練】當地時間12月18日，法國國防部發布公報稱，法國空天軍於12月16日至20日在格陵蘭島康克魯斯瓦格軍事航空基地部署A400M運輸機機組，開展極寒環境訓練，並協助丹麥軍方執行兩項後勤保障任務。法國國防部表示，法國空天軍還計劃從2027年2月中旬起，與丹麥、挪威、瑞典等北極地區夥伴開展系列極寒訓練。（央視）"
-    },
-    {
-      "id": "mkt:01a28a72-b8d5-7449-ba0b-06965bd6ca13",
-      "time": "2026-12-19 02:38:23",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "【France conducts extreme-cold military training in Greenland】France deployed Air and Space Force A400M crews to Kangerlussuaq military air base in Greenland from Dec. 16-20 for extreme-cold training and to support two Danish military logistics missions, the French Defense Ministry said Dec. 18. The force plans a series of cold-weather exercises with Denmark, Norway, Sweden and other Arctic partners from mid-February 2027."
-    },
-    {
-      "id": "5290458",
-      "time": "2026-12-19 02:38:19",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：Ooredoo暫停洽談收購多個印尼資料中心。"
-    },
-    {
-      "id": "mkt:01a28a6f-3037-7449-ba0a-f9b5315ebd00",
-      "time": "2026-12-19 02:34:31",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bearish"
-      ],
-      "text": "Intercontinental Exchange: Diesel speculators cut net long positions by 9,485 contracts to 32,116 in the week ended Dec. 15."
-    },
-    {
-      "id": "mkt:01a28a6e-c613-7449-ba0a-f33349c15673",
-      "time": "2026-12-19 02:34:04",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bearish"
-      ],
-      "text": "ICE: Speculators’ net long position in Brent crude fell by 39,455 contracts to 100,557 in the week to Dec. 15."
-    },
-    {
-      "id": "5290456",
-      "time": "2026-12-19 02:34:02",
-      "tags": [
-        "市場"
-      ],
-      "text": "洲際交易所（ICE）資料顯示，截至12月15日當週，柴油投機者淨多頭頭寸減少9485份合約，至32116份。"
-    },
-    {
-      "id": "5290455",
-      "time": "2026-12-19 02:33:53",
-      "tags": [
-        "市場"
-      ],
-      "text": "洲際交易所（ICE）：截至12月15日當週，布倫特原油投機者淨多頭頭寸減少39,455份合約，至100,557份。"
-    },
-    {
-      "id": "5290454",
-      "time": "2026-12-19 02:33:25",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "羅馬尼亞財政部長表示，2027年預算將把赤字目標定為經濟產出的5.3%。"
-    },
-    {
-      "id": "mkt:01a28a6c-ddd0-7449-ba0a-eb454ed14480",
-      "time": "2026-12-19 02:31:59",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Precious Metals",
-        "Energy",
-        "Market Regions",
-        "Greater China",
-        "XAUUSD",
-        "Impact bearish",
-        "WTI",
-        "Impact bullish"
-      ],
-      "text": "【Night-session most-active contracts close】At the 2:30 a.m. close, Shanghai gold fell 0.65% to 792 yuan per gram, silver fell 0.65% to 10,284 yuan per kg, and SC crude oil rose 0.98% to 587 yuan per barrel."
-    },
-    {
-      "id": "mkt:01a28a6c-d5b2-7449-ba0a-e3dccd922589",
-      "time": "2026-12-19 02:31:57",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Precious Metals",
-        "Market Regions",
-        "Greater China",
-        "XAUUSD",
-        "Impact bearish"
-      ],
-      "text": "Shanghai Gold Exchange gold T+D fell 0.54% to 791.05 yuan/gram in Friday evening trading on Dec. 18, while silver T+D rose 0.12% to 10,280 yuan/kg."
-    },
-    {
-      "id": "5290450",
-      "time": "2026-12-19 02:30:02",
-      "tags": [
-        "市場"
-      ],
-      "text": "上期所原油期貨夜盤收漲0.98%，報587.40元人民幣/桶。滬金夜盤收跌0.65%，滬銀收跌0.65%。"
-    },
-    {
-      "id": "mkt:01a28a67-a223-7449-ba0a-dd36363c4202",
-      "time": "2026-12-19 02:26:16",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "A majority of Colombia’s central bank board members supported the rate decision."
-    },
-    {
-      "id": "mkt:01a28a67-9280-7449-ba0a-d1d40f52fa3d",
-      "time": "2026-12-19 02:26:13",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "Colombia's central bank raised its policy rate by 25 bps to 12.50%."
-    },
-    {
-      "id": "5290449",
-      "time": "2026-12-19 02:26:00",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "哥倫比亞央行將貸款利率從12.25%上調至12.50%。"
-    },
-    {
-      "id": "em:qqyh_mlc:202612193959470872",
-      "time": "2026-12-19 02:25:54",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "【美國國會預算辦公室上調增長和通脹預期 並預計美聯儲2027年繼續加息】根據美國國會預算辦公室（CBO）釋出的最新報告，美國實際GDP增速預計將從2026年的2.6%放緩至2027年的2.2%，2028年維持2.2%，2029年進一步降至2.0%，AI相關投資和消費支出仍將為經濟提供支撐。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612193959470872",
-      "time": "2026-12-19 02:25:54",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "【美國國會預算辦公室上調增長和通脹預期 並預計美聯儲2027年繼續加息】根據美國國會預算辦公室（CBO）釋出的最新報告，美國實際GDP增速預計將從2026年的2.6%放緩至2027年的2.2%，2028年維持2.2%，2029年進一步降至2.0%，AI相關投資和消費支出仍將為經濟提供支撐。"
-    },
-    {
-      "id": "5290448",
-      "time": "2026-12-19 02:25:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國交通部長達菲：假日航空旅行預計將達到20年來的最繁忙水平。"
-    },
-    {
-      "id": "mkt:01a28a63-4201-7449-ba0a-cc639d83e0d0",
-      "time": "2026-12-19 02:21:30",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Iraqi pro-Iran group Kataib Hezbollah said changes to its deployment pattern in Jurf al-Sakhar would not diminish the area’s importance to the group."
-    },
-    {
-      "id": "5290446",
-      "time": "2026-12-19 02:20:10",
-      "tags": [
-        "其他"
-      ],
-      "text": "羅馬尼亞內政部副部長表示，週五晚間羅馬尼亞黑海沿岸附近又有兩艘船隻遭無人機襲擊。"
-    },
-    {
-      "id": "mkt:01a28a61-e654-7449-ba0a-c321446a393c",
-      "time": "2026-12-19 02:20:01",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK",
-        "Brent",
-        "Impact bullish"
-      ],
-      "text": "Romania's deputy interior minister said two more vessels were attacked by drones near the country's Black Sea coast on Friday evening."
-    },
-    {
-      "id": "mkt:01a28a61-179d-7449-ba0a-bc10bc0e0572",
-      "time": "2026-12-19 02:19:08",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Hezbollah: Confiscating weapons violates the arms-control agreement signed by Iraq's prime minister."
-    },
-    {
-      "id": "em:qqyh_mlc:202612193959470351",
-      "time": "2026-12-19 02:19:03",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "週五（12月18日），美聯儲隔夜逆回購協議（RRP）使用規模為4.68億美元。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612193959470351",
-      "time": "2026-12-19 02:19:03",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "週五（12月18日），美聯儲隔夜逆回購協議（RRP）使用規模為4.68億美元。"
-    },
-    {
-      "id": "mkt:01a28a60-ed67-7449-ba0a-b498cf3baa82",
-      "time": "2026-12-19 02:18:57",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. Transportation Secretary Duffy said the department is making major changes to its oversight after a telecommunications outage halted flights nationwide on Nov. 13."
-    },
-    {
-      "id": "5290444",
-      "time": "2026-12-19 02:18:15",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國交通部長達菲表示，因電信故障導致11月13日全國航班停飛後，交通部正在對監管作出重大調整。"
-    },
-    {
-      "id": "5290443",
-      "time": "2026-12-19 02:16:38",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "週五（12月18日），美聯儲隔夜逆回購協議（RRP）使用規模為4.68億美元（交易對手15家），上個交易日報195.02億美元（交易對手4家）。"
-    },
-    {
-      "id": "mkt:01a28a5e-c17d-7449-ba0a-aad92d9fb45c",
-      "time": "2026-12-19 02:16:35",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "The Fed accepted $468 million from 15 counterparties in its fixed-rate reverse repo operation."
-    },
-    {
-      "id": "5290442",
-      "time": "2026-12-19 02:15:22",
-      "tags": [
-        "其他"
-      ],
-      "text": "巴西國家國庫局局長萊亞爾表示，巴西仍有意發行期限較長的固定利率證券，將在視窗有利時進行，希望是在明年。"
-    },
-    {
-      "id": "5290441",
-      "time": "2026-12-19 02:15:06",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "美國天然氣期貨跌超3.00%，現報2.332美元/百萬英熱。"
-    },
-    {
-      "id": "5290440",
-      "time": "2026-12-19 02:14:54",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國疾病控制與預防中心：TGS將在11個主要國際門戶機場運營，擴大全球旅行航線的覆蓋範圍。"
-    },
-    {
-      "id": "mkt:01a28a5c-d213-7449-ba0a-a1cbeb861bce",
-      "time": "2026-12-19 02:14:28",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Yemen’s Houthi movement said the Saudi air force conducted 132 airstrikes and missile attacks on civilian facilities in Sanaa and the provinces of Taiz, Lahij, Saada, Hajjah, Hodeidah and Al Jawf over the past 24 hours. It said the total number of Saudi-U.S. coalition airstrikes and missile attacks since the conflict escalated had reached 8,300."
-    },
-    {
-      "id": "5290439",
-      "time": "2026-12-19 02:13:46",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國疾病控制與預防中心宣佈擴大旅客基因組監測計劃的更新措施。"
-    },
-    {
-      "id": "5290438",
-      "time": "2026-12-19 02:13:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "巴西國家國庫局局長萊亞爾表示，明年為巴西提供了一個機會，可遏制公共債務中浮動利率證券的增長。"
-    },
-    {
-      "id": "mkt:01a28a57-1924-7449-ba0a-99e9b80cdac3",
-      "time": "2026-12-19 02:08:13",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "US Economy",
-        "DXY",
-        "Impact bullish",
-        "US10Y",
-        "Nasdaq100",
-        "Impact mixed"
-      ],
-      "text": "【US CBO sees Fed continuing rate hikes in 2027, AI investment supporting growth】The CBO expects US real GDP growth to slow to 2.2% in 2027 from 2.6% in 2026, hold at 2.2% in 2028 and ease to 2.0% in 2029, with AI-related investment and consumer spending continuing to support the economy. As energy prices decline, annual PCE inflation is forecast to fall to 2.4% in 2027 and core PCE inflation to 2.5%. But the CBO expects the Fed to continue raising rates in 1H 2027 amid inflation pressures, taking the federal funds rate to 4.5% in Q2 before gradual cuts. Unemployment is projected to edge up to 4.1% by end-2029 from 4.0% at end-2026. The CBO raised its forecasts for growth, inflation and interest rates over the next three years from its February projections."
-    },
-    {
-      "id": "5290436",
-      "time": "2026-12-19 02:05:15",
-      "tags": [
-        "其他"
-      ],
-      "text": "Hyperscale Data：預計其Dowagiac園區的總投資約為14億美元。計劃新增40兆瓦電力容量和32兆瓦關鍵算力容量。"
-    },
-    {
-      "id": "mkt:01a28a53-fb92-7449-ba0a-90864813b550",
-      "time": "2026-12-19 02:04:49",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "Hyperscale Data said its Alliance Cloud unit is preparing to begin powering its Michigan data center after receiving municipal approval to complete construction of the AI facility in Dowagiac."
-    },
-    {
-      "id": "mkt:01a28a53-d62d-7449-ba0a-8ac16ad414ed",
-      "time": "2026-12-19 02:04:39",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish",
-        "Brent"
-      ],
-      "text": "U.S. energy firms added rigs for a second straight week, Baker Hughes says."
-    },
-    {
-      "id": "5290435",
-      "time": "2026-12-19 02:03:07",
-      "tags": [
-        "公司"
-      ],
-      "text": "超大規模資料公司旗下 Alliance Cloud Services 獲得市政府批准，可完成密歇根州道瓦賈克人工智慧資料中心專案。Alliance Cloud Services 將啟動密歇根州設施通電。"
-    },
-    {
-      "id": "mkt:01a28a51-d585-7449-ba0a-8371a3458ca9",
-      "time": "2026-12-19 02:02:27",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy"
-      ],
-      "text": "U.S. natural gas rigs totaled 126 in the week ended Dec. 18, unchanged from the previous week."
-    },
-    {
-      "id": "mkt:01a28a51-d43c-7449-ba0a-7b6906467be5",
-      "time": "2026-12-19 02:02:21",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish",
-        "Brent"
-      ],
-      "text": "The U.S. oil rig count was 476 in the week ended Dec. 18, up from 472 previously."
-    },
-    {
-      "id": "mkt:01a28a51-d04d-7449-ba0a-7675685dcd96",
-      "time": "2026-12-19 02:02:20",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish"
-      ],
-      "text": "U.S. total rig count rose to 612 in the week ended Dec. 18, from 608 previously."
-    },
-    {
-      "id": "mkt:01a28a50-e2d0-7449-ba0a-6f75fb28726e",
-      "time": "2026-12-19 02:01:26",
-      "tags": [
-        "MKT News",
-        "Economic Calendar",
-        "Important"
-      ],
-      "text": "United States | Weekly Total Rig Count (Dec.18) | actual 612 | previous 608"
-    },
-    {
-      "id": "mkt:01a28a50-cc8b-7449-ba0a-60522ca252e4",
-      "time": "2026-12-19 02:01:20",
-      "tags": [
-        "MKT News",
-        "Economic Calendar",
-        "Important"
-      ],
-      "text": "United States | Weekly Total Natural Gas Rig Count (Dec.18) | actual 126 | previous 126"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612193959467981",
-      "time": "2026-12-19 02:01:19",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "【資料】美國至12月18日當週石油鑽井總數476口，前值472口。"
-    },
-    {
-      "id": "5290434",
-      "time": "2026-12-19 02:01:07",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國至12月18日當週石油鑽井總數 476口，前值472口。\n美國至12月18日當週天然氣鑽井總數 126口，前值126口。\n美國至12月18日當週總鑽井總數 612口，前值608口。"
-    },
-    {
-      "id": "mkt:01a28a50-7ed1-7449-ba0a-58bde94d0920",
-      "time": "2026-12-19 02:01:00",
-      "tags": [
-        "MKT News",
-        "Economic Calendar",
-        "Important"
-      ],
-      "text": "United States | Weekly Total Oil Rig Count (Dec.18) | actual 476 | previous 472"
-    },
-    {
-      "id": "mkt:01a28a50-5bc4-7449-ba0a-5048fcfba74b",
-      "time": "2026-12-19 02:00:51",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "China successfully launched the Yaogan-50 05 satellite."
-    },
-    {
-      "id": "5290433",
-      "time": "2026-12-19 02:00:14",
-      "tags": [
-        "其他"
-      ],
-      "text": "塞內加爾官方債權人委員會：鼓勵多邊開發銀行最大限度加大對塞內加爾的支援。其成員承諾與塞內加爾就債務處理條款進行談判，相關條款將最終確定在一份諒解備忘錄中。"
-    },
-    {
-      "id": "5290432",
-      "time": "2026-12-19 01:59:56",
-      "tags": [
-        "其他"
-      ],
-      "text": "塞內加爾官方信貸委員會：支援塞內加爾擬議中的國際貨幣基金組織支援計劃。"
-    },
-    {
-      "id": "5290431",
-      "time": "2026-12-19 01:57:27",
-      "tags": [
-        "其他"
-      ],
-      "text": "【我國成功發射遙感五十號05星】12月19日1時12分，我國在太原衛星發射中心使用長征六號改運載火箭，成功將遙感五十號05星發射升空，衛星順利進入預定軌道，發射任務取得圓滿成功。遙感五十號05星主要用於國土普查、農作物估產和防災減災等領域。這次任務是長征系列運載火箭的第687次飛行。（新華社）"
-    },
-    {
-      "id": "5290430",
-      "time": "2026-12-19 01:55:55",
-      "tags": [
-        "其他"
-      ],
-      "text": "LME期銅收跌42美元，報11956美元/噸。LME期鋁收漲24美元，報2730美元/噸。LME期鋅收漲48美元，報3556美元/噸。LME期鉛收跌2美元，報1870美元/噸。LME期鎳收跌46美元，報15011美元/噸。LME期錫收跌716美元，報41012美元/噸。LME期鈷收平，報49585美元/噸。"
-    },
-    {
-      "id": "mkt:01a28a49-bbad-7449-ba0a-4c530bb17e1e",
-      "time": "2026-12-19 01:53:37",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Belarusian and Azerbaijani foreign ministers reportedly spoke by phone."
-    },
-    {
-      "id": "mkt:01a28a49-6c64-7449-ba0a-405a42e242ee",
-      "time": "2026-12-19 01:53:17",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Russia's envoy to the UN Security Council called for an immediate end to hostilities on the Lebanon-Israel border."
-    },
-    {
-      "id": "mkt:01a28a49-0c25-7449-ba0a-3f902a3ecc64",
-      "time": "2026-12-19 01:52:52",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "US Economy"
-      ],
-      "text": "U.S. Democratic Senator Elizabeth Warren said she will seek to abolish the debt ceiling next year."
-    },
-    {
-      "id": "5290429",
-      "time": "2026-12-19 01:51:53",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列常駐聯合國代表表示，預計聯合國駐黎巴嫩臨時部隊從下月起將專注於一件事：迅速有序地撤出。"
-    },
-    {
-      "id": "mkt:01a28a46-7a05-7449-ba0a-3668ee0f1188",
-      "time": "2026-12-19 01:50:04",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Commodities",
-        "Energy",
-        "WTI"
-      ],
-      "text": "U.S. oil rig count for the week ended Dec. 18 due in 10 minutes."
-    },
-    {
-      "id": "mkt:01a28a45-5a40-7449-ba0a-298c035c45db",
-      "time": "2026-12-19 01:48:50",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "US Economy"
-      ],
-      "text": "U.S. Democratic Senator Elizabeth Warren said Democrats are discussing how to address the debt ceiling."
-    },
-    {
-      "id": "5290426",
-      "time": "2026-12-19 01:48:38",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國參議員沃倫：民主黨人正在討論如何應對債務上限問題。"
-    },
-    {
-      "id": "5290425",
-      "time": "2026-12-19 01:47:56",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國參議員沃倫表示，她將於明年尋求廢除債務上限。"
-    },
-    {
-      "id": "mkt:01a28a40-1339-7449-ba0a-22d903337352",
-      "time": "2026-12-19 01:43:04",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Russia reports power outage in Zaporizhzhia region】Russian-appointed Zaporizhzhia regional governor Yevgeny Balitsky said late Dec. 18 that a fault on the main power grid outside the region had cut power to the region."
-    },
-    {
-      "id": "5290424",
-      "time": "2026-12-19 01:42:59",
-      "tags": [
-        "其他"
-      ],
-      "text": "【俄稱扎波羅熱地區供電中斷】俄方任命的扎波羅熱地區行政長官巴利茨基12月18日晚間通報，位於該地區之外的主幹電網發生事故斷電，導致扎波羅熱地區供電中斷。（央視）"
-    },
-    {
-      "id": "5290421",
-      "time": "2026-12-19 01:41:43",
-      "tags": [
-        "其他"
-      ],
-      "text": "黎巴嫩總理表示，三方框架內的對等原則和分階段實施必須按照時間表轉化為實際步驟。"
-    },
-    {
-      "id": "mkt:01a28a3e-aee1-7449-ba0a-1a686e03a755",
-      "time": "2026-12-19 01:41:32",
-      "tags": [
-        "MKT News",
-        "Market Regions"
-      ],
-      "text": "TASS: Crimea is without power across the peninsula after a fault in the main grid outside the peninsula, the energy department says."
-    },
-    {
-      "id": "mkt:01a28a3d-af46-7449-ba0a-10bd60deca7d",
-      "time": "2026-12-19 01:40:27",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "Fitch Ratings: Credit performance in developed Europe will be uneven in 2027."
-    },
-    {
-      "id": "5290420",
-      "time": "2026-12-19 01:39:47",
-      "tags": [
-        "國際"
-      ],
-      "text": "俄羅斯有報道稱，克里米亞斷電。"
-    },
-    {
-      "id": "mkt:01a28a3c-d13f-7449-ba0a-0cbd4fab6fba",
-      "time": "2026-12-19 01:39:30",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "Crimea hit by power outage, TASS reports."
-    },
-    {
-      "id": "mkt:01a28a3b-a135-7449-ba0a-043464a00e5b",
-      "time": "2026-12-19 01:38:13",
-      "tags": [
-        "MKT News",
-        "Star Stocks",
-        "NVIDIA",
-        "Market Themes",
-        "Magnificent 7",
-        "NVDA.O"
-      ],
-      "text": "U.S. Senator Cory Booker: We received a letter from NVIDIA’s board and are reviewing it."
-    },
-    {
-      "id": "5290419",
-      "time": "2026-12-19 01:36:54",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "巴西財政部表示，外債回購操作是提升主權收益率曲線流動性和效率的一種可能選項。"
-    },
-    {
-      "id": "5290418",
-      "time": "2026-12-19 01:35:29",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "巴西財政部表示，正在研究相關舉措，使非居民投資者能夠透過歐洲清算銀行和明訊銀行投資巴西國內政府債券。"
-    },
-    {
-      "id": "5290417",
-      "time": "2026-12-19 01:35:21",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "【美國國會預算辦公室上調增長和通脹預期 料明年二季度利率升至4.5%】美國國會預算辦公室(CBO)上調了經濟增長預期，同時預計未來幾年通脹率將高於此前預期，這也意味著利率將處於更高水平。無黨派機構CBO週五釋出的經濟預測顯示，按第四季度同比口徑計算，美國經濟2026年料增長2.6%，高於2月預測的2.2%。預計2027年和2028年經濟增速將放緩至2.2%。談及未來幾年，CBO在報告中表示，“儘管AI相關投資增速放緩，但在此期間仍將保持強勁勢頭。”這類投資包括企業在資料中心、計算機、電力基礎設施、軟體以及人工智慧建設其他相關領域的支出。以美聯儲青睞的通脹指標衡量，今年年底通脹率將達到3.7%，高於此前預測的2.7%。CBO預計，個人消費支出(PCE)價格指數漲幅到2029年將放緩至2.1%，距離決策者實現2%的通脹目標仍有一定差距。"
-    },
-    {
-      "id": "5290416",
-      "time": "2026-12-19 01:34:56",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "巴西財政部：我們認為可持續債券是補充性工具。"
-    },
-    {
-      "id": "mkt:01a28a38-576e-7449-ba09-fbf29a7bbc34",
-      "time": "2026-12-19 01:34:37",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "Brazil’s Finance Ministry: After returning to the euro market in 2026, we aim to establish benchmarks across currencies and maturities."
-    },
-    {
-      "id": "mkt:01a28a38-36f4-7449-ba09-f346ae3b7aea",
-      "time": "2026-12-19 01:34:29",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Lebanon's prime minister says he welcomes the UN Security Council resolution, though it falls short of everything they had hoped for."
-    },
-    {
-      "id": "mkt:01a28a37-fbcb-7449-ba09-ec21ffca5b4f",
-      "time": "2026-12-19 01:34:13",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "The Trump Trade"
-      ],
-      "text": "U.S. Senate Democratic Leader Schumer: Tariffs will be on our agenda in the first 100 days."
-    },
-    {
-      "id": "5290415",
-      "time": "2026-12-19 01:33:54",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "巴西財政部：繼2026年重返歐元市場後，我們的目標是在不同貨幣和期限上建立基準。"
-    },
-    {
-      "id": "mkt:01a28a36-c683-7449-ba09-e3c5e03981ac",
-      "time": "2026-12-19 01:32:55",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "Brazil’s Finance Ministry said it has sufficient foreign-exchange resources to cover all external debt maturing in 2027."
-    },
-    {
-      "id": "5290413",
-      "time": "2026-12-19 01:32:37",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "巴西財政部表示，已備足外匯資源，可覆蓋2027年全部到期外債。"
-    },
-    {
-      "id": "5290412",
-      "time": "2026-12-19 01:32:17",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "巴西財政部將2027年債務平均到期期限目標設定為3.7至4.1年。"
-    },
-    {
-      "id": "5290410",
-      "time": "2026-12-19 01:32:05",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "巴西財政部：2027年與外匯掛鉤的債券將佔未償公共債務的3%至7%。未來12個月內到期的公共債務在2027年將保持在15%至19%之間。"
-    },
-    {
-      "id": "5290409",
-      "time": "2026-12-19 01:31:51",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "巴西財政部：與Selic利率掛鉤的債券預計將在2027年佔未償公共債務的47%至51%。"
-    },
-    {
-      "id": "5290408",
-      "time": "2026-12-19 01:31:35",
-      "tags": [
-        "宏觀",
-        "市場"
-      ],
-      "text": "巴西財政部：2027年固定利率債券將佔未償公共債務的22%至26%。"
-    },
-    {
-      "id": "5290407",
-      "time": "2026-12-19 01:31:25",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "巴西財政部在年度融資計劃中將2027年公共債務目標設定在10.900萬億至11.500萬億雷亞爾之間。"
-    },
-    {
-      "id": "mkt:01a28a35-45ad-7449-ba09-d828e41f2fd3",
-      "time": "2026-12-19 01:31:16",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "France’s foreign minister said the UN Security Council resolution on the phased withdrawal of the UN Interim Force in Lebanon should ensure an orderly pullout and avoid a security vacuum."
-    },
-    {
-      "id": "5290406",
-      "time": "2026-12-19 01:31:06",
-      "tags": [
-        "其他"
-      ],
-      "text": "法國外長表示，聯合國安理會透過關於聯合國駐黎巴嫩臨時部隊逐步撤出黎巴嫩的決議，應能確保有序撤出，同時不造成安全真空。"
-    },
-    {
-      "id": "mkt:01a28a34-8a49-7449-ba09-d71621cd72fa",
-      "time": "2026-12-19 01:30:28",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Market Regions",
-        "Emerging Markets",
-        "Brent",
-        "Impact bearish"
-      ],
-      "text": "【Fitch sees Middle East tensions easing in 2027, supporting regional recovery】Fitch Ratings expects a gradual easing of the U.S.-Iran conflict in 2027 to restore oil, gas and chemical shipments through the Strait of Hormuz, lifting Gulf output and non-oil activity. It forecasts Brent averaging $80/bbl in 2027, down from $90/bbl in 2026, with recovery driven by higher exports and production rather than prices. Higher hydrocarbon output should improve fiscal positions across most Gulf states, though Bahrain and Saudi Arabia are still expected to run deficits, with war-related defense and infrastructure spending adding pressure. Fitch revised its Middle East banking sector outlook to neutral from negative, while the Gulf corporate outlook remains negative. A prolonged conflict or renewed disruption to Hormuz exports could lift oil prices but further weaken non-oil economies and infrastructure, and weigh on regional sovereign and bank ratings."
-    },
-    {
-      "id": "5290405",
-      "time": "2026-12-19 01:30:09",
-      "tags": [
-        "其他"
-      ],
-      "text": "參議院民主黨領袖舒默：關稅問題已列入我們前100天的議程。"
-    },
-    {
-      "id": "5290404",
-      "time": "2026-12-19 01:28:56",
-      "tags": [
-        "市場"
-      ],
-      "text": "Anthropic股價創上市後新高，最新上漲4.5%，報143.6美元。"
-    },
-    {
-      "id": "mkt:01a28a32-d8f6-7449-ba09-cd796b796a55",
-      "time": "2026-12-19 01:28:37",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "ANT.O",
-        "Impact bullish"
-      ],
-      "text": "Anthropic (ANT.O) shares hit a post-listing high, up 4.5% at $143.60."
-    },
-    {
-      "id": "mkt:01a28a2e-caf5-7449-ba09-c0daf8e9139f",
-      "time": "2026-12-19 01:24:11",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Cuba willing to resolve differences with U.S. through dialogue, foreign minister says】Cuban Foreign Minister Bruno Rodríguez said on Dec. 18 that Havana was willing to resolve bilateral differences with Washington through serious, responsible and mutually respectful dialogue. Cuba would not interfere in U.S. domestic affairs and would not accept U.S. interference in its own, he said, adding that military aggression, war, economic pressure, an energy blockade and psychological warfare could not replace dialogue. Rodríguez said Cuba was an independent country with full sovereignty and the right to self-determination, and was not a threat to the United States."
-    },
-    {
-      "id": "5290401",
-      "time": "2026-12-19 01:23:30",
-      "tags": [
-        "國際"
-      ],
-      "text": "【古巴外長：願透過嚴肅、負責、相互尊重的對話解決古美分歧】當地時間12月18日，古巴外長羅德里格斯在社交媒體上表示，古巴願意透過嚴肅、負責、相互尊重的對話，解決古巴與美國之間的雙邊分歧。他表示，古巴不干涉美國內政，也不接受美國干預古巴內政。他指出，軍事侵略的可能性、戰爭與經濟扼殺政策、能源圍困，以及所謂洩密和心理戰，都不能取代真正有助於解決問題根源的對話。他重申，古巴有權成為獨立國家，享有充分的主權權利，不受外國干涉，並享有充分的自決權，這是國際法和《聯合國憲章》所承認的。古巴不是美國的威脅。（央視新聞）"
-    },
-    {
-      "id": "5290400",
-      "time": "2026-12-19 01:23:10",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：新能源戰略旨在保障穩定供應，降低對中東化石燃料的依賴。"
-    },
-    {
-      "id": "5290399",
-      "time": "2026-12-19 01:22:36",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：日本政府計劃根據一項全面的新能源戰略，於2027年設立海上風電開發特別區域。"
-    },
-    {
-      "id": "5290398",
-      "time": "2026-12-19 01:20:21",
-      "tags": [
-        "其他"
-      ],
-      "text": "惠譽預計，2027年海灣合作委員會非石油經濟增長將回升，但儘管有政府支援，增速仍將低於戰前水平。"
-    },
-    {
-      "id": "mkt:01a28a2b-17e5-7449-ba09-bc3474d87b40",
-      "time": "2026-12-19 01:20:09",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "Fitch Ratings expects GCC non-oil growth to rebound in 2027 but remain below pre-war levels, even with government support."
     }
   ]
 }

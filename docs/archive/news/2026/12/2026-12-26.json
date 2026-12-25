@@ -1,7 +1,456 @@
 {
   "date": "2026-12-26",
-  "count": 24,
+  "count": 71,
   "items": [
+    {
+      "id": "5303201",
+      "time": "2026-12-26 05:15:32",
+      "tags": [
+        "市場"
+      ],
+      "text": "富時A50期指連續夜盤收漲0.06%，報12691點。"
+    },
+    {
+      "id": "5303196",
+      "time": "2026-12-26 05:12:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "【據悉美國藉助巴基斯坦與塔利班建立秘密溝通渠道】據Axios援引訊息人士透露，今年4月，美國與伊朗在伊斯蘭堡舉行和平談判期間，美國中東問題特使威特科夫曾會見巴基斯坦特使烏默爾·法魯克。法魯克是巴基斯坦陸軍參謀長、陸軍元帥阿西姆·穆尼爾的親信。幾個月前，威特科夫曾請求法魯克協助處理阿富汗商人哈比比案件。同年秋季，法魯克在威特科夫與塔利班領導層之間建立了一條秘密溝通渠道。自10月以來，法魯克至少三次在塔利班情報官員與白宮官員之間傳遞書面資訊。這為另外兩名仍被阿富汗拘押的美國人爭取獲釋創造了溝通渠道，反映出巴基斯坦在美國與塔利班之間的外交協調作用有所擴大。"
+    },
+    {
+      "id": "mkt:01a2af0c-6738-7dd3-b295-539e44fd1539",
+      "time": "2026-12-26 05:12:34",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. reportedly used Pakistan to establish secret channel with Taliban】The U.S. established a secret channel to the Taliban through Pakistan, Axios reported, citing sources. In April, during U.S.-Iran peace talks in Islamabad, U.S. Middle East envoy Steve Witkoff met Pakistani envoy Umer Farooq, a close aide to army chief Asim Munir. Witkoff had earlier asked Farooq to help with the case of Afghan businessman Habibi. Farooq later facilitated at least three exchanges of written messages between Taliban intelligence officials and White House officials since October, opening a channel aimed at securing the release of two other Americans still detained in Afghanistan and expanding Pakistan’s role in U.S.-Taliban diplomacy."
+    },
+    {
+      "id": "mkt:01a2af05-39e8-7dd3-b295-481f4c58f616",
+      "time": "2026-12-26 05:04:44",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "Al Jazeera reports that Qatar’s Foreign Ministry has written to the United Nations and Security Council over Iran’s attack on the Qatari gas carrier Al Shamal, demanding that Iran immediately halt all hostile actions against neighboring countries."
+    },
+    {
+      "id": "5303166",
+      "time": "2026-12-26 05:01:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱兩艘油輪在霍爾木茲海峽以東海域起火】伊朗軍隊海軍稱當天21時40分至22時45分之間，兩艘油輪在霍爾木茲海峽以東海域起火。伊朗海軍強調，維護霍爾木茲海峽的海上安全、遵守既定法規與指令，是一項不可推卸的責任。伊朗軍方敦促各船隻避免進入禁航區，並確保其航線與武裝部隊保持協調，同時符合相關法規要求。（央視新聞）"
+    },
+    {
+      "id": "5303165",
+      "time": "2026-12-26 04:57:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊拉克民兵武裝稱對美軍駐科威特基地發動襲擊】當地時間25日，伊拉克民兵武裝“伊斯蘭抵抗組織”發表宣告稱，為回應美軍近期從科威特境內軍事基地針對伊拉克實施的侵略行為，該組織24日對位於科威特的美軍基地發動了襲擊。科威特外交部當天早些時候表示，24日晚針對科威特境內的無人機襲擊由伊拉克境內民兵組織發動，科方予以譴責，並保留自衛權。（央視）"
+    },
+    {
+      "id": "mkt:01a2aefe-9a80-7dd3-b295-47176f273037",
+      "time": "2026-12-26 04:57:30",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "【Iraqi militia group says it attacked U.S. base in Kuwait】The Islamic Resistance in Iraq said it attacked a U.S. military base in Kuwait on June 24 in response to what it called recent U.S. aggression against Iraq from bases in Kuwait. Kuwait’s Foreign Ministry said earlier that day that Iraqi militias carried out a drone attack in Kuwait on the evening of June 24, condemned the attack and reserved the right to defend itself."
+    },
+    {
+      "id": "mkt:01a2aefc-89bd-7dd3-b295-3eb6d1555491",
+      "time": "2026-12-26 04:55:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bearish",
+        "DAX",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "【Finland says Russian military aircraft suspected of violating its airspace】Finland’s Defence Ministry said a Russian military aircraft was suspected of violating Finnish airspace near Porvoo on the evening of Dec. 25. Defence Minister Antti Häkkänen said the incident was being taken seriously and an investigation had begun. The Finnish Border Guard is investigating; Russia has not commented."
+    },
+    {
+      "id": "5303164",
+      "time": "2026-12-26 04:53:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "【芬蘭稱一俄羅斯軍機涉嫌侵犯芬領空】當地時間12月25日，芬蘭國防部通報稱，當日晚間，一架俄羅斯武裝部隊飛機涉嫌在波羅的海波爾沃附近侵犯了芬蘭領空。據芬蘭國防部長海凱寧稱，芬蘭對此次涉嫌的領空侵犯事件予以高度重視，並已立即展開調查。他還表示，芬蘭邊防部門負責調查此次涉嫌的領空侵犯事件，並負責該事件後續資訊的釋出。目前，俄羅斯方面對此暫無回應。（央視新聞）"
+    },
+    {
+      "id": "5303161",
+      "time": "2026-12-26 04:48:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗Press TV報道，伊朗稱又有兩艘油輪在霍爾木茲海峽附近觸雷。"
+    },
+    {
+      "id": "5303122",
+      "time": "2026-12-26 04:37:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "【伊拉克軍方查獲74枚“伊斯蘭國”遺留火箭彈】伊拉克國防部發言人葉海亞·拉蘇爾25日發表宣告說，伊軍方在北部薩拉赫丁省查獲一處極端組織“伊斯蘭國”遺留的武器彈藥庫，共收繳74枚火箭彈。（新華社）"
+    },
+    {
+      "id": "mkt:01a2aeeb-dfcf-7dd3-b295-32d3b94e1f14",
+      "time": "2026-12-26 04:37:02",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iraqi military seizes 74 rockets left by Islamic State】Iraqi forces seized 74 rockets from an Islamic State weapons cache in northern Salah al-Din province, Defense Ministry spokesman Yahya Rasool said on the 25th."
+    },
+    {
+      "id": "mkt:01a2aee9-604b-7dd3-b295-29b72d7385d5",
+      "time": "2026-12-26 04:34:19",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Finland’s Defence Ministry said a Russian military aircraft may have violated Finnish airspace over the Gulf of Finland on Friday."
+    },
+    {
+      "id": "mkt:01a2aee8-dd7b-7dd3-b295-2055788d4a89",
+      "time": "2026-12-26 04:33:45",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "NVIDIA",
+        "NVDA.O",
+        "Impact bullish"
+      ],
+      "text": "【Musk: SpaceX AI training efficiency has significant room to improve】SpaceX founder Elon Musk said the company can train a 3.6-trln-parameter model on 220,000 NVIDIA GB300 GPUs in 20 days using about 130 tln tokens. An Epoch AI researcher estimated the compute required at several times that of Microsoft’s MAI-Base-2 model; Musk later raised his estimate. Training currently uses BF16 as its lowest compute precision. NVFP4 quantization and improvements to NVLink and Ethernet could further cut training time. Compute capacity is relatively ample, while inter-GPU communication, network bandwidth and fault handling in large clusters remain key bottlenecks. SpaceX’s Starlink team applied satellite-network optimization techniques to the AI training network, addressing unstable connections and packet overhead."
+    },
+    {
+      "id": "5303101",
+      "time": "2026-12-26 04:32:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "芬蘭國防部稱，俄羅斯軍用飛機疑似於週五在芬蘭灣上空侵犯芬蘭領空。"
+    },
+    {
+      "id": "mkt:01a2aecc-9a13-7dd3-b295-1fe6ec40bfe7",
+      "time": "2026-12-26 04:02:53",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "TASNIM NEWS reported that Iran’s Revolutionary Guard said two oil tankers operating in violation of regulations with their navigation systems switched off struck sea mines and caught fire in the eastern Strait of Hormuz."
+    },
+    {
+      "id": "mkt:01a2aecb-6c7d-7dd3-b295-10e2514e1028",
+      "time": "2026-12-26 04:01:36",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Nikkei reports that Japan plans to invest 600 bln yen ($3.71 bln) in public and private funds by fiscal 2037 to restart domestic LNG carrier construction and strengthen energy security."
+    },
+    {
+      "id": "5302981",
+      "time": "2026-12-26 03:57:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本內閣週五獲批的一項增長戰略方案顯示，日本目標到 2037 財年合計撬動 6000 億日元（約 37.1 億美元）的公私資金，重啟國內液化天然氣（LNG）運輸船建造業務。"
+    },
+    {
+      "id": "mkt:01a2aeb3-6913-7dd3-b295-0fc75cd3b535",
+      "time": "2026-12-26 03:35:22",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Iraq's Kataib Hezbollah said it attacked a U.S. military base in Kuwait on Thursday."
+    },
+    {
+      "id": "5302929",
+      "time": "2026-12-26 03:34:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克真主黨旅：該組織週四襲擊了位於科威特的一處美軍基地。"
+    },
+    {
+      "id": "mkt:01a2aeaf-3111-7dd3-b295-01eac4c576cb",
+      "time": "2026-12-26 03:30:46",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Serbian presidential contender says Russia should not be blamed prematurely for blast】Serbian presidential frontrunner Radomir Sajcic said the cause of a deadly explosion at an arms plant near Belgrade remains unknown and it would be irresponsible to blame Russia before the investigation is complete. Media reports said U.S. intelligence agencies had concluded that Russia's military intelligence agency, the GRU, orchestrated the blast; Moscow denied involvement. Sajcic said any confirmed foreign involvement would severely damage Serbia's relations with the country responsible."
+    },
+    {
+      "id": "mkt:01a2aea8-8684-7dd3-b294-fa07b2ca1586",
+      "time": "2026-12-26 03:23:29",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Three-vehicle crash in Ghana kills 10, injures about 50】At least 10 people were killed and about 50 injured in a three-vehicle crash in Ghana’s Bono East Region on the 25th, Ghanaian media reported."
+    },
+    {
+      "id": "5302928",
+      "time": "2026-12-26 03:21:11",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【蘇州累計進出口超4萬億元 AI成核心拉動力】海關總署資料顯示，今年前11個月，我國貨物貿易進出口總值49.8萬億元，同比增長20.8%。其中蘇州累計進出口4.01萬億元，同比增長57.5%，增速遠超全國平均水平，接連跨過3萬億元、4萬億元兩個臺階。蘇州海關資料進一步顯示，前11個月全市高新技術產品進出口2.74萬億元，增長103.3%，其中電子技術產品進出口增長1.7倍。拉動這輪躍升的核心力量，正是人工智慧。蘇州市發改委副主任何寧介紹，在AI產業鏈上，蘇州從晶片到光模組、PCB，再到配套零部件和伺服器整機，都有較大體量規模。蘇州工業企業超過16萬家，覆蓋製造業35個大類、176箇中類、515個小類，齊全的門類與密集的產線，為AI落地提供了場景和資料優勢。(央視新聞)"
+    },
+    {
+      "id": "5302927",
+      "time": "2026-12-26 03:21:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "【迦納發生三車相撞事故致10死約50傷】據迦納媒體25日報道，迦納中部博諾東省當日發生一起三車相撞事故，造成至少10人死亡、約50人受傷。一名地方官員證實，一輛客運巴士從迦納第二大城市庫馬西駛往上東省，途中與一輛迎面駛來的貨車和一輛同向行駛的長型卡車相撞。該官員說，傷者已被送往醫院接受救治。據目擊者稱，三車相撞或因長型卡車司機危險超車引發。迦納警方和消防部門人員已趕赴現場，救援被困乘客並對事故原因展開調查。因違規駕駛和路況車況不佳等原因，迦納交通事故頻發。12月16日，迦納東部省一輛載有至少36人的卡車據信因剎車失靈而墜入山谷，造成至少18人死亡、10人受傷。(新華社)"
+    },
+    {
+      "id": "5302926",
+      "time": "2026-12-26 03:19:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "援引伊朗伊斯蘭革命衛隊發言人：伊朗誓言，若戰爭重啟，將摧毀美國人工智慧基礎設施。"
+    },
+    {
+      "id": "mkt:01a2aea4-2cf8-7dd3-b294-f024571f0511",
+      "time": "2026-12-26 03:18:44",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "【Iran war forces flight diversions, global airlines’ annual fuel bill seen hitting record】Iran war risks in Middle East airspace have forced airlines to reroute. From March through October, flights to or through the Persian Gulf added a combined 46 million miles, with some rerouted over Afghanistan. Longer routes and higher fuel prices are driving up operating costs. IATA forecasts global airline fuel spending will reach a record $438 bln in 2027, up 18% YoY. Airspace disruptions are also affecting Europe-Asia routes, while some European carriers are adding India services to capture connecting traffic."
+    },
+    {
+      "id": "5302925",
+      "time": "2026-12-26 03:11:42",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【伊朗戰爭迫使航司繞飛，行業年度燃油賬單激增1200億美元】報道稱，為避開衝突區域，航空公司累計額外飛行4600萬英里，相當於繞地球逾1800圈。"
+    },
+    {
+      "id": "5302924",
+      "time": "2026-12-26 03:11:18",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【Ilya旗下SSI被曝在歐盟申請三個商標】據媒體報道，Ilya Sutskever的公司SSI近期在歐盟申請了“法國安全超級智慧”“德國安全超級智慧”和“瑞典安全超級智慧”三個商標，SSI尚未就此作出解釋。加上美國和英國的申請，SSI近兩年已提交十來份商標申請，均指向將超越人類智慧的AI作為服務售賣的業務。"
+    },
+    {
+      "id": "5302923",
+      "time": "2026-12-26 03:10:18",
+      "tags": [
+        "市場"
+      ],
+      "text": "在岸人民幣兌美元（CNY）北京時間03:00收報6.6809元，較週四夜盤收盤跌24點。成交量326.07億美元。"
+    },
+    {
+      "id": "mkt:01a2ae99-a1b3-7dd3-b294-e8ba4d2f32aa",
+      "time": "2026-12-26 03:07:13",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Serbian presidential frontrunner Sajić said the cause of the explosion remains unclear and it is too early to blame Russia."
+    },
+    {
+      "id": "5302922",
+      "time": "2026-12-26 03:06:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "塞爾維亞總統熱門候選人薩伊契奇表示，爆炸原因仍不清楚，現在歸咎俄羅斯為時過早。"
+    },
+    {
+      "id": "mkt:01a2ae92-39d7-7dd3-b294-e167b539e86e",
+      "time": "2026-12-26 02:59:07",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Israel sets April 15 deadline for Hamas to disarm, report says】Israel has set April 15 as the deadline for Hamas to disarm, Channel 13 reported. Prime Minister Eisenkot and Defense Minister Lieberman conveyed the demand this week to Tony Blair and Nikolay Mladenov, officials of U.S. President Trump’s Peace Board. Israel said the deadline sets a timetable for the next phase of the Gaza ceasefire deal and that its military reserves the right to resume operations in Gaza if the stated objectives are not met."
+    },
+    {
+      "id": "5302921",
+      "time": "2026-12-26 02:47:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "埃隆·馬斯克解釋了SpaceX為何需要建造星艦。雖然獵鷹9號的助推器可以重複飛行，但其價值1000萬美元的上面級在每次飛行後仍會損失。相比之下，星艦被設計為可完全、快速重複使用。"
+    },
+    {
+      "id": "mkt:01a2ae80-3941-7dd3-b294-df174f8b5cc9",
+      "time": "2026-12-26 02:39:27",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "TSLA.O"
+      ],
+      "text": "Musk, responding to doubts about his AI capabilities, asked whether existing superintelligence (SI) companies could build SpaceX and Tesla from scratch. He said he founded OpenAI because he believed Google co-founder Larry Page did not take AI safety seriously enough; Page had called him a speciesist for advocating a human-centric approach. Anthropic later split from OpenAI."
+    },
+    {
+      "id": "mkt:01a2ae79-d07d-7dd3-b294-d24769a14276",
+      "time": "2026-12-26 02:32:28",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Energy",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "【Night-session most-active contracts settle】At the 2:30 a.m. close, Shanghai gold futures rose 0.45% to 788 yuan per gram, Shanghai silver futures gained 1.42% to 10,281 yuan per kg, and the most-active SC crude oil contract rose 1.06% to 573 yuan per barrel."
+    },
+    {
+      "id": "mkt:01a2ae79-ad01-7dd3-b294-c99b1342ba6e",
+      "time": "2026-12-26 02:32:19",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Greater China",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "Shanghai Gold Exchange gold T+D closed the Dec. 25 evening session up 0.51% at 785.35 yuan/gram. Silver T+D rose 1.96% to 10,270 yuan/kg."
+    },
+    {
+      "id": "5302920",
+      "time": "2026-12-26 02:30:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "【Meta新聞授權合同曝光 僅一家媒體的年費就超1億元】《Entrepreneur》雜誌出版商EntrepreneurMedia在與Meta的版權訴訟中披露了後者一份新聞授權合同的部分條款。原告於12月23日向美國加州北區聯邦地區法院提交的檔案顯示，按照這份合同，Meta每年需向一家未具名的新聞機構支付1559萬美元（約合人民幣1.04億元）的授權費。"
+    },
+    {
+      "id": "5302919",
+      "time": "2026-12-26 02:30:02",
+      "tags": [
+        "市場"
+      ],
+      "text": "上期所原油期貨夜盤收漲1.06%，報573.10元人民幣/桶。滬金夜盤收漲0.45%，滬銀收漲1.42%。"
+    },
+    {
+      "id": "5302918",
+      "time": "2026-12-26 02:26:54",
+      "tags": [
+        "市場"
+      ],
+      "text": "【上期能源：本月29日結算時起國債作為保證金業務的折扣比率調整為90%】上海國際能源交易中心釋出關於有價證券作為保證金業務有關事項的通知，根據《上海國際能源交易中心結算細則》規定，就有價證券作為保證金業務通知如下： 一、自2026年12月29日起，標準倉單和國債作為保證金業務的手續費標準調整為0。 二、自2026年12月29日結算時起，國債作為保證金業務的折扣比率調整為90%，標準倉單作為保證金業務的折扣比率維持80%不變。 請各會員單位持續強化有價證券作為保證金業務管理，按照客戶的實際交易情況引導其合規、有序參與，切實發揮該業務在降本增效方面的積極作用，保障業務長期健康穩定發展。"
+    },
+    {
+      "id": "5302917",
+      "time": "2026-12-26 02:23:26",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "白銀連續主力合約日內漲1%，現報10242.00元。"
+    },
+    {
+      "id": "mkt:01a2ae6f-3c1d-7dd3-b294-c0e2bf99d782",
+      "time": "2026-12-26 02:20:54",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Pakistan revokes Al Jazeera’s permit for Islamabad office】Pakistan revoked Al Jazeera’s operating permit for its Islamabad office after it failed to secure a renewal, AFP reported. The move followed Pakistani objections to the outlet describing armed men involved in a Balochistan mine attack as “fighters” and “separatists.” Authorities had previously blocked Al Jazeera’s English-language website over its coverage of Pakistan-administered Kashmir."
+    },
+    {
+      "id": "5302916",
+      "time": "2026-12-26 02:05:37",
+      "tags": [
+        "公司"
+      ],
+      "text": "【報告：培育鑽石價格暴跌30%，準新娘們盯上5000美元以內的五克拉鑽戒】隨著三克拉培育鑽石（實驗室合成鑽石）的價格在過去一年裡暴跌30%，準新娘們正把目光投向如今5000美元以內就能拿下的五克拉大鑽戒。根據獨立鑽石行業分析師Paul Zimnisky提供的資料，一顆三克拉、在實驗室裡培育出來的鑽石，中位零售價僅為2400美元——而與之可比的天然鑽石價格高達52500美元。就在不久前的2020年，一顆同等克拉數的培育鑽石還要賣到將近30000美元。谷歌趨勢（Google Trends）資料顯示，今年三克拉鑽石超越一克拉，成為谷歌上搜尋量第二高的鑽石尺寸，僅次於兩克拉；而對“5克拉培育鑽石戒指”的搜尋興趣則跳漲了50%。Frank Darling的執行長Kegan Fisher說，她們公司今年賣出了“一大批”八克拉、九克拉甚至十克拉的鑽石。"
+    },
+    {
+      "id": "mkt:01a2ae56-08d4-7dd3-b294-befe6f077804",
+      "time": "2026-12-26 01:53:23",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Representative Ro Khanna: Cuba poses no threat to the United States; there is no need to fight another war."
+    },
+    {
+      "id": "5302915",
+      "time": "2026-12-26 01:47:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦眾議員卡納表示，古巴對美國不構成威脅，不需要再打一場戰爭。"
+    },
+    {
+      "id": "mkt:01a2ae50-6223-7dd3-b294-b61f9f15ec1a",
+      "time": "2026-12-26 01:47:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Putin signs decree to conscript 286,000 Russians】Putin signed a decree on the 25th ordering the conscription of 286,000 Russian citizens for military service in 2027. The decree covers men aged 18 to 30 who are not in the reserves and also provides for the discharge of soldiers, sergeants and senior sergeants whose service terms have ended. It took effect upon signing."
+    },
+    {
+      "id": "5302914",
+      "time": "2026-12-26 01:46:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "【普京簽署總統令徵兵28.6萬人】俄羅斯總統普京25日簽署總統令，徵召28.6萬俄公民參軍服役，同時安排服役期滿的一些軍人退役。據俄法律資訊網站當天公佈的這份總統令，俄聯邦政府、俄聯邦各主體的執行機關和徵兵委員會，須在2027年全年確保完成徵召28.6萬名年齡18歲至30歲、且未列入預備役的俄公民參軍服役；為服役期滿計程車兵、中士和軍士長辦理退役。該總統令自簽署之日起生效。（新華社）"
+    },
+    {
+      "id": "mkt:01a2ae3b-923d-7dd3-b294-a87dbd07e7dd",
+      "time": "2026-12-26 01:24:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Lieberman seeks probe into Netanyahu's alleged Iran strike order before leaving office】Lieberman asked Israel's attorney general to investigate whether former Prime Minister Netanyahu broke the law by ordering a strike on Iran one day before leaving office, according to the Times of Israel. Netanyahu allegedly ordered the military to act within three days, even without U.S. backing, without formal government or security cabinet authorization. Lieberman called for scrutiny of the order's legality and motives and consideration of a criminal investigation. Netanyahu has accused Lieberman and current Prime Minister Eisenkot of canceling the plan. IDF Chief of Staff Zamir said the military lacked time to carry it out and that the operation required coordination with the United States."
+    },
     {
       "id": "5302913",
       "time": "2026-12-26 01:14:48",
