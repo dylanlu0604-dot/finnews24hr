@@ -1,7 +1,58 @@
 {
-  "updated": "2026-12-25 17:17:34",
-  "count": 9167,
+  "updated": "2026-12-25 17:21:26",
+  "count": 9164,
   "items": [
+    {
+      "id": "5302385",
+      "time": "2026-12-25 17:20:51",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "【央行：儲值賬戶運營Ⅱ類機構應當按日報送預付卡交易資訊 主動甄別套現、洗錢等可疑交易】央行釋出《儲值賬戶運營Ⅱ類（預付卡發行與受理）業務管理辦法》。其中提到，儲值賬戶運營Ⅱ類機構應當按日將預付卡交易資訊報送至中國人民銀行確定的清算機構。清算機構應當制定儲值賬戶運營Ⅱ類交易資訊報送的相關介面和報文規則，建立交易資訊監測機制，並對交易資訊異常的儲值賬戶運營Ⅱ類機構採取必要風險防範措施。儲值賬戶運營Ⅱ類機構應當建立健全預付卡全業務流程風險監測機制，持續開展風險監測，主動甄別預付卡套現、洗錢、恐怖融資和欺詐等可疑交易。儲值賬戶運營Ⅱ類機構發現疑似風險的，應當對相關交易、預付卡或者特約商戶及時採取有效措施；發現涉嫌違法犯罪活動的，應當及時向公安機關報案。儲值賬戶運營Ⅱ類機構辦理預付卡發行業務活動獲取和產生的相關資訊，應當儲存至該預付卡實收人民幣資金全部結算後10年以上；辦理預付卡受理、使用、充值和贖回等業務活動獲取和產生的相關資訊，應當儲存至該業務活動終止後10年以上。"
+    },
+    {
+      "id": "5302384",
+      "time": "2026-12-25 17:19:47",
+      "tags": [
+        "公司"
+      ],
+      "text": "【聯芸科技：首次回購公司股份5.83萬股】聯芸科技公告稱，公司回購股份方案實施期限為2026年11月24日至2027年11月23日，擬使用2500萬元-5000萬元資金以集中競價方式回購股份，用於員工持股計劃或股權激勵，回購價格不超過62.65元/股。2026年12月25日，公司首次回購股份58300股，佔總股本的0.0127%，回購價格區間為33.78元/股-34.04元/股，累計支付金額197.39萬元。後續公司將在回購期限內擇機推進回購。"
+    },
+    {
+      "id": "mkt:01a2ac7f-114e-7dd3-b292-0f3740f789ff",
+      "time": "2026-12-25 17:18:57",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Construction begins on national research computing node】Construction has begun in Chengdu, Sichuan, on a national research computing node designed as a high-performance, domestically controlled hub. It will connect computing resources across regions, institutions and architectures, linking computing capacity, research data and applications to China’s national computing network through standardized interfaces and coordinated resource management and scheduling."
+    },
+    {
+      "id": "5302383",
+      "time": "2026-12-25 17:18:33",
+      "tags": [
+        "市場"
+      ],
+      "text": "【精品葡萄酒結束三年熊市 市場情緒回暖】在高階勃艮第酒與年份香檳經歷三年熊市之後，酒價開始觸底反彈。葡萄酒交易平臺Liv‑ex釋出的精品葡萄酒100指數顯示，今年前11個月酒價上漲1.6%，創下2022年以來最佳年度表現；該指數此前較歷史高點累計下跌超四分之一。年份香檳今年漲幅達3.8%，勃艮第葡萄酒上漲3%。Liv‑ex副董事長兼交易所主管賈斯汀·吉布斯表示：“市場情緒已經發生轉變。相較於過去三年持續陰跌，現狀有所改善，但還遠沒到可以放手大舉入場的階段。”"
+    },
+    {
+      "id": "5302382",
+      "time": "2026-12-25 17:18:00",
+      "tags": [
+        "公司"
+      ],
+      "text": "【航發科技：董事會聘任劉輝為董事會秘書】航發科技公告，公司第八屆董事會第二十五次會議於2026年12月25日以通訊表決方式召開，應到董事8名，實到董事8名，審議透過3項議案。會議同意聘任劉輝先生為公司董事會秘書，免去鄭玲女士董事會秘書職務，表決結果為8票贊成、0票反對、0票棄權；會議還透過了修訂違規經營投資責任追究管理辦法、簽訂經理層成員崗位聘任協議及經營業績責任書兩項議案。"
+    },
+    {
+      "id": "5302381",
+      "time": "2026-12-25 17:17:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "【金融監管總局釋出《國家金融監督管理總局行政複議辦法》】為深入貫徹《中華人民共和國行政複議法》及其實施條例，規範金融監管領域行政複議工作，推進法治政府建設，金融監管總局制定了《國家金融監督管理總局行政複議辦法》（以下簡稱《辦法》），自 2027 年 2 月 1 日起施行。"
+    },
     {
       "id": "5302380",
       "time": "2026-12-25 17:15:57",
@@ -85,6 +136,15 @@
         "公司"
       ],
       "text": "【億緯鋰能：控股股東部分股份解除質押及質押】億緯鋰能公告稱，公司控股股東億緯控股於2026年12月25日解除質押1620萬股，佔其所持股份比例2.49%，佔公司總股本比例0.73%，質權人為渤海國際信託股份有限公司。億緯控股合計質押2120萬股，佔其所持股份比例3.26%，佔公司總股本比例0.96%，質押用途為償還債務。截至公告披露日，億緯控股及其一致行動人合計質押3.36億股，佔其所持股份比例43.37%，佔公司總股本比例15.21%。上述質押事項不會導致公司實際控制權發生變更。"
+    },
+    {
+      "id": "em:qqyh_zgyh:202612253964388830",
+      "time": "2026-12-25 17:12:39",
+      "tags": [
+        "央行",
+        "中國央行"
+      ],
+      "text": "【央行制定《儲值賬戶運營Ⅱ類（預付卡發行與受理）業務管理辦法》 自2027年6月1日起施行】央行公告，為規範非銀行支付機構儲值賬戶運營Ⅱ類業務，防範支付風險，促進預付卡市場健康有序發展，中國人民銀行制定了《儲值賬戶運營Ⅱ類（預付卡發行與受理）業務管理辦法》，現予公佈，自2027年6月1日起施行。"
     },
     {
       "id": "5302372",
@@ -81279,99 +81339,6 @@
         "國際"
       ],
       "text": "【菲前副總統莎拉：無計劃參加2028年總統選舉】菲律賓前副總統莎拉·杜特爾特18日說，她對菲律賓參議院彈劾法庭的裁定並不意外，目前沒有計劃參加2028年菲律賓總統選舉。 莎拉當天在菲南部棉蘭老島達沃市一場活動上表示，她已接受裁定結果，正在國際刑事法院受審的父親、菲前總統羅德里戈·杜特爾特知曉這一結果。 莎拉是羅德里戈·杜特爾特的長女，她被指控在任期內擁有來源不明的財富等。莎拉此前多次予以否認。菲參議院7月宣佈啟動對莎拉的彈劾審判。在17日的投票中，莎拉被彈劾。彈劾法庭表示，根據菲律賓憲法，莎拉被免職，且不得繼續擔任公職。（新華社）"
-    },
-    {
-      "id": "5289488",
-      "time": "2026-12-18 17:21:07",
-      "tags": [
-        "市場"
-      ],
-      "text": "新加坡海峽時報指數收盤上漲0.4%，報4705.43點。"
-    },
-    {
-      "id": "mkt:01a28874-1066-7449-b9fe-091afb90fec8",
-      "time": "2026-12-18 17:20:37",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "French Prime Minister Lecornu: The High Council of Public Finance considers the government's growth forecasts for 2026 and 2027 realistic."
-    },
-    {
-      "id": "5289487",
-      "time": "2026-12-18 17:20:13",
-      "tags": [
-        "國際"
-      ],
-      "text": "【大摩邢自強：美國AI“星辰大海”敘事遭遇“柴米油鹽”約束】12月18日，大摩邢自強表示，美國對AI的反思，實質是過去兩三年“星辰大海”式敘事如今面臨“柴米油鹽”的約束。AI資料中心投資從2025年的5000億美元，升至2027年計劃的1.5萬億美元；IT裝置投資佔GDP比重三年內從3%翻倍至6%，走完了網際網路革命十年的路徑。"
-    },
-    {
-      "id": "5289486",
-      "time": "2026-12-18 17:20:06",
-      "tags": [
-        "國際"
-      ],
-      "text": "【大摩邢自強：中美AI競賽各有千秋，中國在“具身智慧”與物理世界應用具備顯著優勢】12月18日，大摩邢自強表示，儘管2027年中國在半導體上游產能和良率上面臨艱難挑戰，但預計2028至2029年國產產能將大幅上升。在AI競賽的下半場，中國擁有工廠、物流和製造業等豐富的商業應用場景，在機器人等“具身智慧”進入物理世界方面優勢巨大。相比之下，美國缺乏工廠等訓練場景且受制於傳統工會力量。未來比拼的不見得是最大算力模型，結合真實場景資料進行後訓練的中小模型，同樣能實現高效的智慧化改造，進一步強化中國製造業地位。"
-    },
-    {
-      "id": "mkt:01a28872-c5c0-7449-b9fe-07371e145a63",
-      "time": "2026-12-18 17:19:12",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Precious Metals",
-        "XAUUSD",
-        "Impact bearish"
-      ],
-      "text": "Spot gold fell below $3,650/oz, down 1.21% on the day."
-    },
-    {
-      "id": "mkt:01a28872-9a01-7449-b9fd-fed17b2a0b7d",
-      "time": "2026-12-18 17:19:01",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK",
-        "EURUSD",
-        "Impact bullish"
-      ],
-      "text": "【French fiscal watchdog says 2027 deficit target achievable】France’s 5% of GDP deficit target for 2027 is achievable, though economic and policy execution risks remain, the High Council of Public Finance said. Its assessment found the government’s forecasts realistic after it cut growth projections for this year and next, and described the 2026 deficit target of 5.4% of GDP as balanced. France’s 2027 budget is expected to pass late Friday after Prime Minister Sébastien Lecornu survived a series of no-confidence motions."
-    },
-    {
-      "id": "5289485",
-      "time": "2026-12-18 17:18:52",
-      "tags": [
-        "公司"
-      ],
-      "text": "【松芝股份：擬斥2000萬-4000萬元回購股份】松芝股份公告稱，公司擬以自有資金透過集中競價方式回購A股股份，回購資金總額不低於2000萬元且不超過4000萬元，回購價格不超過6.50元/股，預計可回購股份約307.69萬股至615.38萬股，佔公司總股本的0.35%至0.70%。回購股份將用於股權激勵或員工持股計劃，回購期限自股東會審議透過回購方案之日起12個月內。公司已開立回購專用證券賬戶，截至公告披露日，未收到董監高、控股股東等相關主體未來三至六個月的增減持計劃。本次回購存在股價超上限、資金未及時到位等無法順利實施的風險。"
-    },
-    {
-      "id": "5289484",
-      "time": "2026-12-18 17:18:44",
-      "tags": [
-        "其他"
-      ],
-      "text": "【湖北釋出低溫雨雪冰凍橙色預警，局地有大暴雪】湖北省氣象臺2026年12月18日16時44分升級釋出低溫雨雪冰凍橙色省級預警：預計18日晚至19日上午，湖北省的荊州—仙桃—孝感南部及以東地區有大雪到暴雪，咸寧、黃石等局地有大暴雪。另外，恩施、宜昌、荊門、孝感北部有中雪到大雪。湖北全省大部分地區最低氣溫在0℃以下，冰凍持續，請注意防範。"
-    },
-    {
-      "id": "5289483",
-      "time": "2026-12-18 17:18:04",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "現貨黃金失守3650美元/盎司，日內跌1.24%。"
-    },
-    {
-      "id": "mkt:01a28871-a313-7449-b9fd-f18b3aee768c",
-      "time": "2026-12-18 17:17:58",
-      "tags": [
-        "MKT News",
-        "S&P500",
-        "Impact mixed"
-      ],
-      "text": "【BofA strategist says stocks flash contrarian buy signal】The December selloff triggered a contrarian buy signal, with 91% of global country equity indexes below their 50-day and 200-day moving averages, indicating severe oversold conditions, BofA strategist Michael Hartnett said. Historically, stocks have gained an average 5% in the four weeks after the signal. Global equities rebounded this week as a series of financing deals improved sentiment on AI investment, but the MSCI All Country World Index is on track for a fourth straight monthly decline. Micron Technology’s bearish outlook sparked another broad-market selloff on Friday. Hartnett reiterated that the S&P 500 is unlikely to sustain a rebound and hold above its 200-day moving average, given investor positioning and the outlook for corporate earnings and monetary policy."
     }
   ]
 }
