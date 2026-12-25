@@ -1,7 +1,36 @@
 {
   "date": "2026-12-25",
-  "count": 625,
+  "count": 628,
   "items": [
+    {
+      "id": "mkt:01a2ab17-16c7-7dd3-b28e-965b4432dd49",
+      "time": "2026-12-25 10:45:46",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "Chip Wars",
+        "2330.TW",
+        "Impact bullish"
+      ],
+      "text": "【TSMC advanced-node utilization reportedly hits 97%; plans 5%-10% price hikes in 2027】AI accelerator and flagship mobile-device customers have reportedly booked TSMC’s 2nm and 3nm capacity through 2027, lifting overall utilization to 97%. With demand exceeding supply, TSMC plans to raise advanced-node prices by 5%-10% in 2027. High-performance computing orders above committed capacity will face additional surcharges on top of the base increase."
+    },
+    {
+      "id": "5301850",
+      "time": "2026-12-25 10:43:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廣東省教育發展“十五五”規劃：前瞻佈局具身智慧、量子科技等前沿未來學科】廣東省人民政府印發《廣東省教育發展“十五五”規劃》，其中指出，健全與產業發展相適應的學科專業和人才培養佈局。最佳化高校學科專業佈局，加強數理化生等基礎學科建設。大力發展人工智慧、智慧網聯汽車、前沿新材料、生物製造、低空技術與工程、新能源、深海空天等新興交叉學科，前瞻佈局具身智慧、量子科技、第六代行動通訊、腦科學與腦機介面、細胞與基因治療、氫能與先進核能等前沿未來學科。超常佈局積體電路、工業軟體、工業母機、高階儀器、生物育種及涉外法治、區域國別、科技金融等急需緊缺學科專業。穩步提升理工農醫類學科專業佔比，推進傳統學科專業最佳化升級，定向支援瀕危學科、冷門學科發展，急需學科專業佔新增學科專業比例不低於80%。提高博士碩士授予高校數量和研究生在校生規模、佔比，提高工程碩博士培養比重，大力發展專業學位研究生教育。推進中高職貫通培養三二分段試點，擴大中職本科“3+4”貫通培養規模，“十五五”末職業本科招生規模達到“十四五”末的2倍以上。"
+    },
+    {
+      "id": "5301849",
+      "time": "2026-12-25 10:43:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "【綠聯公佈新國標充電寶以舊換新計劃】12月25日，綠聯宣佈推出新國標充電寶以舊換新計劃。線上上購買過非2026年新國標（GB 47372-2026）綠聯充電寶的使用者可參與該計劃。綠聯將根據原訂單實付金額分檔發放補貼，補貼額度為30元至500元。此次活動也向其他品牌充電寶使用者開放。目前，綠聯線上官方渠道在售充電寶已全面升級為2026年新國標產品。"
+    },
     {
       "id": "5301848",
       "time": "2026-12-25 10:43:36",
