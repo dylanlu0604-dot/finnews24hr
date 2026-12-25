@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-26 05:29:52",
-  "count": 8876,
+  "updated": "2026-12-26 05:33:40",
+  "count": 8868,
   "items": [
+    {
+      "id": "mkt:01a2af1f-49b1-7dd3-b295-5c47f42a3c43",
+      "time": "2026-12-26 05:33:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【First cross-provincial metro line linking Beijing and Hebei opens】Beijing Subway Line 22 (Hongmiao-Pinggu), the first metro line crossing the Beijing-Hebei border, began operations with its first train on Dec. 26. The 78-km line has 20 stations, linking Beijing’s CBD and subcenter with Yanjiao in Hebei and Pinggu New Town."
+    },
+    {
+      "id": "5303278",
+      "time": "2026-12-26 05:31:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "【京冀首條跨省域地鐵正式通車】12月26日首班車起，京冀首條跨省域地鐵北京地鐵22號線（紅廟—平谷）正式通車運營。線路全長約78公里，共設車站20座，有效串聯北京CBD核心區、北京城市副中心、河北燕郊及北京平谷新城等重點功能區。(新華社)"
+    },
+    {
+      "id": "5303272",
+      "time": "2026-12-26 05:30:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以防長要求調查內塔尼亞胡卸任前下令打擊伊朗一事】當地時間25日，總檯記者獲悉，以色列國防部長利伯曼已致函總檢察長加莉·巴哈拉夫-米亞拉，要求調查反對黨領袖內塔尼亞胡是否在卸任總理前違法下達打擊伊朗的命令。利伯曼在信中稱，內塔尼亞胡於12月9日，即其擔任總理的最後一個完整工作日，命令以軍在三天內打擊伊朗，即使沒有美國支援也要行動。他認為，下令時機令人嚴重懷疑該決定涉及政治及其他無關因素，可能意在阻撓新政府成立或迫使新政府陷入複雜安全域性面。利伯曼還指稱，內塔尼亞胡下令前，未按法律要求獲得政府或安全內閣的正式戰爭授權。他要求立即核查事件經過、命令合法性、下令背景、決策過程及動機，並儘快決定是否啟動刑事調查。（央視新聞）"
+    },
     {
       "id": "5303201",
       "time": "2026-12-26 05:15:32",
@@ -78695,103 +78721,6 @@
         "其他"
       ],
       "text": "穆迪評級確認斯洛伐克的A3評級。"
-    },
-    {
-      "id": "mkt:01a28b13-22d7-7449-ba0c-ff815e241e45",
-      "time": "2026-12-19 05:33:36",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. President Trump on Cuba: You will see results, not talk."
-    },
-    {
-      "id": "5290748",
-      "time": "2026-12-19 05:33:05",
-      "tags": [
-        "市場"
-      ],
-      "text": "芝加哥期權交易所波動率指數下跌14.7%，收於11月4日以來最低水平。"
-    },
-    {
-      "id": "mkt:01a28b12-8f38-7449-ba0c-f1ae87c0c331",
-      "time": "2026-12-19 05:32:58",
-      "tags": [
-        "MKT News",
-        "Important",
-        "S&P500",
-        "Impact bullish",
-        "Nasdaq100"
-      ],
-      "text": "The VIX fell 14.7%, closing at its lowest level since Nov. 4."
-    },
-    {
-      "id": "5290747",
-      "time": "2026-12-19 05:32:43",
-      "tags": [
-        "其他"
-      ],
-      "text": "牙買加中央銀行維持貸款利率在6.5%不變。"
-    },
-    {
-      "id": "mkt:01a28b11-eabd-7449-ba0c-ecdfe121c557",
-      "time": "2026-12-19 05:32:16",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. President Trump said he did not want to discuss the possibility of military action against Cuba."
-    },
-    {
-      "id": "5290745",
-      "time": "2026-12-19 05:32:08",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普：現在不想談論推翻政權的問題。"
-    },
-    {
-      "id": "5290744",
-      "time": "2026-12-19 05:31:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普：古巴可能在未來兩年內發生重大變化。"
-    },
-    {
-      "id": "5290740",
-      "time": "2026-12-19 05:31:38",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國總統特朗普認為，古巴在兩年內將發生重大變化。"
-    },
-    {
-      "id": "mkt:01a28b11-447d-7449-ba0c-e25520950ce5",
-      "time": "2026-12-19 05:31:33",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Themes",
-        "AI Revolution",
-        "Market Regions",
-        "Wall Street (US)"
-      ],
-      "text": "【Anthropic to join Nasdaq 100 as shares hit record high】Anthropic shares rose 12.78% Friday to a record closing high of $155.07, up more than 85% from their November IPO price. The company will join the Nasdaq 100 before the market opens on Dec. 21, prompting index-tracking funds, including Invesco QQQ, to buy shares; pre-positioning helped drive the rally. Shares gained more than 27% this week, versus a 5.8% rise in the Nasdaq 100. The stock advanced for a sixth straight session and rose in 15 of the past 17 trading days. Preliminary volume was 429 million shares, the highest since its first day of trading."
-    },
-    {
-      "id": "5290738",
-      "time": "2026-12-19 05:30:48",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國總統特朗普談古巴問題：你們將看到的是結果，而不是空談。"
-    },
-    {
-      "id": "5290736",
-      "time": "2026-12-19 05:30:38",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普被問及可能對古巴採取行動時表示，不想討論此事。"
     }
   ]
 }
