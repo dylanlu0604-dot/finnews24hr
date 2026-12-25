@@ -1,7 +1,41 @@
 {
   "date": "2026-12-26",
-  "count": 8,
+  "count": 12,
   "items": [
+    {
+      "id": "5302903",
+      "time": "2026-12-26 00:29:21",
+      "tags": [
+        "觀點"
+      ],
+      "text": "東吳證券給予Anthropic“新增”評級。"
+    },
+    {
+      "id": "mkt:01a2ae08-47c0-7dd3-b294-93bed946948e",
+      "time": "2026-12-26 00:28:27",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "Yemen’s Houthi group said the Saudi air force carried out 135 airstrikes and missile attacks on civilian facilities, including in the capital Sanaa, over the past 24 hours. It said Saudi-U.S. coalition airstrikes and missile attacks have totaled 9,297 since the escalation against Yemen began."
+    },
+    {
+      "id": "5302902",
+      "time": "2026-12-26 00:27:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "科威特敦促伊拉克政府採取必要措施，制止武裝組織的此類襲擊，確保伊拉克領土不被用作針對科威特的“敵對行動”的發射臺。"
+    },
+    {
+      "id": "mkt:01a2ae06-b47f-7dd3-b294-8c872cfa2073",
+      "time": "2026-12-26 00:26:44",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Kuwait’s Foreign Ministry praised the Iraqi prime minister’s efforts to strengthen state authority and ensure weapons remain exclusively in state hands. It urged the Iraqi government to take necessary measures to halt the attacks and prevent their recurrence."
+    },
     {
       "id": "mkt:01a2ae03-111d-7dd3-b294-83a2fd0dc821",
       "time": "2026-12-26 00:22:45",
