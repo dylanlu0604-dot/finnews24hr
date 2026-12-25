@@ -1,7 +1,28 @@
 {
   "date": "2026-12-26",
-  "count": 6,
+  "count": 8,
   "items": [
+    {
+      "id": "mkt:01a2ae03-111d-7dd3-b294-83a2fd0dc821",
+      "time": "2026-12-26 00:22:45",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Kuwait’s Foreign Ministry said Thursday’s drone attack on Kuwait was launched from Iraqi territory."
+    },
+    {
+      "id": "mkt:01a2ae02-d39a-7dd3-b294-794a1a57cffb",
+      "time": "2026-12-26 00:22:30",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Canadian Foreign Minister Anita Anand said Canada firmly supports Finland after it intercepted an object likely to have been a Russian cruise missile that entered Finnish airspace. Canada condemns Russia’s reckless, provocative action and is ready to defend every inch of NATO territory."
+    },
     {
       "id": "5302901",
       "time": "2026-12-26 00:21:19",

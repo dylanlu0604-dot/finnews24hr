@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-26 00:22:16",
-  "count": 9168,
+  "updated": "2026-12-26 00:26:05",
+  "count": 9165,
   "items": [
+    {
+      "id": "mkt:01a2ae03-111d-7dd3-b294-83a2fd0dc821",
+      "time": "2026-12-26 00:22:45",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Kuwait’s Foreign Ministry said Thursday’s drone attack on Kuwait was launched from Iraqi territory."
+    },
+    {
+      "id": "mkt:01a2ae02-d39a-7dd3-b294-794a1a57cffb",
+      "time": "2026-12-26 00:22:30",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Canadian Foreign Minister Anita Anand said Canada firmly supports Finland after it intercepted an object likely to have been a Russian cruise missile that entered Finnish airspace. Canada condemns Russia’s reckless, provocative action and is ready to defend every inch of NATO territory."
+    },
     {
       "id": "5302901",
       "time": "2026-12-26 00:21:19",
@@ -81292,47 +81313,6 @@
         "其他"
       ],
       "text": "土耳其央行：2027年將維持現行外匯制度。一週期回購拍賣仍將是主要工具。"
-    },
-    {
-      "id": "5290343",
-      "time": "2026-12-19 00:24:57",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "土耳其央行釋出2027年貨幣政策報告。"
-    },
-    {
-      "id": "5290342",
-      "time": "2026-12-19 00:23:35",
-      "tags": [
-        "國際"
-      ],
-      "text": "訊息人士稱，泰國Tipco Asphalt正尋求達成供應協議，以進口委內瑞拉重質原油。"
-    },
-    {
-      "id": "5290341",
-      "time": "2026-12-19 00:23:21",
-      "tags": [
-        "其他"
-      ],
-      "text": "多國外長在聯合宣告中呼籲停止襲擊民用基礎設施和商船。"
-    },
-    {
-      "id": "5290340",
-      "time": "2026-12-19 00:22:48",
-      "tags": [
-        "其他"
-      ],
-      "text": "德國及另外7國外長在聯合宣告中表示，各國外長認識到海上航道中斷威脅安全與繁榮。"
-    },
-    {
-      "id": "5290339",
-      "time": "2026-12-19 00:22:40",
-      "tags": [
-        "國際"
-      ],
-      "text": "德國外長表示，歐洲人對黑海海上安全極為擔憂。伊朗不得威脅航行自由，德方準備協助確保霍爾木茲海峽的航行自由。"
     }
   ]
 }
