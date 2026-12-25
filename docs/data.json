@@ -1,7 +1,41 @@
 {
-  "updated": "2026-12-25 10:59:05",
-  "count": 9394,
+  "updated": "2026-12-25 11:02:48",
+  "count": 9389,
   "items": [
+    {
+      "id": "5301866",
+      "time": "2026-12-25 11:01:48",
+      "tags": [
+        "市場"
+      ],
+      "text": "隔夜SHIBOR報1.2380%，上漲0.00個基點。7天SHIBOR報1.2905%，上漲3.05個基點。3個月SHIBOR報1.3799%，上漲0.09個基點。"
+    },
+    {
+      "id": "mkt:01a2ab24-72a6-7dd3-b28e-c8d1254c8a9b",
+      "time": "2026-12-25 11:00:21",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Japanese Prime Minister Sanae Takaichi: Budget reform has been successfully implemented."
+    },
+    {
+      "id": "5301865",
+      "time": "2026-12-25 10:59:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "高市稱小泉是擔任防衛大臣的適當人選。"
+    },
+    {
+      "id": "5301864",
+      "time": "2026-12-25 10:58:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "【駐香港部隊展覽中心明年起開放個人參觀預約】為熱烈慶祝香港迴歸祖國暨中國人民解放軍進駐香港三十週年，進一步增進與香港社會各界的溝通交流，駐香港部隊展覽中心將於2027年1月1日起開放接待個人預約，歡迎廣大市民前來參觀。"
+    },
     {
       "id": "mkt:01a2ab22-d045-7dd3-b28e-c0f6267b2ecd",
       "time": "2026-12-25 10:58:34",
@@ -83437,95 +83471,6 @@
         "Impact bearish"
       ],
       "text": "The Bank of Japan said CPI has continued to rise, partly due to higher import prices, and has recently been around 2.5%."
-    },
-    {
-      "id": "em:qqyh_rbyh:202612183958877150",
-      "time": "2026-12-18 11:01:20",
-      "tags": [
-        "央行",
-        "日本央行"
-      ],
-      "text": "【日本央行：日本核心通脹率預計逐步接近2%】日本央行表示，隨著工資上漲逐步向銷售價格傳導，加上能源及原材料價格上漲影響，消費者物價漲幅預計將逐步接近2%的物價穩定目標。中長期通脹預期也有所上升。"
-    },
-    {
-      "id": "em:qqyh_rbyh:202612183958877384",
-      "time": "2026-12-18 11:01:15",
-      "tags": [
-        "央行",
-        "日本央行"
-      ],
-      "text": "【日本央行：若經濟和物價走勢符合預期 將繼續上調政策利率】日本央行表示，若經濟和物價走勢符合預期，將繼續上調政策利率，並調整貨幣寬鬆程度。央行將根據經濟、物價和金融形勢，評估經濟及物價前景實現的確定性和相關風險，決定後續調整的時機與步伐。"
-    },
-    {
-      "id": "mkt:01a28718-5cc6-7449-b9f4-15d5c94da6a5",
-      "time": "2026-12-18 11:00:50",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bearish",
-        "Nikkei 225"
-      ],
-      "text": "【Bank of Japan raises rates 25 bps as expected, to 31-year high】The Bank of Japan raised its policy rate by 25 bps to 1.5%, the highest in 31 years, in a 7-2 vote at the end of its two-day policy meeting on Friday. The move was in line with expectations and aimed to guard against inflation overshooting its 2% target. The BOJ said it would continue raising rates depending on economic, price and financial developments. Governor Kazuo Ueda is due to hold a news conference at 2:30 p.m. Beijing time."
-    },
-    {
-      "id": "5288748",
-      "time": "2026-12-18 11:00:43",
-      "tags": [
-        "國際"
-      ],
-      "text": "日本瑞薩電子將收購Aras，收購價22.5億美元。"
-    },
-    {
-      "id": "em:qqyh_rbyh:202612183958877250",
-      "time": "2026-12-18 11:00:36",
-      "tags": [
-        "央行",
-        "日本央行"
-      ],
-      "text": "【日本央行：日本經濟溫和復甦 AI相關需求持續增長】日本央行表示，日本經濟受到中東局勢影響，部分領域表現疲軟，但整體正在溫和復甦。全球AI相關需求持續增長，加上政府各項政策支援，預計日本經濟將繼續溫和增長。"
-    },
-    {
-      "id": "5288747",
-      "time": "2026-12-18 11:00:29",
-      "tags": [
-        "其他"
-      ],
-      "text": "Boundless Bio獲得納斯達克批准，將與Serapha進行合併。"
-    },
-    {
-      "id": "mkt:01a28717-89ed-7449-b9f4-0c407130925f",
-      "time": "2026-12-18 10:59:56",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bullish",
-        "Nikkei 225"
-      ],
-      "text": "The Bank of Japan expects financial conditions to remain accommodative even after rate hikes."
-    },
-    {
-      "id": "5288746",
-      "time": "2026-12-18 10:59:54",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "【五糧液董事長鄧敏披露產品佈局：堅持第八代五糧液核心定位，加力培育一見傾心】12月18日，五糧液第三十屆12·18共識共建共享大會舉行。五糧液集團(股份)公司黨委書記、董事長鄧敏首次在經銷商大會公開亮相。談及未來的產品佈局策略，鄧敏表示:“目前，我們已經基本形成了五糧液品牌、濃香酒品牌、仙林生態品牌相互補充、協調發展的品牌矩陣。五糧液品牌側重在高度和精度上下功夫，堅持第八代五糧液的核心定位，發揮1618協同互補的產品屬性，加快提升39度的市場份額。”鄧敏還表示:“以經典五糧液、紫氣東來拉昇品牌價值，同時加力培育五糧液·一見傾心。濃香酒品牌側重在廣度和深度上下功夫，重點打造五糧春和尖莊兩個全國性戰略品牌，配齊建強一線營銷隊伍，實施網格化市場深耕，全力推動市場下沉。仙林生態品牌側重向新突破，錨定輕飲、輕養兩條主線，聚焦果酒、露酒兩個賽道，加快拓展新酒飲市場。”（新浪科技）"
-    },
-    {
-      "id": "5288745",
-      "time": "2026-12-18 10:59:34",
-      "tags": [
-        "公司",
-        "其他",
-        "國際"
-      ],
-      "text": "【明治宣佈自2027年2月起上調100種產品出貨價格】12月17日，明治宣佈，自2027年2月起上調100種產品的出貨價格。其中，明治保加利亞原味酸奶LB81、明治益生菌酸奶R-1飲料型等75種酸奶及飲料產品漲幅約為4%至15%；SAVAS乳清蛋白粉、青少年蛋白粉等19種產品漲幅約為6%至29%；速攻元氣果凍系列6種產品漲幅約為3%至5%。"
     }
   ]
 }
