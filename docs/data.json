@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-25 11:02:48",
-  "count": 9389,
+  "updated": "2026-12-25 11:06:31",
+  "count": 9385,
   "items": [
+    {
+      "id": "mkt:01a2ab28-e7d7-7dd3-b28e-d2e20dd29a87",
+      "time": "2026-12-25 11:05:14",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Microsoft",
+        "Market Themes",
+        "Magnificent 7"
+      ],
+      "text": "【China's National Computer Virus Emergency Response Center Warns of Worm Exploiting Microsoft .NET Framework Remote Code Execution Vulnerability】China's National Computer Virus Emergency Response Center and National Engineering Laboratory for Computer Virus Prevention and Control detected a worm exploiting Microsoft .NET Framework vulnerability CVE-2026-142748, disclosed on Dec. 8, 2026. The worm scans internet-exposed, vulnerable Windows servers, takes control and installs malware including botnets, information-stealing trojans and ransomware, potentially exposing sensitive data and causing financial losses."
+    },
+    {
+      "id": "5301869",
+      "time": "2026-12-25 11:04:11",
+      "tags": [
+        "公司"
+      ],
+      "text": "【北京站雨棚大修工程全面竣工】12月25日，據中國鐵路北京局集團有限公司訊息稱，北京站雨棚大修工程全面竣工，車站1至14站臺全部建設到位，雨棚全部煥新，正式投入使用。"
+    },
+    {
+      "id": "5301868",
+      "time": "2026-12-25 11:03:24",
+      "tags": [
+        "市場"
+      ],
+      "text": "【NAND快閃記憶體現貨價格兩週內下跌約20%】價格持續高漲的半導體“NAND快閃記憶體”的現貨（即時交易）價格已轉為下跌。由於智慧手機和個人電腦（PC）需求放緩，零部件製造商開始釋放手中的庫存。以NAND為組成部件的儲存裝置的價格漲勢也開始放緩。“最近幾周，情況突然發生變化”，多家電子商社的相關負責人異口同聲地表示。此前上漲至2025年數倍的NAND快閃記憶體現貨價格（TLC 512GB晶圓價格）在11月中旬跌至14美元區間，兩週內下跌約20%。"
+    },
+    {
+      "id": "5301867",
+      "time": "2026-12-25 11:03:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國家計算機病毒應急處理中心：微軟.NET Framework遠端程式碼執行漏洞已被蠕蟲病毒利用】12月25日，國家計算機病毒應急處理中心釋出關於微軟.NET Framework遠端程式碼執行漏洞已被蠕蟲病毒利用的預警報告稱，近日，國家計算機病毒應急處理中心和計算機病毒防治技術國家工程實驗室依託國家計算機病毒協同分析平臺捕獲了可利用微軟公司.NET Framework遠端程式碼執行漏洞（披露日期為2026年12月8日，漏洞編號CVE-2026-142748）傳播的蠕蟲病毒。此次發現的蠕蟲病毒會掃描網際網路上公開暴露且存在NemesIIS漏洞的Windows伺服器並獲得相關伺服器的控制權，進而下載安裝殭屍網路、竊密木馬或勒索病毒等惡意程式實施侵害，可能導致使用者敏感資訊洩露甚至財產損失。"
+    },
     {
       "id": "5301866",
       "time": "2026-12-25 11:01:48",
@@ -83396,81 +83432,6 @@
         "公司"
       ],
       "text": "【新世界發展與華潤置地合作的香港元朗南二期住宅專案動工】12月18日，新世界發展宣佈，集團與華潤置地（海外）有限公司（下稱華潤置地（海外））合作的香港北部都會區元朗南二期住宅專案已動工。該二期專案將興建兩棟住宅，預計提供約1100套單位，最快於2028年推售。"
-    },
-    {
-      "id": "mkt:01a2871d-4916-7449-b9f4-25109d475a0e",
-      "time": "2026-12-18 11:06:12",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bearish"
-      ],
-      "text": "【Analyst: Rate hike not hawkish, but still signals further increases】The Bank of Japan appears to be stressing that financial conditions remain accommodative, with forward guidance little changed from last month, analyst Gearoid Reidy said. The hike may not be hawkish, but after Governor Ueda signaled months ago that policy was entering a “new phase” of faster rate increases, the BOJ appears to be signaling it will stay on that path."
-    },
-    {
-      "id": "5288753",
-      "time": "2026-12-18 11:06:09",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "印尼基準股指上漲2%，報5162.28點。"
-    },
-    {
-      "id": "5288752",
-      "time": "2026-12-18 11:05:20",
-      "tags": [
-        "國際",
-        "原創"
-      ],
-      "text": "【韓國批准向美國匯款76億美元，用於德州AI資料中心供電專案】韓國產業通商資源部週五表示，韓國政府已批准向美國匯款76億美元，用於在德克薩斯州建設一座發電廠的專案。該部在一份宣告中表示，此次批准匯款是應美國商務部10月15日提出的要求。宣告稱，韓國為監督總額達3500億美元的對美投資計劃而設立的韓美戰略投資指導委員會已批准了這一請求。該委員會計劃於12月22日前完成匯款。這筆資金將是用於在德克薩斯州建設一座大型燃氣發電廠的第二筆款項，該電廠將為人工智慧(AI)資料中心供電。韓國已於9月首度匯款24億美元。"
-    },
-    {
-      "id": "5288751",
-      "time": "2026-12-18 11:03:51",
-      "tags": [
-        "公司"
-      ],
-      "text": "【弗迪電池與眉山市展通公交客運有限公司簽署戰略合作協議】12月16日，弗迪電池與眉山市展通公交客運有限公司在重慶璧山正式簽署戰略合作協議。未來，雙方將圍繞動力電池及新能源車輛銷售與售後、綜合能源補能、電池回收、商用車快充補能網路等領域推進各項合作。"
-    },
-    {
-      "id": "5288750",
-      "time": "2026-12-18 11:03:41",
-      "tags": [
-        "其他"
-      ],
-      "text": "比亞迪汽車：6分50秒964！ 量產電車紐北圈速第一，在世界最嚴苛的賽道上騰勢Z重新整理了全球超跑的新紀錄。"
-    },
-    {
-      "id": "em:qqyh_rbyh:202612183958879589",
-      "time": "2026-12-18 11:03:17",
-      "tags": [
-        "央行",
-        "日本央行"
-      ],
-      "text": "日本央行表示，CPI漲幅可能加速至明顯高於2%的水平。"
-    },
-    {
-      "id": "5288749",
-      "time": "2026-12-18 11:03:07",
-      "tags": [
-        "其他"
-      ],
-      "text": "三井物產將股票回購計劃規模擴大至3000億日元。"
-    },
-    {
-      "id": "mkt:01a2871a-2b2f-7449-b9f4-1aaa0d8699b3",
-      "time": "2026-12-18 11:02:48",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bearish"
-      ],
-      "text": "The Bank of Japan said CPI has continued to rise, partly due to higher import prices, and has recently been around 2.5%."
     }
   ]
 }

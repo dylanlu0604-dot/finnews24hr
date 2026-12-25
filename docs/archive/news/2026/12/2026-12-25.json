@@ -1,7 +1,43 @@
 {
   "date": "2026-12-25",
-  "count": 651,
+  "count": 655,
   "items": [
+    {
+      "id": "mkt:01a2ab28-e7d7-7dd3-b28e-d2e20dd29a87",
+      "time": "2026-12-25 11:05:14",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Microsoft",
+        "Market Themes",
+        "Magnificent 7"
+      ],
+      "text": "【China's National Computer Virus Emergency Response Center Warns of Worm Exploiting Microsoft .NET Framework Remote Code Execution Vulnerability】China's National Computer Virus Emergency Response Center and National Engineering Laboratory for Computer Virus Prevention and Control detected a worm exploiting Microsoft .NET Framework vulnerability CVE-2026-142748, disclosed on Dec. 8, 2026. The worm scans internet-exposed, vulnerable Windows servers, takes control and installs malware including botnets, information-stealing trojans and ransomware, potentially exposing sensitive data and causing financial losses."
+    },
+    {
+      "id": "5301869",
+      "time": "2026-12-25 11:04:11",
+      "tags": [
+        "公司"
+      ],
+      "text": "【北京站雨棚大修工程全面竣工】12月25日，據中國鐵路北京局集團有限公司訊息稱，北京站雨棚大修工程全面竣工，車站1至14站臺全部建設到位，雨棚全部煥新，正式投入使用。"
+    },
+    {
+      "id": "5301868",
+      "time": "2026-12-25 11:03:24",
+      "tags": [
+        "市場"
+      ],
+      "text": "【NAND快閃記憶體現貨價格兩週內下跌約20%】價格持續高漲的半導體“NAND快閃記憶體”的現貨（即時交易）價格已轉為下跌。由於智慧手機和個人電腦（PC）需求放緩，零部件製造商開始釋放手中的庫存。以NAND為組成部件的儲存裝置的價格漲勢也開始放緩。“最近幾周，情況突然發生變化”，多家電子商社的相關負責人異口同聲地表示。此前上漲至2025年數倍的NAND快閃記憶體現貨價格（TLC 512GB晶圓價格）在11月中旬跌至14美元區間，兩週內下跌約20%。"
+    },
+    {
+      "id": "5301867",
+      "time": "2026-12-25 11:03:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國家計算機病毒應急處理中心：微軟.NET Framework遠端程式碼執行漏洞已被蠕蟲病毒利用】12月25日，國家計算機病毒應急處理中心釋出關於微軟.NET Framework遠端程式碼執行漏洞已被蠕蟲病毒利用的預警報告稱，近日，國家計算機病毒應急處理中心和計算機病毒防治技術國家工程實驗室依託國家計算機病毒協同分析平臺捕獲了可利用微軟公司.NET Framework遠端程式碼執行漏洞（披露日期為2026年12月8日，漏洞編號CVE-2026-142748）傳播的蠕蟲病毒。此次發現的蠕蟲病毒會掃描網際網路上公開暴露且存在NemesIIS漏洞的Windows伺服器並獲得相關伺服器的控制權，進而下載安裝殭屍網路、竊密木馬或勒索病毒等惡意程式實施侵害，可能導致使用者敏感資訊洩露甚至財產損失。"
+    },
     {
       "id": "5301866",
       "time": "2026-12-25 11:01:48",
