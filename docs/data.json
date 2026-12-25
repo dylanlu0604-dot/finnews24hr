@@ -1,7 +1,86 @@
 {
-  "updated": "2026-12-25 10:36:33",
-  "count": 9432,
+  "updated": "2026-12-25 10:40:17",
+  "count": 9434,
   "items": [
+    {
+      "id": "5301838",
+      "time": "2026-12-25 10:39:21",
+      "tags": [
+        "公司"
+      ],
+      "text": "【三星電子Exynos 2700處理器已量產 NPU能效最高提升50%】三星電子披露新一代移動AP Exynos 2700詳細規格並已量產。該產品採用第二代2nm GAA工藝，透過重新設計AP與DRAM封裝佈局改善散熱、提升AI效能與能效。NPU透過改進內部儲存架構和資料傳輸通道，計算效能最高提升33%，能效最高提升50%，還支援可控制多個應用、執行復雜任務的智慧體AI。"
+    },
+    {
+      "id": "5301837",
+      "time": "2026-12-25 10:38:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度銀行表示，該事件對運營沒有重大影響。"
+    },
+    {
+      "id": "5301836",
+      "time": "2026-12-25 10:38:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度銀行暫停資金轉賬和新增收款人服務。"
+    },
+    {
+      "id": "5301835",
+      "time": "2026-12-25 10:37:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度銀行稱在其通用應用程式中發現網路事件企圖。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202612253964214994",
+      "time": "2026-12-25 10:37:19",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "【美國樓市迎寒冬：11月現房銷量跌至2008年金融危機以來最低水平】據彭博社報道，美國房貸利率在上週回落後又重新走高，對本就買不起房的購房者來說，無疑是雪上加霜。房地美12月24日在一份公告中表示，30年期固定利率抵押貸款的平均利率從上週的7.15%升至7.21%（截至12月24日當週），連續第14周保持在7%以上。一年前該利率為6.18%，比現在低了1.03個百分點。"
+    },
+    {
+      "id": "mkt:01a2ab0f-2e0b-7dd3-b28e-82d0a624f3ac",
+      "time": "2026-12-25 10:37:07",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【Some Japanese aluminum buyers agree to Q1 2027 premium of $125/mt, down 51% QoQ】Some Japanese aluminum buyers have agreed to pay a Q1 2027 primary aluminum premium of $125/mt, down 51% from $255/mt in Q4 2026 and marking a second straight quarterly decline, four sources said. The premium is below producers’ initial offers of $195-$220/mt. Japan is a major aluminum importer, and its premium is a key pricing reference in Asia. Buyers are still negotiating with other producers."
+    },
+    {
+      "id": "5301834",
+      "time": "2026-12-25 10:36:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "【訊息稱娃哈哈下沙基地將於12月28日復工】記者從多位知情人士處獲悉，杭州娃哈哈集團有限公司（以下簡稱“娃哈哈”）下沙生產基地預計於本月28日恢復生產。該基地自11月13日起停工至今。下沙生產基地是娃哈哈生產基地中“較為核心”的一個，內部稱其為娃哈哈生產的“堡壘”。12月23日，下沙生產基地數百名員工就停工、降薪等事項向公司尋求解決路徑，員工代表與相關負責人展開溝通會。娃哈哈相關負責人表示半個月左右會召開董事會，就重大問題作出決策。（第一財經）"
+    },
+    {
+      "id": "mkt:01a2ab0e-ea92-7dd3-b28e-78368ec3c2c4",
+      "time": "2026-12-25 10:36:50",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Wahaha’s Xiasha plant reportedly to resume production on Dec. 28】Hangzhou Wahaha Group’s Xiasha production base is expected to resume operations on Dec. 28, informed sources said. The plant has been shut since Nov. 13. Hundreds of employees raised concerns over the shutdown and pay cuts with the company on Dec. 23. A company official said the board would meet in about two weeks to decide on major issues."
+    },
+    {
+      "id": "5301833",
+      "time": "2026-12-25 10:36:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "【世界銀行執董會批准中國貸款專案支援甘肅臨夏綠色低碳發展】12月15日，世行執董會按簡化程式（AOB）批准了世行貸款中國甘肅臨夏低碳城市發展與交通專案（Gansu Linxia Low Carbon Urban Development and Transport Project）。該專案旨在支援甘肅省臨夏縣綠色低碳發展和城鄉融合，改善低碳交通和城鄉公共服務，提升城市治理能力。專案總金額2.3億美元,其中世行提供貸款1.7億美元等值（1.52億歐元），其餘資金自籌。"
+    },
     {
       "id": "5301832",
       "time": "2026-12-25 10:35:52",
@@ -83890,73 +83969,6 @@
         "Nikkei 225"
       ],
       "text": "【Daiwa Securities sees broad price pass-through in Japan continuing】Price increases remained broad in Japan in November, with 76.7% of items in core CPI rising, Daiwa Securities economist Kento Minami said. Widespread increases in food, goods and services reflect broad pass-through of higher costs to selling prices, a trend that may persist as companies continue passing on higher raw-material and labor costs. Japan’s CPI excluding fresh food rose 2.6% YoY in November, up from 2.2% in October."
-    },
-    {
-      "id": "5288709",
-      "time": "2026-12-18 10:40:02",
-      "tags": [
-        "市場"
-      ],
-      "text": "【主力資金：東山精密淨賣出超5億】截至目前，今日主力資金淨流出96.64億；淨流入半導體、大基金概念、國家大基金持股等板塊，其中半導體板塊淨流入12.64億；淨流出融資融券、轉融券標的、機器人概念等板塊，其中融資融券板塊淨流出94.72億。\n  \n個股方面，巨輪智慧淨買入4.70億元位居首位，康強電子、九陽股份、華虹宏力主力資金淨流入居前；東山精密淨賣出5.70億元位居首位，二六三、新易盛、廣和通淨流出額居前。"
-    },
-    {
-      "id": "5288708",
-      "time": "2026-12-18 10:39:21",
-      "tags": [
-        "市場"
-      ],
-      "text": "紐約期金日內跌1%，現報3696.68美元/盎司。"
-    },
-    {
-      "id": "5288707",
-      "time": "2026-12-18 10:39:08",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "現貨黃金失守3680美元/盎司，日內跌0.41%。"
-    },
-    {
-      "id": "5288706",
-      "time": "2026-12-18 10:39:04",
-      "tags": [
-        "市場"
-      ],
-      "text": "紐約期銀日內跌2%，現報42.84美元/盎司。"
-    },
-    {
-      "id": "5288705",
-      "time": "2026-12-18 10:38:46",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【量化巨頭Two Sigma創始人醞釀股權出售，尋求遠超200億美元公司估值】據報道，量化交易公司Two Sigma Investments兩位創始人正推進一項股權出售交易，對公司的估值遠超200億美元。知情人士透露，John Overdeck和David Siegel於2024年收到一家中東買家的報價，後者有意收購該公司一半的股權，這筆交易對這家對沖基金的估值將超過200億美元。該公司當時的資產管理規模為600億美元，此後已增長約40%。"
-    },
-    {
-      "id": "mkt:01a28702-bf83-7449-b9f2-efb257ea5e9a",
-      "time": "2026-12-18 10:37:13",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Greater China",
-        "SZSE Component",
-        "Impact bearish",
-        "SSE Composite",
-        "Impact mixed"
-      ],
-      "text": "China's three major A-share indexes fell intraday. The Shenzhen Composite and ChiNext indexes turned lower, while the Shanghai Composite's gain narrowed to 0.28%."
-    },
-    {
-      "id": "mkt:01a28702-75bf-7449-b9f2-e6a82282c039",
-      "time": "2026-12-18 10:36:54",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "【People Power Party opposes moving Bank of Korea headquarters from Seoul, calls Lee Jae Myung government a dictatorship】Ahead of the government’s planned June 23 announcement on a second round of public-sector relocations, the opposition People Power Party said moving the Bank of Korea headquarters would undermine central bank independence, threaten financial stability and burden the public. Party policy chief Lim Lee-ja said the headquarters’ location is set by law and a move without consultation would damage the bank’s independence. A rushed relocation would send a negative signal to markets, she said, citing the governor’s warning that it could erode the bank’s credibility and shake foreign investor confidence, triggering volatility in the won and interest rates. She called for clear principles and thorough discussion before any decision."
     }
   ]
 }
