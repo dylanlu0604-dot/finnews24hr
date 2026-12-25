@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26 05:33:40",
-  "count": 8868,
+  "updated": "2026-12-26 05:37:27",
+  "count": 8859,
   "items": [
     {
       "id": "mkt:01a2af1f-49b1-7dd3-b295-5c47f42a3c43",
@@ -78636,91 +78636,6 @@
         "The Trump Trade"
       ],
       "text": "U.S. President Trump: The relationship with South Korea is unfair to the United States."
-    },
-    {
-      "id": "mkt:01a28b16-a20e-7449-ba0d-27a9717b9240",
-      "time": "2026-12-19 05:37:25",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bullish",
-        "Brent"
-      ],
-      "text": "U.S. President Trump: Iran will have no oil in two weeks."
-    },
-    {
-      "id": "5290753",
-      "time": "2026-12-19 05:36:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國總統特朗普：透過代表與黃仁勳溝通。"
-    },
-    {
-      "id": "5290752",
-      "time": "2026-12-19 05:36:44",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美國總統特朗普：美聯儲理事庫克不應擔任該職位。"
-    },
-    {
-      "id": "mkt:01a28b15-e902-7449-ba0d-1e3a810b43b9",
-      "time": "2026-12-19 05:36:38",
-      "tags": [
-        "MKT News",
-        "Star Stocks",
-        "NVIDIA",
-        "Market Themes",
-        "Magnificent 7",
-        "NVDA.O"
-      ],
-      "text": "Trump: I spoke with Nvidia CEO Jensen Huang through a representative."
-    },
-    {
-      "id": "mkt:01a28b15-6d64-7449-ba0d-17d267e4568d",
-      "time": "2026-12-19 05:36:06",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "OpenAI reverses planned summer restructuring of its safety team; safety chief to report to chief research officer, the Wall Street Journal reports."
-    },
-    {
-      "id": "5290751",
-      "time": "2026-12-19 05:35:45",
-      "tags": [
-        "公司"
-      ],
-      "text": "【OpenAI調整架構：首席研究官重新直管安全團隊】OpenAI 研究負責人重新直接主管公司安全團隊。這家 ChatGPT 開發商正面臨外界對其如何應對強人工智慧系統帶來新型風險越來越多的審查，這是其最新一輪高管調整。近幾周，公司安排安全負責人薩奇·賈恩向首席研究官馬克·陳彙報，推翻了今年夏天早些時候的安排。此前公司將研究與安全部門交由米婭·格萊斯主管，這位資歷相對淺的高管在公司內部晉升速度很快。格萊斯將繼續負責其他研究部門，包括對齊研究（確保模型按照開發者預期執行）以及後訓練部門（負責訓練模型遵循指令）。執行長薩姆·奧爾特曼表示：“米婭已經領導、也將繼續領導 OpenAI 許多最重要的團隊。她對安全工作的投入，以及她對我們已上線產品帶來的影響，怎麼強調都不為過。她是公司內部一股堅定且有力的安全保障力量。”"
-    },
-    {
-      "id": "mkt:01a28b14-b02f-7449-ba0d-0acc08645322",
-      "time": "2026-12-19 05:35:18",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "President Trump said differences between Bessent and Lutnick have largely been resolved."
-    },
-    {
-      "id": "mkt:01a28b13-9292-7449-ba0d-04e03ee8267d",
-      "time": "2026-12-19 05:34:05",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. President Trump said he thinks some dramatic positive developments could happen in Cuba."
-    },
-    {
-      "id": "5290749",
-      "time": "2026-12-19 05:33:50",
-      "tags": [
-        "其他"
-      ],
-      "text": "穆迪評級確認斯洛伐克的A3評級。"
     }
   ]
 }
