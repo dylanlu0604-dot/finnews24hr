@@ -1,7 +1,102 @@
 {
-  "updated": "2026-12-25 10:51:32",
-  "count": 9434,
+  "updated": "2026-12-25 10:55:22",
+  "count": 9407,
   "items": [
+    {
+      "id": "5301859",
+      "time": "2026-12-25 10:54:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "高市早苗：已成功實現預算改革。"
+    },
+    {
+      "id": "mkt:01a2ab1e-b4d9-7dd3-b28e-ad7aa2f2157a",
+      "time": "2026-12-25 10:54:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact bearish",
+        "Nikkei 225"
+      ],
+      "text": "Japanese Prime Minister Takaichi: The basic policy is not to rely on supplementary budgets."
+    },
+    {
+      "id": "5301858",
+      "time": "2026-12-25 10:53:50",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "深證成指跌1.00%，現報10373.175點；上證指數跌0.29%，現報3573.228點；創業板指跌1.20%，現報2211.290點。"
+    },
+    {
+      "id": "5301857",
+      "time": "2026-12-25 10:53:50",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "深證成指跌1.00%，現報10373.175點；上證指數跌0.29%，現報3573.228點；創業板指跌1.20%，現報2211.282點。"
+    },
+    {
+      "id": "5301856",
+      "time": "2026-12-25 10:53:44",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "科創50日內跌幅達2.01%，成分股中，影石創新跌7.39%，華海清科跌7.25%，屹唐股份跌6.59%，源傑科技跌5.86%。"
+    },
+    {
+      "id": "5301855",
+      "time": "2026-12-25 10:53:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本首相高市早苗：第二次補充預算無需發行新債券。"
+    },
+    {
+      "id": "mkt:01a2ab1c-f958-7dd3-b28e-a23c09acf64e",
+      "time": "2026-12-25 10:52:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【2026 China Manufacturing Power Development Index Report released】China’s industrial foundation expanded during the 14th Five-Year Plan, with stronger product competitiveness and improved resilience and security in key supply chains, according to a report released on Dec. 25. The report reviews progress across five areas, including components, materials, manufacturing processes and equipment, industrial software, and industrial technology."
+    },
+    {
+      "id": "5301854",
+      "time": "2026-12-25 10:52:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本首相高市早苗：基本政策是不依賴補充預算。"
+    },
+    {
+      "id": "5301853",
+      "time": "2026-12-25 10:51:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "【《2026中國製造強國發展指數報告》釋出】12月25日，中國工程院與國家制造強國建設戰略諮詢委員會聯合舉辦的《2026中國製造強國發展指數報告》《中國產業基礎發展報告》（2026年）釋出會在京召開。《2026中國製造強國發展指數報告》指出，從2012到2025年，中國製造強國發展指數排名躍居到全球第三，形成了以規模發展為基礎，以提質增效、結構升級和創新發展為支撐，以持續發展為延伸的推進格局，實現了從製造大國向製造強國的躍升，成為繼美國、德國、日本後第四個邁入全球製造強國行列的國家，也是2012—2025年間九國中唯一實現製造強國陣列躍升的國家，成功實現製造強國建設“第一步走”戰略目標。《中國產業基礎發展報告》（2026年）系統分析總結我國“十四五”期間基礎零部件與元器件、基礎材料、基礎工藝及製造裝備、工業基礎軟體、產業技術基礎五大領域的主要成績和典型經驗，並展望產業基礎高階化的發展願景。國家產業基礎專家委員會主任陳學東院士介紹，“十四五”期間，我國產業基礎領域規模持續增長、產品競爭力不斷增強，重點領域產業鏈韌性和安全保障能力逐步提升，一大批企業成長為製造業高質量發展的中堅力量。"
+    },
+    {
+      "id": "mkt:01a2ab1c-8d57-7dd3-b28e-99bd92bed1bb",
+      "time": "2026-12-25 10:51:44",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Industrial Metals",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China's most-active lithium carbonate futures contract fell more than 3% to 86,500 yuan/ton."
+    },
     {
       "id": "5301852",
       "time": "2026-12-25 10:50:52",
@@ -83568,379 +83663,6 @@
         "其他"
       ],
       "text": "【氫航FC200、FC100氫電版運載無人機西南首發 獲1200架訂單】12月17日，氫航和昂鴿在成都錦江公園共同舉辦了氫電FC100和氫電FC200運載無人機的西南釋出會。釋出會期間，昂鴿科技與氫航簽訂了1000架氫動力無人機的採購意向。廣東超飛科技簽約200架主要用於海島物流和飛天表演。超飛計劃2027年在全國100多家商業區進行飛天屏表演。其他來自各行各業的代理商、經銷商、夥伴企業也與氫航簽署了戰略合作協議。"
-    },
-    {
-      "id": "5288735",
-      "time": "2026-12-18 10:55:13",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行委員淺田：此次日本央行維持貨幣市場操作指引是可取的。"
-    },
-    {
-      "id": "mkt:01a28713-1ce2-7449-b9f3-aa3bc71de165",
-      "time": "2026-12-18 10:55:05",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "The Bank of Japan will conduct monetary policy as appropriate to achieve its price target in a sustainable and stable manner."
-    },
-    {
-      "id": "5288734",
-      "time": "2026-12-18 10:55:02",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行：儘管存在一些疲軟，日本經濟已溫和復甦。"
-    },
-    {
-      "id": "em:qqyh_rbyh:202612183958871832",
-      "time": "2026-12-18 10:55:02",
-      "tags": [
-        "央行",
-        "日本央行"
-      ],
-      "text": "日本央行表示，利率決定的投票結果為7票贊成，2票反對，央行預計將根據經濟、物價和金融形勢發展繼續加息。"
-    },
-    {
-      "id": "5288733",
-      "time": "2026-12-18 10:55:01",
-      "tags": [
-        "公司"
-      ],
-      "text": "【五糧液新任董事長鄧敏首次亮相經銷商大會】12月18日，五糧液第三十屆12·18共識共建共享大會舉行。 五糧液集團（股份）公司黨委書記、董事長鄧敏首次在經銷商大會公開亮相。 （新浪科技）"
-    },
-    {
-      "id": "mkt:01a28712-ef5a-7449-b9f3-a3d7e851df31",
-      "time": "2026-12-18 10:54:54",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "Bank of Japan: Financial conditions have remained accommodative."
-    },
-    {
-      "id": "5288732",
-      "time": "2026-12-18 10:54:50",
-      "tags": [
-        "資料",
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行：中長期通脹預期存在上升風險，潛在CPI通脹率將向上偏離2%的物價穩定目標。"
-    },
-    {
-      "id": "mkt:01a28712-e03e-7449-b9f3-9ebcc621669f",
-      "time": "2026-12-18 10:54:50",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bullish",
-        "Nikkei 225"
-      ],
-      "text": "Bank of Japan official Asada said the cumulative effects of past rate hikes should be examined further, as they gradually emerge in economic activity and prices over time."
-    },
-    {
-      "id": "5288731",
-      "time": "2026-12-18 10:54:45",
-      "tags": [
-        "央行"
-      ],
-      "text": "【日本央行加息25個基點，符合預期】日本央行加息25個基點至1.5％，為近四十年來首次在同一年內三次加息，符合市場預期。"
-    },
-    {
-      "id": "em:qqyh_rbyh:202612183958867410",
-      "time": "2026-12-18 10:54:45",
-      "tags": [
-        "央行",
-        "日本央行"
-      ],
-      "text": "【日本央行加息25個基點 符合預期】日本央行加息25個基點至1.5%，為近四十年來首次在同一年內三次加息，符合市場預期。"
-    },
-    {
-      "id": "em:qqyh_rbyh:202612183958871548",
-      "time": "2026-12-18 10:54:44",
-      "tags": [
-        "央行",
-        "日本央行"
-      ],
-      "text": "日本央行將無擔保隔夜拆借利率上調至1.50%。"
-    },
-    {
-      "id": "5288730",
-      "time": "2026-12-18 10:54:43",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行審議委員淺田認為：需要進一步研究過去加息對經濟活動的累積影響，以及這些影響隨時間推移在物價方面的顯現情況。"
-    },
-    {
-      "id": "5288729",
-      "time": "2026-12-18 10:54:32",
-      "tags": [
-        "市場",
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行決議後，日元兌美元漲幅收窄。"
-    },
-    {
-      "id": "5288728",
-      "time": "2026-12-18 10:54:25",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行：價格走勢存在偏離目標線的風險。"
-    },
-    {
-      "id": "mkt:01a28712-74ae-7449-b9f3-95434b4d13ed",
-      "time": "2026-12-18 10:54:23",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "Bank of Japan: Stabilizing underlying inflation around 2% is important to prevent the risk of an inflation overshoot from materializing."
-    },
-    {
-      "id": "5288727",
-      "time": "2026-12-18 10:54:18",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行：日本實際利率處於低位。"
-    },
-    {
-      "id": "mkt:01a28712-4e1c-7449-b9f3-898c1b1d082d",
-      "time": "2026-12-18 10:54:13",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Nikkei 225"
-      ],
-      "text": "The Bank of Japan will consider the timing and pace of policy adjustments while assessing the likelihood of its baseline scenario materializing and risks to the outlook."
-    },
-    {
-      "id": "5288726",
-      "time": "2026-12-18 10:54:10",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行：將潛在通脹穩定在2%左右至關重要。"
-    },
-    {
-      "id": "mkt:01a28712-45d1-7449-b9f3-835abfa55360",
-      "time": "2026-12-18 10:54:10",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "Bank of Japan: Japan’s economic activity and prices are broadly tracking the baseline scenario."
-    },
-    {
-      "id": "5288725",
-      "time": "2026-12-18 10:54:03",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行：監測中東局勢、人工智慧需求和外匯的影響。"
-    },
-    {
-      "id": "mkt:01a28712-26c3-7449-b9f3-7d2a738c3c78",
-      "time": "2026-12-18 10:54:03",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "The Bank of Japan said Japan's economy is likely to continue growing moderately."
-    },
-    {
-      "id": "mkt:01a28712-2187-7449-b9f3-75c2fc69f014",
-      "time": "2026-12-18 10:54:01",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bullish"
-      ],
-      "text": "USD/JPY rose nearly 30 pips shortly after the Bank of Japan’s rate decision, trading at 161.25."
-    },
-    {
-      "id": "mkt:01a28712-0bd4-7449-b9f3-6e638b722b0e",
-      "time": "2026-12-18 10:53:56",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bullish",
-        "Nikkei 225"
-      ],
-      "text": "Bank of Japan: Real interest rates remain low, particularly at the short end."
-    },
-    {
-      "id": "5288724",
-      "time": "2026-12-18 10:53:55",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行：實際利率一直處於低位，主要在短期區間。"
-    },
-    {
-      "id": "5288723",
-      "time": "2026-12-18 10:53:48",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行：企業資金需求增加，金融機構放貸態度保持積極。"
-    },
-    {
-      "id": "mkt:01a28711-ebd1-7449-b9f3-671b3e5ab74d",
-      "time": "2026-12-18 10:53:47",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bearish",
-        "Nikkei 225"
-      ],
-      "text": "The Bank of Japan expects to continue raising interest rates depending on developments in the economy, prices and financial conditions."
-    },
-    {
-      "id": "5288722",
-      "time": "2026-12-18 10:53:44",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行：日本經濟可能繼續溫和增長。"
-    },
-    {
-      "id": "mkt:01a28711-c02f-7449-b9f3-5cd045ec2ce8",
-      "time": "2026-12-18 10:53:36",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY"
-      ],
-      "text": "Bank of Japan: Rate decision passed by a 7-2 vote."
-    },
-    {
-      "id": "5288721",
-      "time": "2026-12-18 10:53:33",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行：金融環境將保持寬鬆。"
-    },
-    {
-      "id": "5288720",
-      "time": "2026-12-18 10:53:24",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行：審議委員淺田統一郎、日本央行審議委員佐藤綾野投票反對利率決議。"
-    },
-    {
-      "id": "mkt:01a28711-748d-7449-b9f3-55cf2768f521",
-      "time": "2026-12-18 10:53:17",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bearish",
-        "Nikkei 225"
-      ],
-      "text": "【Bank of Japan raises rates 25 bps, as expected】The Bank of Japan raised rates 25 bps to 1.5%, as expected, marking its first three rate hikes in a single year in nearly 40 years."
-    },
-    {
-      "id": "5288719",
-      "time": "2026-12-18 10:53:13",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "日本央行將隔夜拆借利率上調至1.50%。"
-    },
-    {
-      "id": "mkt:01a28711-54ec-7449-b9f3-4c5fdca179d5",
-      "time": "2026-12-18 10:53:09",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bearish",
-        "Nikkei 225"
-      ],
-      "text": "Japan's central bank target rate as of Dec. 18: 1.5%; forecast 1.50%, previous 1.25%."
-    },
-    {
-      "id": "mkt:01a28711-3f86-7449-b9f3-44e25e7406e9",
-      "time": "2026-12-18 10:53:04",
-      "tags": [
-        "MKT News",
-        "Economic Calendar",
-        "Important"
-      ],
-      "text": "Japan | BoJ Overnight Call Rate (Dec.18) | actual 1.5% | consensus 1.50% | previous 1.25%"
-    },
-    {
-      "id": "mkt:01a28710-ba07-7449-b9f3-3a90bd8fb16e",
-      "time": "2026-12-18 10:52:29",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bearish"
-      ],
-      "text": "USD/JPY fell below 161, down 0.32% on the day."
-    },
-    {
-      "id": "5288718",
-      "time": "2026-12-18 10:52:12",
-      "tags": [
-        "其他"
-      ],
-      "text": "【蘋果收緊Apple賬戶限制】12月17日，蘋果官方對Apple賬戶規則進行了更新，新增針對中國大陸地區的90天換區等待期限制。蘋果表示，如果使用者想將國家或地區更改為中國大陸，其Apple賬戶必須關聯一個+86電話號碼，且驗證碼將傳送至該號碼。而在成功切換後，使用者必須等待90天才能再次更改賬戶所在區域，Apple支援無法縮短或跳過等待期。"
-    },
-    {
-      "id": "5288717",
-      "time": "2026-12-18 10:51:56",
-      "tags": [
-        "其他"
-      ],
-      "text": "【網傳阿維塔開始啟動裁員，官方暫無回應】近日，社交媒體上有阿維塔員工表示，阿維塔開始啟動裁員。針對此事，截至發稿前，阿維塔官方暫無回應。 有員工表示，“名單已下發”，還有員工稱比例15%，涉及數百人。賠償方案則有不同說法，有的稱N+1，有的則稱N+3。（新浪科技）"
     }
   ]
 }
