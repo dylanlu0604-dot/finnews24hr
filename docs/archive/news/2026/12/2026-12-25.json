@@ -1,7 +1,35 @@
 {
   "date": "2026-12-25",
-  "count": 655,
+  "count": 658,
   "items": [
+    {
+      "id": "5301871",
+      "time": "2026-12-25 11:08:15",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【電池板塊再度走高，維科技術漲停】電池板塊再度走高，維科技術漲停，科恆股份、龍蟠科技此前封板，尚水智慧漲超10%，納科諾爾、聖陽股份、廈鎢新能、雄韜股份、宏工科技等跟漲。"
+    },
+    {
+      "id": "mkt:01a2ab2a-a13d-7dd3-b28e-d8781eabc907",
+      "time": "2026-12-25 11:07:07",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Beijing residents with standard passenger-car quotas can switch between gasoline and NEVs without limit】Beijing will hold its final 2026 allocation of standard passenger-car quotas on Dec. 26. Residents can use a standard quota to buy a gasoline car or a new-energy vehicle (NEV), including battery-electric, plug-in hybrid, extended-range and fuel-cell models. Under rules revised in 2025, owners who sell or scrap an NEV bought with a standard quota can apply for a standard replacement quota, allowing unlimited switches between gasoline cars and NEVs."
+    },
+    {
+      "id": "5301870",
+      "time": "2026-12-25 11:07:04",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【研究稱蘋果有望明年成為全球首家6萬億美元公司】美股交易平臺比較站 Trading Platforms 本月報告，預測蘋果公司市值將於 2027 年 8 月 27 日突破 6 萬億美元（現匯率約合 40.13 萬億元人民幣），成為全球第一家市值突破該規模的公司。 本次研究取 2026 年 11 月 30 日全球市值前 30 的公司，計算每家公司 2024、2025、2026 三年的市值同比變化，再取這三個數的算術平均，得到“三年平均年增長率”（AAGR）。 然後以 2026 年 11 月 30 日的市值為起點，假設市值不變並按這個 AAGR 逐年複利增長，算出達到 6 萬億美元（現匯率約合 40.13 萬億元人民幣）所需的時間。 根據計算結果，蘋果公司三年平均增速為 20.97%，按照 11 月 30 日約 5.21 萬億美元（現匯率約合 34.85 萬億元人民幣）市值計算，正逼近德國全年的 GDP，該機構推算蘋果最早在 2027 年 8 月 27 日達到 6 萬億美元（現匯率約合 40.13 萬億元人民幣）。"
+    },
     {
       "id": "mkt:01a2ab28-e7d7-7dd3-b28e-d2e20dd29a87",
       "time": "2026-12-25 11:05:14",

@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-25 11:06:31",
-  "count": 9385,
+  "updated": "2026-12-25 11:10:17",
+  "count": 9382,
   "items": [
+    {
+      "id": "5301871",
+      "time": "2026-12-25 11:08:15",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【電池板塊再度走高，維科技術漲停】電池板塊再度走高，維科技術漲停，科恆股份、龍蟠科技此前封板，尚水智慧漲超10%，納科諾爾、聖陽股份、廈鎢新能、雄韜股份、宏工科技等跟漲。"
+    },
+    {
+      "id": "mkt:01a2ab2a-a13d-7dd3-b28e-d8781eabc907",
+      "time": "2026-12-25 11:07:07",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Beijing residents with standard passenger-car quotas can switch between gasoline and NEVs without limit】Beijing will hold its final 2026 allocation of standard passenger-car quotas on Dec. 26. Residents can use a standard quota to buy a gasoline car or a new-energy vehicle (NEV), including battery-electric, plug-in hybrid, extended-range and fuel-cell models. Under rules revised in 2025, owners who sell or scrap an NEV bought with a standard quota can apply for a standard replacement quota, allowing unlimited switches between gasoline cars and NEVs."
+    },
+    {
+      "id": "5301870",
+      "time": "2026-12-25 11:07:04",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【研究稱蘋果有望明年成為全球首家6萬億美元公司】美股交易平臺比較站 Trading Platforms 本月報告，預測蘋果公司市值將於 2027 年 8 月 27 日突破 6 萬億美元（現匯率約合 40.13 萬億元人民幣），成為全球第一家市值突破該規模的公司。 本次研究取 2026 年 11 月 30 日全球市值前 30 的公司，計算每家公司 2024、2025、2026 三年的市值同比變化，再取這三個數的算術平均，得到“三年平均年增長率”（AAGR）。 然後以 2026 年 11 月 30 日的市值為起點，假設市值不變並按這個 AAGR 逐年複利增長，算出達到 6 萬億美元（現匯率約合 40.13 萬億元人民幣）所需的時間。 根據計算結果，蘋果公司三年平均增速為 20.97%，按照 11 月 30 日約 5.21 萬億美元（現匯率約合 34.85 萬億元人民幣）市值計算，正逼近德國全年的 GDP，該機構推算蘋果最早在 2027 年 8 月 27 日達到 6 萬億美元（現匯率約合 40.13 萬億元人民幣）。"
+    },
     {
       "id": "mkt:01a2ab28-e7d7-7dd3-b28e-d2e20dd29a87",
       "time": "2026-12-25 11:05:14",
@@ -83378,60 +83406,6 @@
         "其他"
       ],
       "text": "中國11月份稀土及其製品出口12,085噸，同比降3%。"
-    },
-    {
-      "id": "5288758",
-      "time": "2026-12-18 11:10:04",
-      "tags": [
-        "公司"
-      ],
-      "text": "【抖音投資成立萌冬管理諮詢公司】企查查APP顯示，近日，北京萌冬管理諮詢有限公司成立，經營範圍包含：計算機系統服務；軟體開發；專業設計服務；社會經濟諮詢服務等。企查查股權穿透顯示，該公司由抖音有限公司全資持股。"
-    },
-    {
-      "id": "5288757",
-      "time": "2026-12-18 11:09:56",
-      "tags": [
-        "公司"
-      ],
-      "text": "【地平線計劃明年推征程7P】12月18日，在2026地平線技術生態大會上，地平線創始人兼CEO餘凱正式釋出征程7P，稱其為邁向L4級自動駕駛的超級計算平臺。據悉，征程7P搭載原生BPU黎曼計算架構、原生CV ISP ，將於2027年推向市場。餘凱表示，BPU黎曼是國內首個物理AI原生智慧計算架構，支援2-32bit全精度覆蓋，有望將開發效率提升5倍。另據介紹，地平線目前產品矩陣涵蓋征程2、征程3等入門產品，征程5等普惠產品，以及征程6H、征程6P、星空6P等旗艦產品。商業模式方面，包含晶片IP授權、HSD Together在內的Android+ARM 模式等合作方式。"
-    },
-    {
-      "id": "5288756",
-      "time": "2026-12-18 11:09:36",
-      "tags": [
-        "公司"
-      ],
-      "text": "【西部高階摩托車產業基地在大渡口區揭牌】據重慶市經濟和資訊化委員會公眾號，12月16日，西部高階摩托車產業基地在大渡口區正式揭牌。高階摩托車產業是大渡口重點培育的主導產業之一。目前全區已彙集錢江摩托、春風動力、虯龍科技、魔邁科技、金浪科技5家整車企業和350餘家零部件企業，其中規上企業42家，產品出口150多個國家和地區，整車本地配套率超85%。今年，全區整車產量將突破25萬臺、產業規模超100億元，還成功入選國家中小企業特色產業叢集。值得一提的是，揭牌儀式上，錢江摩托——重慶錢江機車工業有限公司首臺車順利下線。該專案自去年6月簽約落戶大渡口，僅一年多時間，7.4萬平方米廠房就完成建設並搭建生產線，目前已進入量產階段。"
-    },
-    {
-      "id": "mkt:01a28720-1f13-7449-b9f4-29cda52a1279",
-      "time": "2026-12-18 11:09:18",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bullish",
-        "DXY"
-      ],
-      "text": "【Yen pares gains after Bank of Japan hike; focus shifts to Ueda briefing】The yen pared gains against the dollar after the Bank of Japan raised rates, with two board members dissenting. The decision was widely expected. The yen had earlier gained as much as 0.3%, with the dollar trading around 161 yen. The currency’s recent slide past 160 yen per dollar has kept markets alert to possible intervention. Japanese officials have said the pace and disorderliness of exchange-rate moves, rather than any specific level, determine whether intervention is warranted. Earlier joint U.S.-Japan intervention briefly supported the yen, but it resumed its decline amid a wide rate differential and persistent inflation risks. Markets will look to Governor Kazuo Ueda’s news conference for clues on the pace and extent of further tightening; a less hawkish tone than expected could weaken the yen again. Federal Reserve signals of further rate hikes have already supported the dollar."
-    },
-    {
-      "id": "5288755",
-      "time": "2026-12-18 11:07:34",
-      "tags": [
-        "公司"
-      ],
-      "text": "瑞薩電子：交易完成後，Aras將成為瑞薩電子的間接子公司。"
-    },
-    {
-      "id": "5288754",
-      "time": "2026-12-18 11:06:37",
-      "tags": [
-        "公司"
-      ],
-      "text": "【新世界發展與華潤置地合作的香港元朗南二期住宅專案動工】12月18日，新世界發展宣佈，集團與華潤置地（海外）有限公司（下稱華潤置地（海外））合作的香港北部都會區元朗南二期住宅專案已動工。該二期專案將興建兩棟住宅，預計提供約1100套單位，最快於2028年推售。"
     }
   ]
 }
