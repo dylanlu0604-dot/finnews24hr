@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-26 01:04:47",
-  "count": 9143,
+  "updated": "2026-12-26 01:08:39",
+  "count": 9140,
   "items": [
+    {
+      "id": "mkt:01a2ae2a-601b-7dd3-b294-9f237b5060fc",
+      "time": "2026-12-26 01:05:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Al Arabiya reported, citing sources, that Houthi forces shelled neighborhoods in Taiz from positions on Jabal Sabir after taking control of the Sabir al-Mawadim area. Yemeni government forces later repelled an attempted Houthi advance into the city from the mountain."
+    },
     {
       "id": "5302910",
       "time": "2026-12-26 01:00:02",
@@ -81097,40 +81105,6 @@
         "其他"
       ],
       "text": "參議院民主黨領袖舒默：我們將在新國會上任後的前六個月探索強大的AI防護欄。"
-    },
-    {
-      "id": "5290386",
-      "time": "2026-12-19 01:06:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "據報道，俄羅斯將擴大其軌道衛星星座，目前已發射約50顆衛星。"
-    },
-    {
-      "id": "5290385",
-      "time": "2026-12-19 01:06:14",
-      "tags": [
-        "國際"
-      ],
-      "text": "歐盟呼籲伊朗停止襲擊商船。歐盟表示，單日至少有八艘船隻遭到襲擊。"
-    },
-    {
-      "id": "5290384",
-      "time": "2026-12-19 01:05:34",
-      "tags": [
-        "公司"
-      ],
-      "text": "亞馬遜與Zipline簽署協議，將從2027年開始提供30分鐘無人機配送服務。"
-    },
-    {
-      "id": "5290382",
-      "time": "2026-12-19 01:05:17",
-      "tags": [
-        "公司",
-        "市場",
-        "國際"
-      ],
-      "text": "【資本支出創新高、現金流承壓 美國AI企業大幅削減股票回購】投資者對回報前景愈發懷疑之際，處於美國人工智慧(AI)熱潮核心的企業正在縮減股票回購規模，同時向資料中心投入創紀錄的資金。行業研究追蹤的20家AI相關企業第三季度股票回購規模同比下降26%，至322億美元，而同期標普500指數成份股公司的股票回購規模增長15%。若剔除加大股票回購力度的英偉達，降幅更是高達上述降幅的兩倍以上。Alphabet Inc.和Meta Platforms Inc.完全暫停了股票回購。資料顯示，同期標普500指數成份股公司的資本支出飆升至創紀錄的5120億美元。Meta和Alphabet所在的通訊服務板塊資本支出達到1060億美元，居所有板塊之首，而股票回購規模則降至144億美元，為疫情後最低水平。"
     }
   ]
 }

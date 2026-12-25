@@ -1,7 +1,15 @@
 {
   "date": "2026-12-26",
-  "count": 19,
+  "count": 20,
   "items": [
+    {
+      "id": "mkt:01a2ae2a-601b-7dd3-b294-9f237b5060fc",
+      "time": "2026-12-26 01:05:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Al Arabiya reported, citing sources, that Houthi forces shelled neighborhoods in Taiz from positions on Jabal Sabir after taking control of the Sabir al-Mawadim area. Yemeni government forces later repelled an attempted Houthi advance into the city from the mountain."
+    },
     {
       "id": "5302910",
       "time": "2026-12-26 01:00:02",
