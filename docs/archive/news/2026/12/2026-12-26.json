@@ -1,7 +1,35 @@
 {
   "date": "2026-12-26",
-  "count": 21,
+  "count": 24,
   "items": [
+    {
+      "id": "5302913",
+      "time": "2026-12-26 01:14:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：以色列國防部長阿維格多·利伯曼週五要求該國總檢察長審查是否應就前總理本雅明·內塔尼亞胡涉嫌濫用職權下令準備對伊朗發動襲擊一事展開刑事調查。"
+    },
+    {
+      "id": "mkt:01a2ae32-9c05-7dd3-b294-a65b51cd0d91",
+      "time": "2026-12-26 01:14:41",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "NVDA.O",
+        "Impact bullish"
+      ],
+      "text": "Elon Musk said SpaceX is training a 3.6-trillion-parameter recurrent model, with training expected to take about 20 days. The model uses a k=2 recurrent architecture and roughly 130 trillion tokens of data, running on 220,000 GB300 chips. SpaceX’s in-house C/C++ training stack has significantly improved efficiency; the previous JAX stack would have taken more than six months to complete the same training run due to GPU scaling limits."
+    },
+    {
+      "id": "5302912",
+      "time": "2026-12-26 01:14:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【上海涉宅用地年內成交1344.32億元】中指研究院監測資料顯示，截至2026年12月25日，上海招拍掛涉宅用地年內共成交54宗，總成交建面263.02萬平方米，成交總價1344.32億元，多個熱門地塊以較高溢價率出讓。2026年上海宅地出讓（以下簡稱“土拍”）呈現“總量收縮、單價抬升、冷熱兩極”的格局。從成交結構來看，上海高價地塊的競爭依然激烈，今年溢價率超過30%的地塊有5宗，其中達到40%的有兩宗。 “今年上海土拍市場，‘總量收縮’主要指出讓金規模和單宗地塊體量；‘單價抬升’集中於核心區和稀缺低密地塊，並非全域普漲。上海板塊熱度高度分化，核心區熱門地塊百輪競價、高溢價成交頻現，不少板塊則以底價成交。”上海易居房地產研究院副院長嚴躍進在接受記者採訪時表示。(證券日報)"
+    },
     {
       "id": "5302911",
       "time": "2026-12-26 01:11:35",
