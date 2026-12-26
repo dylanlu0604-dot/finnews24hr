@@ -1,7 +1,36 @@
 {
   "date": "2026-12-27",
-  "count": 65,
+  "count": 68,
   "items": [
+    {
+      "id": "mkt:01a2b3e6-4b56-7dd3-b29a-a64271339124",
+      "time": "2026-12-27 03:49:03",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "The Israeli military said it struck a senior member of Hezbollah's military wing in mountainous Lebanon."
+    },
+    {
+      "id": "mkt:01a2b3e6-2e9d-7dd3-b29a-9b3bf4dbd37a",
+      "time": "2026-12-27 03:48:55",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Hamas confirms senior member killed in Israeli strike】Hamas said late Dec. 26 that Shakib Bashir Awivi, a member of its West Bank leadership, was killed in an Israeli airstrike on Gaza City's Rimal neighborhood."
+    },
+    {
+      "id": "mkt:01a2b3e5-b370-7dd3-b29a-97c61bb6a1f9",
+      "time": "2026-12-27 03:48:24",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "【Democrat accuses Trump of using Cuba military threat to divert attention】As Trump weighs military action against Cuba, Michigan Democratic senator-elect Abdul El-Sayed accused him of “warlord-style adventurism” aimed at diverting attention from the U.S. cost-of-living crisis, an issue that helped Democrats end Republican control of both chambers of Congress. He said military action would be unnecessary, unjustified and illegal."
+    },
     {
       "id": "5303786",
       "time": "2026-12-27 03:33:34",
