@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-26 16:47:34",
-  "count": 8719,
+  "updated": "2026-12-26 16:51:25",
+  "count": 8720,
   "items": [
+    {
+      "id": "mkt:01a2b18a-9549-7dd3-b297-9fa7f7aab302",
+      "time": "2026-12-26 16:49:38",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【Japan cucumber prices surge to 40-year high, retailer says】Cucumbers are selling for more than 300 yen each at supermarkets in Tokyo and other parts of Japan, with some stores charging over 400 yen. A Tokyo produce retailer said he had not seen prices this high in nearly 40 years. Unusual weather has hurt crop growth and reduced supply, while seasonal demand is also supporting prices. Japan’s agriculture ministry expects cucumber prices to remain high next month."
+    },
     {
       "id": "5303616",
       "time": "2026-12-26 16:44:26",
