@@ -1,7 +1,25 @@
 {
   "date": "2026-12-26",
-  "count": 326,
+  "count": 328,
   "items": [
+    {
+      "id": "mkt:01a2b15f-8aaf-7dd3-b297-5b8a2270060c",
+      "time": "2026-12-26 16:02:37",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Kyiv hit in attack, emergency power cuts imposed citywide】Emergency power cuts were imposed across Kyiv after a Russian missile attack early on Dec. 26, a Ukrainian energy company said. Power workers are restoring supplies to residents on a rotating basis. The Russian Defence Ministry said its forces launched a large-scale strike on Ukraine with land-based precision weapons after a ceasefire deadline expired, hitting a Kyiv combined heat and power plant that supplies energy to Ukrainian military-industrial enterprises."
+    },
+    {
+      "id": "5303607",
+      "time": "2026-12-26 16:02:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "【俄烏48小時停火結束基輔遭導彈襲擊】北京時間今天（12月26日）5點01分，俄羅斯和烏克蘭之間為期48 小時的階段性停火結束。停火結束後不久，烏克蘭首都基輔今天就拉響了防空警報並傳出爆炸聲。基輔市長稱基輔遭遇了導彈襲擊。俄羅斯國防部今天通報稱，俄軍當天凌晨使用陸基高精度武器對烏克蘭實施了叢集打擊。俄軍打擊了位於烏克蘭首都基輔、為烏軍工企業提供能源保障的一座熱電廠。此外，俄軍還打擊了一艘正在海上航行、向敖德薩港運送軍用物資的乾貨船。（CCTV國際時訊）"
+    },
     {
       "id": "5303606",
       "time": "2026-12-26 16:02:00",
