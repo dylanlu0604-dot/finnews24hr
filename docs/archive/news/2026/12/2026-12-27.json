@@ -1,7 +1,19 @@
 {
   "date": "2026-12-27",
-  "count": 73,
+  "count": 74,
   "items": [
+    {
+      "id": "mkt:01a2b3fb-e793-7dd3-b29a-bf0f8e8616fe",
+      "time": "2026-12-27 04:12:39",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "【Hezbollah chief of staff killed; Israel's civil defense guidance unchanged】Israel's Channel 12 reported that Hezbollah chief of staff Abu Issa was killed, the third holder of the post killed since the conflict began. Israel's Home Front Command has not changed its civil defense guidance."
+    },
     {
       "id": "mkt:01a2b3f2-5f5d-7dd3-b29a-b0b6e24ad9bb",
       "time": "2026-12-27 04:02:15",
