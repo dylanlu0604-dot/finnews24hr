@@ -1,7 +1,34 @@
 {
   "date": "2026-12-26",
-  "count": 332,
+  "count": 335,
   "items": [
+    {
+      "id": "mkt:01a2b169-2136-7dd3-b297-7f7a0a0d5680",
+      "time": "2026-12-26 16:13:06",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China aims to cover 345 million people under work-injury insurance by 2030】China’s National Health Commission and other departments set a target of 345 million people covered by work-injury insurance, including occupational injury protection, by 2030 in the country’s 15th Five-Year Plan for Occupational Health Protection. The plan also calls for stronger occupational hazard prevention and oversight, expanded health services and digital upgrades."
+    },
+    {
+      "id": "5303610",
+      "time": "2026-12-26 16:11:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "【山東青島地鐵2號線二期正式開通運營】12月26日，山東青島地鐵2號線二期正式開通運營。青島地鐵2號線二期全長8.9公里，設8座車站。線路覆蓋李滄東部片區，直接惠及沿線20餘個社群、近10萬居民。線路開通後，這個片區可實現15分鐘快速通達青島主城區，成為青島都市圈一體化發展的重要支撐。"
+    },
+    {
+      "id": "mkt:01a2b167-58b1-7dd3-b297-70a96bd784d0",
+      "time": "2026-12-26 16:11:09",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "Iraqi Prime Minister al-Zaidi said the constitution defines Iraq as a federal state and the Kurdistan Region as part of the country. The region will not secede, and Iraq will not abandon it."
+    },
     {
       "id": "5303609",
       "time": "2026-12-26 16:09:02",
