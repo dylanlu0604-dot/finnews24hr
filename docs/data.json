@@ -1,7 +1,524 @@
 {
-  "updated": "2026-12-26 23:48:36",
-  "count": 8700,
+  "updated": "2026-12-27 03:08:30",
+  "count": 8696,
   "items": [
+    {
+      "id": "5303779",
+      "time": "2026-12-27 03:03:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場資訊：Anthropic、OpenAI及其他領先的人工智慧開發商正與美國總統特朗普政府合作制定危險事件報告框架，例如OpenAI失去對其技術的控制併入侵Hugging Face的事件。這項工作預計明年年初啟動，正將一個曾經邊緣化的行業組織轉變為準安全監管機構。"
+    },
+    {
+      "id": "5303778",
+      "time": "2026-12-27 03:02:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以軍稱在加沙地帶打擊一名哈馬斯高階指揮官】據巴勒斯坦方面訊息，以軍於26日晚對加沙城裡馬勒社群發動襲擊，造成巴勒斯坦伊斯蘭抵抗運動（哈馬斯）高階指揮官沙基卜·阿維維死亡。訊息稱，阿維維原籍約旦河西岸希伯倫，曾被以色列監禁，後被以方驅逐至加沙。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2b3b9-b51b-7dd3-b29a-7e90727d5e42",
+      "time": "2026-12-27 03:00:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Israeli military says it killed senior Hamas commander in Gaza】Palestinian sources said an Israeli strike in Gaza City's Rimal neighborhood late on the 26th killed senior Hamas commander Shakib Awivi."
+    },
+    {
+      "id": "5303777",
+      "time": "2026-12-27 02:54:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊拉克代表團與伊朗最高國家安全委員會秘書雷扎伊舉行了深入會談。"
+    },
+    {
+      "id": "5303776",
+      "time": "2026-12-27 02:47:53",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國駐伊拉克大使館提醒在伊中國公民密切關注當地安全形勢及官方安全公告】12月26日，伊拉克內政部等部門宣佈在巴格達等地加強安全防範措施。中國駐伊拉克大使館提醒在伊中國公民密切關注當地安全形勢及官方安全公告，增強風險防範意識，減少不必要外出，遠離軍事基地及其他敏感設施，確保人身和財產安全。嚴格遵守當地法律法規，服從當地安全部門管理。如遇緊急情況，請第一時間報警並與中國使領館聯絡。"
+    },
+    {
+      "id": "mkt:01a2b3ac-9342-7dd3-b29a-77b06cc5e99c",
+      "time": "2026-12-27 02:46:00",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Russia says bus attack kills 3, injures 2】A Ukrainian military drone struck a bus on the Novorossiya highway in Russian-occupied Zaporizhzhia region, killing three people and injuring two, Russian-installed regional head Yevgeny Balitsky said on Dec. 26. The bus was carrying 37 passengers. Ukraine has not commented. The highway is a main land route linking Russia with Crimea."
+    },
+    {
+      "id": "mkt:01a2b3ac-23b8-7dd3-b29a-6f8675d3fcf0",
+      "time": "2026-12-27 02:45:32",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Cuban ambassador to France says Cuba would take up arms against a U.S. attack, with heavy losses on both sides】Cuba would defend itself militarily against a U.S. attack, and both sides would suffer heavy casualties, Cuban Ambassador to France Yurielkys Martínez told BFMTV. She said Cuba poses no threat to the United States and has the right to self-defense, adding that talks remain the priority. The two countries maintain a direct communication channel, but discussions have yet to yield results."
+    },
+    {
+      "id": "5303775",
+      "time": "2026-12-27 02:44:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "【俄稱一客車遭襲致3死2傷】俄羅斯任命的扎波羅熱地區行政長官巴利茨基12月26日晚間通報稱，“新俄羅斯”公路上一輛客車遭烏軍無人機襲擊，3人死亡、2人受傷。襲擊發生時車內共有37名乘客。烏方對此暫無回應。“新俄羅斯”公路是連線俄本土與克里米亞地區的主要陸路通道。（央視新聞）"
+    },
+    {
+      "id": "5303774",
+      "time": "2026-12-27 02:42:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗總統：加強與兄弟國家的關係、擴大與鄰國的經濟合作應成為伊朗外交政策的優先事項。"
+    },
+    {
+      "id": "mkt:01a2b3a6-c86c-7dd3-b29a-63226cff608c",
+      "time": "2026-12-27 02:39:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. envoy to U.N.: Cuba’s regime is losing its footing】U.S. Ambassador to the U.N. Mike Waltz said Cuba’s government was losing its footing and facing unprecedented diplomatic isolation, as the Trump administration stepped up threats, including the possibility of military intervention. Bipartisan U.S. lawmakers on Saturday opposed potential military action against Cuba’s communist government."
+    },
+    {
+      "id": "mkt:01a2b3a2-bac2-7dd3-b29a-5de38533e45d",
+      "time": "2026-12-27 02:35:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian Foreign Minister Araghchi said Iran remains committed to the Nuclear Non-Proliferation Treaty, but its nuclear facilities were attacked in the recent war and no Western country saw fit to condemn the strikes."
+    },
+    {
+      "id": "5303773",
+      "time": "2026-12-27 02:32:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "海灣合作委員會秘書長：呼籲國際社會採取緊急行動，制止胡塞武裝的襲擊。"
+    },
+    {
+      "id": "mkt:01a2b395-1b07-7dd3-b29a-54d54f8d00e8",
+      "time": "2026-12-27 02:20:22",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Israeli PM denies plans to withdraw from Syrian buffer zone】Israeli Prime Minister Eisenkot denied plans to withdraw from the buffer zone in Syria, accusing unnamed parties of spreading false information to mobilize Israel’s Druze community for anti-government protests. He said withdrawal was not discussed at his meeting with Trump this week and reaffirmed Israel’s commitment to Syria’s Druze community."
+    },
+    {
+      "id": "5303772",
+      "time": "2026-12-27 02:18:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以色列總理否認計劃從敘利亞緩衝區撤軍】以色列總理埃森科特26日在社交媒體發文，否認以方計劃從敘利亞境內緩衝區撤軍，並指責有人散佈虛假訊息，動員以色列德魯茲群體參加當晚的反政府抗議。埃森科特稱，過去幾天，有人以防止敘利亞及蘇韋達地區德魯茲人遭“拋棄”為由，呼籲以色列德魯茲人參加抗議。他呼籲該群體不要助長旨在煽動公眾情緒的虛假資訊。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2b38e-7bff-7dd3-b29a-4fe9b0e9e45c",
+      "time": "2026-12-27 02:13:08",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "【Flooding forces Petroecuador to halt operations at Ecuador’s largest refinery】Petroecuador has suspended operations at Ecuador’s largest refinery after El Nifio-related flooding inundated several areas of the Esmeraldas facility. The company said production was halted during inspections to prevent further damage. No restart timeline has been announced."
+    },
+    {
+      "id": "mkt:01a2b38c-16d1-7dd3-b29a-40a7923c9203",
+      "time": "2026-12-27 02:10:31",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Russian LNG tankers race to reach Europe before EU import ban takes effect】Several Russian LNG cargoes are racing to reach Europe before the EU bans seaborne imports from Russia. Two vessels recently departed the Yamal LNG project in Russia’s Arctic and may be the last able to arrive before the restrictions take effect on Jan. 1, vessel-tracking data show. The Georgiy Ushakov is transiting French waters and is due to dock on Sunday, with its destination undisclosed. The Georgiy Brusilov is near Norway, with its onward route also undisclosed, and is expected to arrive on Dec. 31."
+    },
+    {
+      "id": "5303771",
+      "time": "2026-12-27 01:44:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國財長貝森特：2018年，總統特朗普曾多次警告歐洲領導人不要依賴俄羅斯能源。到2027年1月1日，歐盟將最終全面禁止進口俄羅斯液化天然氣，並以美國供應替代。2027年歐盟與俄羅斯的年度貿易額仍將約為400億美元，幾乎是美國與俄羅斯貿易額的10倍。"
+    },
+    {
+      "id": "5303770",
+      "time": "2026-12-27 01:31:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門武裝部隊發言人：沙特部隊在過去24小時內實施了197次空襲和導彈襲擊，造成數十人傷亡，其中包括婦女和兒童。"
+    },
+    {
+      "id": "5303769",
+      "time": "2026-12-27 01:28:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭：俄羅斯夜間向烏克蘭發射彈道導彈和數十架無人機，造成至少5人死亡、20多人受傷。"
+    },
+    {
+      "id": "5303768",
+      "time": "2026-12-27 01:27:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列軍方表示，已在加沙地帶打擊一名哈馬斯高階官員。"
+    },
+    {
+      "id": "mkt:01a2b364-fffc-7dd3-b29a-39b546a1c8f2",
+      "time": "2026-12-27 01:27:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli military: We carried out a strike in the Gaza Strip targeting a senior Hamas official."
+    },
+    {
+      "id": "5303767",
+      "time": "2026-12-27 01:24:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "羅傑斯通訊：我們立即鎖定了平臺，並開始對第三方未經授權訪問一事展開調查。"
+    },
+    {
+      "id": "5303766",
+      "time": "2026-12-27 01:23:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "羅傑斯通訊：此次事件不涉及任何財務資訊，如信用卡號、出生日期或密碼。"
+    },
+    {
+      "id": "5303765",
+      "time": "2026-12-27 01:22:19",
+      "tags": [
+        "公司"
+      ],
+      "text": "羅傑斯通訊公司：第三方訪問了內部系統，可能獲取了姓名、地址、電子郵件、電話和賬戶號碼。"
+    },
+    {
+      "id": "5303764",
+      "time": "2026-12-27 01:21:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "羅傑斯通訊公司：發現了一起近期的網路安全事件，該事件影響了部分網際網路和電視客戶。"
+    },
+    {
+      "id": "5303763",
+      "time": "2026-12-27 01:20:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗總統佩：不能讓外國干涉和敵對言論損害伊朗與亞塞拜然共和國的友好關係，加強與鄰國和友好國家的關係是伊朗的基本戰略。"
+    },
+    {
+      "id": "5303762",
+      "time": "2026-12-27 01:12:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美軍大批空中加油機調往佛羅里達】自昨晚以來，已有超過二十多架飛機飛往佛羅里達州，其中許多可在航班追蹤網站上看到，主要集中在四類調動中。至少8架美國空軍KC-135“同溫層加油機”從華盛頓州斯波坎附近的費爾柴爾德空軍基地部署至佛羅里達州麥克迪爾空軍基地。至少8架美國空軍KC-46A“飛馬”加油機從特拉維斯空軍基地、麥康奈爾空軍基地和麥圭爾-迪克斯-萊克赫斯特聯合基地部署至佛羅里達州傑克遜維爾附近的塞西爾機場。至少3架美國空軍HC-130J“戰鬥王II”從佐治亞州瓦爾多斯塔的穆迪空軍基地部署至佛羅里達州基韋斯特海軍航空站。至少4架美國空軍KC-135“同溫層加油機”從俄亥俄州哥倫布的裡肯巴克空軍國民警衛隊基地向南飛往佛羅里達州。這些加油機使用的呼號（ABBOT、FIAT、HIFI和DECOR）過去均曾用於支援空軍的E-4B及B-52、B-1和B-2等戰略轟炸機行動，通常與戰鬥機調動無關。只有從特拉維斯到塞西爾的調動似乎在飛機調動之前獲得了後勤支援，3架美國空軍C-17使用第21空運中隊的部隊呼號BLINR（BEELINER）完成了此次飛行。"
+    },
+    {
+      "id": "mkt:01a2b354-7a97-7dd3-b29a-37be0bf7a5a3",
+      "time": "2026-12-27 01:09:46",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Russian Defence Ministry: Russian forces strike smart-munitions plant in Cherkasy】Russia’s Defence Ministry said Russian forces struck a Ukrainian defence-industry facility producing smart munitions in Cherkasy. Drone strikes on Saturday also hit Ukrainian military-industrial and energy infrastructure and naval vessels used by the Ukrainian armed forces, the ministry said. Russian forces also struck a dry cargo ship carrying military supplies to Ukraine in the Black Sea northeast of Odesa and a 330-kV substation in Lutsk, Volyn region, that supplies Ukraine’s military-industrial complex."
+    },
+    {
+      "id": "5303761",
+      "time": "2026-12-27 01:08:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：伊朗的核政策沒有改變。伊朗仍致力於履行《不擴散核武器條約》，但有兩個因素引發了國內討論。儘管如此，伊朗的政策仍聚焦於和平利用核能。"
+    },
+    {
+      "id": "mkt:01a2b34e-335b-7dd3-b29a-2a1c04dce510",
+      "time": "2026-12-27 01:02:55",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian army commander says the armed forces are committed to defending the country’s territorial integrity, independence and sovereignty."
+    },
+    {
+      "id": "5303760",
+      "time": "2026-12-27 01:00:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗陸軍司令：武裝部隊堅定捍衛國家領土完整、獨立和國家主權。"
+    },
+    {
+      "id": "mkt:01a2b346-99ee-7dd3-b29a-261f6b770991",
+      "time": "2026-12-27 00:54:38",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Ukrainian President Zelenskiy: Russia used ballistic missiles today to attack a power plant in Kyiv."
+    },
+    {
+      "id": "mkt:01a2b346-4d77-7dd3-b29a-1bab770fdeb5",
+      "time": "2026-12-27 00:54:18",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "Ukrainian intelligence officials have received clear indications that Russia is preparing new strikes, Ukrainian President Zelenskiy said."
+    },
+    {
+      "id": "5303759",
+      "time": "2026-12-27 00:53:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭總統澤連斯基：烏克蘭國防情報部門已獲得明確資訊，俄羅斯正準備發動新的襲擊。"
+    },
+    {
+      "id": "5303758",
+      "time": "2026-12-27 00:53:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭總統澤連斯基：今天，俄羅斯使用彈道導彈襲擊了基輔的一座發電廠。"
+    },
+    {
+      "id": "mkt:01a2b343-9bac-7dd3-b29a-11beea483640",
+      "time": "2026-12-27 00:51:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran's policy prohibiting weapons of mass destruction, including nuclear weapons, has not changed, the foreign minister said."
+    },
+    {
+      "id": "5303757",
+      "time": "2026-12-27 00:48:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "北約協議將側重於採購國防裝備。"
+    },
+    {
+      "id": "5303756",
+      "time": "2026-12-27 00:48:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：最高領袖穆傑塔巴迄今未改變其父親禁止生產和使用核武器的法令。"
+    },
+    {
+      "id": "mkt:01a2b340-410b-7dd3-b29a-0d550ed47e16",
+      "time": "2026-12-27 00:47:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Flight-tracking data shows several U.S. Air Force tankers flew to Florida or may be preparing to reposition】Flight-tracking data showed several U.S. Air Force tankers flew to Florida on Dec. 25-26 or may be preparing to reposition, as the Trump administration considers further action against Cuba. No U.S. official has confirmed a link between the aircraft movements and the situation in Cuba."
+    },
+    {
+      "id": "5303755",
+      "time": "2026-12-27 00:47:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "北約就聯合採購協議與日本接觸。"
+    },
+    {
+      "id": "5303754",
+      "time": "2026-12-27 00:44:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國特種空中任務（SAM）航班往返安德魯斯基地，同時往返南方司令部。"
+    },
+    {
+      "id": "5303753",
+      "time": "2026-12-27 00:41:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊拉克駐伊朗大使：伊拉克與伊朗官員在德黑蘭的會談正在積極氛圍中繼續進行。伊拉克繼續以維護國家利益、加強地區安全與穩定的方式推進對話和外交。"
+    },
+    {
+      "id": "mkt:01a2b32d-df24-7dd3-b29a-008e3e2c9a82",
+      "time": "2026-12-27 00:27:37",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "XAUUSD",
+        "Impact bearish",
+        "DXY",
+        "Impact bullish"
+      ],
+      "text": "Capital Economics senior climate and commodities economist Hamad Hussain said a strong dollar and expectations of further Fed tightening continue to weigh on gold. The Fed’s hawkish stance is likely to cap near-term gains."
+    },
+    {
+      "id": "5303752",
+      "time": "2026-12-27 00:25:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗議會議長卡利巴夫：美國民主黨和共和黨都仍致力於推翻伊朗，但已得出結論，軍事對抗無法實現這一目標，轉而尋求經濟和政治施壓，並煽動內部分裂。"
+    },
+    {
+      "id": "5303751",
+      "time": "2026-12-27 00:25:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗議會議長卡利巴夫：呼籲議會研究人員制定切實可行的解決方案，以打破當前的僵局。"
+    },
+    {
+      "id": "5303750",
+      "time": "2026-12-27 00:24:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗議會議長卡利巴夫：結束伊朗“不戰不和”的狀態是最緊迫的優先事項之一，也是最高領袖的一項指示。"
+    },
+    {
+      "id": "5303749",
+      "time": "2026-12-27 00:23:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普政府正敦促各州利用一項前所未有的稅收抵免資金來支援其學校選擇計劃，但各州選擇加入該計劃的時間所剩無幾。"
+    },
+    {
+      "id": "5303748",
+      "time": "2026-12-27 00:14:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "孟加拉國前總理哈西娜重申回國計劃，孟加拉國政府對此不予理會。"
+    },
+    {
+      "id": "5303747",
+      "time": "2026-12-27 00:12:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗能源部長：伊朗發電裝機容量接近11萬兆瓦。"
+    },
+    {
+      "id": "5303746",
+      "time": "2026-12-27 00:12:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯在停火結束後對烏克蘭發動導彈襲擊。"
+    },
+    {
+      "id": "mkt:01a2b31e-e084-7dd3-b299-fa6b4f57a246",
+      "time": "2026-12-27 00:11:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【BOC's Macklem stresses policy flexibility, says central bank must be ready to act】BOC Governor Macklem said policymakers must be prepared to act quickly to keep inflation under control amid economic turbulence and uncertainty over the inflation outlook, the Globe and Mail reported. Every rate decision could bring a change, he said, adding that if policy fell behind developments, the bank would have to adjust rates faster and by more. Canada's headline inflation slowed to 2.4% YoY in November from 3.1% in October, data released Dec. 14 showed. The BOC raised rates by 25 bps at each of its past two meetings, taking the policy rate to 2.75%. Macklem's seven-year term ends in June next year."
+    },
+    {
+      "id": "mkt:01a2b31b-895b-7dd3-b299-f523707117fd",
+      "time": "2026-12-27 00:07:35",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "【Saudi Arabia says it intercepted Houthi missile; falling debris kills 2, injures 24】Saudi Arabia’s Civil Defense said on the 26th it intercepted and destroyed a Houthi cruise missile fired at Riyadh province, with falling debris killing two people and injuring 24. The attack also damaged civilian facilities in Riyadh, it said. Houthi military spokesman Yahya Sarea said the group had struck two power stations in the Saudi capital and a radar facility in southwestern Saudi Arabia."
+    },
+    {
+      "id": "5303745",
+      "time": "2026-12-27 00:06:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國空軍十餘架空中加油機飛抵佛羅里達州】航班追蹤資料顯示，美國空軍十餘架空中加油機於週五和週六飛往佛羅里達州。五角大樓尚未公開解釋這些行動的原因。"
+    },
+    {
+      "id": "5303744",
+      "time": "2026-12-27 00:05:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗議長卡利巴夫：美國和以色列在軍事和政治兩個領域均告失敗。"
+    },
+    {
+      "id": "mkt:01a2b319-84a0-7dd3-b299-ec3a203d6c26",
+      "time": "2026-12-27 00:05:22",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraq’s foreign minister received a call from his Iranian counterpart, who said Iran was ready to provide assistance whenever Iraq requested it. Iraq is committed to preventing escalation and bloodshed, the foreign minister said."
+    },
+    {
+      "id": "mkt:01a2b318-eb37-7dd3-b299-e4474cb23864",
+      "time": "2026-12-27 00:04:43",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "The Saudi-led coalition said it had dealt with four vessels smuggling supplies to Houthi-controlled ports."
+    },
+    {
+      "id": "5303743",
+      "time": "2026-12-26 23:57:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "古巴駐法國大使：（談與美國會談）古巴的要求是讓我們自由，讓古巴人民決定自己的命運。"
+    },
+    {
+      "id": "5303742",
+      "time": "2026-12-26 23:53:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "古巴駐法國大使：（談及美國總統特朗普）別干涉古巴，我們有權選擇自己的命運。"
+    },
+    {
+      "id": "5303741",
+      "time": "2026-12-26 23:53:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場資訊：十餘架空軍加油機在美國佛羅里達州降落。"
+    },
+    {
+      "id": "5303740",
+      "time": "2026-12-26 23:49:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "【沙特稱攔截胡塞武裝導彈 碎片墜落致2死24傷】沙烏地阿拉伯民防總局26日發表宣告說，葉門胡塞武裝當天向沙特利雅得省發射的一枚巡航導彈被攔截並摧毀，導彈碎片墜落造成2人死亡、24人受傷。宣告說，襲擊還造成利雅得市部分民用設施受損。（新華社）"
+    },
+    {
+      "id": "5303739",
+      "time": "2026-12-26 23:48:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以軍在加沙多地發動軍事行動打死8人】據巴勒斯坦通訊社26日報道，以色列在加沙多地發動軍事行動，共打死8人，其中包括1名兒童。（新華社）"
+    },
     {
       "id": "5303738",
       "time": "2026-12-26 23:47:55",
@@ -76633,572 +77150,6 @@
         "Europe & UK"
       ],
       "text": "【French media: Vehicle carrying presidential security detail members suspected of fatally striking pedestrian】A government vehicle carrying two members of French President Emmanuel Macron’s security detail allegedly struck and killed a pedestrian in Yvelines, west of Paris, on the evening of the 18th, French media reported on the 19th. Prosecutors have opened an investigation."
-    },
-    {
-      "id": "mkt:01a28fb1-6aca-7449-ba13-413606598293",
-      "time": "2026-12-20 03:04:58",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. Southern Command said a joint task force under its command struck a vessel on a known drug-trafficking route in the eastern Pacific on Dec. 18. Verified intelligence indicated the vessel was actively involved in drug smuggling. Three narco-terrorists survived the strike. Southern Command immediately notified the U.S. Coast Guard to begin search-and-rescue operations for the survivors."
-    },
-    {
-      "id": "mkt:01a28faf-0157-7449-ba13-3b2e9d4eb7ac",
-      "time": "2026-12-20 03:02:20",
-      "tags": [
-        "MKT News",
-        "Market Regions"
-      ],
-      "text": "【U.S. intelligence reportedly blames Russian military intelligence for Serbian explosives factory blast】U.S. intelligence has assessed that Russia’s military intelligence agency, the GRU, was responsible for a major explosion at Serbia’s Prva Iskra explosives factory, the New York Times reported, citing U.S. officials and an allied intelligence official familiar with the investigation. The blast killed at least 14 people and injured more than 1,700. Serbian authorities have not publicly determined the cause but have not ruled out sabotage. If confirmed, Russian responsibility would mean Moscow attacked a nominal ally that has sought to balance ties between Russia and Ukraine during the war."
-    },
-    {
-      "id": "5291843",
-      "time": "2026-12-20 03:01:58",
-      "tags": [
-        "其他"
-      ],
-      "text": "法國內政部：全國共有7.3萬名示威者上街，其中巴黎5500人；全國共逮捕370人，其中巴黎44人。"
-    },
-    {
-      "id": "mkt:01a28fa9-1c6c-7449-ba13-36382ed889b3",
-      "time": "2026-12-20 02:55:54",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "French Prime Minister Sébastien Lecornu said the Rioters Pay bill will be submitted to parliament in February next year. Public funds are limited and should support public services, not pay endlessly for damage caused by rioters; they should bear the costs themselves."
-    },
-    {
-      "id": "mkt:01a28fa8-c937-7449-ba13-2a3119707d6c",
-      "time": "2026-12-20 02:55:32",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "French Prime Minister Sébastien Lecornu thanked police and gendarmes for protecting the public, saying they had clear instructions to prevent violence, arrest offenders and bring them before the courts. He said businesses must be able to operate and shoppers feel safe, particularly in the final days before Christmas."
-    },
-    {
-      "id": "mkt:01a28fa5-fa94-7449-ba13-21842ee5d331",
-      "time": "2026-12-20 02:52:28",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "A Houthi military spokesperson said Jeddah port and all Saudi ports on the Red Sea coast would be targeted in retaliation for a Saudi attack on Ras Isa port. The spokesperson urged port workers and people nearby to evacuate and called on shipping companies to withdraw their vessels immediately."
-    },
-    {
-      "id": "5291835",
-      "time": "2026-12-20 02:51:44",
-      "tags": [
-        "其他"
-      ],
-      "text": "葉門胡塞武裝對沙烏地阿拉伯吉達港發出疏散警告。"
-    },
-    {
-      "id": "5291834",
-      "time": "2026-12-20 02:51:35",
-      "tags": [
-        "其他",
-        "焦點"
-      ],
-      "text": "葉門胡塞武裝表示，為回應拉斯伊薩港遭襲，所有沙特紅海港口都可能成為打擊目標。"
-    },
-    {
-      "id": "5291833",
-      "time": "2026-12-20 02:51:27",
-      "tags": [
-        "其他"
-      ],
-      "text": "法國總理勒科爾尼：“暴徒買單”法案將於2月在議會辯論。公共資金緊張，它應當用於資助我們的公共服務，而不是無休止地修復暴徒造成的破壞。這些費用應由他們承擔。"
-    },
-    {
-      "id": "5291832",
-      "time": "2026-12-20 02:51:02",
-      "tags": [
-        "其他"
-      ],
-      "text": "法國總理勒科爾尼：商戶必須能夠正常經營，顧客必須能夠購物，尤其是在聖誕節前幾天，而不必擔心自身安全。"
-    },
-    {
-      "id": "5291831",
-      "time": "2026-12-20 02:50:52",
-      "tags": [
-        "其他"
-      ],
-      "text": "法國總理勒科爾尼：對執法人員下達的指示很明確，阻止暴力行為，逮捕肇事者並將其送上法庭。"
-    },
-    {
-      "id": "mkt:01a28f9c-6f1a-7449-ba13-1eab5e103378",
-      "time": "2026-12-20 02:42:03",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "The Wall Street Journal reports that the U.S. military struck a suspected drug-smuggling vessel off the coast of South America late Friday, with three people surviving."
-    },
-    {
-      "id": "5291814",
-      "time": "2026-12-20 02:34:58",
-      "tags": [
-        "國際"
-      ],
-      "text": "當地時間週五晚間，美國軍方對南美洲沿海一艘疑似毒品船隻發動打擊，三人倖存。"
-    },
-    {
-      "id": "mkt:01a28f94-ad39-7449-ba13-13db2d2a23f6",
-      "time": "2026-12-20 02:33:34",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Russia ready to join next U.S.-Russia-Ukraine talks when conditions are right, deputy foreign minister says】Russia is ready to join the next round of trilateral talks with the United States and Ukraine when conditions are right, Deputy Foreign Minister Mikhail Galuzin said. Previous meetings had produced tangible results, particularly on humanitarian issues, but it was too early to discuss a date or venue. Galuzin said Russia remained open to dialogue with Europe."
-    },
-    {
-      "id": "5291810",
-      "time": "2026-12-20 02:33:05",
-      "tags": [
-        "國際"
-      ],
-      "text": "【俄副外長：俄願在條件成熟時參加下輪俄美烏三方談判】當地時間12月19日，俄羅斯外交部官網刊登副外長加盧津接受專訪的文章。加盧津表示，俄方願意在條件成熟時參加下一輪烏克蘭問題俄美烏三方談判。他表示，此類會晤已取得實際成效，尤其是在人道主義方面，但現在討論會談時間和地點還為時尚早。加盧津表示，此前俄美烏三方談判時，歐洲方面以各種藉口試圖插手，但未能提出任何建設性建議。加盧津表示，俄方並未拒絕與歐洲對話，也未對整個歐洲關閉大門。 (央視新聞)"
-    },
-    {
-      "id": "mkt:01a28f8a-64c1-7449-ba13-0c3b8718c14b",
-      "time": "2026-12-20 02:22:21",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "French foreign minister arrives in Israel, market sources say."
-    },
-    {
-      "id": "mkt:01a28f85-461e-7449-ba13-06ffd7a1e59c",
-      "time": "2026-12-20 02:16:45",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact bullish"
-      ],
-      "text": "A Saudi-led coalition spokesman said any vessel attempting to breach the UN Verification and Inspection Mechanism or deliberately enter Yemeni ports without authorization would face action."
-    },
-    {
-      "id": "mkt:01a28f84-b4fc-7449-ba12-ff84ea566b72",
-      "time": "2026-12-20 02:16:08",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "A Saudi-led coalition spokesman said three vessels carrying strategic resources to Houthi-controlled Ras Isa port were intercepted after entering Yemeni territorial waters without authorization, in violation of the UN Verification and Inspection Mechanism."
-    },
-    {
-      "id": "5291795",
-      "time": "2026-12-20 02:15:35",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特領導的聯軍：處置了三艘船隻，這些船隻正向處於胡塞武裝控制下的拉斯伊薩港運輸重要資源。這三艘船未經入境許可進入葉門領海，違反了聯合國核查與檢查機制。"
-    },
-    {
-      "id": "5291794",
-      "time": "2026-12-20 02:14:52",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特領導的聯軍：襲擊了胡塞武裝使用的葉門拉薩伊薩港。"
-    },
-    {
-      "id": "5291791",
-      "time": "2026-12-20 02:11:53",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國總統特朗普在通話中對調查進展緩慢表達了不滿。"
-    },
-    {
-      "id": "5291789",
-      "time": "2026-12-20 02:10:20",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國總統特朗普與司法部長布蘭奇就針對其對手的調查進行了30分鐘“激烈”通話。"
-    },
-    {
-      "id": "5291787",
-      "time": "2026-12-20 02:08:42",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭武裝部隊襲擊了扎波羅熱地區“新俄羅斯”公路上的一輛班車，車上載有11名乘客，有3人受傷。"
-    },
-    {
-      "id": "mkt:01a28f7b-ebde-7449-ba12-f14a9d16b787",
-      "time": "2026-12-20 02:06:32",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "【Ukraine says it struck refinery in southern Russia】Ukraine’s General Staff said on social media that Ukrainian forces struck the Ilysky refinery in Russia’s Krasnodar region overnight on the 18th-19th, triggering several explosions and fires in Seversky district. The refinery is one of southern Russia’s largest, processing about 6.6 mln tonnes of oil a year and supplying fuel to Russian forces. Ukrainian forces also struck a drone hub in Primorsko-Akhtarsk, Krasnodar region, overnight, the General Staff said."
-    },
-    {
-      "id": "5291786",
-      "time": "2026-12-20 02:02:26",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗外長阿拉格齊：伊朗與美國之間已交換資訊，但目前沒有嚴肅的談判程序。"
-    },
-    {
-      "id": "mkt:01a28f77-c62f-7449-ba12-ebd5cb7af029",
-      "time": "2026-12-20 02:02:00",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "Iraqi Prime Minister’s Office: The prime minister chaired a cabinet meeting to conclude discussions on the draft 2027 federal budget, ahead of its approval and submission to parliament."
-    },
-    {
-      "id": "5291785",
-      "time": "2026-12-20 02:01:20",
-      "tags": [
-        "其他"
-      ],
-      "text": "伊拉克總理辦公室：總理扎伊迪主持內閣會議，專門完成對2027財年聯邦預演算法草案的討論，為批准該草案並提交眾議院做準備。"
-    },
-    {
-      "id": "mkt:01a28f75-f816-7449-ba12-e34872b51d38",
-      "time": "2026-12-20 02:00:02",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "Anthropic: Some users are unable to sign in with Apple on the Claude iOS app. The issue is under investigation."
-    },
-    {
-      "id": "5291784",
-      "time": "2026-12-20 01:59:55",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場資訊：伊朗對峙可能使美國國防法案65年來首次受阻。"
-    },
-    {
-      "id": "mkt:01a28f75-c4a4-7449-ba12-d9c89f8fd08b",
-      "time": "2026-12-20 01:59:49",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Israeli PM launches policy review, prepares initial proposals on key issues for White House】Israel’s new Prime Minister Eisenkot will meet Trump for the first time at Mar-a-Lago on Tuesday, Axios reported. Eisenkot had hoped to meet in January to allow more time to prepare, but Trump wanted an earlier meeting. Trump’s advisers asked Eisenkot’s team for concrete proposals on key issues. An Israeli official said the prime minister had just launched a policy review and would present initial ideas."
-    },
-    {
-      "id": "5291783",
-      "time": "2026-12-20 01:59:21",
-      "tags": [
-        "其他"
-      ],
-      "text": "Anthropic：正在調查Claude iOS應用中使用Apple登入的問題。"
-    },
-    {
-      "id": "5291782",
-      "time": "2026-12-20 01:59:16",
-      "tags": [
-        "其他"
-      ],
-      "text": "Anthropic：部分使用者無法在Claude iOS應用上透過Apple登入。"
-    },
-    {
-      "id": "5291781",
-      "time": "2026-12-20 01:56:37",
-      "tags": [
-        "國際"
-      ],
-      "text": "黎巴嫩衛生部：以色列對黎巴嫩南部傑津地區賈爾馬克鎮發動空襲，造成兩人死亡。"
-    },
-    {
-      "id": "5291776",
-      "time": "2026-12-20 01:47:24",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國俄亥俄州最高法院維持對未成年人使用性別轉換藥物的禁令。"
-    },
-    {
-      "id": "5291768",
-      "time": "2026-12-20 01:32:39",
-      "tags": [
-        "公司"
-      ],
-      "text": "英美資源集團表示，在當局下令後，已暫停智利洛斯布朗塞斯銅礦的運營。"
-    },
-    {
-      "id": "mkt:01a28f5c-65cf-7449-ba12-d6d8d2a83211",
-      "time": "2026-12-20 01:32:06",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Industrial Metals",
-        "Copper",
-        "Impact bullish"
-      ],
-      "text": "Anglo American said it has suspended operations at Chile’s Los Bronces copper mine following an order from authorities."
-    },
-    {
-      "id": "5291765",
-      "time": "2026-12-20 01:25:44",
-      "tags": [
-        "國際"
-      ],
-      "text": "【烏方稱襲擊俄羅斯南部一處煉油廠】烏克蘭武裝部隊總參謀部19日在社交媒體發文說，18日晚至19日凌晨，烏軍襲擊了位於俄羅斯克拉斯諾達爾邊疆區的伊利斯基煉油廠。 烏軍總參謀部稱，過去一夜，伊利斯基煉油廠所在的謝韋爾斯基區發生多起爆炸和火災。該煉油廠是俄南部最大的煉油廠之一，每年加工石油約660萬噸，為俄羅斯軍隊供應燃料。（新華社）"
-    },
-    {
-      "id": "5291764",
-      "time": "2026-12-20 01:24:19",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場資訊：美國正在研究迫使古巴政權更迭的方案，其中包括可能由美國情報部門主導的行動。"
-    },
-    {
-      "id": "mkt:01a28f52-3932-7449-ba12-c9faf491df6c",
-      "time": "2026-12-20 01:20:59",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Pakistan's foreign minister said he discussed the outcomes of the Eurasian regional meeting and efforts to ease tensions in a call with Iranian Foreign Minister Abbas Araghchi."
-    },
-    {
-      "id": "mkt:01a28f51-053b-7449-ba12-c3674d7bf6ec",
-      "time": "2026-12-20 01:19:41",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "Pakistan is committed to continuing to play a constructive role in supporting diplomatic efforts, the foreign minister said."
-    },
-    {
-      "id": "5291761",
-      "time": "2026-12-20 01:15:37",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場資訊：美國據稱將塞爾維亞工廠爆炸歸咎於俄羅斯間諜。"
-    },
-    {
-      "id": "mkt:01a28f48-4e72-7449-ba12-bbabd5c176d4",
-      "time": "2026-12-20 01:10:10",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Pakistan’s foreign minister told Iranian Foreign Minister Araghchi in a call that diplomacy is the only path to lasting peace."
-    },
-    {
-      "id": "mkt:01a28f47-d74a-7449-ba12-b5f10038ae9a",
-      "time": "2026-12-20 01:09:39",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Israeli airstrike in southern Gaza kills at least 3】Gaza health authorities said an Israeli airstrike in the Mawasi area of Khan Younis in southern Gaza on the evening of the 19th killed at least three Palestinians and wounded several others. Israel had no immediate comment."
-    },
-    {
-      "id": "5291758",
-      "time": "2026-12-20 01:08:49",
-      "tags": [
-        "國際"
-      ],
-      "text": "【以軍空襲加沙地帶南部 致至少3人死亡】據加沙地帶醫療部門當地時間19日訊息，以色列軍隊當天傍晚空襲加沙地帶南部汗尤尼斯馬瓦西地區，造成至少3名巴勒斯坦人死亡、另有多人受傷。以色列方面對此暫無回應。（央視新聞）"
-    },
-    {
-      "id": "5291757",
-      "time": "2026-12-20 01:07:48",
-      "tags": [
-        "國際"
-      ],
-      "text": "巴基斯坦外交部：外交部長在與伊朗外長阿拉格齊通話時強調，外交是實現持久和平的唯一途徑。"
-    },
-    {
-      "id": "5291753",
-      "time": "2026-12-20 01:02:19",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國國務卿魯比奧：數千名以難民身份來美但尚未獲得永久居民身份的索馬利亞公民可能被驅逐出境，他們對美國構成威脅。"
-    },
-    {
-      "id": "5291751",
-      "time": "2026-12-20 00:58:33",
-      "tags": [
-        "其他"
-      ],
-      "text": "馬斯克旗下星鏈將於2027年開始向家庭和企業提供接近1000 Mbps的網際網路速度。此次升級將依託新一代V3衛星，SpaceX已開始用星艦發射這些衛星。"
-    },
-    {
-      "id": "mkt:01a28f38-ccdd-7449-ba12-aa3321759588",
-      "time": "2026-12-20 00:53:13",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Houthis say Saudi Arabia carried out 130 airstrikes in 24 hours across seven regions, including Sanaa】A Houthi military spokesman said Saudi warplanes carried out 130 airstrikes in the past 24 hours, hitting civilian targets in Sanaa and six other regions: Al Jawf, Taiz, Saada, Lahij, Hajjah and Hudaydah. The strikes were conducted by F-15 and Typhoon jets flying from Khamis Mushait and Taif air bases, the spokesman said, adding that dozens of people were killed or injured, most of them women and children. Saudi and U.S. air and missile strikes on Yemen have totaled 8,430 since the Saudi military escalation began, the statement said."
-    },
-    {
-      "id": "5291747",
-      "time": "2026-12-20 00:50:41",
-      "tags": [
-        "國際"
-      ],
-      "text": "胡塞武裝稱，過去24小時內，沙特空軍使用從哈米斯穆謝特和塔伊夫空軍基地起飛的F-15和颱風戰機，對首都薩那以及焦夫省、塔伊茲省、薩達省、拉赫季省、哈傑省和荷臺達省的民用目標實施了130次空襲，造成數十人死亡和受傷，其中大多數是婦女和兒童。胡塞武裝稱，自針對葉門的軍事行動升級以來，沙特和美國發動的空襲和導彈襲擊總數已達8430次。"
-    },
-    {
-      "id": "mkt:01a28f34-eed2-7449-ba12-a4b109b98035",
-      "time": "2026-12-20 00:49:00",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Industrial Metals",
-        "Copper",
-        "Impact bullish",
-        "AAL.L",
-        "Impact bearish"
-      ],
-      "text": "【Chile orders 10-day shutdown of Anglo American copper mine】Chile’s environmental regulator ordered Anglo American’s Los Bronces copper mine to shut for 10 days after repeated leaks contaminated drinking water in Santiago, adding to concerns over global copper supply. The latest spill involved acidic, heavy-metal-laden leachate flowing into a tributary of the Mapocho River. Anglo American blamed unusually rapid Andean snowmelt during El Niño for straining its pollution-control systems. The mine produced about 165,000 tonnes of copper last year."
-    },
-    {
-      "id": "5291746",
-      "time": "2026-12-20 00:45:38",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "美國商務部將數十家外國公司列入黑名單。"
-    },
-    {
-      "id": "mkt:01a28f31-0835-7449-ba12-997f3aa0ef08",
-      "time": "2026-12-20 00:44:44",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Iranian Foreign Minister Araghchi spoke by phone with Pakistan’s deputy prime minister and foreign minister this afternoon, discussing bilateral issues and the latest regional developments, Iranian media reported."
-    },
-    {
-      "id": "5291745",
-      "time": "2026-12-20 00:38:43",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗外長阿拉格齊週六下午與巴基斯坦副總理兼外長穆罕默德·伊沙克·達爾通電話，討論多項雙邊議題及地區最新局勢。"
-    },
-    {
-      "id": "mkt:01a28f2b-2fc2-7449-ba12-9728bb0cfbf1",
-      "time": "2026-12-20 00:38:21",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "Spanish media reported that Storm Diane disrupted national rail services, with trains between Madrid and Andalusia halted again just two days after service resumed."
-    },
-    {
-      "id": "5291744",
-      "time": "2026-12-20 00:37:45",
-      "tags": [
-        "其他"
-      ],
-      "text": "西班牙：風暴黛安造成西班牙國家鐵路運營受阻，並導致馬德里與安達盧西亞之間的線路在恢復通車兩天後再次停運。"
-    },
-    {
-      "id": "mkt:01a28f25-e85c-7449-ba12-8b8fd6ed7ab0",
-      "time": "2026-12-20 00:32:35",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Musk: Starlink set for bandwidth upgrade】SpaceX Starlink Senior Vice President and XAI President Michael Nicolls said Starlink will begin offering near-gigabit speeds to consumers and businesses from 2027, enabled by higher-capacity V3 satellites being launched on Starship. Elon Musk reposted the announcement, saying a bandwidth upgrade is coming soon."
-    },
-    {
-      "id": "mkt:01a28f20-7bc1-7449-ba12-81d813a944e5",
-      "time": "2026-12-20 00:26:40",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK",
-        "Brent",
-        "Impact bullish"
-      ],
-      "text": "Croatia’s foreign minister strongly condemned drone attacks on civilian vessels in the Black Sea, expressing full solidarity with Romania and its foreign minister. He said freedom of navigation and civilian safety must be protected, and the EU stood united in opposing the attacks."
-    },
-    {
-      "id": "5291743",
-      "time": "2026-12-20 00:24:52",
-      "tags": [
-        "其他"
-      ],
-      "text": "馬斯克：Starlink將進行頻寬升級。"
-    },
-    {
-      "id": "mkt:01a28f1e-bb87-7449-ba12-7f9ea7106173",
-      "time": "2026-12-20 00:24:45",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "【Clashes between Bangladesh security forces and Hasina supporters kill five】Bangladesh security forces clashed with supporters of former Prime Minister Sheikh Hasina in central Bangladesh on the 19th, killing five and injuring more than 50, local media reported."
-    },
-    {
-      "id": "5291742",
-      "time": "2026-12-20 00:09:43",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場資訊：美國歡迎日本透過修訂後的三份戰略檔案，稱讚賞日本在防務上承擔更多責任。"
-    },
-    {
-      "id": "mkt:01a28f0f-f2eb-7449-ba12-7764baa428dd",
-      "time": "2026-12-20 00:08:36",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Industrial Metals",
-        "Copper",
-        "Impact bullish"
-      ],
-      "text": "One of Chile’s largest copper mines has suspended operations following a pollution leak, market sources say."
-    },
-    {
-      "id": "mkt:01a28f0c-5817-7449-ba12-68a41204d92d",
-      "time": "2026-12-20 00:04:40",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "Clashes in Gopalganj and Madaripur, Bangladesh, killed five people and injured more than 50, local police and doctors said."
-    },
-    {
-      "id": "5291740",
-      "time": "2026-12-20 00:03:52",
-      "tags": [
-        "公司"
-      ],
-      "text": "【智利勒令英美資源集團旗下銅礦停產10天 加劇全球銅供應擔憂】英美資源集團旗下位於智利的Los Bronces銅礦在接連發生洩漏事故、導致首都聖地亞哥飲用水受到汙染後，被勒令停產10天。該國環境監管機構此次下達的停產令進一步加劇了市場對全球銅供應的擔憂。智利環境監管機構SMA週六表示，位於聖地亞哥附近山區的Los Bronces銅礦最新發生的洩漏事故導致含有大量金屬的酸性浸出液流入馬波喬河的一條支流。總部位於英國的英美資源將這些事故歸咎於厄爾尼諾天氣現象期間安第斯山脈積雪異常迅速地融化，給其防洩漏系統帶來了壓力。英美資源和智利國家銅業公司正致力於透過整合Los Bronces銅礦與相鄰的Andina銅礦來提高產量。Los Bronces去年的銅產量約為16.5萬噸。"
-    },
-    {
-      "id": "5291739",
-      "time": "2026-12-19 23:58:04",
-      "tags": [
-        "其他"
-      ],
-      "text": "孟加拉國戈帕爾甘傑和馬達里布林發生衝突，5人死亡，另有50餘人受傷。"
-    },
-    {
-      "id": "5291738",
-      "time": "2026-12-19 23:56:00",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普政府擬向以色列出售近70億美元武器。"
     }
   ]
 }
