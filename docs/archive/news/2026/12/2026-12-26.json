@@ -1,7 +1,43 @@
 {
   "date": "2026-12-26",
-  "count": 328,
+  "count": 332,
   "items": [
+    {
+      "id": "5303609",
+      "time": "2026-12-26 16:09:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "【個人所得稅APP更名為“個人稅費” iOS、安卓、鴻蒙已同步更新】國家稅務總局主辦的官方辦稅App\"個人所得稅\"今天釋出2.3.8版本更新，正式更名為\"個人稅費\"App。蘋果App Store、安卓多家應用商店以及鴻蒙版本均已同步更新，iOS版更新日誌中未提及更多細節，僅表示\"最佳化部分功能的使用者體驗\"。"
+    },
+    {
+      "id": "mkt:01a2b164-242a-7dd3-b297-6b5d1006401c",
+      "time": "2026-12-26 16:07:39",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China's first rail shipment of lithium battery energy storage cabinets】A train carrying two lithium battery energy storage cabinets left Chongqing's Changshou District for Xiamen on May 26, before transfer to a cargo vessel bound for the Middle East, marking the first rail transport of such units in China. Unlike power batteries shipped in containers, the cabinets are integrated end products incorporating batteries, battery management, thermal management and fire protection systems, with the enclosure itself forming part of the storage system."
+    },
+    {
+      "id": "5303608",
+      "time": "2026-12-26 16:07:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "【我國鋰電池儲能櫃首次實現鐵路運輸】今天（26日）上午，一列搭載兩臺鋰電池儲能櫃的列車從重慶長壽區渝巴鐵路專用線駛往廈門，再換裝海輪發往中東地區，這是鋰電池儲能櫃首次在我國實現鐵路運輸。與使用集裝箱裝運動力鋰電池不同，此次試運的儲能櫃是集儲能電池、電池管理系統、熱管理系統、消防系統等於一體的終端產品，箱體本身就是儲能系統的重要組成部分。"
+    },
+    {
+      "id": "mkt:01a2b162-f127-7dd3-b297-6646a38b4688",
+      "time": "2026-12-26 16:06:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Report: China autonomous driving at pivotal shift from regulatory support to operational enablement】China’s autonomous-driving industry is moving from policy and legislative support toward operational enablement, a 2026 industry report says. Key trends include cargo applications leading urban commercial expansion; scaling through operating networks rather than vehicle deployments; using operational performance to guide market access, road access and resource allocation; shifting from static fleet caps to performance-based expansion; and the rise of operators and specialized service networks. The next challenge is to turn local innovation into a sustainable scaling model by linking operating credentials, road access, deployable capacity, revenue generation and operational support."
+    },
     {
       "id": "mkt:01a2b15f-8aaf-7dd3-b297-5b8a2270060c",
       "time": "2026-12-26 16:02:37",
