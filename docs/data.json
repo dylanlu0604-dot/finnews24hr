@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-27 03:58:52",
-  "count": 8704,
+  "updated": "2026-12-27 04:02:34",
+  "count": 8703,
   "items": [
+    {
+      "id": "mkt:01a2b3f2-5f5d-7dd3-b29a-b0b6e24ad9bb",
+      "time": "2026-12-27 04:02:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Israeli military says Hezbollah chief of staff Abu Issa may have been killed in airstrike】The Israeli military said Hezbollah chief of staff Bilal Abu Issa was targeted in a Saturday airstrike in Lebanon’s Mount Lebanon region and may have been killed, pending final confirmation. Abu Issa took over the post in November 2025 and is the third Hezbollah military leader targeted by Israel in the current war. The military said it struck after an “operational opportunity” arose, accusing Hezbollah of trying to rebuild its military capabilities and Abu Issa of planning attacks."
+    },
+    {
+      "id": "mkt:01a2b3ef-8803-7dd3-b29a-ad1c5761d05b",
+      "time": "2026-12-27 03:59:08",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "WTI"
+      ],
+      "text": "【Israel says it struck senior Hezbollah commander】The Israeli military said it struck a senior Hezbollah commander in Lebanon’s Mount Lebanon region earlier on Dec. 26, aiming to eliminate an imminent threat. Further details will follow."
+    },
     {
       "id": "5303789",
       "time": "2026-12-27 03:58:16",
@@ -77198,32 +77218,6 @@
         "公司"
       ],
       "text": "英美資源集團：暫停智利銅礦的運營10天，與環境監管機構保持一致，致力於確保各項安全措施有效實施，將評估對銅產量和成本的影響。"
-    },
-    {
-      "id": "5291849",
-      "time": "2026-12-20 04:01:33",
-      "tags": [
-        "其他"
-      ],
-      "text": "約旦政府通訊大臣表示，約旦教堂致命襲擊案的兇手將於今晚被處決。"
-    },
-    {
-      "id": "mkt:01a28fe4-2dea-7449-ba13-61dd97c51ce4",
-      "time": "2026-12-20 04:00:24",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "The Trump Trade"
-      ],
-      "text": "【Trump's 50% auto tariff threat pressures Canada's industry as deadline nears】The White House has remained largely silent on whether it will implement Trump's threat to impose 50% tariffs on Canadian cars and trucks, as the United States and Canada approach a possible new escalation on Jan. 1. Talks to ease trade tensions came close to a deal in August but collapsed shortly before a U.S.-set deadline, after which both sides raised tariffs. Trump later threatened to double the nominal tariff rate on Canadian-made vehicles to 50%, effective Jan. 1. Months of negotiations have yet to produce an agreement, and it remains unclear whether a deal can be reached in the next two weeks. Canadian Prime Minister Mark Carney said this week the sides were very close to an agreement and he expected to keep working through the holidays, though officials have made similar remarks before. U.S. Ambassador to Canada Pete Hoekstra urged Canada to take Trump's threat very seriously. U.S. Trade Representative Greer declined to clarify whether the tariffs would take effect on schedule."
-    },
-    {
-      "id": "5291848",
-      "time": "2026-12-20 03:59:09",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國副總統萬斯：共和黨人不能再對企業界如此輕易妥協。"
     }
   ]
 }

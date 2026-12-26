@@ -1,7 +1,27 @@
 {
   "date": "2026-12-27",
-  "count": 71,
+  "count": 73,
   "items": [
+    {
+      "id": "mkt:01a2b3f2-5f5d-7dd3-b29a-b0b6e24ad9bb",
+      "time": "2026-12-27 04:02:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Israeli military says Hezbollah chief of staff Abu Issa may have been killed in airstrike】The Israeli military said Hezbollah chief of staff Bilal Abu Issa was targeted in a Saturday airstrike in Lebanon’s Mount Lebanon region and may have been killed, pending final confirmation. Abu Issa took over the post in November 2025 and is the third Hezbollah military leader targeted by Israel in the current war. The military said it struck after an “operational opportunity” arose, accusing Hezbollah of trying to rebuild its military capabilities and Abu Issa of planning attacks."
+    },
+    {
+      "id": "mkt:01a2b3ef-8803-7dd3-b29a-ad1c5761d05b",
+      "time": "2026-12-27 03:59:08",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "WTI"
+      ],
+      "text": "【Israel says it struck senior Hezbollah commander】The Israeli military said it struck a senior Hezbollah commander in Lebanon’s Mount Lebanon region earlier on Dec. 26, aiming to eliminate an imminent threat. Further details will follow."
+    },
     {
       "id": "5303789",
       "time": "2026-12-27 03:58:16",
