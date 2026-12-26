@@ -1,7 +1,367 @@
 # 24HR 財經快訊 - 第 1 部分（共 5 部分）
 
-_更新時間：2026-12-27 03:21:27_
-_本檔包含 1366 則快訊，約 309750 字_
+_更新時間：2026-12-27 06:58:23_
+_本檔包含 1384 則快訊，約 310212 字_
+
+---
+
+### 2026-12-27 06:57:23  #國際
+
+以色列軍方處於戒備狀態，正密切關注黎巴嫩、伊朗和葉門的局勢發展。
+
+---
+
+### 2026-12-27 06:57:14  #國際
+
+以色列軍方：在真主黨參謀長遭暗殺後，已做好應對任何情況的準備。
+
+---
+
+### 2026-12-27 06:54:55  #國際
+
+烏克蘭總統澤連斯基：向烏克蘭供應“愛國者”攔截導彈是首要任務。
+
+---
+
+### 2026-12-27 06:54:40  #國際
+
+以色列空襲貝魯特以南的達希耶胡斯地區。
+
+---
+
+### 2026-12-27 06:54:34  #國際
+
+伊拉克代表團在德黑蘭與伊朗官員會談後返回巴格達。
+
+---
+
+### 2026-12-27 06:54:25  #國際
+
+以色列總理艾森科特：將擔任所有以色列人的總理，包括那些沒有投票給我的人。
+
+---
+
+### 2026-12-27 06:54:09  #國際
+
+以色列總理艾森科特：我們面臨對以色列社會穩定的直接威脅。
+
+---
+
+### 2026-12-27 06:53:58  #國際
+
+以色列總理艾森科特否認政府故意阻撓抗議者進入抗議地點。
+
+---
+
+### 2026-12-27 06:51:44  #其他
+
+阿聯酋：胡塞武裝針對利雅得市的襲擊公然侵犯沙特的主權，並威脅沙特的安全與穩定。
+
+---
+
+### 2026-12-27 06:45:32  #其他
+
+【黎巴嫩貝魯特機場因抗議活動暫停27日部分時段航班】黎巴嫩民航局和貝魯特機場管理局26日發表聯合宣告說，受抗議者封鎖通往機場道路的影響，貝魯特拉菲克·哈里里國際機場將於當地時間27日6時至12時暫停所有進出港航班。據黎巴嫩國家通訊社報道，黎真主黨支持者26日在貝魯特機場附近道路設定路障，將建築廢料和泥土傾倒在道路上，並焚燒輪胎，導致機場道路交通中斷，進出機場的旅客被迫步行通行。（新華社）
+
+---
+
+### 2026-12-27 06:42:24  #國際
+
+以色列國防軍：初步報告顯示，不久前收到敘利亞南部一處以色列國防軍前哨附近發生槍擊的報告。以軍士兵正在該地區進行搜尋。
+
+---
+
+### 2026-12-27 06:23:01  #公司 #國際
+
+【貝魯特機場道路衝突持續 黎軍方警告將軍事幹預】黎巴嫩軍方已要求真主黨在兩小時內重新開放通往貝魯特國際機場的道路，否則將面臨軍事幹預。此前有報道稱，黎巴嫩士兵與真主黨成員在機場道路沿線發生衝突。黎巴嫩民航總局宣佈，貝魯特拉菲克·哈里里國際機場將於週日暫停運營六小時，原因是抗議者阻止機組人員和機場員工抵達工作崗位。黎巴嫩國家航空公司中東航空也宣佈取消原定於週日執飛的36個航班。
+
+---
+
+### 2026-12-27 06:18:32  #國際
+
+英國首相伯納姆：2027年的決議必須是沒收俄羅斯的數十億資金。
+
+---
+
+### 2026-12-27 06:18:17  #國際
+
+英國首相伯納姆表示，打擊受制裁的俄羅斯資產將有助於烏克蘭。
+
+---
+
+### 2026-12-27 06:11:07  #國際
+
+【美方加碼對古施壓 沃爾茲稱古巴政權根基不穩】美國候任白宮新聞秘書沃爾茲稱古巴政權根基不穩、處境孤立。美國正在該地區增派軍力，部分共和黨議員警告不要對古巴發動襲擊。特朗普稱其政府將在未來數週研判是否需要對古巴採取軍事行動。在持續一年加碼對古巴經濟壓力之後，特朗普及其高層官員加大對古巴的言辭攻勢。上週特朗普對記者稱，未來兩年，古巴方面“將會有事發生”。
+
+---
+
+### 2026-12-27 06:10:22  #國際
+
+【以軍稱打死哈馬斯“約旦河西岸辦公室”負責人 】以色列國防軍與國家安全總局（辛貝特）當地時間12月26日發表聯合宣告稱，以軍當天對加沙城地區實施空襲，打死巴勒斯坦伊斯蘭抵抗運動（哈馬斯）“約旦河西岸辦公室”負責人沙基卜·阿維維。（央視新聞）
+
+---
+
+### 2026-12-27 06:07:49  #其他
+
+Meta首席AI官Alexandr Wang：沒有什麼互動比得上假期回家時在雜貨店偶遇二年級老師。
+
+---
+
+### 2026-12-27 06:06:02  #其他
+
+【我國日均詞元呼叫量超1200萬億】從國家資料局獲悉，截至2026年11月底，我國日均詞元呼叫量已超過1200萬億。這一資料從2024年初的1000億增至今年6月的500萬億，近半年時間又增長了一倍多。（央視新聞）
+
+---
+
+### 2026-12-27 06:05:14  #國際
+
+【德國2026年工業產出預計連續第五年下降】據德國工業聯合會預測，2026年德國工業產出將下降1.5%，為連續第五年下降。 德新社26日援引德國工業聯合會負責人塔婭·根納的話報道，2026年，德國許多工廠以遠低於產能的水平運轉，越來越多的中小企業倒閉，這威脅到支撐德國工業的供應鏈。 根納表示，由於成本高昂，德國在吸引新投資的競爭中被其他歐洲國家甩在後面。投資和新的生產線正越來越多地轉移到國外，導致德國工業產出和就業崗位減少。 據德國工業聯合會之前估計，德國每月約有1.5萬個工業崗位流失。（央視新聞）
+
+---
+
+### 2026-12-27 05:57:19  #國際
+
+【紐約州民主黨參議員被指八年拒付房租，遭房東起訴索賠5.6萬美元】美國紐約州民主黨參議員科德爾·克利爾被指8年未付房租，並因此被起訴，涉案金額為5.6萬美元。克利爾年收入超過15萬美元，被指霸佔住房8年，並故意阻止檢查人員進入其公寓，以使其租金維持凍結狀態。房東表示，她的月租金一直維持在583美元，但她仍拒絕付款。州住房監管機構2003年因公寓問題未解決而將其租金降至583美元，在維修完成並驗收合格前，房東不得漲租。法庭檔案顯示，房東指控克利爾多次阻撓工人和檢查人員，以維持租金凍結，即便她已於2024年8月搬入酒店住了一年、費用由房東承擔，以便完成維修。克利爾於2025年8月返回後，據稱透過一名助手取消了檢查，並無視後續跟進，促使房東提起第二起訴訟，要求終止其租約。克利爾在最近的一次演講中稱，住房是一項“人權”。
+
+---
+
+### 2026-12-27 05:56:26  #MKT News #Important #Commodities #Industrial Metals #Market Regions #Emerging Markets #Copper #Impact bullish #AAL.L #Impact bearish
+
+【Chile court extends Los Bronces copper mine shutdown through Jan. 15】Chile's Environmental Court ordered the suspension of Anglo American's Los Bronces copper mine extended through Jan. 15.
+
+---
+
+### 2026-12-27 05:55:44  #公司
+
+智利環境法院下令將英美資源集團的洛斯布朗塞斯銅礦停產期限延長至1月15日。
+
+---
+
+### 2026-12-27 05:51:50  #MKT News
+
+Israeli Prime Minister Eisenkot will convene a special meeting led by the National Security Council on Sunday local time to discuss violence and incitement to hatred.
+
+---
+
+### 2026-12-27 05:50:26  #焦點 #國際
+
+美國食品藥品監督管理局：雅培因變質風險召回部分治療性營養產品。
+
+---
+
+### 2026-12-27 05:47:49  #其他
+
+【Coinbase遭駭客竊取企業資金 稱使用者資產未受影響】Coinbase首席安全官傑夫·倫格霍弗稱，該加密貨幣交易所遭到駭客攻擊，攻擊者利用一筆存款處理漏洞盜取企業資金。，這起12月25日曝光的攻擊事件中有“少量”企業資金被盜，相關漏洞已經修復。倫格霍弗稱：“我們正在追查涉案人員，並努力追回資金。”Coinbase客服賬號最先於12月25日證實此次攻擊，當時有帖子估算被盜資金約8000萬美元USDC穩定幣。客服賬號表示，該事件未影響Coinbase的企業運營以及任何使用者資金。區塊鏈媒體The Block稱其核實了分析師報告，事件中有43個錢包轉出合計8140萬美元USDC以及價值500萬美元的Coinbase託管比特幣。
+
+---
+
+### 2026-12-27 05:47:17  #MKT News
+
+【Hezbollah stages longest sit-in outside Beirut airport, forcing flight cancellations】Hezbollah staged its longest sit-in to date outside Lebanon’s main airport on Saturday, blocking access roads for hours and forcing the cancellation of more than 30 flights scheduled for Sunday. Middle East Airlines said airport staff and crew could not reach the airport because of the road closures. The protest began shortly after noon and roads remained blocked six hours later.
+
+---
+
+### 2026-12-27 05:29:34  #國際
+
+【波蘭國防部長稱疑似俄羅斯無人機在波蘭境內墜毀】波蘭國防部長瓦迪斯瓦夫·科西尼亞克－卡梅什26日晚在社交媒體發文稱，一架疑似俄羅斯無人機墜毀在波蘭東南部赫魯別舒夫市以南約13公里處。他說，該無人機一進入波蘭領空即被追蹤，在飛行約20公里後墜毀，墜落地點遠離居民區。初步調查顯示，該無人機進入波蘭領空可能是受到烏克蘭方面電子戰干擾的影響。（新華社）
+
+---
+
+### 2026-12-27 05:28:14  #其他
+
+貝魯特機場將於格林尼治時間明日4時至10時關閉，黎巴嫩首都抗議活動持續。
+
+---
+
+### 2026-12-27 05:15:10  #其他
+
+胡塞武裝：在哈傑省空域擊落一架正在執行敵對活動的沙特“掃描鷹”偵察機，這是自衝突升級以來其擊落的第十架同型飛機。
+
+---
+
+### 2026-12-27 05:14:53  #MKT News
+
+【Houthis say they shot down Saudi ScanEagle drone, bringing total to 10】Yemen’s Houthi forces said they shot down a Saudi ScanEagle reconnaissance drone over Hajjah province while it was conducting hostile activity. They said it was the 10th drone of the same type downed since the escalation began.
+
+---
+
+### 2026-12-27 05:08:58  #MKT News #XAUUSD #Impact bullish #Brent
+
+【Israel says it killed Hezbollah chief of staff in major blow to group】Israel's military said it killed Bilal Abu Issa, chief of staff of Hezbollah's armed wing. Axios reported the strike was the IDF's most significant operation since the new Israeli government led by Eisenkot took office early this month. If confirmed, Abu Issa's death would deal Hezbollah a major blow. Hezbollah supporters are protesting the Lebanese government's push to disband the group's military wing. A senior IDF officer said the strike and its timing were unrelated to Lebanese domestic politics, saying Abu Issa was targeted because he posed an imminent threat to Israel. The operation served Israel's interests, and its impact on Lebanon remains to be seen.
+
+---
+
+### 2026-12-27 05:02:42  #焦點 #國際
+
+【以軍稱打死黎真主黨武裝總參謀長】以色列國防軍26日晚間發表宣告稱，以軍在對黎巴嫩代希耶地區發動的襲擊中，打死了黎巴嫩真主黨武裝總參謀長比拉爾·阿布·伊薩。（新華社）
+
+---
+
+### 2026-12-27 04:59:50  #其他
+
+Coinbase Global：部分使用者可能會在Solana網路上遇到傳送和接收延遲。買入、賣出、法幣提現/充值不受影響。
+
+---
+
+### 2026-12-27 04:59:43  #MKT News #Market Regions #Europe & UK
+
+【Denmark to form new patrol unit to strengthen Greenland's defenses】Denmark and Greenland have agreed to establish a new patrol unit to bolster the island's defenses and emergency-response capabilities, Denmark's Defense Ministry said on the 26th.
+
+---
+
+### 2026-12-27 04:57:06  #其他
+
+【丹麥國防部：將組建新巡邏部隊加強格陵蘭島防務】丹麥國防部26日說，丹麥與其自治領地格陵蘭島達成協議，將組建一支新的巡邏部隊，以加強格陵蘭島的防務和應急保障能力。（新華社）
+
+---
+
+### 2026-12-27 04:48:48  #MKT News #XAUUSD #Impact bullish #WTI #Brent
+
+The Israeli military said it had “struck and eliminated” Hezbollah’s chief of staff.
+
+---
+
+### 2026-12-27 04:48:38  #國際
+
+以色列軍方：已打擊並消滅真主黨參謀長。
+
+---
+
+### 2026-12-27 04:47:53  #MKT News
+
+Lebanon's Middle East Airlines said it canceled more than 30 flights scheduled for Sunday due to protests.
+
+---
+
+### 2026-12-27 04:47:35  #公司 #國際
+
+黎巴嫩中東航空公司表示，由於抗議活動，該公司取消了原定於週日執飛的30多個航班。
+
+---
+
+### 2026-12-27 04:38:25  #MKT News #Market Regions #Europe & UK
+
+【Russia suspected of disrupting GPS signals on more than 2,000 UK flights over past year】Russia is suspected of sending false GPS location data to thousands of commercial flights over the past year. The UK’s six largest airlines recorded 2,355 GPS spoofing incidents, according to aviation intelligence firm SkAI Data Services. In one case, a British Airways flight’s reported position was about 500 miles from its actual location; a Virgin Atlantic flight over Bulgaria was incorrectly shown over Crimea. About 1,500 incidents occurred in Eastern Europe, mostly near the Russian border, with others reported in the Middle East and Southeast Asia.
+
+---
+
+### 2026-12-27 04:32:12  #國際
+
+【以軍稱空襲黎巴嫩 目標為真主黨“總參謀長”】以色列國防軍當地時間12月26日晚表示，當天以軍對黎巴嫩山地區發動空襲，目標是黎真主黨“總參謀長”比拉勒·阿布伊薩。以軍判斷，阿布伊薩很可能已在襲擊中死亡，但仍在等待最終確認。以軍稱，阿布伊薩於2025年11月在前任海賽姆·阿里·塔巴塔拜被打死後接任。他是本輪黎以衝突開始以來，第三名成為以色列打擊目標的真主黨軍事最高負責人。（央視新聞）
+
+---
+
+### 2026-12-27 04:30:47  #國際
+
+以色列軍方官員稱，軍方針對真主黨參謀長比拉爾·阿布·伊薩實施了打擊。
+
+---
+
+### 2026-12-27 04:18:46  #國際
+
+【美國佛羅里達州一公寓發生兇殺事件致4死3傷】美國佛羅里達州聖彼得斯堡市一公寓內12月26日發生兇殺事件，造成4人死亡和包括嫌疑人在內的3人受傷。（央視新聞）
+
+---
+
+### 2026-12-27 04:16:04  #其他
+
+【我國快遞年業務量首次突破2000億件】今年，我國快遞年業務量首次突破2000億件，這第2000億件快件是一臺從浙江杭州發往內蒙古烏蘭察布的算力伺服器。（央視新聞）
+
+---
+
+### 2026-12-27 04:14:43  #其他
+
+【厄瓜多本輪厄爾尼諾相關災害已致逾百人遇難】據厄瓜多國家風險管理秘書處25日晚統計，自8月29日該國宣佈進入厄爾尼諾現象紅色警報狀態以來，全國共發生3564起降雨相關災害事件，遇難人數達101人，累計受影響人數超過37萬。（新華社）
+
+---
+
+### 2026-12-27 04:12:39  #MKT News #Brent #Impact bullish #WTI #XAUUSD
+
+【Hezbollah chief of staff killed; Israel's civil defense guidance unchanged】Israel's Channel 12 reported that Hezbollah chief of staff Abu Issa was killed, the third holder of the post killed since the conflict began. Israel's Home Front Command has not changed its civil defense guidance.
+
+---
+
+### 2026-12-27 04:02:15  #MKT News
+
+【Israeli military says Hezbollah chief of staff Abu Issa may have been killed in airstrike】The Israeli military said Hezbollah chief of staff Bilal Abu Issa was targeted in a Saturday airstrike in Lebanon’s Mount Lebanon region and may have been killed, pending final confirmation. Abu Issa took over the post in November 2025 and is the third Hezbollah military leader targeted by Israel in the current war. The military said it struck after an “operational opportunity” arose, accusing Hezbollah of trying to rebuild its military capabilities and Abu Issa of planning attacks.
+
+---
+
+### 2026-12-27 03:59:08  #MKT News #XAUUSD #Impact bullish #Brent #WTI
+
+【Israel says it struck senior Hezbollah commander】The Israeli military said it struck a senior Hezbollah commander in Lebanon’s Mount Lebanon region earlier on Dec. 26, aiming to eliminate an imminent threat. Further details will follow.
+
+---
+
+### 2026-12-27 03:58:16  #國際
+
+一名以色列國防官員表示，以色列國防軍週六在一次空襲中試圖刺殺真主黨最高軍事指揮官比拉勒·阿布·伊薩，空襲結果仍不清楚。
+
+---
+
+### 2026-12-27 03:53:22  #國際
+
+市場資訊：以色列國防軍此次在黎巴嫩發動打擊的目標是真主黨參謀長。
+
+---
+
+### 2026-12-27 03:51:50  #國際
+
+【以軍稱打擊黎真主黨一名高階指揮官】當地時間12月26日晚，以色列國防軍表示，稍早前對黎巴嫩山地區的一名真主黨高階指揮官實施了打擊。以軍稱，此次打擊旨在“消除迫在眉睫的威脅”，更多細節將隨後公佈。（央視新聞）
+
+---
+
+### 2026-12-27 03:49:03  #MKT News #XAUUSD #Impact bullish #Brent
+
+The Israeli military said it struck a senior member of Hezbollah's military wing in mountainous Lebanon.
+
+---
+
+### 2026-12-27 03:48:55  #MKT News
+
+【Hamas confirms senior member killed in Israeli strike】Hamas said late Dec. 26 that Shakib Bashir Awivi, a member of its West Bank leadership, was killed in an Israeli airstrike on Gaza City's Rimal neighborhood.
+
+---
+
+### 2026-12-27 03:48:24  #MKT News #Market Themes #The Trump Trade
+
+【Democrat accuses Trump of using Cuba military threat to divert attention】As Trump weighs military action against Cuba, Michigan Democratic senator-elect Abdul El-Sayed accused him of “warlord-style adventurism” aimed at diverting attention from the U.S. cost-of-living crisis, an issue that helped Democrats end Republican control of both chambers of Congress. He said military action would be unnecessary, unjustified and illegal.
+
+---
+
+### 2026-12-27 03:33:34  #國際
+
+芬蘭總統斯圖布：俄羅斯曾想讓烏克蘭變成俄羅斯的，如今烏克蘭已融入歐洲。
+
+---
+
+### 2026-12-27 03:33:21  #國際
+
+芬蘭總統斯圖布：事實是俄羅斯處境不佳。我認為在進攻方面，烏克蘭表現更好。
+
+---
+
+### 2026-12-27 03:29:13  #國際
+
+【哈馬斯證實一名領導層成員在以軍襲擊中死亡】巴勒斯坦伊斯蘭抵抗運動（哈馬斯）當地時間12月26日晚發表宣告，證實該組織在約旦河西岸的領導層成員沙基卜·巴希爾·阿維維在以軍對加沙城裡馬勒社群的空襲中死亡。（央視新聞）
+
+---
+
+### 2026-12-27 03:27:18  #國際
+
+以色列軍方：在黎巴嫩山區襲擊了真主黨軍事部門的一名高階成員。
+
+---
+
+### 2026-12-27 03:22:58  #國際
+
+【湯加首相：期待兩國在多領域取得務實成果】受厄爾尼諾現象影響，南太平洋島國湯加目前正經歷嚴重旱情。湯加首相法卡法努阿日前在接受專訪時讚賞中方支援湯加應對氣候變化，期待中方繼續予以支援，同時期待兩國在經貿往來、多邊合作等領域取得更多務實成果。（央視新聞）
+
+---
+
+### 2026-12-27 03:21:58  #MKT News #Market Regions #Europe & UK #XAUUSD #Impact bullish #EURUSD #Impact bearish #DAX
+
+【Polish military says Russian drone entered Polish airspace】Poland’s military said a Russian drone entered Polish airspace at 7:24 p.m. today. Preliminary findings suggest it was likely disrupted by Ukrainian electronic warfare measures.
 
 ---
 
@@ -8010,257 +8370,5 @@ China's cotton-planted area reached 3.0187 mln hectares in 2026, up 39,500 hecta
 ### 2026-12-25 15:00:01  #公司
 
 【自然資源部：智慧網聯汽車時空資料安全與共享服務入選首批國家標誌性重大應用場景專案】近日，自然資源部申報的智慧網聯汽車時空資料安全防控與共享服務場景，入選首批國家標誌性重大應用場景專案。該專案由中國地圖出版社集團有限公司、中國測繪科學研究院等單位共同組織實施。據介紹，該專案聚焦智慧網聯汽車時空資料安全防控與共享應用，構建自主可控的全過程地理資訊保安防控體系，打造智慧網聯汽車時空資料共享基座，提升對時空資料的安全監管能力，促進時空資料安全可信流通與價值釋放，在嚴守國家地理資訊保安底線的前提下，有效激發產業創新活力，推動測繪地理資訊與智慧網聯汽車產業深度融合、協同發展。下一步，自然資源部將會同有關部門，充分發揮標誌性重大應用場景專案牽引帶動作用，加強統籌協調，強化要素保障，有序推進場景建設和開放，為加快培育發展新質生產力、推動產業高質量發展提供有力支撐。
-
----
-
-### 2026-12-25 14:59:42  #其他
-
-【北京釋出第十六輪擬供商品住宅用地清單】12月25日，北京市規劃和自然資源委員會網站釋出了2026年第十六輪擬供應商品住宅用地清單，涉及昌平區東小口地塊，土地面積約6公頃，建築規模約13萬平方米，擬於近期供應。
-
----
-
-### 2026-12-25 14:57:35  #行業
-
-【河南省AI4S聯盟在鄭州成立】12月24日，河南省人工智慧賦能科學研究（AI4S）聯盟成立大會暨基礎能力共建計劃釋出儀式在鄭州國家超算網際網路核心節點舉行，這標誌著河南省人工智慧與科學研究的深度融合邁出了關鍵一步，為加快實現高水平科技自立自強注入新動能。該聯盟是在省有關單位指導下，由鄭州大學、曙光智算資訊科技（河南）有限公司牽頭成立。聯盟作為省內外高校、科研院所、企業組成的開放性協作組織，旨在搭建政產學研交流合作平臺，加快推動高階算力普惠開放、智慧科研工具廣泛應用、科技成果高效轉化、典型場景挖掘賦能。
-
----
-
-### 2026-12-25 14:55:48  #國際
-
-【俄羅斯按臨時方案恢復克里米亞大橋車輛通行】俄羅斯交通部表示，週五上午，克里米亞大橋依據臨時安排恢復公路通行。車輛、乘客及行李仍須接受強制檢查。允許通行的車型包括乘用車、摩托車、客運麵包車與小型客車。電動車、混合動力車輛、整備質量超過1.5噸的卡車以及部分商用廂式貨車禁止通行。注：烏克蘭無人機與導彈廠商Fire Point Technology在12月早些時候稱，衛星影象顯示俄方近期拆除了大橋兩條鐵路線中的一條，並在原址修建汽車繞行通道。大橋公路段自11月中旬遭遇襲擊後一直處於停運狀態。
-
----
-
-### 2026-12-25 14:55:16  #MKT News #Market Regions #Greater China #600036.SS #Impact bullish
-
-【China Merchants Bank denies customer data leak】China Merchants Bank said online claims that 230 million customer records were being offered for sale on an overseas hacking forum do not match its actual customer data and that no customer information was leaked. The bank said it maintains strict data security controls and reserved the right to pursue legal action over related violations.
-
----
-
-### 2026-12-25 14:53:44  #公司
-
-【咸亨國際等在杭州成立兩家自有資金投資企業】企查查APP顯示，近日，杭州恆越自有資金投資合夥企業（有限合夥）、杭州昭越自有資金投資合夥企業（有限合夥）成立，經營範圍均包含以自有資金從事投資活動。企查查股權穿透顯示，二者皆由咸亨國際全資子公司浙江咸亨新樞科技有限公司等共同出資。
-
----
-
-### 2026-12-25 14:53:17  #公司 #其他
-
-【招商銀行宣告：不存在客戶資訊洩露的情況】25日，招商銀行發表宣告：近日，個別賬號在境外網路平臺釋出有人販賣所謂招行客戶資訊的情況。經核查，網傳資訊與我行真實客戶資訊不符。我行鄭重宣告，不存在客戶資訊洩露的情況。對於相關違法違規行為，我行保留追究相關人員法律責任的權利。我行一直以來高度重視客戶資訊保安，按照國家有關法律和規定，制定了嚴格的客戶資訊管理制度，並配套了相關係統和操作流程確保客戶資訊保安，防範以任何形式洩露客戶資訊的行為。
-
----
-
-### 2026-12-25 14:49:45  #MKT News #Market Regions #Greater China
-
-【Optics Valley launches technology finance 'Greenhouse Plan'】Optics Valley on Dec. 24 released a pilot plan for its technology finance Greenhouse Plan, offering tiered support from lab research through commercialization. The program covers talent support, technology transfer, seed-stage development and growth-stage development. Measures include talent funds and technology talent loans for start-ups; loans backed by insurance to fund pilot production and cover risk; order matching and financial advisory services; investment-loan linkages and loans with warrants; and small-bank syndicates and technology innovation bonds for designated high-potential companies.
-
----
-
-### 2026-12-25 14:49:20  #公司
-
-【北部灣港等在廣西成立新公司，含港口經營業務】企查查APP顯示，近日，防城港恆港碼頭有限公司成立，經營範圍包含：港口經營；建設工程施工；港口貨物裝卸搬運活動等。企查查股權穿透顯示，該公司由北部灣港等共同持股。
-
----
-
-### 2026-12-25 14:49:11  #其他
-
-【光谷釋出科技金融“溫室計劃”】據中國光谷公眾號，12月24日，光谷釋出科技金融“溫室計劃”試點實施方案，將按照科技企業成長規律分層搭建金融溫室，形成從實驗室到產業化的全鏈條護航體系。“溫室計劃”按企業成長規律，分層搭建人才扶持、成果轉化、種苗培育、壯苗成長四類溫室。其中，人才扶持、成果轉化溫室聚焦“科技人才引育難”“科技成果轉化難”等問題。前者聯動人才基金與“科技人才貸”支援人才創業；後者推出“貸款鋪底＋保險兜底”，覆蓋中試資金需求與風險。種苗培育溫室依託“繁星培育工程”，提供訂單撮合、財務顧問，推廣“投貸聯動”“貸款＋認股權”；壯苗成長溫室面向“金種子”“銀種子”企業，推廣“科創小銀團”、科創債。
-
----
-
-### 2026-12-25 14:48:51  #公司 #市場 #觀點
-
-【資金持續湧入，中證紅利ETF招商（515080）連續7日獲淨申購】12月25日，中證紅利ETF招商（515080）逆勢上漲，截止發稿成交額2.38億元。資金流向方面，該基金已連續7天獲得淨申購，近五日淨流入4.8億元，最新規模120億元。基本面來看，成分股多為現金流穩定、盈利韌性較強的成熟企業，分紅持續性突出。政策層面，監管持續引導上市公司提升現金分紅水平，夯實紅利資產長期基礎。訊息面上，紅利指數近期完成常規調樣，最佳化結構，降低單一行業集中度。中信證券指出，紅利策略正從靜態高股息向現金回報與盈利質量延伸，“紅利+風格因子”是底倉首選。中金公司認為優質紅利仍有短中期“底倉”價值，當前約280BP的利差提供配置安全墊。華泰證券建議維持盈利穩健、分紅可持續的紅利底倉，調樣後樣本更偏金融+消費的均衡防禦。國信證券表示，往明年看，海外擾動可能偏多，防禦屬性更強、籌碼更健康的傳統紅利策略或延續相對優勢。東吳證券認為，當市場缺乏主線時，會形成高波交易的主題行情，以及低波交易的紅利行情，短期或仍然維持一手紅利，一手主題（微盤）的啞鈴策略。資料顯示。中證紅利ETF招商（515080）跟蹤中證紅利指數，採用股息率加權、年度調樣，剔除市值與成交額過小標的，要求過去三年連續現金分紅。管理費率僅0.20%/年，成本優勢突出。歷史已連續19次分紅，連續7年年度分紅比例穩定在4%以上，為持有人提供可預期的現金流回報。投資者可借道中證紅利ETF招商（515080）一鍵佈局。
-
----
-
-### 2026-12-25 14:48:30  #公司 #其他
-
-火山引擎：已服務超8成頭部金融機構，MaaS 市佔率穩居行業第一。
-
----
-
-### 2026-12-25 14:45:33  #MKT News #Commodities #Energy #TATAPOWER.NS #Impact mixed
-
-India's government has ordered Tata Power's imported-coal plant in Gujarat to operate at full capacity through May 2027.
-
----
-
-### 2026-12-25 14:45:29  #國際
-
-【普京說烏克蘭和歐洲干預美國選舉】當地時間12月24日，俄羅斯總統普京在接受採訪時談及干預美國大選一事。他表示，儘管歷次美國總統選舉都有針對俄羅斯的指控，但“俄方從未乾預美國大選”，關於這一點，美方調查所謂“通俄門”的委員會也已經證實。普京指出，烏克蘭實際上曾站在民主黨候選人一邊，參與美國總統競選活動，歐洲方面也有過干預——而且他們自己對此也並不避諱。普京還表示，今年11月的美國中期選舉後，民主黨重掌美國國會參、眾兩院，烏克蘭就此“似乎決定活躍起來”，不再回避對一些問題的表態和評價。（CCTV國際時訊）
-
----
-
-### 2026-12-25 14:42:29  #其他
-
-伊拉克總理表示，將在全國各地部署安全部隊。
-
----
-
-### 2026-12-25 14:42:06  #國際
-
-印度政府命令塔塔電力位於古吉拉特邦的進口煤電廠滿負荷執行至2027年5月。
-
----
-
-### 2026-12-25 14:41:52  #國際
-
-【特朗普：過去47年來，伊朗一直在欺壓許多人，包括多位美國總統】當地時間12月24日晚，美國總統特朗普與第一夫人梅拉尼婭在佛羅里達州海湖莊園，透過影片連線的方式向部署在世界各地的美軍官兵致以聖誕節問候，並回答官兵提問。特朗普聲稱，過去47年來，伊朗一直在欺壓許多人，包括多位美國總統。他再次強調，美國絕不會允許伊朗擁有核武器，並稱美方在實現這一目標方面已經取得長足進展。當天稍早前，特朗普在接受記者採訪時表示，美國控制著伊朗的石油、霍爾木茲海峽以及伊朗的一切。“他們最好老實點。如果他們不老實，就存在不了多久了。”（中新社）
-
----
-
-### 2026-12-25 14:41:03  #國際
-
-【特朗普看好潛在共和黨總統候選人約翰 但不滿其對伊態度】唐納德・特朗普週四表示，他看好潛在共和黨總統候選人約翰・麥肯蒂，但二人在伊朗政策上存在嚴重分歧。特朗普稱，他在一通電話中告誡這位前助手：“你必須把你的表態理順。”麥肯蒂曾是特朗普的私人助理，工作包括幫總統拎包。他在近期 “美國轉折點”（Turning Point USA）年會上登臺發言，譴責對伊朗的戰爭，並將自己定位為深受網路活躍保守派年輕男性群體支援的共和黨總統候選人。
-
----
-
-### 2026-12-25 14:39:14  #國際 #原創
-
-【美國前議員質疑：特朗普盯上了古巴的鎳和鈷，想打一場“委內瑞拉式”的戰爭】美國前眾議員瑪喬麗·泰勒·格林周四在社交平臺X上發帖稱：“許多人都在問：我們為何瀕臨對古巴發動攻擊的邊緣？除了我們一貫被灌輸的那些老套說辭，會不會有其他原因？”格林寫道，古巴擁有大量的鎳和鈷，儲量均位居全球第五，這兩種元素是許多可充電電池的關鍵成分，其中包括用於電動汽車和儲能系統的電池。格林還將這些金屬與人工智慧（AI）及資料中心聯絡起來。她問道：“特朗普政府一直在大力支援哪個行業？是人工智慧，是科技行業。”她在帖文中質問，特朗普、魯比奧和赫格塞思是否正準備發動一場“類似於委內瑞拉”的戰爭。格林還批評了美國長期以來的政策，稱華盛頓“一貫孤立古巴並不斷施加制裁”，而非致力於建立貿易聯絡。。她對“透過軍事手段實現解放”的論調嗤之以鼻，並諷刺地寫道：“美國所謂的自由與解放，難道要靠炸彈來實現嗎？”
-
----
-
-### 2026-12-25 14:38:54  #國際
-
-【俄外交部：不會對日本擴充攻擊能力等舉動坐視不理】俄羅斯外交部發言人扎哈羅娃24日說，俄方將密切關注日本方面擴充攻擊能力、與北約等域外勢力加強軍事政治合作、圖謀修改和平憲法等一系列舉動，且俄方不會在戰略規劃中對相關舉動坐視不理。（新華社）
-
----
-
-### 2026-12-25 14:38:30  #市場 #其他 #焦點
-
-【滬深300ETF華夏大幅放量】滬深300ETF華夏（510330）近10分鐘成交額超17億，當前成交額為30.87億元，較上一交易日全天放量超440%。
-
----
-
-### 2026-12-25 14:37:49  #MKT News #Market Regions #Greater China #688611.SS #Impact bearish #603097.SS #000533.SZ
-
-China A-share grid equipment stocks weakened, with Wangbian Electric hitting its 10% limit down and Hangzhou Kelin falling more than 10%. Jiangsu Huachen, Shun Na Co., Zhongchao Holdings, Hualing Cable and Baili Electric also declined.
-
----
-
-### 2026-12-25 14:37:43  #公司 #市場
-
-【水產板塊大幅調整，好當家跌停】水產板塊大幅調整，好當家跌停，東方海洋、獐子島、佳沃食品、天馬科技、中水漁業、大湖股份等跟跌。
-
----
-
-### 2026-12-25 14:37:17  #其他
-
-【12月25日：“農產品批發價格200指數”比昨天上升0.18個點】據農業農村部監測，12月25日“農產品批發價格200指數”為120.16，比昨天上升0.18個點，“菜籃子”產品批發價格指數為121.18，比昨天上升0.20個點。截至今日14:00時，全國農產品批發市場豬肉平均價格為15.33元/公斤，比昨天下降0.4%；牛肉76.00元/公斤，比昨天上升0.1%；羊肉68.89元/公斤，與昨天持平；雞蛋9.14元/公斤，比昨天上升1.0%；白條雞17.18元/公斤，比昨天上升0.4%。重點監測的28種蔬菜平均價格為4.89元/公斤，比昨天上升0.6%；重點監測的6種水果平均價格為6.98元/公斤，比昨天上升0.6%。鯽魚18.81元/公斤，比昨天上升0.4%；鯉魚13.54元/公斤，比昨天上升3.2%；白鰱魚10.34元/公斤，比昨天上升1.0%；大帶魚43.26元/公斤，比昨天下降1.6%。今日，國內鮮活農產品批發市場重點監測的46個品種中，與昨天相比價格升幅前五名的是鯉魚、油菜、茄子、白蘿蔔和土豆，幅度分別為3.2%、2.9%、2.9%、2.5%和2.3%；價格降幅前五名的是胡蘿蔔、南瓜、大帶魚、大黃花魚和蔥頭，幅度分別為2.2%、1.9%、1.6%、1.3%和1.2%。
-
----
-
-### 2026-12-25 14:37:06  #公司 #市場
-
-【電網裝置板塊震盪走弱，望變電氣跌停】電網裝置板塊震盪走弱，望變電氣跌停，杭州柯林跌超10%，江蘇華辰、順鈉股份、中超控股、華菱線纜、百利電氣等跟跌。
-
----
-
-### 2026-12-25 14:36:47  #央行 #美聯儲
-
-【法興預計美國2027年上半年核心通脹大機率維持在3%附近】法興銀行分析師表示，預計美國2027年上半年核心通脹大機率維持在3%附近，這提升了美聯儲2027年1月之後繼續加息的可能性。
-
----
-
-### 2026-12-25 14:36:40  #MKT News
-
-Russia said the Crimean Bridge began operating this morning under a temporary traffic plan.
-
----
-
-### 2026-12-25 14:36:27  #行業 #其他
-
-【以場景開放牽引技術迭代 四川省人工智慧產業應用場景釋出對接大會（綿陽）舉行】12月24日，四川省人工智慧產業應用場景釋出對接大會（綿陽）舉行。大會以“智賦千行百業 鏈聚科技綿陽”為主題，彙集全省的場景需求、技術供給、金融資本和應用主體，透過搭建優質資源供需對接平臺，以場景開放牽引技術迭代，以鏈式集聚壯大產業生態。會上，全省人工智慧產業應用場景需求和技術（產品）供給清單、綿陽第一批人工智慧標誌性應用場景和第三批人工智慧應用場景技術需求清單相繼釋出。其中，四川省人工智慧辦公室圍繞“人工智慧+”一號創新工程，順著算力、資料集和語料庫、基礎硬體（晶片、感測器等）、大模型、智慧終端（機器人、低空智慧產品、腦機介面產品等）、AI應用6條子鏈，梳理形成兩份清單。應用場景需求清單中，共有119項場景，覆蓋全省13個地市、17個“人工智慧+”領域。與之對應的技術（產品）供給清單共219個，構成覆蓋算力、硬體、大模型、終端、應用的完整供給網。
-
----
-
-### 2026-12-25 14:36:03  #公司
-
-【成都酒業集團戰略釋出 2030年建成世界酒類全產業鏈綜合運營商】12月24日下午，“聚千釀·成永珍”成都酒業集團戰略釋出大會在邛崍中國酒業夢工場舉行，行業專家、產區企業、金融機構、高校代表出席。會上，成都酒業集團釋出未來五年發展戰略，明確做產區全產業鏈的運營者、做產區生態的組織者，到2030年前後把邛崍產區建成世界級多元美酒產業高地，並舉行品牌煥新啟航儀式。
-
----
-
-### 2026-12-25 14:34:49  #其他
-
-【計劃增開臨客列車122.5對，長三角鐵路元旦假期運輸方案出臺】長三角鐵路2027年元旦假期運輸期限自2026年12月31日起至2027年1月4日止，共計5天。期間，長三角鐵路預計傳送旅客超1650萬人次，日均傳送旅客超330萬人次；元旦當天，旅客傳送量有望達385萬人次，為此次假期運輸最高峰日。（上鐵集團）
-
----
-
-### 2026-12-25 14:34:30  #MKT News #Market Regions #Greater China #588060.SS
-
-【Guangfa STAR 50 ETF Sees Turnover Surge】The Guangfa STAR 50 ETF (588060) traded more than 2 bln yuan in the past five minutes. Turnover stands at 5.96 bln yuan, up more than 740% from the previous session.
-
----
-
-### 2026-12-25 14:34:03  #公司 #其他
-
-【璦爾博士回應“工作人員發表不當言論”】12月25日，璦爾博士釋出關於工作人員不當言論的處理結果通報。
-
----
-
-### 2026-12-25 14:34:01  #公司
-
-【衝刺量產，小鵬機器人加碼人才佈局，2027年研發團隊預計破千人】從多方獨立信源處獲悉，小鵬副總裁顧捷不再擔任動力總成中心負責人，將100%全職投入機器人業務，負責機器人整體硬體體系的建設和量產落地。據悉，小鵬機器人最近招攬了兩名核心人才。一位此前獲中國科學院大學博士學位，曾在阿里達摩院工作，目前擔任小鵬技術產品總監，負責小鵬具身智慧技術產品管理與拆解。另一位是機器人演算法領域資深研究科學家，此前獲新加坡南洋理工大學博士學位，曾在上海人工智慧實驗室工作，目前負責小鵬機器人System2 高階決策模型與智慧體系統的產研工作。（21財經）
-
----
-
-### 2026-12-25 14:33:37  #公司 #其他
-
-【伊利疑似官宣羊年代言人楊超越】近日，伊利官方賬號釋出了一張海報顯示，“急急急！馬年有天選代言人，羊年還能怎麼超越？”。同時，伊利還配文稱“馬年伊利有天選代言人，羊年還能怎麼超越？”多位網友透過文案中的“羊”“超越”等詞語猜測，伊利將官宣楊超越為羊年新代言人。
-
----
-
-### 2026-12-25 14:33:23  #市場 #其他 #焦點
-
-【科創50ETF廣發今日爆量】科創50ETF廣發（588060）近5分鐘成交額超20億元，當前成交額為59.6億，較上一交易日放量超740%，漲跌幅為-1.62%。
-
----
-
-### 2026-12-25 14:32:40  #國際
-
-俄羅斯方面訊息：克里米亞大橋汽車通行部分恢復。
-
----
-
-### 2026-12-25 14:31:50  #MKT News #Market Regions #Japan & APAC #Nikkei 225 #Impact bearish
-
-Japan's Nikkei index fell 370.35 points, or 0.61%, to close at 60,245.04 on Friday, Dec. 25.
-
----
-
-### 2026-12-25 14:31:27  #MKT News #Market Regions #Japan & APAC #Nikkei 225 #Impact bearish
-
-Japan's Nikkei Index fell 370.35 points, or 0.61%, to 60,245.04 at Friday's close on Dec. 25.
-
----
-
-### 2026-12-25 14:31:06  #市場
-
-【日經225指數收跌0.61%】日經225指數收跌0.61%，報60245.04點。韓國股市休市。
-
----
-
-### 2026-12-25 14:29:59  #公司
-
-【科順股份等在重慶成立新材料公司】企查查APP顯示，近日，重慶科美鑫新材料有限公司成立，經營範圍包含：新型建築材料製造（不含危險化學品）；塑膠製品銷售；塑膠製品製造。企查查股權穿透顯示，該公司由科順股份等共同持股。
-
----
-
-### 2026-12-25 14:28:06  #其他
-
-【中國工程院院士姜衛平已任武漢大學學術委員會主任】據武漢大學新聞網訊息，12月23日，2026武漢大學計算機學科建設委員會年會舉行。中國科學院院士、武漢大學計算機學科建設委員會主任委員、清華大學教授胡事民，中國科學院院士王懷民、呂建、錢德沛，中國工程院院士孫凝暉，委員會委員馬建峰、過敏意、張健、金芝、周昆，武漢大學黨委書記朱孔軍、副校長龔威，校長助理、校學術委員會主任、中國工程院院士姜衛平出席會議。上述訊息顯示，中國工程院院士姜衛平已經出任武漢大學學術委員會主任。
-
----
-
-### 2026-12-25 14:25:49  #公司 #市場 #焦點 #A股
-
-【瑞芯微午後跌停】12月25日午後，AI晶片龍頭瑞芯微盤中跌停，截至發稿，該股報213.21元/股，成交額48.8億元，最新市值為903億元。
-
----
-
-### 2026-12-25 14:23:26  #MKT News
-
-【Russia says it foiled SBU plot to attack senior military officer in Moscow】Russia’s FSB said on Dec. 25 it had foiled an SBU plot to target a senior Russian military officer in Moscow. Suspects planned to remotely detonate from Ukraine a car bomb brought from Perm and parked near a military residential complex. The powerful homemade device was disguised as a portable charging station. Two alleged SBU agents and three Russian nationals accused of providing government-services account details to obtain SIM cards were detained.
 
 ---
