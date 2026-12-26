@@ -1,7 +1,37 @@
 {
   "date": "2026-12-26",
-  "count": 160,
+  "count": 163,
   "items": [
+    {
+      "id": "5303480",
+      "time": "2026-12-26 09:38:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "【A股定增一覽：3家公司披露定增進展】Wind資料顯示，12月26日，A股共3家公司釋出定增相關公告。其中2家公司披露股票定增預案，1家定增預案獲交易所透過。"
+    },
+    {
+      "id": "5303479",
+      "time": "2026-12-26 09:38:47",
+      "tags": [
+        "公司"
+      ],
+      "text": "【A股股票回購一覽：39家公司披露回購進展】Wind資料顯示，12月26日，39家公司共釋出39個股票回購相關進展。其中，2家公司股東提議回購公司股份，6家公司首次披露股票回購預案，5家公司回購方案獲股東大會透過，19家公司披露股票回購實施進展，7家公司回購方案已實施完畢。"
+    },
+    {
+      "id": "mkt:01a2afff-ebe3-7dd3-b295-fafa507ccf2b",
+      "time": "2026-12-26 09:38:34",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Market Regions",
+        "Greater China",
+        "001379.SZ",
+        "Impact bullish"
+      ],
+      "text": "【Tengda Technology to raise prices for 316 products】Shandong Tengda Fasteners Technology Co. will raise prices for 316 products from Dec. 26, citing raw material costs and market conditions. The increase will also take effect on its Tengda Yougou online procurement platform."
+    },
     {
       "id": "5303478",
       "time": "2026-12-26 09:36:18",
