@@ -1,7 +1,30 @@
 {
   "date": "2026-12-27",
-  "count": 59,
+  "count": 61,
   "items": [
+    {
+      "id": "5303782",
+      "time": "2026-12-27 03:22:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "【湯加首相：期待兩國在多領域取得務實成果】受厄爾尼諾現象影響，南太平洋島國湯加目前正經歷嚴重旱情。湯加首相法卡法努阿日前在接受專訪時讚賞中方支援湯加應對氣候變化，期待中方繼續予以支援，同時期待兩國在經貿往來、多邊合作等領域取得更多務實成果。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2b3cd-805e-7dd3-b29a-8a8c0501a86c",
+      "time": "2026-12-27 03:21:58",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "XAUUSD",
+        "Impact bullish",
+        "EURUSD",
+        "Impact bearish",
+        "DAX"
+      ],
+      "text": "【Polish military says Russian drone entered Polish airspace】Poland’s military said a Russian drone entered Polish airspace at 7:24 p.m. today. Preliminary findings suggest it was likely disrupted by Ukrainian electronic warfare measures."
+    },
     {
       "id": "5303781",
       "time": "2026-12-27 03:19:27",
