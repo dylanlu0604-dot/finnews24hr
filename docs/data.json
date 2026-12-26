@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-26 16:43:44",
+  "updated": "2026-12-26 16:47:34",
   "count": 8719,
   "items": [
+    {
+      "id": "5303616",
+      "time": "2026-12-26 16:44:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱一艘油輪在霍爾木茲海峽以東海域起火】當地時間26日，伊朗軍隊海軍表示，當天清晨，一艘油輪在霍爾木茲海峽以東海域觸雷起火。該油輪此前曾無視警告及既定規則，擅自進入了霍爾木茲海峽以東的限制區域。伊朗軍隊海軍強調，油輪船東必須遵守霍爾木茲海峽的通行規則及相關規程，任何試圖破壞該航道安全的行為，都將導致無法挽回的後果。"
+    },
     {
       "id": "5303615",
       "time": "2026-12-26 16:40:16",
@@ -77439,18 +77447,6 @@
         "其他"
       ],
       "text": "【國家級物流大資料平臺“物流有數”釋出】12月19日，在以“數聯物流網、智匯產業鏈”為主題的中國數聯第二屆科技創新暨生態夥伴大會上，國家級物流大資料平臺“物流有數”正式釋出。作為物流供應鏈行業國家資料公共基礎設施，平臺承擔國家物流一張網的資料聯接中樞和標準規範介面職能，推動公共資料資源開發利用。平臺打通區域、行業和物流樞紐間的資訊共享堵點，支援各類經營主體資料互聯對接，提供靈活便捷的入口、互動和聯接方式，提供基礎、通用和垂類公共服務。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a28d7b-d348-7449-ba10-2f19b526dcaa",
-      "time": "2026-12-19 16:47:12",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "000100.SZ",
-        "Impact bullish"
-      ],
-      "text": "【TCL says AI applications generated more than 2.5 bln yuan in cumulative benefits over three years; deployed more than 10,000 AI agents】TCL said on Dec. 18 that it had deployed more than 10,000 AI agents, with AI penetration across end-to-end processes above 30%, trained about 2,000 AI professionals and token usage in 2026 set to exceed 140 tln. AI applications generated more than 2.5 bln yuan in cumulative benefits from 2023 to 2025; full-year 2026 benefits are expected to reach 2 bln yuan."
     }
   ]
 }
