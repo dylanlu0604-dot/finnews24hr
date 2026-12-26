@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-27 04:17:28",
-  "count": 8701,
+  "updated": "2026-12-27 04:21:15",
+  "count": 8696,
   "items": [
+    {
+      "id": "5303792",
+      "time": "2026-12-27 04:18:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國佛羅里達州一公寓發生兇殺事件致4死3傷】美國佛羅里達州聖彼得斯堡市一公寓內12月26日發生兇殺事件，造成4人死亡和包括嫌疑人在內的3人受傷。（央視新聞）"
+    },
     {
       "id": "5303791",
       "time": "2026-12-27 04:16:04",
@@ -77157,54 +77165,6 @@
         "MKT News"
       ],
       "text": "Saudi broadcaster Al Hadath reported that Israeli police used water cannon and stun grenades to disperse protesters blocking Tel Aviv’s Ayalon Highway. Six police officers were injured."
-    },
-    {
-      "id": "mkt:01a28ff6-bc78-7449-ba13-7ff61317cc14",
-      "time": "2026-12-20 04:20:41",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "UAE President congratulated Eisenkot on becoming Israel’s new prime minister during a phone call, the Emirates News Agency reported."
-    },
-    {
-      "id": "5291857",
-      "time": "2026-12-20 04:19:35",
-      "tags": [
-        "國際"
-      ],
-      "text": "阿聯酋總統祝賀艾森科特出任以色列新任總理。"
-    },
-    {
-      "id": "5291856",
-      "time": "2026-12-20 04:18:39",
-      "tags": [
-        "國際"
-      ],
-      "text": "阿聯酋總統與以色列總理在電話中討論雙邊關係。"
-    },
-    {
-      "id": "mkt:01a28ff4-bd47-7449-ba13-71baa3032a06",
-      "time": "2026-12-20 04:18:30",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "The UAE president and Israeli prime minister discussed bilateral ties in a phone call, the UAE state news agency reported."
-    },
-    {
-      "id": "mkt:01a28ff4-5279-7449-ba13-6983bc1c60ba",
-      "time": "2026-12-20 04:18:03",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "UAE President speaks by phone with Israel’s new Prime Minister Eisenkot, the Emirates News Agency reports."
-    },
-    {
-      "id": "5291855",
-      "time": "2026-12-20 04:17:52",
-      "tags": [
-        "國際"
-      ],
-      "text": "阿聯酋總統與以色列新任總理艾森科特通電話。"
     }
   ]
 }
