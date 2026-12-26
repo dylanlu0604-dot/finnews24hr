@@ -1,7 +1,15 @@
 {
   "date": "2026-12-26",
-  "count": 335,
+  "count": 336,
   "items": [
+    {
+      "id": "mkt:01a2b16c-a168-7dd3-b297-80f572485951",
+      "time": "2026-12-26 16:16:55",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Drone strike in southeastern Sudan kills 7, injures more than 50】A drone strike on a displacement camp in Sudan’s Blue Nile state on Dec. 25 killed seven civilians and injured more than 50, the Sudan Human Rights Monitor said on Dec. 26. The group accused the Rapid Support Forces of carrying out the attack, saying the camp housed civilians fleeing the conflict and was not a military target. The RSF did not immediately respond."
+    },
     {
       "id": "mkt:01a2b169-2136-7dd3-b297-7f7a0a0d5680",
       "time": "2026-12-26 16:13:06",
