@@ -1,7 +1,26 @@
 {
   "date": "2026-12-26",
-  "count": 317,
+  "count": 319,
   "items": [
+    {
+      "id": "mkt:01a2b15b-354c-7dd3-b297-4a5852f0e538",
+      "time": "2026-12-26 15:57:54",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "【Houthis say airstrikes hit multiple areas in Yemen, killing two and injuring 14】Yemen’s Houthi movement said airstrikes on June 26 hit the ports of Salif and Ras Issa in Hodeidah province, a power station east of Amran city, a residential area in Taiz province’s Sara district and Zayed Park on Sabir Mountain. Two people were killed and 14 injured, it said."
+    },
+    {
+      "id": "5303600",
+      "time": "2026-12-26 15:56:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【河北可再生能源併網裝機容量超1.65億千瓦】近年來，河北省有序佈局風電、光伏發電和生物質發電等可再生能源專案，擴大抽水蓄能電站、新型儲能電站建設力度並持續完善電網骨幹網架，促進可再生能源裝機容量穩健增長，助力經濟綠色低碳發展。據介紹，截至2026年10月，河北省可再生能源併網裝機容量達16586.5萬千瓦，佔電力總裝機容量的73.4%。（新華社）"
+    },
     {
       "id": "mkt:01a2b156-9e51-7dd3-b297-414b78579e7d",
       "time": "2026-12-26 15:52:53",
