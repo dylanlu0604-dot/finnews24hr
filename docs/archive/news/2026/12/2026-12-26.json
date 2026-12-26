@@ -1,7 +1,27 @@
 {
   "date": "2026-12-26",
-  "count": 336,
+  "count": 338,
   "items": [
+    {
+      "id": "5303611",
+      "time": "2026-12-26 16:20:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "據報道，過去數小時內，約20架美國空軍加油機已從各基地被部署至佛羅里達州。"
+    },
+    {
+      "id": "mkt:01a2b16d-c58b-7dd3-b297-89bac159f777",
+      "time": "2026-12-26 16:18:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bullish"
+      ],
+      "text": "【Japan to raise host-nation support for U.S. forces by more than 50%】Japan will increase spending on U.S. forces stationed in the country, a concession to the Trump administration, which had pressed Tokyo to pay more or risk a U.S. troop withdrawal, the New York Times reported. The government said on the 25th it would raise host-nation support by more than 50% over the next five years to $10.25 billion and help fund a new headquarters for U.S. Forces Japan."
+    },
     {
       "id": "mkt:01a2b16c-a168-7dd3-b297-80f572485951",
       "time": "2026-12-26 16:16:55",

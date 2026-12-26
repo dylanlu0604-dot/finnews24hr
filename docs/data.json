@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-26 16:17:36",
-  "count": 8726,
+  "updated": "2026-12-26 16:21:16",
+  "count": 8725,
   "items": [
+    {
+      "id": "5303611",
+      "time": "2026-12-26 16:20:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "據報道，過去數小時內，約20架美國空軍加油機已從各基地被部署至佛羅里達州。"
+    },
+    {
+      "id": "mkt:01a2b16d-c58b-7dd3-b297-89bac159f777",
+      "time": "2026-12-26 16:18:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bullish"
+      ],
+      "text": "【Japan to raise host-nation support for U.S. forces by more than 50%】Japan will increase spending on U.S. forces stationed in the country, a concession to the Trump administration, which had pressed Tokyo to pay more or risk a U.S. troop withdrawal, the New York Times reported. The government said on the 25th it would raise host-nation support by more than 50% over the next five years to $10.25 billion and help fund a new headquarters for U.S. Forces Japan."
+    },
     {
       "id": "mkt:01a2b16c-a168-7dd3-b297-80f572485951",
       "time": "2026-12-26 16:16:55",
@@ -77488,33 +77508,6 @@
         "其他"
       ],
       "text": "【澳門特區政府公佈2026年度授勳名單】澳門特區政府19日公佈2026年度授勳名單，表彰相關人士、實體在個人成就、社會貢獻或服務澳門特區方面的傑出表現。 賀定一獲授予金蓮花榮譽勳章，司徒民正、鄺子軒、澳門工會聯合總會、澳門婦女聯合總會獲授予銀蓮花榮譽勳章。】澳門發展及質量研究所獲授予專業功績勳章，澳門生產力暨科技轉移中心、澳門啤酒獲授予工商功績勳章，費狄龍、天巢法國餐廳、譽瓏軒獲授予旅遊功績勳章，尹一橋、張國祥、李寶田、勞校中學獲授予教育功績勳章，陸波、林廣志獲授予文化功績勳章，衛生局社群醫療衛生範疇團隊獲授予仁愛功績勳章，宋子君、蘇楚雯、方文浩、方文慧、第二十屆亞洲運動會空手道男子團體型隊伍獲授予體育功績勳章。】李棟樑、審計署審計局審計二廳獲授予勞績獎章，澳門婦聯青年協會、澳門中華學生聯合總會、澳門工人武術健身會獲授予社會服務獎章。傑出服務獎章分為英勇獎章、勞績獎章和社會服務獎章，是用以表揚在執行職務、參與應對公共事件或社會服務方面有突出表現的人士或實體。 另有多人和多個團隊獲得獎狀。 2026年度勳章、獎章和獎狀的頒授儀式，將於2027年1月22日於澳門文化中心綜合劇院舉行。（新華社）"
-    },
-    {
-      "id": "5291600",
-      "time": "2026-12-19 16:18:41",
-      "tags": [
-        "國際"
-      ],
-      "text": "【日本關西經濟界代表團明起訪華】據新加坡《聯合早報》網站12月19日援引日本共同社報道，日本關西經濟界代表團明起訪問北京。據報道，日本關西經濟聯合會（關經聯）、大阪商工會議所（大商）等關西經濟界將派遣代表團，於12月20日至22日訪問北京。報道稱，在中日關係冷卻的背景下，日本經濟界正試圖在政治之外尋找展開對話的突破口。報道說，訪華團規模約80人，由關經聯會長松本正義（住友電工董事長）和大商主席鳥井信吾（三得利控股副董事長）共同擔任團長。關西經濟同友會以及京都、神戶的商工會議所高層也計劃參加。（參考訊息）"
-    },
-    {
-      "id": "mkt:01a28d61-6458-7449-ba10-0311c6f1a41d",
-      "time": "2026-12-19 16:18:19",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "Japan & APAC"
-      ],
-      "text": "【Japanese business delegation to visit China from Dec. 20】KYODO reported that an approximately 80-member delegation of Kansai business leaders will visit Beijing from Dec. 20-22, seeking dialogue outside politics amid strained China-Japan ties. The delegation will be co-led by Kansai Economic Federation Chairman Masayoshi Matsumoto, who also chairs Sumitomo Electric, and Osaka Chamber of Commerce and Industry Chairman Shingo Torii, vice chairman of Suntory Holdings."
-    },
-    {
-      "id": "5291599",
-      "time": "2026-12-19 16:18:10",
-      "tags": [
-        "其他"
-      ],
-      "text": "【金融監管總局黨委書記、局長丁向群帶隊赴山東調研】12月17日至18日，金融監管總局黨委書記、局長丁向群帶隊赴山東，調研指導防範和打擊非法金融活動總體戰工作，瞭解相關進展，明確下一步要求。期間，主持召開部分派出機構主要負責同志座談會，圍繞貫徹落實中央經濟工作會議以及全國金融系統工作會議精神，謀劃明年防風險、強監管、促高質量發展重點工作，聽取意見建議。"
     }
   ]
 }
