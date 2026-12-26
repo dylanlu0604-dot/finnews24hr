@@ -1,7 +1,34 @@
 {
   "date": "2026-12-26",
-  "count": 498,
+  "count": 500,
   "items": [
+    {
+      "id": "mkt:01a2b2d4-164a-7dd3-b299-bebf4d6bd723",
+      "time": "2026-12-26 22:49:32",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Chip Wars",
+        "Nasdaq100",
+        "Impact bullish"
+      ],
+      "text": "【Cathie Wood says AI revolution is just beginning, chip shortages to persist】ARK Invest founder Cathie Wood said the AI revolution is in its early stages and chip shortages could persist for a considerable time. Unlike the late-1990s telecom bubble, which ended in excess infrastructure capacity, the current AI cycle is constrained by a shortage of computing power, she said. Wood expects the market to begin differentiating between winners and losers in 2027, which she said could continue to favor active fund managers over the coming years."
+    },
+    {
+      "id": "mkt:01a2b2d0-ec9b-7dd3-b299-b7c4054b4743",
+      "time": "2026-12-26 22:46:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "GBPUSD",
+        "Impact bullish",
+        "DAX",
+        "Impact bearish"
+      ],
+      "text": "【CEBR: UK economy could overtake struggling Germany by 2044】The UK is on track to become Europe’s largest economy by 2044, the Centre for Economics and Business Research (CEBR) forecasts, which would mark the first time in more than a century. Germany is grappling with an ageing population and factory closures. CEBR expects German GDP to grow 1% in 2026, versus 1.4% in the UK. The forecast overtake reflects Germany’s challenges more than any particular UK advantage, CEBR analyst Dan Smith said. Both economies are expected to grow faster in 2026 than in 2025 despite the impact of the Middle East energy shock. Germany’s growth is expected to be driven mainly by debt-funded increases in public spending on defense and infrastructure, while UK growth is supported by private-sector services activity, particularly AI investment. CEBR also expects India to overtake both countries and become the world’s third-largest economy within five years."
+    },
     {
       "id": "5303718",
       "time": "2026-12-26 22:45:33",
