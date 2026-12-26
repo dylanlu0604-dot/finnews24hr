@@ -1,7 +1,1269 @@
 {
   "date": "2026-12-26",
-  "count": 345,
+  "count": 490,
   "items": [
+    {
+      "id": "mkt:01a2b2c1-fdd5-7dd3-b299-a0d445ecbcb1",
+      "time": "2026-12-26 22:29:47",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Stampede in Nigeria kills at least 20】At least 20 people were killed and several injured in a stampede at a gift distribution event in Bauchi State on Dec. 26, the state governor said."
+    },
+    {
+      "id": "5303711",
+      "time": "2026-12-26 22:28:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "【奈及利亞發生踩踏事件造成至少20人死亡】奈及利亞包奇州州長12月26日表示，當天在包奇州舉行的一場禮物分發活動上發生踩踏事件，造成至少20人死亡，多人受傷。這是奈及利亞兩天內發生的第二起致命踩踏事件。此前在12月25日，南部城市卡拉巴也發生一起類似事件，造成19人死亡、12人受傷。據瞭解，當地民眾因聽到分發大米的錯誤資訊後聚集在一起，最終引發踩踏。（央視新聞）"
+    },
+    {
+      "id": "5303710",
+      "time": "2026-12-26 22:24:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特方面表示，墜落導彈碎片對民用設施造成的損壞有限。"
+    },
+    {
+      "id": "mkt:01a2b2bb-fcc9-7dd3-b299-9da673cb6b58",
+      "time": "2026-12-26 22:23:13",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Saudi Civil Defense said debris from an intercepted cruise missile fell in the Riyadh region, killing two women and injuring 24 people."
+    },
+    {
+      "id": "5303709",
+      "time": "2026-12-26 22:22:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特民防部門稱，被攔截的巡航導彈碎片落入利雅得地區，造成兩名女性死亡，24人受傷。"
+    },
+    {
+      "id": "5303708",
+      "time": "2026-12-26 22:22:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "巴勒斯坦官員稱，以色列對加沙的空襲造成8人死亡。"
+    },
+    {
+      "id": "5303707",
+      "time": "2026-12-26 22:20:03",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "【胡塞武裝打擊沙特電站和雷達設施】葉門胡塞武裝26日說，該組織打擊了沙烏地阿拉伯首都利雅得的兩座電站及沙特西南部的一處雷達設施。胡塞武裝軍事發言人葉海亞·薩雷亞當天透過該組織控制的馬西拉電視臺發表宣告稱，打擊造成利雅得8號電站“嚴重受損”，5號電站起火。針對沙特西南部阿西爾地區海米斯穆謝特一處雷達設施的打擊造成該設施“停止執行”。宣告稱，上述襲擊是為了回應沙特對葉門電站發動的空襲，以及沙特空襲造成的葉門平民傷亡。胡塞武裝將不斷升級軍事行動，直至沙特停止空襲並解除對胡塞武裝控制區的封鎖。（新華社）"
+    },
+    {
+      "id": "5303706",
+      "time": "2026-12-26 22:18:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外長阿拉格齊：在與伊拉克外長通話時，我重申了伊朗的一貫立場：伊拉克內部的分歧必須透過和平對話解決，並以伊拉克人民的利益為指導。伊朗隨時準備大力支援這一程序，以期找到永久性解決方案。"
+    },
+    {
+      "id": "mkt:01a2b2b5-71b2-7dd3-b299-96db3b10b655",
+      "time": "2026-12-26 22:16:04",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraq’s intelligence service reaffirmed its commitment to countering threats against the prime minister and state institutions."
+    },
+    {
+      "id": "5303705",
+      "time": "2026-12-26 22:14:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克情報部門重申，將致力於打擊針對總理和國家機構的威脅。"
+    },
+    {
+      "id": "5303704",
+      "time": "2026-12-26 22:12:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門政府稱，胡塞武裝無人機襲擊塔伊茲省一所學校，造成7人死亡、60人受傷。"
+    },
+    {
+      "id": "5303703",
+      "time": "2026-12-26 22:11:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊拉克外交部長：伊拉克政府致力於避免局勢升級和流血衝突。"
+    },
+    {
+      "id": "5303702",
+      "time": "2026-12-26 22:10:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克國家安全域性：國家絕不會妥協、受勒索或退讓；任何選擇挑戰法律的人，都必須承擔相應後果。我們的部隊已做好充分準備，以履行其國家職責。"
+    },
+    {
+      "id": "mkt:01a2b2b0-02f9-7dd3-b299-8fbf14f2a498",
+      "time": "2026-12-26 22:10:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraq's foreign minister: We want to avoid escalation and bloodshed."
+    },
+    {
+      "id": "mkt:01a2b2af-da6e-7dd3-b299-83497a3bd3ca",
+      "time": "2026-12-26 22:09:58",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Iraq’s foreign minister received a call from his Iranian counterpart, the Iraqi state news agency reported."
+    },
+    {
+      "id": "5303701",
+      "time": "2026-12-26 22:09:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克國家安全域性：凡威脅安全者，絕無豁免權；凡煽動混亂者，絕無庇護所；凡襲擊機構者，絕不寬貸。若有人以為憑藉武器或影響力便可享有豁免權，那就打錯算盤了。"
+    },
+    {
+      "id": "5303700",
+      "time": "2026-12-26 22:08:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克武裝部隊總司令辦公室：伊拉克人民的安全是一條不可逾越的紅線，絕不容妥協，也絕不可掉以輕心。加強情報蒐集與實地行動，密切監控各類安全威脅。我們將堅決打擊任何企圖破壞安全或製造混亂的勢力。"
+    },
+    {
+      "id": "5303699",
+      "time": "2026-12-26 22:03:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "土耳其釋放了在基金調查中被拘的前Takasbank執行長。"
+    },
+    {
+      "id": "5303698",
+      "time": "2026-12-26 21:52:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗議會國家安全和外交政策委員會主席易卜拉欣·阿齊茲與伊拉克對口委員會主席通電話。"
+    },
+    {
+      "id": "5303697",
+      "time": "2026-12-26 21:50:25",
+      "tags": [
+        "公司"
+      ],
+      "text": "【東方航天港集團與中國航天基金會簽署戰略合作協議】12月26日，東方航天港集團與中國航天基金會舉行戰略合作協議簽署儀式。根據協議，雙方將共同打造集航天科普教育、航天文化展示、青少年研學、商業航天交流及國際合作於一體的綜合性航天文化交流平臺，為商業航天產業生態建設和文旅產業發展賦能。"
+    },
+    {
+      "id": "5303696",
+      "time": "2026-12-26 21:47:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外交部長阿拉格齊呼籲在伊拉克保持冷靜、穩定和國家凝聚力，敦促各團體保持克制，避免分歧升級。"
+    },
+    {
+      "id": "mkt:01a2b298-c794-7dd3-b299-7fae825e4f49",
+      "time": "2026-12-26 21:44:46",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "KPMG International approved a financing plan to support KPMG Australia."
+    },
+    {
+      "id": "mkt:01a2b296-7d15-7dd3-b299-7645ebef1b52",
+      "time": "2026-12-26 21:42:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian Foreign Minister Araghchi urged all Iraqi parties to show restraint and pursue peaceful dialogue, saying Iran was ready to help build consensus."
+    },
+    {
+      "id": "mkt:01a2b295-f058-7dd3-b299-6f26589e7979",
+      "time": "2026-12-26 21:41:40",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian Foreign Minister Araghchi voiced concern over recent developments in Iraq and stressed the need to preserve calm, stability and national cohesion."
+    },
+    {
+      "id": "mkt:01a2b295-860b-7dd3-b299-648d09356115",
+      "time": "2026-12-26 21:41:13",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran's foreign minister spoke by phone with Iraq's foreign minister, IRNA reports."
+    },
+    {
+      "id": "mkt:01a2b294-c865-7dd3-b299-5bbb88ca45e9",
+      "time": "2026-12-26 21:40:24",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "The Daily Telegraph: The UK economy is expected to overtake Germany by 2044, reclaiming the top spot in Europe."
+    },
+    {
+      "id": "5303695",
+      "time": "2026-12-26 21:38:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "【俄媒稱約20架美國軍機向佛羅里達州集結】今日俄羅斯通訊社26日援引公開飛行資料包道稱，當天，大約20架美國空軍飛機從美國多座基地抵達佛羅里達州。該州與古巴的最近距離約150公里。報道稱，約20架不同型號軍機於25日夜間開始飛往佛羅里達州，包括KC-135“同溫層”加油機、KC-46A“飛馬”加油機和C-17“環球霸王”III運輸機等。報道稱，這些軍機分別從美國加利福尼亞州、華盛頓州、緬因州、新澤西州和堪薩斯州起飛。雷達資訊還顯示，一架波音E－3B“哨兵”預警機被發現在亞拉巴馬州上空消失，隨後又出現在佛羅里達州上空。飛行資料還顯示，一架C-17“環球霸王”III運輸機從德國拉姆施泰因空軍基地起飛，飛往美國南部，隨後在南卡羅來納州上空從雷達上消失。（新華社）"
+    },
+    {
+      "id": "mkt:01a2b292-6c2b-7dd3-b299-50f0c369f133",
+      "time": "2026-12-26 21:37:49",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "Iraq has ordered security and military forces to raise alert and readiness levels to the highest setting."
+    },
+    {
+      "id": "5303694",
+      "time": "2026-12-26 21:37:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克命令安全和軍事部隊將警戒和戰備狀態提升至最高階別。"
+    },
+    {
+      "id": "5303693",
+      "time": "2026-12-26 21:35:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【江蘇與國家自然科學基金委簽署聯合基金協議】據新華日報，12月25日，江蘇省加入國家自然科學基金區域創新發展聯合基金（第二期）暨設立聯合基金重大專項協議簽約儀式在南京舉行。江蘇省委書記信長星、省長劉小濤與國家自然科學基金委主任竇賢康舉行工作會談。信長星說，希望與國家自然科學基金委一道，堅持“四個面向”戰略導向，聚焦區域創新發展需求，攜手最佳化基礎研究佈局，完善激勵保障措施，營造一流創新創業生態，努力產出更多標誌性原創成果，為建設科技強國作出更大貢獻。"
+    },
+    {
+      "id": "mkt:01a2b28e-8a72-7dd3-b299-4b4bcc47418f",
+      "time": "2026-12-26 21:33:35",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Navigation warning: military activity in Bohai Sea】Qinhuangdao Maritime Safety Administration issued a navigation warning for military activity in parts of the Bohai Sea from 0000 on Dec. 27 to 0000 on Dec. 30. Entry is prohibited."
+    },
+    {
+      "id": "mkt:01a2b286-8696-7dd3-b299-45c2394e24d4",
+      "time": "2026-12-26 21:24:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "Copper"
+      ],
+      "text": "【Guangdong invests 325.6 bln yuan in urban renewal in first nine months】Guangdong advanced 3,789 urban renewal projects and invested 325.6 bln yuan in the first nine months. The province has a pipeline of 5,902 key projects and plans to invest more than 2 tln yuan in urban renewal during the 15th Five-Year Plan."
+    },
+    {
+      "id": "mkt:01a2b285-6e71-7dd3-b299-3b6477fe370f",
+      "time": "2026-12-26 21:23:38",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Fujian completes pneumatic jacking of first 270,000-cubic-meter LNG tank】China National Nuclear Corp. said the pneumatic jacking operation for the 270,000-cubic-meter tank at Fujian LNG receiving terminal was completed on Dec. 26. The tank is Fujian’s first of that size and among China’s largest single-capacity LNG tanks. The terminal has six 160,000-cubic-meter tanks and annual LNG handling capacity of 6.3 million tonnes, supplying more than 70% of Fujian’s natural gas."
+    },
+    {
+      "id": "5303692",
+      "time": "2026-12-26 21:23:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克軍事車隊正從巴格達以北的塔吉營向首都方向移動，將在巴格達多條街道、多個區域以及綠區周邊部署。"
+    },
+    {
+      "id": "5303691",
+      "time": "2026-12-26 21:20:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "【衡水至黃驊港高鐵12月28日開通運營】衡水至黃驊港高速鐵路（以下簡稱衡港高鐵）將於12月28日開通運營，衡水北站至黃驊港站最快1小時41分鐘可達，將為京津冀協同發展注入新動能。（中國鐵路）"
+    },
+    {
+      "id": "mkt:01a2b281-40f6-7dd3-b299-366110896cf6",
+      "time": "2026-12-26 21:19:04",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "DAX",
+        "Impact bearish",
+        "EURUSD"
+      ],
+      "text": "【German industrial output seen falling for fifth straight year in 2026】Germany’s industrial output is forecast to fall 1.5% in 2026, the fifth consecutive annual decline, the German Industry Federation said. Federation head Tanja Gönner said many factories are operating well below capacity and rising closures among small and midsize firms threaten industrial supply chains. High costs are leaving Germany behind other European countries in attracting investment, with investment and new production lines increasingly shifting abroad and weighing on output and jobs. The federation previously estimated that Germany is losing about 15,000 industrial jobs a month."
+    },
+    {
+      "id": "mkt:01a2b280-f3df-7dd3-b299-2d3905642f29",
+      "time": "2026-12-26 21:18:44",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Heat wave hits several Brazilian cities; thousands in Rio may seek medical care】Several major Brazilian cities have endured days of extreme heat. Rio de Janeiro issued its highest-level heat alert, prompting large crowds to head to beaches. The National Institute of Meteorology recorded a temperature of 36.7°C in Rio at noon on the 25th. The city has issued its top-tier Level 5 heat alert for three consecutive days since the 23rd, the first time it has reached that level since introducing the warning system in 2024."
+    },
+    {
+      "id": "5303690",
+      "time": "2026-12-26 21:18:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "奈及利亞北部聖誕節活動發生擁擠踩踏事件，造成至少20人死亡。"
+    },
+    {
+      "id": "5303689",
+      "time": "2026-12-26 21:17:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【福建首座超大容積LNG儲罐氣壓頂升作業完成】從中核集團獲悉，12月26日，國內單罐容量最大的液化天然氣（LNG）儲罐之一、福建省首座27萬立方米超大容積LNG儲罐——福建LNG接收站7號儲罐氣壓頂升作業圓滿完成。（新華社）"
+    },
+    {
+      "id": "5303688",
+      "time": "2026-12-26 21:13:37",
+      "tags": [
+        "公司"
+      ],
+      "text": "【平陸運河新建江海聯運碼頭開工】從平陸運河集團有限公司獲悉，26日上午，位於廣西欽州港果子山作業區的平陸運河新建江海聯運碼頭開工建設。專案整體規劃建設10個專業化生產泊位，包括1個10萬噸級散貨泊位、1個4萬噸級件雜貨泊位、8個5000噸級散貨泊位。設計年貨物吞吐量1690萬噸，年綜合透過能力1747萬噸，總投資約33.2億元，專案建設總工期30個月。據瞭解，內3號至內9號泊位先行開工，主要建設1個4萬噸級件雜貨泊位、6個5000噸級散貨泊位，碼頭岸線長度1069米，建成後年綜合透過能力可達926萬噸。（新華社）"
+    },
+    {
+      "id": "5303687",
+      "time": "2026-12-26 21:13:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "【海南什運至白沙高速公路鸚哥嶺隧道建成通車】12月26日，海南什運至白沙高速公路鸚哥嶺隧道及連線線建成通車。該工程穿越海南瓊中、白沙山區，全長18.65公里。其中，鸚哥嶺隧道左線長8282米、右線長8260米，是目前華南地區最長的公路隧道。該工程通車後，白沙至海口、三亞方向通行時間平均縮短約40分鐘，海南五指山、白沙、瓊中三地實現快速互聯互通，促進民族地區鄉村振興。"
+    },
+    {
+      "id": "5303686",
+      "time": "2026-12-26 21:07:00",
+      "tags": [
+        "宏觀",
+        "行業"
+      ],
+      "text": "【眾智園在北京啟動 將建設國家眾智人工智慧產業園】從北京市海淀區獲悉，位於該區的眾智園正式啟動，向著建設國家眾智人工智慧產業園的目標邁出堅實一步。園區總建築面積23.75萬平方米，其中辦公面積約12萬平方米，涵蓋科研辦公、展示中心、會議中心及商業配套等功能。目前，國家自然基金委已經入駐A座、中關村兩院簽約E座，B、C、D座將分別打造眾智出海樓、眾智生態樓以及科學智慧樓。 此外，國家人工智慧自主創新策源平臺、國家全棧可控智算產業鏈平臺、全球人工智慧合作與治理平臺三大核心功能平臺集中釋出，晶泰科技、和光智成、光聯芯科、正行創新、生數科技等一批人工智慧企業簽約入駐。（中新網）"
+    },
+    {
+      "id": "mkt:01a2b275-6da7-7dd3-b299-23e8091d15e2",
+      "time": "2026-12-26 21:06:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "An airstrike on a school in Taiz, Yemen, killed seven people, two medical sources said."
+    },
+    {
+      "id": "5303685",
+      "time": "2026-12-26 21:04:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "兩名醫療訊息人士稱，葉門塔伊茲一所學校遭襲，造成七人死亡。"
+    },
+    {
+      "id": "5303684",
+      "time": "2026-12-26 21:02:05",
+      "tags": [
+        "其他"
+      ],
+      "text": "【前三季度廣東完成城市更新專案投資3256億元】2026廣東城市更新高質量發展大會暨觀摩交流活動25日在廣州召開。記者從會上獲悉，今年前三季度，廣東省推進城市更新專案3789個，完成投資3256億元。（中新網）"
+    },
+    {
+      "id": "5303682",
+      "time": "2026-12-26 20:57:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "【多名成員被捕後 伊拉克“真主旅”預警：遠離美國使館】當地時間12月26日，伊拉克什葉派民兵武裝“真主旅”發表宣告，證實該組織成員在伊拉克安全部隊的搜捕行動中被捕，“真主旅”還對抓捕行動發出報復威脅，要求巴格達“綠區”附近居民自當天18時起，與美國駐巴格達使館保持至少250米距離。“綠區”是巴格達的主要政府機關和外國使館所在地。伊拉克安全部門訊息人士稱，伊安全部隊當天凌晨在首都巴格達展開大規模突擊搜查及抓捕行動，目標涉及伊拉克民兵組織“真主旅”的多名領導人及成員。"
+    },
+    {
+      "id": "5303681",
+      "time": "2026-12-26 20:57:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦航空管理局表示，東海岸的人員配備限制將導致航班延誤增加。"
+    },
+    {
+      "id": "mkt:01a2b26c-a9c9-7dd3-b299-1e14caa52ec8",
+      "time": "2026-12-26 20:56:35",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Poland’s defense minister said Russia had again tested Polish air defenses. Before noon, a Russian Il-20 reconnaissance aircraft was intercepted in international airspace over the Baltic Sea, 140 km north of Łeba, after flying without its transponder on or filing a flight plan."
+    },
+    {
+      "id": "5303680",
+      "time": "2026-12-26 20:56:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "【三峽庫區重慶首個郵政體系生鮮集散中心投用】12月26日，三峽庫區重慶首個郵政體系生鮮集散中心——奉節臍橙寄遞物流集散中心正式揭牌執行，該中心將補齊庫區生鮮冷鏈寄遞短板，承擔庫區多區縣生鮮農產品彙集分揀直髮職能，為三峽特色農產品外銷打通高效流通通道。"
+    },
+    {
+      "id": "mkt:01a2b26a-2114-7dd3-b299-13e9a0ccf3db",
+      "time": "2026-12-26 20:53:49",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "Ecuador's state oil company suspended operations at its main refinery after flooding."
+    },
+    {
+      "id": "5303679",
+      "time": "2026-12-26 20:52:53",
+      "tags": [
+        "公司"
+      ],
+      "text": "厄瓜多國家石油公司在厄爾尼諾引發洪水後暫停主要煉油廠生產。"
+    },
+    {
+      "id": "5303678",
+      "time": "2026-12-26 20:46:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "澤連斯基：烏克蘭國防情報局局長彙報了俄羅斯正在籌備新一輪大規模襲擊的情況。俄方正囤積導彈，意圖在今年最後幾天發動攻勢。我們將把這些情況通報給我們的夥伴；我們期待美方能更積極地參與其中，支援外交努力並防止局勢升級。"
+    },
+    {
+      "id": "5303677",
+      "time": "2026-12-26 20:46:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "澤連斯基：我還收到了關於扎波羅熱、哈爾科夫和第聶伯羅地區局勢的報告。令人痛心的是，針對前線居民點的空襲（投擲航空炸彈）仍在持續。在沃倫、蘇梅、切爾尼戈夫以及其他曾遭受炮擊和襲擊的地區，恢復工作也正在進行中。"
+    },
+    {
+      "id": "mkt:01a2b263-4721-7dd3-b299-0c7e06b7c0ec",
+      "time": "2026-12-26 20:46:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukraine's Zelenskiy: Russia's rejection of a ceasefire and diplomatic efforts must be met with a just and firm response."
+    },
+    {
+      "id": "mkt:01a2b262-e550-7dd3-b299-02c3c3931330",
+      "time": "2026-12-26 20:45:55",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "DAX",
+        "Impact bearish",
+        "EURUSD",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "Ukraine's President Volodymyr Zelenskiy said Russia used 11 ballistic missiles and dozens of jet-powered drones from yesterday through this morning, targeting energy, water-supply and logistics infrastructure. Power plants, transmission systems and a water-pumping station in Kyiv were hit."
+    },
+    {
+      "id": "5303676",
+      "time": "2026-12-26 20:45:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "澤連斯基：召開了一次協調會議，討論在俄羅斯發動襲擊後，烏克蘭各地區的情況。停火期剛結束不到一小時，新一輪襲擊便隨之而來。從昨天到今天上午，俄方動用了11枚彈道導彈和數十架噴氣式無人機。他們的攻擊目標再次指向能源設施、供水系統和物流基礎設施。此外，他們還使用了彈道導彈來攻擊能源基礎設施。發電廠、輸電系統以及基輔的一處供水泵站均遭到打擊。受此次及此前襲擊的影響，基輔至少有3000棟公寓樓失去了供暖。令人痛心的是，襲擊造成了人員死亡。"
+    },
+    {
+      "id": "mkt:01a2b262-4879-7dd3-b298-fa0b74066873",
+      "time": "2026-12-26 20:45:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Ukrainian President Volodymyr Zelenskiy said he convened a coordination meeting to assess conditions across Ukraine after Russian attacks, accusing Putin of deliberately seeking to undermine U.S. diplomatic efforts and make life extremely difficult for people in Ukrainian cities and communities."
+    },
+    {
+      "id": "mkt:01a2b260-8e64-7dd3-b298-f5167cf29f09",
+      "time": "2026-12-26 20:43:21",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "【Iraq will respond firmly to any security threat, Defense Ministry says】Iraq’s armed forces will not allow threats to the country or intimidation of its citizens and residents, the Defense Ministry said, adding that any attack on Iraq’s sovereignty or territorial integrity would draw a firm response. A security official from the Shi’ite militia Kataib Hezbollah said earlier that Prime Minister Ali al-Zaidi had ordered the group’s members arrested this morning, calling the move a red line."
+    },
+    {
+      "id": "mkt:01a2b25f-6981-7dd3-b298-edb86a06e1ca",
+      "time": "2026-12-26 20:42:06",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "Houthi spokesman Yahya said the group attacked two power stations in Riyadh and a radar system in Khamis Mushait."
+    },
+    {
+      "id": "5303675",
+      "time": "2026-12-26 20:41:09",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "葉門胡塞武裝：為回應沙特敵方針對發電站的襲擊，我們的武裝部隊開展了三次重大軍事行動： 第一次行動的目標是位於沙特敵方首都利雅得的8號發電站。此次打擊精準命中目標，造成了嚴重破壞。 第二次行動的目標是位於沙特敵方首都利雅得的5號發電站。打擊精準命中，並引發了火災。 第三次行動的目標是位於哈米斯穆沙伊特（Khamis Mushait）的一套雷達系統。打擊精準命中，導致該系統癱瘓。"
+    },
+    {
+      "id": "mkt:01a2b25d-b6a1-7dd3-b298-e21d60ced471",
+      "time": "2026-12-26 20:40:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Beijing-Tianjin-Hebei fund under national venture capital guidance fund signs in Tianjin; six sub-funds total 4.9 bln yuan】Six sub-funds under the Beijing-Tianjin-Hebei fund will be established in Tianjin by year-end, with total capital of 4.9 bln yuan, including more than 1.3 bln yuan from the parent fund. China International Capital Co, TEDA Sci-Tech Investment, Zhaoxi Capital, China Securities Capital and other institutions signed agreements with sub-fund managers."
+    },
+    {
+      "id": "5303674",
+      "time": "2026-12-26 20:39:43",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【國家創業投資引導基金京津冀基金在津簽約 6只子基金落地總規模49億元】國家創業投資引導基金京津冀基金天津專場簽約暨科創對接活動26日在天開高教科創園舉行，約200位嘉賓參會。活動現場，京津冀基金與天津子基金管理機構簽約，中金資本聯合泰達科投、朝希資本、中信建投資本、中信私募等機構簽約落地子基金。 據介紹，到今年年底，京津冀基金已有6只子基金在天津落地，基金總規模49億元，其中京津冀基金出資超過13億元。下一步，天津相關部門將持續推動基金、園區、企業、金融機構協同聯動，為京津冀協同創新和天津高質量發展注入資本動能。（中新網）"
+    },
+    {
+      "id": "mkt:01a2b25a-93b6-7dd3-b298-d8a6b2702052",
+      "time": "2026-12-26 20:36:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Indian officer jailed for feigning illness during 2025 India-Pakistan air conflict】The Hindu reported on the 25th that an Indian Air Force major was sentenced to a year in prison and dismissed from service for feigning a headache to avoid duty during the May 2025 India-Pakistan air conflict. Major Saharsh Sandesh left his post on May 9, as fighting intensified. After his unit’s position was hit by Pakistani fire the following day, he could not be found when ordered to organize a withdrawal; he was eventually located in the officers’ mess and sought medical care, returning to his unit only after a ceasefire on May 11. The unit failed to move radar and other key equipment in time, losing combat capability and leaving a gap in its defensive line. In September, a military court found him guilty of four offenses, including feigning illness to evade duty."
+    },
+    {
+      "id": "5303673",
+      "time": "2026-12-26 20:33:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "【印控克什米爾地區遭遇惡劣天氣已致7人死亡】據印度媒體26日報道，受持續強降雨和降雪天氣影響，印控克什米爾地區當天發生雪崩和山體落石事故，造成至少7人死亡、4人受傷，另有1人失蹤。（新華社）"
+    },
+    {
+      "id": "mkt:01a2b253-e1bb-7dd3-b298-d39ff8aa95d6",
+      "time": "2026-12-26 20:29:31",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Guangzhou forum releases five reports, forecasts 2027 global outlook】A report released at the 2026 Guangzhou Forum forecasts low global growth and widening divergence. AI competition is shifting from technical capabilities to rule-setting and industrial ecosystems, becoming a key factor in great-power rivalry, industrial structures and income distribution."
+    },
+    {
+      "id": "5303672",
+      "time": "2026-12-26 20:27:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "【德國2026年工業產出預計連續第五年下降】據德國工業聯合會預測，2026年德國工業產出將下降1.5%，為連續第五年下降。德新社26日援引德國工業聯合會負責人塔婭·根納的話報道，2026年，德國許多工廠以遠低於產能的水平運轉，越來越多的中小企業倒閉，這威脅到支撐德國工業的供應鏈。根納表示，由於成本高昂，德國在吸引新投資的競爭中被其他歐洲國家甩在後面。投資和新的生產線正越來越多地轉移到國外，導致德國工業產出和就業崗位減少。據德國工業聯合會之前估計，德國每月約有1.5萬個工業崗位流失。（新華社）"
+    },
+    {
+      "id": "mkt:01a2b250-a0ea-7dd3-b298-c987e66535bf",
+      "time": "2026-12-26 20:25:57",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【U.S.-Iran confrontation spills into Iraq as Kataib Hezbollah threatens businesses linked to prime minister】Iraqi militia Kataib Hezbollah, which is backed by Iran, warned residents near the U.S. Embassy in Baghdad to leave and threatened businesses linked to U.S.-backed Prime Minister Ali al-Zaidi. The group accused al-Zaidi of arresting its members and gave depositors at a bank he owns and employees of affiliated businesses three days to withdraw funds and quit, respectively. Al-Zaidi has sought to bring powerful armed factions and their weapons under government control. A day earlier, Kataib Hezbollah said it had attacked a U.S. military base in Kuwait on Thursday in response to what it called recent U.S. aggression against Iraq. Earlier this month, al-Zaidi ordered the group to leave its bases in Jurf al-Sakhar, disarm and disband; it has defied the deadline. Since the U.S.-Israeli war on Iran began in late February, Iran-backed Iraqi militias have claimed attacks on U.S. military bases across the region. Gulf states have urged Baghdad to stop attacks being launched from Iraqi territory."
+    },
+    {
+      "id": "mkt:01a2b24c-8273-7dd3-b298-c13eb67d101f",
+      "time": "2026-12-26 20:21:27",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraq's Defense Ministry said it would implement the armed forces commander-in-chief's directives and coordinate with security agencies to protect key facilities and interests."
+    },
+    {
+      "id": "mkt:01a2b24c-756e-7dd3-b298-bb2c3ef888a9",
+      "time": "2026-12-26 20:21:24",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraq's Defense Ministry said it would respond firmly to any actions threatening the country's security or the safety of its citizens."
+    },
+    {
+      "id": "5303671",
+      "time": "2026-12-26 20:21:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克國防部表示，致力於落實武裝部隊總司令的指示，並與安全機構協調，以保護重要設施和利益。"
+    },
+    {
+      "id": "5303670",
+      "time": "2026-12-26 20:19:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克國防部表示，將堅決應對任何威脅伊拉克安全和公民安全的行為。"
+    },
+    {
+      "id": "mkt:01a2b245-d14a-7dd3-b298-b526c23473ae",
+      "time": "2026-12-26 20:14:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraq's Interior Ministry said it would not tolerate attempts to undermine security, stability, state authority or the rule of law."
+    },
+    {
+      "id": "mkt:01a2b244-b479-7dd3-b298-a991fd315441",
+      "time": "2026-12-26 20:12:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China launches Yaogan-56 04-09 satellites】China launched the Yaogan-56 04-09 satellites aboard a Long March-4B rocket from the Jiuquan Satellite Launch Center at 7:40 p.m. on Dec. 26. The satellites entered their planned orbit and will support scientific experiments, land surveys, crop-yield estimates and disaster prevention and mitigation. It was the 690th flight of the Long March rocket series."
+    },
+    {
+      "id": "5303669",
+      "time": "2026-12-26 20:12:19",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【我國成功發射遙感五十六號04-09星】12月26日19時40分，我國在酒泉衛星發射中心使用長征四號乙運載火箭，成功將遙感五十六號04-09星發射升空，衛星順利進入預定軌道，發射任務取得圓滿成功。遙感五十六號04-09星主要用於科學試驗、國土資源普查、農產品估產和防災減災等領域。這次任務是長征系列運載火箭的第690次飛行。（新華社）"
+    },
+    {
+      "id": "5303668",
+      "time": "2026-12-26 20:12:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克特使表示，一個高階政治與安全代表團已從巴格達抵達德黑蘭。"
+    },
+    {
+      "id": "mkt:01a2b241-9207-7dd3-b298-a3a70fdad185",
+      "time": "2026-12-26 20:09:31",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "9880.HK",
+        "Impact bullish"
+      ],
+      "text": "【UBTECH industrial humanoid robot production tops 5,000 units】UBTECH said on Dec. 26 that cumulative production of its industrial humanoid robots had exceeded 5,000 units. The total spans its Walker S and Cruzr series, designed for a range of industrial applications."
+    },
+    {
+      "id": "5303667",
+      "time": "2026-12-26 20:09:22",
+      "tags": [
+        "公司"
+      ],
+      "text": "【優必選工業人形機器人累計下線突破5000臺】12月26日，優必選工業人形機器人累計下線突破5000臺。儀式現場，數十臺Walker S3同時自主出箱，第5000臺工業人形機器人Walker S3跑步登場。優必選累計量產的5000臺工業人形機器人，覆蓋Walker S系列、Cruzr S2、Cruzr Y1等多款產品，面向不同工業任務形成豐富產品矩陣，為行業提供多場景落地實踐樣本。優必選創始人、董事長兼CEO周劍表示：“工業是優必選人形機器人應用的基本盤，也是檢驗具身智慧技術成色最硬核的主戰場。”"
+    },
+    {
+      "id": "5303666",
+      "time": "2026-12-26 20:09:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廣西柳州第5000臺工業人形機器人下線】12月26日，在廣西柳州超級智慧工廠，第5000臺工業人形機器人正式下線，標誌著柳州人形機器人產業正式邁上規模化量產落地的新臺階。目前，廣西柳州已釋出第四代工業人形機器人Walker S3，該機器人在具身智慧能力、成本控制、部署效率上實現全面進化，進一步拓寬工業場景應用空間。"
+    },
+    {
+      "id": "mkt:01a2b23f-a396-7dd3-b298-9852214bda6b",
+      "time": "2026-12-26 20:07:24",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Axios: Americans stockpile guns and emergency supplies amid uncertainty ahead of 2027】Americans are stockpiling guns and weapons amid political and technology-related anxiety after the 2026 midterm elections, Axios reported. Adjusted U.S. firearm background checks reached 1.82 mln in November, up 29% YoY and the highest monthly level since March 2021, according to the National Shooting Sports Foundation. The figure measures checks, not sales, but is widely used as a proxy for gun sales. Purchases of emergency-preparedness supplies at Survival Frog rose 39% YoY in Colorado since October and 112% in the rest of the U.S., amid concerns over AI-driven cyberattacks and power-grid vulnerabilities."
+    },
+    {
+      "id": "mkt:01a2b23e-fff5-7dd3-b298-96d682ec1484",
+      "time": "2026-12-26 20:06:42",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "Iraq's interior minister ordered security forces deployed across Baghdad and security measures tightened."
+    },
+    {
+      "id": "5303665",
+      "time": "2026-12-26 20:05:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克內政部長下令在巴格達全境部署安全部隊，並加強安全措施。"
+    },
+    {
+      "id": "5303664",
+      "time": "2026-12-26 20:03:32",
+      "tags": [
+        "宏觀",
+        "焦點"
+      ],
+      "text": "【12月26日《新聞聯播》主要內容】今天《新聞聯播》主要內容有：1.【新思想引領新徵程】用心用情守護災區群眾溫暖過冬； 2.【學習貫徹五中全會精神在基層】河南鶴壁：轉變作風 持續改善營商環境 貴州畢節：“擺攤”接訪 創新服務 化解民生難題； 3.今年前11個月 高技術產業引資同比增長26.5%； 4.今年以來全國省際貿易持續向好； 5.各地有序推進高標準農田建設； 6.探索“深藍” 我國海洋裝備創新能力持續增強； 7.我國建立新藥首發價格形成機制 讓創新藥更快惠及百姓； 8.【文化中國行】流失80載 子彈庫戰國帛書全部迴歸； 9.新場景新業態 北方冰雪遊持續升溫； 10.國內聯播快訊： （1）2026年全國棉花產量達658.4萬噸； （2）截至11月底全國累計發電裝機容量同比增長10.8%； （3）海事部門保障水上客貨運 三項指標穩步增長； （4）我國啟動縣城黑臭水體治理全面攻堅行動； （5）市場監管總區域性署冬季供暖鍋爐安全保供工作； （6）京冀首條跨省域地鐵22號線今天開通； （7）濟濱高鐵正式開通運營； （8）我國東北最大光熱專案併網發電； 11.俄烏第一輪停火結束 雙方互指對方違反停火規定 芬蘭稱在其境內擊落疑似俄飛行物 俄稱調查完成前不予置評； 12.超強厄爾尼諾持續 拉美和非洲多國遭遇洪水等災害； 13.國際聯播快訊： （1）葉門政府軍稱與胡塞武裝在塔伊茲激戰； （2）伊朗稱多艘油輪在霍爾木茲海峽附近起火； （3）伊拉克武裝組織稱襲擊美軍駐科威特基地； （4）以防長要求調查前總理內塔尼亞胡； （5）美國冬季風暴持續 民眾出行受阻。"
+    },
+    {
+      "id": "5303663",
+      "time": "2026-12-26 20:02:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "【長虹美菱綿陽洗衣機生產基地投產 規劃年產能200萬臺】12月26日，長虹美菱(000521)旗下綿陽洗衣機生產基地正式投產，首臺滾筒洗衣機順利下線。據悉，綿陽基地總投資超5億元，規劃年產能達200萬臺，自動化率達到75%，定位高附加值智慧製造基地。長虹美菱表示，依託中歐班列等國際物流通道，綿陽基地可更快銜接中亞、歐洲等海外市場需求，輻射全球消費市場。目前，長虹美菱洗衣機產業已形成合肥、綿陽兩大生產基地格局，總產能突破500萬臺/年。"
+    },
+    {
+      "id": "5303662",
+      "time": "2026-12-26 20:01:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "【第30屆長春冰雪節啟幕】26日晚，第30屆長春冰雪節在長春冰雪新天地開幕。本雪季，長春計劃推出數百場冰雪文化活動，以傳統文化為紐帶，將冰雪景觀、運動體驗與城市文旅相結合。據瞭解，第30屆長春冰雪節將持續一個月，覆蓋長春2027第33屆世界大學生冬季運動會賽期。其間，當地將推出系列冰雪場景和文化活動，促進中外青年文化交流，向世界展示長春冰雪魅力。（中新網）"
+    },
+    {
+      "id": "5303661",
+      "time": "2026-12-26 20:00:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "本週大盤主力資金累計淨流入-1298.42億元，軟體開發、汽車零部件板塊淨流入居前，個股羲禾科技、摩爾執行緒淨流入最多。"
+    },
+    {
+      "id": "mkt:01a2b233-3a03-7dd3-b298-8e844d813243",
+      "time": "2026-12-26 19:53:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi media outlet Al Hadath reports that 10 members and leaders of Iraq's Kataib Hezbollah were arrested in Baghdad."
+    },
+    {
+      "id": "mkt:01a2b231-969a-7dd3-b298-832ba8335a39",
+      "time": "2026-12-26 19:52:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraqi Hezbollah Brigades said residents near the U.S. Embassy in Baghdad must stay at least 250 meters away from 6 p.m. local time. It also ordered all depositors at Bank al-Janoub, affiliated with al-Zaidi, to withdraw their funds within three days and employees of prominent al-Zaidi-owned companies to quit within the same period."
+    },
+    {
+      "id": "mkt:01a2b22f-9f9e-7dd3-b298-7bf5aadecc28",
+      "time": "2026-12-26 19:49:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraqi media report that a vote on the 2027 budget scheduled for today has been postponed."
+    },
+    {
+      "id": "5303660",
+      "time": "2026-12-26 19:49:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克推遲原定於今天舉行的2027年預算表決。"
+    },
+    {
+      "id": "5303659",
+      "time": "2026-12-26 19:47:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "【法國總統馬克龍：與衣索比亞總理就蘇丹局勢進行交流】馬克龍：我們正密切關注蘇丹局勢。 我剛剛與衣索比亞總理阿比·艾哈邁德進行了深入交流；他向我保證，衣索比亞並非此次衝突的參與方，也無意捲入其中。 我呼籲各方停止戰鬥，並要求所有外部行為體停止向衝突各方提供任何形式的支援、資金或援助——無論這種支援是直接提供的，還是透過代理人進行的。 當務之急是防止局勢在地區層面升級，應對人道主義緊急狀況，並最終開闢一條通往和平的外交途徑。 法國隨時準備在這一程序中充分發揮作用。"
+    },
+    {
+      "id": "mkt:01a2b22d-3fb1-7dd3-b298-7308dc1ba51f",
+      "time": "2026-12-26 19:47:19",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "French President Macron: We are closely monitoring the situation in Sudan. Ethiopian Prime Minister Abiy Ahmed assured me in a detailed discussion that Ethiopia is not a party to the conflict and has no intention of becoming involved. I call on all parties to stop fighting and urge all external actors to cease any support, funding or assistance to the parties, whether directly or through proxies."
+    },
+    {
+      "id": "mkt:01a2b228-3b51-7dd3-b298-695d9664b587",
+      "time": "2026-12-26 19:41:50",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Saudi outlet Al Hadath reported that a statement by Iraq’s Kataib Hezbollah, issued after several of its leaders were arrested, threatened Iraqi Prime Minister Ali al-Zaidi."
+    },
+    {
+      "id": "5303658",
+      "time": "2026-12-26 19:40:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "【全國大眾冰雪季主會場首次設在廣東】以“冰雪耀灣區 一起向未來”為主題的第十三屆全國大眾冰雪季26日在廣東深圳啟動。這也是該活動主會場首次設在華南地區。據介紹，作為主會場城市，深圳全市10個區將推出五大類22項冰雪主題活動。廣州、珠海、汕頭等省內城市同步推出特色配套活動。全國各地分會場也將因地制宜開展群眾性冰雪賽事活動，邀廣大群眾共享冰雪運動之樂。（新華社）"
+    },
+    {
+      "id": "5303657",
+      "time": "2026-12-26 19:39:49",
+      "tags": [
+        "公司"
+      ],
+      "text": "【茅臺集團王莉：遵循“平等、互利、公平、透明”原則，構建最佳化完善渠道授權合作機制】12月26日，在“以消費者為中心，全面推動渠道轉型、服務躍升”2027年貴州茅臺酒全國渠道商會上，茅臺集團黨委副書記、總經理王莉表示，2027年，在保持現行渠道體系、商業模式基本穩定的基礎上，茅臺將遵循“平等、互利、公平、透明”的原則，構建最佳化完善渠道授權合作機制，推動廠商關係由傳統線性長鏈供給轉變為星狀輻射供給。對茅臺而言，要從傳統多級分銷模式的“後臺”走向“前臺”，統籌做好市場運營、產品運營、品牌運營、使用者運營、服務體系，讓創造價值的渠道商獲得合理回報；對渠道商而言，要從傳統購銷商向授權品牌運營商轉型。（上證報）"
+    },
+    {
+      "id": "5303656",
+      "time": "2026-12-26 19:37:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2026年12月票房破15億】據燈塔專業版，截至12月26日，2026年12月票房（含預售）突破15億，《復仇者聯盟5》《王俊凱“當·潮汐漫溢”演唱會》《悲慘世界》暫列票房前三。"
+    },
+    {
+      "id": "mkt:01a2b224-3fda-7dd3-b298-63cc1bf490a0",
+      "time": "2026-12-26 19:37:28",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "Iraqi militia Kataib Hezbollah warned residents near the U.S. Embassy in Baghdad to evacuate immediately, saying business associates of Iraq’s prime minister would face consequences."
+    },
+    {
+      "id": "5303655",
+      "time": "2026-12-26 19:34:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "【茅臺集團王莉：把消費者服務升級為“有溫度、可感知”作為主要目標】12月26日，在“以消費者為中心，全面推動渠道轉型、服務躍升”2027年貴州茅臺酒全國渠道商會上，茅臺集團黨委副書記、總經理王莉表示，茅臺連續兩年提出以消費者為中心的主線，就是要圍繞“平等尊重、情感互動、價值共享”三個關鍵詞，重塑與消費者的關係。在服務躍升方面，2027年，茅臺酒將把消費者服務從“有覆蓋”升級為“有溫度、可感知”作為主要目標，全面構建消費者滿意、全鏈條高效協同、資料驅動決策的服務治理新格局。公司將充分發揮好“i茅臺服務中臺、線下各類載體執行終端和體驗觸點”的作用，以公開、真實、高效的茅臺服務態度，信賴、貼心、鬆弛的茅臺服務標準，推動商品各個方面和供給端各個角色、各項業務、各種要素保障“全面向C”。（上證報）"
+    },
+    {
+      "id": "5303654",
+      "time": "2026-12-26 19:32:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊拉克真主黨旅警告居住在巴格達美國大使館附近的民眾搬離。"
+    },
+    {
+      "id": "5303653",
+      "time": "2026-12-26 19:29:09",
+      "tags": [
+        "公司"
+      ],
+      "text": "【山西省政府與沃爾瑪中國舉行工作會談】據山西日報，12月25日，山西省委副書記、省長盧東亮與沃爾瑪中國高階副總裁及沃爾瑪商店業態總裁祝駿一行舉行工作會談。盧東亮指出，沃爾瑪是全球最大的零售連鎖企業，希望共同順應消費升級趨勢，進一步加大在晉投資佈局力度，積極拓展零售新業態、服務新模式、消費新場景，在採購供應、倉儲物流、跨境電商等領域深化務實合作，推動更多三晉優品、山西好貨進入沃爾瑪供應鏈體系，走向更加廣闊的海內外市場。"
+    },
+    {
+      "id": "mkt:01a2b21b-e1db-7dd3-b298-5d6e8a8c44bb",
+      "time": "2026-12-26 19:28:20",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "The Saudi-led coalition said air defenses intercepted a cruise missile fired by Yemen’s Houthi forces toward the Riyadh region."
+    },
+    {
+      "id": "mkt:01a2b21b-d7a1-7dd3-b298-573d685c1662",
+      "time": "2026-12-26 19:28:17",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "GOLD.N",
+        "Impact bearish"
+      ],
+      "text": "【Pakistan orders Al Jazeera shutdown after coverage of attack on major mine project】Pakistan has shut Qatar-based Al Jazeera’s operations after the broadcaster reported on a Dec. 4 attack on Barrick Gold’s Reko Diq copper-gold project. A government document dated Dec. 24 said Al Jazeera had failed to meet regulatory requirements and that its operating licence had been revoked. The attack dealt a major blow to Pakistan’s military-led drive to attract foreign investment to develop mineral resources in Balochistan."
+    },
+    {
+      "id": "5303652",
+      "time": "2026-12-26 19:26:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【四川瀘縣發生4.5級地震 中國地震局啟動四級應急響應】12月26日16時58分，四川省瀘縣發生4.5級地震，震源深度10公里。地震發生後，中國地震局迅速啟動四級應急響應，四川省地震局已派出工作組趕赴震區。 截至目前，暫未收到人員傷亡和財產受損情況報告，當地正在對人員傷亡以及房屋、道路、電力、通訊等設施受損情況進行核查。"
+    },
+    {
+      "id": "5303651",
+      "time": "2026-12-26 19:24:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "【日本多地大雪致大量航班取消和列車停運】據日本媒體26日報道，日本北部和西部地區當天遭遇大雪天氣，已導致117個航班取消，400多趟列車停運，位於日本北海道的新千歲機場暫時停止航班進港。據日本廣播協會報道，截至當地時間26日18時，日本鳥取縣大山地區的24小時降雪量達到77釐米，北海道羅臼町和大樹町均為52釐米，廣島縣莊原市高野地區為51釐米。報道說，受降雪影響，截至當地時間26日15時，日本國內已有117個航班取消，部分高速路段封閉。（新華社）"
+    },
+    {
+      "id": "mkt:01a2b218-2323-7dd3-b298-4fc59aae94ec",
+      "time": "2026-12-26 19:24:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【Heavy snow in Japan cancels flights and suspends train services】Heavy snow in northern and western Japan on the 26th led to 117 flight cancellations and the suspension of more than 400 train services. New Chitose Airport in Hokkaido temporarily halted inbound flights. 24-hour snowfall reached 77 cm in Daisen, Tottori Prefecture, by 6 p.m. local time, and 52 cm in Rausu and Taiki, Hokkaido, and 51 cm in Takano, Shobara, Hiroshima Prefecture. Some expressway sections were also closed."
+    },
+    {
+      "id": "5303650",
+      "time": "2026-12-26 19:22:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "【普京總結俄全年社會經濟發展成果】據俄羅斯《導報》網站12月25日報道，俄羅斯總統普京25日會見內閣成員，並總結即將過去的一年的工作。 普京表示，經濟增長已得到保障，儘管它本可以更高。他表示，俄羅斯貨幣政策保持穩健，財政狀況穩定。今年預算赤字率將為2.7%，低於此前計劃的指標。 普京稱，俄羅斯經濟結構的變化是政府這一年工作中的一個切實成果。經濟的科技含量正在提高。因此，有必要增加非原料出口，並基於以俄羅斯科學和工程成就為基礎的新技術來提高勞動生產率。 普京說，國防支出在聯邦預算中位列第三。他強調，重要的是，在解決民用領域任務與提升國防能力之間保持平衡。俄總統稱，明年的增長基礎是內部市場和需求的拓展，包括透過進一步提高居民實際收入水平來實現。 最後，普京強調，俄羅斯人民提出的任務將得以完成，而民眾的評價仍是衡量勞動成果的最客觀評判。（參考訊息）"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612263965119383",
+      "time": "2026-12-26 19:17:58",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【今年前11個月 高技術產業引資同比增長26.5%】商務部最新資料顯示，今年1—11月，全國新設立外商投資企業近6萬家，實際使用外資金額6616.3億元人民幣。其中，高技術產業實際使用外資2799.3億元人民幣，同比增長26.5%，佔全國實際使用外資的42.3%，較去年同期提升10.4個百分點。"
+    },
+    {
+      "id": "5303649",
+      "time": "2026-12-26 19:11:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列軍方：在加沙北部擊斃的兩名武裝分子其中一人是“伊斯蘭聖戰組織”火箭系統成員。"
+    },
+    {
+      "id": "5303648",
+      "time": "2026-12-26 19:06:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "【合武高鐵安徽段首個標段實現貫通】12月26日，在安徽省六安市葉集區，隨著最後一榀箱梁平穩精準就位，由中鐵大橋局承建的合武高鐵安徽段站前二標圓滿完成全部715榀箱梁架設任務，成為合武高鐵安徽段首個實現全標段貫通的標段。合肥至武漢高速鐵路是我國“八縱八橫”高鐵網沿江通道的重要組成部分，設計時速350公里。線路建成後，合肥至武漢間將形成新的高鐵大通道，進一步最佳化長江經濟帶鐵路網布局。"
+    },
+    {
+      "id": "5303647",
+      "time": "2026-12-26 19:06:11",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【馬斯克：我創辦OpenAI只是當作副業】當地時間週五，馬斯克在 X 平臺上發文，回擊了有關他在這個快速發展的行業中的競爭力的質疑。他強調了自己在發起AI專案方面所發揮的作用，並表示過往的實績足以證明他在該領域的能力。馬斯克寫道：“不妨換個角度思考：如果把棋盤掉轉過來——假設讓現有的“超級智慧”（SI）公司去從零打造出像 SpaceX 和 Tesla 這樣的企業，它們能做到嗎？順便提一下，我創辦 OpenAI 只是當作副業，因為拉里·佩奇似乎並不關心安全問題（至少當時是這樣），甚至還因為我支援人類而給我扣上了‘物種歧視者’的帽子！後來，Anthropic又從OpenAI分拆了出來，諸如此類。”"
+    },
+    {
+      "id": "mkt:01a2b204-6793-7dd3-b298-44ad0042e682",
+      "time": "2026-12-26 19:02:42",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran's Press TV reported that Saudi airstrikes across Yemen killed two civilians and injured 14."
+    },
+    {
+      "id": "mkt:01a2b203-f159-7dd3-b298-3bf20d7e5e26",
+      "time": "2026-12-26 19:02:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israel’s military said it killed two militants who crossed the Yellow Line in northern Gaza and approached its troops in a way that posed an immediate threat."
+    },
+    {
+      "id": "mkt:01a2b200-01ab-7dd3-b298-337f5274cc2e",
+      "time": "2026-12-26 18:57:54",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Iranian military says four oil tankers caught fire on Saturday after striking mines near the Strait of Hormuz."
+    },
+    {
+      "id": "5303646",
+      "time": "2026-12-26 18:57:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "Argos所有者Swift Partners接近達成5億英鎊融資協議。"
+    },
+    {
+      "id": "mkt:01a2b1fd-5bad-7dd3-b298-2866f4323954",
+      "time": "2026-12-26 18:55:00",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Market news: An air raid alert has sounded again in Kyiv, Ukraine."
+    },
+    {
+      "id": "mkt:01a2b1fc-b263-7dd3-b298-209d8c340f1f",
+      "time": "2026-12-26 18:54:16",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【More than 10,000 evacuated in Argentina as river levels surge】Several rivers in northeastern Argentina have surged amid a super El Niño event. On the 25th, water levels on parts of the Paraná River in Argentina broke historical records, forcing more than 10,000 people across several northeastern provinces to leave their homes."
+    },
+    {
+      "id": "5303645",
+      "time": "2026-12-26 18:49:24",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【伊朗稱霍爾木茲海峽以西發生兩起油輪爆炸事件】當地時間26日，伊朗伊斯蘭革命衛隊海軍表示，當天上午，兩艘油輪在霍爾木茲海峽以西海域觸雷發生爆炸並起火。衛隊稱，這兩艘油輪原本試圖在美軍戰機的護航下，透過霍爾木茲海峽秘密運輸石油，儘管有空中掩護，但它們最終未能完成任務。（央視）"
+    },
+    {
+      "id": "5303644",
+      "time": "2026-12-26 18:43:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗革命衛隊海軍：整個霍爾木茲海峽均處於伊朗伊斯蘭革命衛隊海軍的情報監視與智慧管控之下。 針對海上違規行為所採取的行動，將不受地理界限的限制。"
+    },
+    {
+      "id": "5303643",
+      "time": "2026-12-26 18:34:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "【雲南省級重大專案年度計劃投資完成率超100%】雲南省發展和改革委員會日前釋出訊息稱，今年1至11月，該省2026年1866個省級重大專案入庫納統率達82.32%，入庫專案年度計劃投資完成率為100.01%，對全省投資的支撐率達40.04%。其中，“重中之重”專案年度計劃投資完成率為104.75%，民營企業投資專案年度計劃投資完成率達99.67%。（中新網）"
+    },
+    {
+      "id": "5303642",
+      "time": "2026-12-26 18:34:07",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【日本出光興產據悉計劃最早於2029年實現新材料“EO聚合物”的商業化】據報道，出光興產計劃最早於2029年實現一種用於光通訊元件的新材料“EO聚合物”的商業化。該材料支援可將通訊速度提升至2倍的下一代標準。"
+    },
+    {
+      "id": "5303641",
+      "time": "2026-12-26 18:33:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗方面稱兩艘油輪在霍爾木茲海峽以西觸雷。"
+    },
+    {
+      "id": "mkt:01a2b1e8-f619-7dd3-b298-1b61af0caf16",
+      "time": "2026-12-26 18:32:43",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "5019.T",
+        "Impact bullish"
+      ],
+      "text": "Nikkei reports that Idemitsu Kosan plans to commercialize EO polymer, a new material for optical communications components, as early as 2029. The material supports a next-generation standard that can double communications speeds."
+    },
+    {
+      "id": "5303640",
+      "time": "2026-12-26 18:28:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "【臺灣屏東一遊覽車發生交通事故 致1死7傷】據多家臺灣媒體報道，26日中午，在臺88線屏東萬丹路段，一輛遊覽車撞上一輛砂石車，導致1人死亡、7人受傷。事故原因正在調查中。臺88線是位於高雄市和屏東縣的東西向快速公路，為該地區主要通道之一。（新華社）"
+    },
+    {
+      "id": "5303639",
+      "time": "2026-12-26 18:24:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國天楹首批電制甲醇發車】中國天楹訊息，12月26日，中國天楹吉林遼源風光儲氫氨醇一體化專案的首批電制甲醇產品正式發車，將經陸路運抵港口後交付客戶。此次首批發運量約1000噸，距11月30日專案投產僅隔26天，標誌著遼源專案首批綠色甲醇產品正式進入集港階段。"
+    },
+    {
+      "id": "5303638",
+      "time": "2026-12-26 18:23:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "【上海國際再保險登記交易中心今年再保險交易保費同比增長114%】今年以來，國家金融監督管理總局推動上海國際再保險中心建設取得積極成效。2026年上海國際再保險登記交易中心再保險交易保費218億元，較去年全年增長114%；其中跨境業務保費125億元，較去年全年增長718%。場內再保險市場參與機構增至194家，境外機構佔比超1/3。再保險簡單來說就是“保險的保險”，起到分散重大風險的作用。跨境業務快速增長、境外機構持續集聚，體現我國金融對外開放持續深化，不斷增強全球風險管理能力，服務統籌發展和安全的國家戰略。（央視新聞）"
+    },
+    {
+      "id": "5303637",
+      "time": "2026-12-26 18:23:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗革命衛隊航空安保部隊發言人表示，過去42年間挫敗了228起劫機企圖。"
+    },
+    {
+      "id": "5303636",
+      "time": "2026-12-26 18:21:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "【冷空氣致浙江99條水上客運航線停航】受強冷空氣影響，浙江沿海自12月25日起出現大風降溫天氣。記者26日從浙江海事局獲悉，截至當日11時，該省99條水上客運航線停航，沿海水工專案全部停工。（中新網）"
+    },
+    {
+      "id": "5303635",
+      "time": "2026-12-26 18:13:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "【青藏高原首個國家中醫區域醫療中心開診】12月26日，位於青海省海東市河湟新區的國家中醫區域醫療中心（天津中醫藥大學第一附屬醫院青海醫院）開診。這是青藏高原首個國家中醫區域醫療中心，建築面積8.5萬平方米，總投資6.5億元（人民幣），設臨床、醫技、平臺科室33個，完整平移天津中醫藥大學第一附屬醫院醫療、教學、科研、管理體系，以針灸康復、心血管、腫瘤、骨傷四大專科為引領，重點提升高原疑難病症、急危重症中西醫結合救治能力。"
+    },
+    {
+      "id": "5303634",
+      "time": "2026-12-26 18:09:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "【又一座大型金礦被發現！】自然資源部官網顯示，新疆伊吾縣騰龍嶺礦區（Ⅲ號礦帶108—119線）金礦勘探專案累計探獲金金屬量27.4噸。隨著專案勘探成果正式釋出，騰龍嶺礦床規模由小型礦床躍升為大型金礦。"
+    },
+    {
+      "id": "5303633",
+      "time": "2026-12-26 18:03:26",
+      "tags": [
+        "公司"
+      ],
+      "text": "【2027年茅臺酒代售制“賽馬”規則釋出：按“超額累進”方式提佣金，最高8%】12月26日，2027年貴州茅臺酒全國渠道商會在貴陽召開，會上，備受關注的“代售賽馬機制”終於公佈。記者在現場獲悉，茅臺將建立科學測算體系，精準測算年度投放額、區域投放額和合作商銷售額，激勵投放實行賽馬式競爭。茅臺集團董事長陳華表示，還將透過梯度化佣金政策和省級層面的產品統籌調劑，讓真正深耕市場的夥伴拿到更多收益、實現更好成長。佣金按超額累進方式計提，基底銷售額佣金按5%計提，激勵包佣金按6.5%、8%兩檔計提。考核圍繞過程、結果、風控展開，由主觀評價轉向客觀資料。據瞭解，從今年探索代售，到明年圍繞產品、主體、額度、激勵、考核一體最佳化全流程管理，茅臺渠道改革正從模式試水走向規則定型。渠道商能否在一年一評中留下來，在梯度佣金中拿到更高檔位，比拼的將是真實動銷、消費者服務和合規經營等可量化能力，而非計劃量的多少。"
+    },
+    {
+      "id": "5303632",
+      "time": "2026-12-26 17:59:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "【俄羅斯發射“聯盟-2.1b”運載火箭】俄羅斯國防部12月26日稱，俄空天軍從普列謝茨克航天發射場成功發射一枚“聯盟-2.1b”運載火箭。據瞭解，該火箭搭載一枚俄國防部航天器。"
+    },
+    {
+      "id": "5303631",
+      "time": "2026-12-26 17:53:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "【古巴緊張局勢加劇，航班追蹤資料顯示多達19架美空軍加油機飛往佛羅里達州】航班追蹤資料顯示，12月25日至26日，多達19架美國空軍加油機飛往佛羅里達州或準備飛往該州。此次聖誕節期間的調動使大量遠端空中支援力量進入距古巴較近的範圍，而美國總統特朗普正權衡是否對古巴採取軍事行動。追蹤記錄顯示，10架帶有HIFI呼號的KC-135“同溫層加油機”從費爾柴爾德空軍基地飛往坦帕的麥克迪爾空軍基地。來自特拉維斯、麥康奈爾和麥圭爾基地的KC-46A“飛馬”加油機主要飛往傑克遜維爾的塞西爾機場。開源賬號將這些飛行與可能針對古巴的行動聯絡起來，但尚無美國官員證實此次任務。這些飛行活動出現在公開的ADS-B資料中——即航空器在飛行過程中廣播的位置訊號。其具體目的並未公開。美國空軍、空軍機動司令部、美國南方司令部以及五角大樓均未證實此次任務，也未將其與古巴聯絡起來。"
+    },
+    {
+      "id": "5303630",
+      "time": "2026-12-26 17:39:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "【阿根廷超萬人因河水水位暴漲被迫撤離】受超級厄爾尼諾事件影響，阿根廷東北部地區多條河流近期水位暴漲。25日，巴拉那河在阿根廷境內部分河段水位打破歷史紀錄。阿根廷東北部多省超萬人被迫撤離家園。據阿根廷《號角報》報道，受超級厄爾尼諾影響，巴拉那河位於阿根廷福莫薩省河段水位25日達到9.24米，超過1983年5月創下的9.22米的歷史紀錄。（新華社）"
+    },
+    {
+      "id": "5303629",
+      "time": "2026-12-26 17:33:00",
+      "tags": [
+        "公司"
+      ],
+      "text": "【比亞迪擬明年再建3000座閃充高速站，覆蓋全國所有服務區】“閃充高速站明年還會再建3000座，覆蓋全國所有的服務區。”比亞迪閃充業務總經理王俊保12月26日在第3000座閃充高速站落成儀式上表示。 當天，比亞迪第3000座閃充高速站在吉林松原查干湖服務區落成，超額完成今年建站目標。（貝殼財經）"
+    },
+    {
+      "id": "5303628",
+      "time": "2026-12-26 17:23:23",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "馬斯克談FSD V15.2的Grok語音功能：現在，你可以對你的特斯拉說話，就像有一位專業司機一樣。"
+    },
+    {
+      "id": "5303627",
+      "time": "2026-12-26 17:22:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "【首輪節日停火結束後俄恢復對烏打擊 烏稱多地遭襲】俄羅斯國防部26日通報說，首輪節日停火結束後，俄軍繼續使用陸基高精度武器對烏方實施打擊。烏克蘭空軍同日發文稱，烏境內10處地點遭空襲。俄國防部通報說，俄軍擊中了位於基輔的一座熱電廠，該熱電廠為烏克蘭軍工企業供電。此外，俄軍還打擊了一艘載有烏方軍用物資的乾貨船，該船正前往敖德薩港。通報還說，過去一夜，俄防空部隊在阿斯特拉罕州、布良斯克州、別爾哥羅德州、羅斯托夫州等多地攔截並摧毀了87架烏克蘭固定翼無人機。烏克蘭空軍26日在社交媒體上發文稱，25日23時至26日8時30分，俄軍向烏境內發射了多枚彈道導彈和73架無人機，烏境內10處地點遇襲。另據基輔市政府和基輔市市長克利奇科釋出於社交媒體的訊息，截至26日清晨，空襲已造成基輔市11人受傷，基輔市部分割槽域停水。（新華社）"
+    },
+    {
+      "id": "5303626",
+      "time": "2026-12-26 17:08:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國地震臺網正式測定：12月26日16時58分在四川瀘州市瀘縣（北緯29.08度，東經105.44度）發生4.5級地震，震源深度10千米。"
+    },
+    {
+      "id": "5303625",
+      "time": "2026-12-26 17:07:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "【自重50噸以內最高載荷100噸 中國自研抱罐車將進入土耳其市場】將要進入土耳其市場的100噸鉸接抱罐車等5款冶金礦山新裝備26日在滬亮相，這些新裝備集“智慧化、綠色化、融合化、高階化”於一體。抱罐車是冶金渣處理線上最關鍵的“搬運工”，中冶(上海)重型機械裝置有限公司研發的BGC-100JU1百噸級鉸接抱罐車的最終目的地是土耳其的銅冶煉廠。據介紹，近年來，土耳其銅冶煉產業加速向大型化邁進，抱罐車面臨運輸路線長、大坡度過載上下坡挑戰。研發團隊方面介紹，透過技術創新，該團隊以50噸以內的車輛自重實現了最高100噸的載荷。（中新網）"
+    },
+    {
+      "id": "5303624",
+      "time": "2026-12-26 17:05:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中共中央紀委印發《關於做好2027年元旦春節期間正風肅紀工作的通知》】各級紀檢監察機關要真正擔負起正風肅紀政治責任，發揚鬥爭精神，實事求是、依規依紀依法開展工作。嚴格落實值班值守和外出報備制度，加強安全和保密檢查，做好各類突發事件應急處置準備，遇有重要緊急情況第一時間請示報告、及時穩妥處置。廣大紀檢監察干部要帶頭樹新風、揚正氣、講規矩，主動接受最嚴格的約束和監督，堅決防治“燈下黑”。（央視新聞）"
+    },
+    {
+      "id": "5303623",
+      "time": "2026-12-26 17:05:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "【黃河內蒙古河段進入穩定封凍期】從內蒙古自治區水利廳獲悉，12月25日15時，黃河順利封河至內蒙古自治區三盛公水利樞紐，內蒙古河段封凍長度583千米，標誌著黃河內蒙古河段進入穩定封凍期，較去年偏早18天。下一步，自治區水利廳將密切關注天氣變化及凌情發展，指導各地落實落細防範應對措施，做好巡查值守工作，確保封河安全。"
+    },
+    {
+      "id": "5303622",
+      "time": "2026-12-26 17:01:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國地震臺網自動測定：12月26日16時58分在四川瀘州市瀘縣附近（北緯29.08度，東經105.45度）發生4.6級左右地震，最終結果以正式速報為準。"
+    },
+    {
+      "id": "5303621",
+      "time": "2026-12-26 17:00:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "據俄羅斯國防部稱，在停火機制實施期間，特別軍事行動區域內共記錄到烏克蘭武裝部隊違反停火協議的行為達5924次。"
+    },
+    {
+      "id": "5303620",
+      "time": "2026-12-26 16:59:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯國防部：俄軍重新開始實施特別軍事行動。"
+    },
+    {
+      "id": "5303619",
+      "time": "2026-12-26 16:56:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "【總投資約5億元 兩個重點專案在廈門成功拿地】據海西晨報訊息，近日，海泛智慧製造有限公司、鏑爾智創（廈門）科技有限公司入駐廈門海洋高新技術產業園區，兩家公司分別競得臨空經濟片區海洋高新區2026XG03-G、2026XG06-G地塊，合計用地56.1畝，總投資約5億元。專案投用後，將進一步完善臨空經濟片區船用零部件及裝備產業鏈，助力廈門加快打造海洋高階裝備產業叢集。海泛智造專案總投資約3億元，規劃建設約70000平方米的智慧港口、自動化裝置研發和生產基地，由廈門海泛機械裝置有限公司全資子公司廈門海泛智慧製造有限公司投資建設。海泛機械專注於智慧港口自動化裝置及解決方案，自主研發生產港口搬運車、港口碼垛車等核心裝置，產品銷往全球80多個國家和地區，服務全球45個港口，是國內少數同時具備自主品牌與國際化佈局的智慧港口自動化裝置服務商。"
+    },
+    {
+      "id": "5303618",
+      "time": "2026-12-26 16:55:46",
+      "tags": [
+        "觀點",
+        "其他"
+      ],
+      "text": "【屠光紹：當前居民財富結構呈現由不動產向金融市場轉移的長期趨勢】12月25日，上海市原常務副市長、上海交通大學上海高階金融學院原理事長屠光紹在“三亞財經論壇暨第六屆三亞財富管理大會”上表示，財富管理的功能定位是直接服務於提高人民群眾生活水平、擴大內需、促進消費的戰略大局。當前居民財富結構正發生深刻調整，呈現由不動產逐步向金融市場轉移的長期趨勢，財富管理體系可以更好的匹配居民多元化資產配置需求。他建議將財富管理納入經濟發展戰略，密切監測居民家庭資產負債表變化。在推進數字化、智慧化賦能的同時，加強金融消費者、投資者保護，健全財富管理風險防控體系。（貝殼財經）"
+    },
+    {
+      "id": "5303617",
+      "time": "2026-12-26 16:53:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "【上海釋出中心城區低溫藍色預警：最低氣溫將降至零下2℃左右】上海市氣象臺2026年12月26日16時50分發布中心城區低溫藍色預警訊號：預計明天早晨中心城區大部最低氣溫將降至零下2℃左右，請敏感人群做好防寒保暖措施。"
+    },
     {
       "id": "mkt:01a2b18a-9549-7dd3-b297-9fa7f7aab302",
       "time": "2026-12-26 16:49:38",
