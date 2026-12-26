@@ -1,7 +1,25 @@
 {
   "date": "2026-12-26",
-  "count": 164,
+  "count": 166,
   "items": [
+    {
+      "id": "5303482",
+      "time": "2026-12-26 09:51:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：隨著對打擊行動的擔憂加劇，一艘美國軍艦在古巴近海被發現。"
+    },
+    {
+      "id": "mkt:01a2b00a-e722-7dd3-b296-029f5ef5e40d",
+      "time": "2026-12-26 09:50:33",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China's highest-altitude UHV substation starts operations in Sichuan】China's highest-altitude UHV substation, the 1,000-kV Aba station at 3,620 meters, began operations on Dec. 25, completing the Aba-Chengdu East 1,000-kV UHV AC project, State Grid said."
+    },
     {
       "id": "5303481",
       "time": "2026-12-26 09:42:01",
