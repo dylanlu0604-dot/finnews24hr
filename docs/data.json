@@ -1,7 +1,36 @@
 {
-  "updated": "2026-12-26 23:05:54",
-  "count": 8702,
+  "updated": "2026-12-26 23:09:40",
+  "count": 8704,
   "items": [
+    {
+      "id": "mkt:01a2b2e5-836a-7dd3-b299-d65e5fe3842b",
+      "time": "2026-12-26 23:08:35",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "A magnitude-5.5 earthquake struck offshore Chile’s northern Atacama Region at 11:57 a.m. local time on the 26th, at a depth of 10 km, the University of Chile’s National Seismological Center reported."
+    },
+    {
+      "id": "5303728",
+      "time": "2026-12-26 23:08:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特週六表示，胡塞武裝發動導彈襲擊，造成兩名女性死亡，24人受傷。"
+    },
+    {
+      "id": "mkt:01a2b2e4-df62-7dd3-b299-cf3be0175372",
+      "time": "2026-12-26 23:07:52",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "【Iraq, Iran foreign ministers stress need to avoid escalation】Iraqi Foreign Minister Fuad Hussein and Iranian Foreign Minister Abbas Araghchi spoke by phone on the 26th, Iraq's Foreign Ministry said. Araghchi expressed concern over the situation in Baghdad and said Iran was committed to preventing escalation and ready to assist Iraq. Hussein said Iraq was also seeking to prevent escalation and bloodshed, and hoped talks by an Iraqi delegation in Tehran would ease regional tensions."
+    },
     {
       "id": "5303727",
       "time": "2026-12-26 23:05:15",
@@ -77208,14 +77237,6 @@
         "其他"
       ],
       "text": "羅馬尼亞國防部稱，F-16戰鬥機飛行員擊落一架侵犯該國領空的無人機。"
-    },
-    {
-      "id": "5291724",
-      "time": "2026-12-19 23:06:20",
-      "tags": [
-        "國際"
-      ],
-      "text": "羅馬尼亞總統：俄羅斯應對前一天在黑海針對三艘商船的無人機襲擊負責。"
     }
   ]
 }
