@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-26 22:58:17",
-  "count": 8702,
+  "updated": "2026-12-26 23:02:08",
+  "count": 8701,
   "items": [
+    {
+      "id": "mkt:01a2b2de-c4da-7dd3-b299-c5b9e5de93f2",
+      "time": "2026-12-26 23:01:13",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Converter blast during maintenance at Anhui steelmaker kills four】A blast during maintenance at the steelmaking plant of Xuanli Special Steel in Tongling, Anhui province, killed four people on Dec. 25, local authorities said. The incident occurred at about 1:40 p.m. during slag-dumping work as a converter was tilted. The plant had begun its annual maintenance shutdown that morning."
+    },
+    {
+      "id": "5303723",
+      "time": "2026-12-26 22:58:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "【羅傑斯遭遇網路安全事件，部分客戶資訊疑似洩露】羅傑斯公司發言人稱，確認發生網路安全事件，第三方可能獲取了客戶姓名、聯絡方式及其他資料。該公司表示，本次洩露不涉及財務資訊。羅傑斯於12月20日發現該事件，並且已通知執法部門。第三方未經授權訪問了加拿大安大略省、新不倫瑞克省以及紐芬蘭地區員工使用的一套內部系統。"
+    },
     {
       "id": "5303722",
       "time": "2026-12-26 22:57:15",
@@ -77188,33 +77208,6 @@
         "國際"
       ],
       "text": "以色列總理艾森科特：以色列軍隊將在加沙保持強大存在，直到哈馬斯的軍事和治理能力被瓦解。戰爭的最初目標仍未實現，以軍將在可預見的未來留在該地區。"
-    },
-    {
-      "id": "5291720",
-      "time": "2026-12-19 23:02:03",
-      "tags": [
-        "其他"
-      ],
-      "text": "SpaceX：火箭的完全快速可重複使用是人類迄今面臨的最艱鉅工程挑戰之一，攻克這一難題將為人類通往星辰開啟道路。"
-    },
-    {
-      "id": "5291719",
-      "time": "2026-12-19 23:00:50",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【伊拉克以石油資源吸引埃克森美孚雪佛龍，與歐佩克關係趨冷】伊拉克正提供利潤豐厚的新合同，以吸引美國石油公司重返其龐大的原油油田。伊拉克領導人稱，此舉將增加收入，並有助於為繞過霍爾木茲海峽的管道提供資金。這也可能加劇與歐佩克的緊張關係。近幾周，與埃克森美孚控股公司和雪佛龍的談判有所加快，這讓兩家公司在離開伊拉克和庫爾德地區不到三年後重返這個歐佩克第二大成員國的可能性上升。在特朗普政府的支援下，高管們認為，這些更為慷慨的合同是難得一遇的機會，他們多年來一直難以在伊拉克建立有利可圖的業務。對巴格達而言，這是提高該國長期停滯的石油產量、同時爭取在華盛頓具有重要影響力的公司投資的機會。"
-    },
-    {
-      "id": "mkt:01a28ecf-b60f-7449-ba12-54396c7609c4",
-      "time": "2026-12-19 22:58:26",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "Kallas: The EU is developing an emergency mechanism to coordinate responses and quickly support member states facing hostile acts that fall short of an armed attack. The bloc will also accelerate work on the Black Sea Maritime Security Center."
     }
   ]
 }

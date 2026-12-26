@@ -1,7 +1,27 @@
 {
   "date": "2026-12-26",
-  "count": 504,
+  "count": 506,
   "items": [
+    {
+      "id": "mkt:01a2b2de-c4da-7dd3-b299-c5b9e5de93f2",
+      "time": "2026-12-26 23:01:13",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Converter blast during maintenance at Anhui steelmaker kills four】A blast during maintenance at the steelmaking plant of Xuanli Special Steel in Tongling, Anhui province, killed four people on Dec. 25, local authorities said. The incident occurred at about 1:40 p.m. during slag-dumping work as a converter was tilted. The plant had begun its annual maintenance shutdown that morning."
+    },
+    {
+      "id": "5303723",
+      "time": "2026-12-26 22:58:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "【羅傑斯遭遇網路安全事件，部分客戶資訊疑似洩露】羅傑斯公司發言人稱，確認發生網路安全事件，第三方可能獲取了客戶姓名、聯絡方式及其他資料。該公司表示，本次洩露不涉及財務資訊。羅傑斯於12月20日發現該事件，並且已通知執法部門。第三方未經授權訪問了加拿大安大略省、新不倫瑞克省以及紐芬蘭地區員工使用的一套內部系統。"
+    },
     {
       "id": "5303722",
       "time": "2026-12-26 22:57:15",
