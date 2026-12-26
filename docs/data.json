@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-27 07:54:00",
-  "count": 8715,
+  "updated": "2026-12-27 07:57:41",
+  "count": 8714,
   "items": [
+    {
+      "id": "5303851",
+      "time": "2026-12-27 07:53:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "【江蘇省低空經濟產業聯盟在寧成立】12月25日，江蘇省低空經濟產業聯盟成立大會在南京舉行。省委常委、常務副省長張文兵出席並致辭。中國科學院院士祝世寧、王金龍、洪偉等出席。張文兵表示，省委、省政府高度重視低空經濟發展，將其納入“6+6”產業發展體系統籌謀劃推進。希望聯盟各成員單位把安全作為產業發展的前提，深化協同創新，做強做優產業生態，豐富拓展應用場景，攜手推動全省低空經濟健康有序發展。（新華日報）"
+    },
     {
       "id": "5303850",
       "time": "2026-12-27 07:51:02",
@@ -77297,27 +77305,6 @@
         "Impact bearish"
       ],
       "text": "Market sources: Japan may pull back from industrial investment if returns lag Japanese bond yields."
-    },
-    {
-      "id": "mkt:01a290bb-2f95-7449-ba13-fc5819bc8662",
-      "time": "2026-12-20 07:55:15",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "【Russia says it struck targets across Ukraine; Kyiv says it hit Russian refinery】Russia’s Defence Ministry said its forces struck Ukrainian transport and energy infrastructure used by the military, drone storage sites, military airfields and deployment points for Ukrainian troops and foreign mercenaries in 148 locations over the past 24 hours. Russian air defences shot down 582 Ukrainian fixed-wing drones. Ukraine’s General Staff said 115 clashes took place over the same period and its forces repelled Russian attacks on several fronts. Ukraine also said it struck a refinery in Russia’s Krasnodar region and a Russian military drone base overnight on March 18-19."
-    },
-    {
-      "id": "mkt:01a290ba-3858-7449-ba13-f22ebbe80cb5",
-      "time": "2026-12-20 07:54:12",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Cuban president says U.S. has no grounds to attack Cuba】Cuban President Miguel Díaz-Canel said on the 19th that the U.S. had no military, security or other grounds to justify an attack on Cuba. He said Havana had engaged directly with Washington this year to resolve differences through serious, responsible dialogue, but the U.S. had continued to take an aggressive stance, impose new coercive measures and repeatedly threaten an invasion."
     }
   ]
 }
