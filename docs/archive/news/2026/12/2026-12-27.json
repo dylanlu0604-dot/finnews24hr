@@ -1,7 +1,15 @@
 {
   "date": "2026-12-27",
-  "count": 56,
+  "count": 57,
   "items": [
+    {
+      "id": "mkt:01a2b3c5-8fe5-7dd3-b29a-80978d15e684",
+      "time": "2026-12-27 03:13:18",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Cuban President Miguel Díaz-Canel posted a video on Saturday showing him inspecting troops and emergency responders, praising their “heroic contribution to protecting our people.”"
+    },
     {
       "id": "5303779",
       "time": "2026-12-27 03:03:49",
