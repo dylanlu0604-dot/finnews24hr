@@ -1,7 +1,21 @@
 {
   "date": "2026-12-26",
-  "count": 316,
+  "count": 317,
   "items": [
+    {
+      "id": "mkt:01a2b156-9e51-7dd3-b297-414b78579e7d",
+      "time": "2026-12-26 15:52:53",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "1211.HK",
+        "Impact bullish"
+      ],
+      "text": "BYD has completed its 3,000th flash-charging highway station, extending coverage to 294 highways and nearly half of China’s highway service areas. Its “100 Cities, 1,000 Counties” rollout has expanded into county markets."
+    },
     {
       "id": "5303599",
       "time": "2026-12-26 15:46:41",
