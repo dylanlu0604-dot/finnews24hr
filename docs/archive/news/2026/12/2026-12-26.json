@@ -1,7 +1,31 @@
 {
   "date": "2026-12-26",
-  "count": 495,
+  "count": 498,
   "items": [
+    {
+      "id": "5303718",
+      "time": "2026-12-26 22:45:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "羅傑斯公司報告發生網路安全事件。"
+    },
+    {
+      "id": "5303717",
+      "time": "2026-12-26 22:45:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特領導的聯軍稱，已“處理”四艘向胡塞武裝控制的港口走私物資的船隻。"
+    },
+    {
+      "id": "mkt:01a2b2cf-1ce7-7dd3-b299-abd20e230de0",
+      "time": "2026-12-26 22:44:07",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Saudi-led coalition said it intercepted four vessels smuggling vital supplies to the Houthis via Ras Issa port."
+    },
     {
       "id": "5303716",
       "time": "2026-12-26 22:41:20",
