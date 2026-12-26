@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-26 16:39:56",
-  "count": 8722,
+  "updated": "2026-12-26 16:43:44",
+  "count": 8719,
   "items": [
+    {
+      "id": "5303615",
+      "time": "2026-12-26 16:40:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "剛果民主共和國政府資料顯示：埃博拉疫情已導致超過7000人死亡。"
+    },
     {
       "id": "5303614",
       "time": "2026-12-26 16:33:24",
@@ -77443,40 +77451,6 @@
         "Impact bullish"
       ],
       "text": "【TCL says AI applications generated more than 2.5 bln yuan in cumulative benefits over three years; deployed more than 10,000 AI agents】TCL said on Dec. 18 that it had deployed more than 10,000 AI agents, with AI penetration across end-to-end processes above 30%, trained about 2,000 AI professionals and token usage in 2026 set to exceed 140 tln. AI applications generated more than 2.5 bln yuan in cumulative benefits from 2023 to 2025; full-year 2026 benefits are expected to reach 2 bln yuan."
-    },
-    {
-      "id": "5291607",
-      "time": "2026-12-19 16:43:41",
-      "tags": [
-        "國際"
-      ],
-      "text": "【以軍襲擊加沙地帶多地，致多人傷亡】當地時間12月19日，據加沙地帶醫療部門訊息，自當天凌晨起，以軍對加沙地帶中部和南部多地發動襲擊。據悉，以軍戰機19日轟炸加沙地帶中部邁加齊難民營一處房屋並引發火災，造成2名巴勒斯坦人死亡、多人受傷。以軍炮兵當天還炮擊了加沙地帶中部布賴傑難民營北部地區，以軍坦克也在汗尤尼斯西北部開火。此外，一名巴勒斯坦人18日晚在以軍對加沙地帶南部汗尤尼斯的空襲中受傷，於19日傷重不治身亡。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a28d77-5151-7449-ba10-202daf6e9794",
-      "time": "2026-12-19 16:42:16",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "Indian regulators propose restricting children's social media use rather than imposing a blanket ban."
-    },
-    {
-      "id": "5291606",
-      "time": "2026-12-19 16:41:32",
-      "tags": [
-        "其他"
-      ],
-      "text": "【TCL：三年AI應用創造綜合效益超25億元，已上線超1萬個AI Agent】12月18日，TCL披露，其已上線超1萬個AI Agent，實現全流程AI滲透率超30%，培養約2000名AI人才，2026年Token消耗量超過14萬億。2023年至2025年，TCL透過AI應用累計創造綜合效益超過25億元，預計2026年全年將達到20億元。"
-    },
-    {
-      "id": "5291605",
-      "time": "2026-12-19 16:41:08",
-      "tags": [
-        "國際"
-      ],
-      "text": "據伊朗海關資料，儘管面臨美國海上封鎖，伊朗在過去六個月內仍進口了65公噸黃金，價值58億美元。2023年3月至2026年1月期間，伊朗進口了超過158公噸黃金，價值逾180億美元。"
     }
   ]
 }
