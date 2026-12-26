@@ -1,7 +1,15 @@
 {
   "date": "2026-12-26",
-  "count": 166,
+  "count": 167,
   "items": [
+    {
+      "id": "mkt:01a2b010-9121-7dd3-b296-0be70ae1e15a",
+      "time": "2026-12-26 09:56:45",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump reposted a New York Post article titled “New Yorkers should never accept a subway that is dirty, unsafe and frightening — let alone expensive.”"
+    },
     {
       "id": "5303482",
       "time": "2026-12-26 09:51:18",
