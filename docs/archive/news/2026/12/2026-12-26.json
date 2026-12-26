@@ -1,7 +1,15 @@
 {
   "date": "2026-12-26",
-  "count": 172,
+  "count": 173,
   "items": [
+    {
+      "id": "mkt:01a2b01d-2cdc-7dd3-b296-1cc3e48d1961",
+      "time": "2026-12-26 10:10:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【China to deepen development of unified national data market in 2027】China will deepen development of a unified national data market in 2027, the National Data Administration said. It plans detailed guidance on data rights, revenue distribution and security; policies allowing lawfully obtained data to be used for AI training and inference; and accountability rules to expand access to public data. Authorities will also promote the recognition of corporate data assets on balance sheets cautiously and draft a national data infrastructure action plan to improve secure data transfers and use of the national integrated computing network, lowering barriers to AI development and deployment. Newly established National Data Group plans to expand cooperation on data resource development and infrastructure."
+    },
     {
       "id": "5303486",
       "time": "2026-12-26 10:04:07",
