@@ -1,7 +1,41 @@
 {
-  "updated": "2026-12-26 09:59:57",
+  "updated": "2026-12-26 10:03:36",
   "count": 8757,
   "items": [
+    {
+      "id": "5303485",
+      "time": "2026-12-26 10:02:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "【部分地區最低氣溫將降至10℃及以下，海南釋出寒冷四級預警】海南省氣象局2026年12月26日9時30分發布寒冷四級預警：受強冷空氣影響，預計26日夜間，澄邁、臨高、定安、儋州、白沙、屯昌、瓊中和五指山8個市縣的大部分鄉鎮最低氣溫將降至10℃及以下，請有關單位和人員做好防範工作。"
+    },
+    {
+      "id": "mkt:01a2b015-0424-7dd3-b296-16e30694d46f",
+      "time": "2026-12-26 10:01:36",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China's Supreme People's Court Publishes 2025 Report on Judicial Review of Commercial Arbitration】China's Supreme People's Court said judicial support for arbitration strengthened in 2025, with improved review quality and efficiency and deeper cross-jurisdictional cooperation serving the Greater Bay Area."
+    },
+    {
+      "id": "5303484",
+      "time": "2026-12-26 10:01:11",
+      "tags": [
+        "行業"
+      ],
+      "text": "【中國黃金協會與三亞市人民政府簽署戰略合作協議 推動雙方合作走深走實】12月23日，作為2026國際黃金市場大會暨海南自由貿易港黃金產業發展大會的重要組成部分，三亞市黃金產業發展研討會在三亞舉行。會上，中國黃金協會與三亞市人民政府簽署戰略合作協議，雙方將圍繞產業交流、行業組織建設、招商引資、政策研究及人才培養引進等領域深化合作，推動行業資源與自貿港政策優勢有效銜接，為會員企業搭建高水平對外開放發展平臺，助力三亞黃金珠寶產業高質量發展和國際旅遊消費中心建設。"
+    },
+    {
+      "id": "5303483",
+      "time": "2026-12-26 10:00:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "【最高人民法院釋出《商事仲裁司法審查年度報告（2025）》】最高人民法院今天釋出《商事仲裁司法審查年度報告（2025）》。2025年，人民法院仲裁司法審查工作主要呈現以下特點："
+    },
     {
       "id": "mkt:01a2b010-9121-7dd3-b296-0be70ae1e15a",
       "time": "2026-12-26 09:56:45",
@@ -77737,46 +77771,6 @@
         "Japan & APAC"
       ],
       "text": "Japan's Economic Revitalization Minister Ryosei Akazawa met South Korean Trade Minister Kim Jung-kwan, discussing energy security and supply-chain cooperation, including Power Asia, anti-dumping and other bilateral trade issues, and global trade. They agreed to deepen cooperation."
-    },
-    {
-      "id": "5291148",
-      "time": "2026-12-19 10:02:30",
-      "tags": [
-        "其他"
-      ],
-      "text": "【有不法分子冒充使館人員實施電信詐騙，中國駐比利時使館緊急提醒】近日，中國駐比利時使館接到多起在比中國公民來電稱，有不法分子冒充使館工作人員來電，謊稱當事人近期在國內涉嫌違法犯罪活動、已被地方公安局立案調查，要求當事人前往使館“簽收檔案”，企圖藉機實施電信詐騙。臨近歲末年初，不法分子冒充駐外使領館和國內公檢法機關實施電信網路詐騙案件高發頻發。中國駐比利時使館緊急提醒全體在比中國公民：使館和國內公檢法機關不會透過電話或社交軟體辦案，不會要求當事人前往使館“簽收檔案”，不會將當事人轉接至任何所謂“國內機關”，更不會透過電話索取費用、要求轉賬。請在比中國公民務必提高警惕，堅決拒接陌生來電、拒收陌生簡訊電郵，切勿與可疑人員交談交流，不給不法分子可乘之機。如有任何疑問，可透過使館領保電話等核實確認。"
-    },
-    {
-      "id": "mkt:01a28c09-5062-7449-ba0e-448662452e4d",
-      "time": "2026-12-19 10:02:30",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "Copper",
-        "Impact bullish",
-        "CSI300"
-      ],
-      "text": "【China railway daily freight loadings top 200,000 in November, a record】China’s national railways shipped 3.78 bln tonnes of freight in January-November, up 1.3% YoY, with average daily loadings rising 1.8% to 190,000 railcars, China State Railway Group said on the 19th. November average daily loadings topped 200,000 for the first time, a record."
-    },
-    {
-      "id": "5291147",
-      "time": "2026-12-19 10:02:27",
-      "tags": [
-        "公司"
-      ],
-      "text": "【11月份國家鐵路日均裝車數突破20萬 創歷史新高】記者今天（19日）從國鐵集團獲悉，今年1至11月份，國家鐵路累計傳送貨物37.8億噸，日均裝車19萬車，同比分別增長1.3%、1.8%；其中11月份單月日均裝車數首次突破20萬車，創下歷史新高，為降低全社會物流成本、保障國民經濟平穩執行提供了可靠運輸支撐。為更好服務全國統一大市場建設，今年以來95306平臺新上線鐵水聯運“一單制”專案380個，集裝箱鐵水聯運量同比增長9.3%。今年前11個月，鐵公聯運量同比增長36.9%。1至11月份，中歐班列累計開行20692列，同比增長14.1%，已超過去年全年運量，其中11月份單月開行2031列，月度運量首次突破2000列大關；中亞班列累計開行13413列，同比增長2.5%，保持高位執行，為服務高質量共建“一帶一路”和我國高水平對外開放提供了有力運輸保障。（央視新聞）"
-    },
-    {
-      "id": "5291135",
-      "time": "2026-12-19 10:02:00",
-      "tags": [
-        "宏觀",
-        "公司",
-        "市場",
-        "國際"
-      ],
-      "text": "【馬來西亞擬向亞航提供援助 換取董事會話語權】據報道，馬來西亞政府原則上同意向低成本航空亞航集團提供資金支援，以此換取對其董事會及管理層組成的發言權。 報道稱，援助方案大機率涉及增發新股。燃油成本上漲令這家航司承壓。 亞航的資本重組計劃將稀釋聯合創始人託尼·費爾南德斯與卡馬魯丁·梅拉農的持股，二人目前間接持股比例為31.3%。 訊息人士表示，鑑於亞航對馬來西亞經濟與航空連通性的重要性，本次援助旨在保障航司持續運營。報道顯示，截至2026年11月，亞航佔據馬來西亞國內航空市場約40%的份額。 馬來西亞財政部近期表示，在研究亞航相關問題時，當局優先保障公共航空連通性以及本國航空業可持續發展。亞航暫未回應置評請求。"
     }
   ]
 }
