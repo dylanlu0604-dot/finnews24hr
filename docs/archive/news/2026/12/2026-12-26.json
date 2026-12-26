@@ -1,7 +1,30 @@
 {
   "date": "2026-12-26",
-  "count": 179,
+  "count": 181,
   "items": [
+    {
+      "id": "mkt:01a2b023-a534-7dd3-b296-36516c81de72",
+      "time": "2026-12-26 10:17:35",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "Hang Seng Index"
+      ],
+      "text": "【China to deepen urban digital renewal drive in 2027, data agency says】China will step up digital-society development in 2027, including a broader urban digital renewal drive focused on piloting citywide digital transformation in megacities and other large cities, the National Data Administration said. The agency will promote AI applications in employment, education, healthcare, eldercare, culture and tourism, and expand digital services to unlock consumption and investment potential in the services sector."
+    },
+    {
+      "id": "5303491",
+      "time": "2026-12-26 10:17:21",
+      "tags": [
+        "行業",
+        "其他"
+      ],
+      "text": "【國家資料局：2027年將深入實施城市數字更新行動】記者從25日舉行的全國資料工作會議上瞭解到，2027年將大力推進數字社會建設，包括深入實施城市數字更新行動。國家資料局負責人表示，國家資料局將會同相關部門深入實施城市數字更新行動，以超大特大城市為重點推進全域數字化轉型試點；強化人工智慧賦能，推動就業、教育、醫療、養老、文旅等領域，打造一批群眾獲得感強、可持續運營的數字社會標誌性應用場景；進一步擴大數智化服務供給，強化服務業數字消費和投資潛力釋放。（央視新聞）"
+    },
     {
       "id": "5303490",
       "time": "2026-12-26 10:13:23",
