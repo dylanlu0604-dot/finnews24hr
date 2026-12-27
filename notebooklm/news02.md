@@ -1,7 +1,205 @@
 # 24HR 財經快訊 - 第 2 部分（共 5 部分）
 
-_更新時間：2026-12-28 00:35:36_
-_本檔包含 1643 則快訊，約 304627 字_
+_更新時間：2026-12-28 04:56:57_
+_本檔包含 1644 則快訊，約 302363 字_
+
+---
+
+### 2026-12-25 19:40:52  #公司
+
+【必貝特：BEBT-706臨床試驗申請獲國家藥監局受理】必貝特公告，公司近日收到國家藥品監督管理局簽發的《受理通知書》，公司自主研發的PCSK9/Lp(a)雙靶點小干擾RNA藥物BEBT-706注射液用於治療伴有脂蛋白(a)水平升高且低密度脂蛋白膽固醇水平高於其個體治療目標的成年患者的臨床試驗申請已獲正式受理，受理號CXHL2601648。該申請尚需獲得國家藥品監督管理局的臨床試驗批准。
+
+---
+
+### 2026-12-25 19:40:48  #市場
+
+【瑞穗預計2027年開局延續震盪 首選Bloom Energy並看好博通】隨著2026年臨近尾聲，投資組合經理大多選擇按兵不動，等待科技股釋放更清晰訊號後再追加資金或削減現有倉位。瑞穗科技、媒體與電信分析師Jordan Klein表示，股市當前"不可預測且波動劇烈"，2027年開局很可能延續這種震盪格局。 在個股層面，Jordan Klein將Bloom Energy列為2027年首選多頭標的，理由是其上漲潛力，並將這家現場供電供應商視為觀察人工智慧能源供給的重要風向標。在半導體板塊中，Jordan Klein的一季度"迴避名單"包括英偉達、英特爾、美光科技以及Marvell Technology，理由是借貸成本、債務與融資問題正壓制整個AI交易。與之相對，他呼應華爾街較普遍的看法，將博通稱為2027年最穩妥的晶片標的。
+
+---
+
+### 2026-12-25 19:39:33  #公司
+
+【華人健康：營銷網路建設專案延期至2028年12月31日】華人健康公告，公司第五屆董事會第十八次會議審議透過《關於部分募集資金投資專案延期的議案》，同意在募投專案實施主體、募集資金投資用途和投資規模不變的情況下，將“營銷網路建設專案”達到預定可使用狀態時間延期至2028年12月31日。表決結果為9票贊成，0票棄權，0票反對，0票迴避。
+
+---
+
+### 2026-12-25 19:39:08  #MKT News
+
+An Islamic Revolutionary Guard Corps spokesman reiterated that Iran would not yield to trade restrictions.
+
+---
+
+### 2026-12-25 19:38:10  #國際
+
+伊朗伊斯蘭革命衛隊再次表示不會向貿易限制屈服。
+
+---
+
+### 2026-12-25 19:37:59  #公司
+
+深交所官網顯示，深圳市華普微電子股份有限公司創業板IPO註冊生效，保薦機構國泰海通。
+
+---
+
+### 2026-12-25 19:37:08  #公司
+
+【ST惠倫：黃力志等五名自然人合計持股達6.40%】ST惠倫公告稱，黃力志、李瑞蘭、蘇曉紅、黃景明、陳惠儀五名自然人因親屬關係合併計算持股，透過深交所集中競價交易增持公司股份，合計持股比例達6.40%，對應股份數量1796.19萬股。本次權益變動為財務性投資，不以謀求上市公司控制權為目的，資金均為自有資金。截至報告書籤署日，上述人員暫無未來12個月內繼續增持的明確計劃，所持股份不存在質押、凍結等權利限制。
+
+---
+
+### 2026-12-25 19:37:03  #MKT News #Market Regions #Europe & UK
+
+NATO Secretary-General Rutte: We will continue to strengthen defenses on the eastern flank.
+
+---
+
+### 2026-12-25 19:36:56  #其他
+
+【國家郵政局召開黨組會議】12月25日，國家郵政局召開黨組會議，傳達學習習近平總書記重要講話重要指示精神，聽取中央巡視整改進展情況彙報，審議《關於落實駐部紀檢監察組要求切實加強廉政風險防控的工作方案》《郵政管理系統鞏固拓展樹立和踐行正確政績觀學習教育成果工作措施》《2027年郵政快遞業更貼近民生實事》。局黨組書記、局長趙衝久主持會議，局黨組成員、副局長廖進榮、陳凱、沈鴻雁出席會議。中央紀委國家監委駐交通運輸部紀檢監察組有關同志列席會議。（國家郵政局）
+
+---
+
+### 2026-12-25 19:36:00  #公司
+
+【ST迪瑞：第七屆董事會完成換屆，選舉郎濤為董事長並續聘其為總經理】ST迪瑞公告，公司於2026年12月25日召開第七屆董事會第一次會議，審議透過選舉郎濤先生為公司第七屆董事會董事長，任期三年；同意設立戰略發展委員會、審計委員會、提名委員會、薪酬與考核委員會4個專門委員會並選舉各委員會委員；同意續聘郎濤先生為公司總經理，續聘牛丹丹女士、孫彬先生、汪博先生、安國柱先生為公司副總經理，續聘劉康先生為公司副總經理兼財務總監，續聘安國柱先生為公司董事會秘書。上述人員任期三年，自本次董事會審議透過之日起至第七屆董事會屆滿為止。各項議案表決結果均為9票同意，0票反對，0票棄權。
+
+---
+
+### 2026-12-25 19:35:58  #公司
+
+【漱玉平民：漱玉轉債轉股價格向下修正為12.04元/股】漱玉平民公告，公司此前披露擬向下修正“漱玉轉債”轉股價格，2026年12月25日公司召開2026年第五次臨時股東會審議透過相關議案，董事會決定將“漱玉轉債”轉股價格由14.91元/股向下修正為12.04元/股，修正後的轉股價格自2026年12月28日起生效。
+
+---
+
+### 2026-12-25 19:35:53  #公司
+
+【雲南能投：擬312.47萬元收購寧蒗公司100%股權並增資7500萬元】雲南能投公告，公司董事會審議透過以自有資金收購全資子公司雲南省鹽業有限公司非公開協議轉讓的寧蒗雲能新能源有限公司100%股權，收購價款為寧蒗公司最近一期經審計淨資產賬面淨值312.47萬元；同時擬以自有及自籌資金向寧蒗公司增資7500萬元，增資完成後寧蒗公司註冊資本將從300萬元增加至7800萬元。寧蒗公司為阿穀子風電場（二期）專案投資主體，本次交易不構成關聯交易，尚需提交公司股東會審議。
+
+---
+
+### 2026-12-25 19:35:50  #公司
+
+【粵桂股份：全資子公司擬收購寶晶新材60%股權】粵桂股份公告，公司第十屆董事會第九次會議審議透過《關於全資子公司收購廣東寶晶新材料有限公司60%股權暨關聯交易的議案》，本次交易圍繞公司“硫磷矽+新能源材料”產業方向，構建“銀粉—銀漿”縱向一體化產業體系。會議同時審議透過“十五五”發展戰略規劃、向銀行申請2027年度授信額度暨預計擔保額度、制定市值管理制度等議案，其中授信及擔保額度議案尚需提交股東會審議。
+
+---
+
+### 2026-12-25 19:35:37  #MKT News #Market Regions #Europe & UK
+
+NATO Secretary-General Rutte said he remains in close contact with Finnish President Stubb over the missile incident in Finland. NATO stands in full solidarity with Finland.
+
+---
+
+### 2026-12-25 19:35:36  #公司
+
+【科大國創：董事會同意聘任羅賢輝為董事會秘書】科大國創公告，公司第五屆董事會第十次會議審議透過《關於聘任公司董事會秘書的議案》，同意聘任羅賢輝先生為公司董事會秘書，任期為自本次董事會審議透過之日起至公司第五屆董事會屆滿為止。會議同時審議透過《關於部分募集資金投資專案延期的議案》，同意將“資料智慧平臺升級及產業化專案”達到預定可使用狀態的時間由2026年12月31日延期至2028年12月31日。
+
+---
+
+### 2026-12-25 19:35:20  #國際
+
+【伊朗支援俄羅斯擔任波斯灣調解人】12月25日，伊朗駐突尼西亞大使米爾·馬蘇德·侯賽尼安在回答塔斯社提問時表示，德黑蘭對俄羅斯幫助促進伊朗與波斯灣阿拉伯國家之間對話的倡議持積極態度。 “俄羅斯當然有能力和權威在伊朗和波斯灣國家之間進行調解，這方面不存在任何問題。俄羅斯是一個強大的國家，我們與俄羅斯和中國在處理本地區事務方面有著共同的立場。”他說道。 “我們與俄羅斯兄弟有著共識。俄羅斯外長拉夫羅夫與伊朗外長阿拉格奇保持著良好的關係。”這位外交官補充道。 在與記者會面時，米爾·馬蘇德·侯賽尼安還主張透過該地區各國自身的努力來確保區域安全，而無需美國軍隊的介入。“我們可以坐到談判桌前。是的，這有些困難，但我們可以坐下來，達成共識，確保我們自身的安全，”大使說，美國在該地區的存在並不能提供安全保障，相反，它只會破壞安全。（國是直通車）
+
+---
+
+### 2026-12-25 19:34:35  #其他
+
+北約秘書長呂特：北約完全堅定地與芬蘭站在一起。
+
+---
+
+### 2026-12-25 19:34:03  #其他
+
+北約秘書長呂特：芬蘭導彈事件是俄烏衝突造成的。
+
+---
+
+### 2026-12-25 19:33:50  #市場
+
+【廣東銅現貨升水突破4000元】今日廣東1#電解銅現貨對當月合約：好銅報升水4600元/噸較上一交易日漲400元/噸，平水銅報升水4300元/噸較上一交易日漲300元/噸，溼法銅報升水4240元/噸較上一交易日漲300元/噸。
+
+---
+
+### 2026-12-25 19:33:48  #公司
+
+【*ST易錄：重整計劃資本公積金轉增股本每10股轉增15股，股權登記日為2026年12月30日】*ST易錄公告，公司重整計劃已獲北京一中院裁定批准，進入執行階段。根據《重整計劃》，公司以現有總股本7.2億股為基數，按每10股轉增15股的比例實施資本公積金轉增股本，共計轉增10.8億股，轉增後總股本將增至18億股。轉增股票不向原出資人分配，其中5.1億股用於重整清償債務，5.7億股用於引入重整投資人。本次資本公積金轉增股本的股權登記日為2026年12月30日，轉增股本上市日為2026年12月31日，公司股票擬於2026年12月30日停牌1個交易日，2026年12月31日復牌。
+
+---
+
+### 2026-12-25 19:33:22  #其他
+
+北約秘書長呂特表示，他一直與芬蘭總統斯圖布保持密切聯絡。
+
+---
+
+### 2026-12-25 19:32:38  #國際
+
+印度儲備銀行：截至12月15日的兩週內，印度銀行存款同比增長16.2%。
+
+---
+
+### 2026-12-25 19:30:55  #公司
+
+【聯訊儀器：擬變更部分募投專案實施主體為控股子公司】聯訊儀器公告稱，公司擬將募投專案“儲存測試裝置研發及產業化建設專案”實施主體武漢聯訊、合肥聯訊由全資子公司變更為控股子公司。武漢聯訊擬引入長鑫芯越增資400萬元，獲其16.67%股權，公司放棄優先認購權；同時公司擬向員工持股平臺聯睿芯存轉讓武漢聯訊20%股權。交易完成後，公司持有武漢聯訊63.33%股權。原向武漢聯訊提供的不超過2億元募投無息借款，自其成為非全資子公司起利率參照同期LPR。該事項尚待公司2027年第一次臨時股東會審議。
+
+---
+
+### 2026-12-25 19:30:09  #國際
+
+印度外匯儲備較前一週減少11.73億美元。
+
+---
+
+### 2026-12-25 19:29:27  #MKT News #WTI #Impact bullish #Brent #XAUUSD
+
+Any ground offensive will be resisted by Iranian forces, and U.S. failures in Afghanistan and Iraq show the high cost of such wars, an IRGC spokesman said.
+
+---
+
+### 2026-12-25 19:29:16  #MKT News #Important #Market Regions #Greater China #CSI300 #Impact bullish #SSE Composite #SZSE Component
+
+【China's CSRC and other departments to strengthen state-backed role in stabilizing markets, optimize Central Huijin’s quasi-stabilization fund function】Authorities will coordinate implementation of existing policies and develop additional measures to improve China’s market-stabilization framework, strengthen the role of state-backed investors and optimize Central Huijin’s quasi-stabilization fund function. They will ensure ample liquidity and make fuller use of structural monetary policy tools supporting capital markets, ease policies for insurers and pension funds to invest in equities, and promote long-term investment through longer-horizon performance assessments. State-owned listed companies will be urged to lead on market-value management, dividends and buybacks.
+
+---
+
+### 2026-12-25 19:29:10  #公司
+
+【華峰測控：向103名激勵物件首次授予22.7萬股限制性股票】華峰測控公告，公司2026年第一次臨時股東會已批准實施2026年限制性股票激勵計劃，並授權董事會辦理相關事宜。董事會認為授予條件已經成就，同意以2026年12月25日為授予日，向包括董事、高階管理人員、核心技術人員等共計103名激勵物件授予22.7萬股第二類限制性股票，授予價格為134.18元/股。關聯董事孫鏹、蔡琳、徐捷爽迴避表決。
+
+---
+
+### 2026-12-25 19:29:00  #公司
+
+【京儀裝備：擬投資約11.55億元建設高階半導體裝置產業化專案】京儀裝備公告，公司擬在北京經濟技術開發區投資建設高階半導體裝置產業化專案，專案總投資約11.55億元（含土地出讓金），預計整體建設週期為4年，主要圍繞高階半導體專用溫控裝置及半導體專用真空泵等產品進行產線佈局。該事項已經公司第二屆董事會第十五次會議審議透過，無需提交股東會審議。專案所涉土地尚需透過招拍掛程式取得，並需履行立項備案、環評審批等程式。
+
+---
+
+### 2026-12-25 19:28:58  #國際
+
+伊朗革命衛隊發言人：如果敵人進行侵犯，美國在該地區人工智慧（資料）中心的投資將面臨風險。
+
+---
+
+### 2026-12-25 19:28:37  #MKT News #Important #Market Themes #AI Revolution #WTI #Impact bullish #Brent
+
+Iranian Revolutionary Guard Corps spokesman: If the enemy commits aggression, U.S. investments in AI data centers in the region will be at risk.
+
+---
+
+### 2026-12-25 19:27:54  #公司
+
+【廣哈通訊：董事會完成換屆，選舉孫業全為董事長並續聘王勇為總經理】廣哈通訊公告，公司第六屆董事會第一次會議於2026年12月25日召開，審議透過選舉孫業全為公司第六屆董事會董事長，任期三年；繼續聘任王勇為公司總經理，繼續聘任盧永寧為常務副總經理，張聚明、王季束為副總經理，夏曉軍為董事會秘書及財務負責人，餘銳為證券事務代表，劉慧芸為內審負責人，任期均為三年。會議還審議透過使用自有資金支付募投專案部分款項並以募集資金等額置換的議案，同意以募集資金等額置換2026年9月9日至2026年12月14日期間以自有資金先行支付的募投專案研發人員薪酬共計1145.19萬元。
+
+---
+
+### 2026-12-25 19:27:44  #公司
+
+【ST惠倫：股東黃力志等合計增持至6.40%】ST惠倫公告，公司收到股東黃力志、李瑞蘭、蘇曉紅、黃景明、陳惠儀出具的《簡式權益變動報告書》，上述股東透過深圳證券交易所集中競價交易方式增持公司股份。截至2026年12月25日，黃力志、李瑞蘭、蘇曉紅、黃景明、陳惠儀合計持有公司股份17961896股，佔公司總股本的6.40%，其中黃力志持股11419556股，佔4.07%；蘇曉紅持股613.71萬股，佔2.19%；黃景明持股40.52萬股，佔0.14%。本次權益變動不觸及要約收購，不會導致公司控股股東及實際控制人發生變化。
+
+---
+
+### 2026-12-25 19:27:42  #公司
+
+【亞太實業：與關聯方共同投資設立合資公司已完成設立登記】亞太實業公告，公司此前披露擬與蘭州星箭、北京沐原共同出資5000萬元設立甘肅星箭科技有限公司，其中公司以貨幣方式出資1000萬元，佔註冊資本的20%。近日，公司與蘭州星箭、北京沐原及自然人任曉更、任俊奇完成了《投資協議》的簽署；合資公司甘肅星箭已完成設立登記並取得《營業執照》，註冊資本為5000萬元整，成立日期為2026年12月25日。公司正會同各方按照《投資協議》約定推進各方出資等後續工作。
 
 ---
 
@@ -9735,197 +9933,5 @@ Southbound funds recorded net buying of 664 million yuan today. Through Shanghai
 ### 2026-12-24 17:34:22  #公司
 
 【珠海港：擬1.71億元收購宿州德仁100%股權】珠海港公告稱，公司下屬控股子公司珠海港昇新能源股份有限公司擬收購安徽新廣茂能源投資有限公司持有的宿州德仁風力發電有限公司100%股權，股權轉讓價格為1.71億元，資金來源為珠海港昇自有資金及併購融資，目前相關協議尚未簽署。本次交易不構成關聯交易及重大資產重組，無需公司股東會批准。宿州德仁持有裝機容量48MW的夾溝風電場，2025年實現營業收入6958.32萬元、淨利潤2622.45萬元。
-
----
-
-### 2026-12-24 17:34:17  #公司
-
-【康華生物：擬5000萬元-1億元回購股份用於股權激勵】康華生物公告稱，公司擬以集中競價交易方式回購部分A股非限售股票，用於股權激勵或員工持股計劃。回購資金總額不低於5000萬元且不超過1億元，回購價格不超過65.64元/股，按回購價上限測算，預計回購股份數量約76.17萬股至152.35萬股，佔公司總股本的0.5862%至1.1724%。回購實施期限為自董事會審議透過回購方案之日起12個月內，資金來源為自有資金和/或自籌資金。公司董事、高管、控股股東及其一致行動人、持股5%以上股東未來六個月無減持計劃。本次回購存在股價超回購價上限等無法按計劃實施的風險，敬請投資者注意投資風險。
-
----
-
-### 2026-12-24 17:34:02  #國際
-
-印度內閣就鐵路和公路作出決定，瓦伊什瑙表示。
-
----
-
-### 2026-12-24 17:33:59  #其他
-
-【銀華基金楊宇：2027年將收益寄希望於單一方向資產面臨較大挑戰】銀華基金資產配置與投顧辦公室主任楊宇出席2027全球與中國資本市場展望論壇，並做《2027年財富市場展望：變局下的策略重構與服務升級》主旨演講。楊宇表示，從風險投放角度考慮，將收益寄希望於某一個單一方向，在2027年會有較大挑戰。銀華基金這兩年做得較多的是從多資產到多策略。在多資產相關性顯著提高後，透過差異性策略對多資產做補充。具體做法包括尋找具備低波特徵的資產，疊加基於ETF的重視風險管理的交易性策略，在風險評價框架下適當做戰術輪動。此外，銀華基金也在嘗試產品化解決方案，包括基於紅利的波動生息策略，分散收益來源對β的單一依賴，做好策略間相關性跟蹤，以及買方投顧替客戶做整體風險管理和風險投放。
-
----
-
-### 2026-12-24 17:33:47  #其他
-
-工信部發布關於公開徵求《民用無人駕駛航空器常規無線電反制裝置通用技術要求》強制性國家標準（徵求意見稿）意見的公示。
-
----
-
-### 2026-12-24 17:32:56  #公司 #市場
-
-【合富中國：股票交易異常波動 無應披露未披露重大事項】合富中國公告稱，公司股票於2026年12月23日、12月24日連續兩個交易日收盤價格漲幅偏離值累計超過20%，屬於股票交易異常波動情形。經自查並向控股股東、間接控股股東核實，公司主營業務及內外部經營環境未發生重大變化，不存在應披露而未披露的重大事項，董監高、控股股東及間接控股股東在異動期間均未買賣公司股票。敬請廣大投資者注意交易風險，理性投資。
-
----
-
-### 2026-12-24 17:32:24  #公司
-
-【陝建股份：擬向控股股東轉讓應收賬款 交易價5.28億元】陝建股份公告稱，公司及控股子公司擬將合計持有的賬面原值6.12億元、賬面淨值3.03億元的應收賬款，轉讓給控股股東陝建控股，交易價格為評估值5.28億元，陝建控股以現金方式支付，交易將於2026年12月31日前完成。本次交易構成關聯交易，不構成重大資產重組，無需提交股東會審議，尚待陝建控股決策。交易完成後將增加公司所有者權益，對財務狀況及經營成果產生積極影響。
-
----
-
-### 2026-12-24 17:32:13  #公司
-
-【陝建股份：全資子公司中標12.94億元施工專案】陝建股份公告，2026年11月，公司及下屬子公司中標5億元以上施工專案，其中新疆天合能化新材料有限公司智慧生態光伏耦合綠色特種樹脂低碳轉型升級示範工程（一期）乙醇板塊三標段乙醇裝置及配套公輔EPC總承包專案，中標人為公司全資子公司北京石油化工工程有限公司，中標金額12.94億元。
-
----
-
-### 2026-12-24 17:32:09  #公司
-
-【深天馬A：玻璃基封裝業務仍處在技術預研階段 未實現批次銷售】深天馬A(000050)12月24日在接待機構調研時表示，公司與產業鏈合作伙伴協同進行玻璃基封裝基板樣品開發，截至目前，已完成510mm*515mm玻璃基封裝展品（樣品）的製備和展示，將根據下游客戶需求持續最佳化。目前，公司玻璃基封裝業務仍處在技術預研階段，僅有少量研發樣品用於技術驗證，未實現批次銷售，預計短期內不會對公司經營業績產生重大影響，後續技術及商業化程序還存在不確定性。
-
----
-
-### 2026-12-24 17:30:32  #其他
-
-【巴基斯坦總理下令對自殺式爆炸襲擊展開調查】巴基斯坦警方24日說，該國西北部開伯爾-普什圖省一葬禮現場當天發生自殺式爆炸襲擊，已造成至少16人死亡、55人受傷。巴基斯坦總理夏巴茲下令對襲擊事件展開全面調查。當地警方表示，爆炸發生在該省開伯爾地區，當時人們正在舉行葬禮。救援人員說，傷者已被送往該省首府白沙瓦的多家醫院。巴基斯坦總統扎爾達里、總理夏巴茲分別發表宣告譴責這起襲擊，並對遇難者家屬表示慰問。目前，尚無任何組織宣稱實施此次襲擊。（新華社）
-
----
-
-### 2026-12-24 17:30:25  #其他
-
-【海關總署署長孫梅君會見亞塞拜然國家海關委員會主席巴吉洛夫】12月21日，海關總署署長孫梅君在署會見亞塞拜然國家海關委員會主席巴吉洛夫一行。雙方就落實兩國元首關於建立全面戰略伙伴關係的重要共識，開展智慧海關、AEO互認、原產地、貿易統計、行政互助、能力建設、“關鐵通”合作，建立署級溝通協調機制等深入交換意見，達成廣泛共識。
-
----
-
-### 2026-12-24 17:30:02  #國際
-
-中國駐日本大使館發言人24日就村田晃大非法持刀侵闖中國駐日使館案的判決結果答記者問時表示，日方無視自身承擔的國際法義務，無視此案嚴重性和惡劣影響，敷衍淡化處理案犯重大罪責，姑息縱容右翼危險極端行徑，中方對此強烈譴責，已向日方提出強烈抗議。（新華社）
-
----
-
-### 2026-12-24 17:29:50  #其他
-
-【上交所：鼓勵認可REITs長期投資價值、秉持長期投資理念的投資者參與網下詢價】上交所釋出關於進一步最佳化不動產投資信託基金（REITs）發行交易機制有關事項的通知，鼓勵認可REITs長期投資價值、秉持長期投資理念的投資者參與網下詢價。基金管理人、財務顧問可以透過分類配售等方式，與網下投資者約定差異化的鎖定份額比例及期限，鼓勵長期投資。研究探索高低價剔除機制，引導投資者重視研究、獨立審慎報價，促進市場化合理定價。
-
----
-
-### 2026-12-24 17:29:05  #宏觀
-
-【兩部門：已有序完成困難群眾一次性生活補助發放】從民政部獲悉，為切實改善困難群眾基本生活，民政部、財政部日前啟動向特困人員、孤兒等困難群眾發放一次性生活補助。補助所需資金全部由中央和省級財政承擔，其中中央財政承擔95%。目前，發放工作已有序完成。此次補助發放，是落實中央經濟工作會議要求，按照國務院部署，關心關愛睏難群眾、傳遞黨和政府溫暖的重要民生實事。兩部門要求各地有關部門嚴格稽核發放物件資格，規範發放程式，確保資金專款專用，按時足額髮放。(新華社)
-
----
-
-### 2026-12-24 17:28:15  #MKT News #Important #Market Regions #Greater China
-
-【Shanghai Stock Exchange to encourage public funds to increase REIT allocations and advance REIT inclusion in Stock Connect】The Shanghai Stock Exchange will support listed REITs with stable operations, effective governance and strong disclosure in expanding through asset acquisitions, additional offerings and mergers, boosting asset scale and resilience. Under CSRC guidance, it will develop REIT indexes, study launching REIT ETFs and support growth in the number and scale of REIT index funds. It will also encourage public funds to increase REIT holdings to improve secondary-market liquidity and pricing efficiency, advance REIT inclusion in Stock Connect, and promote investment by insurers, social security funds and annuity funds.
-
----
-
-### 2026-12-24 17:28:01  #公司
-
-【韓建河山：擬1300萬元出售吉泰河山40%股權】韓建河山公告，公司擬將持有的參股公司河北吉泰河山新材料科技有限公司40%股權協議轉讓給冀延彬，交易對價為1300萬元，本次交易完成後公司將不再持有標的公司股權。標的公司已不再開展實際業務且處於虧損狀態，2026年前三季度淨利潤虧損1965.42萬元。本次交易已經公司第五屆董事會第十一次會議審議透過，免於提交股東會審議。
-
----
-
-### 2026-12-24 17:27:40  #MKT News #Market Regions #Greater China
-
-【Shanghai Stock Exchange encourages original equity holders to reserve funds for post-listing REIT purchases】The Shanghai Stock Exchange issued measures to further optimize REIT issuance and trading, encouraging original equity holders to earmark part of net proceeds for purchases in the secondary market after listing. Major unitholders are encouraged to release locked-up units in stages after the lockup expires. Fund managers may hire market makers and pay service fees in accordance with rules. Fund managers and operating managers should respond promptly to investor concerns and disclose underlying asset performance when operations change or secondary-market prices are volatile. Institutional investors are encouraged to adopt longer-term performance assessments and tailor risk controls, including stop-loss thresholds, to REITs’ equity-like characteristics. Fund managers and financial advisers sponsoring REITs are encouraged to have their in-house investment teams participate in secondary-market trading.
-
----
-
-### 2026-12-24 17:27:17  #MKT News #Important #Market Regions #Greater China
-
-【Shanghai Stock Exchange encourages long-term investors to participate in REITs offline price inquiries】The Shanghai Stock Exchange issued measures to further optimize China REIT issuance and trading, encouraging investors who recognize REITs’ long-term value to participate in offline price inquiries. Fund managers and financial advisers may use allocation categories to agree on different lock-up ratios and periods with investors, promoting long-term investment. The exchange will study a mechanism to exclude high and low quotes to encourage independent, research-based pricing.
-
----
-
-### 2026-12-24 17:27:05  #公司 #觀點
-
-【中金輻照：擬收購雲南元赫科技70%股權】中金輻照公告稱，公司與相關方達成初步意向，擬以自有資金現金收購雲南元赫科技有限公司70%股權，收購完成後元赫科技將成為公司控股子公司，納入合併報表範圍。本次交易預計不構成關聯交易，不構成重大資產重組。目前該事項尚處於籌劃階段，交易方案需進一步論證協商，能否最終完成存在不確定性。
-
----
-
-### 2026-12-24 17:26:56  #公司
-
-【新澳股份：擬回購登出11.44萬股限制性股票並減資】新澳股份公告稱，公司已審議透過回購登出2023年限制性股票激勵計劃中9名激勵物件已獲授但尚未解除限售的全部限制性股票11.44萬股，回購登出完成後公司註冊資本將由9.49億元減少至9.49億元，總股本同步減少。因涉及註冊資本減少，公司通知債權人可自接到通知之日起30日內、未接到通知者自公告披露之日起45日內，憑有效債權檔案要求公司清償債務或提供相應擔保。
-
----
-
-### 2026-12-24 17:26:36  #央行 #中國央行
-
-【央行：12月25日將開展2000億元MLF操作】為保持銀行體系流動性充裕，2026年12月25日，中國人民銀行將以固定數量、利率招標、多重價位中標方式開展2000億元MLF操作，期限為1年期。
-
----
-
-### 2026-12-24 17:26:24  #央行 #其他 #焦點
-
-中國人民銀行：2026年12月25日，中國人民銀行將以固定數量、利率招標、多重價位中標方式開展2000億元MLF操作，期限為1年期。
-
----
-
-### 2026-12-24 17:26:23  #MKT News #Important #Market Regions #Greater China
-
-The PBOC will conduct a 200 bln yuan, one-year MLF operation on Dec. 25, 2026, using a fixed-amount, interest-rate tender with multiple-price awards.
-
----
-
-### 2026-12-24 17:26:16  #國際
-
-【特朗普稱臺積電得州投資擴大20倍 從226億美元升至4500億美元】特朗普週三稱，臺積電在美國得州投資將攀升至4000億-4500億美元，與臺積電官方宣佈的226億美元相差巨大。特朗普還進一步警告，稱無法在18個月內完成工廠建設的製造商將面臨美國的高額關稅。
-
----
-
-### 2026-12-24 17:25:25  #其他 #焦點
-
-【上交所：研究推出REITs交易型開放式基金（ETF）產品 進一步推動公募基金加大對REITs的配置力度】上交所釋出關於進一步最佳化不動產投資信託基金（REITs）發行交易機制有關事項的通知，支援運營穩健、治理有效、資訊披露質量較高的已上市REITs透過購入資產、擴募、合併等方式做優做強，提升單隻REITs資產規模和風險抵禦能力。本所將在中國證監會指導下，豐富REITs指數體系，研究推出REITs交易型開放式基金（ETF）產品，配合拓展REITs指數基金產品數量和規模，持續豐富指數化投資工具；進一步推動公募基金加大對REITs的配置力度，提升二級市場流動性和市場定價效率；推動將REITs納入滬深港通，提高市場對外開放水平；持續推動保險資金、社保基金、年金基金等中長期資金參與REITs投資，健全“長錢長投”的市場生態。
-
----
-
-### 2026-12-24 17:25:10  #宏觀
-
-財政部發布關於印發《會計人才體系建設實施方案（2026—2030年）》的通知。
-
----
-
-### 2026-12-24 17:24:14  #MKT News #Market Regions #Europe & UK
-
-【Stournaras: Greece must keep cutting debt and boost competitiveness to regain A-category rating】Greece must sustain public debt reduction and raise productivity and competitiveness to regain an A-category credit rating, ECB policymaker and Bank of Greece Governor Yannis Stournaras said on Thursday. Greece returned to investment grade in 2023 after 13 years at junk status, but remains three to four notches below A-category ratings at major agencies. Stournaras also cited reducing public-sector bureaucracy, speeding up court rulings and narrowing the current account deficit, now about 6% of GDP, as priorities.
-
----
-
-### 2026-12-24 17:24:03  #公司
-
-【綠通科技：控股股東、實際控制人、董事長提議回購公司股份，資金總額不低於5000萬元且不超過8000萬元】綠通科技公告，公司於2026年12月24日收到控股股東、實際控制人、董事長張志江《關於提議回購公司股份的函》，提議公司使用首次公開發行人民幣普通股取得的部分超募資金以集中競價交易方式回購公司已發行的部分人民幣普通股（A股）股票，用於登出並減少公司註冊資本。本次回購股份的資金總額不低於人民幣5000萬元（含）且不超過人民幣8000萬元（含），回購價格不超過董事會透過回購股份決議前30個交易日公司股票交易均價的150%，回購期限自公司股東會審議透過回購方案之日起12個月內。
-
----
-
-### 2026-12-24 17:23:58  #公司
-
-【遠方資訊：完成出售參股子公司紐邁分析10%股份】遠方資訊公告稱，公司已透過全國中小企業股份轉讓系統以競價及大宗交易方式，完成所持蘇州紐邁分析儀器股份有限公司360萬股股份（佔其總股本10%）的轉讓交割，轉讓總價2700萬元，受讓方為湖北和潤聯投資管理有限公司。本次交易完成後，公司不再持有紐邁分析股份，可獲得一定投資收益，有利於實現股東利益最大化。
-
----
-
-### 2026-12-24 17:23:48  #公司
-
-【葉門胡塞武裝稱襲擊沙特阿美石油公司天然氣處理廠】葉門胡塞武裝24日說，該組織襲擊了沙烏地阿拉伯東部地區沙特阿美石油公司旗下的舍德古姆天然氣處理廠，導致該設施著火。胡塞武裝軍事發言人葉海亞·薩雷亞當天透過該組織控制的馬西拉電視臺發表宣告說，此次襲擊“精準、直接”命中該天然氣處理廠，並引發大火。薩雷亞未透露此次襲擊的具體時間。馬西拉電視臺當天報道稱，沙特空襲了葉門西南部塔伊茲省紅海沿岸的穆哈港和一所學校，以及薩那省桑漢區的道路維修裝置。報道還稱，沙特對葉門北部阿姆蘭省的阿姆蘭水泥廠發動多次空襲，並對該省蘇夫延區的通訊網路發動5次空襲，但未透露空襲造成的人員傷亡情況。（新華社）
-
----
-
-### 2026-12-24 17:23:13  #國際
-
-伊朗伊斯蘭革命衛隊週四聲稱，3艘油輪在霍爾木茲島附近觸雷。
-
----
-
-### 2026-12-24 17:22:03  #其他
-
-【復星醫藥等在四川成立生物醫藥產業股權基金】企查查APP顯示，近日，四川省成都市蓉復生物醫藥產業股權投資基金合夥企業（有限合夥）成立，出資額20億元，經營範圍包含以私募基金從事股權投資、投資管理、資產管理等活動。企查查股權穿透顯示，該企業由復星醫藥旗下蘇州君明致遠創業投資合夥企業（有限合夥）等共同出資。
-
----
-
-### 2026-12-24 17:22:00  #MKT News #Macro & Rates #Market Regions #Europe & UK #EURUSD #Impact bearish #DAX #Impact bullish
-
-【ECB Governing Council member Stournaras: ECB likely to pause rate hikes at next meeting】ECB Governing Council member and Bank of Greece Governor Stournaras said a rate pause at the next meeting was likely, adding that rising inf did not warrant a more aggressive response. The ECB has raised rates for the third time this year and expects inf to remain above its 2% target until 2028, supporting market expectations for further tightening. Stournaras said the ECB sought a gradual adjustment that would curb inf without harming the real economy or banking system, and that an aggressive response was effectively ruled out absent a major change.
 
 ---
