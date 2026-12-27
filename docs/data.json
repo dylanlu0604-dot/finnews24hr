@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-27 10:38:09",
-  "count": 8747,
+  "updated": "2026-12-27 10:41:52",
+  "count": 8748,
   "items": [
+    {
+      "id": "mkt:01a2b55c-ed66-7dd3-b29c-1f6deb0f40b3",
+      "time": "2026-12-27 10:38:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【At least 9 killed in crowd crush in Cameroon】Cameroon media reported that a crowd crush at a concert venue on the evening of the 26th killed at least nine people."
+    },
+    {
+      "id": "5304420",
+      "time": "2026-12-27 10:37:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "據喀麥隆媒體報道，26日晚，喀麥隆一演唱會舉辦地發生踩踏事件，造成至少9人死亡。（新華社）"
+    },
     {
       "id": "5304419",
       "time": "2026-12-27 10:37:35",
@@ -77618,16 +77634,6 @@
         "其他"
       ],
       "text": "【既是“超級賣家”也是“超級買家” 我國中間品出口比重達到約50%】第18屆中國經濟年會（2026—2027）今天在北京舉辦。中央財辦分管日常工作的副主任、中央農辦主任韓文秀在年會上表示，我國中間品出口比重達到約50%，在全球產業鏈供應鏈中的樞紐地位進一步上升。韓文秀表示，改革開放不斷深化，全國統一大市場建設取得積極進展，要素市場化改革逐步深入，入境免籤政策效應明顯，中國遊、中國購火遍全球。面對國際經貿壁壘增多，我國外貿逆勢上揚，對經濟增長形成有力支撐，立下汗馬功勞。同時，前11個月我國進口增長24.6%，比出口增速高6.5個百分點，這表明我國既是“超級賣家”，也是“超級買家”。我國中間品出口比重達到約50%，成為“工廠的工廠”。在全球產業鏈供應鏈中的樞紐地位進一步上升。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a29152-29ba-7449-ba14-bd2bcdf22e25",
-      "time": "2026-12-20 10:40:10",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "【OpenAI paper claims proof of core BSD rank equality across all ranks】OpenAI merged a revised paper on the Birch and Swinnerton-Dyer conjecture into its main code repository on Dec. 19, claiming to prove the core rank equality: the rank of an elliptic curve’s group of rational points equals the order of vanishing of its L-function at 1, for all ranks. The proof remains subject to independent review and verification by the mathematical community."
     }
   ]
 }
