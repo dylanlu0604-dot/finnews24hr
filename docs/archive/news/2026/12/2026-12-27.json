@@ -1,7 +1,25 @@
 {
   "date": "2026-12-27",
-  "count": 250,
+  "count": 252,
   "items": [
+    {
+      "id": "mkt:01a2b56d-6aad-7dd3-b29c-2e87e986003a",
+      "time": "2026-12-27 10:56:16",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【Magnitude 5.5 earthquake near Davao Occidental, Philippines】A magnitude 5.5 earthquake struck 97 km southeast of Davao Occidental province on Mindanao at 10:30 a.m. on Dec. 27, at a depth of 10 km, the Philippine Institute of Volcanology and Seismology said."
+    },
+    {
+      "id": "5304426",
+      "time": "2026-12-27 10:55:43",
+      "tags": [
+        "市場"
+      ],
+      "text": "【蘋果、伯克希爾成為AI交易對沖標的】今年以來，當晶片股頻頻遭遇重挫時，科技巨頭蘋果和投資巨頭伯克希爾·哈撒韋卻屢屢逆勢上漲，成為華爾街對沖人工智慧（AI）交易風險的意外之選。據相關統計，在1997年以來的典型年份，費城半導體指數單日下跌至少2%時，蘋果逆勢上漲的比例通常僅為七分之一左右，伯克希爾則不足三分之一。這意味著，蘋果今年的逆勢上漲比例達到歷史通常水平的約四倍。"
+    },
     {
       "id": "5304425",
       "time": "2026-12-27 10:52:12",
