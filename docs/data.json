@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-28 00:01:50",
-  "count": 8650,
+  "updated": "2026-12-28 00:05:44",
+  "count": 8649,
   "items": [
+    {
+      "id": "5304707",
+      "time": "2026-12-28 00:03:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "【加共體對美國軍事威脅古巴表示關切】當地時間12月27日，加勒比共同體（加共體）政府首腦會議發表宣告，對美國不斷升級對古巴的軍事行動威脅表示關切。宣告指出，軍事行動將嚴重影響古巴民眾以及在古巴工作和學習的加共體成員國公民的生活，並可能危及整個加勒比地區的社會和經濟穩定。（央視新聞）"
+    },
+    {
+      "id": "5304706",
+      "time": "2026-12-28 00:03:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "訊息人士：伊拉克代表團在德黑蘭舉行的緊張會談中告訴伊朗官員，伊拉克的主權不容談判，巴格達不會允許其領土被用於發動襲擊。該代表團還敦促德黑蘭直接與伊拉克政府打交道，而不是與武裝派別接觸，並重申巴格達將武器置於國家專屬控制之下的決心。"
+    },
     {
       "id": "5304705",
       "time": "2026-12-27 23:57:26",
@@ -76608,31 +76624,6 @@
         "公司"
       ],
       "text": "微軟CEO納德拉：建議對人工智慧網路防禦按算力成本定價。"
-    },
-    {
-      "id": "5292365",
-      "time": "2026-12-21 00:04:55",
-      "tags": [
-        "公司",
-        "觀點"
-      ],
-      "text": "微軟CEO納德拉：理解摩根大通CEO戴蒙對AI網路防禦費用的不滿。"
-    },
-    {
-      "id": "mkt:01a29430-bbd4-7449-ba19-3b292331c4d7",
-      "time": "2026-12-21 00:02:31",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Clashes erupt in Israel as Netanyahu calls to 'overthrow government'】Thousands of anti-government protesters rallied in Tel Aviv on the evening of the 19th against the new government led by Prime Minister Eisenkot. Clashes with police wounded at least 43 officers and dozens of others, while nearby traffic was disrupted for hours. Eisenkot condemned the violence, saying it had crossed a red line, and urged the opposition to act responsibly. Former Prime Minister and opposition leader Netanyahu accused the government of endangering national security and vowed to continue nationwide protests until it was toppled."
-    },
-    {
-      "id": "5292363",
-      "time": "2026-12-21 00:02:26",
-      "tags": [
-        "其他"
-      ],
-      "text": "【油輪在伊拉克近海被擊中，殘骸落至另一艘錨泊油輪】伊拉克安全媒體小組稱，一艘油輪在伊拉克領海內遭一架不明無人機攻擊。油輪SHT2於週日下午13時55分在船對船轉運區內被攻擊。無人機擊中該船煙囪後墜入海中。無人機殘骸落在附近錨泊的油輪OPHELIA1上。未報告人員傷亡或物質損失。"
     }
   ]
 }
