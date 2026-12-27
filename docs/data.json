@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-28 00:50:22",
+  "updated": "2026-12-28 00:53:59",
   "count": 8640,
   "items": [
+    {
+      "id": "5304723",
+      "time": "2026-12-28 00:52:09",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "伊朗總檢察長：司法機關沒收了一名旅居海外的伊朗人的九處房產以及四公斤黃金，該人員參與反對伊朗的示威活動。"
+    },
     {
       "id": "5304722",
       "time": "2026-12-28 00:48:10",
@@ -76529,22 +76538,6 @@
         "XAUUSD"
       ],
       "text": "【Iranian Revolutionary Guard says two tankers hit sea mines and caught fire in Strait of Hormuz】Iran’s Revolutionary Guard Navy said two tankers hit sea mines and caught fire this afternoon while transiting unauthorized routes through the Strait of Hormuz. One exploded north of Qeshm Island and the other in the western strait. The navy said shipping rules had been repeatedly communicated through official notices and radio, and warned that violations would be dealt with severely."
-    },
-    {
-      "id": "mkt:01a2945d-be74-7449-ba19-6b7cf83dde4b",
-      "time": "2026-12-21 00:51:40",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "Magnificent 7",
-        "Star Stocks",
-        "Tesla",
-        "Market Regions",
-        "Europe & UK",
-        "TSLA.O",
-        "Impact bullish"
-      ],
-      "text": "【Tesla to add thousands of workers at Berlin plant ahead of 2029 Cybercab production】Tesla plans to hire several thousand additional workers at its Berlin Gigafactory as it expands the site to begin Cybercab production in 2029, plant director André Thierig said. The factory currently employs about 13,000 people; the exact number of new hires has not been set. Tesla plans to invest about €3 billion in a new production building with eventual annual capacity of up to 1 million Cybercabs. Construction is due to start in spring 2027, with parts of the building potentially ready for equipment installation by mid-2028."
     }
   ]
 }
