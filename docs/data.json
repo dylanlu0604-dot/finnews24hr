@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-28 04:31:28",
-  "count": 8616,
+  "updated": "2026-12-28 04:35:07",
+  "count": 8618,
   "items": [
+    {
+      "id": "5304767",
+      "time": "2026-12-28 04:34:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：注意到伊朗在海灣地區的軍事活動有所增加。"
+    },
+    {
+      "id": "5304766",
+      "time": "2026-12-28 04:32:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：美國正專注於對伊朗的經濟影響。"
+    },
+    {
+      "id": "5304765",
+      "time": "2026-12-28 04:32:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：已要求以色列總理艾森科特推動與敘利亞實現關係正常化。"
+    },
     {
       "id": "5304764",
       "time": "2026-12-28 04:30:39",
@@ -76296,20 +76320,6 @@
         "其他"
       ],
       "text": "【馬斯克回應阿克曼：清理主資訊流換閱讀體驗是值得的】比爾·阿克曼問馬斯克，為什麼X不再在回覆、轉發和點贊旁邊顯示帖子的瀏覽量。馬斯克回應稱，點進帖子仍可看到瀏覽量；如果使用者不喜歡這一點，就更不會喜歡他接下來把所有互動指標從主資訊流中移除的做法。他認為減少主資訊流中的畫素干擾是值得的。"
-    },
-    {
-      "id": "mkt:01a2952a-1d2a-7ccf-8610-edd515f2cb8b",
-      "time": "2026-12-21 04:34:54",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "Treasury Yields",
-        "The Fed (FOMC)",
-        "US Economy",
-        "US10Y",
-        "Impact bearish"
-      ],
-      "text": "【Bond market focuses on January inflation and jobs data, putting Treasuries to a fresh test】Treasury markets are watching post-holiday inflation and jobs data to gauge whether the 10-year yield can hold near 5%, close to its highest level in decades. Traders see a meaningful chance of a Fed rate hike at its late-January meeting, as officials have yet to bring inflation down to the 2% target. Inflation remains the market’s main focus. Unemployment has fallen to 4%, its lowest since early 2025, while consumer confidence continues to recover, suggesting inflationary pressures that drove Treasury yields higher this year remain in place. Priya Misra, a portfolio manager at JP Morgan Asset Management, said early-year inflation data would be the most important indicator of how much further the Fed might raise rates. She said a key question for bond markets is how financial conditions interact with Fed policy. JP Morgan Asset Management favors Treasuries, saying duration assets are hedging risk assets and markets have priced in two rate hikes in 2027."
     }
   ]
 }
