@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-28 04:38:45",
-  "count": 8620,
+  "updated": "2026-12-28 04:42:24",
+  "count": 8619,
   "items": [
+    {
+      "id": "5304771",
+      "time": "2026-12-28 04:41:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：伊朗核問題負責人正走在危險的道路上。"
+    },
     {
       "id": "5304770",
       "time": "2026-12-28 04:37:31",
@@ -76320,22 +76328,6 @@
         "其他"
       ],
       "text": "沙特民防部門釋出賈贊省潛在危險警報。"
-    },
-    {
-      "id": "mkt:01a2952f-fe05-7ccf-8610-f56a76a090fc",
-      "time": "2026-12-21 04:41:19",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Starship set for 16th test flight, aiming to recover both stages simultaneously】SpaceX is preparing to launch Starship’s 16th test flight from Starbase, Texas, at around 3:10 p.m. U.S. Central time (5:10 a.m. Beijing time), again aiming to recover both the upper stage and Super Heavy booster in the same mission. Success would mark the first simultaneous recovery of both stages. On the 15th test flight, 36 days ago, SpaceX recovered the upper stage for the first time after it completed 14 orbits and returned to Starbase, where it was caught by the launch tower’s Mechazilla arms. The Super Heavy booster was instead directed to splash down in the Gulf of Mexico; its flight termination system activated before impact, and the booster exploded."
-    },
-    {
-      "id": "5292592",
-      "time": "2026-12-21 04:40:53",
-      "tags": [
-        "其他"
-      ],
-      "text": "SpaceX：隨星艦42返回的幾臺猛禽發動機已在麥格雷戈試驗場再次點火，以收集有關重複使用的資料。"
     }
   ]
 }
