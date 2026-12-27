@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-27 10:49:17",
-  "count": 8745,
+  "updated": "2026-12-27 10:52:57",
+  "count": 8746,
   "items": [
+    {
+      "id": "5304425",
+      "time": "2026-12-27 10:52:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "【菲律賓西達沃省附近海域發生5.5級地震】據菲律賓火山地震研究所訊息，12月27日10時30分，菲律賓棉蘭老島西達沃省東南97公里海域發生5.5級地震，震源深度10公里。（央視新聞）"
+    },
+    {
+      "id": "5304424",
+      "time": "2026-12-27 10:52:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【亞美尼亞外長：不排除提前舉行議會選舉】亞美尼亞外長米爾佐揚26日表示，為就新憲法草案舉行全民公投並同亞塞拜然簽署和平協議，亞美尼亞政府準備在必要時提前舉行議會選舉。（新華社）"
+    },
+    {
+      "id": "5304423",
+      "time": "2026-12-27 10:49:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "【東方甄選聯名珍酒、瀘州老窖、寶豐 首批聯名白酒系列今日上市】東方甄選官微宣佈，將首次與珍酒、瀘州老窖、寶豐這三家酒企合作，推出三款不同香型的聯名白酒，聯名系列白酒將於12月27日全渠道首發。"
+    },
     {
       "id": "mkt:01a2b565-ec63-7dd3-b29c-229a7b949601",
       "time": "2026-12-27 10:48:05",
@@ -77581,26 +77605,6 @@
         "MKT News"
       ],
       "text": "Rubio: All indications point to a positive relationship with Israel’s new prime minister."
-    },
-    {
-      "id": "5291936",
-      "time": "2026-12-20 10:52:05",
-      "tags": [
-        "其他"
-      ],
-      "text": "【綠電直供京津冀 庫布齊沙漠新能源送出工程投運】今天（20日）上午，庫布齊沙漠基地鄂爾多斯400萬千瓦新能源專案送出工程正式送電投運。作為我國大型“沙戈荒”新能源基地外送重要工程，專案打通了沙漠風電光伏基地向負荷中心輸送的關鍵環節，為全國新能源規模化開發、跨區消納提供有力支撐。庫布齊沙漠400萬千瓦新能源送出工程是“蒙西—天津南”特高壓工程重點配套工程。專案總投資19.4億元，於2025年12月8日開工建設，線路全長279公里，投運後，每年可向京津冀地區輸送清潔電能140億千瓦時，減排二氧化碳440萬噸，進一步打通了內蒙古西部新能源彙集外送通道，對提升我國電力資源最佳化配置、推動荒漠化生態治理與能源開發協同發展具有重要意義。（央視）"
-    },
-    {
-      "id": "mkt:01a2915c-9179-7449-ba14-d1857f452ec5",
-      "time": "2026-12-20 10:51:32",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Kubuqi Desert renewable power export project commissioned to supply Beijing-Tianjin-Hebei】The 4-GW power export project for the Kubuqi Desert renewable energy base in Ordos was commissioned on the morning of the 20th. A key supporting project for the West Inner Mongolia-Tianjin South ultra-high-voltage link, it will deliver 14 bln kWh of clean electricity annually to the Beijing-Tianjin-Hebei region and cut CO2 emissions by 4.4 mln tonnes. The 279-km project cost 1.94 bln yuan and began construction on Dec. 8, 2025."
     }
   ]
 }
