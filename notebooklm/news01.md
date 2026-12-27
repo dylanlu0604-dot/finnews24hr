@@ -1,7 +1,743 @@
 # 24HR 財經快訊 - 第 1 部分（共 5 部分）
 
-_更新時間：2026-12-27 06:58:23_
-_本檔包含 1384 則快訊，約 310212 字_
+_更新時間：2026-12-27 10:30:42_
+_本檔包含 1376 則快訊，約 313106 字_
+
+---
+
+### 2026-12-27 10:27:43  #其他
+
+中國地震臺網自動測定：12月27日10時26分在雲南玉溪市峨山縣附近（北緯24.18度，東經102.39度）發生3.5級左右地震，最終結果以正式速報為準。
+
+---
+
+### 2026-12-27 10:27:40  #公司
+
+【全球 IPO 資金向 AI 企業集中】全球新股發行（IPO）市場中，資金明顯向人工智慧企業集中。2026 年相關募資規模較上年翻番，達到 3806 億美元（約合 61 萬億日元），其中 Anthropic、SpaceX 兩家公司的募資額佔到總量的一半。另一方面，非科技領域募資規模下滑，市場表現冷暖分化。
+
+---
+
+### 2026-12-27 10:23:45  #觀點
+
+【中信建投化纖2027年展望：供需格局持續最佳化，盈利中樞有望系統性上行】中信建投釋出研報稱，化纖行業擴產整體放緩，而需求端國內紡服需求有較強的消費韌性，出口端憑藉較強的成本優勢持續高增，此外，戶外需求高增也拉動氨綸錦綸等高階化纖滲透率持續提升，化纖行業供需關係持續修復，盈利中樞系統性上移趨勢來臨。
+
+---
+
+### 2026-12-27 10:21:43  #其他
+
+【經濟日報：AI跑得快，影視業不必慌】過去兩年，影片生成的基本操作是：給一句提示詞，生成一段影片，不過要想修改，只能推倒重來。GPT-6.3換了一條路，寫程式碼去操作相關專業軟體，自己搭場景、調燈光、計算物理運動，再渲染成片，全程不需要呼叫任何外部影片生成介面。變化的關鍵不是畫面精度的又一次提升，而是AI直接走進了生產環節。不過，AI跑得快，影視業不必跟著慌，因為再先進的技術也難替代文化創意。《黑神話：悟空》打動人的不只是精美畫面，更是把陝北說書、山西古建、佛教文化融進一個可玩的遊戲世界；《哪吒》系列成功靠的也不只是幾千個特效鏡頭，還有對傳統神話的現代轉譯，對命運偏見、自我認同和親情友情的當代表達。對文化產品而言，創意始終是核心競爭力。
+
+---
+
+### 2026-12-27 10:20:32  #MKT News #Market Regions #Greater China
+
+【China's Supreme People's Court issues guiding cases on trademark registration and protection】China's Supreme People's Court issued its 50th batch of guiding cases on Dec. 27, addressing disputes over trademark registration and protection to clarify adjudication rules and ensure consistent application of the law.
+
+---
+
+### 2026-12-27 10:19:58  #MKT News #Market Regions #Greater China
+
+【China holds national conference on talent in industry and IT sectors】China’s national conference on talent in industry and information technology was held in Beijing on Dec. 26. The meeting called for aligning talent development with industrial priorities, strengthening strategic talent pools, reforming talent evaluation and mobility, and expanding international talent exchange. It also called for boosting training at universities affiliated with the Ministry of Industry and Information Technology, including through a new round of Double First-Class development, to address urgent skills gaps and develop top innovative talent.
+
+---
+
+### 2026-12-27 10:18:59  #其他
+
+【玻利維亞總統：極端高溫天氣已致13人死亡】玻利維亞總統帕斯26日說，該國南部塔裡哈省近日遭遇的極端高溫天氣已致13人死亡。帕斯26日在社交媒體上發文說，受超級厄爾尼諾現象引發的相關極端高溫天氣影響，塔裡哈省貝爾梅霍和比亞蒙特斯已有13人死亡。他向死者家屬表示慰問。該國氣象部門的資料顯示，比亞蒙特斯近日最高氣溫持續超過40攝氏度，最高達44.2攝氏度。（新華社）
+
+---
+
+### 2026-12-27 10:17:30  #國際
+
+馬斯克：SpaceX將盡快向美國所有在上週首次轉賬之後認領賬戶的兒童每人轉讓2股股票。
+
+---
+
+### 2026-12-27 10:17:19  #MKT News
+
+Musk: SpaceX will transfer two shares as soon as possible to each U.S. child who claimed an account after last week’s initial transfer.
+
+---
+
+### 2026-12-27 10:14:44  #其他
+
+【全國工業和資訊化人才工作會議在京召開】12月26日，全國工業和資訊化人才工作會議在京召開。會議堅持以習近平新時代中國特色社會主義思想為指導，深入貫徹黨的二十大和二十屆歷次全會精神，總結前期工作，分析形勢和任務，部署當前和今後一個時期工業和資訊化人才工作。工業和資訊化部黨組成員、副部長柯吉欣出席會議並講話，部黨組成員、中央紀委國家監委駐工業和資訊化部紀檢監察組組長葉民主持會議，部領導辛國斌、單忠德、謝遠生、餘曉暉、高東昇、鍾志紅、王衛明出席會議。會議強調，工業和資訊化領域是科技創新和產業創新深度融合的主陣地，人才隊伍建設事關現代化產業體系建設全域性。工業和資訊化系統要學深悟透習近平總書記關於做好新時代人才工作的重要思想，牢固樹立“抓產業必須抓人才”理念，加快構建工業和資訊化人才高質量發展新格局。要一體推進教育科技人才發展，強化產業佈局與人才佈局、任務攻關與人才培養、平臺載體與人才要素、產業需求與人才供給協同。要建強戰略人才力量，壯大戰略科學家、一流科技領軍人才、基礎研究人才、卓越工程師、大國工匠和高技能人才、青年科技人才等戰略人才隊伍。要深化體制機制改革，最佳化人才評價機制，暢通人才流動渠道，擴大人才高水平對外開放。要強化人才保護與管理，完善人才安全保護手段，樹立和踐行正確政績觀，守牢學風底線和廉潔底線。要加強部屬高校人才培養，推進部屬高校新一輪“雙一流”建設，構建“國防底色、工信特色”的大思政育人體系，加快培養急需緊缺和拔尖創新人才。（工信微報）
+
+---
+
+### 2026-12-27 10:14:02  #觀點
+
+【中信建投：固態電池政策脈絡逐步清晰，預計2027年上半年規模化全固態產線有望啟動裝置招標】中信建投研報指出，2026年下半年固態電池政策脈絡逐步清晰，術語分類、電解質標準、產業規劃和安全規範共同構建產業化制度基礎。預計2027年上半年規模化全固態產線有望啟動裝置招標，同時工信部專項期末測試及模組、PACK抽查有望啟動，下半年頭部企業有望啟動小批次車規級交付，eVTOL等場景也有望實現全固態上機測試。預計產業鏈兌現順序為裝置先行、材料分化、電芯隨後、整車最後，建議優先關注具備真實訂單、測試進展和持續交付能力的企業。
+
+---
+
+### 2026-12-27 10:12:33  #其他
+
+【我國海洋垃圾汙染態勢得到有效遏制 重點海灣清潔程度穩中向好】在今天（27日）召開的2026年生態文明論壇上，《中國海洋垃圾狀況研究報告（2025）》對外發布。報告顯示，我國海洋垃圾汙染態勢得到有效遏制，海灘垃圾、海漂垃圾和海底垃圾整體穩步減少，重點海灣清潔程度穩中向好。（央視新聞）
+
+---
+
+### 2026-12-27 10:11:40  #其他
+
+【經濟日報：促進投資止跌回穩】中央經濟工作會議明確了做好明年經濟工作要把握好的6個重大問題，其中排在首位的是“培育和激發內需潛力”。會議要求，整體最佳化擴大內需政策，推動消費擴容提質，促進投資止跌回穩。投資是當前的需求，也是未來的供給。專家表示，應加快破除卡點堵點，充分調動各方面積極性，以有效投資支撐經濟社會高質量發展。清華大學中國發展規劃研究院常務副院長、中國民營經濟研究會副會長董煜認為，當前投資增速下行，折射出我國投資動能結構正在發生歷史性調整。房地產仍處在深度調整階段，過去大規模拿地、大規模新開工的擴張模式已經終結；傳統基建經過多年大規模建設，交通、能源等硬體基礎設施骨架基本成型，大規模鋪攤子的空間收窄，疊加地方財政約束增強，增速顯著回落；在傳統製造業中，部分行業產能趨於飽和，企業擴產意願有所收縮。雖然新動能增速較快，但增量還不足以填補舊動能下降留出的缺口。（經濟日報）
+
+---
+
+### 2026-12-27 10:11:02  #其他
+
+【經濟日報金觀平：快遞業站上價值驅動新起點】《郵政業發展“十五五”規劃》提出，更深服務製造業，鼓勵寄遞企業圍繞重點產業“一業一策”提供定製化解決方案。2026年中央經濟工作會議明確，培育和激發內需潛力，加快推進“六張網”規劃建設。一系列部署清晰表明，物流網建設正迎來高標準、高質量協同賦能的新階段。路線圖有了，下一步就是如何加速從規模驅動轉向價值驅動。
+
+拓展服務場景。服務產業的深度，決定行業價值的高度。當下，快遞企業要錨定產業需求，精準供給，改善服務結構。聚焦先進製造、現代農業、算力科創等領域，量身定製供應鏈解決方案，做強高附加值的專項服務，推動行業向價值鏈高階躍升。今年第2000億件快遞，是從浙江杭州發往內蒙古烏蘭察布的算力伺服器。這背後是快遞角色之變，快遞企業正主動嵌入產業鏈，與中國製造同頻共振。
+
+聚力技術創新。商品要素資源要實現大範圍自由流動，需看物流網路通不通、穩不穩、強不強。快遞企業要依靠技術創新強健筋脈，強化大資料全場景分析應用，讓資料在生產、流通、消費各環節動起來、用起來，推動從價格競爭轉向價值創造，不斷夯實產業鏈供應鏈韌性與競爭力，為現代化產業體系建設積蓄源源不斷的動能。
+
+最佳化末端服務。做好末端服務，既關係千家萬戶的消費體驗，也關係城鄉流通順暢、內需潛力釋放，是夯實現代物流網根基的關鍵一環。要有序推進智慧裝置、無人配送等落地應用，用數智化手段賦能末端提質升級，把快遞員從重複性勞作中解放出來，讓他們把更多精力投向面對面服務。管理部門也要鼓勵試點探索，引導各類創新技術更好應用於行業提質增效。
+
+---
+
+### 2026-12-27 10:05:07  #市場 #央行 #國際
+
+【機構預計美國未來通脹有所緩和 市場仍押注年終行情反彈】牛津經濟研究院高階經濟學家鮑勃·施瓦茨在接受記者採訪時表示，消費資料印證了此前零售銷售資料中商品支出的強勁增長，“商品支出的一部分增長可能是季節性因素的影響，今年的‘網路星期一’落在11月，這可能將部分本應在12月的銷售提前。隨著汽油價格下跌和勞動力市場趨緊，需要更大的衝擊才能導致消費支出顯著放緩。”德意志銀行在給記者傳送的報告中表示，預計美國未來幾個季度的通脹將有所緩和，但仍遠高於美聯儲的目標。有跡象表明，通脹更多是由需求驅動的（包括人工智慧帶來的需求）且呈現廣泛性。因此，預計核心PCE到明年第四季度/同比分別降至2.5%，2028~2029年左右觸底約2.0%。因此，美聯儲將在1月繼續行動，並大機率在3月連續加息。市場仍押注一場年終行情反彈。據《股票交易員年鑑》的統計，標普500指數在每年最後五個交易日和1月前兩個交易日經常出現上漲，平均漲幅約1.2%。（第一財經）
+
+---
+
+### 2026-12-27 10:04:43  #經濟數據 #中國
+
+【國家統計局：1—11月汽車製造業利潤同比下降28.5%】據國家統計局，1—11月份，主要行業利潤情況如下：計算機、通訊和其他電子裝置製造業利潤同比增長1.0倍，有色金屬冶煉和壓延加工業增長62.4%，煤炭開採和洗選業增長61.0%，化學原料和化學制品製造業增長47.2%，石油和天然氣開採業增長24.3%，紡織業增長3.8%，通用裝置製造業增長3.3%，石油、煤炭及其他燃料加工業由虧轉盈汽車製造業下降28.5%，非金屬礦物製品業下降44.5%。
+
+---
+
+### 2026-12-27 10:02:39  #MKT News
+
+【At least 123 injured in anti-government protest riots in Tel Aviv】A large anti-government protest in Tel Aviv on the evening of the 26th turned violent, leaving at least 123 people injured, including protesters and police, Israel’s emergency medical service said early on the 27th.
+
+---
+
+### 2026-12-27 10:01:59  #國際
+
+【以色列特拉維夫反政府示威騷亂已致123人受傷】以色列中部城市特拉維夫26日晚舉行大規模反政府示威，隨後引發騷亂。以色列急救組織27日凌晨通報稱，現場已有包括示威者和警察在內的至少123人受傷。（新華社）
+
+---
+
+### 2026-12-27 10:00:39  #其他
+
+【中央廣播電視總檯將集中釋出一批“人工智慧+傳媒”技術創新成果】由中央廣播電視總檯主辦的“人工智慧+傳媒”技術創新成果釋出會將於12月28日在總檯復興路辦公區舉辦。來自相關主管部門、電信運營商、省級廣播電視機構及科技企業的各界嘉賓將出席活動，圍繞人工智慧賦能主流媒體建設、自主可控技術體系構建交流互鑑，共同見證總檯科技創新成果，為加快培育傳媒領域新質生產力、推動媒體數智化轉型匯聚動能。（央視新聞）
+
+---
+
+### 2026-12-27 10:00:25  #其他
+
+【最高法釋出商標註冊與保護專題指導性案例】今日，最高人民法院釋出第50批指導性案例，本批指導性案例以商標註冊與保護為主題，旨在解決涉商標案件審判實踐中的爭議問題，明確類案裁判規則，統一法律適用，促進提升相關案件辦理質效，進一步引導形成良好的商標註冊、使用秩序，倡導誠實信用、公平競爭理念，有力服務保障品牌強國建設。我國超大規模市場為商標事業的發展提供了廣闊空間，全社會商標註冊及保護意識隨之顯著增強，商標品牌價值不斷提升。2016年至2025年，有效商標註冊量從1237.6萬件增長到5303.2萬件；截至2025年底，全球前5000個品牌中，我國品牌價值達1.81萬億美元，位居全球第二。（央視新聞）
+
+---
+
+### 2026-12-27 09:59:59  #國際
+
+美國眾議院民主黨領袖傑弗里斯：美國絕不能對古巴採取軍事行動。
+
+---
+
+### 2026-12-27 09:58:59  #MKT News #Important #Market Regions #Greater China #CSI300 #Impact bullish #SSE Composite #SZSE Component
+
+【China Securities Association recommends three-tier response mechanism to bolster stabilization fund’s market-support capacity】China’s state-backed investors held about 1.53 tln yuan in ETFs and 3.95 tln yuan in their top 10 direct equity positions at end-2025, while two PBOC tools to support capital markets had a combined quota of 800 bln yuan, a China Securities Association study said. It recommends a three-tier response—expectation management, stabilization fund market purchases and PBOC support—based on indicators including index declines, valuation percentiles, volatility, trading liquidity, ETF premiums or discounts, margin-financing risks, credit spreads, foreign flows and redemption pressure. The study also calls for refining the PBOC tools’ rules on maturities, eligible collateral, pledge ratios, use restrictions and disclosure, and for considering a broader range of equity and fixed-income instruments to ensure liquidity reaches the equity market.
+
+---
+
+### 2026-12-27 09:56:46  #國際
+
+【日本北海道發生火災5人失聯】日本北海道巖內町27日凌晨發生火災，5棟建築著火，目前有5人失聯。據日本廣播協會報道，火災發生在當地時間27日1時（北京時間27日零時）左右，現場住宅與商店林立。當地消防部門出動13輛消防車滅火。目前火勢已得到控制，但仍有5人失聯，消防及相關部門正繼續搜尋。（新華社）
+
+---
+
+### 2026-12-27 09:56:25  #其他
+
+【個稅專項附加扣除資訊31日前務必確認】2027年度個人所得稅專項附加扣除資訊確認將在2026年12月31日截止，請及時透過個人稅費App進行資訊確認（12月26日，“個人所得稅”App更名為“個人稅費”App）。
+
+---
+
+### 2026-12-27 09:55:38  #市場 #觀點
+
+【多家機構研判明年金價】從華爾街機構對黃金2027年底的目標來看：花旗研究預測，到2027年底，黃金價格將達到4500美元/盎司；摩根大通預計明年底該貴金屬將升至4600美元；高盛預計金價明年底將達4650美元。瑞銀和道明證券則預計金價將重返5000美元，且大部分漲幅將發生在明年第四季度。
+
+---
+
+### 2026-12-27 09:53:35  #MKT News
+
+U.S. House Democratic Leader Hakeem Jeffries said the United States must address Cuba’s humanitarian crisis, adding that a war of aggression is no solution and the U.S. must not take military action against Cuba.
+
+---
+
+### 2026-12-27 09:53:25  #央行 #市場
+
+【中證協建議：支援平準基金入市穩市】記者獲悉，中證協最新一期的內部刊物《傳導》，釋出了《平準基金與央行協同穩市機制研究》（下稱文章）。文章由中證協首席經濟學家（發展戰略）專業委員會供稿。文章披露了國家隊一段時間的持倉情況，截至2025年底，國家隊ETF持倉合計約1.53萬億元，直接持股前十大合計約3.95萬億元，央行支援資本市場的兩項創新工具總額度8000億元。文章建議，綜合指數跌幅、估值分位、波動率、成交流動性、ETF折溢價、兩融風險、信用利差、外資流動和贖回壓力等指標，設定預期管理、平準基金入市、央行工具支援三層響應機制。此外，完善央行工具配套，支援平準基金穩市能力。未來可進一步完善期限、抵押品範圍、質押比例、用途約束和資訊披露等相關規則，適時研究納入更豐富的權益資產結構工具和固定收益類資產結構工具，確保央行工具真正服務於資本市場穩定，流動性釋放能夠向權益市場合理傳導。（券商中國）
+
+---
+
+### 2026-12-27 09:52:28  #公司 #市場 #央行 #國際
+
+【企業漲價慣性推升通脹 美聯儲陷入兩難】過去很長一段時間，美國企業的思路是壓低價格搶佔市場份額，擠壓供應商利潤，而不是試探客戶的價格承受底線。疫情打破了這一模式。物資短缺疊加旺盛需求，迫使原本不願漲價的企業上調售價，買家也接受了。隨後，2025年關稅落地、今年伊朗衝突引發能源衝擊、AI熱潮催生晶片搶購潮，每一次事件都成為漲價的新理由，也給企業提供了更好的漲價掩護。 如果企業持續這樣漲價，通脹可能穩定在3%而不是2%。這個數字聽起來差距不大，但在3%的通脹水平下，一美元大約23年就會貶值一半；而在2%的水平，這一過程需要35年。 這會讓美聯儲陷入兩難：要麼接受更高的通脹，要麼大幅加息壓制需求，直到漲價不再有利可圖，而這種政策在歷史上往往會把經濟拖入衰退。 全球投資機構凱雷集團首席經濟學家傑森·托馬斯稱：“2021年之前，管理層不願意承擔這類風險，當時普遍認為漲價會得不償失。但從那以後，企業幾乎一有機會就願意放手一試，並且大多獲得了更高營收與更豐厚利潤率的回報。” 這一輪通脹和美聯儲以往應對的型別也不一樣。政策制定者長期重點關注勞動力市場：勞動力緊缺推高薪資，企業再把成本轉嫁出去。但今年薪資增長已經放緩，這不再是主要風險。當前風險來自原材料、零部件、能源成本上漲，同時需求保持強勁背景下企業的定價行為。
+
+---
+
+### 2026-12-27 09:50:29  #國際
+
+【外媒：數千人在特拉維夫舉行反政府抗議活動，已造成74人受傷，29人被捕】據法新社、《以色列時報》報道，以色列中部城市特拉維夫當地時間26日晚發生反政府抗議活動，數千人響應以色列前總理內塔尼亞胡的號召聚集在特拉維夫，部分示威者與警方發生暴力衝突。目前，已有74人在此次活動中受傷，其中包括31名警察。以警方稱，已有29人被捕。報道稱，相關集會活動於當晚8時30分左右開始，許多人揮舞著以色列國旗，舉著寫有抨擊以色列新任總理艾森科特的標語。抗議活動開始後不久，人群便衝破了安全路障，封鎖了該市一條主幹道。法新社提到，此次抗議活動是以色列連續第三週舉行反政府抗議活動，上週六（19日）的抗議也演變成暴力事件。（環球網）
+
+---
+
+### 2026-12-27 09:50:08  #MKT News
+
+The Israeli military said it killed a terrorist who fired on an Israeli army outpost in southern Syria. Troops are continuing searches to eliminate other threats in the area.
+
+---
+
+### 2026-12-27 09:47:22  #其他
+
+比亞迪李雲飛：比亞迪第3000座閃充高速站落成，12縱12橫高速主幹線閃充網路成型。截至12月25日，已建成31894個閃充槍，覆蓋356座城市，294條高速公路，閃充總使用者量超過419萬人。
+
+---
+
+### 2026-12-27 09:45:48  #其他
+
+【段永平評茅臺“賽馬機制”：可能有Bug，基數誰來訂？】2027年貴州茅臺酒全國渠道商會在貴陽召開。會議公佈，2027年代售制將實行“賽馬機制”，佣金按超額累進方式計提：基底銷售額按5%計提，“激勵包”部分再按6.5%、8%兩檔計提，最高檔比5%的基底佣金高出60%。當晚，段永平在雪球賬號“大道無形我有型”下連發幾條評論。他說：“我覺得這個機制可能會有Bug。最好的辦法我認為就是不管銷量多少，佣金都一樣，不然會有很多人為因素干擾。”隨後被追問臺階式激勵有什麼弊端時，他只回了六個字：“基數誰來訂？怎麼訂？”不過他也在同一串討論裡補了一句：“其實也不是什麼大問題。5%-8%，中間空間很小，沒有啥本質差別。”（新浪科技）
+
+---
+
+### 2026-12-27 09:45:22  #市場 #觀點
+
+【下週二起，五大交易所標準倉單和國債作為保證金業務手續費標準調整為0】12月25日，上期所及上期能源、鄭商所、大商所、中金所、廣期所分別釋出《關於有價證券作為保證金業務有關事項的通知》。相關通知明確，自2026年12月29日起，標準倉單和國債作為保證金業務的手續費標準調整為0；自2026年12月29日結算時起，國債作為保證金的折扣比率調整為90%，標準倉單維持80%不變。
+
+---
+
+### 2026-12-27 09:43:25  #觀點
+
+摩根士丹利預計，最新一輪電視面板漲價可能已經結束，群創光電的營業利潤率將從2026年第二季度的2.6%降至2027年第一季度的0.7%。
+
+---
+
+### 2026-12-27 09:41:36  #經濟數據 #中國
+
+【國家統計局：算力驅動推高光纖光纜行業景氣度，帶動光纖製造、光纜製造行業利潤分別增長6.6倍和1.7倍】國家統計局工業司首席統計師於衛寧解讀2026年1—11月份工業企業利潤資料。其中提到，新動能持續成長壯大。算力驅動推高光纖光纜行業景氣度，帶動光纖製造、光纜製造行業利潤分別增長6.6倍和1.7倍。醫療領域高質量發展帶動行業利潤增長較快，口腔科用裝置及器具製造、化學藥品原料藥製造、衛生材料及醫藥用品製造行業利潤分別增長44.2%、16.7%、13.5%。
+
+---
+
+### 2026-12-27 09:40:39  #MKT News #Commodities #Industrial Metals #Energy #Market Themes #Market Regions #Greater China #Copper #Impact bullish #CSI300
+
+【NBS: Inelastic demand from emerging industries including new energy and AI drives rapid profit growth in nonferrous metals and petrochemical supply chains】China’s National Bureau of Statistics said inelastic demand from emerging industries such as new energy and AI grew rapidly in January-November, driving year-on-year profit growth of 55.6% in nonferrous metal mining and 62.4% in nonferrous metal smelting and processing. The two sectors together added 4.1 percentage points to profit growth at industrial firms above designated size. Petroleum processing returned to profitability, posting total profit of 117.34 bln yuan. Profits in oil and gas extraction, chemicals and chemical fibers rose 24.3%, 47.2% and 69.0%, respectively; the four sectors together added 5.9 percentage points to profit growth at industrial firms above designated size.
+
+---
+
+### 2026-12-27 09:39:42  #MKT News #Market Regions #Greater China #CSI300 #Impact bullish
+
+【NBS: New growth drivers expand; aerospace and marine supply chains continue to improve】China’s high-tech manufacturing and equipment manufacturing profits rose 51.3% and 18.8% year on year in January-November 2026, contributing 10.1 and 7.4 percentage points, respectively, to profit growth at industrial firms above designated size. Shipbuilding and marine engineering equipment profits rose 36.4% and 21.3%; spacecraft and launch-vehicle manufacturing, aircraft and spacecraft repair, and other aerospace manufacturing profits increased 34.7%, 24.5% and 19.2%, respectively. Computing demand lifted fiber-optic cable industry activity, with profits at optical fiber and cable manufacturers up 6.6-fold and 1.7-fold. Healthcare demand drove profit growth in dental equipment, active pharmaceutical ingredients and medical materials, up 44.2%, 16.7% and 13.5%, respectively, according to the National Bureau of Statistics.
+
+---
+
+### 2026-12-27 09:38:26  #MKT News #Market Themes #AI Revolution #Chip Wars #Market Regions #Greater China #CSI300 #Impact bullish #SZSE Component
+
+【NBS: Demand for AI chips and other products drives rapid growth in electronics profits】China's industrial profits rose 14.8% YoY in January-November 2026, with electronics accounting for 10 percentage points of the increase. Demand across AI computing chips, smart devices, factory automation and materials drove electronics profits up 100% YoY. Profits rose 2.8-fold in computer manufacturing and 1.6-fold in computer peripherals; 1.9-fold in electronic materials and 97.2% in printed circuit boards; and 74.5% in optoelectronic devices and 44.2% in discrete semiconductors.
+
+---
+
+### 2026-12-27 09:38:16  #經濟數據 #中國
+
+【國家統計局：1—11月份 有色金屬礦、有色行業利潤同比分別增長55.6%、62.4%】國家統計局工業司首席統計師於衛寧解讀2026年1—11月份工業企業利潤資料。國家統計局表示，有色、石化產業鏈行業利潤增長較快。1—11月份，新能源和人工智慧等新興產業剛性需求增長較快，帶動有色金屬礦、有色行業利潤同比分別增長55.6%、62.4%，合計拉動規模以上工業企業利潤增長4.1個百分點。
+
+---
+
+### 2026-12-27 09:34:53  #MKT News #Commodities #Industrial Metals #Energy #Market Regions #Greater China #CSI300 #Impact mixed #SZSE Component
+
+【China's computer, communications and other electronics manufacturing profits double in Jan-Nov】China's National Bureau of Statistics said Jan-Nov profits rose 100% YoY in computer, communications and other electronics manufacturing, 62.4% in nonferrous metal smelting and rolling, 61.0% in coal mining and washing, 47.2% in chemical materials and products, 24.3% in oil and gas extraction, 3.8% in textiles and 3.3% in general equipment manufacturing. Petroleum, coal and other fuel processing swung to profit. Profits fell 3.1% in specialized equipment, 7.9% in electrical machinery, 19.0% in agricultural and food processing, 21.7% in power and heat supply, 25.4% in ferrous metal smelting and rolling, 28.5% in auto manufacturing and 44.5% in nonmetallic mineral products.
+
+---
+
+### 2026-12-27 09:34:02  #MKT News #Market Regions #Greater China #CSI300 #Impact bullish
+
+【China mining industry profits rise 38.3% YoY to 1.098 tln yuan in Jan-Nov】National Bureau of Statistics data showed Jan-Nov profits rose 38.3% YoY to 1.098 tln yuan in mining, increased 16.4% to 5.689 tln yuan in manufacturing, and fell 17.6% to 668.2 bln yuan in power, heat, gas and water supply.
+
+---
+
+### 2026-12-27 09:33:36  #其他
+
+【1—11月份規模以上工業企業利潤繼續較快增長】有色、石化產業鏈行業利潤增長較快。1—11月份，新能源和人工智慧等新興產業剛性需求增長較快，帶動有色金屬礦、有色行業利潤同比分別增長55.6%、62.4%，合計拉動規模以上工業企業利潤增長4.1個百分點。1—11月份，石油加工行業同比扭虧為盈，實現利潤總額1173.4億元；油氣開採、化工、化纖行業利潤分別增長24.3%、47.2%、69.0%，四個行業合計拉動規模以上工業企業利潤增長5.9個百分點。工業企業單位成本持續下降。1—11月份，規模以上工業企業每百元營業收入中的成本為85.08元，同比下降0.36元，工業企業累計單位成本今年以來保持同比下降態勢。1—11月份，規模以上工業企業營業收入利潤率為5.68%，同比提高0.41個百分點。下階段，要全面貫徹落實中央經濟工作會議精神，堅持穩中求進工作總基調，實施積極有為的宏觀政策，暢通經濟迴圈，增強發展動力，推動工業經濟持續向新向優向好發展。（央視新聞）
+
+---
+
+### 2026-12-27 09:33:27  #MKT News #Market Regions #Greater China #CSI300 #Impact bullish #SSE Composite #SZSE Component
+
+【China's state-controlled industrial firms post 12.1% profit growth in January-November】China's industrial enterprises above designated size recorded total profits of 2.26769 tln yuan at state-controlled firms in January-November, up 12.1% YoY; 5.79586 tln yuan at shareholding firms, up 19.6%; 1.62896 tln yuan at foreign-, Hong Kong-, Macao- and Taiwan-invested firms, up 0.6%; and 1.98257 tln yuan at private firms, up 8.8%, National Bureau of Statistics data showed.
+
+---
+
+### 2026-12-27 09:31:47  #經濟數據 #中國
+
+【國家統計局：1—11月份規模以上工業企業利潤同比增長14.8%】國家統計局公佈，1—11月份，全國工業生產平穩，新動能加快成長壯大，規模以上工業企業利潤同比增長14.8%。從三大門類看，採礦業利潤增長38.3%，製造業利潤增長16.4%，電力、熱力、燃氣及水生產和供應業利潤下降17.6%。11月份，全國規模以上工業企業利潤同比增長4.9%。
+
+---
+
+### 2026-12-27 09:31:37  #其他
+
+【1—11月份規模以上工業企業利潤繼續較快增長】電子行業對利潤增長帶動作用明顯。人工智慧快速發展，算力晶片、智慧終端、自動化製造以及基礎材料等多個環節需求持續釋放，帶動電子行業利潤保持高速增長。1—11月份，電子行業利潤同比增長1.0倍，拉動全部規模以上工業企業利潤增長10.0個百分點，是規模以上工業企業利潤保持較快增長的主要支撐。從細分領域看，計算機制造中，計算機整機制造、計算機外圍裝置製造行業利潤分別增長2.8倍、1.6倍；電子元件及電子專用材料製造中，電子專用材料製造、電子電路製造行業利潤分別增長1.9倍、97.2%；電子器件製造中，光電子器件製造、半導體分立器件製造行業利潤分別增長74.5%、44.2%。
+
+  新動能持續成長壯大。1—11月份，工業新動能持續成長壯大，規模以上高技術製造業、裝備製造業利潤同比分別增長51.3%、18.8%，拉動規模以上工業企業利潤增長10.1個、7.4個百分點。從行業看，航天、海洋產業鏈條持續發展向好，帶動相關行業利潤增長較快，其中，金屬船舶製造、海洋工程裝備製造行業利潤分別增長36.4%、21.3%； 航天器及運載火箭製造、航空航天器修理、其他航空航天器製造行業利潤分別增長34.7%、24.5%、19.2%。算力驅動推高光纖光纜行業景氣度，帶動光纖製造、光纜製造行業利潤分別增長6.6倍和1.7倍。醫療領域高質量發展帶動行業利潤增長較快，口腔科用裝置及器具製造、化學藥品原料藥製造、衛生材料及醫藥用品製造行業利潤分別增長44.2%、16.7%、13.5%。（央視新聞）
+
+---
+
+### 2026-12-27 09:31:23  #其他
+
+【國家統計局：1—11月份計算機、通訊和其他電子裝置製造業利潤同比增長1.0倍】國家統計局：  1—11月份，全國規模以上工業企業實現利潤總額74548.5億元，同比增長14.8%。 1—11月份，主要行業利潤情況如下：計算機、通訊和其他電子裝置製造業利潤同比增長1.0倍，有色金屬冶煉和壓延加工業增長62.4%，煤炭開採和洗選業增長61.0%，化學原料和化學制品製造業增長47.2%，石油和天然氣開採業增長24.3%，紡織業增長3.8%，通用裝置製造業增長3.3%，石油、煤炭及其他燃料加工業由虧轉盈，專用裝置製造業下降3.1%，電氣機械和器材製造業下降7.9%，農副食品加工業下降19.0%，電力、熱力生產和供應業下降21.7%，黑色金屬冶煉和壓延加工業下降25.4%，汽車製造業下降28.5%，非金屬礦物製品業下降44.5%。
+
+---
+
+### 2026-12-27 09:31:16  #MKT News #Market Regions #Greater China #CNH #Impact bearish #CSI300 #Hang Seng Index
+
+China's industrial profits rose 4.9% YoY in November, versus 20.1% previously.
+
+---
+
+### 2026-12-27 09:31:09  #MKT News #Economic Calendar #Important
+
+China | Profit Growth of Industrial Enterprises Above Designated Size (YoY) (Nov) | actual 4.9% | previous 20.10%
+
+---
+
+### 2026-12-27 09:30:50  #資料 #焦點
+
+【2026年1—11月份全國規模以上工業企業利潤增長14.8%】1—11月份，全國規模以上工業企業實現利潤總額74548.5億元，同比增長14.8%。 1—11月份，規模以上工業企業中，國有控股企業實現利潤總額22676.9億元，同比增長12.1%；股份制企業實現利潤總額57958.6億元，增長19.6%；外商及港澳臺投資企業實現利潤總額16289.6億元，增長0.6%；私營企業實現利潤總額19825.7億元，增長8.8%。（國家統計局）
+
+---
+
+### 2026-12-27 09:30:40  #MKT News #Important #Market Regions #Greater China #CSI300 #Impact bullish #CNH
+
+China's industrial firms above designated size posted total profits of 7.455 tln yuan in January-November, up 14.8% YoY, the National Bureau of Statistics said.
+
+---
+
+### 2026-12-27 09:30:28  #其他
+
+中國11月規模以上工業企業利潤同比 4.9%，前值 20.1%。
+
+---
+
+### 2026-12-27 09:30:28  #MKT News #Market Regions #Greater China #CSI300 #Impact mixed #SSE Composite #SZSE Component
+
+China's industrial firms above designated size posted a 14.8% YoY increase in profits in January-November, down from 16.0% in January-October.
+
+---
+
+### 2026-12-27 09:30:21  #MKT News #Economic Calendar #Important
+
+China | Profit Growth of Industrial Enterprises Above Designated Size YTD YoY (Nov) | actual 14.8% | previous 16.00%
+
+---
+
+### 2026-12-27 09:27:14  #MKT News #Market Regions #Greater China
+
+【Yangtze River Delta railways forecast to carry more than 16.5 mln passengers over New Year holiday】Railways in China's Yangtze River Delta are expected to carry more than 16.5 mln passenger trips during the five-day New Year holiday travel period from Dec. 31, 2026, to Jan. 4, 2027, averaging more than 3.3 mln trips a day.
+
+---
+
+### 2026-12-27 09:26:34  #其他
+
+OpenAI Codex負責人：明天還有一次重置，以慶祝節日。
+
+---
+
+### 2026-12-27 09:24:57  #市場 #國際
+
+【2026全球股市盤點：賽道風口不再穩賺】2026年，全球股市接連給投資者帶來意外。押中行業大趨勢，也未必就能盈利。在日本，東芝當年出售的半導體業務分拆企業市值反超豐田汽車；歐洲各國爭相增加國防開支之際，德國最大防務企業股價卻腰斬。 鎧俠脫胎於曾經代表日本尖端科技的東芝。東芝當年財務陷入困境，在2018年出售旗下核心的儲存晶片業務。這個當初如同被捨棄一般剝離出去的業務板塊，在2024年12月上市，上市僅18個月後，成長為日本市值最高的企業。 德國最大防務企業萊茵金屬的投資者，在2025年收穫豐厚回報。歐洲多國表態增加國防預算、強化軍力，萊茵金屬當年股價大漲154%。今年歐洲擴軍計劃仍在推進，萊茵金屬前三季度營業利潤同比上漲68%。 但股價走勢截然相反，全年下跌49%。原因在於歐洲各國官宣增加軍費，和萊茵金屬拿到訂單、兌現收益之間存在很長時間差。而在地緣衝突中獲利的是石油企業，並非軍火商。
+
+---
+
+### 2026-12-27 09:24:57  #MKT News
+
+OpenAI Codex product lead: The Plus reset got a bit stuck, but it is now complete. Another reset is scheduled for tomorrow to celebrate the holiday.
+
+---
+
+### 2026-12-27 09:17:15  #MKT News #Market Regions #Greater China #0175.HK
+
+【China launches Geely Constellation Group 07 satellites】China launched the Geely Constellation Group 07 satellites at 8:51 a.m. Beijing time on Dec. 27, 2026, aboard a Jielong-3 rocket from waters near Haiyang, Shandong. The satellites entered their planned orbit.
+
+---
+
+### 2026-12-27 09:15:59  #MKT News
+
+【Samsung Display to unveil next-generation QD-OLED panels at CES 2027】Samsung Display will showcase a new QD-OLED lineup at CES 2027 in Las Vegas next month, YONHAP reported. The flagship 27-inch panel supports refresh rates up to 1,100 Hz, the highest for an OLED monitor and above the previous 720 Hz record. Its dual-mode feature switches between 600 Hz high-resolution and 1,100 Hz high-refresh-rate settings for smoother motion in fast-paced games.
+
+---
+
+### 2026-12-27 09:15:20  #其他
+
+【祝賀！吉利星座07組衛星發射成功】今天，我國太原衛星發射中心在山東海陽附近海域使用捷龍三號運載火箭，成功將吉利星座07組衛星發射升空，衛星順利進入預定軌道，發射任務取得圓滿成功。（央視軍事）
+
+---
+
+### 2026-12-27 09:09:07  #其他
+
+【蘇丹衝突雙方連續兩天在東部交火】自12月25日以來，蘇丹東部、毗鄰衣索比亞的加達裡夫州局勢驟然緊張，蘇丹武裝部隊與蘇丹快速支援部隊連續兩天在該州多地交火。自蘇丹武裝衝突爆發以來，戰事主要集中在蘇丹中部和西部地區，加達裡夫州此前基本未受到戰火波及，這是該州首次遭遇大規模地面襲擊，標誌著戰事進一步向蘇丹東部地區蔓延。（央視）
+
+---
+
+### 2026-12-27 09:08:29  #其他
+
+【今年前10個月，全國上線微短劇近55萬部】國家廣播電視總局資料顯示，今年前10個月，全國上線微短劇近55萬部，是去年全年的近17倍（同比增幅約1600%），其中AI劇超過94%。隨著AI加速迭代，微短劇的創作生產模式迎來顛覆性變革。（央視新聞）
+
+---
+
+### 2026-12-27 09:07:59  #MKT News #Market Regions #Greater China
+
+【China micro-drama output surges 1,600% in first 10 months】China released nearly 550,000 micro-dramas in the first 10 months of this year, nearly 17 times the full-year total for 2024, with AI-generated dramas accounting for more than 94%, the National Radio and Television Administration said. Overseas short-drama apps generated about $2.72 bln in in-app purchases and 2.71 bln downloads in January-November 2026. China has more than 300 micro-drama apps targeting overseas markets, with the sector’s overseas scale forecast at $6 bln-$9 bln in 2026. Chinese micro-drama exports have topped 300,000 titles, and the overseas market is expected to reach about $10 bln in 2026, up from roughly $4 bln in 2025.
+
+---
+
+### 2026-12-27 09:04:08  #公司
+
+【三星顯示將於CES 2027展出新一代QD-OLED面板】三星顯示週日表示，將於下月在拉斯維加斯舉辦的全球規模最大科技展會CES 2027上展示全新量子點有機發光二極體（QD-OLED）面板系列。該系列的核心產品為一塊27英寸QD-OLED面板，重新整理率最高可達1100赫茲，重新整理現有OLED顯示器最高紀錄，高於此前720赫茲的紀錄。
+
+---
+
+### 2026-12-27 09:03:38  #市場
+
+【維普回應AI生成率檢測結果懸殊爭議：檢測報告僅供參考，不應替代人工判斷】2026年12月25日，維普 AIGC 檢測產品服務團隊針對演算法迭代、檢測標準、誤報管控以及高校、期刊將 AI 檢出比率設定為硬性稽核門檻等問題，獨家回應了採訪。維普方面在此次回覆中表示，接到相關反饋後，技術團隊對近期檢測結果和資料進行了統計和分析，並核實了內部測試結果。同批次測試結果中，少量檢測結果與過往版本結果均值略有波動，受資料增補和演算法微調影響，其結果有上漲，也有部分下降的情況。目前尚未發現因某次演算法迭代導致的大面積、普遍性、系統性檢出率上漲的情況。後續將加強版本除錯、演算法最佳化、效果評估和執行監測，對使用者反饋的具體樣本重點核查和分析，並依據測試結果持續改進演算法和技術方案，以提升結果的準確和穩定性。（澎湃）
+
+---
+
+### 2026-12-27 09:01:37  #MKT News #Market Regions
+
+【Díaz-Canel says Cuba will not surrender or be caught off guard】Cuban President Miguel Díaz-Canel said Cuba was preparing for potential aggression and would not surrender or be caught off guard, as it faces an energy blockade, other economic pressure and a campaign targeting the country's future, the Communist Party newspaper Granma reported. He said winning the economic war and advancing economic and social reforms were key to defending the country.
+
+---
+
+### 2026-12-27 09:00:50  #國際
+
+【古巴國家主席：古巴不會投降，也不會措手不及】古巴國家主席迪亞斯-卡內爾26日表示，古巴非常清楚面臨的挑戰和可能遭受侵略的潛在危險，一直在為此做準備。古巴不會投降，也不會措手不及。據古巴共產黨中央機關報《格拉瑪報》26日報道，迪亞斯－卡內爾當天在中部城市聖克拉拉市人民政權代表大會會議上作出上述表態。他說，古巴目前不僅面臨能源封鎖等各種經濟壓力，還面臨一場針對國家未來的心理戰和輿論攻勢。古巴一貫以智慧和冷靜予以應對。迪亞斯－卡內爾說，古巴必須在極其艱難的環境下贏得這場經濟戰，這是當前捍衛祖國和革命的最佳途徑。他還強調了推進落實經濟和社會改革方案的重要性。美國長期對古巴實施經濟、金融封鎖和貿易禁運。繼今年早些時候對委內瑞拉、伊朗相繼發動軍事行動後，美國又對古巴發出威脅，並進一步加大對古巴施壓，實施石油封鎖。為應對美國持續施壓，古巴6月推出經濟和社會改革方案，旨在強化銀行和金融體系，提高生產力，確保更公平的收入分配。據美國媒體近日披露，美國政府正加緊謀劃對古巴實施軍事打擊或秘密襲擊。當地時間24日，有目擊者拍攝到一艘美軍軍艦出現在古巴近海海域。今日俄羅斯通訊社26日援引公開飛行資料包道稱，當天大約20架美國空軍飛機從美國多座軍事基地抵達佛羅里達州。該州與古巴的最近距離約150公里。(新華社)
+
+---
+
+### 2026-12-27 08:51:37  #MKT News #Commodities #Energy #Market Regions #Greater China
+
+【1,000 tonnes of green e-methanol from Liaoyuan, Jilin, to be exported to Europe】The first 1,000 tonnes of green e-methanol produced by China Tianying’s integrated wind, solar, storage and hydrogen project in Liaoyuan, Jilin, began delivery on Dec. 26 for export to Europe. The project was commissioned and produced its first output on Nov. 30, 2026.
+
+---
+
+### 2026-12-27 08:49:22  #其他
+
+Omdia高階首席分析師M.S. Song：SK海力士此次量產似乎旨在向多家客戶提供商用樣品，而非大批次出貨。
+
+---
+
+### 2026-12-27 08:49:00  #MKT News #Market Themes #Chip Wars #000660.KS #Impact mixed
+
+【Analyst: SK Hynix HBM4E production appears aimed at commercial samples, not high-volume shipments】SK Hynix said Sunday it has started mass production of its next-generation eight-layer HBM4E chips. Omdia analyst M.S. Song said the move appears aimed at supplying commercial samples to multiple customers rather than high-volume shipments; large-scale production will depend on the timing of subsequent Rubin Ultra launches, which could begin as early as H2 next year. Song expects Samsung’s HBM shipments to match SK Hynix’s next year. HBM4E uses sixth-generation 10nm-class (1c) DRAM technology, enabling 32-gigabit dies with greater capacity than the previous-generation dies used in HBM4.
+
+---
+
+### 2026-12-27 08:47:19  #市場 #焦點 #原創
+
+【精品茅臺、茅臺1935回升 青花汾20、習酒君品明顯反彈 國窖1573、青花郎重跌 白酒總價六連陰創17天新低】新浪財經“酒價內參”過去24小時收集的資料顯示，12月27日中國白酒業12大單品的終端零售均價七漲五跌，上漲酒品的數量略佔優勢，但下跌端累計跌幅略微超出，整體價盤微幅下滑。上漲端，精品茅臺上漲2元至2383元，仍處於近期相對高位，與i茅臺放量投放的定價2359元相差24元；茅臺1935小漲1元至679元，近期在680元關口下方反覆振盪；五糧液普五八代上漲1元至785元，昨日平盤後略有走升；五糧液1618上漲2元至818元，結束此前兩連陰走勢；青花汾20上漲4元至377元，反彈力度超過昨日跌幅，為今日數值漲幅最高單品；洋河夢之藍M6+小漲1元至588元，自近30天低點略有回升，尚未重返590元關口；習酒君品上漲3元至623元，過去四天三漲一跌，累計回升8元。下跌端，飛天茅臺小跌1元至1753元，繼續在1750至1760元區間窄幅振盪；國窖1573下跌4元至867元，昨天短暫回升後再度下探；古井貢古20下跌3元至505元，再度逼近過去30天最低點；青花郎下跌6元至665元，兩連陰悉數回吐前期三連陽漲幅，為今日數值跌幅最大單品；水晶劍南春下跌1元至402元，仍固守400元關口。今日白酒業12大單品的終端零售總價六連陰，六天累計下跌42元，創下17天以來新低，所幸今日跌幅明顯收窄。如果12大單品各取一瓶整體打包售賣，今日總售價為10445元，較昨日微跌1元。
+
+---
+
+### 2026-12-27 08:44:01  #公司 #國際
+
+【馬斯克發文回憶中國室友，獲熱烈回應】北京時間12月25日夜，美國企業家馬斯克在社交媒體上轉發一段中國好友任宇翔的採訪影片，回憶兩人31年前共同求學的往事。26日上午，任宇翔親自發文回應。1995年，馬斯克與任宇翔一起從賓夕法尼亞大學開車橫穿美國前往斯坦福大學。兩人選擇了同一所研究生院，卻走上了不同的道路。“他繼續讀書，我則中斷學業，創辦了一家網際網路公司。”馬斯克寫道。任宇翔26日回憶，兩人一路談天說地，從電動汽車、太空旅行、儲能、奈米制造，聊到世界上的各種語言。他們還參觀了聖路易斯的拱門，以及當時剛建成、行李處理系統無法正常運轉的丹佛國際機場。據此前報道，兩人在賓大讀書時是室友，也是物理實驗搭檔。任宇翔在採訪中說，大學時期的馬斯克已經有了造電動汽車、造火箭去火星的想法，常從圖書館列印厚厚一摞資料，請他幫忙研究。（第一財經）
+
+---
+
+### 2026-12-27 08:42:46  #MKT News
+
+Iraqi Kataib Hezbollah says it remains on full combat alert and is exercising heightened caution and vigilance.
+
+---
+
+### 2026-12-27 08:42:38  #其他
+
+【全國大部晴朗乾燥持續 氣溫將陸續回升】今明兩天（12月27日至28日），全國大部地區晴朗天氣居多，多地空氣十分乾燥，新疆、西藏等地降雪頻繁，部分地區需注意防範強降雪。與此同時，氣溫也將陸續回升，但最低氣溫回升較慢，多地早晚時段依然寒涼。
+
+---
+
+### 2026-12-27 08:42:29  #兩會
+
+【創新藥物研發國家科技重大專項技術總師曹雪濤一行調研海思科】據海思科訊息，近日，第十四屆全國政協教科衛體委員會副主任、中國工程院院士、創新藥物研發國家科技重大專項技術總師曹雪濤一行在四川調研。調研組聚焦創新藥研發領域的熱點難點，深入海思科、成都中醫藥大學等單位，實地考察研發生產一線，與管理和科研人員深入交流，並與相關單位座談交流。在海思科（成都），調研組一行實地檢視創新藥產品，詳細瞭解相關創新藥研發進度，關切詢問臨床研究、註冊等情況，並與企業科研相關負責人深入交流。
+
+---
+
+### 2026-12-27 08:42:25  #國際
+
+【吉林遼源1000噸綠色電制甲醇將出口歐洲】12月26日，由中國天楹遼源風光儲氫基產品一體化專案生產的首批1000噸綠色電制甲醇開啟交付，產品將出口歐洲。該專案位於吉林省遼源市，於2026年11月30日投產、下線首批產品。（新華社）
+
+---
+
+### 2026-12-27 08:35:29  #MKT News #Market Themes #Chip Wars #AI Revolution
+
+【Goldman Sachs: Memory chip prices up about 300% this year, expected to fall in 2028】Goldman Sachs said strong AI data-center demand has driven global memory chip prices up about 300% this year. The increase is expected to lift PC and smartphone prices by 10% and 5%, respectively, by end-2027. As new capacity comes online, memory chip prices could fall 15% YoY in 4Q 2028, while PC prices may retreat about 3% from their 2027 peak, easing the impact on inflation.
+
+---
+
+### 2026-12-27 08:33:26  #國際
+
+市場訊息：美國五角大樓附近多家披薩店報告客流量較高。截至北京時間早上8時20分Freddies Beach Bar報告客流量低於平均水平。
+
+---
+
+### 2026-12-27 08:28:39  #國際
+
+美國能源部長：美國總統特朗普長期以來一直明白，能源安全就是國家安全。隨著450億美元美國液化天然氣將經由比利時流入歐洲，我們為能與歐洲盟友攜手共建更加繁榮、能源更有保障的未來而感到自豪。
+
+---
+
+### 2026-12-27 08:21:06  #宏觀 #公司 #市場 #國際
+
+【韓股2026年盤點：上半年暴漲、下半年暴跌 年內漲幅幾乎抹平】韓國股市今年經歷前所未有的大幅波動，上半年接連創下漲幅紀錄，下半年卻急轉直下。 韓國綜合股價指數（KOSPI）一度突破9000點大關，隨後在全球主要股指中跌幅靠前，幾乎抹掉全年全部漲幅。KOSPI上半年大漲101.4%，漲幅居全球股市之首。 但進入下半年，受美伊長期衝突推高油價、加息、市場擔憂鉅額AI投資回報等因素壓制，投資者情緒轉弱，股指大幅下行。 英偉達執行長黃仁勳被曝醜聞，也令市場對這家美國晶片企業主導的AI融資體系產生疑慮。 受多重因素影響，KOSPI在11月23日盤中下探至4586.80點，12月回落至5000點附近。韓國金融主管部門下半年出臺多項舉措，遏制股市急跌、平抑劇烈波動，包括限制個股槓桿ETF交易。當局同時決定擴大股市穩定基金規模。 儘管推出上述措施，在通脹與利率上行、AI板塊投資者情緒低迷的環境下，KOSPI未能扭轉跌勢。
+
+---
+
+### 2026-12-27 08:19:11  #MKT News #XAUUSD #Impact bullish #Brent
+
+【Israeli military revises statement on strike targeting Hezbollah chief of staff, does not confirm whether he was killed】The Israeli military said it struck a site in Lebanon’s Mount Lebanon governorate on the 26th, targeting Hezbollah military chief of staff Bilal Abu Issa, but did not say whether he was killed. An earlier statement said he had been killed. The revised statement said the strike hit his hideout based on intelligence guidance. Israeli media and international outlets later cited military sources as saying the military believed Abu Issa had been killed. He took up the post about a year ago, succeeding a predecessor killed by Israel in November 2025. Israel said it would continue acting to prevent Hezbollah from rebuilding its military capabilities.
+
+---
+
+### 2026-12-27 08:18:12  #MKT News #Market Regions #Europe & UK #XAUUSD #Impact bullish #DAX #Impact bearish
+
+【Russia says it struck facilities across Ukraine; Kyiv reports 74 clashes】Russia’s Defence Ministry said Russian forces resumed strikes on Ukraine after the first 48-hour holiday ceasefire ended, using land-based precision weapons and drones to target thermal power plants, substations and defence industry facilities. It also said a dry cargo ship carrying military supplies to Odesa was struck at sea and 172 Ukrainian fixed-wing drones were intercepted. Ukraine’s General Staff reported 74 clashes along the front over the past day. Ukraine’s prime minister said Russia used ballistic missiles and drones to attack heating, power and water infrastructure after the ceasefire ended, with damage or destruction reported in 10 regions.
+
+---
+
+### 2026-12-27 08:17:44  #MKT News
+
+【Israeli strikes across Gaza kill 10】Palestinian sources said Israeli forces struck the Saftawi area in northern Gaza, Shati refugee camp in western Gaza City, Nuseirat refugee camp in central Gaza, and Beit Lahia and Jabalia refugee camps in the north, causing multiple casualties. A drone strike near central Gaza City later killed one person. The strikes have killed 10 people since early morning, including a child. Israel has not commented.
+
+---
+
+### 2026-12-27 08:11:38  #MKT News #WTI #Impact bearish #Brent
+
+Iraq’s Kataib Hezbollah said its fighters should take no action until they receive new orders.
+
+---
+
+### 2026-12-27 08:10:55  #MKT News #Important #Market Themes #Chip Wars #SKHY.O #Impact bullish
+
+SK Hynix (SKHY.O) has begun mass production of its next-generation 8-layer HBM4E chips to address shifts in customer demand.
+
+---
+
+### 2026-12-27 08:06:35  #市場 #觀點 #國際
+
+【高盛：今年儲存晶片價格已暴漲300%，預計2028年轉跌】美國知名投行高盛最新發布報告說，今年強勁的市場需求推動全球儲存晶片價格上漲約300%，到2028年，晶片價格將迎來週期性下跌，對通脹的影響也將減弱。這份報告由高盛首席美國經濟學家大衛·梅里克團隊撰寫。梅里克團隊指出，受人工智慧資料中心的爆發式需求推動，今年全球儲存晶片價格漲幅達到約300%。漲價潮還持續向消費電子終端傳導，受儲存成本飆升推動，預計到2027年底，電腦和智慧手機價格仍將分別上漲10%和5%。2028年，隨著新增產能集中釋放，儲存晶片可能會迎來週期性下跌，其中在第四季度，晶片價格同比跌幅可能達到15%；電腦價格則有望自2027年高點回落約3%。（央視財經）
+
+---
+
+### 2026-12-27 08:05:56  #其他
+
+SpaceX：Falcon 9從加利福尼亞州發射27顆Starlink衛星。
+
+---
+
+### 2026-12-27 08:05:08  #其他
+
+【多隻機器人概念股近期獲得較多機構調研】華銳精密、TCL中環、威勝資訊等機器人概念股近期均獲得較多機構調研。國泰海通表示，人形機器人產業化程序加快，有望帶動精密車床、磨床及齒輪加工機床需求增長。人形機器人關節及靈巧手包含大量精密迴轉類零部件，對車削及磨削裝置需求較大。
+
+---
+
+### 2026-12-27 08:03:47  #其他
+
+【馬斯克：GPU實際利用率高於MFU指標，訓練迭代速度核心看耗時】馬斯克表示：“我們GPU的實際執行利用率遠高於MFU指標所體現的水平。實際上根本無法持續達到100%的MFU，因為該指標的分母設定得極高。對於特定位寬而言，最貼合實際的指標是訓練叢集的平均功耗、峰值功耗除以系統可穩定輸出的最大功率。HBM的功耗會高得出乎意料。對於訓練迭代速度來說，真正關鍵的只有實際耗時（同等智慧水平前提下）。”
+
+---
+
+### 2026-12-27 08:02:45  #國際
+
+【以軍就打擊黎真主黨武裝參謀長修改宣告，未言明其生死】以色列國防軍12月26日晚修改其稍早前宣告稱，以軍當天打擊黎巴嫩的黎巴嫩山省一處地點，目標是黎真主黨武裝參謀長比拉爾·阿布·伊薩。宣告未言明其生死。以軍26日早些時候在社交媒體釋出宣告稱，比拉爾·阿布·伊薩已被打死。修改後的宣告稱，以軍當天在情報部門指引下，對比拉爾·阿布·伊薩的“藏身點”實施了打擊。比拉爾·阿布·伊薩於約一年前出任黎真主黨武裝參謀長一職，接替了在2025年11月被以軍打死的前任。（新華社）
+
+---
+
+### 2026-12-27 08:02:14  #其他
+
+馬斯克：加入 SpaceX 超級智慧團隊，一同朝著 K3 級文明的目標建設！ 我們仍然願意聘用已經展現出相關能力的初級工程師。
+
+---
+
+### 2026-12-27 07:58:19  #其他
+
+【國家海洋預報臺釋出海浪藍色警報】國家海洋預報臺根據《海洋災害應急預案》釋出海浪藍色警報。受較強冷空氣的影響，預計：12月27日上午到下午，東海、釣魚島附近海域、臺灣海峽、南海將出現3到5米的大浪到巨浪區；福建、海南近岸海域將出現2到3米的中浪到大浪，近岸海域海浪預警級別為藍色。預計27日傍晚視情況解除此次海浪警報。請在上述海域作業的船隻注意安全，沿海各有關單位提前採取防浪避浪措施。
+
+---
+
+### 2026-12-27 07:57:53  #公司
+
+【2877.19萬元到賬四川3家民營藥企上市創新藥獲政府補助】12月23日，四川首輪1類創新藥臨床試驗財政專項補助資金完成全部撥付。截至10月底，全省有3個已上市1類創新藥符合申報條件，分別來自成都百利多特生物藥業有限責任公司、成都盛迪醫藥有限公司、四川海思科製藥有限公司。經認定，3個品種應納入補助的臨床試驗實際研發投入超1.8億元，核定財政補助資金2877.19萬元，其中百利多特1500萬元、盛迪醫藥1091.33萬元、海思科285.86萬元。（四川日報）
+
+---
+
+### 2026-12-27 07:53:20  #其他
+
+【江蘇省低空經濟產業聯盟在寧成立】12月25日，江蘇省低空經濟產業聯盟成立大會在南京舉行。省委常委、常務副省長張文兵出席並致辭。中國科學院院士祝世寧、王金龍、洪偉等出席。張文兵表示，省委、省政府高度重視低空經濟發展，將其納入“6+6”產業發展體系統籌謀劃推進。希望聯盟各成員單位把安全作為產業發展的前提，深化協同創新，做強做優產業生態，豐富拓展應用場景，攜手推動全省低空經濟健康有序發展。（新華日報）
+
+---
+
+### 2026-12-27 07:51:02  #其他
+
+【南蘇丹一軍用直升機墜毀致15人死亡】南蘇丹人民國防軍26日證實，一架軍用直升機25日在該國北部瓦拉普州墜毀，機上15人全部遇難。南蘇丹人民國防軍發言人盧勒·魯瓦伊·庫昂表示，軍方指揮部將成立一個調查委員會，以查明墜機原因。初步調查結果顯示，飛行員曾報告直升機出現技術故障，後在東通季縣緊急降落處理故障。隨後，直升機再次起飛，不久後在空中發生爆炸。據報道，這架飛機當時正在撤離北通季縣阿拉貝克村社群衝突中的傷員。（新華社）
+
+---
+
+### 2026-12-27 07:49:47  #國際
+
+【埃及北部發生火車追尾事故 致1死1傷】埃及衛生和人口部26日晚發表宣告說，位於首都開羅以北的達卡利亞省當天發生一起火車追尾事故，造成一名乘客死亡、一人受傷。（央視新聞）
+
+---
+
+### 2026-12-27 07:49:06  #公司
+
+【多家中國公司宣佈：抵制Anthropic】中國人工智慧（AI）企業原點星輝（StartLux）24日釋出並開源決策模型專用推理引擎 StartLux-Prism v1.1，該引擎首次引入了“MITNC”相關條款。公司表態稱，“針對Anthropic及其關聯主體，禁止商業和非商業使用”，這也是國內人工智慧企業首次表態“去Anthropic”。22日，中國播客基礎設施網站聲湃（WavPub）釋出公告，宣佈限制Anthropic旗下大模型Claude及相關代理的訪問。同日，螞蟻集團旗下AI團隊inclusionAI將其表格基礎模型RefineICL-2的程式碼、模型權重、技術報告、文件等資產改為MITNC-1.0授權。（參考訊息）
+
+---
+
+### 2026-12-27 07:45:57  #其他
+
+【中國智慧穿戴消費升溫 前11月AI眼鏡網上零售額同比增83.3%】中國國際電子商務中心主任徐興鋒26日在江西南昌表示，商務部大資料監測顯示，今年1月至11月的重點監測平臺智慧穿戴產品網上零售額同比增長14.5%，其中智慧手錶增長18.7%、AI眼鏡增長83.3%。（中國新聞網）
+
+---
+
+### 2026-12-27 07:45:37  #其他
+
+【今天北京最高溫重回冰點之上 早晚時段寒意不減中午風較大】今天（12月27日），北京天氣多雲轉晴，最高氣溫重回冰點之上，但最低氣溫僅-6℃，中午前後風力較大。目前寒潮藍色預警訊號生效中，公眾需注意持續做好保暖工作，謹防呼吸道和心腦血管疾病。
+
+---
+
+### 2026-12-27 07:40:03  #其他
+
+【海南多類自然資源可“打包”網上交易】將土地、礦產、海域、森林、草原、溼地、水等多門類自然資源“打包”出讓、組合供應是封關一年海南自貿港製度整合創新的重要成果。近日，我省進一步將這項改革成果制度化、規範化，印發《海南省自然資源資產組合供應網上交易規則（試行）》（以下簡稱《規則》），構建全流程電子化交易規則，完善海南自貿港自然資源要素市場化配置機制。（海南日報）
+
+---
+
+### 2026-12-27 07:38:34  #公司
+
+【SK海力士官宣完成HBM4E研發並啟動量產】SK海力士今日宣佈，面向人工智慧的下一代超高效能DRAM產品HBM4E已完成研發，正式啟動量產。SK海力士人工智慧基礎設施業務總裁兼首席營銷官Justin Kim表示：“提前啟動量產，我們可以向多家全球客戶提供可用於認證的量產級產品，並加快適配客戶需求的系統級最佳化。我們將與客戶緊密協作，配合他們的產品上市節奏，在客戶需要的時候穩定大規模供貨。”本次量產落地的是8-High版本HBM4E。隨著人工智慧基礎設施發展，客戶對HBM容量與堆疊層數的需求轉向8-High、32GB規格的HBM4E，該產品由8顆32Gb DRAM晶片垂直堆疊而成，公司以此主動順應市場變化。
+
+---
+
+### 2026-12-27 07:37:24  #公司 #焦點 #國際
+
+SK海力士已完成HBM4E的開發，並開始量產。
+
+---
+
+### 2026-12-27 07:36:42  #市場
+
+【封關一年海南用電量同比增長約9%】從12月25日舉辦的“高標準建設海南自由貿易港”系列主題新聞釋出會（第三十七場）——“百家央企進海南助力自貿港高質量發展”專場瞭解到，“十五五”期間，海南電網計劃投入460億元建強電網，立足自貿港建設，適度超前完善電力基礎設施，把電力保障做實做細，以可靠電能，護航老百姓的好日子和自貿港高質量發展。 封關一年來，海南經濟活力持續釋放，用電資料最能直觀反映變化，全島電力負荷5次創下新高，突破900萬千瓦，全社會用電量同比增長約9%。產業不斷發展的背後，是電網建設的大投入，海南電網全年完成投資110.7億元，同比大漲58%，投資規模和增速都創下歷史新高。（海南日報）
+
+---
+
+### 2026-12-27 07:33:04  #公司 #市場
+
+【家政市場火爆 95後00後成家政消費主力】元旦、春節臨近，家政市場迎來了一年當中的旺季。隨著預約訂單增長，不少家政公司透過漲時薪、加強跨省勞務協作等方式，保障節前用工穩定。有家政員表示：“日常訂單每小時漲五六元，夜間會有排程費，一天能掙大幾百元。”隨著越來越多“95後”“00後”成為家政服務的消費主力，市場對家政服務的需求也更加個性化。不少家政企業主動上新“輕家政小套餐”：比如不再主推價格幾百上千的“全屋大掃除”，而是推出“擦窗+清洗油煙機”等輕量化服務組合。相比於過去的“全屋整理收納”，針對某一個衣櫃的“專區收納”服務也受到消費者青睞。 （央視財經）
+
+---
+
+### 2026-12-27 07:30:50  #其他
+
+【定製化設計 北京33個居家適老化改造樣板間建成】最近，北京佈局建設的33個居家適老化改造公共樣板間全部建成，並免費向市民開放，老人可以就近體驗、現場諮詢。據介紹33個居家適老化改造公共樣板間，覆蓋朝陽、豐臺、海淀、昌平等11個區，多數與區域養老服務中心、社群養老驛站等結合建設，方便老年人就近參觀體驗，多家樣板間還配備產品供應商對接、改造諮詢、家政金融等一站式服務。（央視新聞）
+
+---
+
+### 2026-12-27 07:29:22  #其他
+
+【雙節廣深港高鐵跨境客流將超93萬人次】據深圳鐵路訊息，雙節期間（2026年12月24日至27日、2027年1月1日至3日），廣深港高鐵預計運送跨境客流達93.1萬人次，其中香港西九龍站往內地方向客流預計45.1萬人次，內地往香港西九龍站方向客流預計48萬人次。
+
+---
+
+### 2026-12-27 07:28:07  #其他
+
+【深圳港集裝箱吞吐量突破3700萬標箱】臨近年末，深圳港再傳捷報，集裝箱吞吐量邁上3700萬標箱新臺階，汽車海運出口量、LNG加註量雙雙重新整理歷史紀錄，岸電用電量突破5000萬千瓦時，東、西部港區實現綠色甲醇加註全覆蓋。一組亮眼資料，印證深圳港樞紐能級持續提升、綠色底色愈發鮮明、綜合服務功能不斷最佳化。（深圳特區報）
+
+---
+
+### 2026-12-27 07:26:10  #其他
+
+【廣州：冬種蔬菜產量約佔全年總產量三分之一 應對極端天氣保供有預案】受超強厄爾尼諾事件影響，今冬明春廣州可能出現階段性強寒潮天氣。天氣形勢雖然複雜，但走進廣州的田間地頭、農產品批發市場和零售終端，呈現的是另一番景象：冬種蔬菜長勢良好，批發市場車流不息，肉菜水產量足價穩。記者從廣州市農業農村局瞭解到，從生產端的產能儲備，到流通端的樞紐排程，再到制度層面的提前部署，廣州這座超大城市的“菜籃子”正以堅實的基礎和全鏈條的韌性，回應著低溫天氣和消費旺季的民生關切。 冬種蔬菜是廣州農業的傳統優勢，冬種蔬菜產量約佔全年總產量的三分之一。位於廣州最北端從化呂田鎮的東昇有機種植農場，眼下正值冬菜採收旺季，當天採摘當天運送，每天約有四車供往粵港澳大灣區市場。（廣州日報）
+
+---
+
+### 2026-12-27 07:23:49  #市場
+
+【國際油價暗盤急跌，WTI原油暗盤跌破81美元】12月27日，國際油價暗盤短線急跌。截至北京時間6:44，WTI原油暗盤價跌破81美元/桶，布倫特原油暗盤逼近88美元。
+
+---
+
+### 2026-12-27 07:22:45  #公司 #國際
+
+【黎巴嫩貝魯特機場因抗議活動暫停27日部分時段航班】黎巴嫩民航局和貝魯特機場管理局26日發表聯合宣告說，受抗議者封鎖通往機場道路的影響，貝魯特拉菲克·哈里里國際機場將於當地時間27日6時至12時暫停所有進出港航班。據黎巴嫩方面訊息，黎真主黨支持者26日在貝魯特機場附近道路設定路障，將建築廢料和泥土傾倒在道路上，並焚燒輪胎，導致機場道路交通中斷，進出機場的旅客被迫步行通行。黎巴嫩中東航空公司發表宣告說，由於該公司員工無法抵達機場，將取消27日上午6時至12時的航班。（央視新聞）
+
+---
+
+### 2026-12-27 07:20:52  #其他
+
+【《北京高質量發展報告（2026）》藍皮書釋出】日前，第八屆首都高質量發展研討會在北京舉辦，會上正式釋出《北京高質量發展報告（2026）》藍皮書。藍皮書顯示，2017年至2024年，北京高質量發展指數由0.513提升至0.891，年均增速達8.21%，始終保持領先地位，呈現經濟和創新“雙輪驅動”態勢。（北京日報）
+
+---
+
+### 2026-12-27 07:20:16  #其他
+
+【殷勇在通州區督導推進高標準農田建設突出問題和農村集體“三資”專項整治問題整改工作時強調切實把整改實效體現到集體經濟發展和農民持續增收上】日前，市委副書記、市長殷勇在通州區督導推進高標準農田建設突出問題和農村集體“三資”專項整治問題整改工作。他強調，要深入貫徹黨的二十屆五中全會精神，認真落實中央農村工作會議部署，深入開展群眾身邊不正之風和腐敗問題整治，全力抓好問題整改，舉一反三完善長效管理機制，把高標準農田建設好、管護好，把農村集體“三資”管理好、經營好，推進全面從嚴治黨向基層延伸，切實把整改實效體現到集體經濟發展和農民持續增收上。（北京日報）
+
+---
+
+### 2026-12-27 07:18:43  #國際
+
+【俄稱打擊烏多地設施 烏稱發生74次戰鬥】俄羅斯國防部26日通報說，首輪持續48小時的節日停火結束後，俄軍繼續使用陸基高精度武器和無人機對烏克蘭實施打擊，目標包括熱電廠、變電站、軍工企業，以及一艘正在海上航行、向敖德薩港運送軍用物資的乾貨船。俄軍還攔截了172架烏克蘭固定翼無人機。同一天，烏克蘭武裝部隊總參謀部通報稱，過去一天前線地區發生74次戰鬥。烏克蘭總理科列茨基26日透過社交媒體平臺發文稱，俄羅斯在首輪節日停火結束後使用彈道導彈和無人機襲擊了烏克蘭的供暖、供電和供水設施。烏克蘭共有10個州報告設施受損或被毀。（央視）
+
+---
+
+### 2026-12-27 07:18:03  #其他
+
+【從汽車鋼到“關節鋼” 高階鋼材上新 產業結構持續最佳化】記者從中國鋼鐵工業協會瞭解到，今年以來，我國鋼鐵行業持續調整生產結構，加快向高階化、智慧化、綠色化轉型，製造業用鋼需求佔比進一步提升。資料顯示，11月份，全國粗鋼產量6788萬噸，同比下降2.9%。今年前11個月，全國累計生產粗鋼8.64億噸，同比下降3.1%；生產鋼材12.84億噸，同比下降2.5%。在鋼鐵產量有所回落的同時，今年前11個月，我國黑色金屬冶煉和壓延加工業增加值同比增長1.3%。下游通用裝置製造業增加值同比增長8.2%，專用裝置製造業增長9.7%。
+
+（央視新聞）
+
+---
+
+### 2026-12-27 07:17:28  #國際
+
+敘利亞外交部譴責葉門胡塞武裝對沙烏地阿拉伯的襲擊。
+
+---
+
+### 2026-12-27 07:16:38  #其他
+
+除了頭版內容，今天《人民日報》涉及財經的主要內容還包括：
+1、一條地鐵連京冀，通勤線也是發展線；
+2、“揭榜掛帥”，江蘇一企業與科研機構聯合攻關 應用新技術，生產效率提兩成（經濟新方位·從“0”到“1”，把“1”拉長）；
+3、中國企業正在更廣泛參與全球發展（民營企業“走出去”）；
+4、為健康中國建設貢獻中醫力量。
+
+---
+
+### 2026-12-27 07:16:30  #宏觀 #焦點
+
+今天《人民日報》頭版的主要內容有：
+1、四川加力夯實農業農村現代化基礎；
+2、甘肅築牢國家西部生態安全屏障；
+3、破除卡點堵點，變潛力為勢能（穩中求進，做好2027年經濟工作）；
+4、為健康中國建設貢獻中醫力量；
+5、山西渾源縣累計解決1.6萬餘宗歷史遺留不動產登記問題 化解“登記難” 安居又安心（貫徹五中全會精神一線見聞）；
+6、“軌道上的京津冀”標誌性工程——京冀首條跨省域地鐵開通試運營；
+7、以身作則 真抓實幹（今日談）；
+8、我國日均詞元呼叫量超1200萬億。
+
+---
+
+### 2026-12-27 07:15:36  #國際
+
+【以軍襲擊加沙多地 造成10人死亡】據巴勒斯坦方面26日訊息，以軍當天襲擊了加沙北部薩夫塔維地區和加沙城西部的沙提難民營、加沙地帶中部的努賽賴特難民營以及加沙北部的拜特拉希亞難民營和傑巴利耶難民營，造成多人死傷。當晚，以軍無人機襲擊加沙城市中心附近一個路口，又造成1人死亡。訊息稱，當天凌晨以來，以軍在加沙地帶的襲擊已累計造成10人死亡，其中包括一名兒童。以色列方面尚未對此作出回應。（央視新聞）
+
+---
+
+### 2026-12-27 07:05:47  #其他
+
+多明尼加共和國稱，週六扣押了一批運往古巴的柴油。
 
 ---
 
@@ -7608,767 +8344,5 @@ The onshore yuan closed at 6.6840 per dollar at 16:30 on Dec. 25, down 26 points
 ### 2026-12-25 15:56:41  #其他
 
 【2026年省級國土整治和生態保護修復業務機構負責人座談會召開】12月23日，自然資源部國土整治中心在京召開2026年省級國土整治和生態修復業務機構負責人座談會，深入學習貫徹黨的二十屆五中全會、中央經濟工作會議、中央農村工作會議精神，聚焦做好生態保護修復和國土整治業務支撐，總結2026年工作，謀劃2027年任務。自然資源部黨組成員、副部長孫書賢出席會議並講話。 孫書賢指出，國土整治和生態修復業務機構是自然資源部門履行“兩統一”核心職責的重要支撐。生態保護修復與國土整治工作透過系統治理築牢生態安全屏障，協同推進國土空間最佳化與資源高效利用，為高質量發展提供生態本底、優質空間和綠色發展新動能。2026年，生態保護修復與國土整治業務支撐有力有序，“十五五”實現良好開局。要更好支撐引領生態保護修復與國土整治事業，建強業務支撐體系，助力構建從山頂到海洋的保護治理大格局，穩妥有序推進全域土地綜合整治，加強科技創新，夯實生態系統碳匯工作基礎，持續提升我國在全球生態治理的影響力和話語權。（自然資源部）
-
----
-
-### 2026-12-25 15:56:02  #公司
-
-【西上海：子公司擬報廢處置部分固定資產】西上海公告稱，公司控股子公司武漢元豐汽車零部件有限公司擬對因使用年限較長、技術更新淘汰等原因不再具備使用價值的部分固定資產進行報廢處置。本次報廢固定資產原值6118.79萬元，累計折舊5801.29萬元，淨值317.50萬元，預計可回收金額65.00萬元，預計報廢處置損失252.50萬元，將影響公司2026年度合併報表利潤總額252.50萬元。該事項已經公司董事會審議透過，無需提交股東會審議。
-
----
-
-### 2026-12-25 15:55:54  #公司
-
-【西上海：西上海汽車智慧製造園專案延期至2027年12月】西上海公告稱，受汽車行業及市場環境變化影響，公司調整投資節奏，將“西上海汽車智慧製造園專案”達到預定可使用狀態日期從2026年12月延期至2027年12月。該專案總投資額3.24億元，截至2026年9月30日募集資金實際投入1.05億元，投資進度32.39%。本次延期未改變專案實施主體、方式及募集資金投向，經重新論證專案仍具必要性與可行性，事項已經董事會審議透過，無需提交股東會審議。
-
----
-
-### 2026-12-25 15:55:46  #公司 #市場
-
-【國投資本：董事會審議透過經理層2026-2028任期績效合約等議案】國投資本公告，公司十屆六次董事會於2026年12月25日召開，應出席董事9人，實際出席9人。會議審議透過《關於經理層成員2026-2028任期績效合約的議案》，關聯董事傅強迴避表決，同意8票；審議透過《關於修訂〈國投資本股份有限公司資訊披露管理制度〉等7項公司治理制度的議案》及《關於修訂〈國投資本股份有限公司內部控制評價管理辦法〉的議案》，均獲同意9票。
-
----
-
-### 2026-12-25 15:54:50  #公司
-
-【飛榮達：公司目前經營情況正常，相關業務及在手訂單有序開展及交付中】有投資者在互動平臺向飛榮達（300602.SZ）提問，目前公司產能情況？以籤未交付訂單有多少？廠房搬遷影響後續定單交付嗎？12月25日，公司回答表示，公司目前經營情況正常，相關業務及在手訂單有序開展及交付中。
-
----
-
-### 2026-12-25 15:54:41  #公司 #市場
-
-【耐普礦機：預計觸發耐普轉02轉股價格向下修正條件】耐普礦機公告稱，截至2026年12月25日收盤，公司股票在最近連續30個交易日中已有10個交易日收盤價低於當期轉股價格29.42元/股的85%，其中12月14日至12月25日連續10個交易日收盤價均低於85%，預計觸發“耐普轉02”轉股價格向下修正條件。若未來5個交易日內收盤價均低於當期轉股價格的85%，將正式觸發向下修正條件。
-
----
-
-### 2026-12-25 15:54:32  #公司
-
-【中關村：下屬公司兩起買賣合同糾紛訴訟獲新進展】中關村公告稱，公司控股孫公司中實新材料涉及兩起買賣合同糾紛訴訟，總涉案金額1952.79萬元。其中與北京市政建設集團等的糾紛達成調解，北京市政建設集團需在約定期限內支付貨款1359.28萬元；與北京城建軌道交通等的糾紛二審維持原判，已申請執行尚未回款。上述訴訟目前處於執行階段，對公司本期利潤暫無影響，若後續全額收回款項將對期後利潤產生積極影響。
-
----
-
-### 2026-12-25 15:54:11  #公司
-
-【羅博特科：ficonTEC下游應用領域主要包括光互連、光感知、光計算三個方向】12月25日，公司回答表示，ficonTEC下游應用領域主要包括光互連、光感知、光計算三個方向。其中在量子領域的應用屬於光計算方向，與世界知名量子領域的企業在測試和組裝方面建立了業務及合作關係。但目前該領域方向的業務比例尚小，敬請投資者注意投資風險。具體涉及的客戶資訊涉及商業秘密，未經授權，公司無權單方面披露。
-
----
-
-### 2026-12-25 15:53:57  #公司 #國際
-
-【博騰股份：控股子公司透過歐盟QP審計】博騰股份公告稱，公司控股子公司蘇州博騰生物製藥有限公司近日獲得歐盟質量受權人（QP）簽發的符合性宣告，順利透過歐盟QP審計。本次審計依據歐盟相關GMP及臨床試驗法規，審計範圍涵蓋質粒、mRNA-LNP、病毒載體及細胞治療產品的質量管理、生產管理等多方面。此次透過審計標誌著蘇州博騰質量管理體系獲歐盟QP符合性認可，為拓展國際市場奠定基礎，不會對公司當前業績產生重大影響。
-
----
-
-### 2026-12-25 15:53:23  #MKT News #Market Regions #Japan & APAC #005930.KS #Impact bullish
-
-【Brokerage estimates Samsung Electronics has 55-75 tln won remaining for shareholder returns】KB Securities estimates Samsung Electronics has 55-75 tln won remaining for shareholder returns. After revisions to the separate taxation regime for dividend income, the company is expected to significantly increase the share of those funds allocated to share buybacks and cancellations.
-
----
-
-### 2026-12-25 15:53:22  #公司
-
-【渤海證券：首予海瀾之家“增持”評級，男裝主業+高股息壓艙】渤海證券研報指出，海瀾之家是國內領先服飾集團，男裝龍頭企業，近年營收穩居200億元之上；2021年開始佈局運動服飾領域，並加快零售業務拓展，先後代理阿迪達斯FCC業務，與京東合作推出城市奧萊業態——京東奧萊，打造新增長曲線。海瀾之家品牌在男裝行業地位穩固，公司推動“精佈局、高品質、強體驗”渠道策略，著重提升終端門店運營品質與效率。預計公司京東奧萊遠期開店超400家，對標奧萊業務發展成熟的企業，公司城市奧萊業務在坪效、盈利能力等方面具備提升空間。中性情景下，預計2026-2028年，公司EPS分別為0.43/0.47/0.51元，對應2027年PE為14.17倍，低於可比公司均值，首次覆蓋給予“增持”評級。
-
----
-
-### 2026-12-25 15:53:17  #公司
-
-【羅博特科：公司在手訂單總體趨勢仍處於持續擴張過程中】12月25日，公司回答表示，公司根據當前業務發展及實際情況調整日常經營重大合同自願性披露標準，並於2026年8月24日經公司第四屆董事會第九次會議審議透過。在手訂單方面，公司在手訂單總體趨勢仍處於持續擴張過程中。公司部分核心客戶通常會提供覆蓋明年乃至後年的需求預測，公司據此進行產能及供應鏈準備，但實際訂單均根據客戶專案進度滾動分批下達，通常不會將長期需求全部一次性轉化為訂單。如相關事項達到資訊披露標準，公司將及時依法依規披露。
-
----
-
-### 2026-12-25 15:53:15  #MKT News
-
-【Israeli military says it killed three Hamas members in central Gaza】The Israel Defense Forces and Shin Bet said airstrikes in central Gaza over the past several days killed three members of Hamas's military wing, two of whom were involved in the Oct. 7, 2023, attacks on Israel.
-
----
-
-### 2026-12-25 15:52:52  #公司 #國際
-
-【福田汽車：中系車新能源出口前景廣闊，公司新能源出口大幅增長】12月25日，福田汽車（600166.SH）釋出投資者關係活動記錄表。針對中系車新能源出口的發展空間，公司表示，中國新能源商用車依託完整的三電產業鏈優勢，經國內多元化運輸場景充分驗證與商業化運營打磨，三電技術持續迭代升級，產品成熟度與競爭力處於全球領先水平。疊加全球低碳轉型釋放的巨大市場需求，中系車新能源出口前景廣闊。據中汽協資料，2026年1-11月，中國新能源商用車出口12.4萬輛，同比增長超60%。其次，關於公司1-11月新能源出口情況及重點區域，公司提及，據中汽協資料，2026年1-11月，公司新能源出口大幅增長，主要出口東南亞、歐洲、南亞、美洲等市場。此外，公司還介紹了在巴西的佈局情況，表示已在巴西完成了卡車多品類產品匯入，開展了屬地營銷，並已開始推進本地化運營。
-
----
-
-### 2026-12-25 15:52:33  #國際
-
-【以軍稱在加沙地帶中部打死3名哈馬斯成員】以色列國防軍與國家安全總局（辛貝特）25日發表聯合宣告稱，過去幾天，以軍在加沙地帶中部實施多次空襲，打死3名巴勒斯坦伊斯蘭抵抗運動（哈馬斯）軍事部門成員，其中兩人曾參與2023年10月7日對以色列的襲擊。（央視新聞）
-
----
-
-### 2026-12-25 15:52:29  #公司 #國際
-
-【前寶馬電子電氣系統總工加入元戎啟行，出任歐洲團隊負責人】新浪科技獲悉，元戎啟行近期新增一位國際汽車產業人才：曾在寶馬任職超過16年的德國汽車研發專家、前寶馬電子電氣系統總工程師Dr. Markus Hoerwick，出任元戎啟行歐洲市場團隊負責人，負責公司在歐洲市場的業務拓展及增長戰略制定。 （新浪科技）
-
----
-
-### 2026-12-25 15:52:21  #公司
-
-【特變電工：現階段多晶矽行業處於週期底部，對整體估值形成負面影響】12月25日，公司回答表示，公司業務板塊多元、覆蓋賽道較多，各板塊所處行業週期存在差異，部分板塊階段性承壓，現階段多晶矽行業處於週期底部，對整體估值形成負面影響。公司將持續聚焦核心優勢，最佳化資源配置、提質增效，以穩健經營夯實基本面；同時不斷加強與投資者的溝通交流，增進市場對公司價值的理解與認同。
-
----
-
-### 2026-12-25 15:51:21  #市場 #焦點
-
-比特幣升破50000美元，日內漲1.84%。
-
----
-
-### 2026-12-25 15:50:24  #公司
-
-【日月股份：高溫合金專案按照計劃推進，生產線目前已進入最終除錯階段】12月25日，公司回答表示，高溫合金專案按照計劃推進，生產線目前已進入最終除錯階段，後續產線試製樣品穩定後將具備生產條件。公司會積極推進試生產工作及後續與客戶的對接、送樣驗證工作。
-
----
-
-### 2026-12-25 15:50:14  #MKT News #Market Themes #AI Revolution
-
-Musk: Digital superintelligence will surpass humans in nearly all fields, perhaps all, by 2027.
-
----
-
-### 2026-12-25 15:49:56  #公司 #國際
-
-【券商估計：三星電子剩餘可用於股東回報的資金規模為55萬億至75萬億韓元】韓國KB證券12月25日測算，三星電子剩餘可用於股東回報的資金規模預估為55萬億至75萬億韓元。KB證券預計，在股息所得單獨徵稅制度修訂後，三星電子將大幅提高剩餘股東回報資金中分配給回購登出的比例。KB證券估算，今年韓國綜合股價指數（KOSPI）上市企業股票回購登出規模將達到90萬億韓元，同比增長306%；現金股息規模同比增長159%，至130萬億韓元。全部股東回報合計220萬億韓元，其中三星電子與SK海力士預計佔比63%。
-
----
-
-### 2026-12-25 15:49:31  #公司
-
-【深南電A：籌劃重大資產重組 尚未簽署正式協議】深南電A公告稱，公司擬以支付現金方式購買天合科技持有的天合跟蹤不低於51%且不超過70%的股權，本次交易預計構成重大資產重組，不構成關聯交易、重組上市，不會導致控股股東及實控人變更。截至公告披露日，公司正協調中介機構開展盡職調查、審計、評估等工作，交易各方尚未簽署正式協議，具體方案仍需協商推進，最終能否達成合作存在不確定性。
-
----
-
-### 2026-12-25 15:49:18  #公司
-
-【應流股份：股東衡邦投資辦理股份質押、解質押及延期購回】應流股份公告稱，公司股東衡邦投資持有公司股份3076.02萬股，佔公司總股本4.22%。衡邦投資本次質押500萬股、解除質押200萬股、1100萬股質押延期購回，質權人均為浙商證券，融資用途為資金週轉。本次變動後，衡邦投資累計質押1600萬股，佔其持股的52.02%，佔公司總股本的2.20%；衡邦投資及其一致行動人累計質押8600萬股，佔其持股的36.46%，佔公司總股本的11.81%。股份質押風險可控，不會導致公司實際控制權變更。
-
----
-
-### 2026-12-25 15:49:14  #公司
-
-【一品紅：全資子公司鹽酸丙卡特羅顆粒獲註冊證書】一品紅公告，全資子公司廣州一品紅製藥有限公司近日收到國家藥品監督管理局核准簽發的鹽酸丙卡特羅顆粒《藥品註冊證書》，藥品批准文號有效期至2031年12月21日。該藥品為化學藥品3類，視同透過一致性評價，是國家醫保乙類產品，適應症為支氣管哮喘、慢性支氣管炎等呼吸道阻塞性障礙引起的呼吸困難等症狀。根據米內網資料，2025年鹽酸丙卡特羅在中國城市和縣級公立醫院的銷售規模約為10.36億元。
-
----
-
-### 2026-12-25 15:49:11  #公司
-
-【沃特股份：轉讓子公司浙江科賽51.76%股權完成工商變更】沃特股份公告稱，公司及全資子公司沃特華本半導體向嘉興國禾高楹創業投資合夥企業（有限合夥）轉讓控股子公司浙江科賽51.76%股權事項，已經公司董事會及臨時股東會審議透過。2026年12月25日，浙江科賽已完成工商變更登記手續，變更後嘉興國禾高楹創業投資合夥企業（有限合夥）持有浙江科賽51.76%股權，為其控股股東。
-
----
-
-### 2026-12-25 15:49:09  #MKT News #Market Themes #Chip Wars
-
-【How would U.S. quantum and semiconductor export-control bill affect Pinzhun Laser?】Asked about the bill’s potential positive and negative effects, Pinzhun Laser said on Dec. 25 that it is monitoring relevant export-control rules and that business and production are operating normally.
-
----
-
-### 2026-12-25 15:48:14  #公司
-
-【中毅達：公司目前不存在任何觸及退市風險的情形】有投資者在互動平臺向中毅達（600610.SH）提問，公司經營每況愈下，是否存在退市風險？什麼時候會重啟和甕福集團的重組工作？12月25日，公司回答表示，根據《上海證券交易所股票上市規則》，公司目前不存在任何觸及退市風險的情形。
-
----
-
-### 2026-12-25 15:48:11  #公司 #焦點
-
-【廣州市番禺區市監局：對卡蓓諾運營方介入調查】12月25日，記者從廣州市番禺區市場監督管理局瞭解到，該局已對廣州市平辰貿易有限公司就卡蓓諾洗髮水宣傳內容等介入調查。據公開資料顯示，廣州市平辰貿易有限公司為卡蓓諾商標持有者及運營方。此前該品牌陷入“假洋牌”爭議，引發巨大輿論。（藍鯨新聞）
-
----
-
-### 2026-12-25 15:47:09  #公司 #國際
-
-【公司是否計劃在美國建廠或收購藥廠？國藥現代回應】有投資者向國藥現代（600420.SH）提問，公司有計劃在美國建廠或者收購家藥廠嗎？12月25日，公司回答表示，公司目前暫無在美國建廠或收購美國藥廠的計劃。
-
----
-
-### 2026-12-25 15:46:57  #其他
-
-【基於AWKN架構，眾擎機器人實現全場景自主上下扶梯】眾擎機器人釋出影片稱，其依依託AWKN大模型，透過空間記憶與動態落足預測，其機器人實現自主上下自動扶梯，進一步提升對複雜環境的適應能力，最終實現不同跨層場景下的自主通行與連續作業。這一能力此前已有鋪墊。此前，首屆眾擎全球開發者大會上，眾擎釋出城市3D導航避障系統，稱該系統以多感測器融合與感控一體設計應對樓梯繞行、自動扶梯、人流和強光等場景，累計穩定執行超過200小時。當時的表述是機器人在真實廠區“機雲協同乘梯”，此次強調的是“自主”。（新浪科技）
-
----
-
-### 2026-12-25 15:45:29  #其他
-
-馬斯克：數字“超級智慧”將於2027年在幾乎所有領域（或許是全部領域）超越人類。
-
----
-
-### 2026-12-25 15:45:29  #公司
-
-【美國量子和半導體出口限制法案對公司有何影響？頻準鐳射回應】有投資者向頻準鐳射（688826.SH）提問，美國量子和半導體出口限制法案對貴公司的有利和不利影響？12月25日，公司回答表示，公司持續關注相關管制新規，公司目前業務正常開展，生產經營穩定。
-
----
-
-### 2026-12-25 15:44:19  #其他
-
-【微眾銀行以區塊鏈技術支援灣區跨境資料驗證平臺互通】日前，深港跨境資料驗證平臺與粵澳跨境資料驗證平臺正式實現互聯互通。記者獲悉，作為兩大平臺的總體方案設計及技術支援方，微眾銀行依託自主研發的分散式資料傳輸協議（DDTP）及國產開源區塊鏈技術，助力實現粵港澳大灣區“9+2”城市群跨境資料雙向實時驗證，進一步便利灣區居民和企業辦理跨境金融及民生業務。（上證報）
-
----
-
-### 2026-12-25 15:43:43  #公司
-
-【奧比中光：完成股份回購 累計回購金額5004.42萬元】奧比中光公告稱，公司回購股份方案實施完畢，累計回購股份57.20萬股，佔公司總股本的0.14%，回購價格區間為69.50元/股-111.00元/股，回購均價87.49元/股，累計支付資金總額5004.42萬元，回購資金為自有資金。本次回購股份用於維護公司價值及股東權益，將在披露本次公告12個月後擇機出售，若三年內未出售完畢，剩餘股份將予以登出。回購期間公司控股股東、實控人及董監高均未買賣公司股票。
-
----
-
-### 2026-12-25 15:43:41  #公司
-
-【中際聯合：釋出2027年度提質增效重回報行動方案】中際聯合公告稱，公司釋出2027年度“提質增效重回報”2.0行動方案。經營類目標為毛利率保持在46%左右、加權平均淨資產收益率保持在15%左右；回報類目標為年度現金分紅佔當期歸母淨利潤比例30%以上，常態化開展“中期+年度”分紅，全年召開不少於4次業績說明會、組織調研不少於12次、上證e互動回覆率100%；規範類目標為保持重大披露差錯為零、內幕資訊知情人登記覆蓋率100%等。上述目標為內部管理目標，不構成業績承諾，實際實現存在不確定性。
-
----
-
-### 2026-12-25 15:43:01  #其他
-
-【網路安全研究機構緊急提醒蘋果使用者：儘快更新同一賬戶下的所有裝置，或關閉AirDrop接收功能】網路安全研究機構Calif當地時間24日釋出研究報告稱，研究人員成功演示了一種利用蘋果隔空投送（AirDrop）功能實施的“零點選”攻擊，即在無需使用者進行點選螢幕等操作的情況下，實現對測試手機的控制。此次測試使用的是一部執行iOS 27.3系統的iPhone 18 Pro，且其AirDrop接收設定為“僅限聯絡人”。研究人員利用證書驗證漏洞繞過相關安全機制，使手機自動接收並開啟一份偽裝成聖誕賀卡的惡意PDF檔案，隨後利用其他安全漏洞完成對測試裝置的控制。
-
----
-
-### 2026-12-25 15:42:26  #其他
-
-【“娜蒂卡”號郵輪首訪三亞】12月24日12時許，馬紹爾群島籍“娜蒂卡”號郵輪搭載著600餘名旅客靠泊三亞鳳凰島國際郵輪港。這是該郵輪今年首次停靠中國內地港口，也標誌著其順利首訪三亞，來自30多個國家和地區的旅客登陸三亞，共同感受濱海風光。該郵輪2026年12月21日自中國香港啟航，預計2027年1月4日抵達新加坡，三亞是該航次在中國內地的唯一掛靠港，此航次入境旅客中，外籍人員佔比高達98%。（新華社）
-
----
-
-### 2026-12-25 15:41:54  #公司
-
-【海泰新光：公司光通訊業務目前以無源光器件為主，部分產品已送樣並實現小批次訂單】有投資者向海泰新光（688677.SH）提問，請問公司是否有OIO微環相關業務？業務進展如何？12月25日，公司在互動平臺回答表示，公司依託自身光學平臺，在光互聯方向開展相關技術及配套器件的研發與驗證工作。
-
----
-
-### 2026-12-25 15:41:48  #其他
-
-沙特領導的聯軍表示，已攔截並摧毀胡塞武裝向利雅得地區發射的一架無人機。
-
----
-
-### 2026-12-25 15:41:44  #MKT News
-
-The Saudi-led coalition said it intercepted and destroyed a drone launched by the Houthis toward the Riyadh region.
-
----
-
-### 2026-12-25 15:41:41  #其他
-
-【豆包工作升級金融投研工作臺】近日，豆包工作宣佈升級金融投研工作臺，新增視覺化操作面板，將專業金融資料、市場資訊與常用AI投研工具集中在同一頁面，讓使用者更便捷地獲取市場資訊、開展投資研究。
-
----
-
-### 2026-12-25 15:40:17  #其他
-
-【江蘇電力現貨市場轉入正式執行】12月24日，江蘇電力現貨市場正式轉入執行，成為繼山西、廣東、山東、甘肅、蒙西、湖北、浙江、河北南網、安徽、陝西、福建、南方區域電力市場之後，第13個轉入正式執行的地區，電力現貨市場建設在長三角負荷中心再落一子。（中國電力報）
-
----
-
-### 2026-12-25 15:39:28  #公司 #國際
-
-【美國現新型網購騙局：假冒購物網站】美國網路詐騙者正在利用仿冒知名品牌的虛假購物網站，竊取消費者的信用卡號碼和個人資訊。最初，冒充廚具品牌Caraway Home的虛假網站只有少數幾個。但到了11月，這類假冒網站的數量突然激增。這些詐騙網站看起來與官方網站極為相似，幾乎難以分辨，唯一明顯的區別在於價格。假冒網站上，Caraway旗下無毒鍋具、平底鍋及廚房工具的售價僅為正品的約四分之一。Caraway創始人兼執行長Jordan Nathan表示，他的團隊每天都在爭分奪秒地要求下架詐騙網站。他說：“如果我們今天關閉10個，第二天就會有另外10個冒出來。”自11月初以來，公司已經促使200多個詐騙網站被下架。假冒購物網站正利用消費者對低價商品的本能追求實施詐騙。在持續高企的物價壓力下，消費者紛紛尋找便宜貨，而詐騙者則樂於透過仿冒網站提供遠低於正品的價格，隨後竊取消費者的信用卡號碼及其他個人資訊。
-
----
-
-### 2026-12-25 15:38:50  #其他
-
-【克賴斯特徹奇以西地區發生火災，中領館提醒領區中國公民密切關注當地火情】12月24日起，克賴斯特徹奇以西West Melton地區發生火災。截至25日傍晚，主火場過火面積已達約2900公頃，部分房屋受損，數百名居民被緊急疏散。克市和賽爾溫地區已宣佈進入緊急狀態，消防部門仍在全力開展滅火工作。中國駐克賴斯特徹奇總領館提醒領區中國公民密切關注當地火情及政府釋出的安全資訊，嚴格遵守相關撤離指令，切勿進入火災現場及封鎖區域；受煙霧影響地區居民應儘量減少戶外活動，關閉門窗，做好防煙措施。
-
----
-
-### 2026-12-25 15:38:25  #MKT News #Market Regions #Greater China
-
-【Avengers 5 tops 900 mln yuan at China box office】Avengers 5's China box office gross topped 900 mln yuan as of 3:33 p.m. on Dec. 25, according to Lighthouse data.
-
----
-
-### 2026-12-25 15:38:00  #其他
-
-據燈塔專業版實時資料，截至12月25日15時33分，影片《復仇者聯盟5》票房突破9億。
-
----
-
-### 2026-12-25 15:37:39  #公司 #市場
-
-【赤峰黃金：公司與對應相關高校暫無業務往來及科研合作】12月25日，公司在互動平臺回答表示，公司董事及高階管理人員的簡歷資訊詳見公司分別於2026年10月23日、2026年11月17日在上海證券交易所網站披露的《2026年第二次臨時股東會會議材料》《關於董事會完成換屆選舉暨變更法定代表人、聘任高階管理人員和證券事務代表的公告》，可供查閱和了解公司管理層背景。公司與對應相關高校暫無業務往來及科研合作。
-
----
-
-### 2026-12-25 15:37:35  #其他
-
-【傑富瑞：看好SpaceX達成2027新增10GW算力的目標】SpaceX計劃2027年新增約10GW的AI算力容量，傑富瑞對該目標較有信心。該行分析師Julien Dumoulin-Smith 24日在給客戶的報告中指出，若達標，SpaceX將佔明年AI基建擴建規模的37%，成為“最大單一貢獻者”。Dumoulin-Smith指出，從燃氣渦輪機的採購規模來看，SpaceX可能是發電裝置售後零元件的最大買家。若SpaceX擴大與渦輪機供應商GE Vernova的合作，他不感意外。
-
----
-
-### 2026-12-25 15:37:18  #公司
-
-【永傑新材：擬5000萬元-1億元回購股份用於員工持股或股權激勵】永傑新材公告稱，公司第五屆董事會第二十六次會議審議透過回購股份方案，擬使用不低於5000萬元、不超過1億元的自有或自籌資金，以集中競價交易方式回購公司部分A股股份，回購的股份將用於員工持股計劃或股權激勵。
-
----
-
-### 2026-12-25 15:37:09  #公司
-
-【山東重工與卓馭科技簽署戰略合作協議】據濰柴資訊訊息，12月25日，山東重工集團與深圳市卓馭科技有限公司（簡稱“卓馭科技”）簽署戰略合作協議。雙方將在商用車、工程機械和農業裝備智慧駕駛應用上建立長期合作，推進智慧化產品開發與適配、典型作業場景驗證、規模化量產應用及前瞻技術創新，助力高階裝備產業智慧化升級。
-
----
-
-### 2026-12-25 15:36:06  #公司
-
-【如通股份：擬使用不超過6.5億元自有資金購買理財產品】如通股份公告，公司第五屆董事會第十七次會議審議透過《關於使用部分自有資金購買理財產品的議案》，公司及子公司擬合計使用額度不超過6.5億元的自有資金投資安全性高、流動性好、單筆金額不超過5000萬元的理財產品，期限自2027年1月1日至2027年12月31日，在額度內可迴圈使用。會議同時審議透過《關於公司2027年度擬向銀行申請綜合授信額度的議案》。
-
----
-
-### 2026-12-25 15:35:57  #公司
-
-【華工科技：800G和1.6T光模組已批次交付】華工科技12月25日在互動平臺表示，公司國內算力中心光模組客戶覆蓋頭部網際網路廠商和裝置廠商，800G和1.6T光模組已批次交付。公司高度關注前沿技術發展情況，對於與主業相關的前沿技術會進行前瞻性的研究。
-
----
-
-### 2026-12-25 15:35:19  #公司
-
-【中國鐵投董事長譚光明退休離任，彭聲應接任】12月25日，中國鐵路投資集團有限公司（簡稱“中國鐵投”）公告，根據國鐵集團有關人事任免通知，譚光明退休不再擔任公司董事長、董事職務。彭聲應任公司董事長，不再擔任公司總經理職務。陳鋒工作調整不再擔任公司副總經理、職工董事職務。根據《中國鐵路投資集團有限公司章程》董事長為公司法定代表人。彭聲應為公司法定代表人。
-
----
-
-### 2026-12-25 15:33:59  #公司
-
-【康緣藥業：獲得六味苷糖片藥品註冊證書】康緣藥業公告稱，公司近日收到國家藥監局簽發的六味苷糖片《藥品註冊證書》。該藥品為中藥創新藥1.1類獨家品種，功能主治滋補腎陰、填補腎精，用於更年期綜合徵中醫辨證屬腎陰虛證。該藥品獲批上市豐富了公司婦科產品梯隊，預計不會對公司近期經營業績產生重大影響。
-
----
-
-### 2026-12-25 15:33:57  #MKT News #Market Regions #Japan & APAC
-
-【Japan government portal hack may expose personal data of 300,000 people】Japan’s Digital Agency said a cyberattack on the My Number government portal may have exposed personal data of about 300,000 people, including identity numbers and bank details. The agency has confirmed that about 11,000 bank account numbers and 9,000 My Number IDs may have been compromised. The portal, which handles services including pensions and passport applications, was suspended and is due to resume in January after the scope of unauthorized access and data exposure is established.
-
----
-
-### 2026-12-25 15:33:56  #公司
-
-【康緣藥業：獲得蘇辛鼻通顆粒藥品註冊證書】康緣藥業公告稱，公司近日收到國家藥監局簽發的蘇辛鼻通顆粒《藥品註冊證書》。該藥品為中藥創新藥1.1類、公司獨家品種，用於持續性變應性鼻炎未合併季節性過敏原屬風邪犯肺證者，是公司首款耳鼻喉科領域的中藥1.1類創新藥，有助於豐富公司耳鼻喉科治療領域產品佈局。該產品新獲註冊證書，預計不會對公司近期經營業績產生重大影響。
-
----
-
-### 2026-12-25 15:33:50  #公司
-
-【永悅科技：控股股東所持2.23%公司股份司法拍賣被撤回】永悅科技公告稱，鹿城區法院原擬於2026年12月29日至12月30日公開拍賣控股股東江蘇華英所持公司800萬股無限售流通股，佔公司總股本的2.23%。2026年12月25日公司獲悉本次拍賣已被撤回，原因系當事人達成執行和解協議，不需要拍賣財產。截至公告披露日，江蘇華英持有公司股份5865.95萬股，佔總股本的16.32%，其持股質押比例較高且已觸碰預警平倉線，後續仍存在被凍結或處置的風險。本次拍賣撤回不會對公司生產經營產生直接重大影響，不會導致控股股東及實控人變化。
-
----
-
-### 2026-12-25 15:33:43  #公司
-
-【紅星發展：第四次掛牌轉讓萬山鵬程全部股權及債權】紅星發展公告稱，公司及全資子公司大龍錳業、控股孫公司松桃電化擬第四次在青島產權交易所公開掛牌轉讓所持萬山鵬程全部股權及債權，掛牌底價為1.01億元，其中股權掛牌價1613.62萬元、債權掛牌價8440.99萬元。此前三次掛牌均未徵集到意向受讓方，本次掛牌價較首次評估值下調。截至2026年6月30日，萬山鵬程尚欠公司及所屬公司合計8440.99萬元款項。本次交易對方尚未確定，交易能否成功存在不確定性。
-
----
-
-### 2026-12-25 15:33:41  #公司
-
-【上海醫藥：子公司獲得一次性使用輸卵管組合導管醫療器械註冊證】上海醫藥公告稱，公司下屬子公司上海上醫康鴿醫用器材有限責任公司近日收到上海市藥品監督管理局頒發的《中華人民共和國醫療器械註冊證》，產品名稱為一次性使用輸卵管組合導管，註冊證有效期5年，供醫療機構用於子宮輸卵管造影、選擇性輸卵管造影、疏通和治療。該產品整合多項功能，可同時滿足檢查診斷與治療操作需求，其獲批進一步豐富公司醫械產品矩陣，對公司業務發展具有積極影響，但產品銷售存在不達預期的不確定性。
-
----
-
-### 2026-12-25 15:33:35  #公司
-
-【中國汽研：黃延君辭任董事會秘書職務】中國汽研公告稱，公司董事會近日收到董事會秘書黃延君遞交的書面辭職函，因工作調整原因，黃延君申請辭去公司董事會秘書職務，2026年12月25日起離任，辭職後將繼續在公司擔任總會計師職務。黃延君未持有公司股票，不存在未履行完畢的公開承諾，其離任不會影響公司相關工作正常開展。董事會秘書空缺期間，由公司董事長代行董事會秘書職責，公司將盡快完成董事會秘書選聘工作。
-
----
-
-### 2026-12-25 15:33:31  #公司
-
-【邁得醫療：涉侵害技術秘密糾紛 被訴賠償合計9986.35萬元】邁得醫療公告稱，公司作為被告之一涉及侵害技術秘密糾紛訴訟，目前案件已由江蘇省蘇州市中級人民法院立案受理，尚未開庭審理。原告更新訴訟請求，要求五被告連帶賠償經濟損失9940.35萬元、維權合理開支46萬元，合計9986.35萬元，並承擔訴訟費用。公司對原告主張不予認可，將積極應訴。此外，公司以侵害實用新型專利權糾紛為由起訴三被告，合計索賠760萬元，相關案件已立案登記，尚未開庭。
-
----
-
-### 2026-12-25 15:33:28  #公司
-
-【龍頭股份：擬向全資子公司三槍集團增資3.12億元】龍頭股份公告稱，公司擬以自有資金3.12億元對全資子公司上海三槍（集團）有限公司實施現金增資，增資款項全部用於歸還母公司往來欠款。本次增資完成後，三槍集團註冊資本由3.76億元增至6.88億元，公司持股比例仍為100%。本次增資已經公司第十二屆董事會第九次會議審議透過，無需提交股東會審議，將在一年內視流動資金情況分批次實繳到位。本次增資不構成關聯交易及重大資產重組，整體風險可控，但仍存在宏觀經濟、行業政策等不確定因素帶來的風險。
-
----
-
-### 2026-12-25 15:33:24  #公司
-
-【天目湖：2160萬元競得商業用地 推進文商旅專案】天目湖公告稱，公司此前與溧陽市天目湖鎮人民政府簽署天目湖青野岕文商旅綜合體專案投資合作協議，專案總投資規模不少於2億元。近日公司以2160萬元競得位於溧陽市天目湖鎮的25696平方米商業用地使用權，出讓年限40年，該地塊將用於上述文商旅綜合體專案建設。目前已簽署《成交確認書》，後續將簽訂土地出讓合同並辦理相關手續，專案部分前期工作較原計劃有所延後，相關手續辦理及專案推進存在不確定性。
-
----
-
-### 2026-12-25 15:33:20  #公司
-
-【利通電子：擬補選史旭平為第四屆董事會非獨立董事】利通電子公告稱，公司董事長邵樹偉因個人原因辭去董事長、董事等職務，辭職後不再擔任公司及子公司任何職務，仍為實際控制人之一；副總裁史旭平因內部工作調整辭去副總裁職務，辭職後仍為實際控制人之一，繼續在公司任職。經董事會提名委員會稽核，公司擬提名史旭平為第四屆董事會非獨立董事候選人，相關議案將提交2026年第六次臨時股東會審議，任期自審議透過之日起至第四屆董事會屆滿之日止。
-
----
-
-### 2026-12-25 15:33:15  #公司
-
-【徠木股份：控股股東方培教完成1400萬股股份質押展期】徠木股份公告稱，公司控股股東、實際控制人方培教將其持有的1400萬股公司股份辦理質押展期，質權人為福建百應融資擔保股份有限公司，質押期限至辦理解除質押登記手續之日止，資金用於置換存量負債，該股份佔其所持股份的23.83%，佔公司總股本的3.28%。本次質押展期後，方培教及其一致行動人累計質押股份3850萬股，佔其合計持股的45.50%，佔公司總股本的9.02%。
-
----
-
-### 2026-12-25 15:33:09  #公司
-
-【中華企業：聘任徐振為副總經理兼董事會秘書】中華企業公告稱，顧昕因工作調整辭去公司董事會秘書職務，辭職報告自2026年12月24日送達董事會之日起生效，辭職後繼續擔任公司財務總監。經公司第十一屆董事會第十七次臨時會議審議，同意聘任徐振擔任公司副總經理兼董事會秘書，任期與第十一屆董事會一致。徐振暫未取得上交所董秘任職培訓證明，取得前由公司董事長代行董秘職責。
-
----
-
-### 2026-12-25 15:33:04  #公司
-
-【紫燕食品：實控人一致行動人解除質押1909萬股】紫燕食品公告稱，公司實際控制人的一致行動人上海沁嶼川企業管理諮詢合夥企業（有限合夥）於2026年12月24日辦理完成部分股份解除質押登記手續，本次解除質押股份1909萬股，佔其所持股份比例18.71%，佔公司總股本比例4.60%。本次解除質押後，上海沁嶼川持有公司股份1.02億股，佔總股本24.58%；累計質押股份4311.29萬股，佔其持股數量的42.26%，佔總股本的10.39%。上海沁嶼川及其一致行動人合計持有公司股份3.21億股，佔總股本77.37%；累計質押股份4311.29萬股，佔所持股份總數的13.42%，佔總股本的10.39%。
-
----
-
-### 2026-12-25 15:33:01  #公司
-
-【宏發股份：控股股東辦理部分股份質押及解質押】宏發股份公告稱，公司控股股東有格創業投資有限公司於2026年12月23日質押353萬股公司股份給中國銀河證券，用途為補充流動資金，質押到期日2028年12月22日；2026年12月24日解除原質押給中國銀河證券的610.4萬股股份。本次業務辦理後，有格投資累計質押公司股份3692萬股，佔其持股比例11.47%，佔公司總股本2.39%。有格投資財務狀況良好，本次及累計質押股份不存在平倉風險。
-
----
-
-### 2026-12-25 15:32:56  #公司
-
-【通用電梯：公司現金收購凡賢電子股權，目前正在辦理相關交割事宜】有投資者在互動平臺向通用電梯（300931.SZ）提問，凡賢電子收購交割進度，以及後續如何保障業績承諾兌現，新業務什麼時候開始貢獻營收？12月25日，公司回答表示，公司現金收購凡賢電子股權，目前正在辦理相關交割事宜，具體進展情況請以公司相關公告為準。
-
----
-
-### 2026-12-25 15:32:26  #MKT News
-
-【Russian deputy PM: Crimean Bridge road section reopens to traffic under temporary arrangement】Russia’s Deputy Prime Minister Marat Khusnullin said the Crimean Bridge road section reopened to traffic under a temporary arrangement on the morning of Dec. 25. It had been closed since an attack in mid-November. Rail services were also disrupted by repeated attacks; commuter trains resumed on Dec. 21, while long-distance services remain suspended.
-
----
-
-### 2026-12-25 15:32:14  #其他
-
-【MiniMax在騰訊上單日建立沙箱峰值超千萬個】騰訊雲透過官方公眾號介紹與MiniMax在大模型研發領域的最新合作進展。騰訊雲表示，過去一年，隨著MiniMax從M2.5一路迭代至M4，其在騰訊雲上單日建立的沙箱峰值已超千萬個；同時，Agent Runtime圍繞MiniMax的後訓練需求累計完成了20餘項功能創新。
-
----
-
-### 2026-12-25 15:31:14  #公司
-
-【招商證券：羲禾科技全球頭部矽光晶片廠商，後續成長確定性較高】招商證券研報指出，羲禾科技是全球頭部矽光整合晶片廠商，產品速率覆蓋400G、800G及1.6T，並已拓展3.2/6.4T NPO/CPO收發整合晶片，產品已進入國際主要光模組廠商供應鏈，未來資料中心光互連應用持續增長，同時公司有望在矽光感測等新興應用領域延伸。公司成立以來始終專注於矽光整合晶片領域，當前已經單通道100/200G產品已經在400G/800G/1.6T產品領域大規模銷售，未來1.6/3.2/6.4T NPO/CPO晶片有望隨著行業應用滲透率提升而加速成長，公司作為獨立第三方矽光晶片廠商未來有望充分受益於國內光模組公司的發展優勢和未來光引擎等新應用發展壯大。預計公司2026-2028年營收分別為18.01/27.51/36.01億元，歸母淨利潤為7.07/10.82/13.34億元，對應EPS為7.24/11.08/13.66元，公司後續成長確定性較高，建議關注上市後表現。
-
----
-
-### 2026-12-25 15:30:38  #央行 #國際
-
-央行：12月18日泰國國際儲備為2625億美元，12月11日為2643億美元。
-
----
-
-### 2026-12-25 15:30:35  #市場
-
-【12月25日滬深兩市漲停分析】雙創指數放量跌超2%，全市下跌個股超4700只、近百股跌停，人形機器人概念股全線重挫。廣東鴻圖4連板，一圖看懂>>
-
----
-
-### 2026-12-25 15:30:18  #MKT News #Commodities #Precious Metals #Market Regions #Greater China #XAUUSD #Impact bearish
-
-Shanghai Gold Exchange gold T+D fell 0.13% to 781.52 yuan/gram at Friday's close on Dec. 25. Silver T+D fell 0.2% to 10,020 yuan/kg.
-
----
-
-### 2026-12-25 15:29:06  #公司
-
-【公司的覆銅板廠目前生產訂單是否飽和？超聲電子回應】有投資者向超聲電子（000823.SZ）提問，公司的覆銅板廠目前生產訂單是否飽和？生產裝置的嫁動率是多少？有無閒置的產能？12月25日，公司回答表示，目前，公司覆銅板業務訂單充足，產能利用率良好，公司將根據訂單和市場需求情況合理安排生產，保障產品交付。
-
----
-
-### 2026-12-25 15:26:54  #其他
-
-【跨年機票搜尋爆了】元旦假期越來越近，假期出行的機票預訂也進入衝刺階段。 資料顯示，截至目前，元旦假期（1月1日—3日），國內航線機票預訂量超208萬張，多家線上旅遊預訂平臺上，“元旦”“跨年”相關搜尋量周環比增超3倍。“小眾跨年”搜尋量環比增長3.3倍，縣城“民俗遊”搜尋熱度翻番。跨年出行高峰預計出現在12月31日。 某購票平臺運營負責人介紹，跨年當日國內出發航班的機票預訂量環比增長超50%。跨年當日18時到24時，預計將有超23萬人次乘坐跨年夜航班。 機票價格方面，目前部分熱門航線機票仍有“撿漏”的機會。北京飛往瀋陽、武漢、呼和浩特、呼倫貝爾，上海飛往廈門、青島、揭陽，成都飛往上海、延安、昆明等航線目前仍有300元左右的機票在售。 （央視財經）
-
----
-
-### 2026-12-25 15:26:44  #其他
-
-【紀念收復南海諸島80週年展覽在海南舉辦】12月24日，紀念收復南海諸島80週年展覽在海南省舉辦。三沙市永興島設主展區，海口市設分展區。 展覽以歷史檔案、珍貴影像、文獻實物、多媒體展陳等多元形式，完整梳理中國最早發現、命名和開發利用南海諸島及相關海域，最早並持續、和平、有效地對南海諸島及相關海域行使主權和管轄的歷史脈絡，集中展現新時代三沙城市建設、海洋生態保護、民生事業發展、南海權益維護等領域豐碩成果。 主辦方表示，將以此次展覽為契機，引導全社會進一步凝聚維護國家領土主權和海洋權益、建設海洋強國的共識，為維護南海和平穩定、推動海洋事業高質量發展注入精神力量。（自然資源部）
-
----
-
-### 2026-12-25 15:26:38  #MKT News #Market Regions #Greater China
-
-【China urges U.S. to end threats of force against Cuba】China firmly opposes the U.S. threat of military action against Cuba, Foreign Ministry spokesman Guo Jiakun said on the 25th, calling the use or threat of force a serious violation of the U.N. Charter that endangers regional and global peace and security. Beijing urged Washington to heed international opposition and immediately end threats of force and all forms of blockade and sanctions against Cuba. China will continue to support Cuba’s sovereignty and oppose external interference.
-
----
-
-### 2026-12-25 15:25:10  #焦點 #國際
-
-【美國計劃在古巴領土周圍開展軍事演習，外交部：中方堅決反對在國際關係中以武力相威脅，將繼續堅定支援古巴維護國家主權，反對外來干涉】12月25日，外交部發言人郭嘉昆主持例行記者會。拉通社記者提問，美國計劃在古巴領土周圍開展軍事演習，此前美國已施加能源和經濟封鎖，此次軍事演習是對古巴主權的另一威脅，中方有何評論？郭嘉昆表示，在國際關係中使用武力或以武力相威脅，嚴重違反聯合國憲章，嚴重危及世界和地區和平與安全，中方堅決反對。郭嘉昆指出，有關事態已經引起國際社會普遍關注和擔憂。不少國家均明確表示，反對針對古巴的武力威脅。美國國內也有觀點認為，對古巴濫用武力將對美國自身帶來難以預料的後果。“美方應該正視國際社會的呼聲，立即停止對古巴的武力威脅和任何形式的封鎖制裁。中方將繼續堅定支援古巴維護國家主權，反對外來干涉。”郭嘉昆說。（北青報）
-
----
-
-### 2026-12-25 15:21:27  #國際
-
-【聖多美和普林西比政府重申反對任何形式的“臺獨”，支援中華人民共和國政府為實現國家統一所作的一切努力，中方表態：表示讚賞】12月25日，外交部發言人郭嘉昆主持例行記者會。政知見提問，我們注意到，聖多美和普林西比政府24日發表宣告，重申堅定奉行一箇中國原則，反對任何形式的“臺獨”，支援中華人民共和國政府為實現國家統一所作的一切努力。中方對此有何評論？郭嘉昆表示，我們對聖多美和普林西比政府的積極表態表示讚賞。堅持一箇中國原則是大義所在、人心所向、大勢所趨。國際社會堅持一箇中國原則的基本格局不可撼動。中國同聖多美和普林西比復交10年來，兩國關係保持良好發展勢頭，各領域合作取得積極成果，雙方在涉及彼此核心利益和重大關切問題上堅定相互支援。事實證明，中國同聖多美和普林西比復交符合兩國和兩國人民根本和長遠利益，得到兩國人民廣泛擁護。中方願在一箇中國原則基礎上，推動中聖普關係取得更大發展，更好惠及兩國人民。（北青報）
-
----
-
-### 2026-12-25 15:20:13  #國際
-
-【中國足協公示“勵志計劃”擬補貼球員 魏祥鑫、徐彬入圍】中國足球協會25日公示2026年“中國足協中國之隊青少年勵志計劃”（以下簡稱“勵志計劃”）擬補貼名單和補貼標準。兩項補貼共涉及30名球員，魏祥鑫、徐彬入圍。中國足協介紹，此次補貼旨在鼓勵優秀青少年球員赴足球高水平國家和地區接受系統訓練、參加比賽，為球員海外培養和長遠發展提供支援。9名球員擬獲海外發展補貼，包括效力於日本神戶勝利船梯隊的胡云皓；29人擬獲特別補貼，包括效力於法甲歐塞爾隊的魏祥鑫。效力於英格蘭狼隊梯隊的徐彬等8人同時入圍兩項補貼計劃。（新華社）
-
----
-
-### 2026-12-25 15:19:54  #MKT News #Market Regions #Greater China
-
-【China says Lancang-Mekong cooperation is increasingly focused on innovation and green development】China's trade with the five Mekong countries has topped $500 billion, up 150% from a decade ago, Foreign Ministry spokesman Guo Jiakun said on Dec. 25. Cooperation is expanding into smart manufacturing, digital infrastructure, grid connectivity and clean energy, with electric vehicles and solar power supporting low-carbon development.
-
----
-
-### 2026-12-25 15:19:00  #MKT News #Market Regions #Greater China #Japan & APAC
-
-【China says Japan’s actions trample human conscience and will face international opposition】China’s Foreign Ministry spokesperson Guo Jiakun said on Dec. 25 that Japan’s push to establish memorials to Japanese troops overseas was further evidence of efforts to distort and whitewash its history of aggression. He said the moves, like visits to Yasukuni Shrine and revisions to history textbooks, sought to recast aggression as patriotic sacrifice, rehabilitate war crimes and militarism, and pave the way for remilitarization. Guo urged Japan to confront its history and correct course.
-
----
-
-### 2026-12-25 15:18:54  #國際
-
-【如何評價瀾湄合作的新趨勢？外交部：含新量、含綠量在持續提升】12月25日，外交部發言人郭嘉昆主持例行記者會。有記者提問，今年是瀾湄合作全面啟動10週年。我們注意到近年來瀾湄合作加快提質升級，合作領域從傳統領域向數字化、智慧化、綠色化方向發展，不斷取得新的成果。請問發言人如何評價瀾湄合作的新趨勢？郭嘉昆表示，作為區域合作的“金色樣板”，瀾湄合作含金量日益顯現。中國同湄公河五國貿易額已經突破5000億美元，較10年前增長150%。瀾湄合作的含新量、含綠量也在持續提升，瀾湄創新走廊建設卓有成效，智慧製造、智慧農業合作方興未艾，跨境數字基礎設施建設和電網互聯、清潔能源開發等專案穩步推進，電動汽車、光伏產業合作帶動綠色低碳發展。站在新的起點，中方願同湄公河五國一道加快培育綠色創新新動能，共同推動瀾湄合作邁上新臺階，共同建設和平、安寧、繁榮、美麗友好的瀾湄家園。（澎湃新聞）
-
----
-
-### 2026-12-25 15:18:43  #國際
-
-【俄副外長：北約及歐盟以最後通牒當談判基礎不可能取得結果】當地時間12月25日，俄羅斯外交部副部長里亞布科夫在接受俄媒採訪時表示，歐盟和北約向俄方提出一系列最後通牒式要求作為談判的基礎，但這樣不可能取得結果。（央視新聞）
-
----
-
-### 2026-12-25 15:18:43  #MKT News #Important #Market Themes #Chip Wars #Market Regions #Greater China #Wall Street (US) #Nasdaq100 #Impact bearish #Hang Seng Index
-
-【China urges U.S. not to bring chip export-control bill into force, warns of retaliation】China again urged the U.S. not to politicize or weaponize trade, economic and technology issues or bring the chip export-control bill into force, warning of firm countermeasures if it is implemented. Foreign Ministry spokesperson Guo Jiakun made the remarks on Dec. 25 after President Trump said he would sign the bill.
-
----
-
-### 2026-12-25 15:18:18  #國際
-
-【外交部：日方有關行徑公然踐踏人類良知 必然會遭到各國共同抵制】12月25日，外交部發言人郭嘉昆主持例行記者會。總檯央視記者提問：據瞭解，日本在海外有多處日本戰犯和日本侵略者的紀念設施和所謂“慰靈碑”，並開展所謂“慰靈”活動引發受害國民眾強烈反對。發言人對此有何評論。郭嘉昆表示，日本推動在有關國家設立日軍“慰靈碑”，是系統性篡改、美化對外侵略歷史的又一佐證，與參拜靖國神社、篡改歷史教科書和人工智慧大模型歷史語料等如出一轍。日方打著所謂追悼、宗教的幌子，企圖把侵略擴張、殘害受害國民眾包裝為所謂“為國捐軀”，其根本目的是為戰爭罪行翻案，為軍國主義招魂，為“再軍事化”開道。日方這一行徑公然踐踏人類良知，挑戰文明底線，同美化納粹的言行一樣，必然會遭到各國共同抵制。我們敦促日方正視歷史，反思糾錯，不要繼續失信於周邊鄰國和國際社會。（央視新聞）
-
----
-
-### 2026-12-25 15:17:52  #行業 #焦點 #國際
-
-【外交部：中方已敦促美方不得推動晶片法案落地生效，否則中方必將堅決反制】12月25日，外交部發言人郭嘉昆主持例行記者會。有記者提問，美國總統特朗普表示自己將簽署晶片出口管制法案。中方已敦促美方不要將該法案變成法律，如果特朗普確實簽署此項法案，會對中美本週早先時候在經貿領域達成的共識造成怎樣的衝擊？郭嘉昆表示，中方此前已經多次闡明在美國輸華晶片問題上的立場。有關法案嚴重背離兩國元首重要共識和雙方經貿磋商安排，嚴重損害兩國關係，一旦落地實施，將嚴重破壞國際經貿秩序，嚴重衝擊全球半導體產供鏈穩定，嚴重影響國際人工智慧合作向上向善發展，這種逆流而動的行徑，損人害己，不得人心。中方再次敦促美方停止將經貿和科技問題政治化、武器化，不得推動法案落地生效，落地實施，否則中方必將堅決反制。（澎湃新聞）
-
----
-
-### 2026-12-25 15:17:49  #MKT News #Macro & Rates #Treasury Yields #US10Y #Impact bearish
-
-【Treasury bond futures lower at midday】The most-active 2-year, 5-year, 10-year and 30-year Treasury bond futures contracts fell 0.03%, 0.04%, 0.06% and 0.18%, respectively.
-
----
-
-### 2026-12-25 15:17:03  #公司
-
-一份檔案顯示，東芝將其在鎧俠控股公司的持股比例從10.46%降至9.40%。
-
----
-
-### 2026-12-25 15:15:02  #市場
-
-【國債期貨收盤】 30年期主力合約跌0.18%， 10年期主力合約跌0.06%， 5年期主力合約跌0.04%， 2年期主力合約跌0.03%。
-
----
-
-### 2026-12-25 15:14:27  #MKT News #Important #Commodities #Industrial Metals #Market Regions #Greater China #Copper #Impact bullish
-
-Shanghai Futures Exchange inventories this week: copper fell 20,013 tonnes, aluminum rose 3,802 tonnes, zinc fell 9,029 tonnes, lead fell 77 tonnes, nickel fell 1,208 tonnes, tin rose 60 tonnes and natural rubber rose 17,605 tonnes.
-
----
-
-### 2026-12-25 15:13:27  #市場 #其他
-
-上期所：本週銅庫存減少20013噸，鋁庫存增加3802噸，鋅庫存減少9029噸，鉛庫存減少77噸，鎳庫存減少1208噸，錫庫存增加60噸，天然橡膠庫存增加17605噸。
-
----
-
-### 2026-12-25 15:13:08  #公司
-
-【銀泰集團回應“銀泰”、“銀泰中心”商標相關爭議：已發起維權仲裁】12月25日，中國銀泰投資有限公司釋出關於“銀泰”、“銀泰中心”商標相關爭議的宣告：針對相關企業損害“銀泰”、“銀泰中心”商標權益的行為，銀泰集團已發起維權仲裁，目前相關程式正在依法進行中。銀泰集團一貫重視品牌與智慧財產權的合法保護。對於任何未經授權的商標使用及其他侵權行為，銀泰集團將依法追究相關責任，堅決維護自身合法權益。
-
----
-
-### 2026-12-25 15:12:37  #MKT News
-
-The Israel Defense Forces said Israeli strikes in central Gaza killed three Hamas militants over the past few days.
-
----
-
-### 2026-12-25 15:12:29  #MKT News #Market Regions #Japan & APAC #Nikkei 225 #Impact bearish
-
-【Japan's Nikkei falls as tech stocks track U.S. peers lower】Japanese stocks fell Friday as tech shares tracked U.S. chipmakers lower, while weaker oil prices and a stabilising Japanese government bond market offered support. The Nikkei 225 lost 0.6% and the TOPIX fell 0.4%. Advantest, Tokyo Electron and SoftBank Group together dragged the Nikkei down 265 points, most of its 370-point decline. For the week, the Nikkei fell 0.4%, while the TOPIX rose 1.7%. Interest rates and oil prices provided some support for equities, but semiconductor declines weighed on the market, said Maki Sawada, a strategist at Nomura. The Philadelphia Semiconductor Index fell 0.9% overnight, even as all three major U.S. indexes rose.
-
----
-
-### 2026-12-25 15:11:45  #央行 #市場 #觀點
-
-【貴金屬要起飛？資管大佬：這樣的超賣“躺贏點” 本世紀以來僅有過兩次】Crescat Capital創始人兼執行長Kevin Smith最新表示，為應對迫在眉睫的經濟衰退威脅，美聯儲將不得不比市場目前預期的更早改變其鷹派政策路線——這一轉變將對貴金屬市場產生極大的利好影響。他在週三發表的評論中指出，本世紀以來，貴金屬市場此前只有兩次出現過如此深度超賣且極具吸引力的局面。而這兩次之後，黃金和白銀都迎來了驚人的牛市行情。這兩次分別發生在2008年秋季雷曼兄弟破產後緊接著的那段時期，以及2020年3月疫情爆發初期的市場恐慌之際。
-
----
-
-### 2026-12-25 15:09:35  #市場 #觀點 #央行 #國際
-
-【花旗最新預測：AI投資放緩，美聯儲或在2027年下半年降息】花旗銀行在最新一份研究報告中指出，美聯儲很可能會在2027年年底前轉向降息。花旗表示，政策利率已經達到可能放緩AI相關投資的水平，而AI投資正是美國經濟增長的關鍵驅動力。如果美聯儲明年由鷹轉鴿，科技股、黃金等有望迎來新的機會。花旗預測，基準情景下，美聯儲1月再加息25個基點，隨後在6月、9月和11月各降息25個基點。
-
----
-
-### 2026-12-25 15:08:56  #其他
-
-【香港機場停機坪接駁小巴撞拖車致9人受傷】據香港媒體報道，25日下午1時許，香港警方接報一輛接駁小巴在香港國際機場停機坪內與拖車相撞，導致9人受傷。大部分傷者受輕傷，一人頭部流血。多輛救護車在場協助。據悉，9名傷者是機場職員。事故原因有待警方進一步調查。（新華社）
-
----
-
-### 2026-12-25 15:08:47  #國際
-
-【國際駭客組織加密720臺電腦，勒索25萬美元虛擬貨幣，核心嫌疑人7年後被捕並引渡至韓國】綜合韓聯社、韓國《金融新聞》等媒體25日報道，韓國警方當天宣佈，一名涉嫌參與國際勒索軟體犯罪組織“Clop”洗錢活動的烏克蘭籍核心嫌疑人，已透過引渡程式被移交至韓國。據報道，該犯罪組織涉嫌於2019年2月向韓國高校及企業（共4處）發起網路攻擊，對720臺主要計算機系統進行加密，並以恢復系統為條件，勒索共計等值65比特幣的虛擬貨幣（按案發時價格計算，約合25萬美元）。案發後，韓國警方展開調查，先後與20個國家開展80餘次國際執法合作。2021年10月，韓國警方對包括上述嫌疑人在內的兩名涉嫌洗錢的核心人員簽發逮捕令，並申請國際刑警組織釋出紅色通報。今年3月，上述嫌疑人在喬治亞被捕。韓國警方隨後透過韓國法務部向喬治亞當局提出引渡請求。本月，喬治亞當地法院作出引渡決定，嫌疑人於25日被移交至韓國。（中新經緯）
-
----
-
-### 2026-12-25 15:07:54  #其他
-
-【趙東斌任山東省委常委】日前，中共中央批准：趙東斌同志任山東省委委員、常委。（閃電新聞）
-
----
-
-### 2026-12-25 15:06:54  #國際
-
-【駐札幌總領館提醒領區中國公民注意防範暴雪等惡劣天氣】12月25日訊息，據媒體報道，日本氣象廳預報，受寒潮影響，北海道和東北地區日本海沿岸近日可能遭遇十年一遇的警報級強降雪及降溫、大風天氣。駐札幌總領館提醒領區中國公民：注意出行安全。關注交通訊息。如遇緊急情況，請及時報警並聯系總領館尋求幫助。
-
----
-
-### 2026-12-25 15:06:13  #公司
-
-【四川永杉年產6萬噸鋰鹽專案（一期）環評獲批】12月22日，南充市生態環境局公示建設專案生態環境影響評價檔案審批決定，四川永杉鋰業有限公司年產6萬噸高階鋰鹽專案（一期）於12月21日獲批。此前，該專案環評檔案於10月15日受理，12月11日至18日進行了擬審批意見公示。
-
----
-
-### 2026-12-25 15:05:42  #公司 #市場
-
-【質量策略迎配置視窗，質量主動ETF華夏（581030）獲資金連續加倉】12月25日，質量主動ETF華夏（581030）交投活躍，截至收盤成交額8966萬元，資金流向方面，已連續2日獲得淨申購，最新規模10.38億元。質量主動ETF華夏（581030）以改造後的PB‑ROE“資本週期”框架為核心策略，對標中證800池，從專案層面拆解現金流、資本開支與負債，擠出ROE水分，融合質量、成長、估值三維度，先模型初選、再主動調研排雷增配，形成40至50只持倉動態調倉，聚焦具備可持續內涵增長的企業。它兼具主動選股研究能力與ETF交易便捷性，兼顧基本面深度挖掘與場內流動性，是介於被動指數與普通主動基金之間的工具選擇。基本面層面，A股盈利結構逐步修復，部分優質企業ROE企穩回升，高盈利質量標的現金流、治理穩定性優勢凸顯；政策持續引導資本市場重視上市公司回報、夯實長期投資基礎；訊息面上機構資金增配質量風格訊號增多。當前市場整體估值處於偏低區間，優質標的安全邊際提升，質量因子價效比改善。機構觀點認為，在市場震盪環境中，可持續盈利質量是穿越波動的主線，質量主動ETF華夏（581030）依託投研團隊甄別“偽質量”標的，有望在震盪行情中控制回撤、捕捉優質企業長期價值，適合看好質量風格、希望場內靈活佈局的投資者。
-
----
-
-### 2026-12-25 15:05:22  #國際
-
-【日本個人編號入口網站遭駭客攻擊 數十萬人個人資訊恐洩露】日本數字廳表示，政府入口網站遭駭客攻擊，約30萬人的個人編號、銀行賬戶資訊或其他個人資訊可能已經洩露。數字廳在宣告中表示，上週六，民眾嘗試使用所謂的“My Number”入口網站時出現錯誤，該機構隨後發現系統遭到入侵。該網站提供養老金、護照申請等服務。數字廳當天出於預防考慮暫停了相關服務，並於週五表示，此後發現姓名、銀行賬戶號碼和地址等資訊可能已經洩露。數字廳表示，計劃在查明未經授權訪問及資訊洩露的規模後，於明年1月恢複相關服務。迄今已確認約11,000個銀行賬戶號碼和9,000個個人編號可能洩露。
-
----
-
-### 2026-12-25 15:04:15  #MKT News #Market Regions #Greater China #CSI300 #Impact bearish
-
-【China Stock Index Futures Midday Close】At the midday close, the most-active CSI 300 futures contract fell 0.54%, the SSE 50 contract lost 0.04%, the CSI 500 contract dropped 1.31% and the CSI 1000 contract fell 1.90%.
-
----
-
-### 2026-12-25 15:04:02  #MKT News #Market Themes #Market Regions #Greater China #SSE Composite #Impact bearish #SZSE Component
-
-【A shares close lower; ChiNext falls 2.18%, physical AI stocks slide】Chinese stocks fell, with losses widening in the afternoon. The Shanghai Composite Index closed down 0.73%, the Shenzhen Composite Index lost 1.6% and the ChiNext Index fell 2.18%; the STAR 50 dropped 2.25%. Turnover in Shanghai and Shenzhen was 1.2265 trillion yuan, with more than 4,700 stocks lower. Film and cinema shares slumped, with Shanghai Film and Jinyi Media limit-down. Physical AI stocks fell, with Haitian Ruisheng and Suzhou Uqi down more than 13%. Rare-earth magnet shares rose, while brokerages strengthened; Zhongyin Securities gained more than 5%.
-
----
-
-### 2026-12-25 15:03:42  #MKT News #Commodities #Energy #Market Regions #Emerging Markets #TATAPOWER.NS #Impact bullish
-
-【India Extends Full-Load Order for Tata Power’s Mundra Plant Through May 2027】India will extend through May 2027 its order requiring Tata Power’s 4,000-MW, imported-coal-fired Mundra plant in Gujarat to run at full capacity, as power demand rises. The order was first issued in March. El Nifio has driven a sharp increase in electricity demand this year, keeping coal-fired plants at high utilization.
-
----
-
-### 2026-12-25 15:03:31  #市場 #其他 #焦點
-
-【科創50ETF廣發（588060）成交近90億創歷史天量 較上一日激增超11倍】2只寬基ETF成交爆量，科創50ETF廣發（588060）全天成交近90億，創歷史天量，較上一日激增超11.6倍，全天換手率達99.6%；滬深300ETF華夏（510330）成交83.5億，較上一日增超13.7倍。
-
----
-
-### 2026-12-25 15:02:58  #市場
-
-【ETF兩市成交額報4220.66億元，較昨日收盤縮量143.19億元】截至目前，ETF兩市成交額報4220.66億元，較昨日收盤縮量143.19億元，分型別來看，股票型ETF成交額1560.23億元，債券型ETF成交額1823.4億元，貨幣型ETF成交額474.72億元，商品型ETF成交額42.44億元，QDII型ETF成交額306.24億元。其中，成交額最高的非貨幣型ETF分別是中韓半導體ETF（513310）、科創半導體ETF（588170）、創業板ETF（159915），成交額分別為：63.61億元、51.99億元、34.96億元。
-
----
-
-### 2026-12-25 15:02:34  #MKT News #Market Regions #Greater China #SSE Composite #Impact bearish #SZSE Component #CSI300
-
-China's Shanghai Composite Index fell 0.73% to 3,557.74 on Friday, Dec. 25. The Shenzhen Composite Index dropped 1.6% to 10,310.05, the CSI 300 fell 0.68% to 3,902.84, the ChiNext Index slid 2.18% to 2,189.33 and the STAR 50 Index declined 2.25% to 1,234.62.
-
----
-
-### 2026-12-25 15:01:59  #MKT News #Market Regions #Greater China
-
-【China's 2026 cotton-sown area rises 1.3% to 3.019 mln hectares】China's cotton-sown area reached 3.019 mln hectares in 2026, up 1.3% from 2025, the National Bureau of Statistics said. Yield fell 2.2% to 2,181 kg/ha, while output declined 0.9% to 6.584 mln tonnes.
-
----
-
-### 2026-12-25 15:01:29  #公司
-
-【國家統計局關於2026年棉花產量的公告】根據對全國31個省（區、市）的統計調查（新疆棉花播種面積透過遙感測量取得），2026年全國棉花播種面積、單位面積產量和總產量分別如下： 全國棉花播種面積3018.7千公頃（4528.0萬畝），比2025年增加39.5千公頃（59.3萬畝），增長1.3%。 全國棉花單位面積產量2181.0公斤/公頃（145.4公斤/畝），比2025年減少48.0公斤/公頃（3.2公斤/畝），下降2.2%。 全國棉花總產量658.4萬噸，比2025年減少5.7萬噸，下降0.9%。
-
----
-
-### 2026-12-25 15:01:29  #MKT News #Market Regions #Greater China
-
-【China A-share turnover totals 1.226 tln yuan, led by Innolight】China's Shanghai and Shenzhen exchanges recorded combined turnover of 1.226 tln yuan on Dec. 25, up 28.227 bln yuan from the previous session. Shanghai turnover was 556.386 bln yuan and Shenzhen turnover 670.111 bln yuan. Innolight led stocks by turnover at 11.269 bln yuan, followed by Eoptolink at 8.292 bln yuan, Cambricon at 6.632 bln yuan, Dongshan Precision at 5.506 bln yuan and N Xihe at 5.501 bln yuan.
-
----
-
-### 2026-12-25 15:01:22  #公司 #市場 #觀點 #焦點 #A股
-
-【A股收評：創業板指低開低走跌超2%，全市場超4700只個股下跌】A股三大指數今日集體下跌，截至收盤，上證指數跌0.72%，深證成指跌1.6%，創業板指跌2.18%，北證50跌3.47%，科創50指數跌2.25%。全市場成交額12350億元，較上日放量292億元，全市場超4700只個股下跌。板塊題材上，AI影片、短劇遊戲、電機、CPO、減速器、環保裝置、半導體、人形機器人概念股跌幅居前；保險、稀土永磁、銀行、證券、港口航運、電池板塊表現相對領先。盤面上，高盛上調稀土供應缺口預測，稀土永磁概念多數飄紅，盛和資源、華宏科技、科恆股份漲停，九菱科技漲超10%。電池板塊一度活躍，科恆股份、維科技術、龍蟠科技漲停，宏工科技漲超10%，此前豐田稱其全固態電池研發已進入生產準備階段。午後市場情緒低迷，資金更青睞高股息紅利股，招商港口、青島港、瀚藍環境、華新建材、中信銀行均創歷史新高。另一方面，遊戲、短劇等AI應用方向全線下挫，德才股份、盈新發展觸及跌停，華是科技、榮信文化、線上線下、華智數媒等股跌超10%。半導體、CPO等算力硬體股同樣表現不佳，瑞芯微觸及跌停，珂瑪科技跌超15%，敏芯股份、英集芯、燦瑞科技跌超10%。
-
----
-
-### 2026-12-25 15:01:16  #其他
-
-【阿里雲：Qoder 自研決策模型登頂 JevBench 綜合榜】近日，Qoder 團隊自主研發的決策模型 Qoder Decision Lite 1以82.1分登頂 JevBench 綜合榜（Composite）。Qoder Decision 1 則在決策能力榜上取得91.3分，機率校準得分達到98.5分。
-
----
-
-### 2026-12-25 15:01:15  #市場
-
-【ETF收評：標普500ETF領漲1.68%，科創半導體裝置ETF領跌5.24%】ETF收盤漲跌不一，標普500ETF（159612）領漲1.68%，標普油氣ETF（513350）漲1.64%，金融地產ETF（159933）漲1.58%，科創半導體裝置ETF（588710）領跌5.24%，科創半導體裝置ETF（589020）跌4.79%，半導體裝置ETF（560780）跌4.75%。
-
----
-
-### 2026-12-25 15:01:03  #市場 #焦點
-
-【滬深兩市今日成交額合計1.23萬億元，中際旭創成交額居首】滬深兩市今日全天成交額合計1.23萬億元，較上一日增量282.27億元。其中，滬市成交額為5563.86億元（上一交易日為5403.69億元），成交量為3.86億手（上一交易日為3.81億手）；深市成交額為6701.11億元（上一交易日為6579.01億元），成交量為5.17億手（上一交易日為4.75億手）。中際旭創成交額居首，為112.69億元。其次是新易盛、寒武紀、東山精密、N羲禾，成交額分別為82.92億元、66.32億元、55.06億元、55.01億元。
-
----
-
-### 2026-12-25 15:01:02  #市場 #焦點
-
-A股收盤，上證指數跌0.73%，深證成指跌1.60%，創業板指跌2.18%。
-
----
-
-### 2026-12-25 15:01:02  #MKT News #Important #Commodities #Industrial Metals #Market Regions #Greater China #Copper #Impact bullish
-
-At midday, most actively traded Chinese commodity futures contracts were lower. European-route container freight futures fell more than 6%, lithium hydroxide nearly 6%, low-sulfur fuel oil (LU) and lithium carbonate more than 5%, cotton more than 4%, cotton yarn and Shanghai nickel nearly 3%, and Shanghai aluminum more than 2%. Synthetic rubber rose more than 4%, propylene more than 2%, while monthly-average polyethylene, Shanghai copper, starch, international copper, corn and Shanghai silver gained more than 1%.
-
----
-
-### 2026-12-25 15:01:01  #MKT News #Market Regions #Greater China
-
-China's cotton-planted area reached 3.0187 mln hectares in 2026, up 39,500 hectares, or 1.3%, from 2025.
-
----
-
-### 2026-12-25 15:00:31  #MKT News #Market Regions #Greater China
-
-【Plant sterol health products are not lipid-lowering drugs, China regulator warns】China’s State Administration for Market Regulation warned consumers against misleading claims that plant sterol health foods act as “plant statins” or allow people to eat oil without harming blood vessels. Plant sterols can compete with cholesterol for absorption in the gut, but consumers should assess these products rationally.
-
----
-
-### 2026-12-25 15:00:16  #其他
-
-【這類保健產品不等於降脂藥 市場監管總局釋出消費提示】記者今天瞭解到，市場監管總局釋出植物甾醇類保健食品消費提示。植物甾醇因結構與膽固醇相似、可在腸道內競爭性抑制膽固醇吸收，被廣泛用於血脂健康相關產品。一些商家將其包裝成“植物他汀”“吃油不傷血管”的神奇成分，進行虛假誇大宣傳。市場監管總局提醒消費者要科學認識、理性選購輔酶植物甾醇類保健食品。（央視新聞）
-
----
-
-### 2026-12-25 15:00:12  #MKT News #Market Regions #Greater China
-
-【Beijing releases 16th list of planned 2026 residential land supply】Beijing plans to offer a 6-hectare commercial residential site in Dongxiaokou, Changping District, with planned floor space of about 130,000 square meters. The site is expected to be offered soon.
-
----
-
-### 2026-12-25 15:00:03  #市場
-
-【商品期貨收盤】集運指數歐線期貨連續跌6.53%，氫氧化鋰連續跌5.86%，低硫燃料油連續跌5.18%，碳酸鋰連續跌5.07%，棉花連續跌4.12%。
-
----
-
-### 2026-12-25 15:00:02  #市場
-
-【股指期貨午盤收盤】 中證1000指數期貨連續跌1.90%， 滬深300指數期貨連續跌0.54%， 中證500指數期貨連續跌1.33%， 上證50指數期貨連續跌0.05%。
-
----
-
-### 2026-12-25 15:00:01  #公司
-
-【自然資源部：智慧網聯汽車時空資料安全與共享服務入選首批國家標誌性重大應用場景專案】近日，自然資源部申報的智慧網聯汽車時空資料安全防控與共享服務場景，入選首批國家標誌性重大應用場景專案。該專案由中國地圖出版社集團有限公司、中國測繪科學研究院等單位共同組織實施。據介紹，該專案聚焦智慧網聯汽車時空資料安全防控與共享應用，構建自主可控的全過程地理資訊保安防控體系，打造智慧網聯汽車時空資料共享基座，提升對時空資料的安全監管能力，促進時空資料安全可信流通與價值釋放，在嚴守國家地理資訊保安底線的前提下，有效激發產業創新活力，推動測繪地理資訊與智慧網聯汽車產業深度融合、協同發展。下一步，自然資源部將會同有關部門，充分發揮標誌性重大應用場景專案牽引帶動作用，加強統籌協調，強化要素保障，有序推進場景建設和開放，為加快培育發展新質生產力、推動產業高質量發展提供有力支撐。
 
 ---
