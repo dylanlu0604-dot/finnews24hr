@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-27 11:15:22",
+  "updated": "2026-12-27 11:19:04",
   "count": 8739,
   "items": [
+    {
+      "id": "5304431",
+      "time": "2026-12-27 11:17:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "【大宏立機器成套裝置發貨浙江專案】據大宏立機器訊息，近日，大宏立機器成套破碎洗選生產線分批次從生產基地發運，奔赴浙江重點工程配套料場專案。該專案以花崗岩為加工原料，設計時產300噸，共10臺主機分批發出。"
+    },
     {
       "id": "5304430",
       "time": "2026-12-27 11:13:28",
@@ -77525,16 +77533,6 @@
         "國際"
       ],
       "text": "【印尼塞梅魯火山噴發 火山灰柱高達1200米】據印尼塞梅魯火山觀測站訊息，當地時間12月20日7時57分，印尼東爪哇省塞梅魯火山發生噴發，火山灰柱高達1200米，噴發時間約131秒。火山監測部門提醒公眾，不要在塞梅魯火山口半徑5公里範圍內開展任何活動。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a29172-f521-7449-ba15-1f5130cd5598",
-      "time": "2026-12-20 11:15:59",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "【Indonesia's Semeru volcano erupts, ash plume reaches 1,200 meters】Indonesia's Semeru volcano in East Java erupted at 7:57 a.m. local time on Dec. 20, sending ash up to 1,200 meters. The eruption lasted about 131 seconds. Authorities advised the public to stay outside a 5-km radius of the crater."
     }
   ]
 }
