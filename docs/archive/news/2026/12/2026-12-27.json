@@ -1,7 +1,25 @@
 {
   "date": "2026-12-27",
-  "count": 256,
+  "count": 258,
   "items": [
+    {
+      "id": "5304430",
+      "time": "2026-12-27 11:13:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "【厄瓜多因厄爾尼諾百人死亡】當地時間12月26日，厄瓜多國家風險管理秘書處釋出最新報告，該國因厄爾尼諾現象造成的死亡人數升至108人，受影響人數近37.5萬人。 據厄瓜多國家風險管理秘書處25日統計，自8月29日厄瓜多宣佈進入厄爾尼諾現象紅色警報狀態以來，全國共發生3564起降雨相關災害事件。相關災害事件已造成369棟房屋被毀、9萬餘棟房屋受損，27條河流正在發生漫溢或潰壩。 厄瓜多位於南美洲太平洋東岸，受本輪厄爾尼諾現象影響嚴重，沿海地區尤為嚴峻。厄瓜多政府12月13日宣佈，全國進入為期90天的緊急狀態。 （CCTV國際時訊）"
+    },
+    {
+      "id": "mkt:01a2b57b-36f0-7dd3-b29c-39fa3c8e5f6a",
+      "time": "2026-12-27 11:11:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Geely Constellation completes Phase I deployment, enabling global communications services】A Jielong-3 rocket successfully launched 12 satellites, completing deployment of all 72 satellites planned for Phase I of Geely’s low-Earth-orbit satellite IoT constellation. The network, built by a Chinese commercial space company, can now provide continuous communications services to users worldwide. The newly launched satellites carry IoT communications payloads and will operate in coordination with satellites already in orbit."
+    },
     {
       "id": "5304429",
       "time": "2026-12-27 11:10:25",
