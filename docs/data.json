@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-28 04:27:51",
-  "count": 8612,
+  "updated": "2026-12-28 04:31:28",
+  "count": 8616,
   "items": [
+    {
+      "id": "5304764",
+      "time": "2026-12-28 04:30:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：伊朗人“不可靠”。"
+    },
+    {
+      "id": "5304763",
+      "time": "2026-12-28 04:30:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普拒絕討論可能對古巴採取的軍事行動。"
+    },
+    {
+      "id": "5304762",
+      "time": "2026-12-28 04:29:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：古巴在製造無人機和導彈，我很不高興。"
+    },
+    {
+      "id": "5304761",
+      "time": "2026-12-28 04:29:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：美國有機會解放古巴。"
+    },
+    {
+      "id": "5304760",
+      "time": "2026-12-28 04:28:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "塞爾維亞獲選總統薩伊契奇稱，炸藥廠致命爆炸事故須徹查。"
+    },
     {
       "id": "5304759",
       "time": "2026-12-28 04:15:18",
@@ -76270,14 +76310,6 @@
         "Impact bearish"
       ],
       "text": "【Bond market focuses on January inflation and jobs data, putting Treasuries to a fresh test】Treasury markets are watching post-holiday inflation and jobs data to gauge whether the 10-year yield can hold near 5%, close to its highest level in decades. Traders see a meaningful chance of a Fed rate hike at its late-January meeting, as officials have yet to bring inflation down to the 2% target. Inflation remains the market’s main focus. Unemployment has fallen to 4%, its lowest since early 2025, while consumer confidence continues to recover, suggesting inflationary pressures that drove Treasury yields higher this year remain in place. Priya Misra, a portfolio manager at JP Morgan Asset Management, said early-year inflation data would be the most important indicator of how much further the Fed might raise rates. She said a key question for bond markets is how financial conditions interact with Fed policy. JP Morgan Asset Management favors Treasuries, saying duration assets are hedging risk assets and markets have priced in two rate hikes in 2027."
-    },
-    {
-      "id": "5292552",
-      "time": "2026-12-21 04:30:03",
-      "tags": [
-        "其他"
-      ],
-      "text": "SpaceX釋出星艦第16次試飛直播。"
     }
   ]
 }
