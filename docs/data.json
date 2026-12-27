@@ -1,7 +1,34 @@
 {
-  "updated": "2026-12-27 10:34:28",
-  "count": 8746,
+  "updated": "2026-12-27 10:38:09",
+  "count": 8747,
   "items": [
+    {
+      "id": "5304419",
+      "time": "2026-12-27 10:37:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿拉伯議會和海合會週六分別發表宣告，呼籲國際社會對葉門胡塞武裝採取果斷行動。"
+    },
+    {
+      "id": "mkt:01a2b55b-1dee-7dd3-b29c-14734a119393",
+      "time": "2026-12-27 10:36:16",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Hubei Football Association reports forged tournament notice to police】The Hubei Football Association said on Dec. 26 it had reported to police a fake notice issued in its name and bearing counterfeit seals of the association and the Hubei Sports Bureau’s football administration center. The notice claimed a youth tournament would be held in Yichang from Jan. 24-31, 2027. The case is under investigation."
+    },
+    {
+      "id": "5304418",
+      "time": "2026-12-27 10:34:41",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【特斯拉-SpaceX合併談判重啟有望？分析師預期新年前後或有訊息】特斯拉股票本週上漲9%，引燃了市場對該公司與SpaceX重啟合併談判的希望。 未來基金管理合夥人Gary Black表示，目前特斯拉與SpaceX的轉換比率約為2.5倍，而他認為3倍將會是兩家公司達成交易的合理水平，代表著SpaceX以20%的溢價換股特斯拉股票。Black因此樂觀預期市場可能在新年前後看到交易談判重啟。"
+    },
     {
       "id": "5304417",
       "time": "2026-12-27 10:30:30",
@@ -77601,34 +77628,6 @@
         "AI Revolution"
       ],
       "text": "【OpenAI paper claims proof of core BSD rank equality across all ranks】OpenAI merged a revised paper on the Birch and Swinnerton-Dyer conjecture into its main code repository on Dec. 19, claiming to prove the core rank equality: the rank of an elliptic curve’s group of rational points equals the order of vanishing of its L-function at 1, for all ranks. The proof remains subject to independent review and verification by the mathematical community."
-    },
-    {
-      "id": "mkt:01a2914d-bb25-7449-ba14-b2699ae77cad",
-      "time": "2026-12-20 10:35:19",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "China EV Leaders",
-        "Market Regions",
-        "Greater China",
-        "NIO.N",
-        "Impact bullish"
-      ],
-      "text": "【NIO's Li Bin confident company can achieve full-year non-GAAP profitability】Li Bin said at a Dec. 20 media briefing at NIO Day 2026 that the company is confident it can achieve full-year non-GAAP profitability. Rising raw-material prices have significantly affected operations. NIO will rely on efficiency gains to meet its profitability target, while long-term profitability will depend on market acceptance of its products to offset external uncertainty."
-    },
-    {
-      "id": "mkt:01a2914d-06ea-7449-ba14-ace1d38eb53a",
-      "time": "2026-12-20 10:34:33",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "CNH",
-        "Impact bullish",
-        "CSI300",
-        "Hang Seng Index"
-      ],
-      "text": "【Han Wenxiu: China’s GDP and per capita output to reach new levels】China’s economy remains broadly stable, with growth among the fastest of major economies, Han Wenxiu, deputy director of the Central Financial and Economic Affairs Commission Office, said. GDP and per capita output are set to reach new levels in the opening year of the 15th Five-Year Plan. A moderate rebound in CPI, PPI and the GDP deflator is improving corporate earnings and supporting household and fiscal revenue, while an orderly yuan appreciation is boosting China’s international standing."
     }
   ]
 }
