@@ -1,7 +1,706 @@
 {
-  "updated": "2026-12-27 08:05:04",
-  "count": 8713,
+  "updated": "2026-12-27 10:08:21",
+  "count": 8743,
   "items": [
+    {
+      "id": "mkt:01a2b53c-539b-7dd3-b29b-f302a6479708",
+      "time": "2026-12-27 10:02:39",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【At least 123 injured in anti-government protest riots in Tel Aviv】A large anti-government protest in Tel Aviv on the evening of the 26th turned violent, leaving at least 123 people injured, including protesters and police, Israel’s emergency medical service said early on the 27th."
+    },
+    {
+      "id": "5304303",
+      "time": "2026-12-27 10:01:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以色列特拉維夫反政府示威騷亂已致123人受傷】以色列中部城市特拉維夫26日晚舉行大規模反政府示威，隨後引發騷亂。以色列急救組織27日凌晨通報稱，現場已有包括示威者和警察在內的至少123人受傷。（新華社）"
+    },
+    {
+      "id": "5304290",
+      "time": "2026-12-27 10:00:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中央廣播電視總檯將集中釋出一批“人工智慧+傳媒”技術創新成果】由中央廣播電視總檯主辦的“人工智慧+傳媒”技術創新成果釋出會將於12月28日在總檯復興路辦公區舉辦。來自相關主管部門、電信運營商、省級廣播電視機構及科技企業的各界嘉賓將出席活動，圍繞人工智慧賦能主流媒體建設、自主可控技術體系構建交流互鑑，共同見證總檯科技創新成果，為加快培育傳媒領域新質生產力、推動媒體數智化轉型匯聚動能。（央視新聞）"
+    },
+    {
+      "id": "5304289",
+      "time": "2026-12-27 10:00:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "【最高法釋出商標註冊與保護專題指導性案例】今日，最高人民法院釋出第50批指導性案例，本批指導性案例以商標註冊與保護為主題，旨在解決涉商標案件審判實踐中的爭議問題，明確類案裁判規則，統一法律適用，促進提升相關案件辦理質效，進一步引導形成良好的商標註冊、使用秩序，倡導誠實信用、公平競爭理念，有力服務保障品牌強國建設。我國超大規模市場為商標事業的發展提供了廣闊空間，全社會商標註冊及保護意識隨之顯著增強，商標品牌價值不斷提升。2016年至2025年，有效商標註冊量從1237.6萬件增長到5303.2萬件；截至2025年底，全球前5000個品牌中，我國品牌價值達1.81萬億美元，位居全球第二。（央視新聞）"
+    },
+    {
+      "id": "5304286",
+      "time": "2026-12-27 09:59:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國眾議院民主黨領袖傑弗里斯：美國絕不能對古巴採取軍事行動。"
+    },
+    {
+      "id": "mkt:01a2b538-f834-7dd3-b29b-ebced130cfd4",
+      "time": "2026-12-27 09:58:59",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite",
+        "SZSE Component"
+      ],
+      "text": "【China Securities Association recommends three-tier response mechanism to bolster stabilization fund’s market-support capacity】China’s state-backed investors held about 1.53 tln yuan in ETFs and 3.95 tln yuan in their top 10 direct equity positions at end-2025, while two PBOC tools to support capital markets had a combined quota of 800 bln yuan, a China Securities Association study said. It recommends a three-tier response—expectation management, stabilization fund market purchases and PBOC support—based on indicators including index declines, valuation percentiles, volatility, trading liquidity, ETF premiums or discounts, margin-financing risks, credit spreads, foreign flows and redemption pressure. The study also calls for refining the PBOC tools’ rules on maturities, eligible collateral, pledge ratios, use restrictions and disclosure, and for considering a broader range of equity and fixed-income instruments to ensure liquidity reaches the equity market."
+    },
+    {
+      "id": "5304272",
+      "time": "2026-12-27 09:56:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "【日本北海道發生火災5人失聯】日本北海道巖內町27日凌晨發生火災，5棟建築著火，目前有5人失聯。據日本廣播協會報道，火災發生在當地時間27日1時（北京時間27日零時）左右，現場住宅與商店林立。當地消防部門出動13輛消防車滅火。目前火勢已得到控制，但仍有5人失聯，消防及相關部門正繼續搜尋。（新華社）"
+    },
+    {
+      "id": "5304271",
+      "time": "2026-12-27 09:56:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "【個稅專項附加扣除資訊31日前務必確認】2027年度個人所得稅專項附加扣除資訊確認將在2026年12月31日截止，請及時透過個人稅費App進行資訊確認（12月26日，“個人所得稅”App更名為“個人稅費”App）。"
+    },
+    {
+      "id": "5304267",
+      "time": "2026-12-27 09:55:38",
+      "tags": [
+        "市場",
+        "觀點"
+      ],
+      "text": "【多家機構研判明年金價】從華爾街機構對黃金2027年底的目標來看：花旗研究預測，到2027年底，黃金價格將達到4500美元/盎司；摩根大通預計明年底該貴金屬將升至4600美元；高盛預計金價明年底將達4650美元。瑞銀和道明證券則預計金價將重返5000美元，且大部分漲幅將發生在明年第四季度。"
+    },
+    {
+      "id": "mkt:01a2b534-06e8-7dd3-b29b-e760b1c6fc20",
+      "time": "2026-12-27 09:53:35",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. House Democratic Leader Hakeem Jeffries said the United States must address Cuba’s humanitarian crisis, adding that a war of aggression is no solution and the U.S. must not take military action against Cuba."
+    },
+    {
+      "id": "5304262",
+      "time": "2026-12-27 09:53:25",
+      "tags": [
+        "央行",
+        "市場"
+      ],
+      "text": "【中證協建議：支援平準基金入市穩市】記者獲悉，中證協最新一期的內部刊物《傳導》，釋出了《平準基金與央行協同穩市機制研究》（下稱文章）。文章由中證協首席經濟學家（發展戰略）專業委員會供稿。文章披露了國家隊一段時間的持倉情況，截至2025年底，國家隊ETF持倉合計約1.53萬億元，直接持股前十大合計約3.95萬億元，央行支援資本市場的兩項創新工具總額度8000億元。文章建議，綜合指數跌幅、估值分位、波動率、成交流動性、ETF折溢價、兩融風險、信用利差、外資流動和贖回壓力等指標，設定預期管理、平準基金入市、央行工具支援三層響應機制。此外，完善央行工具配套，支援平準基金穩市能力。未來可進一步完善期限、抵押品範圍、質押比例、用途約束和資訊披露等相關規則，適時研究納入更豐富的權益資產結構工具和固定收益類資產結構工具，確保央行工具真正服務於資本市場穩定，流動性釋放能夠向權益市場合理傳導。（券商中國）"
+    },
+    {
+      "id": "5304256",
+      "time": "2026-12-27 09:52:28",
+      "tags": [
+        "公司",
+        "市場",
+        "央行",
+        "國際"
+      ],
+      "text": "【企業漲價慣性推升通脹 美聯儲陷入兩難】過去很長一段時間，美國企業的思路是壓低價格搶佔市場份額，擠壓供應商利潤，而不是試探客戶的價格承受底線。疫情打破了這一模式。物資短缺疊加旺盛需求，迫使原本不願漲價的企業上調售價，買家也接受了。隨後，2025年關稅落地、今年伊朗衝突引發能源衝擊、AI熱潮催生晶片搶購潮，每一次事件都成為漲價的新理由，也給企業提供了更好的漲價掩護。 如果企業持續這樣漲價，通脹可能穩定在3%而不是2%。這個數字聽起來差距不大，但在3%的通脹水平下，一美元大約23年就會貶值一半；而在2%的水平，這一過程需要35年。 這會讓美聯儲陷入兩難：要麼接受更高的通脹，要麼大幅加息壓制需求，直到漲價不再有利可圖，而這種政策在歷史上往往會把經濟拖入衰退。 全球投資機構凱雷集團首席經濟學家傑森·托馬斯稱：“2021年之前，管理層不願意承擔這類風險，當時普遍認為漲價會得不償失。但從那以後，企業幾乎一有機會就願意放手一試，並且大多獲得了更高營收與更豐厚利潤率的回報。” 這一輪通脹和美聯儲以往應對的型別也不一樣。政策制定者長期重點關注勞動力市場：勞動力緊缺推高薪資，企業再把成本轉嫁出去。但今年薪資增長已經放緩，這不再是主要風險。當前風險來自原材料、零部件、能源成本上漲，同時需求保持強勁背景下企業的定價行為。"
+    },
+    {
+      "id": "5304248",
+      "time": "2026-12-27 09:50:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "【外媒：數千人在特拉維夫舉行反政府抗議活動，已造成74人受傷，29人被捕】據法新社、《以色列時報》報道，以色列中部城市特拉維夫當地時間26日晚發生反政府抗議活動，數千人響應以色列前總理內塔尼亞胡的號召聚集在特拉維夫，部分示威者與警方發生暴力衝突。目前，已有74人在此次活動中受傷，其中包括31名警察。以警方稱，已有29人被捕。報道稱，相關集會活動於當晚8時30分左右開始，許多人揮舞著以色列國旗，舉著寫有抨擊以色列新任總理艾森科特的標語。抗議活動開始後不久，人群便衝破了安全路障，封鎖了該市一條主幹道。法新社提到，此次抗議活動是以色列連續第三週舉行反政府抗議活動，上週六（19日）的抗議也演變成暴力事件。（環球網）"
+    },
+    {
+      "id": "mkt:01a2b530-de85-7dd3-b29b-df1bb0b81ba7",
+      "time": "2026-12-27 09:50:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Israeli military said it killed a terrorist who fired on an Israeli army outpost in southern Syria. Troops are continuing searches to eliminate other threats in the area."
+    },
+    {
+      "id": "5304240",
+      "time": "2026-12-27 09:47:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "比亞迪李雲飛：比亞迪第3000座閃充高速站落成，12縱12橫高速主幹線閃充網路成型。截至12月25日，已建成31894個閃充槍，覆蓋356座城市，294條高速公路，閃充總使用者量超過419萬人。"
+    },
+    {
+      "id": "5304230",
+      "time": "2026-12-27 09:45:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "【段永平評茅臺“賽馬機制”：可能有Bug，基數誰來訂？】2027年貴州茅臺酒全國渠道商會在貴陽召開。會議公佈，2027年代售制將實行“賽馬機制”，佣金按超額累進方式計提：基底銷售額按5%計提，“激勵包”部分再按6.5%、8%兩檔計提，最高檔比5%的基底佣金高出60%。當晚，段永平在雪球賬號“大道無形我有型”下連發幾條評論。他說：“我覺得這個機制可能會有Bug。最好的辦法我認為就是不管銷量多少，佣金都一樣，不然會有很多人為因素干擾。”隨後被追問臺階式激勵有什麼弊端時，他只回了六個字：“基數誰來訂？怎麼訂？”不過他也在同一串討論裡補了一句：“其實也不是什麼大問題。5%-8%，中間空間很小，沒有啥本質差別。”（新浪科技）"
+    },
+    {
+      "id": "5304227",
+      "time": "2026-12-27 09:45:22",
+      "tags": [
+        "市場",
+        "觀點"
+      ],
+      "text": "【下週二起，五大交易所標準倉單和國債作為保證金業務手續費標準調整為0】12月25日，上期所及上期能源、鄭商所、大商所、中金所、廣期所分別釋出《關於有價證券作為保證金業務有關事項的通知》。相關通知明確，自2026年12月29日起，標準倉單和國債作為保證金業務的手續費標準調整為0；自2026年12月29日結算時起，國債作為保證金的折扣比率調整為90%，標準倉單維持80%不變。"
+    },
+    {
+      "id": "5304216",
+      "time": "2026-12-27 09:43:25",
+      "tags": [
+        "觀點"
+      ],
+      "text": "摩根士丹利預計，最新一輪電視面板漲價可能已經結束，群創光電的營業利潤率將從2026年第二季度的2.6%降至2027年第一季度的0.7%。"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612273965167593",
+      "time": "2026-12-27 09:41:36",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【國家統計局：算力驅動推高光纖光纜行業景氣度，帶動光纖製造、光纜製造行業利潤分別增長6.6倍和1.7倍】國家統計局工業司首席統計師於衛寧解讀2026年1—11月份工業企業利潤資料。其中提到，新動能持續成長壯大。算力驅動推高光纖光纜行業景氣度，帶動光纖製造、光纜製造行業利潤分別增長6.6倍和1.7倍。醫療領域高質量發展帶動行業利潤增長較快，口腔科用裝置及器具製造、化學藥品原料藥製造、衛生材料及醫藥用品製造行業利潤分別增長44.2%、16.7%、13.5%。"
+    },
+    {
+      "id": "mkt:01a2b528-303f-7dd3-b29b-d1f6622e7371",
+      "time": "2026-12-27 09:40:39",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Energy",
+        "Market Themes",
+        "Market Regions",
+        "Greater China",
+        "Copper",
+        "Impact bullish",
+        "CSI300"
+      ],
+      "text": "【NBS: Inelastic demand from emerging industries including new energy and AI drives rapid profit growth in nonferrous metals and petrochemical supply chains】China’s National Bureau of Statistics said inelastic demand from emerging industries such as new energy and AI grew rapidly in January-November, driving year-on-year profit growth of 55.6% in nonferrous metal mining and 62.4% in nonferrous metal smelting and processing. The two sectors together added 4.1 percentage points to profit growth at industrial firms above designated size. Petroleum processing returned to profitability, posting total profit of 117.34 bln yuan. Profits in oil and gas extraction, chemicals and chemical fibers rose 24.3%, 47.2% and 69.0%, respectively; the four sectors together added 5.9 percentage points to profit growth at industrial firms above designated size."
+    },
+    {
+      "id": "mkt:01a2b527-51b7-7dd3-b29b-cc3c52da4e8e",
+      "time": "2026-12-27 09:39:42",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish"
+      ],
+      "text": "【NBS: New growth drivers expand; aerospace and marine supply chains continue to improve】China’s high-tech manufacturing and equipment manufacturing profits rose 51.3% and 18.8% year on year in January-November 2026, contributing 10.1 and 7.4 percentage points, respectively, to profit growth at industrial firms above designated size. Shipbuilding and marine engineering equipment profits rose 36.4% and 21.3%; spacecraft and launch-vehicle manufacturing, aircraft and spacecraft repair, and other aerospace manufacturing profits increased 34.7%, 24.5% and 19.2%, respectively. Computing demand lifted fiber-optic cable industry activity, with profits at optical fiber and cable manufacturers up 6.6-fold and 1.7-fold. Healthcare demand drove profit growth in dental equipment, active pharmaceutical ingredients and medical materials, up 44.2%, 16.7% and 13.5%, respectively, according to the National Bureau of Statistics."
+    },
+    {
+      "id": "mkt:01a2b526-2932-7dd3-b29b-c645015ef122",
+      "time": "2026-12-27 09:38:26",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Chip Wars",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SZSE Component"
+      ],
+      "text": "【NBS: Demand for AI chips and other products drives rapid growth in electronics profits】China's industrial profits rose 14.8% YoY in January-November 2026, with electronics accounting for 10 percentage points of the increase. Demand across AI computing chips, smart devices, factory automation and materials drove electronics profits up 100% YoY. Profits rose 2.8-fold in computer manufacturing and 1.6-fold in computer peripherals; 1.9-fold in electronic materials and 97.2% in printed circuit boards; and 74.5% in optoelectronic devices and 44.2% in discrete semiconductors."
+    },
+    {
+      "id": "em:jjsj_zgsj:202612273965167439",
+      "time": "2026-12-27 09:38:16",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【國家統計局：1—11月份 有色金屬礦、有色行業利潤同比分別增長55.6%、62.4%】國家統計局工業司首席統計師於衛寧解讀2026年1—11月份工業企業利潤資料。國家統計局表示，有色、石化產業鏈行業利潤增長較快。1—11月份，新能源和人工智慧等新興產業剛性需求增長較快，帶動有色金屬礦、有色行業利潤同比分別增長55.6%、62.4%，合計拉動規模以上工業企業利潤增長4.1個百分點。"
+    },
+    {
+      "id": "mkt:01a2b522-e796-7dd3-b29b-b933d1d27b6f",
+      "time": "2026-12-27 09:34:53",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Energy",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact mixed",
+        "SZSE Component"
+      ],
+      "text": "【China's computer, communications and other electronics manufacturing profits double in Jan-Nov】China's National Bureau of Statistics said Jan-Nov profits rose 100% YoY in computer, communications and other electronics manufacturing, 62.4% in nonferrous metal smelting and rolling, 61.0% in coal mining and washing, 47.2% in chemical materials and products, 24.3% in oil and gas extraction, 3.8% in textiles and 3.3% in general equipment manufacturing. Petroleum, coal and other fuel processing swung to profit. Profits fell 3.1% in specialized equipment, 7.9% in electrical machinery, 19.0% in agricultural and food processing, 21.7% in power and heat supply, 25.4% in ferrous metal smelting and rolling, 28.5% in auto manufacturing and 44.5% in nonmetallic mineral products."
+    },
+    {
+      "id": "mkt:01a2b522-20c5-7dd3-b29b-b45b3cd9ff08",
+      "time": "2026-12-27 09:34:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish"
+      ],
+      "text": "【China mining industry profits rise 38.3% YoY to 1.098 tln yuan in Jan-Nov】National Bureau of Statistics data showed Jan-Nov profits rose 38.3% YoY to 1.098 tln yuan in mining, increased 16.4% to 5.689 tln yuan in manufacturing, and fell 17.6% to 668.2 bln yuan in power, heat, gas and water supply."
+    },
+    {
+      "id": "5304176",
+      "time": "2026-12-27 09:33:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "【1—11月份規模以上工業企業利潤繼續較快增長】有色、石化產業鏈行業利潤增長較快。1—11月份，新能源和人工智慧等新興產業剛性需求增長較快，帶動有色金屬礦、有色行業利潤同比分別增長55.6%、62.4%，合計拉動規模以上工業企業利潤增長4.1個百分點。1—11月份，石油加工行業同比扭虧為盈，實現利潤總額1173.4億元；油氣開採、化工、化纖行業利潤分別增長24.3%、47.2%、69.0%，四個行業合計拉動規模以上工業企業利潤增長5.9個百分點。工業企業單位成本持續下降。1—11月份，規模以上工業企業每百元營業收入中的成本為85.08元，同比下降0.36元，工業企業累計單位成本今年以來保持同比下降態勢。1—11月份，規模以上工業企業營業收入利潤率為5.68%，同比提高0.41個百分點。下階段，要全面貫徹落實中央經濟工作會議精神，堅持穩中求進工作總基調，實施積極有為的宏觀政策，暢通經濟迴圈，增強發展動力，推動工業經濟持續向新向優向好發展。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2b521-9962-7dd3-b29b-af36499e35a1",
+      "time": "2026-12-27 09:33:27",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite",
+        "SZSE Component"
+      ],
+      "text": "【China's state-controlled industrial firms post 12.1% profit growth in January-November】China's industrial enterprises above designated size recorded total profits of 2.26769 tln yuan at state-controlled firms in January-November, up 12.1% YoY; 5.79586 tln yuan at shareholding firms, up 19.6%; 1.62896 tln yuan at foreign-, Hong Kong-, Macao- and Taiwan-invested firms, up 0.6%; and 1.98257 tln yuan at private firms, up 8.8%, National Bureau of Statistics data showed."
+    },
+    {
+      "id": "em:jjsj_zgsj:202612273965166737",
+      "time": "2026-12-27 09:31:47",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【國家統計局：1—11月份規模以上工業企業利潤同比增長14.8%】國家統計局公佈，1—11月份，全國工業生產平穩，新動能加快成長壯大，規模以上工業企業利潤同比增長14.8%。從三大門類看，採礦業利潤增長38.3%，製造業利潤增長16.4%，電力、熱力、燃氣及水生產和供應業利潤下降17.6%。11月份，全國規模以上工業企業利潤同比增長4.9%。"
+    },
+    {
+      "id": "5304163",
+      "time": "2026-12-27 09:31:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "【1—11月份規模以上工業企業利潤繼續較快增長】電子行業對利潤增長帶動作用明顯。人工智慧快速發展，算力晶片、智慧終端、自動化製造以及基礎材料等多個環節需求持續釋放，帶動電子行業利潤保持高速增長。1—11月份，電子行業利潤同比增長1.0倍，拉動全部規模以上工業企業利潤增長10.0個百分點，是規模以上工業企業利潤保持較快增長的主要支撐。從細分領域看，計算機制造中，計算機整機制造、計算機外圍裝置製造行業利潤分別增長2.8倍、1.6倍；電子元件及電子專用材料製造中，電子專用材料製造、電子電路製造行業利潤分別增長1.9倍、97.2%；電子器件製造中，光電子器件製造、半導體分立器件製造行業利潤分別增長74.5%、44.2%。\n\n  新動能持續成長壯大。1—11月份，工業新動能持續成長壯大，規模以上高技術製造業、裝備製造業利潤同比分別增長51.3%、18.8%，拉動規模以上工業企業利潤增長10.1個、7.4個百分點。從行業看，航天、海洋產業鏈條持續發展向好，帶動相關行業利潤增長較快，其中，金屬船舶製造、海洋工程裝備製造行業利潤分別增長36.4%、21.3%； 航天器及運載火箭製造、航空航天器修理、其他航空航天器製造行業利潤分別增長34.7%、24.5%、19.2%。算力驅動推高光纖光纜行業景氣度，帶動光纖製造、光纜製造行業利潤分別增長6.6倍和1.7倍。醫療領域高質量發展帶動行業利潤增長較快，口腔科用裝置及器具製造、化學藥品原料藥製造、衛生材料及醫藥用品製造行業利潤分別增長44.2%、16.7%、13.5%。（央視新聞）"
+    },
+    {
+      "id": "5304162",
+      "time": "2026-12-27 09:31:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國家統計局：1—11月份計算機、通訊和其他電子裝置製造業利潤同比增長1.0倍】國家統計局：  1—11月份，全國規模以上工業企業實現利潤總額74548.5億元，同比增長14.8%。 1—11月份，主要行業利潤情況如下：計算機、通訊和其他電子裝置製造業利潤同比增長1.0倍，有色金屬冶煉和壓延加工業增長62.4%，煤炭開採和洗選業增長61.0%，化學原料和化學制品製造業增長47.2%，石油和天然氣開採業增長24.3%，紡織業增長3.8%，通用裝置製造業增長3.3%，石油、煤炭及其他燃料加工業由虧轉盈，專用裝置製造業下降3.1%，電氣機械和器材製造業下降7.9%，農副食品加工業下降19.0%，電力、熱力生產和供應業下降21.7%，黑色金屬冶煉和壓延加工業下降25.4%，汽車製造業下降28.5%，非金屬礦物製品業下降44.5%。"
+    },
+    {
+      "id": "mkt:01a2b51f-9c0b-7dd3-b29b-a30764bf78c1",
+      "time": "2026-12-27 09:31:16",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CNH",
+        "Impact bearish",
+        "CSI300",
+        "Hang Seng Index"
+      ],
+      "text": "China's industrial profits rose 4.9% YoY in November, versus 20.1% previously."
+    },
+    {
+      "id": "mkt:01a2b51f-7e01-7dd3-b29b-9b164cfce41f",
+      "time": "2026-12-27 09:31:09",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "China | Profit Growth of Industrial Enterprises Above Designated Size (YoY) (Nov) | actual 4.9% | previous 20.10%"
+    },
+    {
+      "id": "5304160",
+      "time": "2026-12-27 09:30:50",
+      "tags": [
+        "資料",
+        "焦點"
+      ],
+      "text": "【2026年1—11月份全國規模以上工業企業利潤增長14.8%】1—11月份，全國規模以上工業企業實現利潤總額74548.5億元，同比增長14.8%。 1—11月份，規模以上工業企業中，國有控股企業實現利潤總額22676.9億元，同比增長12.1%；股份制企業實現利潤總額57958.6億元，增長19.6%；外商及港澳臺投資企業實現利潤總額16289.6億元，增長0.6%；私營企業實現利潤總額19825.7億元，增長8.8%。（國家統計局）"
+    },
+    {
+      "id": "mkt:01a2b51f-0de2-7dd3-b29b-9120a99dfed6",
+      "time": "2026-12-27 09:30:40",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "CNH"
+      ],
+      "text": "China's industrial firms above designated size posted total profits of 7.455 tln yuan in January-November, up 14.8% YoY, the National Bureau of Statistics said."
+    },
+    {
+      "id": "5304154",
+      "time": "2026-12-27 09:30:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國11月規模以上工業企業利潤同比 4.9%，前值 20.1%。"
+    },
+    {
+      "id": "mkt:01a2b51e-df6e-7dd3-b29b-88abe7aa5bdb",
+      "time": "2026-12-27 09:30:28",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact mixed",
+        "SSE Composite",
+        "SZSE Component"
+      ],
+      "text": "China's industrial firms above designated size posted a 14.8% YoY increase in profits in January-November, down from 16.0% in January-October."
+    },
+    {
+      "id": "mkt:01a2b51e-c274-7dd3-b29b-86b68d631526",
+      "time": "2026-12-27 09:30:21",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "China | Profit Growth of Industrial Enterprises Above Designated Size YTD YoY (Nov) | actual 14.8% | previous 16.00%"
+    },
+    {
+      "id": "mkt:01a2b51b-e72f-7dd3-b29b-78eb8d7844ff",
+      "time": "2026-12-27 09:27:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Yangtze River Delta railways forecast to carry more than 16.5 mln passengers over New Year holiday】Railways in China's Yangtze River Delta are expected to carry more than 16.5 mln passenger trips during the five-day New Year holiday travel period from Dec. 31, 2026, to Jan. 4, 2027, averaging more than 3.3 mln trips a day."
+    },
+    {
+      "id": "5304145",
+      "time": "2026-12-27 09:26:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "OpenAI Codex負責人：明天還有一次重置，以慶祝節日。"
+    },
+    {
+      "id": "5304144",
+      "time": "2026-12-27 09:24:57",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【2026全球股市盤點：賽道風口不再穩賺】2026年，全球股市接連給投資者帶來意外。押中行業大趨勢，也未必就能盈利。在日本，東芝當年出售的半導體業務分拆企業市值反超豐田汽車；歐洲各國爭相增加國防開支之際，德國最大防務企業股價卻腰斬。 鎧俠脫胎於曾經代表日本尖端科技的東芝。東芝當年財務陷入困境，在2018年出售旗下核心的儲存晶片業務。這個當初如同被捨棄一般剝離出去的業務板塊，在2024年12月上市，上市僅18個月後，成長為日本市值最高的企業。 德國最大防務企業萊茵金屬的投資者，在2025年收穫豐厚回報。歐洲多國表態增加國防預算、強化軍力，萊茵金屬當年股價大漲154%。今年歐洲擴軍計劃仍在推進，萊茵金屬前三季度營業利潤同比上漲68%。 但股價走勢截然相反，全年下跌49%。原因在於歐洲各國官宣增加軍費，和萊茵金屬拿到訂單、兌現收益之間存在很長時間差。而在地緣衝突中獲利的是石油企業，並非軍火商。"
+    },
+    {
+      "id": "mkt:01a2b519-d072-7dd3-b29b-713ed6acfc14",
+      "time": "2026-12-27 09:24:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "OpenAI Codex product lead: The Plus reset got a bit stuck, but it is now complete. Another reset is scheduled for tomorrow to celebrate the holiday."
+    },
+    {
+      "id": "mkt:01a2b512-c6d1-7dd3-b29b-6de01d8f09f6",
+      "time": "2026-12-27 09:17:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "0175.HK"
+      ],
+      "text": "【China launches Geely Constellation Group 07 satellites】China launched the Geely Constellation Group 07 satellites at 8:51 a.m. Beijing time on Dec. 27, 2026, aboard a Jielong-3 rocket from waters near Haiyang, Shandong. The satellites entered their planned orbit."
+    },
+    {
+      "id": "mkt:01a2b511-9adf-7dd3-b29b-63436f29ff2d",
+      "time": "2026-12-27 09:15:59",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Samsung Display to unveil next-generation QD-OLED panels at CES 2027】Samsung Display will showcase a new QD-OLED lineup at CES 2027 in Las Vegas next month, YONHAP reported. The flagship 27-inch panel supports refresh rates up to 1,100 Hz, the highest for an OLED monitor and above the previous 720 Hz record. Its dual-mode feature switches between 600 Hz high-resolution and 1,100 Hz high-refresh-rate settings for smoother motion in fast-paced games."
+    },
+    {
+      "id": "5304143",
+      "time": "2026-12-27 09:15:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "【祝賀！吉利星座07組衛星發射成功】今天，我國太原衛星發射中心在山東海陽附近海域使用捷龍三號運載火箭，成功將吉利星座07組衛星發射升空，衛星順利進入預定軌道，發射任務取得圓滿成功。（央視軍事）"
+    },
+    {
+      "id": "5304114",
+      "time": "2026-12-27 09:09:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "【蘇丹衝突雙方連續兩天在東部交火】自12月25日以來，蘇丹東部、毗鄰衣索比亞的加達裡夫州局勢驟然緊張，蘇丹武裝部隊與蘇丹快速支援部隊連續兩天在該州多地交火。自蘇丹武裝衝突爆發以來，戰事主要集中在蘇丹中部和西部地區，加達裡夫州此前基本未受到戰火波及，這是該州首次遭遇大規模地面襲擊，標誌著戰事進一步向蘇丹東部地區蔓延。（央視）"
+    },
+    {
+      "id": "5304111",
+      "time": "2026-12-27 09:08:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "【今年前10個月，全國上線微短劇近55萬部】國家廣播電視總局資料顯示，今年前10個月，全國上線微短劇近55萬部，是去年全年的近17倍（同比增幅約1600%），其中AI劇超過94%。隨著AI加速迭代，微短劇的創作生產模式迎來顛覆性變革。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2b50a-4a20-7dd3-b29b-59ac892ca0b1",
+      "time": "2026-12-27 09:07:59",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China micro-drama output surges 1,600% in first 10 months】China released nearly 550,000 micro-dramas in the first 10 months of this year, nearly 17 times the full-year total for 2024, with AI-generated dramas accounting for more than 94%, the National Radio and Television Administration said. Overseas short-drama apps generated about $2.72 bln in in-app purchases and 2.71 bln downloads in January-November 2026. China has more than 300 micro-drama apps targeting overseas markets, with the sector’s overseas scale forecast at $6 bln-$9 bln in 2026. Chinese micro-drama exports have topped 300,000 titles, and the overseas market is expected to reach about $10 bln in 2026, up from roughly $4 bln in 2025."
+    },
+    {
+      "id": "5304075",
+      "time": "2026-12-27 09:04:08",
+      "tags": [
+        "公司"
+      ],
+      "text": "【三星顯示將於CES 2027展出新一代QD-OLED面板】三星顯示週日表示，將於下月在拉斯維加斯舉辦的全球規模最大科技展會CES 2027上展示全新量子點有機發光二極體（QD-OLED）面板系列。該系列的核心產品為一塊27英寸QD-OLED面板，重新整理率最高可達1100赫茲，重新整理現有OLED顯示器最高紀錄，高於此前720赫茲的紀錄。"
+    },
+    {
+      "id": "5304074",
+      "time": "2026-12-27 09:03:38",
+      "tags": [
+        "市場"
+      ],
+      "text": "【維普回應AI生成率檢測結果懸殊爭議：檢測報告僅供參考，不應替代人工判斷】2026年12月25日，維普 AIGC 檢測產品服務團隊針對演算法迭代、檢測標準、誤報管控以及高校、期刊將 AI 檢出比率設定為硬性稽核門檻等問題，獨家回應了採訪。維普方面在此次回覆中表示，接到相關反饋後，技術團隊對近期檢測結果和資料進行了統計和分析，並核實了內部測試結果。同批次測試結果中，少量檢測結果與過往版本結果均值略有波動，受資料增補和演算法微調影響，其結果有上漲，也有部分下降的情況。目前尚未發現因某次演算法迭代導致的大面積、普遍性、系統性檢出率上漲的情況。後續將加強版本除錯、演算法最佳化、效果評估和執行監測，對使用者反饋的具體樣本重點核查和分析，並依據測試結果持續改進演算法和技術方案，以提升結果的準確和穩定性。（澎湃）"
+    },
+    {
+      "id": "mkt:01a2b504-7747-7dd3-b29b-50b83299d899",
+      "time": "2026-12-27 09:01:37",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "【Díaz-Canel says Cuba will not surrender or be caught off guard】Cuban President Miguel Díaz-Canel said Cuba was preparing for potential aggression and would not surrender or be caught off guard, as it faces an energy blockade, other economic pressure and a campaign targeting the country's future, the Communist Party newspaper Granma reported. He said winning the economic war and advancing economic and social reforms were key to defending the country."
+    },
+    {
+      "id": "5304057",
+      "time": "2026-12-27 09:00:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "【古巴國家主席：古巴不會投降，也不會措手不及】古巴國家主席迪亞斯-卡內爾26日表示，古巴非常清楚面臨的挑戰和可能遭受侵略的潛在危險，一直在為此做準備。古巴不會投降，也不會措手不及。據古巴共產黨中央機關報《格拉瑪報》26日報道，迪亞斯－卡內爾當天在中部城市聖克拉拉市人民政權代表大會會議上作出上述表態。他說，古巴目前不僅面臨能源封鎖等各種經濟壓力，還面臨一場針對國家未來的心理戰和輿論攻勢。古巴一貫以智慧和冷靜予以應對。迪亞斯－卡內爾說，古巴必須在極其艱難的環境下贏得這場經濟戰，這是當前捍衛祖國和革命的最佳途徑。他還強調了推進落實經濟和社會改革方案的重要性。美國長期對古巴實施經濟、金融封鎖和貿易禁運。繼今年早些時候對委內瑞拉、伊朗相繼發動軍事行動後，美國又對古巴發出威脅，並進一步加大對古巴施壓，實施石油封鎖。為應對美國持續施壓，古巴6月推出經濟和社會改革方案，旨在強化銀行和金融體系，提高生產力，確保更公平的收入分配。據美國媒體近日披露，美國政府正加緊謀劃對古巴實施軍事打擊或秘密襲擊。當地時間24日，有目擊者拍攝到一艘美軍軍艦出現在古巴近海海域。今日俄羅斯通訊社26日援引公開飛行資料包道稱，當天大約20架美國空軍飛機從美國多座軍事基地抵達佛羅里達州。該州與古巴的最近距離約150公里。(新華社)"
+    },
+    {
+      "id": "mkt:01a2b4fb-4cb8-7dd3-b29b-4847dce4d50c",
+      "time": "2026-12-27 08:51:37",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【1,000 tonnes of green e-methanol from Liaoyuan, Jilin, to be exported to Europe】The first 1,000 tonnes of green e-methanol produced by China Tianying’s integrated wind, solar, storage and hydrogen project in Liaoyuan, Jilin, began delivery on Dec. 26 for export to Europe. The project was commissioned and produced its first output on Nov. 30, 2026."
+    },
+    {
+      "id": "5304014",
+      "time": "2026-12-27 08:49:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "Omdia高階首席分析師M.S. Song：SK海力士此次量產似乎旨在向多家客戶提供商用樣品，而非大批次出貨。"
+    },
+    {
+      "id": "mkt:01a2b4f8-e89f-7dd3-b29b-474fca7cc45a",
+      "time": "2026-12-27 08:49:00",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "000660.KS",
+        "Impact mixed"
+      ],
+      "text": "【Analyst: SK Hynix HBM4E production appears aimed at commercial samples, not high-volume shipments】SK Hynix said Sunday it has started mass production of its next-generation eight-layer HBM4E chips. Omdia analyst M.S. Song said the move appears aimed at supplying commercial samples to multiple customers rather than high-volume shipments; large-scale production will depend on the timing of subsequent Rubin Ultra launches, which could begin as early as H2 next year. Song expects Samsung’s HBM shipments to match SK Hynix’s next year. HBM4E uses sixth-generation 10nm-class (1c) DRAM technology, enabling 32-gigabit dies with greater capacity than the previous-generation dies used in HBM4."
+    },
+    {
+      "id": "5304010",
+      "time": "2026-12-27 08:47:19",
+      "tags": [
+        "市場",
+        "焦點",
+        "原創"
+      ],
+      "text": "【精品茅臺、茅臺1935回升 青花汾20、習酒君品明顯反彈 國窖1573、青花郎重跌 白酒總價六連陰創17天新低】新浪財經“酒價內參”過去24小時收集的資料顯示，12月27日中國白酒業12大單品的終端零售均價七漲五跌，上漲酒品的數量略佔優勢，但下跌端累計跌幅略微超出，整體價盤微幅下滑。上漲端，精品茅臺上漲2元至2383元，仍處於近期相對高位，與i茅臺放量投放的定價2359元相差24元；茅臺1935小漲1元至679元，近期在680元關口下方反覆振盪；五糧液普五八代上漲1元至785元，昨日平盤後略有走升；五糧液1618上漲2元至818元，結束此前兩連陰走勢；青花汾20上漲4元至377元，反彈力度超過昨日跌幅，為今日數值漲幅最高單品；洋河夢之藍M6+小漲1元至588元，自近30天低點略有回升，尚未重返590元關口；習酒君品上漲3元至623元，過去四天三漲一跌，累計回升8元。下跌端，飛天茅臺小跌1元至1753元，繼續在1750至1760元區間窄幅振盪；國窖1573下跌4元至867元，昨天短暫回升後再度下探；古井貢古20下跌3元至505元，再度逼近過去30天最低點；青花郎下跌6元至665元，兩連陰悉數回吐前期三連陽漲幅，為今日數值跌幅最大單品；水晶劍南春下跌1元至402元，仍固守400元關口。今日白酒業12大單品的終端零售總價六連陰，六天累計下跌42元，創下17天以來新低，所幸今日跌幅明顯收窄。如果12大單品各取一瓶整體打包售賣，今日總售價為10445元，較昨日微跌1元。"
+    },
+    {
+      "id": "5303993",
+      "time": "2026-12-27 08:44:01",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【馬斯克發文回憶中國室友，獲熱烈回應】北京時間12月25日夜，美國企業家馬斯克在社交媒體上轉發一段中國好友任宇翔的採訪影片，回憶兩人31年前共同求學的往事。26日上午，任宇翔親自發文回應。1995年，馬斯克與任宇翔一起從賓夕法尼亞大學開車橫穿美國前往斯坦福大學。兩人選擇了同一所研究生院，卻走上了不同的道路。“他繼續讀書，我則中斷學業，創辦了一家網際網路公司。”馬斯克寫道。任宇翔26日回憶，兩人一路談天說地，從電動汽車、太空旅行、儲能、奈米制造，聊到世界上的各種語言。他們還參觀了聖路易斯的拱門，以及當時剛建成、行李處理系統無法正常運轉的丹佛國際機場。據此前報道，兩人在賓大讀書時是室友，也是物理實驗搭檔。任宇翔在採訪中說，大學時期的馬斯克已經有了造電動汽車、造火箭去火星的想法，常從圖書館列印厚厚一摞資料，請他幫忙研究。（第一財經）"
+    },
+    {
+      "id": "mkt:01a2b4f3-3486-7dd3-b29b-3c90612a90e4",
+      "time": "2026-12-27 08:42:46",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraqi Kataib Hezbollah says it remains on full combat alert and is exercising heightened caution and vigilance."
+    },
+    {
+      "id": "5303992",
+      "time": "2026-12-27 08:42:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "【全國大部晴朗乾燥持續 氣溫將陸續回升】今明兩天（12月27日至28日），全國大部地區晴朗天氣居多，多地空氣十分乾燥，新疆、西藏等地降雪頻繁，部分地區需注意防範強降雪。與此同時，氣溫也將陸續回升，但最低氣溫回升較慢，多地早晚時段依然寒涼。"
+    },
+    {
+      "id": "5303991",
+      "time": "2026-12-27 08:42:29",
+      "tags": [
+        "兩會"
+      ],
+      "text": "【創新藥物研發國家科技重大專項技術總師曹雪濤一行調研海思科】據海思科訊息，近日，第十四屆全國政協教科衛體委員會副主任、中國工程院院士、創新藥物研發國家科技重大專項技術總師曹雪濤一行在四川調研。調研組聚焦創新藥研發領域的熱點難點，深入海思科、成都中醫藥大學等單位，實地考察研發生產一線，與管理和科研人員深入交流，並與相關單位座談交流。在海思科（成都），調研組一行實地檢視創新藥產品，詳細瞭解相關創新藥研發進度，關切詢問臨床研究、註冊等情況，並與企業科研相關負責人深入交流。"
+    },
+    {
+      "id": "5303990",
+      "time": "2026-12-27 08:42:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "【吉林遼源1000噸綠色電制甲醇將出口歐洲】12月26日，由中國天楹遼源風光儲氫基產品一體化專案生產的首批1000噸綠色電制甲醇開啟交付，產品將出口歐洲。該專案位於吉林省遼源市，於2026年11月30日投產、下線首批產品。（新華社）"
+    },
+    {
+      "id": "mkt:01a2b4ec-8666-7dd3-b29b-36121a20b557",
+      "time": "2026-12-27 08:35:29",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "AI Revolution"
+      ],
+      "text": "【Goldman Sachs: Memory chip prices up about 300% this year, expected to fall in 2028】Goldman Sachs said strong AI data-center demand has driven global memory chip prices up about 300% this year. The increase is expected to lift PC and smartphone prices by 10% and 5%, respectively, by end-2027. As new capacity comes online, memory chip prices could fall 15% YoY in 4Q 2028, while PC prices may retreat about 3% from their 2027 peak, easing the impact on inflation."
+    },
+    {
+      "id": "5303950",
+      "time": "2026-12-27 08:33:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：美國五角大樓附近多家披薩店報告客流量較高。截至北京時間早上8時20分Freddies Beach Bar報告客流量低於平均水平。"
+    },
+    {
+      "id": "5303935",
+      "time": "2026-12-27 08:28:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國能源部長：美國總統特朗普長期以來一直明白，能源安全就是國家安全。隨著450億美元美國液化天然氣將經由比利時流入歐洲，我們為能與歐洲盟友攜手共建更加繁榮、能源更有保障的未來而感到自豪。"
+    },
+    {
+      "id": "5303890",
+      "time": "2026-12-27 08:21:06",
+      "tags": [
+        "宏觀",
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【韓股2026年盤點：上半年暴漲、下半年暴跌 年內漲幅幾乎抹平】韓國股市今年經歷前所未有的大幅波動，上半年接連創下漲幅紀錄，下半年卻急轉直下。 韓國綜合股價指數（KOSPI）一度突破9000點大關，隨後在全球主要股指中跌幅靠前，幾乎抹掉全年全部漲幅。KOSPI上半年大漲101.4%，漲幅居全球股市之首。 但進入下半年，受美伊長期衝突推高油價、加息、市場擔憂鉅額AI投資回報等因素壓制，投資者情緒轉弱，股指大幅下行。 英偉達執行長黃仁勳被曝醜聞，也令市場對這家美國晶片企業主導的AI融資體系產生疑慮。 受多重因素影響，KOSPI在11月23日盤中下探至4586.80點，12月回落至5000點附近。韓國金融主管部門下半年出臺多項舉措，遏制股市急跌、平抑劇烈波動，包括限制個股槓桿ETF交易。當局同時決定擴大股市穩定基金規模。 儘管推出上述措施，在通脹與利率上行、AI板塊投資者情緒低迷的環境下，KOSPI未能扭轉跌勢。"
+    },
+    {
+      "id": "mkt:01a2b4dd-9b58-7dd3-b29b-2d6096537e9f",
+      "time": "2026-12-27 08:19:11",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "【Israeli military revises statement on strike targeting Hezbollah chief of staff, does not confirm whether he was killed】The Israeli military said it struck a site in Lebanon’s Mount Lebanon governorate on the 26th, targeting Hezbollah military chief of staff Bilal Abu Issa, but did not say whether he was killed. An earlier statement said he had been killed. The revised statement said the strike hit his hideout based on intelligence guidance. Israeli media and international outlets later cited military sources as saying the military believed Abu Issa had been killed. He took up the post about a year ago, succeeding a predecessor killed by Israel in November 2025. Israel said it would continue acting to prevent Hezbollah from rebuilding its military capabilities."
+    },
+    {
+      "id": "mkt:01a2b4dc-b6d6-7dd3-b29b-21050485bda5",
+      "time": "2026-12-27 08:18:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "XAUUSD",
+        "Impact bullish",
+        "DAX",
+        "Impact bearish"
+      ],
+      "text": "【Russia says it struck facilities across Ukraine; Kyiv reports 74 clashes】Russia’s Defence Ministry said Russian forces resumed strikes on Ukraine after the first 48-hour holiday ceasefire ended, using land-based precision weapons and drones to target thermal power plants, substations and defence industry facilities. It also said a dry cargo ship carrying military supplies to Odesa was struck at sea and 172 Ukrainian fixed-wing drones were intercepted. Ukraine’s General Staff reported 74 clashes along the front over the past day. Ukraine’s prime minister said Russia used ballistic missiles and drones to attack heating, power and water infrastructure after the ceasefire ended, with damage or destruction reported in 10 regions."
+    },
+    {
+      "id": "mkt:01a2b4dc-4945-7dd3-b29b-1e21ad4005ed",
+      "time": "2026-12-27 08:17:44",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Israeli strikes across Gaza kill 10】Palestinian sources said Israeli forces struck the Saftawi area in northern Gaza, Shati refugee camp in western Gaza City, Nuseirat refugee camp in central Gaza, and Beit Lahia and Jabalia refugee camps in the north, causing multiple casualties. A drone strike near central Gaza City later killed one person. The strikes have killed 10 people since early morning, including a child. Israel has not commented."
+    },
+    {
+      "id": "mkt:01a2b4d6-b3c0-7dd3-b29b-1670870169c1",
+      "time": "2026-12-27 08:11:38",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "Iraq’s Kataib Hezbollah said its fighters should take no action until they receive new orders."
+    },
+    {
+      "id": "mkt:01a2b4d6-0a0a-7dd3-b29b-0c0d0f688c37",
+      "time": "2026-12-27 08:10:55",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "Chip Wars",
+        "SKHY.O",
+        "Impact bullish"
+      ],
+      "text": "SK Hynix (SKHY.O) has begun mass production of its next-generation 8-layer HBM4E chips to address shifts in customer demand."
+    },
+    {
+      "id": "5303860",
+      "time": "2026-12-27 08:06:35",
+      "tags": [
+        "市場",
+        "觀點",
+        "國際"
+      ],
+      "text": "【高盛：今年儲存晶片價格已暴漲300%，預計2028年轉跌】美國知名投行高盛最新發布報告說，今年強勁的市場需求推動全球儲存晶片價格上漲約300%，到2028年，晶片價格將迎來週期性下跌，對通脹的影響也將減弱。這份報告由高盛首席美國經濟學家大衛·梅里克團隊撰寫。梅里克團隊指出，受人工智慧資料中心的爆發式需求推動，今年全球儲存晶片價格漲幅達到約300%。漲價潮還持續向消費電子終端傳導，受儲存成本飆升推動，預計到2027年底，電腦和智慧手機價格仍將分別上漲10%和5%。2028年，隨著新增產能集中釋放，儲存晶片可能會迎來週期性下跌，其中在第四季度，晶片價格同比跌幅可能達到15%；電腦價格則有望自2027年高點回落約3%。（央視財經）"
+    },
+    {
+      "id": "5303859",
+      "time": "2026-12-27 08:05:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "SpaceX：Falcon 9從加利福尼亞州發射27顆Starlink衛星。"
+    },
+    {
+      "id": "5303858",
+      "time": "2026-12-27 08:05:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "【多隻機器人概念股近期獲得較多機構調研】華銳精密、TCL中環、威勝資訊等機器人概念股近期均獲得較多機構調研。國泰海通表示，人形機器人產業化程序加快，有望帶動精密車床、磨床及齒輪加工機床需求增長。人形機器人關節及靈巧手包含大量精密迴轉類零部件，對車削及磨削裝置需求較大。"
+    },
     {
       "id": "5303857",
       "time": "2026-12-27 08:03:47",
@@ -76911,385 +77610,6 @@
         "其他"
       ],
       "text": "【李斌回應蔚來出海：長期規劃、周密準備、保持耐心】在12月20日舉辦的NIO DAY 2026媒體溝通會上，李斌回應蔚來出海。他說，蔚來在中國主流車企裡面海外銷量佔比低，背後有很多原因。首先，蔚來只有純電產品，雖然純電在中國新車佔有率已經超過52%，但是在全球來看，純電路線還是相對早期，因此出海需要耐心。另一方面，蔚來三大品牌在各自市場定位相對高階，在全球市場需要更多時間講清楚“為什麼來自中國的高階車值得買”，這個問題比市場預期要難。需要品牌精神引起共鳴、品牌服務得到認可，需要一點點去培養。在全球市場做高階品牌，真正要跨越的東西還有很多。蔚來出海原則是：長期規劃、周密準備、保持耐心。"
-    },
-    {
-      "id": "5291923",
-      "time": "2026-12-20 10:03:30",
-      "tags": [
-        "國際"
-      ],
-      "text": "【南桑威奇群島發生5.8級地震】根據歐洲-地中海地震中心報告，當地時間12月19日23時，南大西洋南桑威奇群島發生5.8級地震，震源深度10公里。目前暫無海嘯預警報告。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a2912e-1ff0-7449-ba14-7f983b0b212d",
-      "time": "2026-12-20 10:00:48",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【International Earth System Data Exchange Center (Macao) completes first cross-border data exchange】Real-time weather data from the Hengqin-Guangdong-Macao In-Depth Cooperation Zone went live on the Macao Meteorological and Geophysical Bureau’s website and Macao Weather app on Dec. 20. The data include forecasts from the China Meteorological Administration’s mesoscale numerical weather prediction system and observation and remote-sensing data from seven Hengqin monitoring stations. With support from the China Meteorological Administration, the International Earth System Data Exchange Center (Macao) has helped establish an initial unified observation network linking Macao, Hengqin and Zhuhai, enabling more detailed weather services for cross-border travel."
-    },
-    {
-      "id": "5291922",
-      "time": "2026-12-20 10:00:27",
-      "tags": [
-        "其他"
-      ],
-      "text": "【地球系統資料國際交換中心（澳門）完成首批資料跨境交換】12月20日10時，在澳門迴歸祖國27週年之際，橫琴粵澳深度合作區的實時氣象資料在澳門特別行政區政府地球物理氣象局官方網站及手機應用程式“澳門天氣”上同步上線。此次上線的有來自中國氣象局中尺度天氣數值預報系統（CMA-MESO）的預報資料，和來自橫琴東、橫琴大橋、芒洲溼地公園、二井灣、中心溝、橫琴西及長灣隧道南等7個橫琴氣象監測站的觀測和遙感資料。在中國氣象局指導推動下，依託地球系統資料國際交換中心（澳門），澳門、橫琴與珠海初步形成觀測資料“一張網”，可以為居民跨境出行提供更精細的天氣服務。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a2912c-671c-7449-ba14-734dcaefd001",
-      "time": "2026-12-20 09:58:55",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "A magnitude 5.8 earthquake struck the South Sandwich Islands in the South Atlantic at 2300 local time on Dec. 19, at a depth of 10 km, the European-Mediterranean Seismological Centre reported. No tsunami warning has been issued."
-    },
-    {
-      "id": "5291921",
-      "time": "2026-12-20 09:58:40",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美國家庭為AI付費佔比年內翻倍 ChatGPT覆蓋率超三分之二】美國為人工智慧（AI）服務付費的家庭佔比自年初以來已翻了一倍多，其中超過三分之二的付費家庭正在使用ChatGPT。美國風險投資機構Andreessen Horowitz（簡稱a16z）釋出的一份最新報告中指出，付費消費級AI的使用正在快速增長，且仍有進一步擴張空間。 報告中引用了PNC Economics的樣本資料，顯示截至11月底，6.1%的美國家庭在為AI服務付費，是年初佔比的兩倍多。付費家庭的平均月支出已穩定在約30美元。 在整個樣本中（包括未付費家庭），每100戶家庭的月均支出略低於180美元，約為年初水平的2.5倍。 增長主要由付費家庭佔比上升驅動。報告稱，從2025年7月到2026年3月，家庭滲透率幾乎同比翻倍，之後增長略有放緩，仍保持在82.5%的可觀水平，到了今年7月，增長又開始加速。 相比之下，每戶付費家庭的年度支出增長率在最新讀數中降至約18%，此前曾接近30%的峰值。"
-    },
-    {
-      "id": "mkt:01a29127-077d-7449-ba14-6c47985f2903",
-      "time": "2026-12-20 09:53:03",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【2026 New Year film season box office tops 1.3 bln yuan】More than 70 films have opened in China’s 2026 New Year season. Box office revenue topped 1.3 bln yuan as of last night, with attendance exceeding 30 mln and screenings topping 9 mln. The release of Avengers: Doomsday in mainland China, alongside other major domestic and international titles, has driven a surge in theater traffic nationwide."
-    },
-    {
-      "id": "5291920",
-      "time": "2026-12-20 09:51:03",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【內塔尼亞胡呼籲推翻以色列新政府】當地時間12月19日晚，數千名示威者在以色列特拉維夫市中心舉行反對新政府的示威活動，其中數百人與警方發生激烈衝突。示威期間，以色列前總理、利庫德集團領導人內塔尼亞胡透過影片向聚集在市中心的示威者發表講話，號召在野陣營在議會和街頭持續抗爭以推翻新政府。當地時間今天（20日）凌晨，以色列警方透過社交媒體發表宣告說，衝突已造成29名警察不同程度受傷，另有超過20人因擾亂公共秩序被捕。 （CCTV國際時訊）"
-    },
-    {
-      "id": "5291919",
-      "time": "2026-12-20 09:50:03",
-      "tags": [
-        "國際"
-      ],
-      "text": "【普京：有外國情報機構企圖破壞俄羅斯主權和國內局勢，無論是誰試探俄羅斯的韌性，俄方都將作出相應回應】據俄媒報道，12月20日是俄羅斯安全部門工作人員的節日，普京在一段影片中致以節日祝福。普京表示，俄安全部門人員保護國家和社會不受威脅，維護國家利益與主權，守護民眾安全。“當今安全機構的工作效率和質量要有更高要求。”普京說，有外國情報機構使用多種手段（包括破壞行動、間諜活動、經濟施壓等），旨在削弱俄羅斯、破壞俄羅斯主權和國內局勢、使俄羅斯社會分裂。“無論是誰試探我們的韌性，所有這類企圖都將得到相應回應。”普京接著稱，這需要俄情報部門實力強、能在任何情況下果斷行動等。（環球網）"
-    },
-    {
-      "id": "5291918",
-      "time": "2026-12-20 09:47:11",
-      "tags": [
-        "其他"
-      ],
-      "text": "【2026電影賀歲檔票房超13億元 各地迎來觀影熱潮】今年賀歲檔有超過70部影片上映，截至昨晚，2026年賀歲檔電影票房已突破13億元，觀影人次超過三千萬、放映場次超900萬場。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a29120-5388-7449-ba14-672fe009bd68",
-      "time": "2026-12-20 09:45:43",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Market Regions",
-        "Greater China",
-        "SZSE Component",
-        "Impact bullish",
-        "CSI300"
-      ],
-      "text": "【China AI core industry seen reaching 2.1 tln yuan by 2027】China's AI core industry is forecast to reach 2.1 tln yuan by 2027, with growth shifting toward monetization and increasingly supported by domestic computing capacity, industry data and applications, CCID Consulting said. AI assistants, coding tools and embodied AI are moving from providing answers to delivering results, while Chinese AI firms are shifting overseas expansion from product exports to capabilities and ecosystems. An AI-driven storage supercycle is expected to lift China's storage industry to 640 bln yuan by 2027, CCID said."
-    },
-    {
-      "id": "mkt:01a29115-d382-7449-ba14-5f20c7224ad6",
-      "time": "2026-12-20 09:34:15",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Heilongjiang vows crackdown and accountability after Harbin government summoned】On Dec. 19, after the State Council Food Safety Office and three other agencies summoned the Harbin government over companies slaughtering and selling dying pigs, Heilongjiang called for a coordinated provincial and municipal investigation, severe punishment for illegal activity, accountability and stronger oversight to protect food safety."
-    },
-    {
-      "id": "5291917",
-      "time": "2026-12-20 09:30:18",
-      "tags": [
-        "公司"
-      ],
-      "text": "【蘋果CEO特努斯：不會急於調整戰略 iPhone的發展遠未到盡頭】自接替蒂姆 · 庫克（Tim Cook）出任蘋果 CEO 以來，約翰 · 特努斯（John Ternus）首次到訪倫敦，並在巴特西發電站內新近開業的 Apple Music Hall 接受了設計媒體 Dezeen 的專訪，採訪內容於當地時間 12 月 15 日釋出。儘管特努斯將為蘋果帶來自己的領導風格，但他強調，公司不會立即對戰略進行大刀闊斧的調整。"
-    },
-    {
-      "id": "mkt:01a2910f-ae56-7449-ba14-5620f53f0be7",
-      "time": "2026-12-20 09:27:33",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Industrial Metals",
-        "Copper",
-        "Impact bullish",
-        "AAL.L",
-        "Impact bearish"
-      ],
-      "text": "【Chile orders Anglo American copper mine to shut for 10 days】Chile’s environmental regulator ordered Anglo American’s Los Bronces copper mine to shut for 10 days after repeated leaks contaminated Santiago’s drinking water. The latest leak sent metal-rich acidic leachate into a tributary of the Mapocho River, near the capital. Anglo American blamed unusually rapid snowmelt in the Andes during El Niño, which it said strained its leak-prevention systems."
-    },
-    {
-      "id": "5291916",
-      "time": "2026-12-20 09:27:14",
-      "tags": [
-        "其他"
-      ],
-      "text": "【OpenAI 宣佈證明橢圓曲線BSD猜想中的秩相等關係】OpenAI 官方發文稱，已證明對於每一條定義在有理數域上的橢圓曲線 E，其有理點群 E (Q) 的秩等於 L 函式 L (E, s) 在 s=1 處的零點階數，從而確立了有理數域上橢圓曲線的 Birch and Swinnerton-Dyer 猜想中的秩相等關係。 BSD猜想是克雷數學研究所七大千禧年大獎難題之一。"
-    },
-    {
-      "id": "mkt:01a2910f-55ac-7449-ba14-4f335c1cbccf",
-      "time": "2026-12-20 09:27:10",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "Australia’s Department of Home Affairs has taken some online forms and portals offline as a precaution while an investigation continues."
-    },
-    {
-      "id": "mkt:01a2910f-42f1-7449-ba14-4580e3cab071",
-      "time": "2026-12-20 09:27:05",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "Australia's Department of Home Affairs is responding to a cyber incident affecting a limited number of non-core online services."
-    },
-    {
-      "id": "5291915",
-      "time": "2026-12-20 09:24:19",
-      "tags": [
-        "其他"
-      ],
-      "text": "澳大利亞內政部：作為預防措施，該部門已將一些線上表格和入口網站下線，同時調查仍在繼續。"
-    },
-    {
-      "id": "5291914",
-      "time": "2026-12-20 09:23:39",
-      "tags": [
-        "其他"
-      ],
-      "text": "澳大利亞內政部：內政部正在應對一起網路事件，該事件影響了數量有限的非核心線上服務。"
-    },
-    {
-      "id": "5291913",
-      "time": "2026-12-20 09:23:01",
-      "tags": [
-        "其他"
-      ],
-      "text": "SpaceX：SpaceX卡納維拉爾角團隊已在LC-39A的星艦發射臺對超重型助推器24完成首次推進劑加註操作。"
-    },
-    {
-      "id": "5291912",
-      "time": "2026-12-20 09:21:37",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【三星電子將在 CES 上釋出洗烘一體機 “Bespoke AI Combo” 新款】三星電子 20 日表示，將於下月在美國拉斯維加斯舉行的全球最大消費電子與 IT 展會 CES 2027 上，推出可在家中輕鬆護理高檔及功能性衣物的洗烘一體機新品。新品搭載 “特別護理” 程式，可輕鬆護理難以在家洗滌、烘乾的材質及功能性衣物。使用專用洗滌劑的 “特別護理” 程式由 “家庭溼洗程式” 和 “戶外防水護理程式” 組成。三星電子 DA 事業部副社長文鍾承表示：“2027 款‘Bespoke AI Combo’連在家難以處理的衣物也能輕鬆護理”，“我們將持續推出差異化的人工智慧（AI）家電創新，細緻化解消費者的洗滌煩惱。”"
-    },
-    {
-      "id": "mkt:01a29109-2522-7449-ba14-394f6b327f60",
-      "time": "2026-12-20 09:20:24",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "China EV Leaders",
-        "Market Regions",
-        "Greater China",
-        "NIO.N",
-        "Impact bullish"
-      ],
-      "text": "【Nio has built 10,113 battery swap and charging stations across China】Nio said it has built 10,113 battery swap and charging stations across China, including 4,413 swap stations and 5,700 charging stations with 33,308 charging piles. Its stations have completed more than 130 million battery swaps."
-    },
-    {
-      "id": "5291911",
-      "time": "2026-12-20 09:18:05",
-      "tags": [
-        "公司"
-      ],
-      "text": "【智利勒令英美資源集團旗下銅礦停產10天】英美資源集團旗下位於智利的Los Bronces銅礦在接連發生洩漏事故、導致首都聖地亞哥飲用水受到汙染後，被勒令停產10天。智利環境監管機構SMA週六表示，位於聖地亞哥附近山區的Los Bronces銅礦最新發生的洩漏事故導致含有大量金屬的酸性浸出液流入馬波喬河的一條支流。英美資源將這些事故歸咎於厄爾尼諾天氣現象期間安第斯山脈積雪異常迅速地融化，給其防洩漏系統帶來了壓力。"
-    },
-    {
-      "id": "5291910",
-      "time": "2026-12-20 09:12:15",
-      "tags": [
-        "公司"
-      ],
-      "text": "【胖東來許昌生活廣場店延遲至2027年2月22日關閉】胖東來商貿集團有限公司12月20日公告，由於科技廣場專案增加廣場地面工程，開業時間推後，原計劃2026年12月底關閉生活廣場，現延遲至2027年2月22日關閉。"
-    },
-    {
-      "id": "mkt:01a290fd-c94d-7449-ba14-35bb5e13595e",
-      "time": "2026-12-20 09:08:00",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Navigation warning: Live-fire exercises in South China Sea】China’s Zhuhai Maritime Safety Administration warned that live-fire exercises will be held in parts of the South China Sea from 0800 to 1700 on Dec. 22 and 24. Vessels are prohibited from entering the area."
-    },
-    {
-      "id": "5291909",
-      "time": "2026-12-20 09:07:32",
-      "tags": [
-        "其他"
-      ],
-      "text": "【航行警告：南海海域實彈射擊】據中國海事局網站訊息，珠海海事局釋出航行警告，12月22日和24日每天8時至17時，南海部分海域進行實彈射擊，禁止駛入。"
-    },
-    {
-      "id": "5291908",
-      "time": "2026-12-20 09:07:23",
-      "tags": [
-        "公司"
-      ],
-      "text": "【機構：中國AI核心產業規模將達2.1萬億元】賽迪顧問預計，2027年，中國人工智慧核心產業規模將達到2.1萬億元左右，增長的來源發生置換。白潤軒預計，增速最快的板塊集中在大模型服務、智慧體應用與具身智慧整機及服務，三者在核心產業結構中的佔比合計接近一半，具身智慧整機及服務從樣機進入批次出貨。其中大模型服務佔24%、行業軟體與解決方案佔20%、智慧體應用佔12%、具身智慧整機及服務佔10%。產業向頭部集中也在加快。白潤軒表示，預計2027年，通用大模型市場將形成寡頭主導的格局，缺乏場景支撐的模型公司轉向行業模型或退出市場，中間層模型公司成建制退出或被併購的情況預計將首次出現。"
-    },
-    {
-      "id": "5291907",
-      "time": "2026-12-20 09:05:24",
-      "tags": [
-        "國際"
-      ],
-      "text": "【趙龍郭寧寧會見烏茲別克代表團一行】據福建日報，12月19日，福建省委書記趙龍、代省長郭寧寧在福州會見烏茲別克外交部長賽義多夫、錫爾河州州長卡迪羅夫率領的代表團一行。趙龍說，我們願與烏茲別克地方一道，鞏固發展傳統友誼，建立健全交流機制，進一步加強經貿、友城、人文、教育、旅遊等領域合作，為中烏友好大樹根深葉茂、生機勃勃作出積極貢獻。會見後，福建省與錫爾河州簽署了建立友好省州關係意向書。"
-    },
-    {
-      "id": "5291906",
-      "time": "2026-12-20 09:00:59",
-      "tags": [
-        "國際"
-      ],
-      "text": "【白俄羅斯總理：2026年白經濟承壓前行】白俄羅斯總理圖爾欽18日說，儘管面臨多重壓力，2026年白經濟執行仍取得不錯成績。圖爾欽當天在第七屆白俄羅斯全國人民大會第三次會議上介紹《2026-2030年白俄羅斯共和國社會經濟發展規劃》2026年執行情況時說，2026年白經濟主要面臨國家債務償付進入高峰期、部分產業遭受制裁、出口產品物流受阻和全球經濟放緩等四方面挑戰。圖爾欽說，即使在這樣的條件下，白俄羅斯全年國內生產總值（GDP）預計將達約1110億美元，總投資規模將超過200億美元，符合2026年既定目標；銀行業對經濟發展的金融支援力度持續加大，今年前11個月，銀行投資性融資規模突破80億白盧布（約合26.30億美元），較2025年同期增長近0.5倍；貨物和服務貿易出口額預計將增長近12%，達585億美元。（新華社）"
-    },
-    {
-      "id": "5291905",
-      "time": "2026-12-20 09:00:45",
-      "tags": [
-        "其他"
-      ],
-      "text": "蔚來：截至今日，蔚來全國建成10,113座充換電站，其中換電站4,413座，充電站5,700座、充電樁33,308根，累計提供超1.3億次換電。"
-    },
-    {
-      "id": "mkt:01a290f7-2134-7449-ba14-2d56ebde482b",
-      "time": "2026-12-20 09:00:44",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "【Belarus economy performs well despite pressures in 2026, prime minister says】Belarusian Prime Minister Alexander Turchin said the economy performed well in 2026 despite a peak in sovereign debt repayments, sanctions on some industries, export logistics disruptions and a global slowdown. GDP is expected to reach about $111 bln and total investment to exceed $20 bln, in line with targets. Banks provided more than 8 bln Belarusian rubles ($2.63 bln) in investment financing in the first 11 months, up nearly 50% from a year earlier. Exports of goods and services are forecast to rise nearly 12% to $58.5 bln."
-    },
-    {
-      "id": "5291904",
-      "time": "2026-12-20 08:59:17",
-      "tags": [
-        "市場"
-      ],
-      "text": "【戰火持續物價飆漲 蘇丹民眾生計艱難】2023年4月爆發的蘇丹武裝衝突已經持續了3年多的時間，該國經濟遭受嚴重衝擊，生活物資供應緊張。與此同時，該國本幣蘇丹鎊持續走弱，通脹壓力不斷加大，推動食品、燃油等商品價格接連上漲，民眾生活日益艱難。蘇丹經濟學家 霍賈利：蘇丹經濟本來就比較脆弱，戰爭所需的鉅額開支更是給國家財政帶來了沉重壓力。與此同時，武裝衝突還嚴重削弱了蘇丹的出口能力，導致蘇丹的外匯收入大幅減少。此外，蘇丹本幣蘇丹鎊持續貶值也是推動蘇丹物價上漲的重要因素。衝突爆發前，蘇丹鎊兌美元匯率為560比1。如今，蘇丹國家銀行公佈的官方匯率已跌至5800蘇丹鎊兌1美元，但這一匯率實際上也與真實市場完全割裂。在蘇丹各大主要商業銀行，蘇丹鎊兌美元的掛牌匯率為8000比1，在平行市場上更是達到了12000比1。本幣大幅貶值，進一步推高了進口商品以及各類生活物資的售價。（央視新聞）"
-    },
-    {
-      "id": "5291903",
-      "time": "2026-12-20 08:47:31",
-      "tags": [
-        "市場"
-      ],
-      "text": "【古井貢古20強力反彈 五糧液兩大單品齊升茅臺系價穩 青花郎、洋河夢之藍M6+連續重跌 白酒總價小幅回升】新浪財經“酒價內參”過去24小時收集的資料顯示，12月20日中國白酒業12大單品的終端零售均價五漲五跌二平，漲跌酒品數量相當，上漲端的累計漲幅略超下跌端，整體價盤止跌小漲。上漲端，茅臺1935的零售均價小漲1元至680元，兩連陽重返680元一線；五糧液普五八代上漲3元至784元，三連陽累計攀升12元，悉數收復前期兩連陰失地；五糧液1618大漲5元至821元，收復前期兩連陰失地並新有斬獲；古井貢古20大漲11元至516元，反彈力度遠超前一日跌幅，為今日數值漲幅最高單品；習酒君品小漲1元至621元，昨天重跌後略有回升。下跌端，飛天茅臺小跌1元至1757元，昨日平盤後小幅回撥，過去20餘日其價格始終維持在1750-1760元區間；青花汾20下跌2元至376元，短暫平盤整理後再度下探；國窖1573下跌4元至861元，前一日漲幅悉數回吐，退守860元一線；洋河夢之藍M6+下跌5元至590元，兩連陰累計損失12元，退守590元一線；青花郎重跌6元至675元，連續兩天累計下挫12元，前期四連長陽漲幅回吐近半，淪為今日數值跌幅最高單品。持平方面，精品茅臺零售均價維持在2380元，與i茅臺2359元的放量供應定價差距仍為21元；水晶劍南春持平於403元，繼續固守400元關口之上。今日白酒業12大單品的終端零售總價自3天以來低點小幅回升，儘管青花郎、洋河夢之藍M6+延續跌勢，國窖1573亦有明顯回落，但古井貢古20強力反彈，五糧液兩大單品雙雙走高，茅臺系產品價格穩定，助力整體價盤擺脫昨日跌勢。如果12大單品各取一瓶整體打包售賣，今日總售價為10464元，較昨日上漲3元。"
-    },
-    {
-      "id": "mkt:01a290e8-b7c4-7449-ba14-2520eae9c564",
-      "time": "2026-12-20 08:44:59",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "China EV Leaders",
-        "1211.HK",
-        "Impact bullish"
-      ],
-      "text": "BYD's Ti7 (Fangchengbao Tai 7) will launch in Australia in mid-February next year, Li Yunfei said. Global sales are nearing 400,000 units."
-    },
-    {
-      "id": "5291902",
-      "time": "2026-12-20 08:44:38",
-      "tags": [
-        "其他"
-      ],
-      "text": "【正牌官網也會藏“毒”？國家安全部提示】國家安全部微信公眾號發文，近日，有攻擊者利用網站最佳化平臺Optimizely的漏洞，向BBC、CNN、滙豐銀行、Zoom、宜家等178個機構的官網注入了惡意程式碼。這些網站的伺服器並未被攻破，但惡意指令碼卻隨著網站正常呼叫的第三方服務，進入了使用者的瀏覽器。鏈上交易記錄顯示，攻擊者的錢包已收到多筆加密貨幣，而有多少銀行卡號和登入憑據流向攻擊者的伺服器，目前仍不得而知。此次被波及的178個機構覆蓋金融、科技、零售、傳媒、航空、醫療等行業，相關網站的訪問者遍佈全球。使用者只是像往常一樣開啟網頁、複製地址、填寫表單，財產和資訊就可能在不知不覺中被“順走”。"
-    },
-    {
-      "id": "5291901",
-      "time": "2026-12-20 08:37:57",
-      "tags": [
-        "其他"
-      ],
-      "text": "比亞迪李雲飛：比亞迪 Ti7 （方程豹鈦7） 將於明年 2 月中旬在澳洲上市。目前Ti7全球銷量接近40萬臺。"
-    },
-    {
-      "id": "5291900",
-      "time": "2026-12-20 08:34:52",
-      "tags": [
-        "其他"
-      ],
-      "text": "沙特領導的聯軍：胡塞武裝散佈的有關聯軍發出學校撤離警告並開始襲擊學校的說法均屬虛假指控。"
-    },
-    {
-      "id": "5291899",
-      "time": "2026-12-20 08:27:01",
-      "tags": [
-        "其他"
-      ],
-      "text": "【湖北省終止低溫雨雪冰凍災害四級應急響應】當前，湖北省低溫雨雪冰凍災害天氣基本結束，根據《湖北省低溫雨雪冰凍災害應急預案》，湖北省防辦和省防減救災辦決定於12月20日8時終止低溫雨雪冰凍災害四級應急響應。響應終止後，各地各部門要嚴格落實省委、省政府工作要求，有序平穩轉段進入正常工作狀態。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a290d8-2f3e-7449-ba14-18789bb92de4",
-      "time": "2026-12-20 08:26:56",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "The Saudi-led coalition said Houthi claims that it issued warnings to evacuate schools and began attacking them were false."
-    },
-    {
-      "id": "5291898",
-      "time": "2026-12-20 08:20:09",
-      "tags": [
-        "市場"
-      ],
-      "text": "【金價有望漲至5000美元】據知名貴金屬資訊網站Kitco News當地時間12月17日報道，全球資管巨頭道富投資管理（下稱道富）黃金策略主管阿卡什·多希在接受採訪時表示，儘管2026年金價表現令人失望，但黃金仍處於長期牛市之中，支撐其歷史性上漲的基本面驅動因素基本保持完好。多希預計，明年年初的幾個月內，金價將在每盎司3500美元至4000美元出頭的區間內震盪。不過，道富認為，金價在2027年下半年升至4500美元至5000美元區間的機率為65%。 “總體而言，我們認為2027年黃金的上行空間仍明顯大於下行風險，但全年走勢可能會呈現上、下半年截然不同的格局。”他表示。（中新經緯）"
-    },
-    {
-      "id": "mkt:01a290c7-fd3d-7449-ba14-136e61bf55d3",
-      "time": "2026-12-20 08:09:14",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "Britain’s Torness nuclear plant Unit 2 has returned to the grid after an outage, National Grid data showed."
-    },
-    {
-      "id": "5291897",
-      "time": "2026-12-20 08:08:46",
-      "tags": [
-        "公司"
-      ],
-      "text": "【近一週76只個股獲機構調研 機器人概念股、千億市值AI硬體龍頭均獲調研】近一週（12月12日至18日），有76只個股獲機構調研，其中20股獲得10家及以上機構調研。東微半導獲調研的機構數量最多，有68家機構參與調研，包括23家證券公司、16家基金、5家保險機構等。海倫哲、歐克科技、億道資訊等機器人概念股近期均獲得機構調研。值得一提的是，天孚通訊、滬電股份、深南電路等3只千億市值AI硬體龍頭近期均獲得機構調研。"
-    },
-    {
-      "id": "5291896",
-      "time": "2026-12-20 08:08:39",
-      "tags": [
-        "其他"
-      ],
-      "text": "【復仇者聯盟5票房破7億】據燈塔專業版實時資料，截至12月20日0時0分，影片《復仇者聯盟5》票房突破7億。"
     }
   ]
 }
