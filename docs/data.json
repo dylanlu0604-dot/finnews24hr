@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-27 10:45:32",
-  "count": 8746,
+  "updated": "2026-12-27 10:49:17",
+  "count": 8745,
   "items": [
+    {
+      "id": "mkt:01a2b565-ec63-7dd3-b29c-229a7b949601",
+      "time": "2026-12-27 10:48:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Extreme heat kills 13 in Bolivia, president says】Bolivian President Rodrigo Paz said extreme heat in southern Tarija department has killed 13 people. Temperatures in Villamontes have topped 40°C in recent days, reaching 44.2°C. Flooding in northern La Paz department has killed nine people and affected nearly 2,000 households; the department was declared a disaster zone. Bolivia’s weather agency warned of rising river levels and flood risk in nine departments through Jan. 4, 2027."
+    },
+    {
+      "id": "5304422",
+      "time": "2026-12-27 10:47:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "【兩黨議員警告特朗普：對古巴採取軍事行動或違憲】美國兩黨國會議員紛紛提醒特朗普政府，不要針對古巴實施潛在軍事行動，稱未經國會批准採取這類行動可能違反憲法。 肯塔基州共和黨參議員蘭德·保羅週六在X平臺發文：“能不能不要再開啟一場新戰爭？我們當中有些人還在努力結束上一場戰爭。” 即將卸任的路易斯安那州共和黨參議員比爾·卡西迪在聖誕節當天發帖稱：“除非美國面臨迫在眉睫的威脅，否則對古巴發起先發制人的打擊必須得到國會批准。目前沒有任何證據能夠證明古巴對美國構成重大國家安全風險。” 候任民主黨參議員阿卜杜勒·埃爾-賽義德週六表示：“軍事行動毫無必要、缺乏正當理由，而且屬於非法行為。” 他補充道：“和伊朗一事一樣，政府沒有向公眾給出任何合乎邏輯的開戰理由。宣戰權屬於國會，而不是行政當局。”"
+    },
+    {
+      "id": "5304421",
+      "time": "2026-12-27 10:45:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國地質調查局：菲律賓薩蘭加尼以東115公里處發生5.1級地震。"
+    },
     {
       "id": "mkt:01a2b55c-ed66-7dd3-b29c-1f6deb0f40b3",
       "time": "2026-12-27 10:38:15",
@@ -77575,44 +77601,6 @@
         "Greater China"
       ],
       "text": "【Kubuqi Desert renewable power export project commissioned to supply Beijing-Tianjin-Hebei】The 4-GW power export project for the Kubuqi Desert renewable energy base in Ordos was commissioned on the morning of the 20th. A key supporting project for the West Inner Mongolia-Tianjin South ultra-high-voltage link, it will deliver 14 bln kWh of clean electricity annually to the Beijing-Tianjin-Hebei region and cut CO2 emissions by 4.4 mln tonnes. The 279-km project cost 1.94 bln yuan and began construction on Dec. 8, 2025."
-    },
-    {
-      "id": "5291935",
-      "time": "2026-12-20 10:48:44",
-      "tags": [
-        "其他"
-      ],
-      "text": "約旦國家電視臺：約旦處決了致命教堂襲擊事件的肇事者。"
-    },
-    {
-      "id": "mkt:01a29159-fd9d-7449-ba14-ca0710ee1e79",
-      "time": "2026-12-20 10:48:43",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "Market Regions",
-        "Greater China",
-        "CSI300",
-        "Impact bullish",
-        "Hang Seng Index"
-      ],
-      "text": "【Han Wenxiu: China’s 2027 fiscal policy to step up support in both scale and effectiveness】China will implement a more proactive and effective fiscal policy in 2027, Han Wenxiu, deputy director of the Central Financial and Economic Affairs Commission’s office, said. The policy will maintain necessary spending, appropriately set the deficit ratio and debt levels, expand expenditure and support key areas, while improving fund-use efficiency to boost growth, mitigate risks and safeguard basic livelihoods."
-    },
-    {
-      "id": "5291934",
-      "time": "2026-12-20 10:47:16",
-      "tags": [
-        "其他"
-      ],
-      "text": "【韓文秀：2027年財政政策要從量和質兩方面更好發力】第18屆中國經濟年會（2026—2027）今天在北京舉辦。中央財辦分管日常工作的副主任、中央農辦主任韓文秀在年會上表示，2027年，我國將實施更加積極有效的財政政策，要從量和質兩方面更好發力。韓文秀表示，財政政策既要更加積極，又要更加有效，意味著財政政策要從量和質兩方面更好發力：一方面要保持必要的財政支出強度，合理安排財政赤字率和債務規模，合理增加財政支出規模，加強對重點領域的支援。另一方面要提高財政政策效果，把錢花在刀刃上，提高資金使用效率和效益，增強財政政策對經濟增長的撬動、風險化解的支撐和基本民生的保障。（央視新聞）"
-    },
-    {
-      "id": "5291933",
-      "time": "2026-12-20 10:45:40",
-      "tags": [
-        "其他"
-      ],
-      "text": "【受低溫天氣影響，江西部分高速公路實行交通管制】12月20日訊息，記者從江西交通應急指揮中心瞭解到，受低溫天氣影響，20日江西省境內部分高速公路收費站入口封閉，部分高速路段實行交通管制。以下高速公路收費站入口封閉：G0321德上高速祁婺段清華、龍騰、沱川；S20彭湖高速彭澤；S30永武高速巾口、武寧、梅棠、雲居山、澧溪；S32修平高速修水北、修水西、渣津、大橋；S36宜豐聯絡線雙峰。以下高速公路路段實行交通管制：G0321德上高速德上段K1166至K1168（海口停車區至德興東樞紐區間2座橋樑，雙向）。（央視新聞）"
     }
   ]
 }

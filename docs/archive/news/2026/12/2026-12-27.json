@@ -1,7 +1,33 @@
 {
   "date": "2026-12-27",
-  "count": 244,
+  "count": 247,
   "items": [
+    {
+      "id": "mkt:01a2b565-ec63-7dd3-b29c-229a7b949601",
+      "time": "2026-12-27 10:48:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Extreme heat kills 13 in Bolivia, president says】Bolivian President Rodrigo Paz said extreme heat in southern Tarija department has killed 13 people. Temperatures in Villamontes have topped 40°C in recent days, reaching 44.2°C. Flooding in northern La Paz department has killed nine people and affected nearly 2,000 households; the department was declared a disaster zone. Bolivia’s weather agency warned of rising river levels and flood risk in nine departments through Jan. 4, 2027."
+    },
+    {
+      "id": "5304422",
+      "time": "2026-12-27 10:47:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "【兩黨議員警告特朗普：對古巴採取軍事行動或違憲】美國兩黨國會議員紛紛提醒特朗普政府，不要針對古巴實施潛在軍事行動，稱未經國會批准採取這類行動可能違反憲法。 肯塔基州共和黨參議員蘭德·保羅週六在X平臺發文：“能不能不要再開啟一場新戰爭？我們當中有些人還在努力結束上一場戰爭。” 即將卸任的路易斯安那州共和黨參議員比爾·卡西迪在聖誕節當天發帖稱：“除非美國面臨迫在眉睫的威脅，否則對古巴發起先發制人的打擊必須得到國會批准。目前沒有任何證據能夠證明古巴對美國構成重大國家安全風險。” 候任民主黨參議員阿卜杜勒·埃爾-賽義德週六表示：“軍事行動毫無必要、缺乏正當理由，而且屬於非法行為。” 他補充道：“和伊朗一事一樣，政府沒有向公眾給出任何合乎邏輯的開戰理由。宣戰權屬於國會，而不是行政當局。”"
+    },
+    {
+      "id": "5304421",
+      "time": "2026-12-27 10:45:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國地質調查局：菲律賓薩蘭加尼以東115公里處發生5.1級地震。"
+    },
     {
       "id": "mkt:01a2b55c-ed66-7dd3-b29c-1f6deb0f40b3",
       "time": "2026-12-27 10:38:15",
