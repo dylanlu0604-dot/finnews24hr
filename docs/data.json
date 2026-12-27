@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-27 23:53:41",
-  "count": 8649,
+  "updated": "2026-12-27 23:57:31",
+  "count": 8650,
   "items": [
+    {
+      "id": "5304704",
+      "time": "2026-12-27 23:56:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "【奈及利亞發生踩踏事故 已致12人死亡】當地時間12月26日晚，奈及利亞東南部埃邦伊州一社群發生踩踏事故，已造成12人死亡、20人仍在醫院接受救治，另有6名倖存者已出院。（央視新聞）"
+    },
+    {
+      "id": "5304703",
+      "time": "2026-12-27 23:54:14",
+      "tags": [
+        "公司"
+      ],
+      "text": "微軟CEO納德拉：應當建立獨立於人工智慧模型之外的控制機制。"
+    },
     {
       "id": "5304702",
       "time": "2026-12-27 23:52:23",
@@ -76617,14 +76633,6 @@
         "其他"
       ],
       "text": "【廈門市釋出大風黃色預警訊號】廈門市氣象臺2026年12月20日22時20分繼續釋出大風黃色預警訊號：預計未來12小時我市及沿海東北風持續較大，廈門內海、各大橋最大可達5～6級、陣風7～8級，廈門外海、高海拔山區最大可達6～7級、陣風8～9級，崇武到東山沿海最大可達7～8級、陣風9級。請注意防範大風對海上航運、輪渡航線、濱海活動、工地施工、高空作業等的影響。當前大風預警訊號狀態：黃色（全市）。"
-    },
-    {
-      "id": "mkt:01a2942a-a940-7449-ba19-365ab681810b",
-      "time": "2026-12-20 23:55:53",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Two killed in car explosions west of Tehran; suspected targeted killing】Two people were killed when two cars exploded in Malard County, west of Tehran, on the 20th, state media reported. The victims were the head of a private technology company and his driver. Preliminary findings point to a suspected targeted killing, TASNIM NEWS reported, citing security concerns. Iran’s judiciary has ordered an investigation; no official agency has commented on the cause or nature of the blasts."
     }
   ]
 }
