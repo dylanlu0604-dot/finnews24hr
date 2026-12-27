@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-27 10:19:32",
-  "count": 8749,
+  "updated": "2026-12-27 10:23:15",
+  "count": 8747,
   "items": [
+    {
+      "id": "5304390",
+      "time": "2026-12-27 10:21:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "【經濟日報：AI跑得快，影視業不必慌】過去兩年，影片生成的基本操作是：給一句提示詞，生成一段影片，不過要想修改，只能推倒重來。GPT-6.3換了一條路，寫程式碼去操作相關專業軟體，自己搭場景、調燈光、計算物理運動，再渲染成片，全程不需要呼叫任何外部影片生成介面。變化的關鍵不是畫面精度的又一次提升，而是AI直接走進了生產環節。不過，AI跑得快，影視業不必跟著慌，因為再先進的技術也難替代文化創意。《黑神話：悟空》打動人的不只是精美畫面，更是把陝北說書、山西古建、佛教文化融進一個可玩的遊戲世界；《哪吒》系列成功靠的也不只是幾千個特效鏡頭，還有對傳統神話的現代轉譯，對命運偏見、自我認同和親情友情的當代表達。對文化產品而言，創意始終是核心競爭力。"
+    },
+    {
+      "id": "mkt:01a2b54c-b5ba-7dd3-b29c-0edbd27f054f",
+      "time": "2026-12-27 10:20:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China's Supreme People's Court issues guiding cases on trademark registration and protection】China's Supreme People's Court issued its 50th batch of guiding cases on Dec. 27, addressing disputes over trademark registration and protection to clarify adjudication rules and ensure consistent application of the law."
+    },
+    {
+      "id": "mkt:01a2b54c-3204-7dd3-b29c-042d125b2c98",
+      "time": "2026-12-27 10:19:58",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China holds national conference on talent in industry and IT sectors】China’s national conference on talent in industry and information technology was held in Beijing on Dec. 26. The meeting called for aligning talent development with industrial priorities, strengthening strategic talent pools, reforming talent evaluation and mobility, and expanding international talent exchange. It also called for boosting training at universities affiliated with the Ministry of Industry and Information Technology, including through a new round of Double First-Class development, to address urgent skills gaps and develop top innovative talent."
+    },
     {
       "id": "5304379",
       "time": "2026-12-27 10:18:59",
@@ -77612,51 +77640,6 @@
         "美聯儲"
       ],
       "text": "【美聯儲“三號人物”再次放鷹】12月19日，紐約聯邦儲備銀行行長約翰·威廉姆斯表示，推動美國高通脹的力量正在發生變化，這意味著美聯儲需要採取更加緊縮的貨幣政策立場。"
-    },
-    {
-      "id": "mkt:01a29142-2d7d-7449-ba14-9d19e07d10ee",
-      "time": "2026-12-20 10:22:42",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. Secretary of State Rubio: This G20 summit may be the most important meeting of world leaders in history."
-    },
-    {
-      "id": "5291928",
-      "time": "2026-12-20 10:21:03",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國國務卿魯比奧：關於黎巴嫩的未來，我們已在那裡做了大量工作。我們希望以色列與黎巴嫩之間實現持久和平。今年我們在這一方面取得了切實進展，但仍有更多工作要做。"
-    },
-    {
-      "id": "5291927",
-      "time": "2026-12-20 10:20:56",
-      "tags": [
-        "其他"
-      ],
-      "text": "【受降雪影響 安徽29條水上客運航線全部關停】記者從安徽省地方海事管理服務中心瞭解到，受降雪影響，安徽全省29條水路客運航線已於昨天全部關停，部分港口、船閘也臨時關停。今天（12月20日）降雪仍在持續，安徽省水路客運通航條件還不具備，目前還有131個港口，11座船閘關停。安徽各地水運部門及時開展形勢研判，加強預警叫應和資訊推送，安排專人對客運航線、港口作業、船閘執行“關停撤轉”情況進行抽查，並嚴格落實24小時值班值守。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a29140-7c6b-7449-ba14-91bf02b0a882",
-      "time": "2026-12-20 10:20:51",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. Secretary of State Rubio said the United States hopes to secure lasting peace between Israel and Lebanon, citing substantial progress this year while noting more work remains."
-    },
-    {
-      "id": "mkt:01a2913f-b03d-7449-ba14-8e8de8bb6262",
-      "time": "2026-12-20 10:19:59",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish",
-        "Brent"
-      ],
-      "text": "Rubio: Good news: The Strait of Hormuz is operating at about 80% capacity; the only oil not being exported is Iranian oil, thanks to President Trump and the U.S. military."
     }
   ]
 }

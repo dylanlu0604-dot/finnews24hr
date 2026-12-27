@@ -1,7 +1,35 @@
 {
   "date": "2026-12-27",
-  "count": 232,
+  "count": 235,
   "items": [
+    {
+      "id": "5304390",
+      "time": "2026-12-27 10:21:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "【經濟日報：AI跑得快，影視業不必慌】過去兩年，影片生成的基本操作是：給一句提示詞，生成一段影片，不過要想修改，只能推倒重來。GPT-6.3換了一條路，寫程式碼去操作相關專業軟體，自己搭場景、調燈光、計算物理運動，再渲染成片，全程不需要呼叫任何外部影片生成介面。變化的關鍵不是畫面精度的又一次提升，而是AI直接走進了生產環節。不過，AI跑得快，影視業不必跟著慌，因為再先進的技術也難替代文化創意。《黑神話：悟空》打動人的不只是精美畫面，更是把陝北說書、山西古建、佛教文化融進一個可玩的遊戲世界；《哪吒》系列成功靠的也不只是幾千個特效鏡頭，還有對傳統神話的現代轉譯，對命運偏見、自我認同和親情友情的當代表達。對文化產品而言，創意始終是核心競爭力。"
+    },
+    {
+      "id": "mkt:01a2b54c-b5ba-7dd3-b29c-0edbd27f054f",
+      "time": "2026-12-27 10:20:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China's Supreme People's Court issues guiding cases on trademark registration and protection】China's Supreme People's Court issued its 50th batch of guiding cases on Dec. 27, addressing disputes over trademark registration and protection to clarify adjudication rules and ensure consistent application of the law."
+    },
+    {
+      "id": "mkt:01a2b54c-3204-7dd3-b29c-042d125b2c98",
+      "time": "2026-12-27 10:19:58",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China holds national conference on talent in industry and IT sectors】China’s national conference on talent in industry and information technology was held in Beijing on Dec. 26. The meeting called for aligning talent development with industrial priorities, strengthening strategic talent pools, reforming talent evaluation and mobility, and expanding international talent exchange. It also called for boosting training at universities affiliated with the Ministry of Industry and Information Technology, including through a new round of Double First-Class development, to address urgent skills gaps and develop top innovative talent."
+    },
     {
       "id": "5304379",
       "time": "2026-12-27 10:18:59",
