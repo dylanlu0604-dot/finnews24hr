@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-27 16:50:19",
-  "count": 8737,
+  "updated": "2026-12-27 16:54:08",
+  "count": 8736,
   "items": [
+    {
+      "id": "5304587",
+      "time": "2026-12-27 16:51:18",
+      "tags": [
+        "公司"
+      ],
+      "text": "【恆瑞醫藥：12月25日回購30.5萬股A股 用於員工持股計劃】恆瑞醫藥公告稱，2026年12月25日公司透過上海證券交易所回購A股股份305,000股，回購價格區間為43.21元/股至43.52元/股，支付總金額為1321.29萬元，所購股份擬全部持作庫存股，用於A股員工持股計劃。本次回購股份佔回購前已發行股份（不含庫存股）的比例為0.005%。截至2026年12月25日，公司已發行股份（不含庫存股）為6,374,868,488股，庫存股為4,133,786股，已發行股份總數為6,379,002,274股。"
+    },
     {
       "id": "5304586",
       "time": "2026-12-27 16:48:28",
@@ -77468,27 +77476,6 @@
         "Important"
       ],
       "text": "【Democrats seek limits on Iran military action as $1.15 trillion defense bill fails Senate vote】The U.S. Senate on Sunday failed to advance a $1.15 trillion defense policy bill in a procedural vote, leaving its chances of passage this year close to nil. The motion to move the National Defense Authorization Act (NDAA) to the next stage failed 56-42, short of the 60 votes required. The bill has faced repeated setbacks since its release earlier this month, including three defeats in the House. With no further Senate sessions scheduled, Congress may break its 65-year streak of passing an annual NDAA. Days of talks between the Trump administration and the Senate failed to produce agreement. Democrats had sought provisions restricting U.S. military action against Iran, but the demand was not included."
-    },
-    {
-      "id": "mkt:01a292a7-0510-7449-ba16-b9e18fdf3026",
-      "time": "2026-12-20 16:52:28",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "300750.SZ"
-      ],
-      "text": "【China launches first dedicated train carrying lithium batteries in standard containers】CATL said a dedicated train carrying its lithium batteries departed Ningde inland port on Dec. 20. The 20 containers will travel by rail to Xiamen before continuing by sea to Germany, marking the first full-train shipment of lithium batteries in standard containers using rail-sea intermodal transport."
-    },
-    {
-      "id": "mkt:01a292a6-1e06-7449-ba16-b0588bdef7a7",
-      "time": "2026-12-20 16:51:29",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Heilongjiang escalates probe into Harbin firms accused of slaughtering and selling critically ill pigs】Heilongjiang’s provincial government has escalated its investigation into Harbin firms accused of slaughtering and selling critically ill pigs. Police have taken 60 people into criminal custody, prosecutors have approved 15 arrests, and the provincial discipline inspection commission has opened an investigation, placing five people under supervisory detention."
     }
   ]
 }
