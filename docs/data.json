@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-28 08:31:43",
-  "count": 8596,
+  "updated": "2026-12-28 08:35:25",
+  "count": 8594,
   "items": [
+    {
+      "id": "5305200",
+      "time": "2026-12-28 08:33:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "【日本文部科學大臣因醜聞辭職】日本文部科學大臣關芳弘今天（12月28日）向首相高市早苗提交辭呈。（CCTV國際時訊）"
+    },
+    {
+      "id": "5305198",
+      "time": "2026-12-28 08:32:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本文部科學大臣關芳弘稱，首相高市早苗已接受其辭呈。"
+    },
     {
       "id": "5305191",
       "time": "2026-12-28 08:30:53",
@@ -76049,45 +76065,6 @@
         "美聯儲"
       ],
       "text": "【特朗普：希望解僱美聯儲理事庫克】12月21日路透社報道，特朗普表示，他希望解僱美聯儲理事庫克。白宮經濟顧問哈西特表示，在本週稍早舉行白宮聽證會後，白宮將很快準備一份有關美聯儲理事庫克的報告，供特朗普審閱，並補充稱，總統將決定下一步行動。"
-    },
-    {
-      "id": "5293195",
-      "time": "2026-12-21 08:34:42",
-      "tags": [
-        "公司",
-        "觀點"
-      ],
-      "text": "【訊息稱布拉德·雅各布斯與CKX即將達成15億美元私募協議】據知情人士透露，億萬富翁布拉德·雅各布斯（Brad Jacobs）與路易斯安那州土地及礦權公司CKX Lands Inc.即將達成一項協議，計劃從投資者處籌集約15億美元。雅各布斯此前已同意接管該公司。知情人士稱，該交易最早可能在本月宣佈。此次融資將作為雅各布斯上月同意領投CKX 10億美元投資的補充。他計劃利用該公司收購併整合某個尚未確定行業的業務。知情人士透露，根據該協議，投資者將以每股9.14美元的有效價格購買JXO Inc.的股票和認股權證。JXO將成為CKX的母公司。由於涉及私人資訊，這些知情人士要求匿名。知情人士稱，預期參與投資的包括喬治·索羅斯（George Soros）的家族辦公室、HRTG Partners、摩根士丹利投資管理公司（Morgan Stanley Investment Management）、盧卡·法拉利（Luca Ferrari）的家族辦公室、MFN Partners、Orbis、Fanatics創始人邁克爾·G·魯賓（Michael G Rubin）的家族辦公室以及土耳其的薩班哲（Sabancı）家族。"
-    },
-    {
-      "id": "mkt:01a29604-00a8-7ccf-8612-950d45745f8e",
-      "time": "2026-12-21 08:32:54",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【CITIC Securities sees listed banks' net interest margins narrowing about 4 bps in 2027】Policy rates may be adjusted in 2027, but symmetric changes to lending and deposit rates and tighter deposit-rate self-regulation are expected to keep banks' operating rate environment broadly stable. Factoring in lending and deposit yields, as well as investment and interbank business, CITIC Securities forecasts listed banks' net interest margins will narrow by about 4 bps, supporting stable earnings."
-    },
-    {
-      "id": "mkt:01a29603-b3f7-7ccf-8612-8a788ca94cce",
-      "time": "2026-12-21 08:32:34",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "Chip Wars",
-        "Nasdaq100",
-        "Impact bullish"
-      ],
-      "text": "【South Korean official says SK seeks additional $44 bln in U.S. chip investment】A South Korean government official told reporters on Dec. 19 that SK is seeking an additional $44 bln in U.S. semiconductor investment, while Samsung has announced plans for an additional $133 bln. The official gave no further details on SK’s investment plans."
-    },
-    {
-      "id": "5293194",
-      "time": "2026-12-21 08:32:22",
-      "tags": [
-        "觀點"
-      ],
-      "text": "【中信證券：預計2027年上市銀行淨息差降幅在4bps左右】中信證券研報指出，2027年，雖政策利率調整預計存在空間，但考慮存貸兩端對稱方式、存款自律約束推進等因素，料銀行業經營的利率條件變化總體溫和。結合存貸收付息率以及投資與同業業務變化，預計2027年上市銀行淨息差降幅在4bps左右，延續平穩執行態勢，為銀行業績穩定打下堅實基礎。"
     }
   ]
 }
