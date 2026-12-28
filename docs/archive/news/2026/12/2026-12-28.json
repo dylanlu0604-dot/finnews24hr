@@ -1,7 +1,124 @@
 {
   "date": "2026-12-28",
-  "count": 1063,
+  "count": 1077,
   "items": [
+    {
+      "id": "mkt:01a2bcc7-b13c-7dd3-b2a9-4776e50be6cb",
+      "time": "2026-12-28 21:12:12",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "【Optical transceiver prices rise? Industry sources cite persistent component shortages】Reports say component shortages have driven some vendors to raise prices by 10% for 800G optical modules and 25%-30% for 1.6T products, though industry and market sources say increases are not broad-based. Multiple vendors confirmed higher prices for 800G spot products; urgent channel orders command premiums that vary by customer. Sources cite tight upstream supply, particularly digital signal processors (DSPs), and rising downstream demand. Suppliers are prioritizing deliveries to major customers, pushing up urgent-order prices. Despite some cloud providers’ capex cuts, optical-module demand continues to grow; with domestic demand expected to accelerate in 2027, 800G prices are on an upward trend."
+    },
+    {
+      "id": "5306906",
+      "time": "2026-12-28 21:11:28",
+      "tags": [
+        "公司"
+      ],
+      "text": "【直真科技：穩健、分批投入推進算力能力建設】直真科技(003007)12月28日回應算力資產投入節奏的問題時表示，公司於11月25日披露了購置IT裝置及零配件等資產的公告，擬投入10億元，該事項已經公司董事會、股東會審議透過。後續公司將圍繞“算力服務+OSS服務”雙輪驅動戰略，結合市場需求、訂單情況及資金狀況，採取穩健、分批的投入節奏推進算力能力建設，穩步擴大算力規模並提升資產使用效率。"
+    },
+    {
+      "id": "mkt:01a2bcc6-cfab-7dd3-b2a9-383762514081",
+      "time": "2026-12-28 21:11:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Senate Democratic leader Schumer: Trump will face a very different Senate starting Jan. 3 next year."
+    },
+    {
+      "id": "5306905",
+      "time": "2026-12-28 21:11:14",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【遵義—吉安天然氣管道工程開工建設】記者從國家管網集團獲悉，國家“十五五”油氣管道重點專案遵義—吉安天然氣管道工程日前在湖南省懷化市中方縣開工建設，該專案將連通中衛—貴陽天然氣管道、西氣東輸二線、西氣東輸三線等多條主幹管道，構建天然氣輸送新通道，提升“全國一張網”的資源調配與應急保障能力。(新華社)"
+    },
+    {
+      "id": "5306904",
+      "time": "2026-12-28 21:11:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "舒默：特朗普將於1月3日開始面對一個截然不同的參議院。"
+    },
+    {
+      "id": "5306903",
+      "time": "2026-12-28 21:10:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "舒默：總統職位並非隨意發動戰爭的許可證。"
+    },
+    {
+      "id": "mkt:01a2bcc6-5595-7dd3-b2a9-37fa9306ae2c",
+      "time": "2026-12-28 21:10:43",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "U.S. Senate Democratic Leader Schumer: Trump gave no explanation before launching the strikes."
+    },
+    {
+      "id": "mkt:01a2bcc6-2eec-7dd3-b2a9-29056e217f81",
+      "time": "2026-12-28 21:10:33",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Senate Democratic Leader Chuck Schumer: Trump did not seek my input or consult Congress beforehand."
+    },
+    {
+      "id": "mkt:01a2bcc5-ea44-7dd3-b2a9-26057e9d3f9d",
+      "time": "2026-12-28 21:10:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Senate Democratic Leader Schumer: President Trump has provided no evidence justifying strikes on Cuba."
+    },
+    {
+      "id": "5306902",
+      "time": "2026-12-28 21:10:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "美國參議院民主黨領袖舒默：我和國會均未獲諮詢。"
+    },
+    {
+      "id": "5306901",
+      "time": "2026-12-28 21:09:55",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "舒默：特朗普沒有拿出證據來證明打擊古巴的合理性。"
+    },
+    {
+      "id": "mkt:01a2bcc4-d635-7dd3-b2a9-1b6082b9adfe",
+      "time": "2026-12-28 21:09:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "President Trump said Cuba had told Secretary of State Rubio it wanted peace."
+    },
+    {
+      "id": "5306900",
+      "time": "2026-12-28 21:08:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普稱魯比奧與古巴方面進行了交談。"
+    },
+    {
+      "id": "5306899",
+      "time": "2026-12-28 21:08:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普說，古巴人告訴魯比奧他們想要和平。"
+    },
     {
       "id": "mkt:01a2bcc4-65bb-7dd3-b2a9-17d086caf1d7",
       "time": "2026-12-28 21:08:37",
