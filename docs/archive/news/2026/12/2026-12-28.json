@@ -1,7 +1,51 @@
 {
   "date": "2026-12-28",
-  "count": 573,
+  "count": 578,
   "items": [
+    {
+      "id": "mkt:01a2bac4-cd20-7dd3-b29e-c2e97e57b02d",
+      "time": "2026-12-28 11:49:49",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Chengdu AI industry value reaches 195 bln yuan in Jan-Nov, up 39.3% YoY】Chengdu has attracted more than 160 key embodied AI companies and over 60 real-world training sites for humanoid robots and embodied AI. Five leading firms — Unitree, Zhiyuan, UBTECH, Galaxy General and Stardust Intelligence — established operations in the city this year. The city’s AI industry comprised 1,290 companies. Industrial robot output rose 25.1% YoY in 1H."
+    },
+    {
+      "id": "5305774",
+      "time": "2026-12-28 11:48:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "泰達電將為新的擴張計劃新增2,400個工作崗位。"
+    },
+    {
+      "id": "5305773",
+      "time": "2026-12-28 11:48:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "【泰國政府：泰達電計劃投資136億泰銖擴大生產規模】據泰國政府方面訊息，泰國電子製造巨頭泰達電（Delta Electronics Thailand）計劃投資136億泰銖，進一步擴大在泰生產規模。"
+    },
+    {
+      "id": "5305772",
+      "time": "2026-12-28 11:47:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "【加拿大呼籲就古巴局勢達成外交解決方案 】加拿大外交部長阿南德27日發表宣告，呼籲有關各方尊重國際法，推動就古巴局勢達成外交解決方案。宣告說，加拿大將繼續做古巴人民的堅定朋友。各方應尊重國家主權和國際法，保障古巴人民人權，並將保護平民和民用基礎設施放在首位。宣告表示，加方願與古巴政府繼續進行公開坦誠對話，共同推進必要的改革。宣告還敦促加拿大公民避免前往古巴的一切非必要旅行。"
+    },
+    {
+      "id": "5305771",
+      "time": "2026-12-28 11:47:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "【成都1—11月人工智慧產業規模達1950億元 同比增長39.3%】12月28日，成都發布官微訊息，今年，宇樹、智元、優必選、銀河通用、星動紀元五傢俱身智慧頭部企業完成在成都佈局，成都現已集聚具身智慧重點企業160餘戶，落地人形機器人與具身智慧實景實訓場景60餘個。1—11月，成都人工智慧產業規模達1950億元，同比增長39.3%，集聚企業1290家。上半年，全市工業機器人產量同比增長25.1%。"
+    },
     {
       "id": "5305770",
       "time": "2026-12-28 11:45:43",
