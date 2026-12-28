@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-28 12:39:36",
-  "count": 8706,
+  "updated": "2026-12-28 12:43:19",
+  "count": 8710,
   "items": [
+    {
+      "id": "mkt:01a2baf5-7839-7dd3-b29f-3f14c0ce742e",
+      "time": "2026-12-28 12:42:58",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Global cyberattack wave spreads to China's financial sector, hitting direct bank-corporate links first】Leading Chinese financial software providers Yonyou and Kingdee issued risk alerts on Dec. 24 and 25, citing warnings from financial regulators and multiple banks and urging clients using direct bank-corporate links to enable a second approval through online banking. Informed sources said attackers breached Kingdee's interface with a joint-stock bank, with corporate losses exceeding 10 mln yuan in total. Separately, reports said hackers using AI tools recently targeted settlement accounts connected to direct bank-corporate links at more than 50 third-party payment firms, with funds worth several hundred thousand yuan stolen from some corporate accounts. Industry sources described the incidents as AI-driven cyberattacks, with risks concentrated in corporate accounts. Major state-owned and joint-stock banks have warned clients to strengthen payment reviews. Some financial software providers have advised temporarily disabling direct-link payments, and many companies have done so, according to a corporate treasury manager."
+    },
+    {
+      "id": "5305834",
+      "time": "2026-12-28 12:40:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "【受人工智慧相關需求推動，泰國11月工廠產出超預期】在人工智慧（AI）相關投資蓬勃發展的強勁推動下，泰國11月製造業產出漲幅超出經濟學家預期。 泰國工業經濟辦公室（OIE）資料顯示，11月製造業產出同比增長 7.66%（預期為增長3.78%），10月資料修正為同比增長0.79%。 6位受訪經濟學家的預期區間為增長0.60%至6.80%。 工業經濟辦公室主任威拉蓬（Weeraphong Iamjaroenchai）在週一的新聞釋出會上表示，電子機械及零部件的產量超出了預期。 威拉蓬預計，受中東緊張局勢及全球利率走高拖累，2027年製造業生產指數（MPI）將增長 2%–2.8%。"
+    },
+    {
+      "id": "5305833",
+      "time": "2026-12-28 12:39:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國家電投集團在新疆成立南疆產業發展公司】企查查APP顯示，近日，國電投南疆（新疆）產業發展有限公司成立，經營範圍包含非金屬礦物製品製造；新興能源技術研發；石墨及碳素製品銷售；發電技術服務等。企查查股權穿透顯示，該公司由國家電力投資集團有限公司旗下國家電投集團新疆能源化工有限責任公司全資持股。"
+    },
+    {
+      "id": "5305832",
+      "time": "2026-12-28 12:39:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "【累計運送旅客超3.2億人次 數說雲南高鐵開通運營這十年】今天（28日），雲南高鐵開通運營滿10週年。自2016年12月28日，代表雲南高鐵開行的滬昆高鐵、雲桂鐵路運營以來，雲南鐵路路網布局日益完善，旅客運輸量質齊升，累計運送旅客超3.2億人次。10年來，雲南高速鐵路營業里程由開通之初的620公里增至1212公里，日均開行動車組由44列增至580列。除滬昆高鐵、南昆客專外，雲南還相繼開通了彌矇、昆楚大鐵路等高速鐵路，帶動滇西地區接入全國高鐵網。"
+    },
     {
       "id": "5305831",
       "time": "2026-12-28 12:35:50",
