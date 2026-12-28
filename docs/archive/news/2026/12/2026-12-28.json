@@ -1,7 +1,112 @@
 {
   "date": "2026-12-28",
-  "count": 1102,
+  "count": 1113,
   "items": [
+    {
+      "id": "5306924",
+      "time": "2026-12-28 21:30:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普在社交媒體上釋出了有關即將召開的新聞釋出會的訊息，特朗普：（美東時間）9:30在海湖莊園就古巴問題舉行新聞釋出會。"
+    },
+    {
+      "id": "5306923",
+      "time": "2026-12-28 21:30:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度呼籲各方保持克制，透過外交途徑解決所有問題。"
+    },
+    {
+      "id": "5306922",
+      "time": "2026-12-28 21:30:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度對有關美國打擊古巴的報道表示嚴重關切。"
+    },
+    {
+      "id": "5306921",
+      "time": "2026-12-28 21:30:08",
+      "tags": [
+        "資料",
+        "國際"
+      ],
+      "text": "美國11月先期商品貿易帳 -1627億美元，預期-1480億美元，前值由-1495億美元修正為-1497億美元。美國11月批發庫存月率 0.2%，前值由1.00%修正為1.1%。"
+    },
+    {
+      "id": "mkt:01a2bcd8-122a-7dd3-b2a9-df16fdff6ac3",
+      "time": "2026-12-28 21:30:06",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "U.S. November wholesale inventories rose 0.2% MoM; the prior reading was revised up to 1.1% from 1.0%."
+    },
+    {
+      "id": "mkt:01a2bcd8-10d5-7dd3-b2a9-d11a90c6fc7d",
+      "time": "2026-12-28 21:30:05",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy",
+        "DXY",
+        "Impact bearish"
+      ],
+      "text": "The U.S. advance goods trade deficit widened to $162.7 bln in November, versus expectations of $148.0 bln. The prior reading was revised to $149.7 bln from $149.5 bln."
+    },
+    {
+      "id": "mkt:01a2bcd8-035e-7dd3-b2a9-caef495ba6ed",
+      "time": "2026-12-28 21:30:02",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump will hold a news conference on Cuba at Mar-a-Lago at 9:30 p.m. (2230 Beijing time)."
+    },
+    {
+      "id": "mkt:01a2bcd7-fb2f-7dd3-b2a9-c2295181e541",
+      "time": "2026-12-28 21:30:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Wholesale Inventories (MoM) (Nov) | actual 0.2% | previous 1.00%"
+    },
+    {
+      "id": "mkt:01a2bcd7-fa19-7dd3-b2a9-be3558fd76b2",
+      "time": "2026-12-28 21:30:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Advance goods trade balance (Nov) | actual -162700000000B | consensus -148000000000B | previous -149500000000B"
+    },
+    {
+      "id": "5306920",
+      "time": "2026-12-28 21:29:49",
+      "tags": [
+        "公司"
+      ],
+      "text": "【報道：SK海力士擬明年推出sHBM樣品 把記憶體直接疊在GPU上】據12月28日報道，SK海力士近期將其3D堆疊DRAM命名為“sHBM”，目標是明年推出樣品。公司已為位於忠清北道清州的P&T6封裝工廠訂購裝置，用於驗證sHBM效能。"
+    },
+    {
+      "id": "mkt:01a2bcd7-1211-7dd3-b2a9-b19cd22cb85d",
+      "time": "2026-12-28 21:29:00",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "Market Regions",
+        "Japan & APAC",
+        "000660.KS",
+        "Impact bullish"
+      ],
+      "text": "【Report: SK Hynix plans sHBM samples next year, stacking memory directly on GPUs】SK Hynix has named its 3D-stacked DRAM sHBM and aims to produce samples next year, the Korea Economic Daily reported on Dec. 28, citing industry sources. The company has ordered equipment for its P&T6 packaging plant in Cheongju, North Chungcheong Province, to test sHBM performance."
+    },
     {
       "id": "mkt:01a2bcd4-487f-7dd3-b2a9-ad8fe3f7a4ec",
       "time": "2026-12-28 21:25:58",
