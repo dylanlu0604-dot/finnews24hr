@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-29 07:32:19",
-  "count": 8411,
+  "updated": "2026-12-29 07:36:01",
+  "count": 8410,
   "items": [
+    {
+      "id": "mkt:01a2bf00-71fc-7dd3-b2b3-c3fa35b714a4",
+      "time": "2026-12-29 07:33:26",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "CENTCOM: U.S. forces destroyed an Iranian unmanned surface vessel on Dec. 28 suspected of attempting to lay mines in the Strait of Hormuz."
+    },
+    {
+      "id": "5307467",
+      "time": "2026-12-29 07:32:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國中央司令部：摧毀一架伊朗海上無人機，該無人機涉嫌試圖在霍爾木茲海峽佈設水雷。"
+    },
+    {
+      "id": "5307466",
+      "time": "2026-12-29 07:32:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國中央司令部部隊於12月28日擊落了一架伊朗海上無人機。"
+    },
+    {
+      "id": "5307465",
+      "time": "2026-12-29 07:31:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國：中央司令部部隊擊落一架伊朗海上無人機。"
+    },
     {
       "id": "5307464",
       "time": "2026-12-29 07:30:54",
@@ -33,6 +68,15 @@
         "MKT News"
       ],
       "text": "Democratic Rep. Jim Himes, set to become chairman of the House Intelligence Committee, said Secretary of State Marco Rubio deliberately stressed that an imminent threat was not the standard for the president to attack a country, knowing no such threat existed there. Himes said Rubio also had a heated exchange with several lawmakers who argued the Constitution was clear on the matter."
+    },
+    {
+      "id": "5307461",
+      "time": "2026-12-29 07:28:42",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【場內溢價高企，14只QDII基金同日臨停“降溫”】12月28日，博時納斯達克100ETF（QDII）、富國納斯達克100ETF（QDII）在早盤開市前釋出溢價風險提示及停牌公告。記者梳理基金公告發現，12月26日至12月28日早盤開市前，全市場有19只場內交易的QDII基金因二級市場溢價釋出風險提示，其中，14只QDII基金在12月28日開市起至當日10時30分停牌“降溫”。 此次釋出溢價風險提示的QDII基金以納斯達克、標普相關的ETF為主，溢價走高也與近期的國外市場走勢密切相關。同花順iFinD資料顯示，標普500指數、納斯達克指數在11月均出現大幅回撤，盤中最低分別觸及6882.66點、22513.01點，12月24日收盤時已漲至7430.93點、25187.15點，漲幅分別為7.97%、11.88%。（經濟參考報）"
     },
     {
       "id": "5307460",
@@ -74028,59 +74072,6 @@
         "國際"
       ],
       "text": "【中金：預計美聯儲將維持鷹派指引，同時保持政策靈活性】中金指出，當前美聯儲的鷹派立場引發市場對重蹈2018年過度緊縮覆轍的擔憂。中金認為，當前美國經濟呈現出高增長、高通脹、低就業的特徵，與2018年存在明顯差異。AI資本開支為經濟增長提供了更強支撐，持續高於目標的通脹也使加息更具必要性。不過，本輪通脹更多源於供給衝擊和行業供需矛盾，勞動力市場與房地產市場並未過熱，持續加息可能加劇經濟分化，未必是最佳選項。預計，美聯儲將維持鷹派指引，同時保持政策靈活性。鷹派指引本身具有緊縮作用，越是可信，未來實際需要兌現的加息次數反而可能越少。近期美元走強、大宗商品價格回落及通脹資料降溫，均是積極跡象。中期來看，考慮到本輪通脹的結構性特徵及沃什的改革主張，縮表可能是更合適的緊縮工具。"
-    },
-    {
-      "id": "em:qqyh_mlc:202612223960680039",
-      "time": "2026-12-22 07:36:00",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "【中金：預計美聯儲將維持鷹派指引，同時保持政策靈活性】中金指出，當前美聯儲的鷹派立場引發市場對重蹈2018年過度緊縮覆轍的擔憂。中金認為，當前美國經濟呈現出高增長、高通脹、低就業的特徵，與2018年存在明顯差異。"
-    },
-    {
-      "id": "5295182",
-      "time": "2026-12-22 07:35:09",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【騰龍：已收到索尼撤回收購提案的通知】日本光學鏡頭製造商騰龍（Tamron）釋出公告稱，已收到索尼集團撤回其全面收購提案的通知。此前，索尼於2026年7月底向騰龍提交了無約束力收購提案，擬將其納為全資子公司（市場傳聞交易估值約2000億日元）。隨著索尼正式撤回要約，這筆歷時近五個月的潛在併購案正式告吹。"
-    },
-    {
-      "id": "5295181",
-      "time": "2026-12-22 07:35:02",
-      "tags": [
-        "其他"
-      ],
-      "text": "【今年前11個月 浦東新區進出口總值首次突破3萬億元】據上海海關統計，今年前11個月，上海浦東新區外貿進出口總值歷史首次突破3萬億元，達3.13萬億元，同比增長24.9%，船舶、積體電路、新能源汽車等高階製造產品出口均實現兩位數高速增長。打造社會主義現代化建設引領區六年來，浦東新區累計實現外貿進出口總值16.13萬億元。（央視新聞）"
-    },
-    {
-      "id": "5295180",
-      "time": "2026-12-22 07:34:42",
-      "tags": [
-        "觀點"
-      ],
-      "text": "【華泰證券電子板塊2027年度展望：AI技術創新潮起，國產自主可控加速】華泰證券電子板塊2027年度展望認為，2027年AI推理需求延續擴張，算力產業鏈在需求增長與供給約束共同作用下呈現結構性分化，高階環節量價齊升與國產晶片替代提速構成核心看點。看好三條主線：AI鏈方向，全球雲廠商資本開支維持高增，BIS新規驅動國產AI晶片加速替代，超節點互聯、HBM、高階PCB與被動元件有望進入放量和漲價週期；自主可控方向，裝置與製造環節延續高景氣，先進封裝進入盈利兌現期；AI端側方向，儲存漲價壓力緩解，AI手機、AI PC與新興智慧終端迭代有望推動SoC及消費電子需求邊際修復。"
-    },
-    {
-      "id": "5295179",
-      "time": "2026-12-22 07:34:38",
-      "tags": [
-        "公司"
-      ],
-      "text": "騰龍（Tamron）釋出公告稱，已收到索尼集團撤回收購要約的通知。"
-    },
-    {
-      "id": "mkt:01a29af3-980c-7ccf-8624-c6d0b9afef7b",
-      "time": "2026-12-22 07:33:04",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bullish",
-        "Brent"
-      ],
-      "text": "【Iranian foreign ministry spokesman says Strait of Hormuz tensions will escalate further】Iranian Foreign Ministry spokesman Baghaei said on the 21st that the U.S. was spending heavily to create the illusion of normality, but Iran expects tensions in the Strait of Hormuz to escalate further. He said Iran would respond decisively to any attack on Pickaxe Mountain or any other part of Iran. Citing a statement by the Atomic Energy Organization of Iran, Baghaei said there were no nuclear facilities in the Pickaxe Mountain area and that events there were unrelated to other countries."
     }
   ]
 }
