@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-29 07:02:50",
-  "count": 8407,
+  "updated": "2026-12-29 07:06:29",
+  "count": 8406,
   "items": [
+    {
+      "id": "5307423",
+      "time": "2026-12-29 07:04:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "【墨西哥、巴西與加拿大表示願為古巴對話提供便利】當地時間12月28日，墨西哥、巴西與加拿大三國外長髮表聯合宣告，表示三國已準備好在聯合國的支援下，與地區及國際夥伴一道，為推動古巴局勢相關對話提供支援與便利。三國在宣告中敦促各方保持克制、推動局勢降級，重申尊重古巴主權與領土完整，並承諾向古巴民眾提供緊急人道主義援助。"
+    },
     {
       "id": "5307421",
       "time": "2026-12-29 07:00:10",
@@ -74022,23 +74030,6 @@
         "Impact bearish"
       ],
       "text": "【Iran says it attacked U.S. base in Kuwait】Iran’s Islamic Revolutionary Guard Corps said it launched missiles in retaliation for U.S. military operations in Jask, targeting Patriot missile defenses at Kuwait’s Ali Al Salem Air Base."
-    },
-    {
-      "id": "5295143",
-      "time": "2026-12-22 07:05:42",
-      "tags": [
-        "國際"
-      ],
-      "text": "翰森製藥：阿美替尼獲歐盟委員會批准，可在歐盟上市。"
-    },
-    {
-      "id": "5295142",
-      "time": "2026-12-22 07:04:34",
-      "tags": [
-        "焦點",
-        "國際"
-      ],
-      "text": "市場訊息：伊朗革命衛隊航空航天部隊發起導彈回擊，針對美軍在賈斯克的入侵行動，打擊目標為科威特阿里・薩利姆空軍基地的愛國者防空系統。 伊朗伊斯蘭革命衛隊公關部門釋出相關宣告。"
     }
   ]
 }
