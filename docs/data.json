@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-29 06:58:46",
+  "updated": "2026-12-29 07:02:50",
   "count": 8407,
   "items": [
+    {
+      "id": "5307421",
+      "time": "2026-12-29 07:00:10",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "Flex分拆公司Axiom Solutions將納入標普500指數。"
+    },
+    {
+      "id": "5307420",
+      "time": "2026-12-29 07:00:07",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "WTI原油突破81美元/桶，日內漲0.22%。"
+    },
     {
       "id": "5307419",
       "time": "2026-12-29 06:57:46",
@@ -74021,23 +74039,6 @@
         "國際"
       ],
       "text": "市場訊息：伊朗革命衛隊航空航天部隊發起導彈回擊，針對美軍在賈斯克的入侵行動，打擊目標為科威特阿里・薩利姆空軍基地的愛國者防空系統。 伊朗伊斯蘭革命衛隊公關部門釋出相關宣告。"
-    },
-    {
-      "id": "mkt:01a29ad7-7045-7ccf-8624-99abfec77066",
-      "time": "2026-12-22 07:02:19",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【U.S. approves potential $12 billion sale of missile-warning and satellite communications systems to Saudi Arabia】The U.S. State Department said on Monday it had approved a potential $12 billion sale to Saudi Arabia of ballistic missile early-warning and satellite communications systems and related equipment. It notified Congress on Dec. 18; the main contractors will be selected through a competitive U.S. government procurement process."
-    },
-    {
-      "id": "5295141",
-      "time": "2026-12-22 07:01:10",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "紐約期銀突破43美元/盎司，日內跌0.08%。"
     }
   ]
 }
