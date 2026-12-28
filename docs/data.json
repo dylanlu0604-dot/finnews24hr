@@ -1,7 +1,91 @@
 {
-  "updated": "2026-12-28 12:02:13",
-  "count": 8662,
+  "updated": "2026-12-28 12:05:57",
+  "count": 8669,
   "items": [
+    {
+      "id": "mkt:01a2bad3-1ab4-7dd3-b29e-f8f3fa11c68a",
+      "time": "2026-12-28 12:05:26",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "TASS: Lavrov says Russia will not agree to a permanent ceasefire."
+    },
+    {
+      "id": "5305800",
+      "time": "2026-12-28 12:05:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯外長拉夫羅夫向塔斯社表示，俄羅斯不會同意永久停火。"
+    },
+    {
+      "id": "mkt:01a2bad2-9b68-7dd3-b29e-f32bba4104fc",
+      "time": "2026-12-28 12:04:53",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "Star Stocks",
+        "Xiaomi",
+        "Hang Seng Index",
+        "Impact bearish",
+        "1810.HK",
+        "0981.HK"
+      ],
+      "text": "【Hong Kong stocks: HSI falls 1.04% at midday after opening lower; Xiaomi, SMIC down nearly 5%】Hong Kong stocks opened lower and extended losses in morning trade. The HSI fell 1.04% by midday and the Hang Seng Tech Index dropped 2.49%. Tech stocks broadly weakened, with Xiaomi and SMIC down nearly 5% and Zhipu losing more than 8%. Auto stocks also fell: XPeng and SERES dropped more than 4%, while BYD, Chery and Geely fell more than 3%. Shipping and port stocks gained, with Qingdao Port up nearly 5%, Singamas up 4.55%, and Qinhuangdao Port and COSCO SHIPPING Ports up more than 3%."
+    },
+    {
+      "id": "mkt:01a2bad1-f6c2-7dd3-b29e-efa0f850b8cc",
+      "time": "2026-12-28 12:04:11",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Greater China",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "【Shuibei’s Year of the Goat gold jewelry flies off shelves as prices fall 35% from this year’s peak】Gold jewelry prices at domestic Chinese brands are down about 35% from this year’s peak, drawing shoppers to Shenzhen’s Shuibei market ahead of New Year and Lunar New Year. A roughly 23-gram plain gold ring that cost more than 32,000 yuan at its peak now sells for just over 21,000 yuan, merchants said. Wedding and gift-buying demand is also lifting sales; some merchants said Year of the Goat zodiac pendants are selling 20%-30% more than last month."
+    },
+    {
+      "id": "5305799",
+      "time": "2026-12-28 12:04:00",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【麥科奧特：XTL6001中國體重管理II期臨床完成首例入組】陝西麥科奧特醫藥科技股份有限公司（股份代號：02335）釋出自願性公告稱，集團自主研發的候選藥物XTL6001在中國用於肥胖或超重體重管理的II期臨床研究，近日已成功完成首例試驗參與者入組，標誌著該臨床研究正式邁入實質性執行階段。該II期臨床試驗為隨機、雙盲、安慰劑和陽性對照研究，計劃招募約160名試驗參與者。XTL6001是集團的關鍵產品之一，已在中美均獲得新藥臨床研究批准，為GLP-1R/GCGR/MasR三重靶點激動劑，目前正開發用於體重管理、蛋白尿性CKD及MASH。"
+    },
+    {
+      "id": "5305798",
+      "time": "2026-12-28 12:03:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗總統稱仍保障物資供應 】伊朗總統佩澤希齊揚12月27日表示，儘管伊朗遭到外部封鎖以及針對能源基礎設施的襲擊，伊朗政府仍按時發放工資和補貼、保障物資供應，伊朗財政支付未出現延誤。"
+    },
+    {
+      "id": "5305797",
+      "time": "2026-12-28 12:03:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "麥科奧特（02335.HK）：XTL6001中國體重管理II期臨床完成首例入組。"
+    },
+    {
+      "id": "mkt:01a2bad0-18bd-7dd3-b29e-e51e8dce52ff",
+      "time": "2026-12-28 12:02:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Sputnik: Russia’s permanent representative in Vienna, Mikhail Ulyanov, said Iran should not be blamed for the impasse in nuclear talks."
+    },
     {
       "id": "mkt:01a2bacf-5c5f-7dd3-b29e-d939f4f461b8",
       "time": "2026-12-28 12:01:21",
@@ -76451,15 +76535,6 @@
         "國際"
       ],
       "text": "日本11月粗鋼產量同比下降0.1%。"
-    },
-    {
-      "id": "em:jjsj_zgsj:202612213960108924",
-      "time": "2026-12-21 12:03:25",
-      "tags": [
-        "經濟數據",
-        "中國"
-      ],
-      "text": "【12月21日午間新聞精選】1、截至午間收盤，滬指漲0.35%，深證成指漲1.3%，創業板指漲1.65%。2、港股午間收盤，恒生指數漲0.88%，恒生科技指數漲2.86%。"
     }
   ]
 }
