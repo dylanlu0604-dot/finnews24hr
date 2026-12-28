@@ -1,7 +1,37 @@
 {
   "date": "2026-12-28",
-  "count": 621,
+  "count": 624,
   "items": [
+    {
+      "id": "mkt:01a2badd-2427-7dd3-b29f-095ae7caaba5",
+      "time": "2026-12-28 12:16:24",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Emerging Markets",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "【India gold price slump raises risks in $100 bln gold-backed loan market】India’s roughly $100 bln gold-backed loan market faces rising repayment pressure as gold prices retreat sharply from their January record, eroding collateral values. Millions of borrowers have been asked to provide additional funds or partially repay loans, while some lenders have begun auctioning pledged gold, the Financial Times reported. Reserve Bank of India data show bank gold loans rose 73% YoY to 5.85 tln rupees through October, while lending by non-bank financial institutions climbed 59.5% to 3.85 tln rupees. Nomura said delinquencies are rising, with NBFC loans overdue by 31-90 days increasing to 3.9% from 1.2%. The Reserve Bank of India had eased loan-to-value limits, allowing small loans of up to 85% of gold value, but also changed repayment calculations, adding pressure on some borrowers."
+    },
+    {
+      "id": "5305812",
+      "time": "2026-12-28 12:15:56",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【大摩：下調中國中免目標價至47港元 維持“與大市同步”評級】摩根士丹利釋出研報稱，將中國中免港股目標價由66港元下調至47港元，維持“與大市同步”評級。該行預期，中國中免在海南及機場的擴張，將部分抵消2027年充滿挑戰的宏觀環境。中等收入消費者可能對高階消費保持謹慎，該行預測2026年第四季收入及營業利潤分別年減10%及34%。"
+    },
+    {
+      "id": "5305811",
+      "time": "2026-12-28 12:14:11",
+      "tags": [
+        "公司"
+      ],
+      "text": "【博苑新材(擬向城投控股提供1億元委託貸款】博苑新材釋出公告，公司擬在確保日常經營資金需求和資金安全的前提下，利用暫時閒置的自有資金，透過委託山東壽光農村商業銀行股份有限公司向壽光市城投控股集團有限公司(簡稱“城投控股”)提供1億元委託貸款，委託貸款期限為自實際發放之日起12個月，用途為補充流動資金，年利率6%。壽光市城市建設投資開發有限公司(簡稱“壽光城投”)為城投控股就本次委託貸款提供連帶責任保證。"
+    },
     {
       "id": "5305810",
       "time": "2026-12-28 12:12:21",
