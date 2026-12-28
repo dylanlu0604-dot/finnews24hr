@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-28 08:39:05",
-  "count": 8591,
+  "updated": "2026-12-28 08:42:43",
+  "count": 8584,
   "items": [
+    {
+      "id": "5305224",
+      "time": "2026-12-28 08:41:00",
+      "tags": [
+        "公司"
+      ],
+      "text": "【賈國龍旗下“天邊羊多”首店停業，開業僅四個多月】賈國龍旗下“天邊”系列第二個獨立品牌“天邊羊多”全國首店已暫停營業。對此，記者向內蒙古西貝餐飲集團有限公司求證並詢問暫停原因，截至發稿，暫未獲得回應。記者在大眾點評平臺看到，“天邊羊多”北京豐科萬達店當前狀態已顯示為“暫停營業”。多位接近西貝的相關人士向記者確認，該門店已於12月21日正式停止運營，後續是重啟、調整後換牌或是徹底撤店，目前尚無最終定論。“天邊羊多”全國首店於2026年8月7日開業。（每日經濟新聞）"
+    },
     {
       "id": "5305200",
       "time": "2026-12-28 08:33:55",
@@ -75967,79 +75975,6 @@
         "其他"
       ],
       "text": "新加坡內政部長：新加坡準備在必要時修改晶片相關法律。"
-    },
-    {
-      "id": "5293203",
-      "time": "2026-12-21 08:42:36",
-      "tags": [
-        "國際"
-      ],
-      "text": "【早期貿易資料顯示韓國出口保持韌性 全球晶片需求未見放緩跡象】韓國出口12月初保持強勁勢頭，全球對人工智慧(AI)的需求繼續提振半導體出口，貿易熱潮在臨近年底之際未見放緩跡象。海關部門週一公佈的資料顯示，經工作日差異調整後，12月前20天的出口同比增長95.4%。11月同期增幅為95.2%。  未經調整的出口增長83.5%，進口增長27.8%，貿易順差為288億美元。出口額達到789億美元，而11月前20天的出口額為774億美元。半導體仍然是主要驅動力，晶片出口同比飆升237.3%，達到390億美元。計算機出口增長382.2%，石油產品出口增長36.1%，汽車出口增長7.6%。"
-    },
-    {
-      "id": "5293202",
-      "time": "2026-12-21 08:42:16",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "【韓國12月1—20日出口達創紀錄的789億美元，晶片佔比49.8%】韓國12月前20天出口接近789億美元，創下該統計時段的歷史新高。半導體出口同樣創下紀錄，達到393億美元，佔出口總額近一半。 韓國關稅廳12月21日表示，按通關口徑計算，12月1日至20日出口總額為788.58億美元，同比增長83.5%。這是所有月份前20天的最高值，超過僅一個月前於11月創下的774.14億美元前紀錄。"
-    },
-    {
-      "id": "5293201",
-      "time": "2026-12-21 08:41:58",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "【全球基金11月買入10年期日本國債規模創19個月新高】日本證券業協會週一公佈的最新資料顯示，上個月海外投資者主導了日本國債的淨買入。淨買入總額達到4.64萬億日元，其中約一半為2年期或5年期票據。全球基金淨買入1.84萬億日元的10年期國債，創下自2025年4月以來的最高水平。"
-    },
-    {
-      "id": "mkt:01a2960a-2d6a-7ccf-8612-a5767da5f666",
-      "time": "2026-12-21 08:39:38",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "UKMTO received a report of an incident in the Strait of Hormuz. A tanker’s bow was struck by an unidentified projectile, sparking a fire that has been extinguished. No casualties or environmental impact have been reported."
-    },
-    {
-      "id": "5293200",
-      "time": "2026-12-21 08:39:32",
-      "tags": [
-        "公司"
-      ],
-      "text": "川控股有限公司在香港暫停交易。"
-    },
-    {
-      "id": "mkt:01a2960a-1163-7ccf-8612-98e0122ea34c",
-      "time": "2026-12-21 08:39:31",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Hong Kong’s HKMA may announce post-quantum expert group as soon as today】Hong Kong’s HKMA plans to announce a post-quantum expert group as soon as today, the Sing Tao Daily reported, citing sources. Led by an HKMA assistant chief executive, the group will include the Hong Kong Association of Banks, major lenders, research teams from four universities and two telecom companies to examine technology-related risks and opportunities and how banks should respond. Its first meeting may take place between year-end and next month. After recent cyberattacks and data leaks, the HKMA has also asked all banks to immediately review their cybersecurity. Chief Executive Eddie Yue previewed the group’s formation more than a week ago."
-    },
-    {
-      "id": "5293199",
-      "time": "2026-12-21 08:39:18",
-      "tags": [
-        "其他"
-      ],
-      "text": "【榮昌生物：RC148聯合Temab-A兩項II期臨床研究實現首例患者入組給藥】榮昌生物12月21日宣佈，新型PD-1/VEGF雙特異性抗體藥物RC148（ABBV-1480）聯合艾伯維（AbbVie）c-Met靶向ADC藥物Telisotuzumab adizutecan（簡稱“Temab-A”，代號ABBV-400）的兩項Ⅱ期臨床試驗RC148-A201和RC148-A202，均已順利實現首例患者入組給藥。榮昌生物負責兩項研究的運營，分別針對一線治療驅動基因陰性非鱗狀非小細胞肺癌與一線/二線治療不可切除結直腸癌，標誌著RC148聯合Temab-A實體瘤臨床開發邁入全新階段。"
-    },
-    {
-      "id": "5293198",
-      "time": "2026-12-21 08:39:16",
-      "tags": [
-        "國際"
-      ],
-      "text": "【以防長稱若哈馬斯90天未繳械將動手】當地時間12月20日，以色列新任國防部長利伯曼在會見由美國主導的所謂“和平委員會”加沙事務高階代表姆拉德諾夫及該委員會高階官員託尼·布萊爾時稱，如果該委員會在90天內未能成功解除哈馬斯武裝，“以色列將動用一切可用手段自行採取行動”。"
     }
   ]
 }
