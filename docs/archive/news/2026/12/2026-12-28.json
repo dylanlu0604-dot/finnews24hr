@@ -1,7 +1,39 @@
 {
   "date": "2026-12-28",
-  "count": 1083,
+  "count": 1087,
   "items": [
+    {
+      "id": "mkt:01a2bccf-3da9-7dd3-b2a9-6eacfaa5dfb8",
+      "time": "2026-12-28 21:20:27",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Vietnam's Foreign Ministry called for an immediate halt to military action against Cuba."
+    },
+    {
+      "id": "5306912",
+      "time": "2026-12-28 21:20:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "越南外交部呼籲立即停止針對古巴的軍事行動。"
+    },
+    {
+      "id": "5306911",
+      "time": "2026-12-28 21:19:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "歐盟委員會呼籲保護古巴平民，但未提及對古巴發動襲擊的美國。"
+    },
+    {
+      "id": "mkt:01a2bccd-e2eb-7dd3-b2a9-609c12095d09",
+      "time": "2026-12-28 21:18:59",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The European Commission is closely monitoring developments in Cuba and is deeply concerned given the already dire humanitarian situation. Civilians must not bear the consequences, and their protection is essential."
+    },
     {
       "id": "5306909",
       "time": "2026-12-28 21:14:11",
