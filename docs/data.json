@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-28 08:28:06",
-  "count": 8601,
+  "updated": "2026-12-28 08:31:43",
+  "count": 8596,
   "items": [
+    {
+      "id": "5305191",
+      "time": "2026-12-28 08:30:53",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【期貨業推動形成大宗商品“中國價格”】2026年3月份，“十五五”規劃綱要正式釋出，明確提出“穩步發展期貨、衍生品和資產證券化”，將期貨市場納入金融強國建設的核心框架。這延續了近年來期貨市場服務實體經濟的導向，透過發揮期貨市場的價格發現、風險管理和資源配置三大核心功能，能夠有效應對我國面臨的原材料價格波動與企業經營壓力，進而保障產業鏈供應鏈安全穩定。回顧“十五五”開局之年，期貨業持續深化市場功能，服務實體經濟的深度與廣度顯著提升：制度建設更趨完善，交易規模持續放量；品種工具不斷擴容，產業客戶參與度提升；國際化不斷推進，跨境服務能力同步增強。隨著期貨市場定價影響力持續增強，“中國價格”的國際影響力穩步提升。中期協資料顯示，截至目前，我國直接對外開放的特定期貨品種數量達38個，合格境外投資者可參與交易品種達141個，原油、鐵礦石、PTA（精對苯二甲酸）、20號膠等國際化品種影響力持續提升，境內交易所陸續在挪威、馬來西亞、日本、英國落地紙漿、豆油、天然橡膠、熱卷結算價授權專案，大宗商品“中國價格”的國際話語權不斷增強。（證券日報）"
+    },
+    {
+      "id": "5305190",
+      "time": "2026-12-28 08:30:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "日本文部科學大臣關芳弘表示已提交辭呈。"
+    },
     {
       "id": "5305189",
       "time": "2026-12-28 08:26:32",
@@ -76071,74 +76088,6 @@
         "觀點"
       ],
       "text": "【中信證券：預計2027年上市銀行淨息差降幅在4bps左右】中信證券研報指出，2027年，雖政策利率調整預計存在空間，但考慮存貸兩端對稱方式、存款自律約束推進等因素，料銀行業經營的利率條件變化總體溫和。結合存貸收付息率以及投資與同業業務變化，預計2027年上市銀行淨息差降幅在4bps左右，延續平穩執行態勢，為銀行業績穩定打下堅實基礎。"
-    },
-    {
-      "id": "mkt:01a29602-9e30-7ccf-8612-857f043e14b1",
-      "time": "2026-12-21 08:31:23",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "Australia's private sector credit rose 8% YoY in November, versus 8.1% previously."
-    },
-    {
-      "id": "5293193",
-      "time": "2026-12-21 08:31:22",
-      "tags": [
-        "公司"
-      ],
-      "text": "ST龍元：籌劃重大事項，股票今起停牌，預計停牌時間不超過1個交易日。目前本次重大事項仍處於籌劃階段，具體重大事項方案仍在商討論證中，尚存在不確定性。本次重大事項能否實施尚存較大不確定性，有關資訊均以公司指定資訊披露媒體釋出的公告為準。敬請廣大投資者注意投資風險。"
-    },
-    {
-      "id": "mkt:01a29602-8871-7ccf-8612-7b7a3024b2c0",
-      "time": "2026-12-21 08:31:18",
-      "tags": [
-        "MKT News",
-        "Economic Calendar",
-        "Important"
-      ],
-      "text": "Australia | Private Sector Credit (YoY) (Nov) | actual 8% | previous 8.10%"
-    },
-    {
-      "id": "mkt:01a29601-94dc-7ccf-8612-73ff3360606a",
-      "time": "2026-12-21 08:30:15",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "Australian private sector credit rose 0.6% MoM in November, versus 0.4% expected and 0.4% previously."
-    },
-    {
-      "id": "mkt:01a29601-7d87-7ccf-8612-68d92a56fe1b",
-      "time": "2026-12-21 08:30:09",
-      "tags": [
-        "MKT News",
-        "Economic Calendar",
-        "Important"
-      ],
-      "text": "Australia | Private Sector Credit (MoM) (Nov) | actual 0.6% | consensus 0.40% | previous 0.40%"
-    },
-    {
-      "id": "mkt:01a29600-4541-7ccf-8612-653b2b783f92",
-      "time": "2026-12-21 08:28:49",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Nasdaq100",
-        "Impact bearish"
-      ],
-      "text": "【Former CIA analyst warns U.S. could face a cyber or AI “9/11” in next 12-18 months】In a Dec. 20 interview with Axios, Democratic Senator Elissa Slotkin, a former CIA analyst, warned the U.S. could face a cyber or AI “9/11” in the next 12-18 months. She urged Congress to speed up legislation, pause development of the most advanced AI models and establish a dedicated committee modeled on congressional oversight of nuclear technology. She also called for legislation guaranteeing consumers access to human customer-service agents and has proposed a federal tax on AI companies of up to 10% of revenue."
-    },
-    {
-      "id": "5293192",
-      "time": "2026-12-21 08:28:13",
-      "tags": [
-        "觀點"
-      ],
-      "text": "【中信證券：政策利好 關注零售板塊基本面觸底回升及估值修復】中信證券研報稱，商貿零售業是直面終端的重要民生產業，是承接內需釋放的重要場景，同樣是吸納就業的重要業態。中央經濟工作會議高度重視零售業發展，“零售業創新提升工程”為首次寫入中央經濟工作會議，點名“加快培育”“銀髮經濟、體驗消費”等眾多服務業態。部分頭部零售企業現金充沛、資產估值水平低，政策利好有望推動估值修復。"
     }
   ]
 }
