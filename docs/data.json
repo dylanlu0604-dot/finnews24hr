@@ -1,7 +1,69 @@
 {
-  "updated": "2026-12-28 21:20:53",
-  "count": 8586,
+  "updated": "2026-12-28 21:24:43",
+  "count": 8590,
   "items": [
+    {
+      "id": "5306915",
+      "time": "2026-12-28 21:23:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國政府：我們認為維護國際法至關重要。"
+    },
+    {
+      "id": "5306914",
+      "time": "2026-12-28 21:23:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國政府：對古巴隔夜局勢發展表示關切。"
+    },
+    {
+      "id": "mkt:01a2bcd1-f9c6-7dd3-b2a9-8a774e53c342",
+      "time": "2026-12-28 21:23:26",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Hezbollah said Cuba cannot rely on international commitments, leaving its people no choice but to confront and resist the United States and prepare to defend themselves against what it called a criminal beast."
+    },
+    {
+      "id": "mkt:01a2bcd1-7eb9-7dd3-b2a9-86a1661a35e0",
+      "time": "2026-12-28 21:22:55",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Hezbollah said the “criminal aggression” and “cruel blockade” against Cuba had disrupted basic services and deprived Cubans of the right to use their natural resources."
+    },
+    {
+      "id": "mkt:01a2bcd1-3e8b-7dd3-b2a9-7f2d210ff2bf",
+      "time": "2026-12-28 21:22:39",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Hezbollah condemned what it called U.S. aggression against Cuba, saying it violated the sovereignty of a free and independent state and international law and conventions."
+    },
+    {
+      "id": "mkt:01a2bcd0-6b09-7dd3-b2a9-7193b19bdbee",
+      "time": "2026-12-28 21:21:44",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Industrial Metals",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "The most-active Shanghai tin futures contract fell more than 5% to 301,090 yuan/mt."
+    },
+    {
+      "id": "5306913",
+      "time": "2026-12-28 21:21:17",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "錫連續主力合約日內跌5%，現報301250.00元。"
+    },
     {
       "id": "mkt:01a2bccf-3da9-7dd3-b2a9-6eacfaa5dfb8",
       "time": "2026-12-28 21:20:27",
@@ -75672,32 +75734,6 @@
         "市場"
       ],
       "text": "NuScale電力股價盤前漲幅擴大至5.5%。"
-    },
-    {
-      "id": "5294662",
-      "time": "2026-12-21 21:24:26",
-      "tags": [
-        "公司"
-      ],
-      "text": "【中國石油集團戴厚良：將生物製造作為公司主營業務進行總體謀劃】12月21日，中國石油集團黨組召開會議。黨組書記、董事長戴厚良要求，要貫徹製造強國戰略部署，用好國家“兩新”“兩重”政策，加快推進煉油化工、裝備製造等傳統製造業向先進製造業轉型升級。將生物製造作為公司主營業務進行總體謀劃，高質量建設一批標誌性工程，推動產業規模化發展。主動適應引領新一輪科技革命和產業變革，密切關注前沿科技發展，針對性做好研究謀劃和佈局應對，推動科技創新和產業創新深度融合。大力實施“數智石油”戰略舉措，落實“人工智慧+”專項行動，深化人工智慧大模型研發應用，培育行業領航級的智慧工廠/燈塔工廠，加快具身智慧在油氣田、煉化、銷售等領域規模應用，部署推進算力建設，持續抓好資訊化補強工程，更好賦能產業轉型發展。"
-    },
-    {
-      "id": "5294661",
-      "time": "2026-12-21 21:24:02",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "巴西零售商家樂福旗下Casas Bahia第三季度財報釋出後，股價下跌9.5%。"
-    },
-    {
-      "id": "em:qqyh_mlc:202612213960473469",
-      "time": "2026-12-21 21:22:13",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "【紐約聯儲據悉結束對主要銀行私募信貸敞口的評估】紐約聯儲據悉已結束對主要銀行私募信貸敞口的評估。訊息稱，紐約聯儲在與20家金融機構接觸時重點關注貸款估值，這些機構包括摩根大通、巴克萊、富國和摩根士丹利。"
     }
   ]
 }
