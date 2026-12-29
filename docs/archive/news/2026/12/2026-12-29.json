@@ -1,7 +1,168 @@
 {
   "date": "2026-12-29",
-  "count": 1208,
+  "count": 1224,
   "items": [
+    {
+      "id": "mkt:01a2c228-d7f7-7dd3-b2c1-969884efc003",
+      "time": "2026-12-29 22:16:25",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "Alphabet"
+      ],
+      "text": "Google said its products and operations continue to run normally and that it has identified multiple attempts to access, distill or steal AI model code from Google and other AI companies."
+    },
+    {
+      "id": "mkt:01a2c228-a940-7dd3-b2c1-880e4785a52f",
+      "time": "2026-12-29 22:16:14",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Alphabet",
+        "Market Themes",
+        "Magnificent 7",
+        "GOOGL.O",
+        "Impact bullish"
+      ],
+      "text": "Google: There is no indication the attacker accessed our other models, including unreleased next-generation products."
+    },
+    {
+      "id": "mkt:01a2c228-91b5-7dd3-b2c1-86b56e1b10f4",
+      "time": "2026-12-29 22:16:08",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "Alphabet",
+        "GOOGL.O",
+        "Impact bearish"
+      ],
+      "text": "Google: Attackers exploited a vulnerability involving employee credentials to obtain copies of the code for two widely available AI model versions."
+    },
+    {
+      "id": "mkt:01a2c228-7e3e-7dd3-b2c1-783942a22318",
+      "time": "2026-12-29 22:16:03",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Alphabet",
+        "Market Themes",
+        "Magnificent 7",
+        "GOOGL.O",
+        "Impact bullish"
+      ],
+      "text": "Google: No evidence of model tampering, insider involvement or unauthorized access to customer, user or training data."
+    },
+    {
+      "id": "mkt:01a2c228-71a3-7dd3-b2c1-774f3fd9aaa3",
+      "time": "2026-12-29 22:15:59",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "Alphabet",
+        "GOOGL.O",
+        "Impact bearish"
+      ],
+      "text": "Google said a standalone cloud test environment hosting a Gemini model was breached on Dec. 24 and 25, 2026."
+    },
+    {
+      "id": "5309340",
+      "time": "2026-12-29 22:15:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "谷歌：產品和運營繼續正常執行。"
+    },
+    {
+      "id": "5309339",
+      "time": "2026-12-29 22:15:18",
+      "tags": [
+        "公司"
+      ],
+      "text": "谷歌：攻擊者利用員工憑證漏洞實施入侵。"
+    },
+    {
+      "id": "5309338",
+      "time": "2026-12-29 22:15:07",
+      "tags": [
+        "市場"
+      ],
+      "text": "Alphabet盤前股價回落，下跌0.4%。"
+    },
+    {
+      "id": "5309337",
+      "time": "2026-12-29 22:14:38",
+      "tags": [
+        "公司"
+      ],
+      "text": "谷歌：攻擊者利用涉及員工憑證的漏洞，從兩款廣泛使用的人工智慧模型的版本中獲取了程式碼副本。"
+    },
+    {
+      "id": "5309336",
+      "time": "2026-12-29 22:14:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "谷歌：2026年12月24日至25日，谷歌遭遇網路入侵，入侵目標為託管Gemini模型的獨立雲測試環境。"
+    },
+    {
+      "id": "5309335",
+      "time": "2026-12-29 22:14:22",
+      "tags": [
+        "公司"
+      ],
+      "text": "谷歌：沒有跡象表明攻擊者訪問了其他模型。"
+    },
+    {
+      "id": "5309334",
+      "time": "2026-12-29 22:14:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "谷歌表示，未有任何客戶資料或訓練資料被訪問。"
+    },
+    {
+      "id": "5309333",
+      "time": "2026-12-29 22:13:39",
+      "tags": [
+        "公司"
+      ],
+      "text": "谷歌：安全團隊於12月24日和25日發現網路入侵。"
+    },
+    {
+      "id": "5309332",
+      "time": "2026-12-29 22:13:28",
+      "tags": [
+        "公司"
+      ],
+      "text": "谷歌：測試環境發生未經授權的資料外洩。"
+    },
+    {
+      "id": "mkt:01a2c225-ed52-7dd3-b2c1-6c9078b66379",
+      "time": "2026-12-29 22:13:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Italy approves continued arms shipments to Ukraine in 2027, according to market sources."
+    },
+    {
+      "id": "5309331",
+      "time": "2026-12-29 22:13:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "【民調：美國民眾對軍事打擊古巴“極不歡迎”】當地時間28日，美國方面公佈的一項民調顯示，多數美國民眾對特朗普政府軍事打擊古巴持反對態度，這一決定“極其不受歡迎”。美國有線電視新聞網（CNN）首席資料分析師哈里·恩滕當天在節目中說，福克斯新聞頻道今年夏季一項民調結果顯示，針對美國動用武力迫使古巴最高領導層更迭，選民的淨支援率為負29個百分點，即反對者佔比較支持者佔比多出29個百分點。在獨立選民群體中，反對這種做法的比例更高，淨支援率為負39個百分點。恩滕指出，與對伊朗發動軍事行動相比，美國民眾對軍事打擊古巴的反對態度更加強烈。福克斯新聞頻道今年1月的民調顯示，美國民眾對軍事打擊伊朗的淨支援率為負16個百分點。（央視新聞）"
+    },
     {
       "id": "5309330",
       "time": "2026-12-29 22:12:39",
