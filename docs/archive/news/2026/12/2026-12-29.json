@@ -1,7 +1,35 @@
 {
   "date": "2026-12-29",
-  "count": 720,
+  "count": 723,
   "items": [
+    {
+      "id": "5308374",
+      "time": "2026-12-29 13:10:21",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【金屬新材料板塊短線拉昇，大地熊漲超10%】金屬新材料板塊短線拉昇，大地熊漲超10%，合金投資、春光集團、中洲特材、悅安新材、斯瑞新材等跟漲。"
+    },
+    {
+      "id": "mkt:01a2c034-293a-7dd3-b2b8-61e2e73748c6",
+      "time": "2026-12-29 13:09:33",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【South Korea seeks rapid U.S. deal on nuclear submarine fuel】South Korea will consult with the United States to quickly reach a separate agreement securing fuel for nuclear-powered submarines, YONHAP reported, citing government officials. Nuclear fuel for military use requires a separate agreement, a Defense Ministry official said. Seoul is urging Washington to accelerate talks on the agreement’s framework; the U.S. government’s commitment to implementing a joint fact sheet that includes submarine construction is clear, a Foreign Ministry official said. South Korea plans to begin detailed design work and sign a construction contract next year, after completing procedures to exempt the project from a preliminary feasibility study. The Defense Acquisition Program Administration will discuss preliminary total project costs with budget officials early next year; costs are expected to remain within the previously announced 28.9 trillion won estimate."
+    },
+    {
+      "id": "5308373",
+      "time": "2026-12-29 13:08:10",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【沙特王國控股減持花旗、Meta、優步和京東股份 國際投資套現 20 億美元】沙烏地阿拉伯王國控股公司（Kingdom Holding Co.）已出售部分國際投資，套現規模達 20 億美元。此次減持的海外資產標的包括花旗集團（Citigroup）、Meta、優步（Uber）以及京東（JD.com）的部分股份。"
+    },
     {
       "id": "mkt:01a2c030-5bc8-7dd3-b2b8-5fadd1b39e26",
       "time": "2026-12-29 13:05:24",

@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-29 13:07:36",
-  "count": 8315,
+  "updated": "2026-12-29 13:11:24",
+  "count": 8313,
   "items": [
+    {
+      "id": "5308374",
+      "time": "2026-12-29 13:10:21",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【金屬新材料板塊短線拉昇，大地熊漲超10%】金屬新材料板塊短線拉昇，大地熊漲超10%，合金投資、春光集團、中洲特材、悅安新材、斯瑞新材等跟漲。"
+    },
+    {
+      "id": "mkt:01a2c034-293a-7dd3-b2b8-61e2e73748c6",
+      "time": "2026-12-29 13:09:33",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【South Korea seeks rapid U.S. deal on nuclear submarine fuel】South Korea will consult with the United States to quickly reach a separate agreement securing fuel for nuclear-powered submarines, YONHAP reported, citing government officials. Nuclear fuel for military use requires a separate agreement, a Defense Ministry official said. Seoul is urging Washington to accelerate talks on the agreement’s framework; the U.S. government’s commitment to implementing a joint fact sheet that includes submarine construction is clear, a Foreign Ministry official said. South Korea plans to begin detailed design work and sign a construction contract next year, after completing procedures to exempt the project from a preliminary feasibility study. The Defense Acquisition Program Administration will discuss preliminary total project costs with budget officials early next year; costs are expected to remain within the previously announced 28.9 trillion won estimate."
+    },
+    {
+      "id": "5308373",
+      "time": "2026-12-29 13:08:10",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【沙特王國控股減持花旗、Meta、優步和京東股份 國際投資套現 20 億美元】沙烏地阿拉伯王國控股公司（Kingdom Holding Co.）已出售部分國際投資，套現規模達 20 億美元。此次減持的海外資產標的包括花旗集團（Citigroup）、Meta、優步（Uber）以及京東（JD.com）的部分股份。"
+    },
     {
       "id": "mkt:01a2c030-5bc8-7dd3-b2b8-5fadd1b39e26",
       "time": "2026-12-29 13:05:24",
@@ -73048,56 +73076,6 @@
         "公司"
       ],
       "text": "【波黑專案進展如何？北方國際回應】有投資者向北方國際（000065.SZ）提問，波黑專案進展如何？12月22日，公司回答表示，波黑科曼耶山光伏專案整體建設已進入收尾階段，光伏場區主體工程已完成，升壓站裝置已完成安裝並進入除錯階段，送出線路已完成鐵塔基礎施工及塔架安裝。"
-    },
-    {
-      "id": "mkt:01a29c28-11dd-7ccf-8629-4dfbf312d4eb",
-      "time": "2026-12-22 13:10:00",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "Indonesia’s Finance Ministry and central bank agreed that 2027 government bond issuance and central bank purchases of government bonds in the secondary market will be conducted prudently."
-    },
-    {
-      "id": "5295888",
-      "time": "2026-12-22 13:09:11",
-      "tags": [
-        "公司"
-      ],
-      "text": "【逸飛鐳射等在湖北成立擎楚機器人公司】企查查APP顯示，近日，湖北擎楚機器人有限公司成立，經營範圍包含：工業機器人制造；工業機器人銷售；智慧機器人的研發；智慧機器人銷售等。企查查股權穿透顯示，該公司由逸飛鐳射等共同持股。"
-    },
-    {
-      "id": "5295887",
-      "time": "2026-12-22 13:09:03",
-      "tags": [
-        "其他"
-      ],
-      "text": "【受降雪、結冰等影響 新疆多處公路路段實施交通管制】記者從新疆交通運輸廳應急指揮與聯網收費中心瞭解到，受降雪、風吹雪、結冰影響，截至12月22日11時30分，新疆正在實行交通管制的高速公路和普通國省幹線公路共16條28處。"
-    },
-    {
-      "id": "5295886",
-      "time": "2026-12-22 13:08:55",
-      "tags": [
-        "央行",
-        "宏觀",
-        "國際"
-      ],
-      "text": "印尼財政部、央行：同意2027年政府債券發行、央行在二級市場購買政府債券將審慎進行。"
-    },
-    {
-      "id": "mkt:01a29c26-5c3a-7ccf-8629-449d795635c1",
-      "time": "2026-12-22 13:08:09",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "002916.SZ",
-        "Impact bearish",
-        "300502.SZ",
-        "300308.SZ"
-      ],
-      "text": "China’s A-share computing-hardware stocks broadly fell in afternoon trading. Lianxun Instruments and Shennan Circuits dropped more than 8%, while RoboTechnik, YOFC, Eoptolink and Innolight also declined."
     }
   ]
 }
