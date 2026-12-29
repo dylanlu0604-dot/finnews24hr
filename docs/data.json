@@ -1,7 +1,208 @@
 {
-  "updated": "2026-12-29 21:58:22",
-  "count": 8151,
+  "updated": "2026-12-29 22:02:03",
+  "count": 8162,
   "items": [
+    {
+      "id": "mkt:01a2c21a-dcc3-7dd3-b2c1-2c9e67eeefde",
+      "time": "2026-12-29 22:01:09",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "U.S. S&P/Case-Shiller 10-city home price index rose 3.45% MoM in October, not seasonally adjusted, versus a 0.51% decline previously."
+    },
+    {
+      "id": "mkt:01a2c21a-bc43-7dd3-b2c1-26e7cfd86984",
+      "time": "2026-12-29 22:01:01",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | S&P/Case Shiller 10-City Home Price Index NSA (MoM) (Oct) | actual 3.45% | previous -0.51%"
+    },
+    {
+      "id": "5309310",
+      "time": "2026-12-29 22:00:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭無人機部隊指揮官表示，星盾的速度限制對基輔而言並非重大問題，但會削弱其作戰行動。"
+    },
+    {
+      "id": "5309309",
+      "time": "2026-12-29 22:00:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭無人機部隊指揮官敦促基輔的北約盟友加強防空和無人機能力建設。"
+    },
+    {
+      "id": "5309308",
+      "time": "2026-12-29 22:00:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭無人機部隊指揮官表示，2026年基輔“大幅削弱”了俄羅斯佔領的克里米亞的軍事潛力。"
+    },
+    {
+      "id": "5309307",
+      "time": "2026-12-29 22:00:18",
+      "tags": [
+        "資料",
+        "國際"
+      ],
+      "text": "美國10月FHFA房價指數月率 -0.6%，前值由0.00%修正為0.1%。\n美國10月S&P/CS20座大城市未季調房價指數年率 2.4%，預期2.4%，前值2.56%。"
+    },
+    {
+      "id": "mkt:01a2c219-fc1c-7dd3-b2c1-19a62033023f",
+      "time": "2026-12-29 22:00:11",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "The U.S. FHFA house price index fell 0.6% m/m in October; September was revised to +0.1% from 0.0%."
+    },
+    {
+      "id": "mkt:01a2c219-faaa-7dd3-b2c1-120de1d4285d",
+      "time": "2026-12-29 22:00:11",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "The U.S. S&P CoreLogic Case-Shiller 20-city unadjusted home price index fell 0.4% MoM in October; the prior reading was revised to -0.6% from -0.5%."
+    },
+    {
+      "id": "mkt:01a2c219-f324-7dd3-b2c1-0cb8bc953232",
+      "time": "2026-12-29 22:00:08",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "U.S. S&P/Case-Shiller 20-city unadjusted home price index rose 2.4% YoY in October, matching expectations and slowing from 2.56% previously."
+    },
+    {
+      "id": "mkt:01a2c219-f0cc-7dd3-b2c1-07cac412fdcd",
+      "time": "2026-12-29 22:00:08",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "U.S. FHFA house price index rose 1.5% YoY in October; the prior reading was revised up to 2.6% from 2.5%."
+    },
+    {
+      "id": "mkt:01a2c219-efa4-7dd3-b2c0-fbfa502f33a7",
+      "time": "2026-12-29 22:00:08",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "The U.S. S&P/Case-Shiller 20-city home price index rose 0.2% MoM in October on a seasonally adjusted basis, versus expectations of 0.1% and a prior 0.13%."
+    },
+    {
+      "id": "mkt:01a2c219-ef3c-7dd3-b2c0-f213b26e121f",
+      "time": "2026-12-29 22:00:08",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "U.S. October FHFA House Price Index: 441.9; prior revised to 444.6 from 444.4."
+    },
+    {
+      "id": "mkt:01a2c219-cdb2-7dd3-b2c0-e9ef64f5e566",
+      "time": "2026-12-29 22:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | FHFA House Price Index (MoM) (Oct) | actual -0.6% | previous 0.00%"
+    },
+    {
+      "id": "mkt:01a2c219-cd50-7dd3-b2c0-e6a933312bf5",
+      "time": "2026-12-29 22:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | S&P/Case Shiller 20-City Home Price Index NSA (MoM) (Oct) | actual -0.4% | previous -0.5%"
+    },
+    {
+      "id": "mkt:01a2c219-cd40-7dd3-b2c0-da8c52b9c92f",
+      "time": "2026-12-29 22:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | S&P/Case Shiller 20-City Home Price Index NSA (YoY) (Oct) | actual 2.4% | consensus 2.4% | previous 2.56%"
+    },
+    {
+      "id": "mkt:01a2c219-cd3f-7dd3-b2c0-d1d33d057559",
+      "time": "2026-12-29 22:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | S&P/Case Shiller 20-City Home Price Index SA (MoM) (Oct) | actual 0.2% | consensus 0.1% | previous 0.13%"
+    },
+    {
+      "id": "mkt:01a2c219-ccf1-7dd3-b2c0-c03b1d12376c",
+      "time": "2026-12-29 22:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | FHFA House Price Index (YoY) (Oct) | actual 1.5% | previous 2.5%"
+    },
+    {
+      "id": "mkt:01a2c219-cd0b-7dd3-b2c0-cc60ba35e96f",
+      "time": "2026-12-29 22:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | FHFA House Price Index (Oct) | actual 441.9 | previous 444.4"
+    },
+    {
+      "id": "5309306",
+      "time": "2026-12-29 21:59:28",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "美聯儲資料顯示，12月28日，美國有效聯邦基金利率為4.14%，涉及交易額980億美元；12月24日，有效聯邦基金利率為4.14%，涉及交易額1010億美元。"
+    },
+    {
+      "id": "5309305",
+      "time": "2026-12-29 21:59:24",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【12月29日增減持彙總】12月29日盤後，據不完全統計，包括ST龍大、傲農生物、明星電力、廣譽遠、海航控股、康美藥業、亞泰集團、德邁仕、*ST實達、金隅集團在內的10家A股上市公司披露擬增持情況，當日暫無A股上市公司披露擬減持情況。"
+    },
+    {
+      "id": "5309303",
+      "time": "2026-12-29 21:58:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "【智譜試水AI陪伴產品】據悉，大模型頭部企業智譜（北京智譜華章科技股份有限公司）正在招聘乙女遊戲方向的AI產品實習生，Base深圳。該崗位指向一款從0到1的AI陪伴產品：以桌面智慧硬體與手機端協同為載體，圍繞角色對話、長期記憶、紀念日互動、雙人合照等設計體驗，並參與AI角色人設、情緒響應、Prompt除錯與測試迭代。（Tech星球）"
+    },
     {
       "id": "5309302",
       "time": "2026-12-29 21:56:49",
@@ -71471,87 +71672,6 @@
         "其他"
       ],
       "text": "【舊充電寶往哪兒扔，能放回收機嗎？北京市城管委回應】近日，民航局就充電寶乘機新規公開徵求意見。按照徵求意見新規的要求，一些有3C標識的充電寶，也可能無法帶上飛機。這一訊息引發了不少消費者的擔憂和困惑。一堆不合規的充電寶“砸”在手裡，到底該怎麼處理？有地方回收二手充電寶嗎？廢舊充電寶到底算什麼垃圾？記者從北京市城市管理委瞭解到：完好無損的廢舊充電寶可以投入藍色的可回收物垃圾桶內；如果破損、鼓包、漏液，則應扔進紅色有害垃圾桶；千萬不要將充電寶投入“愛回收”等自助式便民回收機中，以免在壓縮過程中發生火災。（北京日報）"
-    },
-    {
-      "id": "5297210",
-      "time": "2026-12-22 22:01:41",
-      "tags": [
-        "市場"
-      ],
-      "text": "戴爾科技美股盤前跌超6%，現報334.25美元。"
-    },
-    {
-      "id": "5297209",
-      "time": "2026-12-22 22:01:20",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國國防部長赫格塞思被傳喚於1月12日在美國參議院一個小組委員會作證。"
-    },
-    {
-      "id": "5297208",
-      "time": "2026-12-22 22:00:51",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊拉克總理向美國代辦表示，伊拉克政府不會允許本國領土被用於對鄰國發動襲擊。"
-    },
-    {
-      "id": "5297207",
-      "time": "2026-12-22 22:00:37",
-      "tags": [
-        "公司"
-      ],
-      "text": "Change Agents獲得亞馬遜雲科技追加的資助資金，並推出Catch-Up代理式AI影片工作室。"
-    },
-    {
-      "id": "5297206",
-      "time": "2026-12-22 22:00:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "United Capital收購Claris Advisors。"
-    },
-    {
-      "id": "5297205",
-      "time": "2026-12-22 22:00:18",
-      "tags": [
-        "其他"
-      ],
-      "text": "杜洛克收購芬蘭工業機械和生產解決方案供應商。"
-    },
-    {
-      "id": "5297204",
-      "time": "2026-12-22 22:00:04",
-      "tags": [
-        "其他"
-      ],
-      "text": "【白雲機場口岸今年出入境人員突破2000萬人次，外國人佔比首超四成】記者從白雲邊檢站獲悉，截至12月22日，廣州白雲機場口岸今年出入境人員突破2000萬人次，重新整理口岸開通62年來歷史峰值，同比增長17.4%，客流已連續5年保持兩位數增長。（廣州日報）"
-    },
-    {
-      "id": "5297203",
-      "time": "2026-12-22 21:59:55",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國衛生與公眾服務部宣佈，針對藥房使用某些多肽原料藥進行配製的行為，將實行執法自由裁量政策。"
-    },
-    {
-      "id": "5297202",
-      "time": "2026-12-22 21:59:30",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "美聯儲資料顯示，12月21日美國有效聯邦基金利率為4.14%，交易量為840億美元；12月18日為4.14%，交易量為860億美元。"
-    },
-    {
-      "id": "5297201",
-      "time": "2026-12-22 21:59:17",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊拉克總理辦公室表示，伊拉克總理與美國駐伊拉克臨時代辦討論了濟加爾省一輛汽車遇襲致三名伊朗公民死亡一事。"
     }
   ]
 }
