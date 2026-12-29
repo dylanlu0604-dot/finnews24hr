@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-30 05:52:03",
-  "count": 8148,
+  "updated": "2026-12-30 05:55:45",
+  "count": 8149,
   "items": [
+    {
+      "id": "mkt:01a2c3c9-d04f-7dd3-b2c7-0524156cdc55",
+      "time": "2026-12-30 05:51:52",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The FAA will investigate the incident at Tucson International Airport and release preliminary details."
+    },
+    {
+      "id": "5309631",
+      "time": "2026-12-30 05:51:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦航空管理局（FAA）：將展開調查，並在圖森國際機場事件初步報告發布後予以公佈。"
+    },
     {
       "id": "5309630",
       "time": "2026-12-30 05:51:27",
@@ -71597,14 +71613,6 @@
         "Emerging Markets"
       ],
       "text": "The IMF said Ukraine has firm financing commitments for the next 12 months and favorable prospects for the remainder of the program."
-    },
-    {
-      "id": "5297520",
-      "time": "2026-12-23 05:53:04",
-      "tags": [
-        "國際"
-      ],
-      "text": "國際貨幣基金組織表示，烏克蘭已獲得未來12個月的可靠融資承諾，且在該計劃剩餘期限內前景良好。"
     }
   ]
 }

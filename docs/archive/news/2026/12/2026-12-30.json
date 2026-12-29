@@ -1,7 +1,23 @@
 {
   "date": "2026-12-30",
-  "count": 244,
+  "count": 246,
   "items": [
+    {
+      "id": "mkt:01a2c3c9-d04f-7dd3-b2c7-0524156cdc55",
+      "time": "2026-12-30 05:51:52",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The FAA will investigate the incident at Tucson International Airport and release preliminary details."
+    },
+    {
+      "id": "5309631",
+      "time": "2026-12-30 05:51:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦航空管理局（FAA）：將展開調查，並在圖森國際機場事件初步報告發布後予以公佈。"
+    },
     {
       "id": "5309630",
       "time": "2026-12-30 05:51:27",
