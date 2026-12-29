@@ -1,7 +1,25 @@
 {
   "date": "2026-12-29",
-  "count": 750,
+  "count": 752,
   "items": [
+    {
+      "id": "5308390",
+      "time": "2026-12-29 13:32:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "泰國內閣將移民工人許可延長至2029年。"
+    },
+    {
+      "id": "mkt:01a2c048-db3e-7dd3-b2b8-c9c57feb7e07",
+      "time": "2026-12-29 13:32:09",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "A Thai official said the cabinet will extend migrant workers’ permits through 2029."
+    },
     {
       "id": "5308389",
       "time": "2026-12-29 13:29:18",
