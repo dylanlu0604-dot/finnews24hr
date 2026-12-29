@@ -1,7 +1,65 @@
 {
-  "updated": "2026-12-30 04:59:18",
+  "updated": "2026-12-30 05:03:06",
   "count": 8147,
   "items": [
+    {
+      "id": "5309614",
+      "time": "2026-12-30 05:02:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外交部批評韓國議會批准擴大在霍爾木茲海峽附近的海軍任務。"
+    },
+    {
+      "id": "mkt:01a2c39b-cb97-7dd3-b2c6-14cea38e6a2d",
+      "time": "2026-12-30 05:01:36",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Wall Street (US)",
+        "Greater China",
+        "Market Themes",
+        "China Tech Giants",
+        "Magnificent 7",
+        "Star Stocks",
+        "NVIDIA",
+        "Alibaba",
+        "JD.com",
+        "S&P500",
+        "Impact bearish",
+        "Nasdaq100",
+        "BABA.N"
+      ],
+      "text": "【U.S. stocks close lower; Nasdaq Golden Dragon Index falls 3.8%】U.S. stocks closed lower Tuesday, with the Dow down 0.05% in preliminary trading, the S&P 500 off 0.34% and the Nasdaq down 0.61%. Anthropic fell more than 2%, NVIDIA lost 1.2%, SK Hynix dropped more than 3% and USA Rare Earth gained 5%. The Nasdaq Golden Dragon China Index fell 3.79%, with Alibaba down 1.9% and JD.com off 2.6%."
+    },
+    {
+      "id": "5309613",
+      "time": "2026-12-30 05:00:48",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【美股收盤：三大股指集體收跌】道指跌0.05%，標普500指數跌0.34%，納指跌0.61%。Astera Labs Inc跌5.31%，美光跌4.54%，Arm Holdings Plc跌3.96%，Reddit跌3.93%，泰瑞達跌3.40%。“七姐妹”方面：亞馬遜跌0.02%，蘋果跌0.10%，微軟跌0.41%，特斯拉跌0.41%，Meta Platforms跌0.97%，英偉達跌1.23%，谷歌跌1.40%。"
+    },
+    {
+      "id": "5309612",
+      "time": "2026-12-30 05:00:33",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【納斯達克中國金龍指數收跌3.78%】MAAS跌40.19%，FXHO跌10.73%，世紀互聯跌5.39%，嗶哩嗶哩跌5.37%，天演藥業跌4.55%。"
+    },
+    {
+      "id": "5309611",
+      "time": "2026-12-30 04:59:43",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "美國財政部：截至12月28日，美國政府距離41.1萬億美元的借款上限還有3930億美元。"
+    },
     {
       "id": "5309610",
       "time": "2026-12-30 04:56:34",
@@ -71514,48 +71572,6 @@
         "國際"
       ],
       "text": "美國官員：總統特朗普計劃於週三簽署農業法案。"
-    },
-    {
-      "id": "5297498",
-      "time": "2026-12-23 05:01:43",
-      "tags": [
-        "市場"
-      ],
-      "text": "Anthropic股價（兩日）下跌11%，創下自IPO以來最差兩日跌幅。"
-    },
-    {
-      "id": "5297497",
-      "time": "2026-12-23 05:01:31",
-      "tags": [
-        "公司"
-      ],
-      "text": "布魯克菲爾德以30億美元出售與谷歌相關的水電資產股份。"
-    },
-    {
-      "id": "5297496",
-      "time": "2026-12-23 05:01:21",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國媒體：今年在伊朗無人機中發現了英偉達晶片。"
-    },
-    {
-      "id": "5297495",
-      "time": "2026-12-23 05:00:48",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "【美股收盤：三大股指集體收跌】道指跌0.04%，標普500指數跌0.42%，納指跌1.08%。鏗騰電子跌13.86%，Coherent Corp跌12.67%，新思科技跌10.68%，泰瑞達跌8.35%。“七姐妹”方面：Meta Platforms漲1.32%，亞馬遜漲1.19%，特斯拉漲0.16%，谷歌漲0.05%，微軟漲0.03%，蘋果跌0.14%，英偉達跌4.60%。"
-    },
-    {
-      "id": "5297494",
-      "time": "2026-12-23 05:00:02",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "【納斯達克中國金龍指數收漲1.19%】網易有道漲9.93%，叮咚買菜漲8.60%，知乎漲8.50%，中進醫療漲6.11%，貝殼漲5.44%。"
     }
   ]
 }
