@@ -1,7 +1,27 @@
 {
   "date": "2026-12-30",
-  "count": 211,
+  "count": 213,
   "items": [
+    {
+      "id": "mkt:01a2c3ac-b0b0-7dd3-b2c6-3d33a4df6ba0",
+      "time": "2026-12-30 05:20:03",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "WTI"
+      ],
+      "text": "API crude oil inventory data for the week ended Dec. 25 are due in 10 minutes."
+    },
+    {
+      "id": "5309623",
+      "time": "2026-12-30 05:18:07",
+      "tags": [
+        "市場"
+      ],
+      "text": "富時A50期指連續夜盤收跌0.1%，報12607點。"
+    },
     {
       "id": "5309622",
       "time": "2026-12-30 05:15:38",
