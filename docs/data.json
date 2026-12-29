@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-30 05:33:11",
-  "count": 8153,
+  "updated": "2026-12-30 05:36:59",
+  "count": 8151,
   "items": [
+    {
+      "id": "mkt:01a2c3b9-97db-7dd3-b2c6-5ced376d4037",
+      "time": "2026-12-30 05:34:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Sources: U.S. President Trump was briefed last year on an Israeli intelligence assessment asserting that Cuba had received drones from Iran."
+    },
+    {
+      "id": "5309625",
+      "time": "2026-12-30 05:33:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "訊息人士透露，美國總統特朗普去年獲悉一項以色列情報結論，稱古巴已從伊朗接收無人機。"
+    },
     {
       "id": "mkt:01a2c3b3-af93-7dd3-b2c6-56dc446591df",
       "time": "2026-12-30 05:27:42",
@@ -71618,38 +71634,6 @@
         "Important"
       ],
       "text": "United States | API Weekly Crude Oil Stocks Change (Dec.18) | actual 2484000M | consensus -260000M | previous -1432000M"
-    },
-    {
-      "id": "mkt:01a29fae-64ad-7ccf-8638-9d86d7d2368f",
-      "time": "2026-12-23 05:35:35",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Politico reported discrepancies in NSA Deputy Director Tim Kosiba’s biography. His official profile says he earned a bachelor’s degree in management information systems or information systems from the University of Baltimore, but he actually earned a bachelor’s degree in business administration."
-    },
-    {
-      "id": "5297512",
-      "time": "2026-12-23 05:34:49",
-      "tags": [
-        "國際"
-      ],
-      "text": "【全球智駕商業化提速 20只股機構預測業績持續高增】智駕產業鏈進入放量週期。全球智駕產業加快推進態勢顯著。2026年12月4日，特斯拉宣佈面向中國市場車主分批推送輔助駕駛功能，首批覆蓋4大車系、10款車型，版本對應北美FSDV14.3.8；北美市場最新版本已迭代至V15，消費者訂閱率較高。另外，特斯拉輔助駕駛系統拿到了歐盟27國通行證。歐洲當地時間2026年12月15日，歐盟機動車技術委員會經過討論，投票批准特斯拉輔助駕駛系統落地歐盟。"
-    },
-    {
-      "id": "5297511",
-      "time": "2026-12-23 05:34:30",
-      "tags": [
-        "國際"
-      ],
-      "text": "【俄外交部：日本積極向烏“輸血”是公然不友好舉措】根據俄羅斯外交部網站12月22日訊息，俄外交部發言人扎哈羅娃就日本政府決定向烏克蘭提供35億美元額外財政援助評論稱，日方宣稱願與俄對話，包括藉助非正式渠道，但日本政府仍繼續積極向烏“輸血”，後者正加強對俄民用設施和平民的襲擊。扎哈羅娃表示，日方沒有以實際行動放棄敵對路線，就無法為恢復充分的國家間溝通與合作開闢道路。日方近期行動是朝著相反方向的公然不友好舉措，進一步使俄日關係遠離正常化。（央視新聞）"
-    },
-    {
-      "id": "5297510",
-      "time": "2026-12-23 05:34:03",
-      "tags": [
-        "國際"
-      ],
-      "text": "基輔市長：索洛米揚斯基區一棟5層住宅樓發生坍塌，現場沒有火災，可能有人員傷亡，緊急救援人員正在趕往現場。"
     }
   ]
 }

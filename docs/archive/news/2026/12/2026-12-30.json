@@ -1,7 +1,23 @@
 {
   "date": "2026-12-30",
-  "count": 217,
+  "count": 219,
   "items": [
+    {
+      "id": "mkt:01a2c3b9-97db-7dd3-b2c6-5ced376d4037",
+      "time": "2026-12-30 05:34:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Sources: U.S. President Trump was briefed last year on an Israeli intelligence assessment asserting that Cuba had received drones from Iran."
+    },
+    {
+      "id": "5309625",
+      "time": "2026-12-30 05:33:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "訊息人士透露，美國總統特朗普去年獲悉一項以色列情報結論，稱古巴已從伊朗接收無人機。"
+    },
     {
       "id": "mkt:01a2c3b3-af93-7dd3-b2c6-56dc446591df",
       "time": "2026-12-30 05:27:42",
