@@ -1,7 +1,55 @@
 {
   "date": "2026-12-30",
-  "count": 201,
+  "count": 206,
   "items": [
+    {
+      "id": "mkt:01a2c3a3-87c5-7dd3-b2c6-209a042a8f9a",
+      "time": "2026-12-30 05:10:03",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Nikkei: Japan has postponed bringing smartphone location data under economic security regulations, citing regulatory challenges."
+    },
+    {
+      "id": "5309619",
+      "time": "2026-12-30 05:09:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外交部發言人警告稱，若韓國參與美國製造的危機，將承擔危險後果的責任。"
+    },
+    {
+      "id": "5309618",
+      "time": "2026-12-30 05:07:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美軍兩架F-16戰機在亞利桑那機場跑道起火】據美國當地電視新聞臺KOLD13報道，美軍兩架F-16戰機於12月29日在美國亞利桑那州圖森國際機場跑道上起火。另有訊息指，兩架戰機在地面發生了碰撞。"
+    },
+    {
+      "id": "5309617",
+      "time": "2026-12-30 05:06:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：日本將推遲在擬議的資料保護強化立法中收緊智慧手機位置資料處理規則。"
+    },
+    {
+      "id": "mkt:01a2c3a0-a7f3-7dd3-b2c6-1e6f254b06b7",
+      "time": "2026-12-30 05:06:55",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "Dow",
+        "Impact bearish",
+        "S&P500",
+        "Nasdaq100"
+      ],
+      "text": "The Dow fell 25.98 points, or 0.05%, to 50,455.94 on Tuesday, Dec. 29. The S&P 500 lost 25.57 points, or 0.34%, to 7,393.40, while the Nasdaq Composite dropped 154.30 points, or 0.61%, to 24,936.33."
+    },
     {
       "id": "5309616",
       "time": "2026-12-30 05:05:59",
