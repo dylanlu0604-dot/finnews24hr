@@ -1,7 +1,53 @@
 {
-  "updated": "2026-12-29 21:35:41",
-  "count": 8144,
+  "updated": "2026-12-29 21:39:32",
+  "count": 8142,
   "items": [
+    {
+      "id": "mkt:01a2c206-0c22-7dd3-b2c0-6e1b43c3fc19",
+      "time": "2026-12-29 21:38:25",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Emerging Markets",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "【UAE oil and gas sector value added seen rising nearly 20% next year; real GDP growth forecast at 9.4%】The UAE central bank expects oil and gas sector value added to rise nearly 20% next year, driven by higher crude output and planned infrastructure projects. Crude production averaged 3.9 mln bpd from June to October, with October output up 19% YoY. Real GDP is forecast to grow 9.4% in 2027 as oil production rises and non-oil growth accelerates to 6.2% from 0.9% in 2026."
+    },
+    {
+      "id": "5309280",
+      "time": "2026-12-29 21:37:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯農業經濟中心（SOVECON）預計，2027年俄羅斯小麥產量將達到7840萬噸，較2026年預計的8860萬噸收成減少1020萬噸。"
+    },
+    {
+      "id": "mkt:01a2c204-fdcd-7dd3-b2c0-6219591cf1e8",
+      "time": "2026-12-29 21:37:16",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Emerging Markets",
+        "Brent",
+        "Impact bearish",
+        "WTI"
+      ],
+      "text": "The UAE oil and gas sector’s GDP is expected to grow nearly 20% next year, supported by higher crude output and infrastructure projects, the central bank said."
+    },
+    {
+      "id": "5309279",
+      "time": "2026-12-29 21:35:59",
+      "tags": [
+        "公司"
+      ],
+      "text": "【第13批集採暫納入28個品種，藥企明日開始投標報名】第13批集採進一步明確品種範圍。12月29日，國家組織藥品聯合採購辦公室（簡稱“聯採辦”）公告，明確第13批集採覆蓋28個品種，包括腺苷注射劑、呋塞米口服常釋劑型、丁溴東莨菪鹼注射劑、曲美布汀口服常釋劑型等。（澎湃）"
+    },
     {
       "id": "5309278",
       "time": "2026-12-29 21:34:44",
@@ -71414,54 +71460,6 @@
         "其他"
       ],
       "text": "土耳其考慮在基金危機後禁止官員炒股。"
-    },
-    {
-      "id": "5297179",
-      "time": "2026-12-22 21:39:20",
-      "tags": [
-        "其他"
-      ],
-      "text": "Paychex預計本財年營收增長5%至6%。"
-    },
-    {
-      "id": "5297178",
-      "time": "2026-12-22 21:38:50",
-      "tags": [
-        "市場"
-      ],
-      "text": "Paychex公佈第二季度業績後，其股價在盤前交易中下跌1.4%。"
-    },
-    {
-      "id": "5297177",
-      "time": "2026-12-22 21:37:52",
-      "tags": [
-        "市場"
-      ],
-      "text": "美光科技美股盤前跌超6%，現報751.279美元。"
-    },
-    {
-      "id": "5297176",
-      "time": "2026-12-22 21:37:35",
-      "tags": [
-        "國際"
-      ],
-      "text": "內塔尼亞胡：強力軍事行動可以推翻伊朗政權。"
-    },
-    {
-      "id": "5297175",
-      "time": "2026-12-22 21:36:20",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國食品藥品監督管理局釋出針對ENDS菸草產品的環境評估。"
-    },
-    {
-      "id": "5297174",
-      "time": "2026-12-22 21:36:06",
-      "tags": [
-        "其他"
-      ],
-      "text": "【自動駕駛汽車產業發展聯席會正式成立】中國汽車工業協會22日下午在北京中國科技會堂成功召開自動駕駛汽車產業發展研討會。會上，由中汽協會發起的自動駕駛汽車產業發展聯席會正式成立。本次研討會以“匯聚產業合力 穩步推進自動駕駛規模應用”為主題，聚焦“十五五”時期自動駕駛產業發展。來自行業管理部門、整車企業、自動駕駛解決方案提供商、產業鏈上下游企業、檢測認證機構、金融保險機構、出行運營企業及高校科研院所的代表齊聚一堂，圍繞自動駕駛產業生態構建、典型場景規模應用等重點議題展開深入交流與研討。"
     }
   ]
 }
