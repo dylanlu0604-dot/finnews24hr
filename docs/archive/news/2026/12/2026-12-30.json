@@ -1,7 +1,26 @@
 {
   "date": "2026-12-30",
-  "count": 191,
+  "count": 193,
   "items": [
+    {
+      "id": "mkt:01a2c391-ee2e-7dd3-b2c6-0af70bf1f83d",
+      "time": "2026-12-30 04:50:50",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "Meta Platforms",
+        "Microsoft",
+        "Alphabet",
+        "META.O",
+        "Impact bearish",
+        "GOOGL.O",
+        "MSFT.O"
+      ],
+      "text": "【Sanders Seeks Hearing With Six Tech CEOs, Criticizes ‘Preparing for Doomsday’】Senator Bernie Sanders, incoming chair of the Senate Health, Education, Labor and Pensions Committee, has asked the CEOs of SpaceX, Meta, OpenAI, Anthropic, Google and Microsoft to testify on the risks unregulated AI poses to the U.S. economy, society and human survival. Sanders warned that advanced AI could eliminate tens of millions of jobs, erode privacy, harm children’s mental health and threaten retirement benefits for working families and seniors. Citing leading scientists, he said AI could escape human control and threaten humanity’s survival. He also pointed to reports that OpenAI CEO Sam Altman added $1.4 mln in emergency facilities to his home and stockpiled guns, gold and other supplies, criticizing tech leaders for developing increasingly powerful AI while apparently “preparing for doomsday.” Sanders said AI’s future should be decided by the public and its elected representatives, not a handful of executives. Separately, the five CEOs other than Microsoft’s Satya Nadella are reportedly due to testify on AI before the House on Feb. 9 next year."
+    },
     {
       "id": "mkt:01a2c38b-93d1-7dd3-b2c6-0516274638d8",
       "time": "2026-12-30 04:43:53",
@@ -82,6 +101,14 @@
         "WTI"
       ],
       "text": "Yemen’s Houthis said they attacked energy storage facilities in Saudi Arabia’s Najran and Jizan."
+    },
+    {
+      "id": "5309606",
+      "time": "2026-12-30 04:36:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國調整古巴相關空域飛行限制範圍】美國聯邦航空局29日釋出航行通告，不再限制美國民航航班進入包括古巴首都哈瓦那上空在內的部分空域，但對古巴東部部分空域的禁飛令將持續至美國東部時間30日14時（北京時間31日3時）。"
     },
     {
       "id": "mkt:01a2c384-c2aa-7dd3-b2c5-dbd5cbd93dde",
