@@ -1,7 +1,115 @@
 {
-  "updated": "2026-12-30 05:36:59",
-  "count": 8151,
+  "updated": "2026-12-30 05:40:45",
+  "count": 8161,
   "items": [
+    {
+      "id": "mkt:01a2c3bf-5453-7dd3-b2c6-98432b15aa36",
+      "time": "2026-12-30 05:40:25",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish"
+      ],
+      "text": "API Cushing crude inventories fell 411,000 barrels in the week ended Dec. 25, after rising 1.734 million barrels previously."
+    },
+    {
+      "id": "mkt:01a2c3bf-3fe3-7dd3-b2c6-957a49926dd8",
+      "time": "2026-12-30 05:40:20",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | API Weekly Cushing Crude Oil Stocks Change (Dec.25) | actual -411000M | previous 1734000M"
+    },
+    {
+      "id": "mkt:01a2c3bf-3a01-7dd3-b2c6-8c9284700163",
+      "time": "2026-12-30 05:40:18",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish"
+      ],
+      "text": "U.S. API distillate inventories rose by 1.127 million barrels in the week ended Dec. 25, versus expectations for a 3.69 million-barrel increase and a prior rise of 3.798 million barrels."
+    },
+    {
+      "id": "mkt:01a2c3bf-20a4-7dd3-b2c6-84fd93d3fe5d",
+      "time": "2026-12-30 05:40:12",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | API Weekly Distillate Stocks Change (Dec.25) | actual 1127000M | consensus 3690000M | previous 3798000M"
+    },
+    {
+      "id": "mkt:01a2c3bf-02f0-7dd3-b2c6-783114b43810",
+      "time": "2026-12-30 05:40:04",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "U.S. API gasoline inventories fell 2.066 mln barrels in the week ended Dec. 25, versus expectations for a 4.21 mln-barrel build and a 4.056 mln-barrel increase previously."
+    },
+    {
+      "id": "mkt:01a2c3be-eb50-7dd3-b2c6-7151b1e8d63a",
+      "time": "2026-12-30 05:39:58",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | API Weekly Gasoline Stocks Change (Dec.25) | actual -2066000M | consensus 4210000M | previous 4056000M"
+    },
+    {
+      "id": "mkt:01a2c3be-dc2f-7dd3-b2c6-6bdbd7644f72",
+      "time": "2026-12-30 05:39:54",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "U.S. API crude inventories rose 8.508 mln barrels in the week ended Dec. 25, versus expectations for a 2.1 mln-barrel draw and a 2.484 mln-barrel build previously."
+    },
+    {
+      "id": "mkt:01a2c3be-c3f4-7dd3-b2c6-67b3a1b2ead1",
+      "time": "2026-12-30 05:39:48",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | API Weekly Crude Oil Stocks Change (Dec.25) | actual 8508000M | consensus -2100000M | previous 2484000M"
+    },
+    {
+      "id": "5309627",
+      "time": "2026-12-30 05:39:24",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【行業週報：美國上週API原油庫存增超800萬桶】美國石油協會（API）資料顯示，上週，美國API原油庫存 +850萬桶，之前一週 +248.4萬桶。上週API庫欣原油庫存 -40萬桶，前值 +173.4萬桶。上週API成品油汽油庫存 -210萬桶（前值 +405.6萬桶）、餾分油庫存 +110萬桶（前值 +379.8萬桶）。"
+    },
+    {
+      "id": "5309626",
+      "time": "2026-12-30 05:37:11",
+      "tags": [
+        "宏觀",
+        "公司",
+        "國際"
+      ],
+      "text": "【美國眾議院將舉行AI聽證會 馬斯克、奧爾特曼等五位CEO罕見同時作證】包括OpenAI、Anthropic、Alphabet、Meta Platforms和SpaceX在內的五家科技及人工智慧公司的執行長將於2月9日出席美國眾議院聽證會。眾議院能源和商業委員會候任主席Frank Pallone Jr.週二在一封信中表示，出席聽證會的將包括SpaceX的馬斯克、OpenAI的薩姆·奧爾特曼、Anthropic的Dario Amodei、Meta的馬克·扎克伯格以及Alphabet的Sundar Pichai。“美國民眾希望國會為AI制定行為規則，我們已準備好出臺強有力且可執行的監管措施，”Pallone在信中表示。“能源和商業委員會將直接聽取美國前沿AI公司領導人的意見。國會有責任為AI制定監管規則，我希望這些公司能夠在這一過程中發揮建設性作用。”該委員會一位發言人在電子郵件中表示，這些執行長均已同意在未收到傳票的情況下到國會作證。聽證會的召開表明即即將掌控國會的民主黨領導層計劃採取位元朗普政府更為強硬的措施來約束AI模型開發商。隨著AI技術越來越多地被不法分子用於利用漏洞和入侵系統，包括奧爾特曼和Amodei在內的AI行業高管呼籲加強安全防範措施和監管。"
+    },
     {
       "id": "mkt:01a2c3b9-97db-7dd3-b2c6-5ced376d4037",
       "time": "2026-12-30 05:34:09",
