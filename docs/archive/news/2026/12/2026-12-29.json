@@ -1,7 +1,27 @@
 {
   "date": "2026-12-29",
-  "count": 712,
+  "count": 714,
   "items": [
+    {
+      "id": "5308368",
+      "time": "2026-12-29 13:02:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國家藥監局通告16批次不符合規定藥品】國家藥監局12月28日釋出關於16批次不符合規定藥品的通告（2026年第49號，發現有13家企業生產的16批次藥品不符合規定。"
+    },
+    {
+      "id": "mkt:01a2c02b-d1db-7dd3-b2b8-47fec52aaef0",
+      "time": "2026-12-29 13:00:26",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【White House says Trump to meet leaders of several Latin American countries】After the U.S. military strike on Cuba, the White House said Trump will meet leaders of countries in the U.S.-led “Shield of the Americas” initiative in Palm Beach, Florida, at 6:30 p.m. ET on March 29, followed by a dinner."
+    },
     {
       "id": "5308367",
       "time": "2026-12-29 12:59:27",
