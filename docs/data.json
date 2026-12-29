@@ -1,7 +1,93 @@
 {
-  "updated": "2026-12-30 05:40:45",
-  "count": 8161,
+  "updated": "2026-12-30 05:44:32",
+  "count": 8150,
   "items": [
+    {
+      "id": "mkt:01a2c3bf-e857-7dd3-b2c6-dfc18e20d92f",
+      "time": "2026-12-30 05:41:02",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "U.S. API crude oil production was 14,000 b/d in the week ended Dec. 25, versus -60,000 b/d previously."
+    },
+    {
+      "id": "mkt:01a2c3bf-d001-7dd3-b2c6-d1f9f903df22",
+      "time": "2026-12-30 05:40:57",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | API Weekly Crude Oil Runs (Dec.25) | actual 14000M | previous -60000M"
+    },
+    {
+      "id": "mkt:01a2c3bf-c76a-7dd3-b2c6-cd85355fe74a",
+      "time": "2026-12-30 05:40:54",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish"
+      ],
+      "text": "U.S. API refined product imports fell to 41,000 bpd in the week ended Dec. 25, from 246,000 bpd previously."
+    },
+    {
+      "id": "mkt:01a2c3bf-b251-7dd3-b2c6-c691785e4923",
+      "time": "2026-12-30 05:40:49",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | API Weekly Petroleum Products Imports (Dec.25) | actual 41000M | previous 246000M"
+    },
+    {
+      "id": "mkt:01a2c3bf-a3de-7dd3-b2c6-b8372ce0629d",
+      "time": "2026-12-30 05:40:45",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "U.S. API crude oil imports fell 320,000 barrels in the week to Dec. 25, versus a 556,000-barrel increase previously."
+    },
+    {
+      "id": "mkt:01a2c3bf-8d37-7dd3-b2c6-b445de053f54",
+      "time": "2026-12-30 05:40:39",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | API Weekly Crude Oil Imports (Dec.25) | actual -320000M | previous 556000M"
+    },
+    {
+      "id": "mkt:01a2c3bf-79ae-7dd3-b2c6-ae7f3f767984",
+      "time": "2026-12-30 05:40:35",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish"
+      ],
+      "text": "U.S. API heating oil inventories fell 565,000 barrels in the week ended Dec. 25, versus a 223,000-barrel increase previously."
+    },
+    {
+      "id": "mkt:01a2c3bf-638e-7dd3-b2c6-a4fb828acefe",
+      "time": "2026-12-30 05:40:29",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | API Weekly Heating Oil Stocks Change (Dec.25) | actual -565000M | previous 223000M"
+    },
     {
       "id": "mkt:01a2c3bf-5453-7dd3-b2c6-98432b15aa36",
       "time": "2026-12-30 05:40:25",
@@ -71542,206 +71628,6 @@
         "WTI"
       ],
       "text": "UKMTO received a delayed report that a tanker was struck by an unidentified projectile near Iraq’s Basra Oil Terminal."
-    },
-    {
-      "id": "mkt:01a29fb6-2662-7ccf-8639-2486c36703ca",
-      "time": "2026-12-23 05:44:04",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Chinese Ambassador to the United States Xie Feng met Medtronic Chairman and CEO Geoff Martha on Dec. 22, 2026, at Martha’s request. They exchanged views on China-U.S. healthcare cooperation."
-    },
-    {
-      "id": "mkt:01a29fb5-c1d4-7ccf-8639-1c68d2ced8df",
-      "time": "2026-12-23 05:43:38",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish"
-      ],
-      "text": "U.S. API Cushing crude inventories rose 1.734 mln barrels in the week to Dec. 18, after a 695,000-barrel draw the previous week."
-    },
-    {
-      "id": "mkt:01a29fb5-af2b-7ccf-8639-14df70a605b2",
-      "time": "2026-12-23 05:43:32",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bullish",
-        "Brent"
-      ],
-      "text": "U.S. crude oil production fell 60,000 b/d in the week ended Dec. 18, versus a 67,000 b/d decline previously."
-    },
-    {
-      "id": "mkt:01a29fb5-aa39-7ccf-8639-0b233ddee33c",
-      "time": "2026-12-23 05:43:32",
-      "tags": [
-        "MKT News",
-        "Economic Calendar",
-        "Important"
-      ],
-      "text": "United States | API Weekly Cushing Crude Oil Stocks Change (Dec.18) | actual 1734000M | previous -695000M"
-    },
-    {
-      "id": "mkt:01a29fb5-9808-7ccf-8639-01088b01a45a",
-      "time": "2026-12-23 05:43:27",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy"
-      ],
-      "text": "U.S. API refined product imports rose to 246,000 b/d in the week ended Dec. 18, from -341,000 b/d previously."
-    },
-    {
-      "id": "mkt:01a29fb5-9260-7ccf-8638-fe75ab971064",
-      "time": "2026-12-23 05:43:26",
-      "tags": [
-        "MKT News",
-        "Economic Calendar"
-      ],
-      "text": "United States | API Weekly Crude Oil Runs (Dec.18) | actual -60000M | previous -67000M"
-    },
-    {
-      "id": "5297514",
-      "time": "2026-12-23 05:43:23",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國至12月18日當週API原油庫存 248.4萬桶，預期-26萬桶，前值-143.2萬桶。"
-    },
-    {
-      "id": "mkt:01a29fb5-7ae0-7ccf-8638-f3b2eeece6f4",
-      "time": "2026-12-23 05:43:20",
-      "tags": [
-        "MKT News",
-        "Economic Calendar"
-      ],
-      "text": "United States | API Weekly Petroleum Products Imports (Dec.18) | actual 246000M | previous -341000M"
-    },
-    {
-      "id": "mkt:01a29fb5-7615-7ccf-8638-ec837880b4f1",
-      "time": "2026-12-23 05:43:18",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish"
-      ],
-      "text": "U.S. API crude oil imports rose by 556,000 barrels in the week to Dec. 18, versus a 980,000-barrel decline previously."
-    },
-    {
-      "id": "mkt:01a29fb5-5cca-7ccf-8638-e09aa7c9f213",
-      "time": "2026-12-23 05:43:12",
-      "tags": [
-        "MKT News",
-        "Economic Calendar"
-      ],
-      "text": "United States | API Weekly Crude Oil Imports (Dec.18) | actual 556000M | previous -980000M"
-    },
-    {
-      "id": "mkt:01a29fb5-5755-7ccf-8638-dcdca58dcbba",
-      "time": "2026-12-23 05:43:11",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish"
-      ],
-      "text": "U.S. API heating oil inventories rose 223,000 barrels in the week ended Dec. 18, versus a 398,000-barrel increase previously."
-    },
-    {
-      "id": "5297513",
-      "time": "2026-12-23 05:43:05",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【中國駐美國大使謝鋒會見美敦力公司董事長兼執行長馬薩】2026年12月22日，中國駐美國大使謝鋒應約會見美敦力公司董事長兼執行長馬薩，雙方就中美醫療合作等交換意見。謝鋒指出，元首外交推動構建中美建設性戰略穩定關係，為兩國經貿合作指明方向。中國經濟向新向優向好發展，為世界提供越來越多的投資機遇、市場機遇、合作機遇。希望美敦力抓住機遇，繼續深耕中國市場，在深化合作中共享紅利、共同發展。(中國駐美大使館)"
-    },
-    {
-      "id": "mkt:01a29fb5-40fe-7ccf-8638-d157007a3c82",
-      "time": "2026-12-23 05:43:05",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish",
-        "Brent"
-      ],
-      "text": "U.S. API distillate inventories rose by 3.798 mln barrels in the week ended Dec. 18, versus expectations for a 620,000-barrel increase and a prior 255,000-barrel rise."
-    },
-    {
-      "id": "mkt:01a29fb5-3e03-7ccf-8638-c99f1d7dc0fb",
-      "time": "2026-12-23 05:43:04",
-      "tags": [
-        "MKT News",
-        "Economic Calendar"
-      ],
-      "text": "United States | API Weekly Heating Oil Stocks Change (Dec.18) | actual 223000M | previous 398000M"
-    },
-    {
-      "id": "mkt:01a29fb5-23b0-7ccf-8638-c4d38b3c67d9",
-      "time": "2026-12-23 05:42:57",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish",
-        "Brent"
-      ],
-      "text": "U.S. API gasoline inventories rose 4.056 mln barrels in the week ended Dec. 18, versus expectations for a 1.81 mln-barrel increase and a prior 495,000-barrel increase."
-    },
-    {
-      "id": "mkt:01a29fb5-210f-7ccf-8638-beb83e68c4fd",
-      "time": "2026-12-23 05:42:57",
-      "tags": [
-        "MKT News",
-        "Economic Calendar",
-        "Important"
-      ],
-      "text": "United States | API Weekly Distillate Stocks Change (Dec.18) | actual 3798000M | consensus 620000M | previous 255000M"
-    },
-    {
-      "id": "mkt:01a29fb5-076a-7ccf-8638-b3126233724e",
-      "time": "2026-12-23 05:42:50",
-      "tags": [
-        "MKT News",
-        "Economic Calendar",
-        "Important"
-      ],
-      "text": "United States | API Weekly Gasoline Stocks Change (Dec.18) | actual 4056000M | consensus 1810000M | previous 495000M"
-    },
-    {
-      "id": "mkt:01a29fb4-f2f1-7ccf-8638-accece7b5f4a",
-      "time": "2026-12-23 05:42:45",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish",
-        "Brent"
-      ],
-      "text": "U.S. API crude oil inventories rose 2.484 mln barrels in the week to Dec. 18, versus expectations for a 260,000-barrel draw and a prior 1.432 mln-barrel draw."
-    },
-    {
-      "id": "mkt:01a29fb4-e103-7ccf-8638-a5ff2eb48007",
-      "time": "2026-12-23 05:42:41",
-      "tags": [
-        "MKT News",
-        "Economic Calendar",
-        "Important"
-      ],
-      "text": "United States | API Weekly Crude Oil Stocks Change (Dec.18) | actual 2484000M | consensus -260000M | previous -1432000M"
     }
   ]
 }

@@ -1,7 +1,93 @@
 {
   "date": "2026-12-30",
-  "count": 229,
+  "count": 237,
   "items": [
+    {
+      "id": "mkt:01a2c3bf-e857-7dd3-b2c6-dfc18e20d92f",
+      "time": "2026-12-30 05:41:02",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "U.S. API crude oil production was 14,000 b/d in the week ended Dec. 25, versus -60,000 b/d previously."
+    },
+    {
+      "id": "mkt:01a2c3bf-d001-7dd3-b2c6-d1f9f903df22",
+      "time": "2026-12-30 05:40:57",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | API Weekly Crude Oil Runs (Dec.25) | actual 14000M | previous -60000M"
+    },
+    {
+      "id": "mkt:01a2c3bf-c76a-7dd3-b2c6-cd85355fe74a",
+      "time": "2026-12-30 05:40:54",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish"
+      ],
+      "text": "U.S. API refined product imports fell to 41,000 bpd in the week ended Dec. 25, from 246,000 bpd previously."
+    },
+    {
+      "id": "mkt:01a2c3bf-b251-7dd3-b2c6-c691785e4923",
+      "time": "2026-12-30 05:40:49",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | API Weekly Petroleum Products Imports (Dec.25) | actual 41000M | previous 246000M"
+    },
+    {
+      "id": "mkt:01a2c3bf-a3de-7dd3-b2c6-b8372ce0629d",
+      "time": "2026-12-30 05:40:45",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "U.S. API crude oil imports fell 320,000 barrels in the week to Dec. 25, versus a 556,000-barrel increase previously."
+    },
+    {
+      "id": "mkt:01a2c3bf-8d37-7dd3-b2c6-b445de053f54",
+      "time": "2026-12-30 05:40:39",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | API Weekly Crude Oil Imports (Dec.25) | actual -320000M | previous 556000M"
+    },
+    {
+      "id": "mkt:01a2c3bf-79ae-7dd3-b2c6-ae7f3f767984",
+      "time": "2026-12-30 05:40:35",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bullish"
+      ],
+      "text": "U.S. API heating oil inventories fell 565,000 barrels in the week ended Dec. 25, versus a 223,000-barrel increase previously."
+    },
+    {
+      "id": "mkt:01a2c3bf-638e-7dd3-b2c6-a4fb828acefe",
+      "time": "2026-12-30 05:40:29",
+      "tags": [
+        "MKT News",
+        "Economic Calendar"
+      ],
+      "text": "United States | API Weekly Heating Oil Stocks Change (Dec.25) | actual -565000M | previous 223000M"
+    },
     {
       "id": "mkt:01a2c3bf-5453-7dd3-b2c6-98432b15aa36",
       "time": "2026-12-30 05:40:25",
