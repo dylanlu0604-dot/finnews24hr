@@ -1,7 +1,15 @@
 {
   "date": "2026-12-30",
-  "count": 206,
+  "count": 207,
   "items": [
+    {
+      "id": "mkt:01a2c3a5-7bc1-7dd3-b2c6-2ee437feb013",
+      "time": "2026-12-30 05:12:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Two F-16s collided and caught fire at Tucson International Airport in Arizona; both pilots ejected safely, KVOA News 4 Tucson reported."
+    },
     {
       "id": "mkt:01a2c3a3-87c5-7dd3-b2c6-209a042a8f9a",
       "time": "2026-12-30 05:10:03",
