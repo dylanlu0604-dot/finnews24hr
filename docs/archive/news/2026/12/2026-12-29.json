@@ -1,7 +1,104 @@
 {
   "date": "2026-12-29",
-  "count": 1149,
+  "count": 1159,
   "items": [
+    {
+      "id": "5309302",
+      "time": "2026-12-29 21:56:49",
+      "tags": [
+        "市場"
+      ],
+      "text": "標普500指數期貨轉為上漲。"
+    },
+    {
+      "id": "5309301",
+      "time": "2026-12-29 21:56:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗國防部長梅赫達德·阿赫拉吉週二表示，自3月伊朗新年開始以來，該國的導彈和無人機生產“以不斷加快的速度且未受干擾地”持續進行。生產將以“更高的速度和產能”推進。他還承諾將在軍事技術方面取得進一步進展，並加強伊朗的防禦能力。"
+    },
+    {
+      "id": "mkt:01a2c216-0578-7dd3-b2c0-bc74580d38ce",
+      "time": "2026-12-29 21:55:52",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "SHOP.TO",
+        "Impact bullish"
+      ],
+      "text": "【Shopify's Canadian shares hit record on online sales growth and AI optimism】Shopify's Canadian-listed shares hit a record high this month, buoyed by online sales growth and optimism that AI will benefit the e-commerce company. The Ottawa-based company rose 0.7% to C$257.88 last Thursday, surpassing its October record. Shares have gained more than 45% since late November. Baird analyst Colin Sebastian said the rally reflects both strong growth momentum and a view that AI agent-driven commerce could benefit Shopify's platform rather than disrupt it. Earlier this year, fears that AI would upend Shopify's business had swept the stock into a broader selloff over AI disruption risks."
+    },
+    {
+      "id": "mkt:01a2c215-f408-7dd3-b2c0-b6601d38c1d4",
+      "time": "2026-12-29 21:55:47",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "Iranian Parliament Speaker Ghalibaf said improved energy efficiency could save the equivalent of 1.8 million barrels of crude oil per day."
+    },
+    {
+      "id": "5309300",
+      "time": "2026-12-29 21:55:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "【無錫市委書記蔣鋒與國投集團董事長付剛峰一行會談】據無錫日報訊息，12月29日，無錫市委書記蔣鋒與國投集團董事長付剛峰一行會談，雙方圍繞加強央地合作、促進互利共贏進行深入交流。"
+    },
+    {
+      "id": "5309299",
+      "time": "2026-12-29 21:55:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中電博微：擬資產置換涉及博微電氣股權評估增值50.52%】中電博微電子科技有限公司公告稱，公司擬開展資產置換，委託中聯資產評估集團對所持合肥博微電氣科技有限公司全部股東權益進行評估，評估基準日為2026年10月31日。本次評估選用收益法結果作為最終結論，博微電氣淨資產賬面值25864.68萬元，評估值38931.63萬元，評估增值13066.95萬元，增值率50.52%。評估結果使用有效期為2026年10月31日至2027年10月30日。"
+    },
+    {
+      "id": "mkt:01a2c215-8cd3-7dd3-b2c0-ab9f201c364d",
+      "time": "2026-12-29 21:55:21",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy",
+        "S&P500",
+        "Impact bullish",
+        "DXY"
+      ],
+      "text": "U.S. Redbook retail sales rose 12.1% YoY in the week ended Dec. 26, versus 11.6% previously."
+    },
+    {
+      "id": "5309298",
+      "time": "2026-12-29 21:55:21",
+      "tags": [
+        "資料",
+        "國際"
+      ],
+      "text": "美國至12月26日當週紅皮書商業零售銷售年率 12.1%，前值11.6%。"
+    },
+    {
+      "id": "5309297",
+      "time": "2026-12-29 21:55:18",
+      "tags": [
+        "公司"
+      ],
+      "text": "【四創電子：博微長安100%股權評估值3.96億元】四創電子公告稱，公司擬以持有的安徽博微長安電子有限公司100%股權，與中電博微電子科技有限公司持有的合肥博微電氣科技有限公司100%股權進行資產置換。以2026年10月31日為評估基準日，博微長安股東全部權益賬面值34777.86萬元，評估值39628.68萬元，增值4850.82萬元，增值率13.95%，評估結果有效期為2026年10月31日至2027年10月30日。"
+    },
+    {
+      "id": "mkt:01a2c215-77a7-7dd3-b2c0-a4fed0af0df4",
+      "time": "2026-12-29 21:55:16",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "United States | Redbook Retail Sales (YoY) (Dec.26) | actual 12.1% | previous 11.6%"
+    },
     {
       "id": "mkt:01a2c212-9e63-7dd3-b2c0-9e3251266925",
       "time": "2026-12-29 21:52:09",
