@@ -1,7 +1,68 @@
 {
   "date": "2026-12-29",
-  "count": 1089,
+  "count": 1096,
   "items": [
+    {
+      "id": "5309260",
+      "time": "2026-12-29 21:19:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度證券交易委員會（SEBI）要求線上債券平臺廣告中必須包含風險提示。"
+    },
+    {
+      "id": "mkt:01a2c1f4-2e7f-7dd3-b2c0-0ddff72ff4fa",
+      "time": "2026-12-29 21:18:54",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Yuandian Robotics begins delivery of 5,000 consumer humanoid robots, a global first】LeXiang Technology said on Dec. 29 that its subsidiary Yuandian Robotics held a ceremony in Suzhou marking the mass-production rollout and delivery of 5,000 M1 humanoid robots. The company said the M1 is the first consumer humanoid robot globally to reach this production scale. Yuandian aims to make its consumer robots a next-generation home-based physical AI interface, offering proactive sensing, natural interaction and autonomous action."
+    },
+    {
+      "id": "5309259",
+      "time": "2026-12-29 21:18:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【韓國交易所斥資400億韓元 擬引入AI升級監察系統】韓國交易所正推進招標，截止時間為明年1月5日，其中一項86.2億韓元專案用於替換老舊行情資訊系統基礎設施，目標更換2017年投入使用的裝置，同步配合正在推進的市場監察系統升級，提升市場執行穩定性。 韓國交易所還計劃研討將人工智慧技術應用於市場監察，為後續進一步延長交易時間做準備。升級後的監察系統目標在2028年第二季度上線。"
+    },
+    {
+      "id": "5309258",
+      "time": "2026-12-29 21:18:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【元點機器人全球首個5000臺消費級人形機器人量產交付】記者獲悉，12月29日，樂享科技旗下元點機器人在蘇州舉行M1人形機器人5000臺量產下線交付儀式。據瞭解，元點機器人M1於10月開啟批次交付，目前已率先部署進入幼兒園、康養機構、家庭等應用場景。"
+    },
+    {
+      "id": "mkt:01a2c1f2-5a22-7dd3-b2c0-05298a295567",
+      "time": "2026-12-29 21:16:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "An Al Jazeera correspondent reported two Israeli airstrikes near Muhaybib in the Marjayoun district of southern Lebanon."
+    },
+    {
+      "id": "5309257",
+      "time": "2026-12-29 21:16:40",
+      "tags": [
+        "市場"
+      ],
+      "text": "洲際交易所原糖期貨  上漲近 3%，至每磅 17.58 美分。"
+    },
+    {
+      "id": "5309256",
+      "time": "2026-12-29 21:16:37",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "【阿聯酋：明年油氣板塊 GDP 將因原油增產上升 19%】據阿聯酋央行資料，在原油產量增加以及規劃內基建專案的支撐下，阿聯酋預計其油氣相關國內生產總值明年將增長近兩成。央行季度經濟報告顯示，6 月至 10 月原油日均產量為 390 萬桶，10 月產量同比上升 19%。在原油增產、非石油板塊提速增長的帶動下，阿聯酋預計 2027 年實際 GDP 增速可達 9.4%；央行預測非石油板塊增速為 6.2%，對比 2026 年的 0.9% 明顯回升。"
+    },
     {
       "id": "5309255",
       "time": "2026-12-29 21:16:20",
