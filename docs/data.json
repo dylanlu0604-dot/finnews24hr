@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-30 05:55:45",
-  "count": 8149,
+  "updated": "2026-12-30 05:59:29",
+  "count": 8145,
   "items": [
+    {
+      "id": "5309633",
+      "time": "2026-12-30 05:56:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "【朱昌日被補選為朝鮮最高人民會議常任委員會委員長】據朝中社12月30日報道，朝鮮第十五屆最高人民會議第二次會議於28日和29日在平壤議事堂舉行。根據朝鮮勞動黨九屆三中全會決定的幹部推薦案，補選朱昌日為朝鮮最高人民會議議長、最高人民會議常任委員會委員長。（新華社）"
+    },
     {
       "id": "mkt:01a2c3c9-d04f-7dd3-b2c7-0524156cdc55",
       "time": "2026-12-30 05:51:52",
@@ -71567,52 +71575,6 @@
         "國際"
       ],
       "text": "特朗普稱，計劃將紅十字會總部用作白宮辦公場地，並在任期結束後把該處資產捐還給政府。"
-    },
-    {
-      "id": "5297522",
-      "time": "2026-12-23 05:57:04",
-      "tags": [
-        "國際"
-      ],
-      "text": "國際貨幣基金組織將烏克蘭2026-2029年的預計融資缺口從7月份的1403億美元上調至1655億美元。"
-    },
-    {
-      "id": "mkt:01a29fc2-002b-7ccf-8639-5adb8da769f0",
-      "time": "2026-12-23 05:57:00",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "The IMF raised its estimate of Ukraine’s financing gap for 2026-29 to $165.5 bln from $140.3 bln in July."
-    },
-    {
-      "id": "5297521",
-      "time": "2026-12-23 05:56:48",
-      "tags": [
-        "國際"
-      ],
-      "text": "國際貨幣基金組織檔案顯示，烏克蘭表示已獲得2027年508億美元的融資保證，不包括國際貨幣基金組織的資金。"
-    },
-    {
-      "id": "mkt:01a29fc1-aabe-7ccf-8639-537b910dc937",
-      "time": "2026-12-23 05:56:38",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "An IMF document shows Ukraine has secured $50.8 billion in financing assurances for 2027, in addition to IMF funding."
-    },
-    {
-      "id": "mkt:01a29fc1-1be7-7ccf-8639-48c182924e74",
-      "time": "2026-12-23 05:56:02",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "The IMF said Ukraine has firm financing commitments for the next 12 months and favorable prospects for the remainder of the program."
     }
   ]
 }
