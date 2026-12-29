@@ -1,7 +1,72 @@
 {
   "date": "2026-12-29",
-  "count": 723,
+  "count": 730,
   "items": [
+    {
+      "id": "mkt:01a2c038-1f53-7dd3-b2b8-86c3f7777e21",
+      "time": "2026-12-29 13:13:52",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "688795.SS",
+        "Impact bullish"
+      ],
+      "text": "Moore Threads shares rose as much as 12% in afternoon trading and are now up more than 8%, with turnover exceeding 3.3 bln yuan."
+    },
+    {
+      "id": "5308377",
+      "time": "2026-12-29 13:13:39",
+      "tags": [
+        "市場"
+      ],
+      "text": "澳大利亞S&P/ASX 200指數收盤上漲0.6%，至9078點。"
+    },
+    {
+      "id": "mkt:01a2c037-a9b1-7dd3-b2b8-7f22828e38e4",
+      "time": "2026-12-29 13:13:22",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【European IPO proceeds fall 16% in 2026, bucking global surge】European IPO proceeds totaled about $14.9 bln through mid-December, down 16% from 2025, while global proceeds more than doubled to $333 bln, according to LSEG. Geopolitical turmoil and volatility in key sectors including software and defense prompted prospective issuers to delay plans, extending the post-pandemic slump. UK IPO proceeds fell 64% to $1.1 bln."
+    },
+    {
+      "id": "mkt:01a2c036-e356-7dd3-b2b8-73cbf08ebf79",
+      "time": "2026-12-29 13:12:32",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Florida governor warns pushing for regime change in Cuba could trigger chaos】A Republican U.S. senator from Kansas said there was no sign Cuba posed an imminent threat to the United States, while Florida Governor Ron DeSantis warned that pushing for regime change could trigger chaos, U.S. media reported on the 28th."
+    },
+    {
+      "id": "mkt:01a2c036-b025-7dd3-b2b8-6c3dd0bd05c5",
+      "time": "2026-12-29 13:12:18",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【South Korea plans to adjust income tax brackets and raise tax-free meal allowance】South Korea plans to raise taxable income thresholds for its two lowest personal income tax brackets and increase the tax-exempt meal allowance to ease pressure from rising living costs. The government also plans to adjust brackets every two years based on inflation, effectively indexing income taxes to inflation amid criticism that nominal income growth has pushed up tax burdens while real incomes stagnate. The income ceiling for the 6% rate would rise to 15 million won from 14 million won, and that for the 15% rate to 53 million won from 50 million won. The government also plans to lower the tax deduction cap for people earning more than 120 million won a year. The changes require parliamentary approval and are expected to take effect in 2027."
+    },
+    {
+      "id": "5308376",
+      "time": "2026-12-29 13:12:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美訊息人士：古巴無人機專案威脅美國是“胡說八道”】據美國有線電視新聞網28日援引多名訊息人士的話報道，特朗普政府關於古巴無人機專案對美國本土構成直接威脅的說法是“胡說八道”，美國的打擊“蠢得要命”。報道說，包括國務卿魯比奧、國防部長赫格塞思、中央情報局局長拉特克利夫在內的多名美國官員當地時間28日下午向國會高層做了關於對古巴軍事打擊行動的電話簡報。美政府方面在簡報會上稱，儘管對美國“沒有迫在眉睫的威脅”，但古巴只要擁有任何無人機能力都對美構成威脅，足以證明對其使用軍事力量是正當的，而且“古巴因其靠近美國而具有獨特性”。報道援引瞭解簡報的訊息人士的話說，古巴無人機給美國帶來的威脅“並不嚴重”，“完全不清楚其中任何一架能否打到美國境內任何目標”。即將接任美國國會參議院情報委員會主席的民主黨人馬克·沃納在聽取簡報後對美國有線電視新聞網說：“如果這不是迫在眉睫的威脅，那為什麼是現在？”（新華社）"
+    },
+    {
+      "id": "5308375",
+      "time": "2026-12-29 13:11:23",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "交換機概念午後走強，菲菱科思20cm漲停，此前恆為科技、星網銳捷漲停，銳捷網路漲超15%，紫光股份衝擊漲停。"
+    },
     {
       "id": "5308374",
       "time": "2026-12-29 13:10:21",
