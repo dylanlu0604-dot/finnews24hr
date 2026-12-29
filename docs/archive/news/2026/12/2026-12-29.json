@@ -1,7 +1,68 @@
 {
   "date": "2026-12-29",
-  "count": 1138,
+  "count": 1145,
   "items": [
+    {
+      "id": "mkt:01a2c210-e079-7dd3-b2c0-979826cfdddf",
+      "time": "2026-12-29 21:50:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. government issued final regulations for the Trump Account pilot program."
+    },
+    {
+      "id": "mkt:01a2c210-de88-7dd3-b2c0-8926d5f46053",
+      "time": "2026-12-29 21:50:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Guangdong gaming revenue tops 300 bln yuan for first time in 2026, exceeding 80% of national total】Guangdong gaming revenue reached 300.775 bln yuan in 2026, up 6.05% YoY and accounting for 80.98% of China’s total, the 2026 Guangdong Gaming Industry Development Report showed. Overseas gaming revenue rose 13.25% to 52.579 bln yuan. Mobile-game revenue increased 4.74% to 221.659 bln yuan, or 82.58% of the national total. Client-game revenue rose 10.08% to 76.677 bln yuan, extending double-digit growth for a second consecutive year. The report was released in Guangzhou on the 29th."
+    },
+    {
+      "id": "5309293",
+      "time": "2026-12-29 21:50:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國發布美國總統特朗普賬戶試點專案最終監管規定。"
+    },
+    {
+      "id": "mkt:01a2c210-b2ab-7dd3-b2c0-84d6b46e239c",
+      "time": "2026-12-29 21:50:03",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "U.S. October FHFA house price index MoM and S&P/Case-Shiller 20-city unadjusted home price index YoY due in 10 minutes."
+    },
+    {
+      "id": "5309292",
+      "time": "2026-12-29 21:49:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：伊朗與立陶宛討論領事事務。"
+    },
+    {
+      "id": "mkt:01a2c20f-fce7-7dd3-b2c0-7c004d91594a",
+      "time": "2026-12-29 21:49:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Former Israeli Prime Minister Netanyahu said Eisenkot had formed a deceptive government and that they would bring it down."
+    },
+    {
+      "id": "5309291",
+      "time": "2026-12-29 21:46:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "內塔尼亞胡：艾森科特組建了一個欺騙性政府：他向蒂比和 Abbas 提供了利益，卻未給作戰人員留下任何資源。我們將推翻這個糟糕的政府，並恢復給予我國作戰人員的津貼。"
+    },
     {
       "id": "5309290",
       "time": "2026-12-29 21:46:03",
