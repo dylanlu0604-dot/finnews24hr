@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-29 13:41:37",
-  "count": 8310,
+  "updated": "2026-12-29 13:45:23",
+  "count": 8312,
   "items": [
+    {
+      "id": "5308398",
+      "time": "2026-12-29 13:43:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭首都基輔傳出爆炸聲。（央視）"
+    },
+    {
+      "id": "mkt:01a2c053-5404-7dd3-b2b8-df12ef38d24c",
+      "time": "2026-12-29 13:43:35",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "LME aluminum falls more than 2% intraday to $2,530.50/ton."
+    },
     {
       "id": "5308397",
       "time": "2026-12-29 13:40:01",
