@@ -1,7 +1,58 @@
 {
   "date": "2026-12-29",
-  "count": 732,
+  "count": 738,
   "items": [
+    {
+      "id": "5308382",
+      "time": "2026-12-29 13:21:49",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "韓國總統辦公室週二宣佈，計劃提高最低兩檔個人所得稅稅率的適用收入上限，並上調餐費補貼免稅額度，以緩解生活成本上漲帶來的壓力。"
+    },
+    {
+      "id": "5308381",
+      "time": "2026-12-29 13:21:04",
+      "tags": [
+        "公司"
+      ],
+      "text": "【新研股份：旗下四川新航鈦可控核聚變裝置模組下線交付】據新研股份訊息，近日，由新研股份旗下四川新航鈦科技有限公司（簡稱“四川新航鈦”）承製國內頭部聚變裝備單位的託卡馬克裝置偏濾器支撐模組順利下線交付。此次成果是公司服務國家可控核聚變戰略的務實實踐，也是公司向磁約束聚變裝備核心結構件領域穩步邁進的重要標誌。"
+    },
+    {
+      "id": "mkt:01a2c03e-9ff5-7dd3-b2b8-998b5d248d6b",
+      "time": "2026-12-29 13:20:58",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Australia’s S&P/ASX 200 rose 50.20 points, or 0.56%, to close at 9,077.10 on Tuesday, Dec. 29."
+    },
+    {
+      "id": "5308380",
+      "time": "2026-12-29 13:20:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國地震臺網自動測定：12月29日13時18分在雲南臨滄市耿馬縣附近（北緯23.50度，東經99.46度）發生3.5級左右地震，最終結果以正式速報為準。"
+    },
+    {
+      "id": "mkt:01a2c03d-232b-7dd3-b2b8-94de44719ff8",
+      "time": "2026-12-29 13:19:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Russian air defenses shot down 21 Ukrainian drones overnight, the Russian Defence Ministry said."
+    },
+    {
+      "id": "mkt:01a2c03c-c181-7dd3-b2b8-8a4ec96c4754",
+      "time": "2026-12-29 13:18:56",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. sources call claim that Cuban drone program threatens U.S. 'nonsense'】U.S. media, citing multiple sources, reported on the 28th that Trump administration claims Cuba's drone program poses a direct threat to the U.S. mainland were 'nonsense' and that a U.S. strike would be 'incredibly stupid.' Secretary of State Marco Rubio, Defense Secretary Pete Hegseth and CIA Director John Ratcliffe briefed congressional leaders by phone on the planned military action against Cuba on the afternoon of the 28th. The administration said Cuba posed no 'imminent threat' but argued that any Cuban drone capability constituted a threat, justifying military force, citing the country's proximity to the United States. Sources familiar with the briefing said the threat was 'not serious' and it was unclear whether any Cuban drone could reach a target in the United States."
+    },
     {
       "id": "5308379",
       "time": "2026-12-29 13:17:25",
