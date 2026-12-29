@@ -1,7 +1,46 @@
 {
   "date": "2026-12-30",
-  "count": 207,
+  "count": 211,
   "items": [
+    {
+      "id": "5309622",
+      "time": "2026-12-30 05:15:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "西南航空：圖森國際機場的進出港航班可能遭遇延誤或取消等中斷，持續至12月29日。"
+    },
+    {
+      "id": "5309621",
+      "time": "2026-12-30 05:14:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "西南航空：出於謹慎考慮，建議客戶在另行通知前避開該區域。"
+    },
+    {
+      "id": "5309620",
+      "time": "2026-12-30 05:14:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "西南航空：我們知悉圖森國際機場發生的一起事件。"
+    },
+    {
+      "id": "mkt:01a2c3a7-9013-7dd3-b2c6-30799e702692",
+      "time": "2026-12-30 05:14:27",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "Meta Platforms",
+        "META.O",
+        "Impact bearish"
+      ],
+      "text": "【Meta AI chief: AI will displace founders and hollow out the economy】Meta Platforms Chief AI Officer Alexandr Wang said at a closed-door Silicon Valley founders’ event this summer that technology built by Meta and other tech giants would leave entrepreneurs with little role, while AI could displace human workers and harm society, the New York Times reported. Wang said AI would be better than humans at making money, calling people “idiots,” and described tech giants as a “siphon” that would gradually drain society and the economy. He said he joined Meta because it could become one of a handful of AI labs to control the global economy, and planned to strip the existing AI team of authority and replace it with hires from OpenAI and Google. Wang predicted AI would generate enormous wealth, prompting governments to redistribute it through welfare programs. In a statement, he said the remarks were taken out of context and made while discussing provocative AI scenarios; he said AI risks could be mitigated and expressed optimism about empowering individuals."
+    },
     {
       "id": "mkt:01a2c3a5-7bc1-7dd3-b2c6-2ee437feb013",
       "time": "2026-12-30 05:12:11",
