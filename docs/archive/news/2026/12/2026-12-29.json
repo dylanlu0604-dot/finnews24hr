@@ -1,7 +1,65 @@
 {
   "date": "2026-12-29",
-  "count": 714,
+  "count": 720,
   "items": [
+    {
+      "id": "mkt:01a2c030-5bc8-7dd3-b2b8-5fadd1b39e26",
+      "time": "2026-12-29 13:05:24",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "YONHAP: South Korea seeks to reach an agreement with the United States on fuel for nuclear-powered submarines as soon as possible."
+    },
+    {
+      "id": "5308371",
+      "time": "2026-12-29 13:05:20",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "沙特王國控股公司（Kingdom Holding）將出售其持有的花旗、Meta、Uber和京東等公司的部分股權，總計套現約20.7億美元現金。"
+    },
+    {
+      "id": "5308370",
+      "time": "2026-12-29 13:04:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國地質調查局（USGS）報告稱，大西洋中脊南部發生5.0級地震。"
+    },
+    {
+      "id": "mkt:01a2c02f-4cfd-7dd3-b2b8-559f6fe43fe8",
+      "time": "2026-12-29 13:04:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Thailand plans to issue up to 117.6 bln baht in government bonds in the January-March quarter."
+    },
+    {
+      "id": "mkt:01a2c02e-cb21-7dd3-b2b8-4a7b406f2474",
+      "time": "2026-12-29 13:03:41",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nasdaq100",
+        "Impact bullish"
+      ],
+      "text": "【Survey: South Korea's December exports seen up 87.9% YoY as chip boom continues】South Korean exports are forecast to rise 87.9% YoY in December, slowing from November's 100.3% increase, the biggest in more than 50 years, a Refinitiv poll showed. Exports would post a 19th consecutive month of growth despite concerns about a potential slowdown in global chip demand over the medium term. Imports are expected to rise 35.0% YoY, down from 42.4% in November, while the trade surplus is forecast at $53.05 bln, up from $48.65 bln. Headline inf is seen at 2.68%, little changed from 2.70% in November."
+    },
+    {
+      "id": "5308369",
+      "time": "2026-12-29 13:03:15",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【市場分析：印度股市反彈勢頭良好，蓄勢邁入2027年】隨著近期的回撥更像是大幅拉昇後的盤整，印度股市有望在新年裡表現優異。本月早些時候，Nifty指數再次未能有效突破26,000點關口，且12月以來跌幅已超過2%。近幾周來，印度股市承受著三個熟悉的不利因素：美元走強、原油價格上漲，以及全球資金重新輪動迴流AI相關股票。外資的再度拋售也導致印度盧比回吐了11月的部分漲幅，本月對美元的表現與日元一樣，成為亞洲表現最差的貨幣之一。然而，目前幾乎沒有恐慌的跡象。12月份，印度股市的波動率已下降近20%，回落至13%以下。本月的溫和下跌伴隨著低於平均水平的成交量，且海外投資者的拋售得到了控制。即便上週淨賣出11億美元，他們本季度對印度股票的淨買入額仍超過170億美元。技術形態同樣引人關注。與許多其他亞洲市場不同，Nifty指數目前穩穩站在其50日和200日均線之上。在一年前的低基數上實現盈利復甦，再加上當前較輕的倉位，使得印度股市具備了迎頭趕上的有利條件，有望助力Nifty指數更果斷地突破26,000點。作為亞洲受AI影響最小的市場之一，如果AI交易出現任何波折，印度也將受益，特別是當這能緩解美國高利率和外資拋售帶來的壓力時。"
+    },
     {
       "id": "5308368",
       "time": "2026-12-29 13:02:44",
