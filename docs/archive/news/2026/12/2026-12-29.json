@@ -1,7 +1,76 @@
 {
   "date": "2026-12-29",
-  "count": 1108,
+  "count": 1114,
   "items": [
+    {
+      "id": "mkt:01a2c1ff-2d9c-7dd3-b2c0-4c48ad98a57e",
+      "time": "2026-12-29 21:30:55",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Yemen’s government forces said they carried out 1,237 strikes across all fronts, rendering 863 Houthi commanders and fighters combat-ineffective and destroying or damaging 109 combat vehicles and pieces of military equipment."
+    },
+    {
+      "id": "mkt:01a2c1ff-10d7-7dd3-b2c0-40f32be868a3",
+      "time": "2026-12-29 21:30:47",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Yemen’s government forces said they continued operations under Operation Yemen Dawn in Taiz, Marib, Al Jawf, Hajjah, Lahij, Shabwa and Al Dhale, inflicting significant personnel and equipment losses on Houthi forces, with broad public support."
+    },
+    {
+      "id": "mkt:01a2c1fd-e99f-7dd3-b2c0-3cadd7585d8d",
+      "time": "2026-12-29 21:29:32",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SZSE Component"
+      ],
+      "text": "【China to subsidize new-energy passenger car and pickup purchases at 6% of vehicle price】China’s State Planner and Finance Ministry unveiled the 2027 large-scale equipment renewal and consumer goods trade-in program. For new-energy vehicle purchases, individuals who scrap a passenger vehicle or pickup registered in their name and buy a new-energy passenger vehicle or pickup will receive a subsidy of 12% of the purchase price, capped at 20,000 yuan per vehicle. Those who trade in a vehicle registered in their name for a new-energy passenger vehicle or pickup will receive 8%, capped at 15,000 yuan. New purchases of new-energy passenger vehicles and pickups will qualify for a 6% subsidy, capped at 13,000 yuan per vehicle."
+    },
+    {
+      "id": "mkt:01a2c1fd-a844-7dd3-b2c0-325d1ec39c1e",
+      "time": "2026-12-29 21:29:15",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "XPEV.N",
+        "Impact bullish",
+        "NIO.N",
+        "LI.N"
+      ],
+      "text": "U.S.-listed Chinese EV makers rise premarket: XPeng gains nearly 5%, NIO 3.5% and Li Auto 2.7%."
+    },
+    {
+      "id": "mkt:01a2c1fd-2745-7dd3-b2c0-2abafe7147ad",
+      "time": "2026-12-29 21:28:42",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China",
+        "9880.HK",
+        "Impact bullish"
+      ],
+      "text": "【UBTech wins 244 mln yuan core contract in Yangtze River Delta swarm-intelligence project】UBTech won the core contract for Yancheng Haishu Intelligent Technology’s Collaborative Center for Innovative Swarm-Intelligence Applications, with equipment procurement and installation valued at about 244 mln yuan."
+    },
+    {
+      "id": "5309270",
+      "time": "2026-12-29 21:28:37",
+      "tags": [
+        "市場"
+      ],
+      "text": "小鵬汽車盤前上漲4.9%，蔚來汽車盤前上漲3.5%，理想汽車盤前上漲2.7%。"
+    },
     {
       "id": "5309269",
       "time": "2026-12-29 21:26:52",

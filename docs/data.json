@@ -1,7 +1,76 @@
 {
-  "updated": "2026-12-29 21:28:15",
-  "count": 8144,
+  "updated": "2026-12-29 21:32:00",
+  "count": 8139,
   "items": [
+    {
+      "id": "mkt:01a2c1ff-2d9c-7dd3-b2c0-4c48ad98a57e",
+      "time": "2026-12-29 21:30:55",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Yemen’s government forces said they carried out 1,237 strikes across all fronts, rendering 863 Houthi commanders and fighters combat-ineffective and destroying or damaging 109 combat vehicles and pieces of military equipment."
+    },
+    {
+      "id": "mkt:01a2c1ff-10d7-7dd3-b2c0-40f32be868a3",
+      "time": "2026-12-29 21:30:47",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Yemen’s government forces said they continued operations under Operation Yemen Dawn in Taiz, Marib, Al Jawf, Hajjah, Lahij, Shabwa and Al Dhale, inflicting significant personnel and equipment losses on Houthi forces, with broad public support."
+    },
+    {
+      "id": "mkt:01a2c1fd-e99f-7dd3-b2c0-3cadd7585d8d",
+      "time": "2026-12-29 21:29:32",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SZSE Component"
+      ],
+      "text": "【China to subsidize new-energy passenger car and pickup purchases at 6% of vehicle price】China’s State Planner and Finance Ministry unveiled the 2027 large-scale equipment renewal and consumer goods trade-in program. For new-energy vehicle purchases, individuals who scrap a passenger vehicle or pickup registered in their name and buy a new-energy passenger vehicle or pickup will receive a subsidy of 12% of the purchase price, capped at 20,000 yuan per vehicle. Those who trade in a vehicle registered in their name for a new-energy passenger vehicle or pickup will receive 8%, capped at 15,000 yuan. New purchases of new-energy passenger vehicles and pickups will qualify for a 6% subsidy, capped at 13,000 yuan per vehicle."
+    },
+    {
+      "id": "mkt:01a2c1fd-a844-7dd3-b2c0-325d1ec39c1e",
+      "time": "2026-12-29 21:29:15",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "XPEV.N",
+        "Impact bullish",
+        "NIO.N",
+        "LI.N"
+      ],
+      "text": "U.S.-listed Chinese EV makers rise premarket: XPeng gains nearly 5%, NIO 3.5% and Li Auto 2.7%."
+    },
+    {
+      "id": "mkt:01a2c1fd-2745-7dd3-b2c0-2abafe7147ad",
+      "time": "2026-12-29 21:28:42",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China",
+        "9880.HK",
+        "Impact bullish"
+      ],
+      "text": "【UBTech wins 244 mln yuan core contract in Yangtze River Delta swarm-intelligence project】UBTech won the core contract for Yancheng Haishu Intelligent Technology’s Collaborative Center for Innovative Swarm-Intelligence Applications, with equipment procurement and installation valued at about 244 mln yuan."
+    },
+    {
+      "id": "5309270",
+      "time": "2026-12-29 21:28:37",
+      "tags": [
+        "市場"
+      ],
+      "text": "小鵬汽車盤前上漲4.9%，蔚來汽車盤前上漲3.5%，理想汽車盤前上漲2.7%。"
+    },
     {
       "id": "5309269",
       "time": "2026-12-29 21:26:52",
@@ -71349,100 +71418,6 @@
         "國際"
       ],
       "text": "內塔尼亞胡接受採訪時表示，美國總統特朗普是以色列在白宮有過的最好朋友，優勢明顯，但以色列需要為可能在伊朗問題上單獨行動做好準備，他已將這一判斷告知艾森科特。"
-    },
-    {
-      "id": "5297169",
-      "time": "2026-12-22 21:31:58",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【法拉第未來與Palos Verdes Peninsula學區啟動戰略合作並交付機器人】美國具身智慧機器人公司FF EAI Robotics Ecosystem Inc.今日宣佈，公司已與Palos Verdes Peninsula聯合學區正式啟動戰略合作，共同推進Physical AI機器人教育。FFR已向該學區下屬的Palos Verdes Peninsula高中交付教育機器人及配套課程教材，並向該校提供教師培訓及教學支援。"
-    },
-    {
-      "id": "5297168",
-      "time": "2026-12-22 21:31:28",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "【中國半導體行業協會：全力支援政府採取一切必要措施，維護我國半導體產業合法權益】12月22日，中國半導體行業協會發布宣告：今日冬至，北半球迎來一年中黑夜最長的一天。美國也即將出臺《出口管制現代化法案》（S.6088）。它不僅給中國半導體產業帶來壓力，也必將對全球半導體產業鏈帶來巨大的衝擊。協會全力支援政府採取一切必要措施，維護我國半導體產業合法權益。同時，我們代表行業懇請政府：一、在相關極端法案嚴重損害我國企業合法權益時，採取必要、有力的反制措施；二、對推動單邊限制、脅迫合作的境外機構和企業，採取精準制裁措施；三、重新審定來自美國半導體產品的進口關稅，維護公平競爭和對等原則，維護市場化、國際化競爭秩序，保護產業鏈供應鏈安全。協會呼籲業界同仁：不要再抱有任何幻想！外部挑戰越大，越要堅定信心、團結協同發展！冬至，夜長思進！我們要相信“冬至陽生”：寒氣最盛之時，生機也在悄然積蓄！"
-    },
-    {
-      "id": "5297167",
-      "time": "2026-12-22 21:31:01",
-      "tags": [
-        "央行",
-        "市場",
-        "國際"
-      ],
-      "text": "美國12月費城聯儲非製造業指數下跌12.7。"
-    },
-    {
-      "id": "5297166",
-      "time": "2026-12-22 21:30:51",
-      "tags": [
-        "其他"
-      ],
-      "text": "加拿大統計局快速預估：11月加拿大製造業銷售額較上月增長0.3%。"
-    },
-    {
-      "id": "5297165",
-      "time": "2026-12-22 21:30:42",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "紐約聯儲12月22日常備回購操作中，提交金額為0億美元，接受金額為0億美元。"
-    },
-    {
-      "id": "5297164",
-      "time": "2026-12-22 21:30:35",
-      "tags": [
-        "其他"
-      ],
-      "text": "Jet.AI宣佈一項成本削減計劃，自2027年1月1日起生效，預計每年將減少250萬美元運營費用。"
-    },
-    {
-      "id": "5297163",
-      "time": "2026-12-22 21:30:14",
-      "tags": [
-        "資料"
-      ],
-      "text": "加拿大11月新屋價格指數月率 -0.2%，前值-0.2%。"
-    },
-    {
-      "id": "5297162",
-      "time": "2026-12-22 21:29:22",
-      "tags": [
-        "國際"
-      ],
-      "text": "印度證券交易委員會主席表示，正在審查保證金交易工具的規模。"
-    },
-    {
-      "id": "5297161",
-      "time": "2026-12-22 21:29:16",
-      "tags": [
-        "公司"
-      ],
-      "text": "【旭輝控股：收到滙豐銀行提交的清盤呈請】旭輝控股公告稱，公司收到香港上海滙豐銀行有限公司送交的清盤呈請副本，呈請人已向香港高等法院提交針對公司的清盤呈請，涉公司為旭昌融資提供擔保的未償還本金約5.36億港元，首次聆訊日期定於2027年3月17日。公司認為該呈請不符合債權人最佳利益，正尋求法律意見、擬與呈請人溝通尋求解決方案，目前認為呈請不會對集團業務營運造成重大影響。目前香港高等法院尚未頒佈清盤令，若公司最終被清盤，2026年12月21日後的股份轉讓未獲法院認可令則無效，提醒投資者審慎行事。"
-    },
-    {
-      "id": "5297160",
-      "time": "2026-12-22 21:28:56",
-      "tags": [
-        "國際"
-      ],
-      "text": "以色列國防部長阿維格多·利伯曼表示，我們正在為哈馬斯解除武裝可能失敗做準備。"
-    },
-    {
-      "id": "5297159",
-      "time": "2026-12-22 21:28:22",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "納斯達克100指數期貨跌幅擴大，最新下跌1.5%。"
     }
   ]
 }
