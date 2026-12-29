@@ -1,7 +1,2614 @@
 {
   "date": "2026-12-29",
-  "count": 763,
+  "count": 1068,
   "items": [
+    {
+      "id": "5309240",
+      "time": "2026-12-29 21:03:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "哈薩克開始將本地開採的比特幣納入國家加密貨幣儲備。"
+    },
+    {
+      "id": "5309239",
+      "time": "2026-12-29 21:03:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "Qarakal Quantum獲選參與以色列國家量子計算中心的聯合開發。"
+    },
+    {
+      "id": "mkt:01a2c1e5-369d-7dd3-b2bf-cb348683ed22",
+      "time": "2026-12-29 21:02:33",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Finland to spend 80 mln euros on counter-drone radar system】Finland will spend about 80 mln euros on a counter-drone radar system to improve its ability to detect and counter drones, the Defence Ministry said on the 29th. Defence Minister Antti Häkkänen authorized the armed forces to procure the system. Several drones have entered Finnish airspace this year amid the Ukraine conflict."
+    },
+    {
+      "id": "5309238",
+      "time": "2026-12-29 21:02:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "【芬蘭將斥資8000萬歐元採購反無人機雷達系統】芬蘭國防部29日發表宣告說，芬蘭將斥資約8000萬歐元採購反無人機雷達系統，以提升該國探測和反制無人機的能力。宣告說，芬蘭國防部長海凱寧已授權國防軍採購該系統。海凱寧表示，此次採購旨在提升芬蘭應對空中威脅的能力。受烏克蘭危機影響，今年以來已發生多起無人機進入芬蘭領空事件。（新華社）"
+    },
+    {
+      "id": "5309237",
+      "time": "2026-12-29 21:01:53",
+      "tags": [
+        "市場"
+      ],
+      "text": "Purmind將申請納斯達克資本市場上市。"
+    },
+    {
+      "id": "5309236",
+      "time": "2026-12-29 21:01:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "【蘭州黃河：擬定增募資不超過5億元，實控人譚嶽鑫全額現金認購】蘭州黃河公告，擬向公司實際控制人譚嶽鑫先生髮行不超過5572.98萬股（含本數）股票，譚嶽鑫先生擬以不超過5億元（含本數）現金認購。本次發行前，譚嶽鑫先生合計控制公司26.50%的股份；按發行數量上限計算，發行完成後其控制的股份比例將超過30%，觸發要約收購義務，譚嶽鑫先生承諾本次發行中取得的股份自發行結束之日起36個月內不進行轉讓，待公司股東會非關聯股東批准後，符合免於發出要約的情形。本次權益變動不會導致公司控制權發生實質變化，譚嶽鑫先生仍為公司實際控制人。本次發行尚需公司股東會審議透過、深圳證券交易所稽核透過並經中國證監會同意註冊。"
+    },
+    {
+      "id": "5309235",
+      "time": "2026-12-29 21:00:43",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "Criteo股東批准將公司遷冊至美國。"
+    },
+    {
+      "id": "5309234",
+      "time": "2026-12-29 21:00:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "【江蘇省房地產投資說明會舉辦 劉小濤會見部分房地產企業負責人】據“微訊江蘇”訊息，12月28日下午，江蘇省房地產投資說明會在南京舉辦。省長劉小濤會見部分房地產企業負責人，面對面聽取意見建議。劉小濤在會見時說，江蘇認真落實中央經濟工作會議部署，堅定不移控增量、分類施策去庫存，完善住房需求支援政策，穩妥有序盤活用好存量房地產用地，結合城市更新紮實推進“好房子”建設，努力穩住房地產市場。我們將持續打造一流營商環境，加強專案全生命週期服務，及時解決企業合理訴求。房地產企業負責人表示，將立足自身優勢，深耕江蘇市場，加強盤活存量和做優增量聯動，用心打造高品質產品，更好滿足居民多樣化住房需求。"
+    },
+    {
+      "id": "mkt:01a2c1e3-3b50-7dd3-b2bf-c478cdc40f8d",
+      "time": "2026-12-29 21:00:23",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy",
+        "Industrial Metals",
+        "Market Regions",
+        "Greater China",
+        "Copper",
+        "Impact bearish"
+      ],
+      "text": "China futures' most-active contracts were mostly lower at the start of the night session. Fuel oil and propylene fell nearly 2%; LPG, low-sulfur fuel oil, asphalt, polyethylene and polypropylene dropped more than 1%. International copper and iron ore slipped nearly 1%. Pure benzene and sugar rose nearly 1%."
+    },
+    {
+      "id": "mkt:01a2c1e3-2443-7dd3-b2bf-b9d637a41202",
+      "time": "2026-12-29 21:00:18",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Canada's national economic confidence index was 51.6 for the week ended Dec. 25, versus 51.9 previously."
+    },
+    {
+      "id": "mkt:01a2c1e3-10bf-7dd3-b2bf-b6ede8fc97a0",
+      "time": "2026-12-29 21:00:13",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "Canada | National Economic Confidence Index (Dec.25) | actual 51.6 | previous 51.9"
+    },
+    {
+      "id": "5309233",
+      "time": "2026-12-29 21:00:08",
+      "tags": [
+        "資料"
+      ],
+      "text": "Nanos資料顯示，加拿大消費者信心指數降至51.6。"
+    },
+    {
+      "id": "5309232",
+      "time": "2026-12-29 21:00:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "【國內期貨夜盤開盤】燃料油連續跌1.88%，液化石油氣連續跌1.85%，塑膠連續跌1.69%，丙烯連續跌1.62%，聚丙烯連續跌1.19%。"
+    },
+    {
+      "id": "mkt:01a2c1e2-cc83-7dd3-b2bf-ae001b1fd12d",
+      "time": "2026-12-29 20:59:55",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite"
+      ],
+      "text": "【Jiangsu governor meets property executives at investment briefing】Jiangsu Governor Liu Xiaotao met property company executives in Nanjing on Dec. 28, saying the province would curb new supply, pursue inventory reduction based on local conditions, strengthen housing-demand support and put existing property land to better use. Jiangsu will also advance quality housing through urban renewal and work to stabilize the property market. Liu said the province would improve its business environment and provide full-cycle project services."
+    },
+    {
+      "id": "5309231",
+      "time": "2026-12-29 20:59:34",
+      "tags": [
+        "宏觀",
+        "公司",
+        "兩會"
+      ],
+      "text": "【人大常委會｜報告顯示基層診療人次和佔比連續5年“雙提升”】國務院關於促進公立醫院改革和發展工作情況的報告12月29日提請十四屆全國人大常委會第二十六次會議審議。報告顯示，2021年以來，基層診療人次和佔比連續5年“雙提升”，推動實現“日常疾病在基層解決”。近年來，我國積極發揮公立醫院在分級診療體系中的作用，持續提升基層服務能力。根據報告，三級公立醫院幫扶1000餘所縣級醫院，推動人員和服務下沉基層。深入實施醫療衛生強基工程，超過90%的居民在15分鐘內能到達最近的醫療服務點。運用人工智慧賦能基層能力提升，遠端醫療服務網路覆蓋所有地市和縣區。擴大基層藥品種類，加強與上級醫院用藥銜接。同時，緊密型醫聯體加快建設。81個城市開展緊密型城市醫療集團試點，2199個縣區推進緊密型縣域醫共體建設。對符合條件的緊密型縣域醫共體實行醫保“總額付費、結餘留用、合理超支分擔”。2025年，超過90%的縣域醫共體基層單位有上級醫院醫務人員長期派駐，約80%的縣區初步建成影像、心電、檢驗等資源共享中心，推動實現“一般病在市縣解決”。報告顯示，我國佈局建設一批國家醫學中心和國家區域醫療中心，落實群眾危重症轉診會診、基層醫療衛生機構幫扶等功能定位，帶動全國和區域醫療水平整體提升，推動實現“大病不出省”。(新華社)"
+    },
+    {
+      "id": "5309230",
+      "time": "2026-12-29 20:59:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動辦公室：收到一份有關霍爾木茲海峽安全事件的延遲報告。一艘即將駛出霍爾木茲海峽的油輪報告稱，船舶左舷遭不明拋射物擊中，導致船上起火，目前火勢已被撲滅。尚無人員傷亡或環境汙染的報告。有關部門正在展開調查，建議過往船舶謹慎航行，並向英國海上貿易行動辦公室報告任何可疑活動。"
+    },
+    {
+      "id": "mkt:01a2c1e1-e9b9-7dd3-b2bf-a5b364fa09c8",
+      "time": "2026-12-29 20:58:57",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "The UK Maritime Trade Operations (UKMTO) said it received a delayed report of a security incident in the Strait of Hormuz. A tanker departing the strait reported being struck on its port side by an unknown projectile, causing a fire that has since been extinguished. No casualties or environmental damage have been reported. Authorities are investigating, and vessels are advised to transit with caution and report suspicious activity to UKMTO."
+    },
+    {
+      "id": "5309229",
+      "time": "2026-12-29 20:58:14",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司未來是否有產品能夠適配人形機器人的需求？君正股份回應  】有投資者向君正股份（300223.SZ）提問，關注到公司儲存晶片已在工業機器人、酒店服務機器人等領域應用，但此前回複稱尚未用於人形機器人。想請教：公司現有的 DRAM、SRAM、Flash 等儲存產品線中，從技術規格和產品規劃角度看，未來是否有產品能夠適配人形機器人的需求？公司在端側 AI 儲存（如3D DRAM、Wide I/O DRAM）上的研釋出局，是否會延伸至人形機器人場景？”12月29日，公司回答表示，公司儲存晶片已在工業機器人、酒店服務機器人等領域實現應用，目前尚未應用於人形機器人。公司正在積極推進面向端側AI的儲存產品研發，其中Wide I/O DRAM主要面向手機、穿戴等端側AI應用，目前已與客戶配合開發；3D DRAM也在持續推進中。未來公司會持續關注市場動態進行產品研發規劃和市場佈局。"
+    },
+    {
+      "id": "5309228",
+      "time": "2026-12-29 20:57:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度外交部就孟加拉國局勢表示，哈西娜非常渴望回國，這一結果也是孟加拉國方面一直尋求的。"
+    },
+    {
+      "id": "5309227",
+      "time": "2026-12-29 20:56:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "比亞迪：從德國紐北到國內五大賽道，騰勢Z以量產規格全部登頂。"
+    },
+    {
+      "id": "5309226",
+      "time": "2026-12-29 20:55:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "【淳中科技：回覆上交所關聯交易事項問詢函】淳中科技公告稱，公司就上交所對其關聯交易事項的問詢函作出回覆。公司先後於2026年3月、12月兩次受讓華騰清創24%、27%股權，累計持股51%，兩次交易相互獨立，不構成一攬子交易。標的公司2025年營收1.48億元、淨虧損1144.85萬元，2026年1-10月營收4792.30萬元、淨利潤384.69萬元；2026年1-10月新籤合同39份，金額約2.66億元。交易完成後華騰清創將納入合併報表，公司將從業務協同、資金內控等方面推進整合。"
+    },
+    {
+      "id": "mkt:01a2c1de-9270-7dd3-b2bf-98955ac6696c",
+      "time": "2026-12-29 20:55:18",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Hong Kong completes first public flight of 2-tonne eVTOL】AutoFlight’s V2000CG CarryAll completed a public flight demonstration in Mui Wo, marking Hong Kong’s first public flight of a 2-tonne unmanned eVTOL and a milestone in the Hong Kong government’s Regulatory Sandbox X pilot. The aircraft has a maximum takeoff weight of 2,000 kg and a 400-kg payload, the highest among eVTOLs in the program. Selected for the pilot’s first batch in June 2026, AutoFlight has conducted dozens of flights across more than 10 test days since launching trials in Mui Wo on Dec. 9."
+    },
+    {
+      "id": "5309225",
+      "time": "2026-12-29 20:55:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "【香港完成首次2噸級eVTOL公開飛行】12月29日，峰飛航空V2000CG凱瑞鷗在香港梅窩完成公開飛行演示。這是香港首次2噸級無人駕駛eVTOL航空器公開飛行展示，也是香港特區政府“監管沙盒X”試點專案取得的又一階段性進展。V2000CG凱瑞鷗最大起飛重量達2000公斤，最大商載400公斤，是目前參與“監管沙盒X”測試的機型中起飛重量最大、載荷能力最高的eVTOL航空器。峰飛航空於2026年6月入選首批試點專案。自12月9日在梅窩啟動飛行測試以來，峰飛航空在香港分階段開展多科目飛行驗證，V2000CG已在10餘個飛行日內完成數十架次飛行。（介面）"
+    },
+    {
+      "id": "mkt:01a2c1dd-f99e-7dd3-b2bf-94a36940be8f",
+      "time": "2026-12-29 20:54:39",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact mixed"
+      ],
+      "text": "【Italian Senate approves 2027 budget, paving way for tax cuts and incentives before election】Italy’s Senate on Tuesday approved Prime Minister Giorgia Meloni’s 2027 budget, completing parliamentary scrutiny and clearing the way for tax cuts and incentives ahead of next year’s election. The revised plan includes measures aimed mainly at middle-income households. Part of the funding will come from suspending deferred-tax benefits for banks and other financial institutions. Key measures expand the income band taxed at 33%, cutting the rate on the €50,001-€55,000 portion of annual income to 33% from 43%, offer incentives for companies hiring young people and lower vehicle ownership taxes."
+    },
+    {
+      "id": "5309224",
+      "time": "2026-12-29 20:54:25",
+      "tags": [
+        "宏觀",
+        "行業",
+        "觀點",
+        "焦點"
+      ],
+      "text": "【崔東樹：2027年汽車補貼政策超預期，樂觀預計國內車市零售增3%新能源滲透率近75%】乘聯分會崔東樹發文稱，“2026年12月29日，國家發展改革委、財政部發布《關於2027年實施大規模裝置更新和消費品以舊換新政策的通知》，2027年的汽車消費補貼政策總體好於我的前期預期。尤其是新能源乘用車新購補貼政策的推出，對拉動首購和增購需求、促進車市恢復增長具有很好的促進作用。此次政策在保持新能源車報廢更新和置換更新補貼力度穩定的基礎上，進一步擴大了新能源車的補貼範圍，將新能源皮卡也納入補貼體系，體現了國家對汽車消費和汽車產業轉型發展的高度重視。比較遺憾的是，燃油車未能延續以舊換新的補貼政策，對穩定燃油車市場和中國汽車企業的國際市場開拓帶來一定壓力。前期我對2027年國內車市的判斷是零售增長2%左右。考慮到此次政策的積極變化，我認為2027年車市恢復增長的基礎進一步增強，樂觀預計2027年國內乘用車零售達到1900萬臺，同比增長3%左右，新能源車零售滲透率有望達到75%左右。”"
+    },
+    {
+      "id": "mkt:01a2c1dd-3e9a-7dd3-b2bf-8ab1ec301ac9",
+      "time": "2026-12-29 20:53:51",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran has thwarted global hegemonic powers, First Vice President Aref said, adding that the young leader of the Islamic Revolution would continue the path set by his two predecessors."
+    },
+    {
+      "id": "5309223",
+      "time": "2026-12-29 20:52:44",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【TCL中環：子公司擬82億元投建合肥大矽片專案並設31億元合資公司】TCL中環公告，控股子公司中環領先擬與合肥經開區管委會簽署投資協議，在合肥實施積體電路用半導體大矽片及其配套專案，投資總額約82億元，規劃12英寸拋光片40萬片/月、外延片20萬片/月產能。中環領先擬與合肥建投、合肥海恆共同設立合資公司作為實施主體，註冊資本31億元，中環領先出資17億元持股54.84%，合肥建投、合肥海恆各出資7億元分別持股22.58%。"
+    },
+    {
+      "id": "5309222",
+      "time": "2026-12-29 20:52:39",
+      "tags": [
+        "公司"
+      ],
+      "text": "【僑銀股份：擬定增募資不超9億元用於相關專案】僑銀股份公告稱，公司2024年度向特定物件發行A股股票募集資金總額不超過9.00億元，扣除發行費用後的淨額擬全部用於“城市大管家”裝備集中配置中心專案、智慧城市管理數字化專案、補充流動資金或償還貸款，擬投入募集資金分別為5.80億元、5000.00萬元、2.70億元。若實際募集資金淨額少於擬投入金額，公司將在募投專案範圍內調整投資安排，不足部分由公司自籌解決。"
+    },
+    {
+      "id": "5309221",
+      "time": "2026-12-29 20:51:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度外交部就孟加拉國前總理哈西娜引渡請求表態：既然她自願選擇返回孟加拉國，這似乎是最顯而易見的處理方式。"
+    },
+    {
+      "id": "mkt:01a2c1db-65ef-7dd3-b2bf-83bee4860fa7",
+      "time": "2026-12-29 20:51:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iranian politician: U.S. military action against Iran has hit a wall; Cuba should emulate Iran】Abtahi, a member of Iran’s Combatant Clergy Association, said the United States, which was supposed to show the world democracy, now effectively says anyone not on its side will face military attack. U.S. strikes on Iran have hit a wall, he said. If Cubans resist as Iran has, they will not become victims of the demands of what he called history’s most brazen and brutal leader."
+    },
+    {
+      "id": "5309220",
+      "time": "2026-12-29 20:47:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "【福建省推出19項惠臺舉措】福建省推出第六批促進兩岸融合發展示範區建設的政策措施，其中包括對臺資企業工業專案給予貼息補助、促進臺資企業開拓內銷市場等多項惠臺舉措。在促進閩臺貿易往來和臺資企業發展方面，福州市對臺資企業實施的工業專案給予市級財政貸款2年貼息補助，最高按實際投放貸款年化2%貼息，單戶企業享受貼息的實際貸款額度最高不超過2億元。為促進臺資企業拓展內銷市場，“福州有禮”公共消費品牌面向在榕臺資企業品牌產品免費開放入駐。多家金融機構共同推出“臺企招商貸”，為到寧德投資的臺資企業開闢金融服務綠色通道，對符合授信條件的臺企提供人民幣10萬元以上的1至10年期貸款，專項信貸額度合計人民幣8億元，用於企業專案建設、固定資產購置，以及原材料採購等支付。福建省還將試點實施進口臺灣家用電器及微型計算機產品認證結果採信便利化措施，設立海關AEO（經認證的經營者）臺資企業培育庫，擴大臺灣遊艇企業在平潭綜合實驗區發展。（新華社）"
+    },
+    {
+      "id": "mkt:01a2c1d6-9003-7dd3-b2bf-78ca0dbf3488",
+      "time": "2026-12-29 20:46:33",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Fujian rolls out 19 Taiwan-focused measures】Fujian province announced its sixth batch of measures to promote cross-Strait integration, including financing and market-access support for Taiwanese businesses. Fuzhou will subsidize interest for two years on loans to eligible industrial projects run by Taiwanese firms, covering up to an annualized 2% of actual loan disbursements, with eligible borrowing capped at 200 mln yuan per company. The city’s “Fuzhou Youli” public-consumption brand will offer free access to products from Taiwanese firms based in Fuzhou. Financial institutions will provide Taiwanese companies investing in Ningde with a dedicated loan channel, offering eligible borrowers loans of at least 100,000 yuan with terms of one to 10 years; the program has a total credit quota of 800 mln yuan for project construction, fixed-asset purchases and raw-material procurement. Fujian will also pilot streamlined recognition of certification results for imported Taiwanese home appliances and microcomputers, establish a customs AEO development pool for Taiwanese firms, and expand opportunities for Taiwanese yacht companies in the Pingtan Comprehensive Experimental Zone."
+    },
+    {
+      "id": "5309219",
+      "time": "2026-12-29 20:46:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "【兩位寧德時代生產部門人士：明年一季度排產預計比今年四季度少20%】往年到12月下旬，寧德時代早就開出3倍工資，動員工人春節留廠加班。不少工人春節只休3天，有的產線一年只停半天。今年即將結束，各個基地還沒開始動員。明年2月，寧德時代生產線的工人們難得能過一個不用加班的春節。兩位寧德時代生產部門人士說，明年一季度排產預計比今年四季度少20%，降幅超出了往年春節前後的季節性波動。（晚點LatePost）"
+    },
+    {
+      "id": "5309218",
+      "time": "2026-12-29 20:45:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "【蘇文電能：擬將回購股份資金總額調整為6000萬元-1.2億元】蘇文電能公告，公司於2026年7月17日審議透過回購公司股份方案，回購股份將全部用於員工持股計劃或股權激勵，回購價格不超過18元/股，回購資金總額不低於人民幣3000萬元且不超過人民幣6000萬元。截至2026年11月30日，公司累計回購公司股份412.33萬股，佔公司總股本的1.9923%，成交總金額為人民幣5589.64萬元（不含交易費用）。2026年12月29日，公司召開第四屆董事會第五次會議，審議透過將回購股份資金總額由“不低於人民幣3000萬元且不超過人民幣6000萬元”調整為“不低於人民幣6000萬元且不超過人民幣1.2億元”，資金來源為自有資金，回購股份價格不變，仍為不超過人民幣18元/股，回購股份數量同步調整，方案其他內容未發生實質變化。"
+    },
+    {
+      "id": "mkt:01a2c1d3-c85c-7dd3-b2bf-7719fc90d1f5",
+      "time": "2026-12-29 20:43:31",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Copper",
+        "Impact bearish"
+      ],
+      "text": "Chile said there had been no new leak at Anglo American’s copper mine."
+    },
+    {
+      "id": "mkt:01a2c1d3-c3ae-7dd3-b2bf-6dba2519cdac",
+      "time": "2026-12-29 20:43:30",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Yemen’s government forces said they exchanged fire with Houthi fighters east of Taiz."
+    },
+    {
+      "id": "5309217",
+      "time": "2026-12-29 20:41:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "智利方面表示，英美資源集團銅礦未發生新的洩漏事故。此前，英美資源集團智利辦公室因發現可疑物品被疏散。"
+    },
+    {
+      "id": "mkt:01a2c1d2-317c-7dd3-b2bf-67a2f1c6d125",
+      "time": "2026-12-29 20:41:47",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China Aerospace Science and Technology Corporation launches aerospace and defense AI model】China Aerospace Science and Technology Corporation (CASIC) launched what it called the first industry-specific AI model for aerospace and defense on Dec. 29 in Beijing. The model draws on specialized knowledge and business data to support automated, digital and intelligent R&D and design, as well as management tools spanning digital assistants, employees and experts."
+    },
+    {
+      "id": "5309216",
+      "time": "2026-12-29 20:40:21",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國航天科工釋出航天防務行業大模型】據中國航天科工訊息，12月29日，中國航天科工集團有限公司在京舉行航天防務行業大模型釋出會，智慧賦能裝備發展全場景、科研生產全流程、經營管理全過程加速升級。據介紹，此次釋出的大模型為航天防務領域首個行業大模型，匯聚了專業通識與高質量業務資料，覆蓋典型高價值場景，具備行業通識強、感知與決策效能先進等特徵，可面向業務實際需求，支撐研發設計應用自動化、數字化、智慧化，經營管理數字助手、數字員工、數字專家三崗協同。"
+    },
+    {
+      "id": "5309215",
+      "time": "2026-12-29 20:40:11",
+      "tags": [
+        "公司"
+      ],
+      "text": "【粵電力Ａ：董事會審議透過2026年度向特定物件發行A股股票方案，募集資金總額不超過50億元】粵電力Ａ公告，公司第十一屆董事會第十八次會議審議透過2026年度向特定物件發行A股股票方案，募集資金總額不超過50億元，扣除發行費用後擬投入汕尾電廠二期5、6號機組（2×1000MW）擴建工程專案35億元、補充流動資金15億元。本次發行股票數量不超過本次發行前公司總股本的30%，且不超過15.75億股（含本數），發行物件不超過35名。相關議案尚需提交公司股東會審議。"
+    },
+    {
+      "id": "5309214",
+      "time": "2026-12-29 20:40:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "【波蘭總理稱已確認此前在該國墜落的無人機為俄羅斯製造】當地時間12月29日，波蘭總理圖斯克表示，相關部門已確定12月26日在波蘭墜落的無人機為俄羅斯製造，並展示照片指出其為俄“天竺葵-5K”型，是最近幾周在俄羅斯生產的。圖斯克稱，將把相關證據送往克里姆林宮。此前，普京否認了有關“12月26日俄軍無人機飛入波蘭”的指控。（央視新聞）"
+    },
+    {
+      "id": "5309213",
+      "time": "2026-12-29 20:38:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "【胡塞武裝方面稱紅海港口城市穆哈遭襲致30人死亡】葉門胡塞武裝控制的馬西拉電視臺29日報道稱，沙烏地阿拉伯對葉門西南部塔伊茲省的紅海港口城市穆哈發動空襲，造成至少30人死亡，其中包括多名兒童。訊息稱，空襲的目標是該市沿海地區的工人和救援人員。穆哈市居民表示，沿海地區發生數起劇烈爆炸。穆哈靠近具有重要戰略意義的曼德海峽。2014年，胡塞武裝奪取葉門首都薩那，葉門政府被迫遷至南部城市亞丁。2015年，沙特主導的多國聯軍介入葉門衝突，支援葉門政府打擊胡塞武裝。近期，沙特與胡塞武裝互襲力度增強。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2c1ce-a4a9-7dd3-b2bf-5c155b1269b3",
+      "time": "2026-12-29 20:37:54",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "The UK extends a license for cooperation with Russian oil companies."
+    },
+    {
+      "id": "mkt:01a2c1ce-8a4f-7dd3-b2bf-51e5eb3026b3",
+      "time": "2026-12-29 20:37:47",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Romania’s Supreme Court rejects far-right challenge to the 2027 budget."
+    },
+    {
+      "id": "5309212",
+      "time": "2026-12-29 20:35:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國監管部門升級特斯拉電子門把手調查 涉約370萬輛車】美國國家公路交通安全管理局（NHTSA）推進對特斯拉電子門把手的調查。在收到更多相關投訴——門把手失效、可能困住車內人員後，調查範圍擴大至更多車型。 該機構最初於2025年9月啟動初步評估，當時收到投訴稱：2021款Model Y的電子門把手在12伏電池斷電時會失靈，車內人員可能無法進出車輛。 NHTSA週二表示，目前一共收到34起投訴，其中29起稱發生人員被困；涉及車輛約370萬輛，涵蓋Model S、Model X、Model 3、Model Y以及Cybertruck。而啟動初步評估時，投訴數量為23起，其中22起涉及人員被困。 NHTSA稱，本次調查升級為工程分析，以進一步判斷問題影響範圍以及潛在安全風險。擴大後的調查覆蓋所有配備外部電子門把手、且外部沒有可手動應急機械解鎖裝置的特斯拉車型。"
+    },
+    {
+      "id": "5309211",
+      "time": "2026-12-29 20:34:46",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【朗高電機：首次公開發行股票並在創業板上市提示投資風險】朗高電機公告稱，公司首次公開發行股票並在創業板上市申請已獲證監會同意註冊，本次發行3888.9070萬股，佔發行後總股本25%，發行價16.39元/股，對應2025年扣非後攤薄市盈率19.72倍，高於行業最近一個月平均靜態市盈率18.47倍，低於同行業可比公司平均靜態市盈率45.39倍。本次發行採用戰略配售、網下發行、網上發行相結合的方式，申購日為2026年12月31日，預計募集資金淨額約5.57億元，低於募投專案資金需求，提醒投資者注意投資風險。"
+    },
+    {
+      "id": "5309210",
+      "time": "2026-12-29 20:34:11",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【美邦服飾：股票交易異常波動，收盤價連續8個交易日低於1元存在退市風險】美邦服飾公告，公司股票交易價格連續3個交易日（2026年12月25日至12月29日）收盤價格跌幅累計偏離超過24.26%。公司經核查並向控股股東、實際控制人書面核實確認，前期披露資訊不存在需要更正、補充之處，目前經營情況正常，近期公共媒體未報道可能或已對股價產生較大影響的未公開重大資訊，控股股東、實際控制人在股票交易異常波動期間不存在買賣公司股票的行為，公司不存在應披露而未披露的重大事項。公司提示股票存在終止上市（退市）風險：公司股價於2026年12月18日起收盤價已連續8個交易日低於人民幣1元，根據《深圳證券交易所股票上市規則》第9.2.1條（四）的規定，在深圳證券交易所僅發行A股股票的上市公司，透過深圳證券交易所交易系統連續二十個交易日的股票收盤價均低於1元，深圳證券交易所終止其股票上市交易。"
+    },
+    {
+      "id": "5309209",
+      "time": "2026-12-29 20:34:03",
+      "tags": [
+        "公司",
+        "觀點",
+        "焦點"
+      ],
+      "text": "【宇隆光電：擬首次公開發行股票並在創業板上市】宇隆光電公告稱，公司擬首次公開發行股票並在創業板上市，中信證券為其保薦機構。公司專注於新型半導體顯示面板領域智慧控制卡及精密功能器件的研發、生產與銷售，是京東方、和輝光電顯示用智慧控制卡第一大供應商，2024年國內顯示用智慧控制卡主要應用領域市場份額約14%，排名行業第一。截至2026年6月30日，公司擁有專利權334項，其中發明專利25項。"
+    },
+    {
+      "id": "5309208",
+      "time": "2026-12-29 20:33:53",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【季豐電子：中國證監會同意公司首次公開發行股票註冊申請，批覆12個月內有效】季豐電子公告，中國證券監督管理委員會收到深圳證券交易所報送的公司首次公開發行股票並在創業板上市的稽核意見及公司註冊申請檔案，經審閱，同意公司首次公開發行股票的註冊申請。公司本次發行股票應嚴格按照報送深圳證券交易所的招股說明書和發行承銷方案實施。批覆自同意註冊之日起12個月內有效。自同意註冊之日起至本次股票發行結束前，公司如發生重大事項，應及時報告深圳證券交易所並按有關規定處理。"
+    },
+    {
+      "id": "5309207",
+      "time": "2026-12-29 20:33:44",
+      "tags": [
+        "公司"
+      ],
+      "text": "山東高速信聯科技股份有限公司創業板IPO稽核狀態變為已問詢。"
+    },
+    {
+      "id": "mkt:01a2c1c9-7220-7dd3-b2bf-48104e96207a",
+      "time": "2026-12-29 20:32:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran’s Plan and Budget Organization chief: Teachers’ salaries will rise at least 60%, with increases of up to 75% for some education workers; benefits will quadruple."
+    },
+    {
+      "id": "5309206",
+      "time": "2026-12-29 20:32:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "【6部門聯合印發《全國城市基礎設施建設“十五五”規劃》】從住房城鄉建設部獲悉，住房城鄉建設部、國家發展改革委、工業和資訊化部、交通運輸部、國家廣播電視總局、國家能源局6部門近日聯合印發《全國城市基礎設施建設“十五五”規劃》，這是住房城鄉建設部連續編制的第三個全國城市基礎設施建設五年規劃，也是指導“十五五”時期城市基礎設施建設的統領性檔案。《規劃》明確提出：到2030年，基本建成系統完備、高效實用、智慧綠色、安全可靠的現代化城市基礎設施體系，佈局、結構、功能和發展模式進一步最佳化，執行效率、服務管理水平和抗風險能力全面提升。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2c1c9-41d0-7dd3-b2bf-447780507b9d",
+      "time": "2026-12-29 20:32:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Six Chinese agencies issue 15th Five-Year Plan for urban infrastructure】China’s Ministry of Housing and Urban-Rural Development and five other agencies issued the 15th Five-Year Plan for urban infrastructure development. The plan targets a modern urban infrastructure system that is integrated, efficient, smart, green and resilient by 2030, with improved operational efficiency, service management and risk resilience."
+    },
+    {
+      "id": "mkt:01a2c1c9-1353-7dd3-b2bf-3d1162dbcb2b",
+      "time": "2026-12-29 20:31:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "India will maintain stock limits on bulk sugar consumers from Jan. 1 to March 31, 2027."
+    },
+    {
+      "id": "5309205",
+      "time": "2026-12-29 20:31:30",
+      "tags": [
+        "市場"
+      ],
+      "text": "【晚點：儘管理想高調 “去寧化”，寧德時代仍是它最大的電池供應商 】晚點今日釋出文章《每度電少賺 25%，寧德時代的利潤去哪兒了》。其中提到，理想高調 “去寧化”，寧德時代仍是它最大的電池供應商。今年 7 月以後，寧德時代在理想依然有五成左右的份額。一位寧德時代產品經理說，“去寧化更多是輿論風向，寧德時代還是理想最主要的供應商。”一款車如果上市後銷量遠超預期，汽車品牌臨時追單，大多數電池廠無法像寧德時代那樣接下生產需求。據寧德時代生產部門人士介紹，理想有的新車雖然只用欣旺達的電池，車上的電池管理系統（BMS）演算法卻仍相容寧德時代的電池，隨時可以換回來。其他汽車品牌通常給高配車型保留寧德時代電池，維持口碑，銷量大的主力車型則混用二線廠的電芯，省下成本。一位機構投資者認為，汽車品牌自研電池並不是要徹底 “去寧化”。但他們定規格、做設計，要求代工廠公開技術方案、生產資料和成本明細，再拿著這筆賬去和寧德時代談價，就知道能讓對方降多少。“有些汽車品牌會派二三十人到寧德時代開會，大部分都是不涉及採購的研發工程師，而且全程錄音。但寧德時代不會提供汽車品牌想要的全部細節。” 一位寧德時代產品經理說。"
+    },
+    {
+      "id": "mkt:01a2c1c7-41f3-7dd3-b2bf-37e391383381",
+      "time": "2026-12-29 20:29:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump national security adviser Waltz: Iran has tried to use these drones, the Houthis are using them, and now Cuba’s regime is following suit."
+    },
+    {
+      "id": "mkt:01a2c1c7-3d70-7dd3-b2bf-295d5bf26560",
+      "time": "2026-12-29 20:29:48",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. National Security Adviser Mike Waltz: We will not allow Cuba to use drones, which are rapidly proliferating globally, to threaten our critical infrastructure and strategic capabilities."
+    },
+    {
+      "id": "mkt:01a2c1c6-93dd-7dd3-b2bf-25587885ca4c",
+      "time": "2026-12-29 20:29:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian Foreign Minister Araghchi said the U.S. attack on Cuba should be condemned by the international community."
+    },
+    {
+      "id": "mkt:01a2c1c6-7c41-7dd3-b2bf-1d9dc173ba57",
+      "time": "2026-12-29 20:28:59",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Mexico central bank’s most hawkish member set to depart, potentially tilting policy further dovish】As investors question policymakers’ resolve to bring inf back to target, Jonathan Heath, the most hawkish member of Mexico’s central bank board, is set to leave when his term expires on Dec. 31. His departure gives President Claudia Sheinbaum an opportunity to tilt the five-member board further dovish. Gabriela Siller, head of economic analysis at Banco Base, said Sheinbaum may favor a nominee who supports further rate cuts to boost growth."
+    },
+    {
+      "id": "5309204",
+      "time": "2026-12-29 20:28:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【深科達：首次回購99.41萬股，耗資4328.32萬元】深科達公告，2026年12月29日，公司透過上海證券交易所交易系統以集中競價交易方式首次回購公司股份99.41萬股，佔公司總股本9505.63萬股的比例為1.0458%，回購成交的最高價為44.48元/股，最低價為42.34元/股，支付的資金總額為人民幣4328.32萬元（不含交易費用）。本次回購股份全部用於維護公司價值及股東權益，將在披露回購結果暨股份變動公告12個月後採用集中競價交易方式出售，並在披露回購結果暨股份變動公告後3年內完成出售。回購方案回購價格不超過人民幣72.23元/股（含），回購金額不低於人民幣0.5億元（含）、不超過人民幣1億元（含），實施期限為2026年12月14日至2027年3月13日。"
+    },
+    {
+      "id": "5309203",
+      "time": "2026-12-29 20:28:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "兩位寧德時代生產部門人士說，明年一季度排產預計比今年四季度少 20%，降幅超出了往年春節前後的季節性波動。（晚點）"
+    },
+    {
+      "id": "mkt:01a2c1c4-c3ac-7dd3-b2bf-176fe6ded934",
+      "time": "2026-12-29 20:27:07",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "300750.SZ",
+        "Impact bullish"
+      ],
+      "text": "【CATL: Ningjia Service opens in 24 cities; direct-service station agreements signed in 180 cities】Ningjia Service opened company-operated experience centers in 24 cities on Dec. 29, including New Delhi, India. The network now has 1,501 service outlets, agreements for company-operated stations in 180 cities and 63 stations in operation."
+    },
+    {
+      "id": "5309202",
+      "time": "2026-12-29 20:26:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "【寧德時代：寧家服務24城同步開業，累計完成180城簽約】12月29日，寧家服務直營體驗中心在太原、莆田、蘇州、防城港、汕頭、湘潭、襄陽、岳陽、益陽、恩施、鎮江、連雲港、南通、洛陽、商丘、濮陽、駐馬店、日照、邢臺、滄州、秦皇島、承德、唐山及印度新德里24座城市同步開業。截至目前，寧家服務已佈局1501家服務網點，累計完成180城直營站簽約，63家直營站開業。（寧德時代）"
+    },
+    {
+      "id": "mkt:01a2c1c3-f78c-7dd3-b2bf-0b02a6fa6dd3",
+      "time": "2026-12-29 20:26:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukraine's electricity imports rose 84.7% in the week of Dec. 21-27 after large-scale Russian attacks on the country's energy infrastructure, think tank DiXi Group said."
+    },
+    {
+      "id": "5309201",
+      "time": "2026-12-29 20:26:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "Dixi Group智庫表示，在俄羅斯對能源基礎設施發動大規模襲擊後，烏克蘭12月21日至27日當週電力進口量上升84.7%。"
+    },
+    {
+      "id": "mkt:01a2c1c3-c54e-7dd3-b2bf-0197a602d84b",
+      "time": "2026-12-29 20:26:02",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Cuba and the United States are not currently engaged in any negotiations, Cuba’s ambassador to Russia said."
+    },
+    {
+      "id": "5309200",
+      "time": "2026-12-29 20:25:03",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【華爾街2027年融資壓力料將持續】人工智慧投資熱潮與鉅額聯邦財政赤字疊加，今年市場消化了創紀錄的3.2萬億美元新增美國企業債、股票以及可轉換債券，同時還有4.7萬億美元美國國債。海量債券供給推高利率，壓制股價。 即便投資者對AI的態度趨於謹慎，債券供給潮預計在明年仍會延續。 2026年初，投資者原本預期這些大廠會大舉投入AI、發行大量債券，但實際發行規模依然超出預期。Dealogic資料顯示，Alphabet、亞馬遜、Meta、微軟、甲骨文、SpaceX 在2026年合計發行2310億美元美元計價債券，而2025年這一數字為930億美元。美國聯邦政府這邊，投資者也很難看到緩和跡象。近幾年美國財政赤字維持在近2萬億美元，相當於GDP的6%；市場預期本財年（截至明年9月底）赤字大致相仿。 標普500總市值超過60萬億美元，是美國投資級企業債市場規模的七倍以上。巴克萊美洲股權資本市場主管Rob Stowe表示，這種體量差異意味著，增發對股指整體走向的影響相對有限。 對投資者而言，更重要的是IPO市場保持暢通。SpaceX、Anthropic在2026年完成重磅上市之後，市場目光全部投向OpenAI，其目標是2027年上半年掛牌。"
+    },
+    {
+      "id": "mkt:01a2c1c2-cc49-7dd3-b2be-fee8f9957f3d",
+      "time": "2026-12-29 20:24:58",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Guofu Quantum wins development rights to two prime Hong Kong plots】Guofu Quantum said it won a public tender for development rights to two prime plots in Hong Kong’s Lok Ma Chau Loop. It plans to develop the project as an international quantum technology innovation platform focused on future computing and computing power, with facilities for quantum education, applications R&D and cross-regional industry collaboration."
+    },
+    {
+      "id": "5309199",
+      "time": "2026-12-29 20:24:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國富量子：取得香港兩宗核心地塊開發權】國富量子訊息，公司透過公開招標取得香港落馬洲河套地區兩宗核心地塊的開發權。公司擬將河套專案作為創新平臺運營，計劃以香港為基地，立足未來計算與算力領域，在河套打造集產、學、研、用於一體的國際化量子科技創新平臺，重點佈局量子教育教學基地、量子應用研發中心及跨區域產業協作樞紐三大功能。"
+    },
+    {
+      "id": "mkt:01a2c1c1-f99d-7dd3-b2be-f5a5c6a48097",
+      "time": "2026-12-29 20:24:04",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China Rare Earth Group, Fuzhou Discuss Cooperation】China Rare Earth Group and Fuzhou discussed cooperation on rare-earth alloy R&D and commercialization, industrial fund support for the new-materials supply chain, and supply-chain coordination. Fuzhou Mayor Hu Jianfei called for deeper cooperation on pilot development and commercialization of rare-earth magnesium alloys, as well as fund partnerships. The group said it would explore collaboration on materials supply, alloy R&D and applications."
+    },
+    {
+      "id": "5309198",
+      "time": "2026-12-29 20:23:39",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國稀土集團與撫州市舉行工作會談】據中國稀土集團訊息，近日，中國稀土集團公司黨委書記、董事長劉雷雲在總部大樓會見撫州市委副書記、市長鬍劍飛並舉行工作會談。雙方圍繞稀土合金研發與產業化路徑探索、產業基金協同賦能新材料產業鏈、暢通產業鏈供需對接渠道等開展深度交流。集團公司總經理李志輝表示，希望雙方進一步探索材料穩供、合金研發與應用等領域的合作路徑，攜手助力稀土產業提質升級和地方經濟高質量發展。胡劍飛表示，希望雙方在稀土鎂合金中試研發、產業化專案落地及基金合作等方面深化合作，進一步服務國家戰略需求與地方經濟發展。"
+    },
+    {
+      "id": "mkt:01a2c1c0-e8c6-7dd3-b2be-e9a306d6d864",
+      "time": "2026-12-29 20:22:54",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "Market news: Poland extends fuel price cap through 2027."
+    },
+    {
+      "id": "5309197",
+      "time": "2026-12-29 20:22:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【歐盟進口禁令即將生效 俄羅斯LNG運輸船罕見在冬季穿越北極海域東行】俄羅斯派出一艘液化天然氣(LNG)運輸船向東穿越北極海域，開啟一次罕見的冬季航行，隨著歐洲收緊限制措施，此次航行凸顯出俄羅斯將燃料出口轉向亞洲所面臨的挑戰。船舶追蹤資料顯示，Christophe de Margerie號運輸船週日在Novatek牽頭開發的北極LNG 2專案裝載貨物，隨後沿北方海航道向東航行。"
+    },
+    {
+      "id": "5309196",
+      "time": "2026-12-29 20:22:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "延長中科（大連）能源科技股份有限公司創業板IPO稽核狀態變更為已問詢。"
+    },
+    {
+      "id": "mkt:01a2c1c0-205a-7dd3-b2be-e56b31401905",
+      "time": "2026-12-29 20:22:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran’s ambassador to Moscow said ties between Iran and Russia made significant progress in 2026."
+    },
+    {
+      "id": "5309195",
+      "time": "2026-12-29 20:21:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "上海億鈳氣體股份有限公司創業板IPO稽核狀態變更為已問詢。"
+    },
+    {
+      "id": "5309194",
+      "time": "2026-12-29 20:21:03",
+      "tags": [
+        "公司"
+      ],
+      "text": "【索寶蛋白：持股5%以上股東擬協議轉讓8%股份】索寶蛋白公告稱，公司持股5%以上一致行動股東濟南財金復星惟實股權投資基金合夥企業（有限合夥）、寧波梅山保稅港區復星惟盈股權投資基金合夥企業（有限合夥），與寧波農商發展集團有限公司簽署《股份轉讓協議》，合計轉讓公司1531.67萬股股份，佔總股本的8.00%，轉讓價格為16.66元/股，轉讓總價款合計2.55億元，資金來源為受讓方自有資金。本次轉讓前轉讓方合計持股11.26%，轉讓完成後合計持股3.26%；受讓方本次轉讓前未持股，完成後持股8.00%，且承諾過戶日起12個月內不減持所受讓股份。本次權益變動不導致公司控股股東、實控人變更，不觸及要約收購。本次股份轉讓尚需完成國資審批備案、上交所合規性確認及股份過戶登記，能否完成存在不確定性。"
+    },
+    {
+      "id": "5309193",
+      "time": "2026-12-29 20:20:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "【奮達科技：擬變更回購股份用途為登出並減少註冊資本】奮達科技公告稱，公司2025年4月審議透過回購股份方案，原用途為實施股權激勵計劃或員工持股計劃，回購方案已實施完畢，累計回購股份1286.30萬股，佔總股本0.72%，支付總金額7778.52萬元。公司擬將該部分回購股份用途變更為登出並減少註冊資本，登出完成後總股本將由17.95億股降至17.82億股，同時相應修訂《公司章程》相關條款。該事項已經董事會審議透過，尚需提交股東會審議。"
+    },
+    {
+      "id": "5309192",
+      "time": "2026-12-29 20:20:15",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【京東方A：本次火災初步評估造成直接財產損失不超過6,500萬美元】京東方A公告，公司下屬全資子公司京東方視訊科技墨西哥有限公司位於墨西哥下加利福尼亞州羅薩里託阿蒂薩工業區的二期整機工廠發生火災，目前現場火情已撲滅，無人員傷亡。火災發生後，公司及墨西哥工廠立即成立突發事件應急小組，配合當地政府相關部門開展應急處置、現場救援工作。目前火災發生的具體原因正在調查中，公司正全力配合當地政府主管部門做好後續處置工作。本次火災預計對公司造成較大損失，經初步評估造成直接財產損失不超過6,500萬美元（最終以實際確認的結果為準）。公司已對受損資產投保財產險，相關核損理賠工作正在推進，目前保險賠付範圍、賠付比例尚無法確定。"
+    },
+    {
+      "id": "mkt:01a2c1bd-3648-7dd3-b2be-ddd843dfcdcf",
+      "time": "2026-12-29 20:18:52",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraq's Border Ports Authority chief: All border crossings between Iraq and Iran remain open."
+    },
+    {
+      "id": "5309191",
+      "time": "2026-12-29 20:18:12",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【恆鑫生活：2026年前三季度營收14.55億元 同比增5.09%】恆鑫生活公告稱，2026年前三季度實現營業收入14.55億元，同比增長5.09%；第三季度實現營業收入5.19億元，同比保持增長。淨利潤受銷售毛利下降、匯兌損失增加、銷售費用增加及政府補助減少等多重因素影響。截至2026年11月30日，公司累計回購股份156.74萬股，佔總股本1.0598%，成交總額4017.11萬元（不含交易費用）。泰國基地2025年4月進入常態化生產，2026年上半年已實現盈利。"
+    },
+    {
+      "id": "5309190",
+      "time": "2026-12-29 20:18:03",
+      "tags": [
+        "公司"
+      ],
+      "text": "【精測電子：全資子公司擬5000萬元認繳創投基金份額，出資佔比28.41%】精測電子公告，全資子公司精測顯芯產業投資（武漢）有限公司於2026年12月29日與基金管理人共青城華屹私募基金管理有限公司及楊少華等9名有限合夥人簽署《合夥協議》，擬以自有資金5000萬元認繳精測華屹（武漢）創業投資基金合夥企業（有限合夥）合夥份額，出資佔比28.41%。該基金規模1.76億元，投資於半導體檢測與量測產業鏈相關的未上市企業。本次交易無需提交董事會及股東會審議，不構成關聯交易及重大資產重組。"
+    },
+    {
+      "id": "5309189",
+      "time": "2026-12-29 20:17:57",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國物流集團與國家能源集團簽署戰略合作協議】12月29日，中國物流集團與國家能源集團在北京簽署戰略合作協議。根據協議，雙方將圍繞搭建數字化物流資訊平臺、拓展非煤運輸業務、打造化工物流樞紐、協同推進疆煤外運保供體系建設、共建綠色低碳智慧運力體系等領域開展全方位合作，促進雙方高質量發展，助力交通強國建設。"
+    },
+    {
+      "id": "5309188",
+      "time": "2026-12-29 20:16:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "【電投綠能：披露氫能專案進展及經營相關業務規劃】電投綠能公告稱，公司於2026年12月29日開展特定物件調研活動，披露多項業務進展。氫能業務方面，江蘇省級氫儲能示範專案首批10萬千瓦光伏10月併網、制氫裝置11月產出合格氫氣；梨樹綠色甲醇專案總投資49.20億元，核心裝置已吊裝，預計2027年末產出合格甲醇，專案資本金財務內部收益率8.88%，投資回收期13.86年。公司註冊40億元中期票據，其中8億元用於收購吉林吉電49.35%少數股權，剩餘32億元將按需安排。2027年吉林火電年度長協簽約電量同比增長3.5%，簽約均價小幅回落。新能源專案綜合棄風棄光率與區域整體水平趨同，多數專案優於區域均值。"
+    },
+    {
+      "id": "5309187",
+      "time": "2026-12-29 20:16:21",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST龍大：下年度內控審計報告若被出具否定或無法表示意見將被實施退市風險警示】ST龍大公告，公司2025年度內部控制被出具否定意見的《內部控制審計報告》。根據《深圳證券交易所股票上市規則》第9.4.1條第（六）項規定，若公司下一個年度的財務報告內部控制被出具無法表示意見或者否定意見的審計報告，公司股票將會被實施退市風險警示。公司已進入預重整程式，但截至公告披露日尚未收到法院受理重整申請的相關法律文書，後續是否進入重整程式存在不確定性；若法院裁定受理重整，股票將被實施退市風險警示。"
+    },
+    {
+      "id": "5309186",
+      "time": "2026-12-29 20:16:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST龍大：董事長楊曉初擬增持公司股份，增持金額不低於10萬元】ST龍大公告，公司董事長楊曉初先生基於對公司重整價值、未來發展的信心和公司股票長期投資價值的認可，擬自增持計劃公告披露之日起5個交易日內，透過深圳證券交易所集中競價交易方式增持公司股份，本次計劃增持金額不低於人民幣10萬元，資金來源為自有資金或自籌資金。本次增持前，楊曉初先生未持有公司股份。增持主體承諾，本次增持的股份自增持計劃實施完成之日起6個月內不得轉讓，並在增持期間及法定期限內不減持公司股份。"
+    },
+    {
+      "id": "5309185",
+      "time": "2026-12-29 20:16:06",
+      "tags": [
+        "公司"
+      ],
+      "text": "【*ST香雪：重整計劃執行完畢，轉增9.22億股股票已全部登記】*ST香雪公告，公司此前披露法院裁定批准《廣州市香雪製藥股份有限公司重整計劃》。截至目前，管理人認為公司重整計劃執行情況符合重整計劃執行完畢的認定標準，上海錦天城（廣州）律師事務所出具法律意見書認為公司重整計劃已經執行完畢。2026年12月28日，公司為執行重整計劃轉增的9.22億股股票已全部轉增完畢，公司總股本由6.61億股增加至15.83億股。"
+    },
+    {
+      "id": "5309184",
+      "time": "2026-12-29 20:15:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【康眾科技：子公司產品入選全國醫療衛生領域人工智慧應用專案清單】康眾科技訊息，公司控股子公司脈得智慧的甲狀腺結節超聲影像輔助診斷系統入選全國醫療衛生領域人工智慧應用專案清單，正式被納入全國醫療衛生AI應用需求對接推廣範圍。該產品已取得第三類醫療器械註冊證，截至2026年10月已在全國100家三級醫院、150家二級醫院以及500家基層醫療機構落地應用。"
+    },
+    {
+      "id": "5309183",
+      "time": "2026-12-29 20:15:09",
+      "tags": [
+        "公司"
+      ],
+      "text": "【駱駝股份：收到上交所關於出售子公司股權事項問詢函】駱駝股份公告，公司於2026年12月29日收到上海證券交易所上市公司管理一部《關於對駱駝集團股份有限公司出售子公司股權相關事項的問詢函》。公司此前於2026年12月29日公告擬以5500萬元將全資子公司吐魯番金屬再生資源有限公司100%股權轉讓給德鑫控股投資（新疆）有限公司，本次問詢函要求公司核實並補充披露標的公司歷次投資情況及持續虧損原因、交易物件履約能力、交易作價折價16.72%的合理性及付款安排、簽署協議後未及時披露是否構成資訊披露違規等事項，並於5個交易日內披露回覆。"
+    },
+    {
+      "id": "5309182",
+      "time": "2026-12-29 20:14:47",
+      "tags": [
+        "公司"
+      ],
+      "text": "據上交所官網，深圳市深視智慧科技股份有限公司IPO稽核狀態變更為已受理。"
+    },
+    {
+      "id": "5309181",
+      "time": "2026-12-29 20:14:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "【麥格米特：擬將2026年度為子公司擔保額度由60.7億元增加至101.5億元】麥格米特公告，公司第六屆董事會第十次會議審議透過多項議案：同意回購登出2025年限制性股票激勵計劃中4名離職激勵物件已獲授但尚未解除限售的20000股限制性股票，並調整回購價格為22.89元/股；認為2025年限制性股票激勵計劃第一個解除限售期解除限售條件已成就，涉及231名激勵物件；擬將2026年度為麥米供應鏈提供的擔保額度由25億元增加至44億元，為湖南電氣由8億元增加至22億元，為株洲電氣由3.2億元增加至11億元，2026年度擔保預計額度由60.7億元增加至101.5億元；同意於2027年1月14日召開2027年第一次臨時股東會。"
+    },
+    {
+      "id": "mkt:01a2c1b8-e2f8-7dd3-b2be-d028f83b91c7",
+      "time": "2026-12-29 20:14:08",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "The Shanghai Stock Exchange has accepted Shenzhen Shenshi Intelligent Technology Co.'s IPO application."
+    },
+    {
+      "id": "5309180",
+      "time": "2026-12-29 20:13:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中航重機：2023年定增募投專案結項，節餘募集資金5977.58萬元永久補充流動資金】中航重機公告，公司第八屆董事會第七次臨時會議審議透過《關於2023年向特定物件發行股票募集資金投資專案結項並將節餘募集資金永久補充流動資金的議案》，同意對2023年向特定物件發行股票募集資金投資專案予以結項，節餘募集資金5977.58萬元永久性補充流動資金，並辦理相關4個募集資金專用賬戶的銷戶手續。會議同時審議透過2026年1-11月日常關聯交易執行情況及2027年日常關聯交易預計情況議案，該議案需提交股東會審議；會議同意於2027年1月14日召開2027年第一次臨時股東會。"
+    },
+    {
+      "id": "mkt:01a2c1b8-2239-7dd3-b2be-c8bda6676854",
+      "time": "2026-12-29 20:13:19",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Italy's Senate approves 2027 budget bill."
+    },
+    {
+      "id": "5309179",
+      "time": "2026-12-29 20:12:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "義大利參議院批准2027年預演算法。"
+    },
+    {
+      "id": "5309178",
+      "time": "2026-12-29 20:12:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "【泰和科技：全資子公司擬1元參與競拍中科化學100%股權，董事姜宏青投反對票】泰和科技公告，公司第四屆董事會第二十六次會議審議透過《關於全資子公司擬參與競拍棗莊中科化學有限公司100%股權的議案》，同意全資子公司氫力新材料（山東）有限公司透過山東產權交易中心參與競拍棗莊中科化學有限公司100%股權，掛牌價格為1元，實際受讓價以最終競拍受讓價為準。該議案投票結果為4票同意、1票反對、0票棄權，董事姜宏青反對，理由為本次收購議案准備的資料不全面，相關法律風險未得到有效控制和解決結果。會議同時審議透過聘任張裕慶擔任公司內審部負責人及修訂部分內部治理制度等議案。"
+    },
+    {
+      "id": "mkt:01a2c1b6-bc06-7dd3-b2be-c202270c082b",
+      "time": "2026-12-29 20:11:47",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Finland to procure counter-drone radar systems in an 80 million euro contract, according to market sources."
+    },
+    {
+      "id": "5309177",
+      "time": "2026-12-29 20:11:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "【今日特朗普行程：與“美洲之盾”領導人舉行會議】\n12月29日21:00（北京時間，下同）：在海湖莊園安排行政時間，閉門進行。\n12月29日21:30：在海湖莊園參加政策會議，閉門進行。\n12月29日22:00：在海湖莊園，外訪隨行媒體池記者集合待命。\n12月30日05:00：在海湖莊園參加政策會議，閉門進行。\n12月30日06:00：在海湖莊園參加政策會議，閉門進行。\n12月30日07:00：在海湖莊園參加政策會議，閉門進行。\n12月30日07:30：在海湖莊園與“美洲之盾”（Shield of the Americas）領導人舉行會議，外訪隨行媒體池隨行。\n12月30日08:30：在海湖莊園與“美洲之盾”領導人共進晚宴，閉門進行。"
+    },
+    {
+      "id": "5309176",
+      "time": "2026-12-29 20:11:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "【西班牙國王提名費霍為首相候選人】今天（12月29日），西班牙國王費利佩六世在結束與議會各政黨代表的磋商後，提名人民黨領導人費霍為首相候選人。費霍隨後將接受眾議院信任投票。目前，費霍預計將獲得人民黨、呼聲黨及納瓦拉人民聯盟共186名議員的支援，超過176票的絕對多數門檻。（CCTV國際時訊）"
+    },
+    {
+      "id": "5309175",
+      "time": "2026-12-29 20:09:33",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【美股盤前要聞速遞】\n①美股三大股指期貨齊跌，道指期貨跌0.15%，標普500指數期貨跌0.14%，納指期貨跌0.36%。\n②德國DAX指數漲0.05%，英國富時100指數跌0.01%，法國CAC40指數跌0.08%，歐洲斯托克50指數漲0.04%。\n③WTI原油漲0.10%，報79.97美元/桶。布倫特原油漲0.08%，報88.06美元/桶。④12月29日，渣打銀行宣佈恢復新加坡的網上及手機銀行服務，此前一天發生的技術故障導致部分客戶無法登入相關平臺。這是渣打銀行本月第二次遭遇數字銀行服務中斷。\n⑤電影《大空頭》原型人物邁克爾·伯裡認為，人工智慧泡沫已經破裂，針對該技術的支出即將迎來長期的下滑。\n⑥據OpenAI投資人透露，如果這家公司想在明年完成估值超1萬億美元的IPO，就必須削減成本，並證明自己有能力把龐大使用者群變現。\n⑦施樂盤前漲12.93%，市場押注AI網路攻擊風險將提振紙質檔案需求。\n⑧人形機器人公司Agility Robotics盤前一度漲超6%，該股昨日下跌約11%。\n⑨美股量子計算概念股盤前走高，IonQ Inc漲近7%，Rigetti Computing漲超4%，D-Wave Quantum漲超3%，SEALSQ Corp漲近3%。"
+    },
+    {
+      "id": "mkt:01a2c1b4-8b97-7dd3-b2be-becae5de383c",
+      "time": "2026-12-29 20:09:24",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【World’s first flexible solar array for commercial spaceflight to complete repeated in-orbit deployment test】Shengfan Technology said its independently developed flexible solar array successfully completed an in-orbit deployment and stowage test, marking the first validation in a commercial space mission of the engineering feasibility of repeated deployment and stowage. The company plans to advance adoption across satellite programs, improve mass-production consistency and reduce costs."
+    },
+    {
+      "id": "5309174",
+      "time": "2026-12-29 20:09:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "【傲農生物：控股股東及其一致行動人擬合計增持不低於5000萬元且不超過1億元股份】傲農生物公告，控股股東產業投資人聯合體成員廈門谷味德食品有限公司、共青城民匯投資合夥企業（有限合夥），以及控股股東的一致行動人泉州國貿集團有限公司、泉州市鄉村振興集團有限公司，計劃自公告披露之日起6個月內（即2026年12月30日至2027年6月30日），透過上海證券交易所交易系統以集中競價、大宗交易等方式增持公司股份，合計增持金額不低於人民幣5000萬元（含），不超過人民幣1億元（含）。各增持主體具體增持金額在合計區間內統籌安排，以實際實施為準；本次增持不設增持股票價格區間。上述主體連同產業投資人聯合體其他成員及其一致行動人合計持有公司股份4.36億股，佔總股本的15.93%。本次增持未改變產業投資人聯合體原有內部決策安排，不會導致公司控股股東及無實際控制人狀態發生變化。"
+    },
+    {
+      "id": "5309173",
+      "time": "2026-12-29 20:08:36",
+      "tags": [
+        "公司"
+      ],
+      "text": "【奧海科技：擬4000萬元-8000萬元回購股份】奧海科技公告稱，公司擬以自有或自籌資金回購A股股份，用於股權激勵或員工持股計劃。回購資金總額不低於4000萬元且不超過8000萬元，回購價格不超過39元/股，預計可回購股份數量約102.56萬股至205.13萬股，佔公司總股本的0.37%至0.74%。回購實施期限為董事會審議透過回購方案之日起12個月內。公司董事、高管、控股股東及實控人等未來六個月無減持計劃。"
+    },
+    {
+      "id": "5309172",
+      "time": "2026-12-29 20:08:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "【嘉元科技瑞邦生物共建銅箔生物新增劑研究院正式揭牌】據嘉元科技訊息，12月29日，嘉元科技與瑞邦生物共建銅箔生物新增劑研究院揭牌儀式舉行，雙方現場簽訂合作協議。作為聚焦銅箔新增劑生物基路線的專業研發平臺，銅箔生物新增劑研究院集樣品評測、中試放大、工藝技術服務、科研成果轉化、專業人才培養等功能於一體。研究院將依託生物基膠原蛋白肽新增劑創新應用，開展低分子膠原蛋白肽工藝開發，破解高階銅箔關鍵技術難題。"
+    },
+    {
+      "id": "5309171",
+      "time": "2026-12-29 20:08:20",
+      "tags": [
+        "公司"
+      ],
+      "text": "【全球首款商業航天可重複展收柔性太陽翼在軌試驗成功完成】昇帆科技自主研製的柔性太陽翼成功完成在軌展收試驗，據介紹，公司在全球商業航天任務中首次驗證了柔性太陽翼在軌重複展開與收攏的工程可行性。下一步，公司將結合衛星任務需求，推進可重複展收柔性太陽翼的型號應用，持續提升批產一致性、降低產品成本。"
+    },
+    {
+      "id": "5309170",
+      "time": "2026-12-29 20:07:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "【萬龍滑雪場董事長羅力：我們在去年開始盈利了】萬龍滑雪場董事長羅力告訴記者，萬龍在去年開始盈利了，“去年開始掙點錢。（滑雪場）投資太大了，資產太重，顧客又少。這麼多年都這樣。這個行業在中國剛剛興起，才30年。現在為什麼欣欣向榮？是因為南方有很多室內滑雪場，他們培養了大批愛好者出來。”他說。(21財經)"
+    },
+    {
+      "id": "5309169",
+      "time": "2026-12-29 20:06:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦政府下調工業用電價格。"
+    },
+    {
+      "id": "5309168",
+      "time": "2026-12-29 20:06:18",
+      "tags": [
+        "公司"
+      ],
+      "text": "【蘇州科達：擬出資2100萬元與關聯方設子公司持股70%】蘇州科達公告，公司擬與關聯方上海科睿眾創資訊服務合夥企業（有限合夥）共同出資設立蘇州雲致啟智慧科技有限公司，註冊資本為人民幣3000萬元，其中公司以貨幣方式出資人民幣2100萬元，持股70%；科睿眾創出資人民幣900萬元，持股30%。科睿眾創執行事務合夥人為公司董事、董事會秘書張文鈞，公司董事、副總經理、財務總監鄭學君為合夥人，本次交易構成關聯交易，不構成重大資產重組。該事項已經公司第五屆董事會第十六次會議審議透過，關聯董事張文鈞、鄭學君迴避表決，其餘5名非關聯董事全票表決透過，無需提交股東會審議。雲致啟尚需辦理市場監督管理部門註冊登記手續，能否完成登記及最終核准時間存在不確定性。"
+    },
+    {
+      "id": "5309167",
+      "time": "2026-12-29 20:06:04",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【峨眉山Ａ：股價異動，公司提示冰雪溫泉季活動及樂山機場通航對業績影響較小】峨眉山Ａ公告，公司股票交易價格連續三個交易日內（2026年12月25日、2026年12月28日、2026年12月29日）收盤價格漲幅偏離值累計超過20%，屬於股票異常波動。經自查，公司及控股股東、實際控制人不存在處於籌劃階段的重大事項。公司提示，峨眉山冰雪溫泉季活動屬常態化營銷舉措，第26屆、27屆滑雪收入共403.46萬元，2026年12月滑雪收入為5.84萬元，對業績影響較小；樂山機場於2026年12月16日正式通航，對公司營業收入、利潤的具體影響金額尚無法可靠測算。截至2026年12月28日，公司靜態市盈率為50.89倍，高於所屬公共設施管理業28.92倍的平均水平。"
+    },
+    {
+      "id": "mkt:01a2c1b1-415f-7dd3-b2be-b13cad594ada",
+      "time": "2026-12-29 20:05:48",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "AgResource Brasil forecasts Brazil's 2026/27 soybean crop at 176.7 mln mt, down from its previous estimate of 179 mln mt."
+    },
+    {
+      "id": "5309166",
+      "time": "2026-12-29 20:05:14",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST聯光：控股股東佔用資金16.92億元尚未退回，清償方案尚未明確】ST聯光公告，公司控股股東電子集團非經營性佔用資金16.92億元尚未退回，公司股票自2026年9月30日起被實施其他風險警示。公司存在違反規定決策程式對外提供擔保的本金餘額20.29億元，佔公司2025年經審計淨資產的45.48%，若無法在1個月內解決，股票交易可能被疊加實施其他風險警示。公司已成立專項工作小組督促控股股東形成清償方案，但目前清償方案尚未明確，暫無具體還款安排、預計還款時間及資金來源等資訊。"
+    },
+    {
+      "id": "5309165",
+      "time": "2026-12-29 20:04:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "【人腦蛋白質研究新發現或為抑鬱症治療提供思路】英國牛津大學日前釋出公報說，該校牽頭的研究發現，抑鬱症患者大腦中兩種關鍵蛋白質的組合方式與非抑鬱症患者存在明顯差異，這有望為開發更有效的抗抑鬱藥物及開展個性化治療提供新思路。（央視）"
+    },
+    {
+      "id": "5309164",
+      "time": "2026-12-29 20:04:00",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST聯光：股票被實施其他風險警示相關事項進展】ST聯光公告稱，公司股票自2026年9月30日起被實施其他風險警示，系控股股東電子集團非經營性佔用公司資金16.92億元（具體金額以證監會立案調查結果為準）未退回。經核查，公司存在違反規定決策程式對外提供擔保本金餘額20.29億元，佔2025年經審計淨資產的45.48%，若1個月內無法解決該事項，股票可能被疊加實施其他風險警示。公司已成立專項工作小組、暫停相關子公司業務、完善內控體系、啟動追責程式，目前控股股東清償方案尚未明確。公司及實控人伍銳正處於證監會立案調查期間，將每月披露一次相關進展。"
+    },
+    {
+      "id": "5309163",
+      "time": "2026-12-29 20:03:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "【富創精密：擬參與收購江蘇鐠芯12.7481%股權】富創精密公告稱，公司擬透過公開競價摘牌方式，參與收購大基金二期掛牌轉讓的江蘇鐠芯電子科技有限公司12.7481%股權，掛牌轉讓底價為5.51億元，資金來源為自有資金及銀行貸款。本次交易已經公司第三屆董事會第二次會議審議透過，尚需提交股東會審議，能否成功摘牌及最終交易價格均存在不確定性。本次交易不構成重大資產重組，不構成關聯交易，不會導致公司合併報表範圍發生變化。"
+    },
+    {
+      "id": "5309162",
+      "time": "2026-12-29 20:03:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "【再升科技：前三季度營收9.92億元 淨利同比降18.54%】再升科技公告稱，2026年前三季度實現營業收入9.92億元，同比增長0.69%；歸屬於上市公司股東的淨利潤6619.16萬元，同比下降18.54%。2026年第三季度實現營業收入3.40億元，同比增長4.07%；歸屬於上市公司股東的淨利潤2134.99萬元，同比增長1.83%。前三季度乾淨空氣材料收入同比增11.60%，高效節能材料、無塵空調產品收入同比分別降0.47%、25.39%。"
+    },
+    {
+      "id": "mkt:01a2c1ae-fa76-7dd3-b2be-aeb61124d6cb",
+      "time": "2026-12-29 20:03:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Five airstrikes hit Houthi positions in the al-Fakhir area of northwestern Yemen’s Al-Dhalea governorate, an Al Arabiya TV reporter said."
+    },
+    {
+      "id": "5309161",
+      "time": "2026-12-29 20:03:19",
+      "tags": [
+        "市場"
+      ],
+      "text": "義大利KME股票復牌，此前因上漲109.52%觸發自動停牌。"
+    },
+    {
+      "id": "mkt:01a2c1ae-f6b9-7dd3-b2be-a256ee8a99ad",
+      "time": "2026-12-29 20:03:18",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Greater China",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "Shanghai Gold Exchange gold T+D fell 0.38% to 772.5 yuan per gram at the start of Tuesday evening trading on Dec. 29, while silver T+D rose 0.38% to 10,066 yuan per kg."
+    },
+    {
+      "id": "mkt:01a2c1ae-c783-7dd3-b2be-9973d9809673",
+      "time": "2026-12-29 20:03:06",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "Pakistan’s government cuts industrial electricity tariffs."
+    },
+    {
+      "id": "5309160",
+      "time": "2026-12-29 20:02:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "【英國招聘機構警告AI正吞噬就業崗位 應屆畢業生受衝擊尤為嚴重】英國一家頭部招聘機構的負責人表示，隨著人工智慧這一新興技術持續對勞動力市場產生巨大影響，英國的就業崗位正在被AI“吞噬”。招聘公司Reed Specialist Recruitment Ltd.執行長James Reed表示，AI的“迅猛發展”以及工黨政府提高僱主國民保險繳費的影響，是塑造2026年就業市場格局的兩大因素。他警告稱，應屆畢業生招聘崗位的減少尤為明顯。“在勞動力市場的許多領域，就業崗位確確實實正在被人工智慧吞噬，”Reed週二在英國廣播公司的《Today》節目中表示，“我在計算機程式設計、資料錄入等領域看到了這種情況。”越來越多的證據表明AI正在改變英國就業市場，Reed的警告進一步印證了這一趨勢。英國商會(British Chambers of Commerce)上月釋出的研究顯示，到2031年，這項技術可能大幅提高生產率，並使GDP增加逾10%。但該研究也警告稱，AI可能導致勞動力市場形成“嚴重兩極分化的雙層格局”，傳統行政、文秘及直接面向客戶的崗位預計將大幅減少。Reed表示，該公司網站上釋出的面向應屆畢業生的招聘崗位數量已從四年前的18萬個降至2026年的4萬個。“眼下的情況存在一定風險，因為如果僱主決定一味削減成本，把全部注意力放在提高效率上，就可能導致更多人失業，”Reed表示，“我們即將經歷一場大規模調整。我認為這一調整很可能會加速。”"
+    },
+    {
+      "id": "mkt:01a2c1ad-1855-7dd3-b2be-9762f5d197cb",
+      "time": "2026-12-29 20:01:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Brazil's unemployment rate was 5.0% in the three months through November, in line with the Reuters survey forecast, IBGE said."
+    },
+    {
+      "id": "mkt:01a2c1ac-21d9-7dd3-b2be-8e84d942ab25",
+      "time": "2026-12-29 20:00:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Market sources: Turkey to sell six attack helicopters to Bangladesh."
+    },
+    {
+      "id": "5309159",
+      "time": "2026-12-29 19:59:45",
+      "tags": [
+        "公司"
+      ],
+      "text": "【炬申股份：董事會決定不向下修正“炬申轉債”轉股價格】炬申股份公告，公司第四屆董事會第十四次會議審議透過《關於不向下修正“炬申轉債”轉股價格的議案》。根據募集說明書規定，“炬申轉債”已觸發轉股價格向下修正條款。綜合考慮公司基本情況、市場環境、股價走勢等因素，董事會決定本次不向下修正轉股價格，且自本次董事會審議透過次一交易日起六個月內（2026年12月30日至2027年6月29日），如再次觸發向下修正條款，亦不提出向下修正方案。下一觸發轉股價格修正條件的期間從2027年6月30日重新起算。議案表決情況：同意7票，反對0票，棄權0票。"
+    },
+    {
+      "id": "5309158",
+      "time": "2026-12-29 19:58:37",
+      "tags": [
+        "公司"
+      ],
+      "text": "【*ST瑞茂：擬聘請華龍證券為退市後主辦券商】*ST瑞茂公告稱，公司收到上交所擬終止公司股票上市交易的事先告知書，股票終止上市後將轉入退市板塊掛牌轉讓。經董事會審議透過，公司擬聘請華龍證券股份有限公司作為主辦券商，為公司提供股份轉讓服務，並授權其辦理股份退出登記、股票重新確認及全國股轉系統股份登記結算等相關事宜。公司將盡快與主辦券商簽署《委託股票轉讓協議》，後續股份確權等安排將另行公告。國聯民生將繼續擔任公司兩隻債券的受託管理人。"
+    },
+    {
+      "id": "5309157",
+      "time": "2026-12-29 19:58:24",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【榮盛發展：連續十六個交易日股價低於1元 存退市風險】榮盛發展公告稱，截至2026年12月29日，公司股票收盤價已連續十六個交易日低於1元，存在可能因股價低於面值被終止上市的風險。根據深交所規則，若公司股票連續二十個交易日收盤價均低於1元，深交所將終止其股票上市交易，且因觸及交易類強制退市情形終止上市的股票不進入退市整理期。本公告為公司第八次面值退市風險提示公告，敬請廣大投資者理性投資，注意風險。"
+    },
+    {
+      "id": "mkt:01a2c1aa-071f-7dd3-b2be-83d109a3097e",
+      "time": "2026-12-29 19:57:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UK Prime Minister Burnham: We have seen no evidence to justify U.S. military action in Cuba and cannot support it. We are working to de-escalate tensions and pursue a diplomatic solution, while staying in contact with the U.S. and partners."
+    },
+    {
+      "id": "mkt:01a2c1a8-c417-7dd3-b2be-7fb618aeaf60",
+      "time": "2026-12-29 19:56:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China Chengtong chairman meets ICBC president】China Chengtong Chairman Xi Zhengping met ICBC President Liu Jun on Dec. 29. The two sides discussed expanding cooperation in fund investment, financial services and technology innovation, with ICBC offering comprehensive financial solutions to China Chengtong."
+    },
+    {
+      "id": "5309156",
+      "time": "2026-12-29 19:56:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "Raymond James將Crescent Energy列入分析師首選名單。"
+    },
+    {
+      "id": "5309155",
+      "time": "2026-12-29 19:55:43",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國誠通董事長奚正平會見中國工商銀行行長劉珺】12月29日，中國誠通黨委書記、董事長奚正平在集團總部會見中國工商銀行黨委副書記、行長劉珺一行，雙方就進一步深化合作進行深入交流。奚正平表示，中國工商銀行與中國誠通合作基礎紮實，未來合作前景廣闊。期待雙方進一步發揮各自優勢，深化戰略協同和業務聯動，持續拓展在基金投資、金融服務、科技創新、國際業務等方面合作，在服務實體經濟中實現互利共贏。劉珺表示，中國工商銀行願與中國誠通持續深化在基金投資、金融服務、科技創新等方面的合作，依託自身在技術能力、投資組合、投資覆蓋面等方面的優勢，為中國誠通提供全面金融解決方案，推動雙方高質量發展再上新臺階。"
+    },
+    {
+      "id": "5309154",
+      "time": "2026-12-29 19:54:37",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【湖南南粵基金被監管出具警示函】湖南證監局披露，經查，發現湖南南粵基金管理有限公司存在以下違規事項：一是該公司部分備案資訊與實際情況不符、未及時向中國證券投資基金業協會報送基金季報等資訊；二是該公司投資者適當性管理不規範；三是該公司存在管理未備案有限合夥企業情況；四是該公司部分私募基金未履行關聯交易相關審議程式；五是該公司翫忽職守、不按規定履行職責，利用管理的私募基金為第三方提供通道業務。湖南證監局決定對該公司採取出具警示函的監督管理措施，並記入證券期貨市場誠信檔案。"
+    },
+    {
+      "id": "5309153",
+      "time": "2026-12-29 19:54:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【*ST泉為：第八次披露股票可能被終止上市風險提示】*ST泉為公告，公司於2026年4月30日披露了《關於公司股票被實施退市風險警示、繼續實施其他風險警示暨股票停牌的提示性公告》，公司股票於2026年5月6日開市起被實施退市風險警示。本次公告為第八次終止上市風險提示公告。公司2025年利潤總額為-3.8億元、淨利潤為-2.21億元、扣非淨利潤為-1.51億元且營業收入為4808.53萬元，2025年度期末淨資產為-1.63億元，利潤總額、淨利潤、扣非淨利潤三者均為負值且扣除後的營業收入低於1億元，經審計的期末淨資產為負值。公司審計機構中瑞誠會計師事務所對公司2025年度出具否定意見的《內部控制審計報告》，已連續兩年被出具否定意見。截至本公告披露日，公司尚未收到東莞中院對公司重整事項的正式受理文書，重整申請是否被正式受理及進入重整程式存在不確定性。"
+    },
+    {
+      "id": "5309152",
+      "time": "2026-12-29 19:54:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "【華聯股份：擬變更95101700股回購股份用途為登出並減少註冊資本】華聯股份公告，公司第九屆董事會第二十六次會議審議透過《關於變更回購部分股份用途並登出暨減少註冊資本及修訂的議案》，同意將此前回購股份用途由原計劃“用於維護公司價值及股東權益所必需，本次回購後的股份將在披露回購結果暨股份變動公告12個月後根據相關規則擇機出售”變更為“用於登出並減少註冊資本”。上述回購股份登出完成後，公司總股本將相應減少95101700股，註冊資本將相應減少9510.17萬元。該事項尚需提交公司股東會審議。"
+    },
+    {
+      "id": "5309151",
+      "time": "2026-12-29 19:53:49",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【韓國汽車股權證成交額飆升 直追SK海力士】韓國汽車股上漲之際，投資者目光也轉向股票掛鉤權證（ELW）市場的車企標的——這類產品只需少量資金，就有機會博取高收益。以現代汽車、起亞、現代摩比斯為標的的股票掛鉤權證成交額三個月內增長超7倍，直追晶片巨頭三星電子與SK海力士合計成交額。韓國交易所12月29日資料顯示，本月截至當日，繫結上述三家車企的股票掛鉤權證日均成交額達26.7621億韓元，是9月3.5682億韓元的7.5倍。分標的來看，現代摩比斯權證交易增幅最為突出：其日均成交額從9月的9.707億韓元飆升至本月12.2994億韓元，漲幅12.7倍，在個股權證中排名第二，僅次於SK海力士（20.1673億韓元）。"
+    },
+    {
+      "id": "5309150",
+      "time": "2026-12-29 19:53:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "【熱景生物：參股公司堯景基因簽署心臟靶向藥物合作許可協議】熱景生物公告稱，公司持股38%的參股公司堯景基因與境外A公司簽署全球研究合作及許可協議，基於Kardia Shuttle®心臟靶向遞送平臺合作開發心臟靶向小核酸候選藥物，未來可擴大至最多兩個額外專案。堯景基因授予A公司除中國港澳臺及大陸外全球範圍的獨家開發、生產及商業化權利，A公司將支付首付款及近期里程碑款共2850萬美元，若所有里程碑全部達成，堯景基因最高可獲25.2億美元相關款項。本次交易不構成關聯交易或重大資產重組，里程碑款項實現存在不確定性。"
+    },
+    {
+      "id": "5309149",
+      "time": "2026-12-29 19:53:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "【皮阿諾：擬向特定物件發行股票募資不超3.95億元】皮阿諾公告稱，公司擬向特定物件發行股票，發行總額不超過3.95億元，扣除發行費用後募集資金將全部用於補充流動資金和償還銀行貸款。本次發行物件為公司控股股東杭州初芯微科技合夥企業（有限合夥）。經測算，截至2026年9月末公司未來3年累計資金缺口為4.21億元，本次融資規模合理。"
+    },
+    {
+      "id": "5309148",
+      "time": "2026-12-29 19:52:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "【直擊全國單抗集採：中國生物製藥和博安生物所有參與品種均擬中選全國單抗集採】記者在全國單抗集採開標現場獲悉，中國生物製藥旗下正大天晴藥業集團南京順欣製藥有限公司此次共涉及4個品種，全部擬中選，包括阿達木單抗注射劑、利妥昔單抗注射劑、曲妥珠單抗注射劑以及貝伐珠單抗注射劑。與此同時，博安生物參與報價的三款產品——貝伐珠單抗以及60mg/120mg地舒單抗注射液均以第一順位擬中選。"
+    },
+    {
+      "id": "5309147",
+      "time": "2026-12-29 19:51:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "【復仇者聯盟5延長上映至2月15日】電影《復仇者聯盟5》官宣金鑰延期，延長上映至2027年2月15日，據貓眼專業版資料，電影2026年12月16日上映，截至當前累計票房10.19億。"
+    },
+    {
+      "id": "5309146",
+      "time": "2026-12-29 19:50:11",
+      "tags": [
+        "公司"
+      ],
+      "text": "【深圳友博私募股權投資基金被監管採取責令改正措施】深圳證監局披露，經查，深圳友博私募股權投資基金管理有限公司在從事私募基金業務活動中，存在以下行為：一是未按照《私募投資基金非上市股權投資估值指引》（2018年7月1日施行）及公司制度規定對發生嚴重虧損等重大不利情形的投資專案進行估值調整、委託不具有銷售資質的單位從事資金募集活動、不公平對待同一私募基金的不同投資者，說明未充分履行謹慎勤勉義務；二是未妥善留存投資者適當性管理方面的相關資料。深圳證監局決定對該公司採取責令改正的行政監管措施，並要求該公司提高規範運作意識，加強合規風險管理，針對上述違規情形深入認真開展整改。"
+    },
+    {
+      "id": "5309145",
+      "time": "2026-12-29 19:49:53",
+      "tags": [
+        "宏觀",
+        "焦點"
+      ],
+      "text": "【12月29日《新聞聯播》主要內容】今天《新聞聯播》主要內容有： 1.【我們的2026】於細微處暖民生； 2.李強分別會見泰國總理、越南總理、寮國總理； 3.李強分別會見緬甸總統、柬埔寨首相； 4.十四屆全國人大常委會第二十六次會議舉行第二次全體會議； 5.趙樂際同全國人大常委會會議列席代表座談； 6.黨的二十屆五中全會主要檔案外文版和民族文版出版發行； 7.中央軍委表彰全軍軍事訓練先進單位和先進個人； 8.我國將延續並最佳化實施財政金融協同促內需政策“組合拳”； 9.2026年我國航天發射次數創歷史新高； 10.國務院新聞辦舉行“新徵程上的奮鬥者”中外記者見面會； 11.國內聯播快訊： （1）元旦食品安全專項抽檢顯示節日熱銷食品安全狀況總體穩定； （2）兩項出入境便利新政釋出； （3）西藏裝機規模最大的風電基地一期專案全容量併網發電； （4）總檯《2027年春節聯歡晚會》分會場釋出； 12.古巴宣佈與美國斷交 稱絕不放棄自衛權 多國政府與國際組織反對美國對古巴發動軍事行動； 13.國際聯播快訊： （1）普京稱將調查俄導彈因技術故障誤入芬蘭； （2）伊朗稱兩艘油輪在霍爾木茲海峽觸雷爆炸。"
+    },
+    {
+      "id": "5309144",
+      "time": "2026-12-29 19:49:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動辦公室：收到一起發生在伊拉克法奧以南42海里處的海上安全事件報告。一艘油輪報告稱，一枚不明拋射物在船舶右舷附近爆炸。目前尚無船體受損、人員傷亡或環境汙染的報告。有關部門正在展開調查，建議過往船舶謹慎航行，並向英國海上貿易行動辦公室報告任何可疑活動。"
+    },
+    {
+      "id": "5309143",
+      "time": "2026-12-29 19:49:03",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中科海訊：擬登出控股子公司廣西海訊】中科海訊公告稱，公司董事會審議透過議案，同意登出控股子公司中科海訊海洋科技（廣西）有限公司，並授權經營管理層辦理相關手續。廣西海訊註冊資本800萬元，公司持股70%；截至2026年9月30日，廣西海訊淨資產6.40萬元，2026年1-9月淨虧損128.16萬元。本次登出旨在最佳化資源配置、提升管理效率，不會對公司業務發展及財務狀況產生不利影響，尚需辦理工商清算登出等手續。"
+    },
+    {
+      "id": "mkt:01a2c1a1-9afe-7dd3-b2be-75f963ba9712",
+      "time": "2026-12-29 19:48:42",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "The UK Maritime Trade Operations (UKMTO) office received a report of a maritime security incident 42 nautical miles south of Al Faw, Iraq. A tanker reported an unidentified projectile exploded near its starboard side. No damage, injuries or environmental impact have been reported. Authorities are investigating; vessels are advised to transit with caution and report suspicious activity to UKMTO."
+    },
+    {
+      "id": "5309142",
+      "time": "2026-12-29 19:47:16",
+      "tags": [
+        "公司"
+      ],
+      "text": "【騰達建設：擬5000萬元-1億元回購股份】騰達建設公告稱，公司擬以集中競價交易方式回購股份，回購金額不低於5000萬元（含）且不超過1億元（含），回購價格不超過2.49元/股，回購期限自董事會審議透過之日起不超過3個月，資金來源為自有資金，回購股份用於維護公司價值及股東權益。按回購價格上限測算，預計回購股份數量為2008.03萬股-4016.06萬股，佔總股本的1.26%-2.53%。截至公告披露日，公司董事、高管、實控人及其一致行動人、持股5%以上股東未來6個月內無減持計劃。"
+    },
+    {
+      "id": "5309141",
+      "time": "2026-12-29 19:43:53",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【永信至誠：實控人、董事長蔡晶晶被監察機關留置】永信至誠公告稱，公司近日收到相關監察機關通知，公司實際控制人、董事長蔡晶晶被有關監察機關留置。公司控制權未發生變化，其他董事和高階管理人員均正常履職，生產經營管理情況正常，該事項不會對公司生產經營管理產生重大影響。公司將持續關注事項後續情況，依規履行資訊披露義務，敬請廣大投資者理性投資、注意投資風險。"
+    },
+    {
+      "id": "5309140",
+      "time": "2026-12-29 19:43:47",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【永信至誠：股票交易異常波動 無應披露未披露重大事項】永信至誠公告稱，公司股票於2026年12月25日、12月28日、12月29日連續三個交易日內收盤價格漲幅偏離值累計超過30%，屬於股票交易異常波動情形。經自查並向實際控制人發函查證，截至公告披露日，除已披露事項外，公司及實際控制人不存在應披露而未披露的重大事項，公司目前生產經營正常，未發生重大變化。2026年前三季度，公司營業收入7684.44萬元，同比下降46.00%；歸屬於上市公司股東的淨虧損9224.99萬元，同比下降68.18%。公司股價短期波動幅度較大，提醒投資者注意投資風險。"
+    },
+    {
+      "id": "5309139",
+      "time": "2026-12-29 19:42:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【*ST益通：因涉嫌信披違法違規被證監會立案】*ST益通公告稱，公司近日收到中國證監會《立案告知書》，因涉嫌資訊披露違法違規，中國證監會決定對公司立案。若後續經證監會行政處罰認定的事實觸及重大違法強制退市情形，公司股票將被實施重大違法強制退市。立案調查期間，公司將積極配合相關工作並履行資訊披露義務。公司2025年度財務報告被出具無法表示意見的審計報告、內部控制有效性被出具否定意見的審計報告，股票已於2026年5月6日起被實施退市風險警示及其他風險警示，若2026年度觸及財務類退市情形，股票將被終止上市。"
+    },
+    {
+      "id": "5309138",
+      "time": "2026-12-29 19:42:15",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "上交所釋出 關於對駱駝集團股份有限公司出售子公司股權相關事項的問詢函。"
+    },
+    {
+      "id": "5309136",
+      "time": "2026-12-29 19:41:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "【盛航股份：控股股東萬達控股集團增持計劃實施完成，累計增持3.24%股份】盛航股份公告，公司控股股東萬達控股集團有限公司此前計劃自2026年7月10日起6個月內增持公司股份，擬增持數量不超過610萬股，增持總金額不低於人民幣6600萬元（含），不超過人民幣9600萬元（含）。截至本公告披露日，本次增持計劃已實施完成。萬達控股集團自2026年7月20日至2026年12月29日，透過集中競價方式累計增持公司股份609.99萬股，佔公司總股本的3.24%，增持金額合計人民幣8094.31萬元（不含交易費用）。本次增持完成後，萬達控股集團及其一致行動人李桃元合計持有公司股份5551.52萬股，佔公司總股本的比例為29.53%。"
+    },
+    {
+      "id": "5309135",
+      "time": "2026-12-29 19:41:20",
+      "tags": [
+        "行業"
+      ],
+      "text": "【乘聯分會崔東樹：2027年汽車“兩新”政策支援力度最高 對車市形成有效託底】針對兩部門今日釋出的“2027年消費品以舊換新政策”，中國汽車流通協會乘聯分會負責人崔東樹向記者表示，“新政”突出分層激勵、精準發力，兼顧汽車大宗消費、民生安全與綠色低碳轉型。汽車政策力度最強，區分報廢、置換、新購三檔梯度補貼，報廢更新支援力度最高，有利於加速老舊乘用車、皮卡出清，拉動新能源汽車存量置換需求，對當前偏弱的汽車市場形成有力託底。"
+    },
+    {
+      "id": "5309134",
+      "time": "2026-12-29 19:40:55",
+      "tags": [
+        "公司"
+      ],
+      "text": "【海信家電：已按青島證監局要求完成整改並持續規範】海信家電公告，公司於2026年12月4日收到青島證監局《關於海信家電集團股份有限公司採取責令改正監管措施的決定》（〔2026〕37號），公司高度重視並對照決定書所涉事項全面梳理自查，制訂工作方案、落實整改措施。整改措施包括：提高用於判斷票據終止確認條件的承兌銀行信用等級標準，審慎核算應收票據，將在2026年年度報告中按新標準對“應收票據”“應收款項融資”科目進行列報；補充完善《關於海信集團財務有限公司的風險評估報告》內容並經董事會審議後對外披露，將在2026年年度報告中對質押定期存單調整至“其他流動資產”科目列報並明細披露所有權受限情況；規範理財產品資訊披露、董事會會議記錄和決策程式、內幕資訊知情人登記管理。責任人包括董事長、財務負責人、董事會秘書及其他相關人員，完成時間為已落實整改措施，持續規範。"
+    },
+    {
+      "id": "mkt:01a2c19a-72e5-7dd3-b2be-6db4f4af47af",
+      "time": "2026-12-29 19:40:53",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "9863.HK",
+        "Impact bullish"
+      ],
+      "text": "【Leapmotor founder Zhu Jiangming: 2027 sales target is 1.4 million vehicles】Leapmotor exceeded 1 million vehicle sales in 2026 ahead of schedule and is targeting 1.4 million in 2027, founder Zhu Jiangming said in a year-end letter. This year, overseas sales rose more than 240% and domestic sales increased more than 46%, despite declines in China’s overall auto market and NEV sales."
+    },
+    {
+      "id": "5309133",
+      "time": "2026-12-29 19:40:52",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【興源環境：股票收盤價0.95元/股低於1元，存在可能因股價低於面值被終止上市的風險】興源環境公告，公司股票於2026年12月29日收盤價為0.95元/股，低於人民幣1元。根據《深圳證券交易所創業板股票上市規則》第10.2.3條規定，上市公司首次出現股票收盤價低於1元的，應當在次一交易日披露公司股票可能被終止上市的風險提示公告。本次公告為公司股票存在可能因股價低於面值被終止上市的第一次風險提示公告。公司董事會及經營管理層高度重視並密切關注公司當前股票價格走勢，正在積極與各方探討切實可行的風險化解路徑，目前公司各項生產經營活動正常，核心管理團隊穩定。"
+    },
+    {
+      "id": "5309132",
+      "time": "2026-12-29 19:40:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "【海天味業：一致行動協議到期終止，實際控制人變更為龐康】海天味業公告，龐康、程雪、管江華、陳軍陽、文志州、廖長輝六人簽署的原一致行動協議於2026年12月26日到期終止且不再續簽，一致行動關係相應解除。公司控股股東仍為海天集團，持股比例55.4333%不變；實際控制人由龐康、程雪、管江華、陳軍陽、文志州和廖長輝變更為龐康，龐康直接持股5.32億股，持股比例9.1054%。本次變更不會引起公司管理層變動，也不會對公司日常經營活動產生不利影響。"
+    },
+    {
+      "id": "5309131",
+      "time": "2026-12-29 19:40:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯外貿銀行（VTB）表示，已利用增發股票籌集的資金收購電商巨頭Wildberries金融資產的少數股權。與Wildberries的交易將在3年內使其零售客戶數量翻倍至6500萬人。"
+    },
+    {
+      "id": "5309130",
+      "time": "2026-12-29 19:39:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廣州2027年額外增加12萬個普通車搖號指標】12月28日，廣州市交通運輸局釋出關於調整2027年普通車增量指標配置額度的通告，為促進汽車消費，在常規小客車增量指標配置計劃基礎上，2027年額外增加12萬個普通車增量指標配置額度，均以搖號方式配置給個人，額外增加的指標於2027年1月至12月按月平均分配。"
+    },
+    {
+      "id": "5309129",
+      "time": "2026-12-29 19:39:10",
+      "tags": [
+        "公司"
+      ],
+      "text": "【百事食品回應“銷售一號位變更”:銷售管理人員更替屬正常調整，衷心感謝每位同事的專業與付出】據報道，近日百事食品內部發布人事變動通告。通告顯示，銷售負責人陳愚（Steven Chen）宣佈提前退休，莊臣中國前銷售負責人潘詩陽（Leon Pan）自10月20日起已經出任百事食品銷售副總裁，直接向百事食品中國總經理盛瑞涵彙報。對於上述人事變動，百事食品向《智客星球》表示：“公司銷售管理人員的更替屬正常調整。百事食品在華業務不斷創新，穩健發展，為我們在中國市場的持續加碼投入創造良好條件。我們衷心感謝每一位同事的專業與付出。2026收官在即；2027，我們將步履不停，再創新高。”"
+    },
+    {
+      "id": "5309128",
+      "time": "2026-12-29 19:38:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司產品是否可應用於新能源電池殼體？斯瑞新材回應  】有投資者向斯瑞新材（688102.SH）提問，公司奈米合金等耐高溫材料是否可應用於新能源電池殼體？12月29日，公司回答表示，公司生產的高強高導銅合金材料，向下遊聯結器廠商供貨，公司不涉及電池殼體相關產品。更多生產經營情況及分析請參閱公司在上海證券交易所網站披露的定期報告。"
+    },
+    {
+      "id": "5309127",
+      "time": "2026-12-29 19:36:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "【諾和諾德：瑪仕度肽頭對頭司美格魯肽III期GLORY-3研究未提供代謝相關脂肪性肝炎緩解或肝纖維化改善證據 | 藥財局】今日信達生物宣佈，其自研減重降糖藥物瑪仕度肽頭對頭司美格魯肽的III期GLORY-3研究達到了主要終點。研究結果顯示，瑪仕度肽組在改善肝臟脂肪含量和體重控制兩個主要終點上均顯著優於司美格魯肽組。對此，諾和諾德方面表示，根據目前公佈的資訊，GLORY-3研究主要評估瑪仕度肽9 mg（該劑量尚未獲批）在超重或肥胖合併代謝相關脂肪性肝病（MAFLD）人群中對肝臟脂肪含量及體重的影響。肝臟脂肪含量下降是反映肝臟代謝改善的重要指標，但並不等同於代謝相關脂肪性肝炎（MASH）緩解或肝纖維化改善。GLORY-3研究結果主要涉及肝臟脂肪含量和體重變化，尚未提供代謝相關脂肪性肝炎（MASH）緩解或肝纖維化改善的組織學證據。"
+    },
+    {
+      "id": "mkt:01a2c195-3bf8-7dd3-b2be-6034989c3bf1",
+      "time": "2026-12-29 19:35:12",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Youbang Technology says TIM1 silicone gel has low market share; other products remain in development】Youbang Technology said on Dec. 29 that its TIM1 low-thermal-resistance thermal conductive silicone gel is in production and on sale, but has a very small market share. Its other thermal interface material products remain under development. The company did not specify whether it supplies Huawei Ascend or other major Chinese firms."
+    },
+    {
+      "id": "5309126",
+      "time": "2026-12-29 19:35:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "【松煬資源：控股股東、實控人王壯鵬因涉嫌操縱證券市場被證監會立案】松煬資源公告，公司控股股東、實際控制人王壯鵬於2026年12月29日收到中國證監會下發的《立案告知書》。因涉嫌操縱證券市場，中國證監會決定對王壯鵬立案。松煬資源同日公告，控股股東、實際控制人王壯鵬與迪克博弈和暢銳信華簽訂《股份轉讓協議之終止協議》，終止本次股份轉讓事宜。"
+    },
+    {
+      "id": "mkt:01a2c194-fa7f-7dd3-b2be-5f944520a346",
+      "time": "2026-12-29 19:34:55",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Hong Kong to streamline licensing for low-Earth-orbit satellite operators】Hong Kong will simplify licensing for low-Earth-orbit satellite operators from early 2027, shifting from one license per satellite to one per constellation to attract operators to the city."
+    },
+    {
+      "id": "5309125",
+      "time": "2026-12-29 19:34:13",
+      "tags": [
+        "公司"
+      ],
+      "text": "【博敏電子：獲得政府補助940萬元】博敏電子公告稱，公司於2026年12月28日收到政府補助940萬元，其中與收益相關的政府補助99萬元，佔公司最近一個會計年度經審計淨利潤的比例為14.97%；與資產相關的政府補助841萬元，佔公司最近一期經審計淨資產的比例為0.19%。上述補助預計對公司2026年度經營業績產生一定積極影響，具體會計處理及對損益的影響須以年度審計確認結果為準。"
+    },
+    {
+      "id": "5309124",
+      "time": "2026-12-29 19:33:45",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司的TIM產品是否已供應給昇騰和國內大廠？優邦科技回應  】有投資者向優邦科技提問，公司的TIM產品是否已經供應給昇騰和國內大廠？12月29日，公司回答表示，公司TIM1低熱阻導熱矽凝膠目前已經生產並對外銷售，但市場份額極低；其他TMI產品尚處於在研階段，敬請投資者注意投資風險！"
+    },
+    {
+      "id": "mkt:01a2c193-1ff9-7dd3-b2be-574e4fa862d9",
+      "time": "2026-12-29 19:32:54",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "EURUSD",
+        "Impact bullish",
+        "DAX",
+        "Impact bearish"
+      ],
+      "text": "Germany's 10-year bond yield rose to 3.321%, its highest in nearly four weeks."
+    },
+    {
+      "id": "5309123",
+      "time": "2026-12-29 19:31:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "【力勤資源：意向收購境外TNCL公司84%股權】力勤資源公告稱，公司與Kabanga Nickel Limited簽署《協議備忘錄》，就以現金方式收購其控股子公司Tembo Nickel Corporation Limited 84%股權達成初步意向，標的股權按無現金、無負債口徑暫定總對價8.31億美元，最終價格待盡職調查後商定。TNCL持有坦尚尼亞卡班加鎳礦專案及配套礦權資產。本次交易尚需完成盡職調查、境內外審批等程式，存在重大不確定性，暫不構成重大資產重組及關聯交易。"
+    },
+    {
+      "id": "5309122",
+      "time": "2026-12-29 19:31:43",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印度10年期基準國債收益率收於7.3025%，前一交易日收於7.2736%。"
+    },
+    {
+      "id": "5309121",
+      "time": "2026-12-29 19:31:33",
+      "tags": [
+        "市場"
+      ],
+      "text": "德國10年期國債收益率升至3.321%，接近四周高位。"
+    },
+    {
+      "id": "5309120",
+      "time": "2026-12-29 19:31:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國投智慧：向全資子公司增資金額由2億元調整為1.8億元】國投智慧公告，公司第六屆董事會第二十四次會議審議透過《關於調整向全資子公司廈門市美亞柏科資訊保安研究所有限公司增資事項金額的議案》，結合研究所公司年末資金統籌安排及子公司實際資金需求，同意將本次增資金額由2億元調整為1.8億元，除增資金額調整外，增資物件、增資方式、資金來源、資金用途及增資後股權結構等均保持不變。會議同時審議透過國投雲網數字科技有限公司中標國投創新院2026年天津實驗室智算叢集裝置採購專案並簽訂合同暨關聯交易等議案。"
+    },
+    {
+      "id": "5309119",
+      "time": "2026-12-29 19:30:20",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中電鑫龍：子公司擬提前終止赫章PPP專案合作】中電鑫龍公告稱，公司全資子公司北京中電興發下屬專案公司赫章縣融源資訊科技有限公司，擬與赫章縣發展和改革局簽訂協議，提前終止智慧赫章建設PPP專案合作，將專案資產整體移交政府方。截至公告日，該專案淨資產為1.73億元，經協商確定專案終止轉讓款為1.20億元，由赫章縣發改局在2027-2028年分期支付。本次事項不構成關聯交易及重大資產重組，預計將對公司2026年度業績產生一定影響。"
+    },
+    {
+      "id": "5309118",
+      "time": "2026-12-29 19:30:02",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中電鑫龍：子公司擬1萬元轉讓開封雲聚90%股權及債權】中電鑫龍公告稱，公司全資子公司北京中電興發擬將所持控股子公司開封雲聚90%股權及對其享有的賬面價值3.42億元債權，以1萬元價格轉讓給無關聯第三方山東稻豐農業發展有限公司。本次交易不構成關聯交易及重大資產重組，已經公司董事會審議透過。交易完成後，開封雲聚不再納入公司合併報表範圍，轉讓所得款項將用於補充公司流動資金，預計對公司2026年度業績產生一定影響。"
+    },
+    {
+      "id": "5309117",
+      "time": "2026-12-29 19:29:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【南網能源：擬斥1億-1.5億元回購股份並登出】南網能源公告稱，公司擬以集中競價方式回購A股股份，全部用於登出並減少註冊資本。回購資金總額不低於1億元且不超過1.5億元，回購價格不超過7.21元/股。按回購價格上限測算，預計回購股份數量約1386.96萬股-2080.44萬股，佔公司總股本的0.37%-0.55%。回購期限為自股東會審議透過回購方案之日起3個月內，資金來源為自有資金及自籌資金。公司董事、高管、控股股東等在回購期間暫未有增減持計劃。本次回購存在股價超出回購價上限導致方案無法或部分實施、債權人要求提前清償或提供擔保的風險。"
+    },
+    {
+      "id": "mkt:01a2c18f-eca8-7dd3-b2be-4dd66fa4031e",
+      "time": "2026-12-29 19:29:24",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "Nasdaq100"
+      ],
+      "text": "Guotai Nasdaq ETF will be suspended from trading from the market open until 10:30 a.m. on Dec. 30, 2026."
+    },
+    {
+      "id": "5309116",
+      "time": "2026-12-29 19:29:16",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【永泰能源：A股股票收盤價首次低於1元，可能因股價低於1元被終止上市】永泰能源公告，公司A股股票於2026年12月29日收盤價為0.95元/股，首次低於1元，公司披露可能因股價低於1元被終止上市的首次風險提示公告。根據《股票上市規則》，若公司股票連續20個交易日的每日股票收盤價均低於1元，上海證券交易所將終止其股票上市，屬於交易類強制退市。公司表示，山西地區煤礦已有序復工復產，自明年1月起將恢復正常產量；陝西海則灘煤礦將於明年7月投產見效。2026年1至11月已償還金額62.59億元，有息負債從2018年7月的709.47億元降至2026年9月30日的352.62億元。公司實際控制人自2018年12月以來已累計七次增持公司股票金額1.12億元，並於2026年12月29日公告進行第八次增持公司股票不低於1520萬元；自2024年6月以來已回購股票金額8億元用於登出，並審議透過將回購公司股票金額5000萬元至1億元用於登出。"
+    },
+    {
+      "id": "mkt:01a2c18f-ac70-7dd3-b2be-473db1c02840",
+      "time": "2026-12-29 19:29:07",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "S&P500"
+      ],
+      "text": "Bosera S&P 500 ETF trading will be suspended from the market open until 10:30 a.m. on Dec. 30, 2026."
+    },
+    {
+      "id": "5309115",
+      "time": "2026-12-29 19:28:51",
+      "tags": [
+        "公司"
+      ],
+      "text": "【廣田集團：深投控購買股份計劃實施完成，擬繼續增持不低於1.5億元】廣田集團公告，深圳市投資控股有限公司此前計劃自2026年12月22日起6個月內以集中競價方式購買公司股份，購買金額不低於人民幣1億元、不超過2億元。2026年12月24日至2026年12月29日期間，深投控累計購買公司股份約1.75億股，佔公司總股本的4.68%，累計購買金額約為人民幣2億元，本次購買計劃已實施完成；此外深投控於計劃外自願增持約112.31萬股，佔公司總股本的0.03%，購買金額約為人民幣128萬元。深投控及其一致行動人合計持股比例升至5%。深投控計劃自本次公告披露之日起6個月內，以集中競價交易方式繼續增持公司股份，計劃增持金額不低於人民幣1.5億元、不超過人民幣3億元。"
+    },
+    {
+      "id": "5309114",
+      "time": "2026-12-29 19:28:03",
+      "tags": [
+        "公司"
+      ],
+      "text": "【方大特鋼：擬6000萬港元設合資公司佈局非洲礦產】方大特鋼公告，公司全資子公司香港方大實業有限公司與安興國際貿易有限公司簽署投資合作協議，擬在香港共同設立合資公司，註冊資本1億港元，其中香港方大持股60%、出資6000萬港元，安興國際持股40%、出資4000萬港元。合資公司專注佈局非洲礦產資源領域投資，以安哥拉、尚比亞為核心，開展采礦權、探礦權收購、持有、開發及配套產業投資。本次對外投資事項在公司董事長對外投資許可權內，無需提交董事會、股東會審議。"
+    },
+    {
+      "id": "5309113",
+      "time": "2026-12-29 19:27:50",
+      "tags": [
+        "市場",
+        "焦點",
+        "國際"
+      ],
+      "text": "資料顯示，美國10年期國債收益率升至5.105%，接近四周高位。"
+    },
+    {
+      "id": "5309112",
+      "time": "2026-12-29 19:27:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司企業級儲存業務拓展是否有實質性突破？佰維儲存回應  】有投資者向佰維儲存（688525.SH）提問，公司企業級儲存業務拓展是否有實質性突破？是否已形成大規模收入？目前消費端市場疲軟，請介紹下公司2027年業務重點發展方向。12月29日，公司回答表示，在企業級領域，公司實現了涵蓋PCIe SSD、SATA SSD等產品的批次供貨，並已實現網際網路頭部客戶的匯入，當前公司企業級業務佔公司營業收入比重較低，未來有望成為公司營業收入的重要組成部分。除企業級領域外，2027年公司將在AI新興端側領域、先進封測領域等方向重點發力。根據公司《2027年度“提質增效重回報”行動方案》，公司將持續加強技術創新和市場拓展，提升高附加值產品收入貢獻，力爭2027年度AI新興端側儲存業務營業收入不低於100億元。公司將持續推進AI新興端側儲存業務高質量發展，透過強化產品技術創新、深化全球重點客戶合作、加快新產品商業化應用，持續最佳化產品及客戶結構，增強業務增長的持續性和盈利質量。同時，公司持續踐行“儲存 + 晶圓級先進封測”雙輪驅動戰略，進一步強化在存算運融合領域的技術壁壘與市場競爭力。"
+    },
+    {
+      "id": "5309111",
+      "time": "2026-12-29 19:26:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "新加坡博彩公司表示，已立即採取措施阻止未經授權的訪問，並在調查繼續進行期間暫停了受影響系統。"
+    },
+    {
+      "id": "5309110",
+      "time": "2026-12-29 19:26:31",
+      "tags": [
+        "公司"
+      ],
+      "text": "【明星電力：持股5%以上股東瑞隆公司擬增持不超過3.85%股份】明星電力公告，持股5%以上股東遂寧市瑞隆企業管理有限公司現持有公司股份3094.89萬股，佔公司總股本的5.65%，計劃自公告披露之日起12個月內，透過上海證券交易所繫統以集中競價方式增持公司股份，累計增持金額不低於9,000萬元，不高於18,000萬元，累計增持股份數量不超過2109萬股，累計增持比例不超過總股本的3.85%，增持資金來源為自有資金及自籌資金。瑞隆公司承諾自本次增持實施之日起不會謀求公司第一大股東、控股股東或實際控制人地位，在增持實施期間及法定期限內不減持所持股份。若增持計劃實施期間公司發生資本公積轉增股本、派發紅股、回購登出等致使總股本變動，前述增持數量上限及比例上限均不作調整。本次增持計劃可能因資本市場情況發生變化或受其他尚無法預判的風險因素影響，導致無法實施或實施無法達到預期。"
+    },
+    {
+      "id": "5309109",
+      "time": "2026-12-29 19:25:58",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【科創板做市指南修訂 助力市場高質量發展】近日，上交所結合科創板市場執行實際和市場主體訴求，修訂完善了《上海證券交易所證券交易業務指南第8號——科創板股票做市》，進一步最佳化做市商管理，引導做市商更加規範、持續、穩定提供流動性，促進做市商機制更好發揮功能效果，助力科創板高質量發展。2022年7月15日，上交所釋出《上海證券交易所科創板股票做市交易業務實施細則》《上海證券交易所證券交易業務指南第8號——科創板股票做市》，首次在國內股票市場競價交易基礎上引入競爭性做市商。同年10月31日，科創板做市商機制正式啟動，上線至今業務總體執行平穩、覆蓋範圍逐步擴大。截至目前，已有20家做市商為276只科創板股票提供做市服務，覆蓋45%科創板上市公司，全面覆蓋科創50、科創100等重要指數的成分股。科創板做市商機制是科創板基礎交易制度改革的重要探索，對發揮科創板改革試驗田功能、完善資本市場交易體系具有重要作用。做市商持續向市場提供雙邊報價，對科創板股票訂單簿結構改善明顯，有效增加了訂單簿深度、收窄買賣價差、降低投資者交易成本，同時有助於緩解大額訂單衝擊，平抑短期非理性波動，對提升科創板流動性、穩定市場價格波動發揮正面積極作用。上交所本次修訂科創板做市業務指南，旨在推動做市報價提質增效，促進做市商機制發揮更大功能作用，更好服務硬科技企業創新發展，維護資本市場平穩健康執行。（上交所釋出）"
+    },
+    {
+      "id": "5309108",
+      "time": "2026-12-29 19:25:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "【嘉澤新能：擬向控股子公司增資10.08億元 構成關聯交易】嘉澤新能公告稱，為加快綠色化工專案建設，公司及下屬公司擬以1.00元/註冊資本的價格，向控股子公司上海嘉益榮源能源化工有限公司合計認繳增資10.08億元，對應新增註冊資本100775萬元。嘉澤博陽、嘉金鎧雲等股東放棄優先認繳權，本次增資後公司對上海嘉益榮源持股比例升至83.33%，仍擁有控制權。因嘉金鎧云為公司董事、總經理趙繼偉控制的核心人員跟投平臺，本次交易構成關聯交易。該事項已經公司董事會審議透過，關聯董事已迴避表決，尚需提交股東會審議。"
+    },
+    {
+      "id": "5309107",
+      "time": "2026-12-29 19:24:57",
+      "tags": [
+        "市場"
+      ],
+      "text": "【Extra Space Storage美股盤前漲超58%】Extra Space Storage美股盤前漲超58%，現報251.817美元。"
+    },
+    {
+      "id": "5309106",
+      "time": "2026-12-29 19:24:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "【生益科技：子公司擬68.80億元投建科創東區第二工廠專案】生益科技公告稱，公司全資子公司蘇州生益擬投資建設蘇州生益第二工廠專案，總投資約68.80億元，其中土建投入約27.60億元（含土地購置1.20億元），裝置等固定資產投入約37.80億元，鋪底流動資金約3.40億元。專案選址蘇州工業園區，計劃用地約355畝，產品覆蓋汽車、5G通訊、AI伺服器及封裝領域相關覆銅板、粘結片等材料，預計年產能6500萬平方米覆銅板及8400萬米商品粘結片，分兩期建設，一期預計2028年投產，二期預計2030年投產。本次投資已經董事會審議透過，尚需提交股東會審議，專案實施存在審批、用地、業績不及預期等風險。"
+    },
+    {
+      "id": "5309105",
+      "time": "2026-12-29 19:24:25",
+      "tags": [
+        "公司"
+      ],
+      "text": "【南風股份：擬斥5000萬-1億元回購股份用於登出】南風股份公告稱，公司擬使用自有資金以集中競價方式回購A股非限售股份，回購資金總額不低於5000萬元且不超過1億元，回購價格不超過9.41元/股。按回購金額上限測算，預計回購1062.70萬股，約佔總股本2.21%；按下限測算，預計回購531.35萬股，約佔總股本1.11%。回購股份將全部登出並減少註冊資本，回購期限自股東會審議透過之日起12個月內。截至公告披露日，未收到持股5%以上股東及董監高在回購期間的減持計劃。本次回購存在股價超上限、經營變化等導致方案無法或部分實施的風險。"
+    },
+    {
+      "id": "5309104",
+      "time": "2026-12-29 19:24:18",
+      "tags": [
+        "公司"
+      ],
+      "text": "【神宇股份：擬使用不超過5億元閒置自有資金進行現金管理】神宇股份公告，公司第六屆董事會第十八次會議審議透過《關於使用閒置自有資金進行現金管理的議案》，擬使用不超過5億元（含本數）閒置自有資金購買安全性高、流動性好、產品投資期限最長不超過12個月的保本型理財產品，額度自股東會審議透過之日起12個月內有效，可迴圈滾動使用。會議同時審議透過使用不超過3.2億元（含本數）暫時閒置募集資金進行現金管理的議案，以及提請召開2027年第一次臨時股東會的議案，上述議案尚需提交股東會審議。"
+    },
+    {
+      "id": "5309103",
+      "time": "2026-12-29 19:23:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廣東2026年新開工改造老舊小區2000個】據廣東省住房和城鄉建設廳訊息，2026年度，廣東省獲批中央和省各級補助資金35.5億元，全年新開工改造老舊小區2000個，開工小區數量比2025年增長25%，2026年度新增停車位9397個，改造或新增養老、托育等公共服務設施13個，人居環境品質進一步提升。"
+    },
+    {
+      "id": "5309100",
+      "time": "2026-12-29 19:22:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【火山引擎三項AI安全服務免費體驗】今天起，火山引擎安全運營智慧體免費開放三項AI安全服務，幫助企業發現和驗證未知安全漏洞，梳理企業所有網際網路資產並減少暴露面，以及在AI攻擊後進行全面排查和及時應急止損。（火山引擎）"
+    },
+    {
+      "id": "5309099",
+      "time": "2026-12-29 19:21:49",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "【上交所釋出修訂《上海證券交易所證券交易業務指南第8號——科創板股票做市》】為了進一步發揮科創板股票做市商功能，上海證券交易所（以下簡稱本所）對《上海證券交易所證券交易業務指南第8號——科創板股票做市》進行了修訂，調整了做市義務評價、做市賬戶管理等內容。修訂後的指南現予以釋出，並自2027年3月21日起實施。本所於2022年7月15日釋出的《上海證券交易所證券交易業務指南第8號——科創板股票做市》（上證函〔2022〕1155號）同時廢止。修訂後的指南全文可至本所官方網站（http://www.sse.com.cn）“規則”下的“本所業務指南與流程”欄目查詢。"
+    },
+    {
+      "id": "5309098",
+      "time": "2026-12-29 19:21:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "【我國首個企業智慧化成熟度評估國家標準在京釋出】我國首個企業智慧化成熟度評估國家標準在北京正式對外發布，這份國家標準將為國內企業智慧化轉型提供可參照的評估框架與分級指引，助力各行各業穩妥推進人工智慧落地應用。本次釋出的2026《人工智慧企業智慧化成熟度評估模型》國家標準，也叫AIMM標準，是國內面向企業智慧化水平評估的首項國家標準。標準構建起完整評估框架和分級指引，能夠幫助企業找準自身智慧化所處階段，明確轉型升級的實施路徑。對企業而言，這份標準就是一張“施工圖”，企業可據此制定智慧化規劃，明確轉型路徑，檢驗轉型成效；對產業而言，這份標準則成了“路線圖”，透過分層評估、梯度培育、選優培強，推動優秀場景、技術和經驗複製推廣，有序帶動全行業智慧化水平提升。據瞭解，該標準由多家科研機構、行業龍頭企業共同參與編制。除該項國家標準之外，還同步釋出了“AI+行業”標準化研究報告、開源大模型評測工具，啟動多項人工智慧標準生態建設舉措，覆蓋工業、醫療、金融、政務等多個重點領域。（央視新聞）"
+    },
+    {
+      "id": "5309097",
+      "time": "2026-12-29 19:20:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "古巴主席：與墨西哥總統辛鮑姆通了電話。"
+    },
+    {
+      "id": "5309096",
+      "time": "2026-12-29 19:19:53",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中兵紅箭：參與投資者交流活動 回應金剛石業務相關問題】中兵紅箭公告稱，公司參與走進兵器工業2026年上市公司投資者集中交流活動，就金剛石業務相關問題作出回應：中南鑽石有限公司是公司利潤的重要支撐；公司有CVD相關技術儲備，待市場成熟可快速補全裝置及產能，擴產計劃基於對行業的判斷；目前可穩定生產15-20mm的金剛石單晶；功能性金剛石產品處於與客戶共同研發、試驗階段；培育鑽石市場隨滲透率增長穩定向好，工業金剛石價格穩定；金剛石銅產品主要用於算力晶片、3C、伺服器等領域，正配合下游客戶打樣測試。本次交流不涉及未公開重大資訊。"
+    },
+    {
+      "id": "5309095",
+      "time": "2026-12-29 19:19:35",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【*ST西旅：申請撤銷重整相關退市風險警示】*ST西旅公告稱，公司重整計劃已執行完畢，因被法院裁定受理重整而觸及的退市風險警示情形已消除，公司向深交所申請撤銷該部分退市風險警示。深交所將在收到申請後十五個交易日內作出是否同意的決定，最終結果以深交所稽核意見為準。本次撤銷申請獲批後，公司股票仍因2025年末經審計歸母淨資產為負值繼續被實施退市風險警示，若2026年度觸發相關規定情形，公司股票將被終止上市。"
+    },
+    {
+      "id": "5309094",
+      "time": "2026-12-29 19:19:21",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST歡瑞：擬斥5000萬-1億元回購股份】ST歡瑞公告稱，公司擬以集中競價交易方式回購部分A股股份，回購資金總額不低於5000萬元且不超過1億元，回購價格不超過4.00元/股，預計回購股份數量約1250萬股至2500萬股，佔公司總股本的1.27%—2.55%。回購期限為自董事會審議透過回購方案之日起3個月內。本次回購股份用於維護公司價值及股東權益，將在披露回購結果暨股份變動公告12個月後出售，3年內完成出售，未出售部分將履行程式予以登出。公司董事、高管、控股股東及實控人未來六個月無減持計劃。"
+    },
+    {
+      "id": "5309093",
+      "time": "2026-12-29 19:19:11",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中科海訊：擬轉讓控股子公司40%股權 被動形成關聯擔保】中科海訊公告稱，公司擬透過協議轉讓方式，將控股子公司武漢海晟科訊科技有限公司40%股權分別轉讓給許喬等6名自然人，交易價款合計419.67萬元。本次交易完成後，公司持有海晟科訊股權比例由53%降至13%，海晟科訊不再納入合併報表範圍。截至公告披露日，公司對海晟科訊擔保餘額為358.28萬元，本次交易後將被動形成關聯擔保，海晟科訊其他股東許喬、張奎、桂征服已同意提供反擔保，承擔共同連帶保證責任。本次關聯擔保事項尚需提交公司2027年度第一次臨時股東會審議。"
+    },
+    {
+      "id": "5309092",
+      "time": "2026-12-29 19:19:08",
+      "tags": [
+        "公司"
+      ],
+      "text": "【博源化工：擬掛牌出售蘇尼特鹼業100%股權並豁免債務】博源化工公告稱，公司控股子公司中源化學擬公開掛牌出售其持有的蘇尼特鹼業100%股權，同時豁免蘇尼特鹼業對中源化學合計1.01億元的債務，本次債務豁免與股權轉讓為一攬子交易。截至2026年11月30日，蘇尼特鹼業股東全部權益評估值為-6445.01萬元，本次交易掛牌底價為800萬元，若未徵集到意向受讓方可調整底價，最低不低於首次掛牌底價的50%。本次交易完成後，蘇尼特鹼業將不再納入公司合併報表範圍，若按掛牌底價成交，預計將增加公司歸母淨利潤約1343.38萬元。本次交易已經公司董事會審議透過，尚需提交股東會審議，交易最終能否成交存在不確定性。"
+    },
+    {
+      "id": "5309091",
+      "time": "2026-12-29 19:19:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "【蘇尼特鹼業：2026年1-11月營收3311.23萬元 淨虧損1638.61萬元】錫林郭勒蘇尼特鹼業有限公司公告稱，立信會計師事務所對公司2026年1-11月財務報表出具帶與持續經營相關的重大不確定性段落的無保留意見審計報告。2026年1-11月公司實現營業收入3311.23萬元，歸屬於母公司股東的淨虧損1638.61萬元。截至2026年11月30日，公司流動資產3069.83萬元，流動負債1.56億元，流動資產小於流動負債1.26億元，存在可能導致對持續經營能力產生重大疑慮的重大不確定性。本次財務報表係為股權轉讓交易目的編制，不適用於其他用途。"
+    },
+    {
+      "id": "5309090",
+      "time": "2026-12-29 19:18:59",
+      "tags": [
+        "市場"
+      ],
+      "text": "土耳其主要股指BIST-100上漲2.7%，主要銀行指數上漲2%。"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612293966942568",
+      "time": "2026-12-29 19:18:09",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【“兩新”政策實施以來以舊換新補貼惠及約7.8億人次 帶動銷售額約6.1萬億元】國家發展改革委介紹，2024年實施大規模裝置更新和消費品以舊換新政策以來，截至2026年11月底，以舊換新補貼累計惠及約7.8億人次，帶動相關商品銷售額約6.1萬億元。同期，新能源乘用車在新車銷售中的佔比由2023年的35.7%提高至2026年前11個月的60.6%，新能源重卡佔比由5.6%提高至43.1%。"
+    },
+    {
+      "id": "5309089",
+      "time": "2026-12-29 19:18:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "圖斯克表示，波蘭隨時準備接納美軍基地。"
+    },
+    {
+      "id": "5309088",
+      "time": "2026-12-29 19:18:02",
+      "tags": [
+        "公司"
+      ],
+      "text": "【心瑋醫療科創板IPO獲上交所受理】上海心瑋醫療科技股份有限公司在港交所釋出公告稱，公司已向上交所提交首次發行A股及在科創板上市的申請，並於近日收到受理單，A股招股說明書（申報稿）已在上交所網站刊登。"
+    },
+    {
+      "id": "5309087",
+      "time": "2026-12-29 19:15:53",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【*ST華幸：實施重整計劃資本公積金轉增股本】*ST華幸公告稱，公司以現有總股本38.93億股為基數，按每10股轉增15股的比例實施資本公積金轉增股本，共計轉增58.40億股，轉增完成後總股本將增至97.33億股。本次轉增股權登記日為2026年12月30日，轉增股本上市日為2026年12月31日。轉增股份不向原出資人分配，其中30億股用於引入重整投資人，28.40億股用於清償公司及六家協調審理企業債務。本次轉增平均價為5.27元/股，股權登記日次一交易日股票開盤參考價無需調整。公司若不能執行重整計劃將存在被宣告破產及終止上市風險。"
+    },
+    {
+      "id": "5309086",
+      "time": "2026-12-29 19:15:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "【“疆電入渝”工程累計入渝電量突破500億千瓦時】截至12月29日12時，哈密—重慶±800千伏特高壓直流輸電工程（“疆電入渝”工程）累計入渝電量突破500億千瓦時。“疆電入渝”送來的，是以風光新能源為主的清潔電力。工程配套1420萬千瓦電源，其中風電、光伏、光熱裝機達1020萬千瓦，新能源裝機佔比超過70%。依託“風光火儲多能互補”模式，1020萬千瓦新能源與400萬千瓦火電協同調節，實現沙漠戈壁大規模新能源的遠距離穩定外送。來自新疆的清潔電能跨越2260公里，源源不斷送入巴渝大地，在冬季用電負荷攀升的關鍵階段，為重慶度冬保供、能源結構最佳化提供穩定可靠的綠色電力支撐。“疆電入渝”工程起於新疆哈密巴里坤換流站，途經甘肅、陝西、四川，止於重慶市渝北換流站，於2025年6月正式投產送電。它是我國第三條“疆電外送”直流大動脈，也是西南地區首個特高壓直流受入工程，工程投運以來最大輸送功率達600萬千瓦，源源不斷的戈壁綠電落地重慶，在保障民生用電、工業可靠供電的同時，助力重慶能源綠色低碳轉型。（央視新聞）"
+    },
+    {
+      "id": "5309085",
+      "time": "2026-12-29 19:15:39",
+      "tags": [
+        "公司"
+      ],
+      "text": "【新興裝備：控股股東長安匯通擬公開徵集轉讓20.58%股份，控制權可能變更】新興裝備公告，公司控股股東長安匯通集團有限責任公司擬透過公開徵集方式轉讓所持公司24153300股股份，佔公司總股本的20.58%，股份性質全部為無限售條件流通股，轉讓完成後長安匯通將不再持有公司股份，該事項可能導致公司控股股東及實際控制人發生變更。本次公開徵集轉讓尚需取得國有資產監督管理部門等有權機構的批准，能否進入及何時進入公開徵集轉讓程式存在不確定性，受讓方亦存在不確定性。"
+    },
+    {
+      "id": "5309084",
+      "time": "2026-12-29 19:15:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "【海光資訊楊繼國：國產算力生態需加快標準化建設】12月29日，海光資訊作業系統研發部副總經理楊繼國在2026龍蜥作業系統大會上接受上海證券報記者採訪時表示，面向人工智慧及智慧體原生作業系統的發展，國產算力生態建設需要在縮短技術適配週期、降低產業鏈重複適配成本以及推動行業解決方案規模化複製三個方面取得進展。（上證報）"
+    },
+    {
+      "id": "5309083",
+      "time": "2026-12-29 19:15:13",
+      "tags": [
+        "公司"
+      ],
+      "text": "【星網宇達：控股股東一致行動人李國盛解除質押480萬股】星網宇達公告稱，公司控股股東之一致行動人、實控人、副董事長李國盛辦理完成部分股份解除質押手續，本次解除質押股份480萬股，佔其所持股份比例14.30%，佔公司總股本比例2.31%，解除日期為2026年12月28日。截至公告披露日，李國盛與控股股東、實控人遲家升為一致行動人，合計持股佔公司總股本36.60%，二人所持公司股份均無質押，不存在平倉風險。"
+    },
+    {
+      "id": "5309082",
+      "time": "2026-12-29 19:14:49",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【通鼎互聯：股票交易異常波動 相關概念業務佔比較小】通鼎互聯公告稱，公司股票於2026年12月28日、12月29日連續兩個交易日收盤價格漲幅偏離值累計超過20%，屬於股票交易異常波動情形。經自查並向控股股東、實控人核實，公司目前經營情況正常，除已披露事項外不存在應披露未披露的重大資訊，控股股東及實控人在異動期間未買賣公司股票。公司安全業務涉及網路安全、儲能安防領域，網路安全業務不涉及AI網路安全，相關熱點概念業務收入佔營收比例較小，對當期經營業績不構成重大影響。截至2026年12月28日，公司滾動市盈率51.81、市淨率5.50，均高於所處電氣機械和器材製造業行業平均水平，敬請投資者理性投資、注意風險。"
+    },
+    {
+      "id": "5309081",
+      "time": "2026-12-29 19:14:44",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【*ST發展：股票存在被終止上市風險】*ST發展公告稱，截至2026年12月29日，公司股票收盤價已連續十四個交易日低於1元，連續六個交易日收盤總市值低於5億元，存在可能因股價低於面值及市值低於5億元被終止上市的風險。若公司股票連續二十個交易日收盤價均低於1元或收盤總市值均低於5億元，深交所將終止其股票上市交易，且因觸及交易類強制退市情形終止上市的股票不進入退市整理期。本公告為公司觸發面值退市相關的第六次終止上市風險提示公告。"
+    },
+    {
+      "id": "5309080",
+      "time": "2026-12-29 19:14:41",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【中新賽克：AI安全相關產品收入佔比不超2% 股價異動】中新賽克公告稱，公司股票連續三個交易日（2026年12月25日、12月28日、12月29日）收盤價格漲幅偏離值累計超20%，屬於股票交易異常波動。截至2026年12月29日，公司收盤價25.85元/股，滾動市盈率為負，顯著偏離行業平均水平。近期市場關注AI安全領域，公司相關AI安全產品已在多行業落地，但尚處商業化起步階段，此類產品收入佔營收比例預計不超2%，不會對當期業績產生重大影響。經核查，公司經營正常，控股股東及實控人不存在應披露未披露重大事項，異動期間未買賣公司股票。2026年前三季度公司營收4.18億元，淨虧損1.31億元。"
+    },
+    {
+      "id": "5309079",
+      "time": "2026-12-29 19:14:16",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【天地源：股票交易異常波動 籌劃重大資產重組】天地源公告稱，公司股票於2026年12月25日、12月28日、12月29日連續三個交易日收盤價格漲幅偏離值累計超過20%，屬於股票交易異常波動。截至2026年12月28日，公司市淨率2.57，高於房地產行業0.68的平均市淨率。公司2025年經審計營收60.95億元，淨虧損13.01億元；2026年三季度未經審計營收3.16億元，淨虧損1.90億元。公司擬將全部房地產開發業務相關資產及負債轉讓給實控人高科集團或其指定關聯方，預計構成重大資產重組，目前尚處籌劃階段，存在重大不確定性。此外，公司子公司擬轉讓老煙莊村城改專案協議權利義務、擬收購高科物業100%股權，兩項事項尚需臨時股東會審議。"
+    },
+    {
+      "id": "5309078",
+      "time": "2026-12-29 19:14:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "波蘭總理圖斯克表示，他擔心俄羅斯試圖分化北約成員國。"
+    },
+    {
+      "id": "5309077",
+      "time": "2026-12-29 19:13:38",
+      "tags": [
+        "公司"
+      ],
+      "text": "【Liberty Global擬7.11億歐元出售比利時寬頻業務】Liberty Global擬以7.11億歐元將旗下比利時寬頻業務Wyre的多數股權出售給法國私募股權公司Ardian。這筆交易意在降低債務，為明年比荷盧地區業務籌備上市鋪路。 據知情人士透露，該交易最快將於週二對外公佈。Ardian將收購Wyre 56.8%的股權，包含債務在內，該項業務整體估值約40億歐元。"
+    },
+    {
+      "id": "5309075",
+      "time": "2026-12-29 19:11:50",
+      "tags": [
+        "宏觀",
+        "焦點"
+      ],
+      "text": "【2027年“兩新”政策怎麼調整？國家發展改革委答記者問】國家發展改革委、財政部印發《關於2027年實施大規模裝置更新和消費品以舊換新政策的通知》。2027年裝置更新作了哪些調整？國家發展改革委有關負責同志表示，裝置更新政策實施以來，已經支援更新了一大批老舊裝置，有力支撐了鞏固壯大實體經濟根基、促進全面綠色轉型、提高人民生活品質。目前，我國存量裝置更新改造需求仍然較大，還有大量安全可靠性差、能耗排放高、低效落後的存量裝置亟需更新，特別是在事關民生和安全、綠色低碳、產業升級的領域，裝置更新還需持續推進。 2027年裝置更新在總體延續2026年支援內容的基礎上，圍繞上述領域，作了進一步最佳化調整。一是改善居民生活品質。支援住宅電梯更新和老舊小區加裝電梯、住宅二次供水設施更新改造、教育文體和醫療養老裝置更新。二是加快綠色低碳轉型。支援老舊營運貨車更新為新能源貨車，支援新能源城市公交車及動力電池更新，支援環衛作業等城市管理運維車輛更新為新能源車輛；支援老舊內河、沿海營運船舶報廢更新，重點支援更新為新能源和清潔能源船舶。三是提升產業發展質效。支援工業、電子資訊領域升級改造，支援設施農業、糧油加工裝置更新改造和老舊農機更新，支援基礎設施、線下消費商業設施裝置更新。四是提高安全保障能力。支援安全生產、消防救援裝置更新，支援食品藥品和糧油質量等檢驗檢測、海關查驗、生態環境監測裝置更新。 同時，對實施好裝置更新專案提出明確要求。最佳化申報條件和稽核流程，細化完善裝置更新支援標準，嚴格落實“地方稽核、國家複核”把關機制，保障專案質量。嚴格專案和資金全鏈條管理，加強專案建設督促排程，切實提高資金利用效率。"
+    },
+    {
+      "id": "5309074",
+      "time": "2026-12-29 19:11:00",
+      "tags": [
+        "公司"
+      ],
+      "text": "【美的集團：已完成1.48億股回購股份登出】美的集團公告稱，針對65億元—130億元登出式回購方案，截至2026年12月10日，公司已完成1.48億股回購股份登出，佔登出前總股本的1.95%，總股本由76.31億股變更為74.82億股，靜態測算對應每股收益增厚約2%。公司將統籌考慮經營性現金流和資產負債結構，以現金分紅與登出式回購相結合的方式回報股東。截至2026年中期，公司全球有68個主要製造基地，其中45個位於海外，海外設有29個研發中心；2026年上半年中國大陸以外地區收入1131億元，同比增長5.5%，約佔集團收入43%。"
+    },
+    {
+      "id": "5309073",
+      "time": "2026-12-29 19:10:53",
+      "tags": [
+        "公司"
+      ],
+      "text": "Liberty Global將把其比利時寬頻業務Wyre的多數股權出售給法國私募股權集團Ardian，交易金額為7.11億歐元。"
+    },
+    {
+      "id": "5309072",
+      "time": "2026-12-29 19:10:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "波蘭總理圖斯克表示，在波蘭墜毀的無人機是俄羅斯的。"
+    },
+    {
+      "id": "5309071",
+      "time": "2026-12-29 19:10:02",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國城礦業：擬以公開摘牌方式收購國城鋰業25%股權，轉讓底價2.7億元】國城礦業公告，公司近日收到德陽投控告知函，德陽投控擬透過公開掛牌方式轉讓所持控股子公司國城鋰業25%股權，公司擬依據此前簽署的股權轉讓協議相關約定回購上述股權。公司於2026年12月28日召開第十三屆董事會第七次會議，審議透過以摘牌方式收購國城鋰業25%股權的議案，轉讓底價為2.7億元，保證金2702.07萬元，董事會授權管理層以不超過3億元完成本次交易。本次交易前公司持有國城鋰業75%股權，如成功摘牌並完成交割，國城鋰業將成為公司全資子公司。截至公告披露日，公司尚未簽署交易協議，能否摘牌尚存在不確定性。"
+    },
+    {
+      "id": "5309070",
+      "time": "2026-12-29 19:09:53",
+      "tags": [
+        "公司"
+      ],
+      "text": "Liberty Global將以7.11億歐元出售其比利時子公司Wyre的股份。"
+    },
+    {
+      "id": "5309069",
+      "time": "2026-12-29 19:08:26",
+      "tags": [
+        "公司"
+      ],
+      "text": "【亞信集團：子公司銀行賬戶部分資金被凍結】亞信集團公告稱，公司全資子公司亞信科技（成都）有限公司因與北京聯恆創業科技股份有限公司民事糾紛，對方申請財產保全，導致其在中國銀行成都開發西區支行的基本戶資金被凍結319.27萬元，佔公司最近一期經審計淨資產的0.18%。除凍結資金外，該賬戶其餘資金可正常週轉使用，本事項未對公司日常生產經營產生重大影響。公司將持續關注事項進展，及時履行資訊披露義務，敬請投資者注意投資風險。"
+    },
+    {
+      "id": "5309068",
+      "time": "2026-12-29 19:08:20",
+      "tags": [
+        "公司"
+      ],
+      "text": "【亞信集團：擬登出1349.06萬股回購股份並減資】亞信集團公告稱，公司擬將13,490,585股回購股份用途由“用於員工持股計劃或股權激勵”調整為“用於登出並相應減少註冊資本”。本次登出完成後，公司總股本將由400,010,000股變更為386,519,415股，註冊資本由400,010,000元變更為386,519,415元。公司債權人自接到通知起30日內、未接到通知者自公告披露之日起45日內，有權憑有效債權檔案要求公司清償債務或者提供相應擔保。"
+    },
+    {
+      "id": "5309067",
+      "time": "2026-12-29 19:06:44",
+      "tags": [
+        "公司"
+      ],
+      "text": "【光大同創：擬斥7500萬-1.50億元回購公司股份】光大同創公告稱，公司擬以集中競價交易方式回購部分A股股份，用於維護公司價值及股東權益，回購資金總額不低於7500萬元且不超過1.50億元，回購價格不超過52.83元/股。按回購價格上限測算，預計回購股份數量為141.96萬股至283.93萬股，佔公司總股本比例為1.32%至2.65%。回購實施期限為董事會審議透過回購方案之日起3個月內。公司已取得中信銀行深圳分行不超過1.35億元的股票回購專項貸款承諾。本次回購存在股價超上限、資金籌措不到位等導致方案無法實施或部分實施的風險。"
+    },
+    {
+      "id": "5309066",
+      "time": "2026-12-29 19:06:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "【光大同創：擬2000萬元出售控股子公司36.36%股權並接受關聯方擔保】光大同創公告，公司於2026年12月28日召開第三屆董事會第二次會議，審議透過將持有東莞承林36.36%的股權轉讓給原股東彭佳，提前履行《投資協議書》中股權回購安排，轉讓價款本金2000萬元，按年利率6%（單利）計息，暫計至2026年12月31日轉讓價款合計約2130.52萬元。交易完成後東莞承林不再納入合併報表範圍。非關聯方安徽科潤提供連帶責任保證，實際控制人馬增龍提供一般保證性質的差額補足保證，公司無需支付擔保費用。本次交易構成關聯交易，無需提交股東會審議。"
+    },
+    {
+      "id": "5309065",
+      "time": "2026-12-29 19:05:14",
+      "tags": [
+        "公司"
+      ],
+      "text": "【湖南省政府與中國鐵建簽署戰略合作協議】據湖南日報訊息，12月29日，湖南省人民政府與中國鐵建股份有限公司簽署戰略合作協議。根據協議，雙方將圍繞新型基礎設施、新裝備、新材料、新能源等領域加強對接合作，共促高質量發展。"
+    },
+    {
+      "id": "5309064",
+      "time": "2026-12-29 19:04:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中鋁國際：子公司擬收購九冶建設19.88%股權】中鋁國際公告稱，公司第五屆董事會第十四次會議審議透過多項議案：同意全資子公司中國有色金屬工業第六冶金建設有限公司以非公開協議方式，收購四家合夥企業合計所持控股子公司九冶建設有限公司19.88%股權；同意公司2027年度“提質增效重回報”2.0行動方案；同意補選胡劍波為第五屆董事會風險管理委員會、薪酬委員會、戰略委員會委員。"
+    },
+    {
+      "id": "5309063",
+      "time": "2026-12-29 19:02:57",
+      "tags": [
+        "公司"
+      ],
+      "text": "【貴州武陵礦業：股東全部權益評估值為2.13億元】貴州武陵礦業公告稱，公司股東重慶烏江實業(集團)有限公司、貴州礦投資源開發有限公司、貴州省壹零叄工程勘察施工有限責任公司擬轉讓所持公司股權，委託評估機構以2026年9月30日為基準日，採用資產基礎法對公司股東全部權益價值進行評估。評估結果顯示，公司賬面淨資產8627.53萬元，評估價值2.13億元，評估增值1.27億元，增值率146.95%。"
+    },
+    {
+      "id": "5309062",
+      "time": "2026-12-29 19:02:49",
+      "tags": [
+        "公司"
+      ],
+      "text": "【三峽水利：擬掛牌轉讓武陵礦業60%股權及相關債權】三峽水利公告稱，公司下屬全資子公司烏江實業擬公開掛牌轉讓其持有的貴州武陵礦業有限公司60%股權及相關債權。其中武陵礦業60%股權對應評估價值為12783.19萬元，相關債權掛牌底價為24295.87萬元，均不低於評估值。本次交易不構成重大資產重組及關聯交易，完成後烏江實業將不再持有武陵礦業股權及股東債權。本次交易已經公司董事會審議透過，無需提交股東會審議，目前尚未確定交易物件，存在流拍等不確定性風險。"
+    },
+    {
+      "id": "5309061",
+      "time": "2026-12-29 19:02:46",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【三峽水利：40億元債務融資工具獲交易商協會註冊】三峽水利公告稱，公司近日收到中國銀行間市場交易商協會出具的《接受註冊通知書》，公司40億元債務融資工具註冊獲接受，註冊額度自2026年12月25日起2年內有效，可分期發行超短期融資券、短期融資券、中期票據、永續票據，由8家機構聯席主承銷。公司將擇機實施相關發行事宜，並及時履行資訊披露義務。"
+    },
+    {
+      "id": "5309060",
+      "time": "2026-12-29 19:02:32",
+      "tags": [
+        "公司"
+      ],
+      "text": "【哈森股份：發行股份購買資產事項遭上交所中止稽核】哈森股份公告稱，公司擬以發行股份方式購買蘇州郎克斯精密五金有限公司45%股權並募集配套資金，因本次交易申請檔案中評估報告有效期即將到期，經公司申請，上交所對本次交易事項中止稽核。目前本次交易的加期評估及相應材料更新工作尚在準備過程中，本次中止稽核不會對本次交易產生重大不利影響，待相關工作完成後公司將盡快申請恢復稽核。本次交易尚需上交所稽核透過及證監會同意註冊，能否獲批存在不確定性。"
+    },
+    {
+      "id": "5309059",
+      "time": "2026-12-29 19:02:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國能建：董事會同意子公司出資14.12億元投建雞西子項一期工程】中國能建公告，公司第三屆董事會第六十二次會議審議透過多項議案，同意所屬全資子公司中國電力工程顧問集團有限公司出資14.12億元、持股100%，投資建設黑龍江能源基地一體化專案雞西子項一期工程，總投資約70.6億元；會議還審議透過公司“十五五”發展規劃、修訂全面預算管理規定及安全生產、國際業務管理相關制度等議案，董事2025年度薪酬兌現標準及2027年度薪酬方案將直接提交股東會審議。"
+    },
+    {
+      "id": "5309058",
+      "time": "2026-12-29 19:02:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST晨鳴：獲地方國企債務豁免 推進債務紓困及摘帽工作】ST晨鳴公告稱，公司披露投資者關係活動記錄表，地方國企壽光智晨向公司出具15.86億元債務豁免函，年內地方國企對公司及下屬公司累計債務豁免26.30億元，2026年上半年財務費用同比下降30.31%。公司正積極推進撤銷其他風險警示相關工作，各生產基地平穩運營，將持續聚焦降本增效、最佳化產品結構。公司紙漿產能約390萬噸，自制漿成本優勢明顯，海外業務已覆蓋多區域，本年度單月出口銷量最高約7萬噸。"
+    },
+    {
+      "id": "5309057",
+      "time": "2026-12-29 19:01:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "New Stratus Energy正就模組化液化天然氣設施的天然氣田選址問題與委內瑞拉國家石油公司（PDVSA）進行談判。"
+    },
+    {
+      "id": "5309056",
+      "time": "2026-12-29 19:01:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "【商湯大裝置榮獲「年度AI雲與Token工廠獎」】近日，2026年度至頂科技凌雲獎正式揭曉，商湯大裝置SenseCore榮獲「年度AI雲與Token工廠獎」，與阿里雲、昇騰AI雲服務、百舸AI計算平臺等一同上榜。"
+    },
+    {
+      "id": "5309055",
+      "time": "2026-12-29 19:01:08",
+      "tags": [
+        "市場"
+      ],
+      "text": "巴基斯坦KSE-100指數收盤上漲0.2%，報167,051.30點。"
+    },
+    {
+      "id": "5309054",
+      "time": "2026-12-29 19:00:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "【OpenAI計劃賣自研晶片提高收入】知情人士透露，OpenAI計劃明年透過定製模型、拓展廣告業務、對外銷售自研晶片，同時深挖現有業務利潤，以此拉動收入。OpenAI最大膽的押注是自研晶片Jalapeño。一年多以來，它和晶片廠商博通合作開發適配自家模型的定製晶片。這項成果有望降低成本，如果順利落地，最終還能開闢對外售給合作方的新業務線。"
+    },
+    {
+      "id": "5309053",
+      "time": "2026-12-29 19:00:50",
+      "tags": [
+        "公司"
+      ],
+      "text": "【Arm中國區業務全球副總裁鄒挺：AI基礎設施競爭轉向任務效率】Arm中國區業務全球副總裁鄒挺表示，2027年，採購方仍會看每秒生成多少Token、每個Token多少成本，但會越來越關注任務能否成功完成、完成一項任務需要多少成本、每兆瓦功率能完成多少任務。CPU迎來新的發展空間。"
+    },
+    {
+      "id": "5309052",
+      "time": "2026-12-29 19:00:21",
+      "tags": [
+        "公司"
+      ],
+      "text": "【金富科技：收到全資子公司合計1億元現金分紅款】金富科技公告，公司近日收到全資子公司桂林翔兆科技有限公司、湖南金富包裝有限公司的現金分紅款共計1億元，其中翔兆科技向公司分配利潤5000萬元，湖南金富向公司分配利潤5000萬元。截至公告日，公司已收到上述兩家子公司的全部現金分紅款。上述所得分紅款將增加公司2026年度母公司報表淨利潤，但不增加公司合併報表淨利潤，不影響公司2026年度整體經營業績。"
+    },
+    {
+      "id": "5309051",
+      "time": "2026-12-29 19:00:13",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【光明地產：收到4億元非公開發行公司債券掛牌轉讓無異議函】光明地產公告稱，公司近日收到上海證券交易所出具的非公開發行公司債券掛牌轉讓無異議函，上交所同意公司面向專業投資者非公開發行總額不超過4億元的公司債券，由國泰海通證券、中信證券承銷，採取分期發行方式，需在函件出具之日起12個月內完成發行，函件有效期12個月。此前公司已完成11億元同型別公司債券的發行及掛牌，目前該筆債券處於存續期。"
+    },
+    {
+      "id": "5309050",
+      "time": "2026-12-29 18:58:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廣州白雲國際機場年旅客吞吐量首次突破9000萬人次】12月29日下午，隨著北京大興飛往廣州白雲的南航國產大飛機C919“大美灣區號”緩緩滑入機位，旅客有序走下舷梯，廣州白雲國際機場年旅客吞吐量首次突破9000萬人次。粵港澳大灣區核心機場航空樞紐能級進一步躍升。此外，國際業務成為客流增長的強勁引擎。今年12月22日，白雲機場今年出入境人員突破2000萬人次，重新整理62年來歷史峰值。出入境客流已連續5年保持兩位數增長，成為高水平對外開放、中外人員往來持續升溫的生動縮影。截至目前，白雲機場的國際及地區通航點累計已超100個。（央視新聞）"
+    },
+    {
+      "id": "5309049",
+      "time": "2026-12-29 18:58:30",
+      "tags": [
+        "其他"
+      ],
+      "text": "土耳其銀行業監管機構：土耳其銀行業1月至11月淨利潤為9629.6億里拉（約合1250億元人民幣）。"
+    },
+    {
+      "id": "5309048",
+      "time": "2026-12-29 18:58:14",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【*ST利源：連續16個交易日股價低於1元 存終止上市風險】*ST利源公告稱，截至2026年12月29日，公司股票收盤價已連續十六個交易日低於1元，存在可能因股價低於面值被終止上市的風險。若連續二十個交易日收盤價均低於1元，深交所將終止其股票上市交易，且因觸及交易類強制退市情形終止上市的股票不進入退市整理期。公司控股股東倍有智慧、實控人張源均計劃6個月內增持不低於5000萬元股份，截至2026年12月28日，倍有智慧累計增持5484.998萬股，持股佔比24.08%；張源累計增持3265萬股，持股佔比0.92%。公司目前生產經營正常，正積極採取措施改善經營。"
+    },
+    {
+      "id": "5309047",
+      "time": "2026-12-29 18:57:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "土耳其銀行業監管機構：截至11月底，土耳其銀行業貸款總額為29.70萬億里拉。"
+    },
+    {
+      "id": "5309046",
+      "time": "2026-12-29 18:57:02",
+      "tags": [
+        "公司"
+      ],
+      "text": "【卓郎智慧：控股股東金升實業2.22億股被輪候凍結】卓郎智慧公告，控股股東江蘇金升實業股份有限公司所持公司2.22億股股票被輪候凍結，佔其所持股份的28.23%、佔公司總股本的12.43%。截至公告披露日，金升實業累計被輪候凍結59.4億股，佔其所持公司股份比例的754.50%。此次輪候凍結系常州市高創科技小額貸款有限公司與金升實業、公司實際控制人等仲裁程式財產保全所致，凍結期限為36個月，自轉為正式凍結之日起算。金升實業正與申請人溝通協調和解；公司稱該事項不會對公司控制權及目前正常生產經營產生重大不利影響。"
+    },
+    {
+      "id": "5309045",
+      "time": "2026-12-29 18:56:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "【隆華科技：擬對外增資涉及資產評值5.78億元】隆華科技公告稱，公司擬對隆華科技(洛陽)裝備有限公司增資，委託評估機構對所涉及的部分資產及負債以2026年10月31日為基準日採用資產基礎法評估。經評估，該部分資產對應淨資產賬面價值5.69億元，評估值5.78億元，評估增值913.98萬元，增值率1.61%，評估結果有效期為一年，為本次增資提供價值參考。"
+    },
+    {
+      "id": "5309044",
+      "time": "2026-12-29 18:55:22",
+      "tags": [
+        "公司"
+      ],
+      "text": "【鄂爾多斯：擬與關聯方共同向控股子公司增資3.8億元】鄂爾多斯公告稱，公司擬與控股股東羊絨集團等股東方按現有持股比例，以現金方式同比例向控股子公司多晶矽公司增資合計3.80億元，其中羊絨集團增資1.482億元，全資子公司東宇公司增資1.368億元，控股子公司電力冶金增資0.95億元。增資完成後，多晶矽公司註冊資本由11億元增至14.8億元，各股東持股比例保持不變。本次交易構成關聯交易，不構成重大資產重組，已經公司董事會審議透過，無需提交股東會審議。本次增資用於補充多晶矽公司流動資金、改善其資產負債結構，不會導致公司合併報表範圍變化。"
+    },
+    {
+      "id": "5309043",
+      "time": "2026-12-29 18:54:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【達剛控股：回購方案實施完成，累計回購282.79萬股，支付2324.06萬元】達剛控股公告，公司此前審議透過回購公司股份方案，擬使用不低於人民幣2000萬元（含）且不超過人民幣4000萬元（含）自有資金及/或自籌資金以集中競價交易方式回購公司股份，回購價格不超過人民幣10元/股（含），回購股份將用於實施員工持股計劃或股權激勵。截至本公告披露日，公司回購股份方案已實施完成，2026年5月13日至2026年12月29日期間累計回購公司股份282.79萬股，佔公司目前總股本的比例約為0.89%，最高成交價為9.51元/股，最低成交價為5元/股，資金髮生總額為2324.06萬元（含交易費用）。"
+    },
+    {
+      "id": "5309042",
+      "time": "2026-12-29 18:54:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST華誼：與江西瑞京等3名財務投資人簽約，認購價1.2元/股】ST華誼公告，公司此前披露產業投資人華人文化已確定，並按《重整投資協議》約定指定部分財務投資人。2026年12月28日，公司、臨時管理人、華人文化與江西瑞京金融資產管理有限公司、東陽市東陽江自有資金投資有限公司、杭州洪邦企業管理合夥企業（有限合夥）分別簽署《財務投資人重整投資協議》，三家財務投資人擬分別取得重整後公司50000000股、41666667股、50000000股轉增股票，認購價格均為1.2元/股。"
+    },
+    {
+      "id": "5309041",
+      "time": "2026-12-29 18:53:55",
+      "tags": [
+        "宏觀",
+        "市場"
+      ],
+      "text": "【2027年大規模裝置更新和消費品以舊換新政策釋出 裝置更新和以舊換新資金由超長期特別國債支援】國家發展改革委、財政部關於2027年實施大規模裝置更新和消費品以舊換新政策的通知。通知明確資金渠道。國家發展改革委會同各有關部門安排超長期特別國債資金支援裝置更新，直接向地方安排超長期特別國債資金支援消費品以舊換新。中央下達的消費品以舊換新資金用於執行本通知明確的相關領域補助政策。直接向地方安排的消費品以舊換新資金總體按照9:1的原則實行央地共擔，東部、中部、西部地區中央承擔比例分別為85%、90%、95%；最佳化不同品類補助資金的央地分擔機制，各地區按比例配套的資金，可由地方結合實際優先用於補助本通知明確的安全、民生相關品類。各省級財政根據中央資金分配情況按比例安排配套資金，省以下經費分擔辦法由省級財政確定。地方用完中央下達和地方配套的消費品以舊換新資金額度後，超出部分資金由地方自行承擔，中央不再負擔。加大對政策執行情況較差地區的督促和懲戒力度。截至2027年12月31日未用完的中央下達消費品以舊換新資金額度收回中央。各地區要及時完成2026年消費品以舊換新資金清算，做好相關支援政策跨年度順暢銜接和平穩有序過渡。"
+    },
+    {
+      "id": "5309040",
+      "time": "2026-12-29 18:53:17",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【市場監管總局開展元旦食品安全專項抽檢，節日熱銷食品安全狀況總體穩定】元旦前夕，市場監管總局組織開展元旦食品安全專項監督抽檢。抽檢結果顯示，合格率為98.21%，節日熱銷食品安全狀況總體穩定。經實驗室檢驗，飲料、糕點、乳製品等9類食品未檢出不合格。蔬菜、水果製品2類食品合格率與去年同期相比有所上升。抽檢也發現，個別網路銷售食品菌落總數、大腸菌群等微生物超標，個別小食雜店銷售食品超範圍超限量使用防腐劑、甜味劑，個別景區周邊銷售食品過氧化值等質量指標不達標。對於抽檢不合格產品，市場監管總局已要求有關省級市場監管部門及時開展核查處置，督促涉事企業下架、召回不合格產品，嚴控食品安全風險。（央視新聞）"
+    },
+    {
+      "id": "5309039",
+      "time": "2026-12-29 18:52:49",
+      "tags": [
+        "公司"
+      ],
+      "text": "【阿爾特：擬登出80萬股回購股份並減少註冊資本】阿爾特公告稱，公司擬將第四期回購股份中80萬股的用途由員工持股計劃或股權激勵變更為登出並減少註冊資本。本次登出完成後，公司註冊資本將由4.95億元減少至4.94億元，總股本將由49488.05萬股減少至49408.05萬股。公司已就本次減資通知債權人，債權人自公告披露日起45日內有權憑有效債權檔案要求公司清償債務或提供相應擔保，逾期未行使權利不影響債權有效性。"
+    },
+    {
+      "id": "5309038",
+      "time": "2026-12-29 18:52:42",
+      "tags": [
+        "公司"
+      ],
+      "text": "【申華控股：控股股東華晟零部件累計增持公司1.19%股份】申華控股公告，公司第一大股東遼寧華晟汽車零部件有限公司此前披露增持計劃，擬自2026年11月24日起6個月內增持公司股份，累計增持金額不低於5000萬元、不超過1億元。2026年12月29日，華晟零部件透過集中競價方式增持公司股份820.6萬股，佔公司總股本0.42%，增持金額1043.94萬元。截至公告披露日，華晟零部件累計增持公司股份2309.07萬股，佔公司總股本1.19%，累計增持金額2969.81萬元。本次增持計劃尚未實施完畢，華晟零部件將繼續按計劃增持。"
+    },
+    {
+      "id": "5309037",
+      "time": "2026-12-29 18:52:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【樂心股份：耳內式助聽器醫療器械註冊證登出申請獲受理】樂心股份公告，公司近日收到廣東省藥品監督管理局通知，獲悉公司申請的醫療器械註冊證登出事項已獲得受理，涉及產品為耳內式助聽器（II類，型號B200），受理號0010601620260536。本次登出系根據公司當前實際業務結構以及市場需求、未來產品規劃而決策，有利於精簡資質，降低公司運營成本，最佳化資源配置，提高公司生產經營效率，不會影響公司現有業務的正常開展，不會對公司生產經營產生重大影響。"
+    },
+    {
+      "id": "5309036",
+      "time": "2026-12-29 18:51:34",
+      "tags": [
+        "宏觀",
+        "焦點"
+      ],
+      "text": "【2027年“兩新”政策“上新”】記者12月29日從國家發展改革委獲悉，近日，經國務院同意，國家發展改革委、財政部印發《關於2027年實施大規模裝置更新和消費品以舊換新政策的通知》。在總體延續2026年支援內容的基礎上，2027年裝置更新作了進一步最佳化調整，包括支援住宅電梯更新和老舊小區加裝電梯、住宅二次供水設施更新改造、教育文體和醫療養老裝置更新，支援新能源城市公交車及動力電池更新等。2027年消費品以舊換新支援3個類別：一是支援個人消費者換購、新購新能源乘用車和新能源皮卡車；二是支援居民家庭廚房燃氣安防配件和燃燒器具安全節能改造、衛生間節水和適老化改造，以及家庭清潔機器人購置；三是支援北方地區清潔取暖“煤改氣”使用者更換燃氣壁掛爐。（央視新聞）"
+    },
+    {
+      "id": "5309035",
+      "time": "2026-12-29 18:50:37",
+      "tags": [
+        "公司"
+      ],
+      "text": "【首開股份：擬向控股股東申請新增80億元借款額度】首開股份公告，公司第十一屆董事會第七次會議審議透過《關於公司向控股股東北京首都開發控股（集團）有限公司申請新增80億元借款額度的議案》，公司（含控股子公司）向控股股東北京首都開發控股（集團）有限公司（含其控股子公司）申請新增80億元迴圈借款額度，額度有效期至2029年12月31日，單筆借款期限不超過5年，利率不超過4.8%。該議案屬關聯交易，尚需提請公司股東會審議。"
+    },
+    {
+      "id": "5309034",
+      "time": "2026-12-29 18:50:32",
+      "tags": [
+        "公司"
+      ],
+      "text": "【*ST國中：實控人姜照柏增持650萬股，合計持股比例增至25.00%】*ST國中公告，實控人姜照柏於2026年12月28日透過集中競價方式增持公司股份650萬股，佔公司總股本的0.4080%。本次權益變動系姜照柏履行此前披露的增持計劃所致，不觸及要約收購。變動後，姜照柏及其一致行動人合計持有公司股份3.98億股，佔總股本比例增至25.00%，觸及5%整數倍。截至公告披露日，公司尚未收到資訊披露義務人編制的《詳式權益變動報告書》及財務顧問核查意見，資訊披露義務人承諾在披露權益變動報告書之前不再執行增持計劃。本次增持計劃尚未實施完畢。"
+    },
+    {
+      "id": "5309033",
+      "time": "2026-12-29 18:50:09",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【東吳證券：控股股東國發集團增持計劃實施完畢，累計增持0.29%股份】東吳證券公告，控股股東蘇州國際發展集團有限公司此前計劃自2026年8月4日起6個月內增持公司股份，增持金額不低於1億元且不超過2億元。截至2026年12月29日，國發集團透過上海證券交易所繫統以集中競價交易方式累計增持公司股份1465.38萬股，佔公司當前總股本的0.29%，累計增持金額1.15億元，本次增持計劃已實施完畢。增持計劃完成後，國發集團及其一致行動人合計持股14.22億股，持股比例28.62%。"
+    },
+    {
+      "id": "5309032",
+      "time": "2026-12-29 18:50:00",
+      "tags": [
+        "公司"
+      ],
+      "text": "【匯納科技：擬變更公司名稱為上海金石數造科技股份有限公司】匯納科技公告，公司於2026年12月29日召開第五屆董事會第八次會議，審議透過了《關於擬變更公司名稱、證券簡稱的議案》及《關於修訂並辦理工商變更登記的議案》。鑑於公司控股股東及實際控制人已發生變更，公司擬將名稱變更為“上海金石數造科技股份有限公司”，證券簡稱變更為“金石數造”，證券程式碼“300609”保持不變。本次擬變更的公司名稱已透過上海市市場監督管理局預先稽核，證券簡稱變更申請已經深圳證券交易所稽核無異議，上述議案尚需提交公司2027年第一次臨時股東會審議。"
+    },
+    {
+      "id": "5309031",
+      "time": "2026-12-29 18:49:52",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【兩部門：依法依規嚴肅處理騙補套補、“先漲後補”等違法違規行為 涉嫌犯罪的移送司法機關依法嚴厲查處】國家發展改革委、財政部發布關於2027年實施大規模裝置更新和消費品以舊換新政策的通知。其中提到，營造公平參與環境。各地區各有關部門要一視同仁平等對待線上、線下經營主體，以及不同所有制、不同註冊地、不同規模經營主體參與大規模裝置更新和消費品以舊換新。各地區要加強跨部門資料聯通共享，建立資料共享渠道，實現關鍵資料比對和交叉驗證，依法依規嚴肅處理騙補套補、“先漲後補”等違法違規行為，涉嫌犯罪的移送司法機關依法嚴厲查處。"
+    },
+    {
+      "id": "5309030",
+      "time": "2026-12-29 18:49:32",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST中珠：擬5000萬元-1億元回購股份】ST中珠公告稱，公司擬以集中競價交易方式回購股份，用於維護公司價值及股東權益，回購資金總額不低於5000萬元且不超過1億元，資金來源為自有或自籌資金，回購價格不超過2.50元/股，按價格上限測算擬回購2000萬股-4000萬股，佔總股本比例1.00%-2.01%，回購實施期限為董事會審議透過回購方案之日起3個月內。本次回購股份擬後續出售，若披露回購結果暨股份變動公告後3年內未完成出售，未出售部分將履行程式後登出。"
+    },
+    {
+      "id": "5309029",
+      "time": "2026-12-29 18:49:05",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【兩部門： 支援家庭安全節能適老更新改造、家庭清潔機器人購置 】國家發展改革委 財政部發布關於2027年實施大規模裝置更新和消費品以舊換新政策的通知。其中提到，支援家庭安全節能適老更新改造、家庭清潔機器人購置。支援居民家庭廚房燃氣安防配件和燃燒器具安全節能改造、衛生間節水和適老化改造、購置家庭清潔機器人。"
+    },
+    {
+      "id": "5309028",
+      "time": "2026-12-29 18:48:39",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【兩部門：  深入挖掘“城市礦產”資源潛能 】國家發展改革委 財政部發布關於2027年實施大規模裝置更新和消費品以舊換新政策的通知。其中提到，加快迴圈經濟產業升級。深入挖掘“城市礦產”資源潛能。分領域培育規模化、專業化資源迴圈利用骨幹企業，增強產業發展動能。深入實施再生材料推廣應用行動，提高再生材料使用比例。加強對報廢回收拆解企業的監管，嚴厲打擊回收拆解環節的環境違法行為。"
+    },
+    {
+      "id": "5309027",
+      "time": "2026-12-29 18:48:06",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【兩部門： 突出精準化精細化要求，在促進消費的同時，更加註重發揮政策推動節能降碳、智慧升級和保安全惠民生的綜合效應】國家發展改革委 財政部發布關於2027年實施大規模裝置更新和消費品以舊換新政策的通知。其中提到，最佳化消費品以舊換新實施方式。突出精準化精細化要求，在促進消費的同時，更加註重發揮政策推動節能降碳、智慧升級和保安全惠民生的綜合效應。綜合各地區相關商品消費和換新潛力、政策及資金執行情況、審計發現問題等因素，系統評估地方工作成效，合理確定各地區資金分配規模。"
+    },
+    {
+      "id": "5309026",
+      "time": "2026-12-29 18:48:01",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【國家發展改革委、財政部：持續加強資源回收迴圈利用】國家發展改革委、財政部發布關於2027年實施大規模裝置更新和消費品以舊換新政策的通知。其中提到，完善廢舊產品裝置回收體系。健全再生資源回收站點、中轉站、分揀中心三級回收網路，提高規範化回收和精細化分揀水平。建設報廢退役裝置專業化回收體系，強化公共機構資產迴圈利用。加強報廢機動車、廢舊動力電池回收管理，嚴格實施“車電一體報廢”。 加快迴圈經濟產業升級。深入挖掘“城市礦產”資源潛能。分領域培育規模化、專業化資源迴圈利用骨幹企業，增強產業發展動能。深入實施再生材料推廣應用行動，提高再生材料使用比例。加強對報廢回收拆解企業的監管，嚴厲打擊回收拆解環節的環境違法行為。"
+    },
+    {
+      "id": "5309025",
+      "time": "2026-12-29 18:47:28",
+      "tags": [
+        "宏觀",
+        "焦點"
+      ],
+      "text": "【國家發展改革委、財政部： 支援乘用車新能源替代】國家發展改革委 財政部發布關於2027年實施大規模裝置更新和消費品以舊換新政策的通知。其中提到，支援乘用車新能源替代。支援個人消費者報廢或置換個人名下乘用車、皮卡車，併購置新能源乘用車、新能源皮卡車；支援個人消費者新購新能源乘用車、新能源皮卡車。"
+    },
+    {
+      "id": "5309024",
+      "time": "2026-12-29 18:45:18",
+      "tags": [
+        "宏觀",
+        "焦點"
+      ],
+      "text": "【國家發展改革委、財政部發布關於2027年實施大規模裝置更新和消費品以舊換新政策的通知】最佳化裝置更新支援內容。保持裝置更新政策支援力度，聚焦民生改善、綠色低碳、產業升級、安全韌性，最佳化支援領域和內容。改善居民生活品質，支援住宅電梯更新和老舊小區加裝電梯、住宅二次供水設施更新改造、教育文體和醫療養老裝置更新。加快綠色低碳轉型，支援老舊營運貨車更新為新能源貨車，支援新能源城市公交車及動力電池更新，支援環衛作業等城市管理運維車輛更新為新能源車輛；支援老舊內河、沿海營運船舶報廢更新，重點支援更新為新能源和清潔能源船舶。提升產業發展質效，支援工業、電子資訊領域升級改造，支援設施農業、糧油加工裝置更新改造和老舊農機更新，支援基礎設施、線下消費商業設施裝置更新。提高安全保障能力，支援安全生產、消防救援裝置更新，支援食品藥品和糧油質量等檢驗檢測、海關查驗、生態環境監測裝置更新。最佳化申報條件和稽核流程。細化完善裝置更新支援條件和標準，嚴格落實“地方稽核、國家複核”把關機制，壓實地方和行業管理部門稽核責任，保障專案質量。各領域結合實際最佳化淘汰裝置折舊、使用年限、技術效能等標準規定，提高專案安排精準性和有效性。支援工業、電子資訊領域在現有生產線基礎上，透過應用高階化智慧化綠色化設施裝置實施升級改造。最佳化政策支援方式，綜合採取國家下達專案清單或資金額度等方式支援裝置更新。"
+    },
+    {
+      "id": "5309023",
+      "time": "2026-12-29 18:44:31",
+      "tags": [
+        "公司"
+      ],
+      "text": "【眾生藥業：倍爾泊肽注射液肥胖/超重適應症新藥上市申請獲受理】眾生藥業公告，公司控股子公司眾生睿創自主研發的一類創新多肽藥物倍爾泊肽注射液用於肥胖/超重適應症的新藥上市申請獲得國家藥品監督管理局受理，並收到《受理通知書》。倍爾泊肽注射液是具有GLP-1受體和GIP受體雙重激動活性的超長效藥物，支援每兩週注射一次。該藥在超重或肥胖參與者的III期臨床試驗已獲得頂線分析資料，結果表明在中國成人肥胖/超重參與者中表現出積極的療效和良好的安全性。"
+    },
+    {
+      "id": "5309022",
+      "time": "2026-12-29 18:43:54",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【歐派家居：擬使用不超160億元閒置資金進行現金管理】歐派家居公告稱，公司第五屆董事會第十六次會議審議透過相關議案，擬使用最高額度不超過160.00億元的閒置自有或自籌資金進行現金管理，投資標的為安全性高、流動性好的中低風險投資產品及可轉讓大額存單，決議有效期自2027年第一次臨時股東會審議透過之日起12個月，額度內可迴圈滾動使用。該事項尚需提交公司2027年第一次臨時股東會審議。"
+    },
+    {
+      "id": "5309021",
+      "time": "2026-12-29 18:43:16",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【海量資料：股票交易異常波動 無應披露未披露重大事項】海量資料公告稱，公司股票於2026年12月25日、12月28日、12月29日連續三個交易日內收盤價格漲幅偏離值累計超過20%，屬於股票交易異常波動情形。經自查並向控股股東及實控人函證，截至公告披露日，不存在應披露而未披露的重大事項，未發生業績等內幕資訊洩露情形，董監高、控股股東及實控人等在異動期間未買賣公司股票。2026年前三季度公司歸母淨虧損1.07億元，虧損規模較上年同期有所擴大。公司生產經營情況正常，敬請投資者注意投資風險。"
+    },
+    {
+      "id": "5309020",
+      "time": "2026-12-29 18:42:10",
+      "tags": [
+        "公司"
+      ],
+      "text": "【格爾軟體：選舉葉楓為副董事長並聘任朱立通為總經理】格爾軟體公告，公司2026年12月29日召開第九屆董事會第十次會議，審議透過選舉葉楓為公司副董事長，任期自股東會審議透過章程及相關制度關於增設副董事長崗位相關內容之日起至第九屆董事會屆滿之日止；因工作調整，葉楓辭去總經理職務，董事會同意聘任朱立通為公司總經理，任期自本次董事會審議透過之日起至第九屆董事會任期屆滿之日止，朱立通不再擔任公司副總經理職務。"
+    },
+    {
+      "id": "5309019",
+      "time": "2026-12-29 18:41:20",
+      "tags": [
+        "公司"
+      ],
+      "text": "沙烏地阿拉伯將取消對經紀公司的最低資本要求。"
+    },
+    {
+      "id": "5309018",
+      "time": "2026-12-29 18:40:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【尚品宅配：佈局機器人線下門店 探索家居科技融合】尚品宅配公告稱，公司在廣州佈局2家啟元機器人線下門店，正佳店自然客流量較大，金融城總部超級星球家門店以邀約體驗為主，成交轉化效果更好。超級星球家為星級定製旗艦，融合全屋定製、軟裝、家電、智慧系統等，打造適老空間及機器人陪伴照護場景，機器人可承擔迎賓講解、智慧導購、家務協助、陪伴照護等功能。公司將深耕傳統家居主業，同時透過“機器人友好家”等科技載體反哺主業，形成差異化優勢。本次活動不涉及應披露重大資訊。"
+    },
+    {
+      "id": "5309017",
+      "time": "2026-12-29 18:40:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "【尚品宅配：2026年前三季度營收同比降28.95%】尚品宅配公告稱，招商證券對公司2026年度持續督導現場檢查顯示，2026年1-9月公司營業收入18.12億元，同比下降28.95%；歸母淨虧損3.30億元，同比下降315.12%；扣非歸母淨虧損3.43億元，同比下降275.63%。業績下滑主要因家居需求不足，收入下滑疊加部分成本剛性致毛利率下降。此外公司“成都維尚生產基地建設專案”建設進度延緩，達到預定可使用狀態時間延長至2027年6月30日。"
+    },
+    {
+      "id": "5309016",
+      "time": "2026-12-29 18:40:08",
+      "tags": [
+        "公司"
+      ],
+      "text": "【海南海藥：子公司訴訟一審判決獲支援，被告已提起上訴】海南海藥公告，公司全資子公司海口市製藥廠此前就與重慶金賽醫藥有限公司、重慶賽諾生物藥業股份有限公司買賣合同糾紛提起訴訟，涉案金額為貨款3375.33萬元及逾期付款損失663.38萬元。近日海口製藥廠收到法院一審判決，判令金賽公司支付貨款3374.89萬元及逾期付款損失，賽諾公司承擔連帶清償責任，駁回其他訴訟請求。判決尚未生效，金賽公司已向法院提交上訴狀。"
+    },
+    {
+      "id": "5309015",
+      "time": "2026-12-29 18:39:14",
+      "tags": [
+        "公司"
+      ],
+      "text": "【安記食品：第六屆董事會選舉林肖芳為董事長並聘任林潤澤為總經理】安記食品公告，公司第六屆董事會第一次會議於2026年12月29日召開，會議應到董事7人，實到董事7人，審議透過多項議案。同意選舉林肖芳為公司董事長；同意聘任林潤澤擔任公司總經理；同意聘任陳永安擔任公司財務總監；同意選舉朱明華、溫從軍、林榕陽為審計委員會委員，朱明華擔任召集人；同意選舉溫從軍、朱明華、林肖芳為提名委員會委員，溫從軍擔任召集人；同意選舉張勇、溫從軍、林肖芳為薪酬與考核委員會委員，張勇擔任召集人；同意選舉林肖芳、林潤澤、朱明華為戰略委員會委員，林肖芳擔任召集人。上述任期均自本次董事會審議透過之日起至第六屆董事會任期屆滿之日止。"
+    },
+    {
+      "id": "5309014",
+      "time": "2026-12-29 18:39:03",
+      "tags": [
+        "公司"
+      ],
+      "text": "【宏達股份：擬受託經營清平磷礦公司85%股權，委託經營費10萬元/年】宏達股份公告，公司第十一屆董事會第六次會議審議透過多項議案。董事會同意公司與蜀道礦業集團簽訂《委託經營協議》，受託管理清平磷礦公司85%股權對應的部分股東權利及經營管理決策權等，委託經營費10萬元/年（含稅），不涉及股權轉讓，不改變合併報表範圍。會議還審議透過預計2027年度日常關聯交易金額合計約14.92億元、使用最高不超過15億元閒置自有資金進行委託理財等議案，部分議案尚需提交2027年第一次臨時股東會審議。"
+    },
+    {
+      "id": "5309013",
+      "time": "2026-12-29 18:38:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【金隅集團：首次回購股份2480.23萬股 耗資2511.92萬元】金隅集團公告稱，公司回購方案擬使用1億元-2億元自有或自籌資金，以不超過1.83元/股的價格回購A股股份，用於維護公司價值及股東權益，回購期限為2026年12月23日至2027年3月22日。2026年12月29日，公司透過集中競價方式首次回購A股股份2480.23萬股，佔總股本的0.23%，回購價格區間為0.97元/股-1.04元/股，成交總金額2511.92萬元。"
+    },
+    {
+      "id": "5309012",
+      "time": "2026-12-29 18:38:07",
+      "tags": [
+        "公司"
+      ],
+      "text": "【明月鏡片：擬使用不超過3.8億元閒置募集資金進行現金管理】明月鏡片公告，公司第三屆董事會第八次會議審議透過《關於使用部分暫時閒置募集資金進行現金管理的議案》，同意在保證募集資金使用計劃和資金安全的前提下，使用額度不超過3.8億元（含本數）的部分閒置募集資金進行現金管理，有效期自董事會審議透過之日起12個月內有效，在上述額度和期限範圍內資金可迴圈滾動使用。董事會審計委員會已審議透過該議案，保薦機構東方證券股份有限公司出具了無異議的核查意見。"
+    },
+    {
+      "id": "5309011",
+      "time": "2026-12-29 18:36:52",
+      "tags": [
+        "市場"
+      ],
+      "text": "倫敦洲際交易所可可期貨價格下跌近5%，至每公噸4588英鎊。"
+    },
+    {
+      "id": "5309010",
+      "time": "2026-12-29 18:35:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "【福建海警位金門附近海域常態執法巡查】中國海警局東海分局新聞發言人朱安慶表示，12月29日，福建海警山洲艦編隊依據《中華人民共和國海警法》，位金門附近海域開展常態化執法巡查。12月以來，福建海警持續加強有關海域執法管控，有力保障金門海域正常航行和生產作業秩序，切實維護包括臺灣同胞在內的兩岸民眾合法正當權益和生命財產安全。（中國海警）"
+    },
+    {
+      "id": "5309009",
+      "time": "2026-12-29 18:35:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "【蠡湖股份：擬2000萬-3000萬元回購股份用於股權激勵】蠡湖股份公告稱，公司擬以集中競價交易方式回購A股股份，用於股權激勵或員工持股計劃。回購資金總額不低於2000萬元且不超過3000萬元，回購價格不超過12.89元/股，預計回購股份數量約155.16萬股至232.74萬股，佔公司總股本的0.71%-1.07%。回購期限自董事會審議透過回購方案之日起12個月內，資金來源為自籌資金。截至公告披露日，公司董事、高管、控股股東及其一致行動人、實控人、持股5%以上股東未來六個月無減持計劃。本次回購存在資金籌措、股價超回購上限等導致方案無法實施或部分實施的風險。"
+    },
+    {
+      "id": "5309008",
+      "time": "2026-12-29 18:33:47",
+      "tags": [
+        "公司"
+      ],
+      "text": "【伊之密：董事會換屆提名10名董事候選人，2027年度日常關聯交易預計不超2.4億元】伊之密公告，公司第五屆董事會任期屆滿，董事會同意提名甄榮輝、梁敬華、陳立堯、張濤、餘焯焜、李東海為第六屆董事會非獨立董事候選人，提名陳啟愉、楊勇、周亮、何和智為獨立董事候選人，上述議案將提交2027年第一次臨時股東會審議。公司預計2027年度與江西江工發生日常關聯交易不超過2.4億元，2026年1-11月實際發生額為1.64億元。公司擬與浙江瀚嶼簽署裝置採購合同，合同總金額為100.35萬元。"
+    },
+    {
+      "id": "5309007",
+      "time": "2026-12-29 18:33:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "新加坡一家博彩運營商報告發生網路安全事件。"
+    },
+    {
+      "id": "5309006",
+      "time": "2026-12-29 18:33:28",
+      "tags": [
+        "公司"
+      ],
+      "text": "【盟升電子：擬購買慣性科技96.52%股份 股票明起復牌】盟升電子(688311.SH)公告稱，公司擬透過發行股份方式購買重慶天箭慣性科技股份有限公司96.52%股份，預計構成重大資產重組及關聯交易。川發引領資本為本次發行股份購買資產的主要交易對方，同時擬協議受讓上市公司股份。上市公司股份協議轉讓及本次交易完成後，川發引領資本預計將成為上市公司控股股東，上市公司實際控制人變更為四川省國資委。公司股票將於12月30日開市起復牌。"
+    },
+    {
+      "id": "5309005",
+      "time": "2026-12-29 18:32:30",
+      "tags": [
+        "宏觀",
+        "焦點"
+      ],
+      "text": "【國資委：支援地方國資穩市】國務院國資委釋出有關負責同志就健全中央企業常態化穩市機制答記者問。其中提到，支援地方國資穩市。國務院國資委將指導地方國資委結合本地實際，研究建立常態化穩市機制，支援地方國有企業綜合運用回購增持、現金分紅等手段穩預期增信心。國務院國資委將加強統籌協調，推動央國企協同發力，共同維護資本市場平穩執行。"
+    },
+    {
+      "id": "5309004",
+      "time": "2026-12-29 18:31:43",
+      "tags": [
+        "宏觀",
+        "公司",
+        "市場",
+        "焦點"
+      ],
+      "text": "【下一步，國務院國資委在指導中央企業開展常態化穩市工作方面將開展哪些工作？國資委回應】國務院國資委釋出有關負責同志就健全中央企業常態化穩市機制答記者問。其中提到，一是加大回購增持力度。國務院國資委將指導中央企業進一步深化落實《關於支援中央企業控股上市公司股票回購增持的意見》，將股票回購登出作為市值管理的重要工具和長期性基礎性投資者回報安排，在央企控股上市公司股價非理性下跌等情況下積極增持股票；指導中央企業提前籌劃回購增持預案，健全決策和執行的快速反應機制，提升穩市工作的敏捷度和精準性；持續督導中央企業及控股上市公司積極落實增持回購計劃，引導中央企業在穩定資本市場預期、提振投資者信心方面當好表率、作出示範。二是用好配套支援政策。國務院國資委將指導中國誠通、中國國新和具備條件的中央企業用好用足股票回購增持貸款，積極開展有關股票回購和增持。進一步強化考核引領，對穩市工作取得積極成效的，在中央企業負責人經營業績考核中給予加分獎勵；因穩市工作對經濟效益、資產負債率等考核指標產生負面影響的，在考核評價中予以剔除。堅持包容審慎監管，對忠實勤勉、未牟私利前提下，股票回購增持可能產生的損失給予客觀評價，堅決落實“三個區分開來”，按規定程式容錯免責。"
+    },
+    {
+      "id": "5309003",
+      "time": "2026-12-29 18:31:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度儲備銀行釋出《印度儲備銀行（商業銀行——金融服務承諾）2026年第四次修訂指令》。"
+    },
+    {
+      "id": "5309002",
+      "time": "2026-12-29 18:30:51",
+      "tags": [
+        "宏觀",
+        "公司",
+        "市場"
+      ],
+      "text": "【國資委：2024年以來，中央企業累計增持控股上市公司股票超400億元（不含國有資本運營公司增持金額），央企控股上市公司累計實施回購近300億元】國務院國資委釋出有關負責同志就健全中央企業常態化穩市機制答記者問。其中提到，一是持續加強市值管理。2022年國務院國資委組織開展提高央企控股上市公司質量專項行動，利用3年時間推動央企控股上市公司“內強質地、外塑形象”，努力為市場提供價值投資優質標的。2024年底，國務院國資委出臺《關於支援中央企業控股上市公司股票回購增持的意見》《關於改進和加強中央企業控股上市公司市值管理工作的若干意見》等制度，指導中央企業綜合運用股票回購增持等手段，提升投資者對央企控股上市公司的價值認同和信心，並將市值管理工作成效納入中央企業負責人經營業績考核，強化激勵和約束。二是“真金白銀”開展回購增持。面對股市異常波動，國務院國資委主動發聲，指導中央企業及其控股上市公司集中釋出利好公告，加大回購增持力度，彰顯國資央企責任擔當，為穩市場、強信心作出積極貢獻。2024年以來，中央企業累計增持控股上市公司股票超400億元（不含國有資本運營公司增持金額），央企控股上市公司累計實施回購近300億元。三是發揮國有資本運營公司作用。2025年4月，國務院國資委會同有關部門將中國誠通、中國國新納入回購增持再貸款政策適用範圍，為央企穩市工作引入“生力軍”。"
+    },
+    {
+      "id": "5309001",
+      "time": "2026-12-29 18:29:09",
+      "tags": [
+        "公司"
+      ],
+      "text": "【博思軟體與安徽公共資源交易集團簽約】據博思軟體訊息，2026年12月，博思軟體與安徽公共資源交易集團簽約，啟動數電發票管理系統升級建設專案。服務範圍涵蓋自然人待開發票資料採集、自然人移動端發票開具、發票回傳與歸檔、稅款自動計算和增值稅及附加稅費代扣代繳、個稅預扣預繳等模組。"
+    },
+    {
+      "id": "5309000",
+      "time": "2026-12-29 18:28:33",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【國務院國資委有關負責同志就健全中央企業常態化穩市機制答記者問】貫徹落實中央經濟工作會議關於“完善資本市場穩市機制，促進資本市場平穩健康發展”要求和國務院常務會議工作部署，國務院國資委配合中國證監會等有關部門，建立健全中央企業常態化穩市機制，積極維護資本市場穩定。 近年來國務院國資委和中央企業在穩市方面開展了哪些工作？下一步將如何指導中央企業開展常態化穩市工作？國務院國資委有關負責同志29日接受新華社記者採訪。  （新華社）"
+    },
+    {
+      "id": "5308999",
+      "time": "2026-12-29 18:27:54",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【匯洲智慧：公司及董事長等因未及時披露處置子公司事項收警示函】匯洲智慧公告，公司於2025年5月14日處置下屬企業嘉興翎賁宸椏股權投資合夥企業（有限合夥）並不再將其納入合併範圍，未及時履行資訊披露義務。2026年12月29日，公司及相關人員收到浙監局下發的《警示函》，浙監局決定對公司、董事長兼總經理武劍飛、時任董秘武寧分別採取出具警示函的行政監管措施，並記入證券期貨市場誠信檔案。"
+    },
+    {
+      "id": "5308998",
+      "time": "2026-12-29 18:27:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "【通力科技：持股5%以上股東溫州通途減持計劃期限屆滿，累計減持2.104%股份】通力科技公告，持股5%以上股東溫州通途企業管理諮詢中心（有限合夥）此前披露的減持計劃期限屆滿。溫州通途於2026年10月8日至2026年12月28日期間透過集中競價交易方式和大宗交易方式累計減持公司股份320.4萬股，佔公司總股本的2.104%，減持均價19.2元/股。其中，2026年11月13日至2026年12月28日期間累計減持203.91萬股，佔公司總股本的1.34%，溫州通途及其一致行動人合計持股比例由72.99%降至71.65%，權益變動觸及1%的整數倍。本次減持後，溫州通途持有公司股份780.87萬股，佔總股本比例5.13%。"
+    },
+    {
+      "id": "5308997",
+      "time": "2026-12-29 18:27:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "【天翼雲攜手海光資訊推出DCU機密計算雲主機】據海光資訊訊息，近日，依託海光資訊最新機密計算技術，天翼雲正式推出異構機密計算DCU雲主機，實現AI算力從CPU到DCU全鏈路密態執行。該產品的釋出，標誌著全國產化DCU機密計算雲主機實現關鍵突破，為政企敏感AI業務提供自主可控的密態算力新選擇。"
+    },
+    {
+      "id": "5308996",
+      "time": "2026-12-29 18:26:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "【烽火通訊中標廣東移動空芯光纜採購專案】據烽火通訊訊息，近日，廣東移動空芯光纜採購專案中標結果公示，烽火通訊獨家中標，空芯光纜規模達462芯公里。"
+    },
+    {
+      "id": "5308995",
+      "time": "2026-12-29 18:26:07",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中儲股份：控股股東中儲集團增持計劃實施完畢，累計增持1%股份】中儲股份公告，公司控股股東中國物資儲運集團有限公司此前計劃自2026年6月30日起6個月內，透過集中競價交易方式增持公司股份，累計增持金額不低於7500萬元、不超過1.5億元，且增持比例不超過公司總股本的2%。2026年6月30日至2026年12月29日期間，中儲集團累計增持公司股份2169.22萬股，佔公司總股本的1%，增持股份金額9540.2萬元（不含交易費用），本次增持計劃已實施完畢。增持完成後，中儲集團及其一致行動人合計持股比例49.38%。"
+    },
+    {
+      "id": "5308994",
+      "time": "2026-12-29 18:26:05",
+      "tags": [
+        "公司"
+      ],
+      "text": "【有研矽：推進發行股份及支付現金購買資產並募資事項】有研矽公告稱，公司擬發行股份及支付現金購買山東有研艾斯71.89%股權、山東有研半導體14.98%股權，交易總對價34.16億元，其中現金對價2.15億元、股份對價32.01億元；同時擬向不超過35名特定投資者發行股份募集配套資金不超過32.00億元，用於標的公司專案建設、支付交易對價等。本次交易完成後，兩家標的公司均將成為公司全資子公司。北京德恆律師事務所就本次關聯交易出具法律意見，相關事項尚需監管稽核。"
+    },
+    {
+      "id": "5308993",
+      "time": "2026-12-29 18:25:55",
+      "tags": [
+        "公司"
+      ],
+      "text": "【科倫藥業：擬將回購股份價格上限調整為40元/股並延長實施期限12個月】科倫藥業公告，公司此前審議透過回購公司股份方案，回購資金總額不低於人民幣5000萬元（含）且不超過人民幣1億元（含），回購股份用於員工持股計劃或股權激勵。截至2026年12月25日，公司已回購股份35萬股，佔公司總股本的比例為0.02%，成交最高價為29.7元/股，最低價為29.55元/股，成交金額為1036.6萬元（不含交易費用）。鑑於近期公司股票價格持續超出回購方案擬定的回購價格上限人民幣34.41元/股（含），公司擬將回購股份價格上限由34.41元/股（含）調整為40元/股（含），並將回購實施期限延長12個月，由2027年1月3日延期至2028年1月3日前完成。除上述調整外，回購方案其他內容不變。"
+    },
+    {
+      "id": "5308992",
+      "time": "2026-12-29 18:25:53",
+      "tags": [
+        "公司"
+      ],
+      "text": "【華智數媒：控股股東與吳宏亮籤一致行動協議並解除表決權委託】華智數媒公告稱，公司控股股東浙江易通與持股5%以上股東吳宏亮於2026年12月29日簽署《解除表決權委託協議》及《一致行動人協議》。本次不涉及持股數量變動，浙江易通持有公司股份1.08億股，佔總股本24.09%；吳宏亮持有公司股份4430.13萬股，佔總股本9.84%。協議簽署後，浙江易通透過一致行動安排可實際支配的上市公司表決權股份數未發生變化，合計仍為1.53億股，佔總股本33.92%，公司控股股東、實際控制人不會發生變化，不會對公司正常生產經營產生重大影響。"
+    },
+    {
+      "id": "5308991",
+      "time": "2026-12-29 18:24:47",
+      "tags": [
+        "公司"
+      ],
+      "text": "【久日新材：回購股份比例達總股本2.05%】久日新材公告稱，公司回購方案擬使用1.50億元-2.50億元資金以集中競價方式回購股份，用於維護公司價值及股東權益，回購價格不超過30元/股，回購期限為2026年11月23日至2027年2月22日。截至2026年12月28日，公司累計回購股份330.50萬股，佔總股本比例為2.05%，回購價格區間為19.16元/股-21.15元/股，累計支付金額6744.94萬元。"
+    },
+    {
+      "id": "5308990",
+      "time": "2026-12-29 18:23:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "【ST中裝：2026年前三季度營收約4.13億元】ST中裝公告稱，公司2025年完成破產重整，化解債務及經營風險，引入重整產業投資人上海恆涔及7家財務投資人；2025年12月30日重整計劃執行完畢，控股股東變更為上海恆涔，實控人變更為龍吉生。2026年前三季度公司實現營業收入約4.13億元，聚焦物業管理服務主業。公司依託實控人龍吉生行業影響力，審慎探索固廢資源化利用等方向，以園區能源服務及固廢資源化為重點推進新業務，培育第二增長曲線。相關經營計劃及長期規劃存在不確定性，不構成盈利預測或業績承諾。"
+    },
+    {
+      "id": "5308989",
+      "time": "2026-12-29 18:22:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯總統助理梅金斯基表示，烏克蘭和俄羅斯將於12月30日至31日各自交換700名戰俘。"
+    },
+    {
+      "id": "5308988",
+      "time": "2026-12-29 18:21:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "【海南省委原常委、秘書長倪強一審被判死緩】2026年12月29日，廣西壯族自治區柳州市中級人民法院一審公開宣判海南省委原常委、秘書長倪強受賄一案，對被告人倪強以受賄罪判處死刑，緩期二年執行，剝奪政治權利終身，並處沒收個人全部財產。（澎湃新聞）"
+    },
+    {
+      "id": "5308987",
+      "time": "2026-12-29 18:20:49",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【*ST航圖：股票及可轉債交易異常波動 提示多重風險】*ST航圖公告稱，公司股票及“宏圖轉債”於2026年12月28日、12月29日連續兩個交易日收盤價格漲幅偏離值累計超30%，屬於交易異常波動情形。經自查並問詢控股股東、實控人，不存在應披露未披露的重大事項，目前生產經營正常。截至2026年12月29日，公司股票收盤價0.80元、總市值2.49億元，已連續5個交易日收盤價低於1元、市值低於3億元，存在交易類強制退市風險，可轉債將同步終止上市。2026年前三季度公司營收7688.04萬元，同比降80.90%；淨虧損4.61億元，期末歸母淨資產-11.16億元，存在財務類終止上市風險。公司預計年底前無法完成重整程式，還存在債務、可轉債兌付等風險，敬請投資者注意。"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612293966732030",
+      "time": "2026-12-29 15:07:56",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【國家統計局：2025年全國旅遊及相關產業增加值佔GDP比重為4.48%】國家統計局釋出資料，經核算，2025年全國旅遊及相關產業增加值為62714億元，佔國內生產總值（GDP）的比重為4.48%，比上年提高0.13個百分點。"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612293966729734",
+      "time": "2026-12-29 15:02:27",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【國家統計局：2025年全國農業及相關產業增加值佔GDP比重為14.98%】國家統計局釋出資料，經核算，2025年全國農業及相關產業增加值為209870億元，佔國內生產總值（GDP）的比重為14.98%。"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612293966729532",
+      "time": "2026-12-29 15:02:14",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【2025年全國數字經濟核心產業增加值佔GDP比重為11.0%】據國家統計局訊息，經核算，2025年全國數字經濟核心產業增加值為153423億元，佔國內生產總值（GDP）的比重為11.0%。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612293966722122",
+      "time": "2026-12-29 14:39:26",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【高盛：預計美聯儲明年將加息兩次 明年底前釋出即將降息的訊號】12月29日，高盛原先預測美聯儲在2027年只會加息一次，但高盛美國首席經濟學家David Mericle最新預測顯示，該行已經改變立場，預計明年將加息兩次，每次25個基點，第一次加息將發生在2027年1月。"
+    },
     {
       "id": "5308398",
       "time": "2026-12-29 13:43:42",
