@@ -1,7 +1,17 @@
 {
   "date": "2026-12-30",
-  "count": 213,
+  "count": 214,
   "items": [
+    {
+      "id": "mkt:01a2c3ae-31ac-7dd3-b2c6-4165dc246371",
+      "time": "2026-12-30 05:21:42",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Three Dutch banks restrict some services over cybersecurity threats】Three mid-sized Dutch banks said on Tuesday they had restricted some online services because of cybersecurity threats. NIBC and Ayvens Bank closed access to their savings platforms as a precaution. BNG Bank said it was handling a security issue and had shut down its platform. The Dutch central bank said it was closely monitoring developments."
+    },
     {
       "id": "mkt:01a2c3ac-b0b0-7dd3-b2c6-3d33a4df6ba0",
       "time": "2026-12-30 05:20:03",
