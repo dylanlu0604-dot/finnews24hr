@@ -1,7 +1,52 @@
 {
   "date": "2026-12-29",
-  "count": 371,
+  "count": 376,
   "items": [
+    {
+      "id": "mkt:01a2bf19-f031-7dd3-b2b3-e5c958e5d495",
+      "time": "2026-12-29 08:01:17",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Democrats plan to block Trump military action against Cuba after taking control of Congress, potentially as early as Sunday】House Democratic Leader Hakeem Jeffries told colleagues the party should use every tool available to oppose Trump administration military strikes on Cuba, Axios reported, citing six House Democrats. Incoming Democratic committee chairs are coordinating with the Senate on a vote to end hostilities and cut off funding, potentially as soon as Sunday, when the new Congress is sworn in. Democrats say the administration has not provided sufficient evidence to justify the strikes. They are weighing a nonbinding concurrent resolution against a binding joint resolution that Trump could veto; with most Republicans backing the strikes, Democrats are unlikely to secure enough votes to override a veto."
+    },
+    {
+      "id": "mkt:01a2bf19-ed76-7dd3-b2b3-d982d2efdc74",
+      "time": "2026-12-29 08:01:16",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bullish"
+      ],
+      "text": "Japan's Nikkei index opened up 503.81 points, or 0.84%, at 60,451.08 on Tuesday, Dec. 29."
+    },
+    {
+      "id": "5307498",
+      "time": "2026-12-29 08:00:37",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "韓國綜合股價指數（KOSPI）開盤上漲0.8%，至5181.18點。"
+    },
+    {
+      "id": "5307497",
+      "time": "2026-12-29 08:00:24",
+      "tags": [
+        "市場"
+      ],
+      "text": "日經225指數上午開盤報60295.21點，漲幅0.58%。"
+    },
+    {
+      "id": "5307496",
+      "time": "2026-12-29 07:58:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "【加拿大、巴西、墨西哥三國外長髮表聯合宣告 呼籲美古保持克制】當地時間12月28日，加拿大、巴西和墨西哥三國外長髮表聯合宣告，就美國當天對古巴發動軍事打擊後的局勢“深表關切”。宣告重申各國應履行《聯合國憲章》第二條規定的義務，不得對任何國家的領土完整使用武力或以武力相威脅，強調必須充分尊重古巴的主權、領土完整和自決權。三國外長呼籲保持克制、緩和局勢，避免採取任何進一步的軍事行動，為外交留出空間，並承諾向古巴公民提供緊急人道主義援助。（央視）"
+    },
     {
       "id": "5307495",
       "time": "2026-12-29 07:57:40",
