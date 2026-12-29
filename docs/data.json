@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-30 05:59:29",
-  "count": 8145,
+  "updated": "2026-12-30 06:03:46",
+  "count": 8135,
   "items": [
+    {
+      "id": "5309634",
+      "time": "2026-12-30 06:01:44",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【美聯儲明年1月加息25個基點的機率為85%】據CME“美聯儲觀察”：美聯儲明年1月維持利率不變的機率為15%，加息25個基點的機率為85%。美聯儲到明年3月維持利率不變的機率為4%，累計加息25個基點的機率為33.6%，累計加息50個基點的機率為62.4%。"
+    },
     {
       "id": "5309633",
       "time": "2026-12-30 05:56:58",
@@ -71486,95 +71495,6 @@
         "國際"
       ],
       "text": "以色列總理艾森科特與美國總統特朗普在海湖莊園會面，兩人握手。"
-    },
-    {
-      "id": "5297532",
-      "time": "2026-12-23 06:03:45",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普：認為與艾森科特合作會非常順利。"
-    },
-    {
-      "id": "5297531",
-      "time": "2026-12-23 06:03:20",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普：（被問及出口管制法案簽署一事）我們拭目以待。"
-    },
-    {
-      "id": "5297530",
-      "time": "2026-12-23 06:03:01",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普：目前正在審閱晶片出口相關法案。"
-    },
-    {
-      "id": "5297529",
-      "time": "2026-12-23 06:02:56",
-      "tags": [
-        "國際"
-      ],
-      "text": "基輔市長表示，俄羅斯導彈襲擊基輔，至少造成一人死亡。"
-    },
-    {
-      "id": "5297528",
-      "time": "2026-12-23 06:02:39",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普：剛剛收到晶片出口管制法案。"
-    },
-    {
-      "id": "5297527",
-      "time": "2026-12-23 06:02:31",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普等待艾森科特到來時說：應該會很有意思。"
-    },
-    {
-      "id": "5297526",
-      "time": "2026-12-23 06:01:57",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "據CME“美聯儲觀察”：美聯儲明年1月加息25個基點的機率為85%。"
-    },
-    {
-      "id": "5297525",
-      "time": "2026-12-23 06:01:44",
-      "tags": [
-        "國際"
-      ],
-      "text": "國際貨幣基金組織表示，由於衝突持續，烏克蘭的經濟復甦已被推遲一年。"
-    },
-    {
-      "id": "mkt:01a29fc4-ebba-7ccf-8639-648158d7f82e",
-      "time": "2026-12-23 06:00:12",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Trump Plans $25 Million Purchase of Red Cross Headquarters; Charity Says It Was Not Notified】President Trump said his presidential library foundation has signed an agreement to buy the American Red Cross headquarters in Washington for $25 million and donate the property to the federal government after he leaves office for additional White House office and meeting space, not a presidential library. The General Services Administration said the Red Cross could continue using the building and that the price was at least 45% above its appraised value. The charity said it had not been notified in advance and questioned the deal’s legality. Democrats oppose the transaction; incoming Senate Majority Leader Chuck Schumer said Congress would consider legislation to block it, alleging self-dealing."
-    },
-    {
-      "id": "5297524",
-      "time": "2026-12-23 06:00:05",
-      "tags": [
-        "國際"
-      ],
-      "text": "國際貨幣基金組織表示，如果不進一步重組，烏克蘭的債務仍將是不可持續的。"
-    },
-    {
-      "id": "5297523",
-      "time": "2026-12-23 05:59:43",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普稱，計劃將紅十字會總部用作白宮辦公場地，並在任期結束後把該處資產捐還給政府。"
     }
   ]
 }
