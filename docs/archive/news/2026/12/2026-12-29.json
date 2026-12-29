@@ -1,7 +1,77 @@
 {
   "date": "2026-12-29",
-  "count": 1100,
+  "count": 1108,
   "items": [
+    {
+      "id": "5309269",
+      "time": "2026-12-29 21:26:52",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "甲醇連續主力合約日內跌1%，現報3206.00元。"
+    },
+    {
+      "id": "5309268",
+      "time": "2026-12-29 21:26:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "訊息人士稱，印度香料航空將航班取消時間至少延長至1月20日。"
+    },
+    {
+      "id": "5309267",
+      "time": "2026-12-29 21:25:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯外交部：過去一週，烏克蘭襲擊造成18名俄羅斯人死亡、125人受傷。"
+    },
+    {
+      "id": "5309266",
+      "time": "2026-12-29 21:25:16",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【美國打擊古巴訊息或提前洩露】美國《國會山》日報28日援引美國博彩情報公司的一份報告報道，在美軍對古巴發動軍事行動前數天乃至數小時內，一批新建賬戶在預測市場平臺集中押注美國將打擊古巴，並因此獲利。該公司分析，這種異常投注意味著美國打擊古巴的訊息或提前洩露。報告顯示，美國博彩情報公司在美國波利市場預測網站上發現61個可疑賬戶，均押注美國將於31日前打擊古巴。許多賬戶在註冊後一小時內便完成投注，此後再未進行其他投注。其中一個賬戶於美國東部時間28日凌晨0時23分建立，0時58分對美國將打擊古巴下注1127美元。僅70分鐘後，美國總統特朗普宣佈美軍已對古巴發動精確打擊。根據報告，這些可疑賬戶累計下注1.7萬美元，預計獲利約14.3萬美元，其中許多賬戶已提前套現。美國博彩情報公司分析認為，這種異常投注符合“利用國家安全機密進行交易”的特徵，應對此展開調查。該公司表示，雖然相關新聞報道等公開資訊“為投注提供一定依據”，但下注者普遍認為美國在年底前發動襲擊的機率僅為13%左右。（新華社）"
+    },
+    {
+      "id": "mkt:01a2c1f9-f1ab-7dd3-b2c0-230c63fecd91",
+      "time": "2026-12-29 21:25:12",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "01801.HK",
+        "Impact bearish"
+      ],
+      "text": "【Innovent Biologics responds after rituximab misses China procurement bid】Innovent Biologics said its rituximab did not qualify for procurement in China’s national biologics tender on Dec. 29. The company said its bid price reflected factors including the product’s business development partnership model and cost structure. It will ensure treatment continuity for existing patients, maintain compliant channel coverage and refine its commercialization strategy."
+    },
+    {
+      "id": "5309265",
+      "time": "2026-12-29 21:24:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列媒體報道稱，以軍已恢復對黎巴嫩的襲擊，目前正打擊該國南部的馬希比卜村。"
+    },
+    {
+      "id": "5309264",
+      "time": "2026-12-29 21:24:34",
+      "tags": [
+        "公司"
+      ],
+      "text": "【信達生物回應利妥昔單抗集採丟標】12月29日進行的國家生物藥集採中，信達生物利妥昔單抗未能中標，對此公司回應稱：對於公司參與商業化的利妥昔單抗，其集採報價受到產品BD（商務拓展）合作模式、成本結構等多重因素影響，最終未獲得本次集采采購資格。公司將結合產品實際情況，做好存量患者的用藥銜接、合規渠道覆蓋、持續最佳化相關商業化策略。（介面）"
+    },
+    {
+      "id": "mkt:01a2c1f8-d215-7dd3-b2c0-1a4de4524388",
+      "time": "2026-12-29 21:23:58",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran has restored about 70% of petrochemical capacity damaged during the conflict with the United States. Repairs are progressing well, with the remaining capacity set to return before March 2027, the National Petrochemical Company’s managing director said."
+    },
     {
       "id": "5309263",
       "time": "2026-12-29 21:22:20",
