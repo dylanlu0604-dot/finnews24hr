@@ -1,7 +1,40 @@
 {
   "date": "2026-12-30",
-  "count": 214,
+  "count": 217,
   "items": [
+    {
+      "id": "mkt:01a2c3b3-af93-7dd3-b2c6-56dc446591df",
+      "time": "2026-12-30 05:27:42",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "【Houthis say they carried out four attacks on targets in Saudi Arabia】Yemeni Houthi spokesman Yahya Saree said on Dec. 30 the group carried out four military operations in response to Saudi strikes in Yemen, including attacks on oil facilities. The first hit an energy storage facility in Saudi Arabia’s Najran region, sparking a large fire; the second struck a facility in Madaya, Jizan, also causing a fire. The third targeted an ARAMCO oil pumping station east of Yanbu. The fourth hit Abha International Airport, halting air traffic."
+    },
+    {
+      "id": "5309624",
+      "time": "2026-12-30 05:27:30",
+      "tags": [
+        "公司"
+      ],
+      "text": "【胡塞武裝稱實施4次軍事行動 打擊沙特境內多個目標】當地時間12月30日，葉門胡塞武裝發言人葉海亞·薩雷亞發表宣告稱，為回應沙特對葉門發動的軍事打擊以及對葉門石油設施的襲擊，葉門胡塞武裝實施了四次軍事行動，打擊沙特境內多個目標。葉海亞·薩雷亞說，第一輪行動打擊了沙特納季蘭地區一處能源儲存設施，襲擊精準命中目標並引發大規模火災；第二輪行動打擊了沙特吉贊地區馬達亞的一處能源儲存設施，襲擊直接命中目標並引發火災；第三輪行動打擊了沙特延布東部的一處沙特阿美石油公司輸油泵站；第四輪行動則打擊了沙特艾卜哈國際機場，襲擊導致機場航空交通暫停。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2c3b1-a3d9-7dd3-b2c6-49b9c7486ea4",
+      "time": "2026-12-30 05:25:28",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "43Q.SI",
+        "Impact bearish"
+      ],
+      "text": "【Singapore Pools cyberattack exposes data of nearly 500,000 people】Singapore Pools said a cyberattack exposed personal data belonging to about 494,000 people, including ID numbers and addresses of customers who had completed identity verification online or at its branches. Singapore-based Advancer Global also disclosed a cyberattack in which hackers accessed its enterprise resource planning, facilities management and timekeeping systems. A preliminary investigation found about 8,000 people may have been affected."
+    },
     {
       "id": "mkt:01a2c3ae-31ac-7dd3-b2c6-4165dc246371",
       "time": "2026-12-30 05:21:42",
