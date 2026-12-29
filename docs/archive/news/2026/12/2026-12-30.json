@@ -1,7 +1,47 @@
 {
   "date": "2026-12-30",
-  "count": 239,
+  "count": 244,
   "items": [
+    {
+      "id": "5309630",
+      "time": "2026-12-30 05:51:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦航空管理局（FAA）：一名空中交通管制員指示領飛的F-16戰機為另一架飛機讓行並停止，隨後尾隨的F-16撞上了其尾部。"
+    },
+    {
+      "id": "mkt:01a2c3c9-5a50-7dd3-b2c6-f940487649e0",
+      "time": "2026-12-30 05:51:22",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Federal Aviation Administration: An air traffic controller instructed the lead F-16 to stop to avoid another aircraft; a trailing F-16 struck its tail."
+    },
+    {
+      "id": "mkt:01a2c3c9-4fae-7dd3-b2c6-f36cf79caaee",
+      "time": "2026-12-30 05:51:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. Federal Aviation Administration said two F-16 fighter jets collided while taxiing at Tucson International Airport at 12:55 p.m. local time on Tuesday, Dec. 29."
+    },
+    {
+      "id": "5309629",
+      "time": "2026-12-30 05:51:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦航空管理局（FAA）：12月29日星期二當地時間約12時55分，兩架F-16戰鬥機在圖森國際機場滑行時發生碰撞。"
+    },
+    {
+      "id": "mkt:01a2c3c6-d4a8-7dd3-b2c6-edf48f88eab6",
+      "time": "2026-12-30 05:48:37",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Report: Trump received Israeli intelligence saying Iran supplied drones to Cuba】Trump was briefed at the White House in summer 2025 on Israeli intelligence alleging Iran had supplied Cuba with drones that could be used to attack U.S. targets, including his Mar-a-Lago resort in Florida, according to three people familiar with the matter cited by foreign media. U.S. intelligence agencies have been unable to confirm over the past year that Iran delivered drones to Cuba, and have found no evidence Iran planned to use them to attack the United States. U.S. intelligence indicates Cuba sought the technology from Iran, but drone deliveries remain unconfirmed. The Israeli intelligence prompted early internal discussions in the Trump administration about whether it justified military action against Cuba; its influence on Trump’s order to strike Cuban military facilities remains unclear."
+    },
     {
       "id": "5309628",
       "time": "2026-12-30 05:46:58",

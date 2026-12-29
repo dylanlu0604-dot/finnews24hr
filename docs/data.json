@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-30 05:48:18",
-  "count": 8152,
+  "updated": "2026-12-30 05:52:03",
+  "count": 8148,
   "items": [
+    {
+      "id": "5309630",
+      "time": "2026-12-30 05:51:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦航空管理局（FAA）：一名空中交通管制員指示領飛的F-16戰機為另一架飛機讓行並停止，隨後尾隨的F-16撞上了其尾部。"
+    },
+    {
+      "id": "mkt:01a2c3c9-5a50-7dd3-b2c6-f940487649e0",
+      "time": "2026-12-30 05:51:22",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Federal Aviation Administration: An air traffic controller instructed the lead F-16 to stop to avoid another aircraft; a trailing F-16 struck its tail."
+    },
+    {
+      "id": "mkt:01a2c3c9-4fae-7dd3-b2c6-f36cf79caaee",
+      "time": "2026-12-30 05:51:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. Federal Aviation Administration said two F-16 fighter jets collided while taxiing at Tucson International Airport at 12:55 p.m. local time on Tuesday, Dec. 29."
+    },
+    {
+      "id": "5309629",
+      "time": "2026-12-30 05:51:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦航空管理局（FAA）：12月29日星期二當地時間約12時55分，兩架F-16戰鬥機在圖森國際機場滑行時發生碰撞。"
+    },
+    {
+      "id": "mkt:01a2c3c6-d4a8-7dd3-b2c6-edf48f88eab6",
+      "time": "2026-12-30 05:48:37",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Report: Trump received Israeli intelligence saying Iran supplied drones to Cuba】Trump was briefed at the White House in summer 2025 on Israeli intelligence alleging Iran had supplied Cuba with drones that could be used to attack U.S. targets, including his Mar-a-Lago resort in Florida, according to three people familiar with the matter cited by foreign media. U.S. intelligence agencies have been unable to confirm over the past year that Iran delivered drones to Cuba, and have found no evidence Iran planned to use them to attack the United States. U.S. intelligence indicates Cuba sought the technology from Iran, but drone deliveries remain unconfirmed. The Israeli intelligence prompted early internal discussions in the Trump administration about whether it justified military action against Cuba; its influence on Trump’s order to strike Cuban military facilities remains unclear."
+    },
     {
       "id": "5309628",
       "time": "2026-12-30 05:46:58",
@@ -71565,85 +71605,6 @@
         "國際"
       ],
       "text": "國際貨幣基金組織表示，烏克蘭已獲得未來12個月的可靠融資承諾，且在該計劃剩餘期限內前景良好。"
-    },
-    {
-      "id": "5297519",
-      "time": "2026-12-23 05:51:18",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "比特幣升破48000美元，日內漲6.74%。"
-    },
-    {
-      "id": "5297518",
-      "time": "2026-12-23 05:50:44",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普：將於週六會見紅十字會負責人。"
-    },
-    {
-      "id": "mkt:01a29fbc-27f9-7ccf-8639-47506643b5cd",
-      "time": "2026-12-23 05:50:37",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【El Nifio expected to peak in January 2027】WMO said on the 22nd that El Nifio is expected to peak in January 2027 and then gradually weaken, though its effects will persist for an extended period. The phenomenon is shifting global rainfall patterns, raising temperatures and increasing the risk of extreme weather in multiple regions. Even as it weakens, some areas may face severe drought, heat, heavy rain and flooding, with lasting effects on food security, public health and economic activity."
-    },
-    {
-      "id": "mkt:01a29fbb-a2e7-7ccf-8639-3e87972f2bc7",
-      "time": "2026-12-23 05:50:03",
-      "tags": [
-        "MKT News",
-        "Important"
-      ],
-      "text": "U.S. President Trump will meet Israeli Prime Minister Eisenkot in 10 minutes."
-    },
-    {
-      "id": "5297517",
-      "time": "2026-12-23 05:50:00",
-      "tags": [
-        "其他"
-      ],
-      "text": "【厄爾尼諾現象預計於明年1月達到峰值】世界氣象組織22日表示，此次厄爾尼諾現象預計將於2027年1月達到峰值，隨後逐漸減弱，但其影響將在此後很長一段時間內持續存在。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a29fbb-64e4-7ccf-8639-34a78646edcf",
-      "time": "2026-12-23 05:49:47",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "UKMTO: No casualties or environmental impact have been reported so far."
-    },
-    {
-      "id": "5297516",
-      "time": "2026-12-23 05:49:45",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國海上貿易行動辦公室：目前無人員傷亡報告，也無環境影響報告。"
-    },
-    {
-      "id": "5297515",
-      "time": "2026-12-23 05:49:29",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國海事貿易行動辦公室：收到遲到的報告稱，一艘油輪在伊拉克巴士拉石油碼頭附近右舷被不明發射物擊中。"
-    },
-    {
-      "id": "mkt:01a29fbb-1aa0-7ccf-8639-2e7fe34d07ae",
-      "time": "2026-12-23 05:49:28",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "UKMTO received a delayed report that a tanker was struck by an unidentified projectile near Iraq’s Basra Oil Terminal."
     }
   ]
 }
