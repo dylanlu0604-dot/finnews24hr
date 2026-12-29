@@ -1,7 +1,50 @@
 {
-  "updated": "2026-12-29 13:33:53",
-  "count": 8311,
+  "updated": "2026-12-29 13:37:38",
+  "count": 8310,
   "items": [
+    {
+      "id": "5308393",
+      "time": "2026-12-29 13:36:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國就Homeplus案起訴7人， MBK Partners董事長未被列入。"
+    },
+    {
+      "id": "mkt:01a2c04c-2705-7dd3-b2b8-d1d6644c1dca",
+      "time": "2026-12-29 13:35:45",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Taiwan's benchmark index rose 904.1 points, or 2.39%, to close at 38,774.44 on Tuesday, Dec. 29."
+    },
+    {
+      "id": "5308392",
+      "time": "2026-12-29 13:35:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【印刷包裝機械板塊走高，愛司凱漲超10%】印刷包裝機械板塊走高，愛司凱漲超10%，東方精工、凱騰精工、永創智慧、長榮股份、華研精機等跟漲。"
+    },
+    {
+      "id": "5308391",
+      "time": "2026-12-29 13:35:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "臺灣證交所加權股價指數收高2.4%報38,774.44。"
+    },
+    {
+      "id": "em:jjsj_zgsj:202612293966685846",
+      "time": "2026-12-29 13:33:29",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【“十四五”期間，長三角區域研究與試驗發展經費投入年均增長超10%】上海市統計局資料顯示，2025年，區域研究與試驗發展經費投入達1.22萬億元，佔全國比重為31.1%，區域研發投入強度達3.53%；“十四五”期間，長三角區域研究與試驗發展經費投入年均增長超10%，佔全國比重提高0.9個百分點，區域研發投入強度提高0.6個百分點。"
+    },
     {
       "id": "5308390",
       "time": "2026-12-29 13:32:25",
@@ -72975,69 +73018,6 @@
         "002931.SZ"
       ],
       "text": "China’s A-share humanoid-robot stocks rallied in afternoon trading. Xiangyang Bearing hit the 10% daily limit for the second time in four sessions, while Fenglong shares reclaimed the limit; Wuzhou Xinchun, Zhenghe Industrial, Weihong and Zhongda Leader also rose."
-    },
-    {
-      "id": "5296012",
-      "time": "2026-12-22 13:37:08",
-      "tags": [
-        "公司",
-        "市場",
-        "焦點"
-      ],
-      "text": "【人形機器人概念午後再度拉昇 襄陽軸承4天2板】人形機器人概念午後再度拉昇，襄陽軸承4天2板，鋒龍股份回封漲停，五洲新春、徵和工業、維宏股份、中大力德跟漲。"
-    },
-    {
-      "id": "mkt:01a29c40-67d3-7ccf-8629-b48420f24900",
-      "time": "2026-12-22 13:36:36",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "Treasury Yields",
-        "DXY",
-        "Impact bullish",
-        "US10Y",
-        "XAUUSD",
-        "Impact bearish"
-      ],
-      "text": "【Indian rupee weakens for fifth straight session, foreign inflows provide key buffer】The Indian rupee weakened further on Tuesday, with USD/INR rising for a fifth straight session as surging U.S. Treasury yields damped demand for riskier currencies. USD/INR gained 0.1% to around 92.50. TD Securities expects the Fed to raise rates twice more, in January and March next year, with further hikes possible if inf fails to improve materially. It said inf remains above target and is moving in the wrong direction, while the labor market has stabilized; strong economic activity means the U.S. economy can withstand tighter policy, and the Fed is likely to tighten further. Continued foreign inflows into Indian equities are expected to limit the rupee’s downside. Foreign institutional investors were net buyers on most trading days so far in December, adding 71.56 bln rupees of stocks. They invested $17.3 bln, or about 1.6 tln rupees, in Indian equities in November."
-    },
-    {
-      "id": "mkt:01a29c3f-6187-7ccf-8629-afa4ed8654ca",
-      "time": "2026-12-22 13:35:28",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "Taiwan's Taiex fell 853.2 points, or 2.16%, to close at 38,667.49 on Tuesday, Dec. 22."
-    },
-    {
-      "id": "5296001",
-      "time": "2026-12-22 13:35:19",
-      "tags": [
-        "其他"
-      ],
-      "text": "臺灣證交所加權股價指數收低2.2%報38,667.49。"
-    },
-    {
-      "id": "5296000",
-      "time": "2026-12-22 13:34:47",
-      "tags": [
-        "國際"
-      ],
-      "text": "泰國內閣批准2028財年預算計劃。"
-    },
-    {
-      "id": "em:jjsj_oyqsj:202612223961174575",
-      "time": "2026-12-22 13:34:32",
-      "tags": [
-        "經濟數據",
-        "歐元區"
-      ],
-      "text": "【歐洲11月新車註冊量同比增長7.3%，純電動汽車增長52.9%】12月22日，歐洲汽車製造商協會（ACEA）公佈資料顯示，2026年11月，歐盟、歐洲自由貿易聯盟（EFTA）及英國新車註冊量為115.83萬輛，同比增長7.3%。其中，純電動汽車註冊量為38.81萬輛，同比增長52.9%；插電式混合動力汽車註冊量為13.11萬輛，同比增長16.6%；混合動力汽車註冊量為36.80萬輛，同比增長1.9%。同期，汽油車和柴油車註冊量分別下降25.2%和27.5%。"
     }
   ]
 }
