@@ -1,7 +1,103 @@
 {
-  "updated": "2026-12-31 00:52:05",
-  "count": 8125,
+  "updated": "2026-12-31 00:55:44",
+  "count": 8134,
   "items": [
+    {
+      "id": "mkt:01a2c7e0-5c88-7dd3-b2da-d8bf4c202a31",
+      "time": "2026-12-31 00:54:59",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Cuba’s ambassador to the United Nations said the warehouse hit by a U.S. attack belonged to the Cuban military."
+    },
+    {
+      "id": "mkt:01a2c7df-ae93-7dd3-b2da-d159d4cf8ec4",
+      "time": "2026-12-31 00:54:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The United States has provided no evidence that Cuba poses a threat, Cuba's ambassador to the United Nations said."
+    },
+    {
+      "id": "5311851",
+      "time": "2026-12-31 00:54:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "馬斯克：未來幾年將是柏林超級工廠的重要時期。"
+    },
+    {
+      "id": "mkt:01a2c7df-6bb0-7dd3-b2da-cf2d2e1c89f3",
+      "time": "2026-12-31 00:53:57",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "Cuba hopes to establish constructive relations with the United States, Cuba’s ambassador to the United Nations said."
+    },
+    {
+      "id": "mkt:01a2c7df-1ef4-7dd3-b2da-c0b198f6c3ff",
+      "time": "2026-12-31 00:53:37",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Tesla",
+        "Market Regions",
+        "Europe & UK",
+        "Market Themes",
+        "Magnificent 7",
+        "TSLA.O"
+      ],
+      "text": "Musk: The next few years will be critical for the Berlin Gigafactory."
+    },
+    {
+      "id": "mkt:01a2c7de-b2fc-7dd3-b2da-b8f29b64b9bc",
+      "time": "2026-12-31 00:53:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Cuba has the right to self-defense, Cuba’s ambassador to the United Nations says."
+    },
+    {
+      "id": "mkt:01a2c7de-796e-7dd3-b2da-b19aa10ade50",
+      "time": "2026-12-31 00:52:55",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Cuba has never acquired weapons intended to attack the United States, Cuba’s ambassador to the United Nations said."
+    },
+    {
+      "id": "mkt:01a2c7de-47ea-7dd3-b2da-a9daf1d6ce6a",
+      "time": "2026-12-31 00:52:42",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Cuba will not negotiate with the United States under pressure, its ambassador to the United Nations said."
+    },
+    {
+      "id": "mkt:01a2c7de-001c-7dd3-b2da-a61f9ee61ed3",
+      "time": "2026-12-31 00:52:24",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Cuba's ambassador to the United Nations: No talks have been held with the United States."
+    },
+    {
+      "id": "5311850",
+      "time": "2026-12-31 00:52:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "古巴常駐聯合國代表：美國未提供任何證據證明古巴構成威脅。"
+    },
+    {
+      "id": "5311849",
+      "time": "2026-12-31 00:51:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "古巴常駐聯合國代表：古巴希望與美國建立建設性關係。"
+    },
     {
       "id": "5311848",
       "time": "2026-12-31 00:51:30",
@@ -71368,32 +71464,6 @@
         "Impact bearish"
       ],
       "text": "【ASML to lobby for changes to U.S. MATCH Act】ASML plans to lobby U.S. lawmakers to change how the MATCH Act is implemented, seeking to continue servicing equipment already installed overseas and obtain export licenses case by case rather than face a blanket sales ban, CNBC reported, citing people familiar with the matter. The proposed law would restrict sales of some lower-end chipmaking equipment overseas and bar maintenance of existing tools. Analysts say losing the ability to service installed equipment could pose a greater risk than limits on future sales. ASML shares fell more than 4% on Tuesday and are down over 25% in the fourth quarter."
-    },
-    {
-      "id": "mkt:01a2a3d2-d84a-7ccf-864d-4ab76836d959",
-      "time": "2026-12-24 00:53:53",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bullish",
-        "Brent"
-      ],
-      "text": "U.S. refinery utilization rose to its highest level since September 1998 in the latest week, the EIA said."
-    },
-    {
-      "id": "mkt:01a2a3d1-9aca-7ccf-864d-461975e1656a",
-      "time": "2026-12-24 00:52:32",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "The Islamic Revolutionary Guard Corps said two tankers exploded and caught fire after hitting mines while conducting unauthorized ship-to-ship crude transfers. The incidents bring the number of tankers to have exploded in the waterway to four."
     }
   ]
 }
