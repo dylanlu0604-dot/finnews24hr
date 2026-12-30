@@ -1,7 +1,57 @@
 {
-  "updated": "2026-12-31 07:02:50",
-  "count": 8064,
+  "updated": "2026-12-31 07:06:29",
+  "count": 8068,
   "items": [
+    {
+      "id": "5312032",
+      "time": "2026-12-31 07:05:30",
+      "tags": [
+        "資料",
+        "市場",
+        "央行",
+        "國際"
+      ],
+      "text": "【韓國2026年同比通脹率上升】韓國12月通脹加速程度超出預期，通脹率仍高於韓國央行2%的目標，推動2026年全年平均通脹率升至2.7%，高於2025年的2.1%。持續的通脹壓力可能為韓國央行進一步收緊貨幣政策提供更有力的依據。該行今年已三次加息，並釋放了2027年進一步加息的訊號。韓國統計廳週四公佈的資料顯示，12月消費者價格指數(CPI)同比上漲2.9%，11月漲幅經修正後為2.8%。12月漲幅高於2.7%的預期中位數。消費者物價環比漲幅為0.4%，高於經濟學家預期的0.2%。核心消費者物價不包括波動較大的食品和能源價格，其同比漲幅為3.0%，環比漲幅為0.3%。"
+    },
+    {
+      "id": "5312031",
+      "time": "2026-12-31 07:05:12",
+      "tags": [
+        "公司",
+        "央行",
+        "國際"
+      ],
+      "text": "【12月31日隔夜要聞一覽】\n1、美聯儲會議紀要顯示，12月政策會議上所有與會者均支援加息，幾乎所有人都認為根據基線展望，有必要進一步加息。\n2、俄羅斯總統普京與美國總統特朗普通話後，克里姆林宮助理烏沙科夫在俄官方媒體釋出的錄音中表示，俄羅斯和烏克蘭可能於明年1月在阿布扎比舉行新一輪和平談判。\n3、馬斯克反駁《紐約時報》有關SpaceX因不當使用Anthropic模型而被切斷訪問許可權的報道，稱SpaceX與Anthropic已解決了圍繞模型訪問許可權的分歧。\n4、訊息人士稱，駭客在入侵谷歌的同時曾試圖攻破Anthropic，但未能成功。\n5、法國奢侈品巨頭開雲集團執行長Luca de Meo就其涉及高階客戶的言論道歉，承認自己的言辭過火且有失妥當。\n6、俄國防部宣佈新年期間特別軍事行動全線臨時停火。\n7、古巴常駐聯合國代表索韋龍·古斯曼明確否認與美國存在任何談判。索韋龍·古斯曼還表示，古巴不會在壓力下談判。"
+    },
+    {
+      "id": "mkt:01a2c932-966b-7dd3-b2de-cf18b0797cdc",
+      "time": "2026-12-31 07:04:25",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's consumer price index rose 2.7% in 2026, versus 2.1% in 2025, the National Data Office said."
+    },
+    {
+      "id": "mkt:01a2c932-7ed2-7dd3-b2de-c0e35e852354",
+      "time": "2026-12-31 07:04:19",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Saudi Civil Defense issued an alert over a possible danger in Riyadh."
+    },
+    {
+      "id": "5312030",
+      "time": "2026-12-31 07:02:14",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨白銀突破41美元/盎司，日內持平。"
+    },
     {
       "id": "mkt:01a2c930-2d84-7dd3-b2de-ba1e0b856b74",
       "time": "2026-12-31 07:01:47",
@@ -70832,14 +70882,6 @@
         "Greater China"
       ],
       "text": "【HKMA reportedly urges Hong Kong banks to stay alert to cyber risks over holidays】The Hong Kong Economic Times reported that the HKMA recently urged banks to heighten cyber vigilance during holidays and strengthen defenses in line with existing rules and its AI-related cyber risk guidance. Senior management should ensure contingency plans can address disruptions including cyberattacks, data breaches and supply-chain attacks, and that IT, cybersecurity and customer-service operations are adequately staffed."
-    },
-    {
-      "id": "5299454",
-      "time": "2026-12-24 07:03:58",
-      "tags": [
-        "其他"
-      ],
-      "text": "中創新航：根據一般授權認購新H股。"
     }
   ]
 }
