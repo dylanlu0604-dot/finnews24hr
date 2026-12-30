@@ -1,7 +1,15 @@
 {
   "date": "2026-12-31",
-  "count": 76,
+  "count": 77,
   "items": [
+    {
+      "id": "mkt:01a2c7ee-203c-7dd3-b2da-fda2ac9901d8",
+      "time": "2026-12-31 01:10:01",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. intelligence says Cuban regime remains entrenched despite more than a year of Trump pressure】U.S. intelligence agencies assess that Cuba’s regime remains firmly entrenched, with no sign of imminent collapse despite more than a year of economic and military pressure from the Trump administration, CNN reported, citing people familiar with the matter. A U.S. strike this week on a Havana naval facility is also unlikely to trigger regime change. Some U.S. officials and experts say even broader military intervention or the capture of senior leaders would not replicate the Venezuela model, given Cuba’s deeply consolidated and ideologically aligned civilian and military leadership. Rubio has acknowledged there is no alternative power structure in Cuba. Washington is still seeking political change through the current leadership; Rubio spoke with Raúl Castro’s grandson after the strike, but prior contacts have yielded no diplomatic breakthrough. Some U.S. officials warn limited strikes could backfire, hardening Havana’s stance toward Washington and boosting domestic support for the leadership."
+    },
     {
       "id": "mkt:01a2c7e8-9e59-7dd3-b2da-f113333160e5",
       "time": "2026-12-31 01:04:00",

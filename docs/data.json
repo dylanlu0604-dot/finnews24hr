@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-31 01:07:09",
-  "count": 8128,
+  "updated": "2026-12-31 01:11:03",
+  "count": 8120,
   "items": [
+    {
+      "id": "mkt:01a2c7ee-203c-7dd3-b2da-fda2ac9901d8",
+      "time": "2026-12-31 01:10:01",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. intelligence says Cuban regime remains entrenched despite more than a year of Trump pressure】U.S. intelligence agencies assess that Cuba’s regime remains firmly entrenched, with no sign of imminent collapse despite more than a year of economic and military pressure from the Trump administration, CNN reported, citing people familiar with the matter. A U.S. strike this week on a Havana naval facility is also unlikely to trigger regime change. Some U.S. officials and experts say even broader military intervention or the capture of senior leaders would not replicate the Venezuela model, given Cuba’s deeply consolidated and ideologically aligned civilian and military leadership. Rubio has acknowledged there is no alternative power structure in Cuba. Washington is still seeking political change through the current leadership; Rubio spoke with Raúl Castro’s grandson after the strike, but prior contacts have yielded no diplomatic breakthrough. Some U.S. officials warn limited strikes could backfire, hardening Havana’s stance toward Washington and boosting domestic support for the leadership."
+    },
     {
       "id": "mkt:01a2c7e8-9e59-7dd3-b2da-f113333160e5",
       "time": "2026-12-31 01:04:00",
@@ -71334,78 +71342,6 @@
         "其他"
       ],
       "text": "加拿大公共僱員工會(CUPE)：加拿大北方航空乘務員批准新合同，首年平均工資漲幅達30%。"
-    },
-    {
-      "id": "5299273",
-      "time": "2026-12-24 01:10:37",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國眾議院民主黨領袖傑弗里斯聘請David O'Neil擔任眾議院議事廳首席律師。"
-    },
-    {
-      "id": "mkt:01a2a3e1-c4a4-7ccf-864d-9c8eeb583438",
-      "time": "2026-12-24 01:10:11",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "The Wall Street Journal reported, citing sources, that House Democrats are expanding their legal team to prepare for clashes with the White House."
-    },
-    {
-      "id": "5299272",
-      "time": "2026-12-24 01:10:04",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國眾議院民主黨人擴充法律辦公室。"
-    },
-    {
-      "id": "5299271",
-      "time": "2026-12-24 01:09:47",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭國家緊急情況局：扎波羅熱發生無人機襲擊，造成9人受傷，其中包括一名兒童。"
-    },
-    {
-      "id": "5299270",
-      "time": "2026-12-24 01:08:47",
-      "tags": [
-        "國際"
-      ],
-      "text": "俄羅斯總統新聞秘書佩斯科夫表示，俄羅斯希望前往阿勒頗的人道主義車隊能在新年前派出。"
-    },
-    {
-      "id": "mkt:01a2a3e0-015c-7ccf-864d-931a06887012",
-      "time": "2026-12-24 01:08:16",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Peskov: Russia hopes to send a humanitarian convoy to Aleppo before the New Year."
-    },
-    {
-      "id": "5299269",
-      "time": "2026-12-24 01:08:14",
-      "tags": [
-        "國際"
-      ],
-      "text": "俄羅斯總統新聞秘書佩斯科夫：俄羅斯預計美國談判代表不會在今年年底前抵達莫斯科。"
-    },
-    {
-      "id": "mkt:01a2a3df-c17e-7ccf-864d-881b286c36db",
-      "time": "2026-12-24 01:07:59",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Russia does not expect U.S. negotiators to arrive in Moscow before year-end, Kremlin spokesman Peskov said."
-    },
-    {
-      "id": "5299268",
-      "time": "2026-12-24 01:07:39",
-      "tags": [
-        "國際"
-      ],
-      "text": "俄羅斯阿迪格共和國負責人穆拉特·昆皮洛夫稱，一枚烏克蘭導彈在邁科普郊區被攔截並摧毀。初步資訊顯示，事件未造成人員傷亡和財產損失。"
     }
   ]
 }
