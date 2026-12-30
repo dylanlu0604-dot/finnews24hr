@@ -1,7 +1,73 @@
 {
-  "updated": "2026-12-30 10:03:47",
-  "count": 8056,
+  "updated": "2026-12-30 10:07:29",
+  "count": 8058,
   "items": [
+    {
+      "id": "mkt:01a2c4b3-61ec-7dd3-b2ca-3941ad2d50ea",
+      "time": "2026-12-30 10:06:59",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China's Payment and Clearing Association said payment institutions are not connected to the bank-corporate direct payment channel and are conducting comprehensive risk checks after hackers used AI to target bank-corporate direct-connect accounts."
+    },
+    {
+      "id": "5310115",
+      "time": "2026-12-30 10:06:56",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "創業板指跌1.00%，現報2177.472點；上證指數跌0.22%，現報3554.497點；深證成指跌0.82%，現報10233.001點。"
+    },
+    {
+      "id": "5310110",
+      "time": "2026-12-30 10:05:14",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印尼盾兌美元跌至18,480。"
+    },
+    {
+      "id": "mkt:01a2c4b1-7ca5-7dd3-b2ca-35503580d1e0",
+      "time": "2026-12-30 10:04:55",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China issued 475 mln green certificates in November 2026, up 52% m/m】China’s National Energy Administration issued 475 mln green certificates in November, up 52% m/m, covering 6.9203 mln renewable power projects. Tradable certificates totaled 355 mln, or 74.74%; certificates for renewable electricity generated in October 2026 accounted for 295 mln, or 62.11%. Nationwide green certificate trading reached 110 mln, up 46.72% m/m but down 16.43% y/y. Green power trading certificates totaled 21.51 mln, down 15.52% m/m and 15.1% y/y; standalone certificate trading reached 88.86 mln, up 78.57% m/m and down 16.75% y/y. Standalone trades included 2.67 mln certificates for 2024 generation at an average 1.16 yuan each, 23.03 mln for 2025 generation at 4.30 yuan each and 63.15 mln for 2026 generation at 5.73 yuan each."
+    },
+    {
+      "id": "5310109",
+      "time": "2026-12-30 10:04:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國家能源局：2026年11月核發綠證4.75億個，環比增加52%】國家能源局釋出資料，2026年11月，國家能源局核發綠證4.75億個，環比增加52.00%，涉及可再生能源發電專案692.03萬個，其中可交易綠證3.55億個，佔比74.74%。本期核發2026年10月可再生能源電量對應綠證2.95億個，佔比62.11%。2026年11月，全國交易綠證1.10億個，環比增加46.72%，同比減少16.43%。其中綠色電力交易綠證2151萬個，環比減少15.52%、同比減少15.1%。2026年11月，全國單獨交易綠證8886萬個，環比增加78.57%、同比減少16.75%。其中電量生產年為2024年的綠證交易267萬個，平均價格1.16元/個；電量生產年為2025年的綠證交易2303萬個，平均價格4.30元/個；電量生產年為2026年的綠證交易6315萬個，平均價格5.73元/個。"
+    },
+    {
+      "id": "5310106",
+      "time": "2026-12-30 10:04:46",
+      "tags": [
+        "國際",
+        "原創"
+      ],
+      "text": "【美國襲擊古巴後 兩艘LNG運輸船改道避開佛羅里達海峽】船舶追蹤資料顯示，美國對古巴發動襲擊後，兩艘液化天然氣(LNG)運輸船改變航線，避開佛羅里達海峽，正駛向尤卡坦海峽。資料顯示，Pearl LNG號和BW Magnolia號運輸船週二改變航向；兩艘船似乎均載有液化天然氣。不過，目前仍有數艘滿載液化天然氣的運輸船正在透過佛羅里達海峽。佛羅里達海峽位於古巴與美國之間，是美國液化天然氣出口的重要航運通道，也是從美國墨西哥灣沿岸出口終端運往歐洲的最短海運路線。"
+    },
+    {
+      "id": "5310105",
+      "time": "2026-12-30 10:04:38",
+      "tags": [
+        "市場"
+      ],
+      "text": "大盤主力淨流出超100億。"
+    },
     {
       "id": "5310092",
       "time": "2026-12-30 10:02:47",
@@ -70772,49 +70838,6 @@
         "市場"
       ],
       "text": "【國內多家品牌金飾克價較昨日持平】12月23日，國內黃金飾品價格對比顯示，多家黃金珠寶品牌公佈的境內足金首飾價格較昨日有所調整，周生生報價1093元/克，較昨日持平；周大福報價1095元/克，較昨日持平；老鳳祥報價1095元/克，較昨日持平。"
-    },
-    {
-      "id": "5297827",
-      "time": "2026-12-23 10:07:20",
-      "tags": [
-        "公司"
-      ],
-      "text": "【華誼兄弟王忠軍所持1億股權被凍結】天眼查法律訴訟資訊顯示，近期，中創前海資本有限公司新增一則股權凍結資訊，被執行人為華誼兄弟創始人、董事長王忠軍，股權所在企業為該公司，凍結股權數額1億人民幣，凍結期限為三年，執行法院為廣州市中級人民法院。中創前海資本有限公司成立於2016年7月，法定代表人為王忠軍，註冊資本6億人民幣，經營範圍包括實業投資管理、投資諮詢、以自有資金從事投資活動等。股東資訊顯示，該公司由王忠軍、姚克金、劉金成等共同持股，王忠軍在該公司的持股比例約為17%。"
-    },
-    {
-      "id": "5297826",
-      "time": "2026-12-23 10:06:53",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "【機器人概念區域性活躍 上工申貝等多股漲停】機器人概念區域性活躍，上工申貝、銀河電子、東方嘉盛、維科技術等多股漲停，豪能股份、維宏股份、拓邦股份、紐威數控等漲幅居前。"
-    },
-    {
-      "id": "5297825",
-      "time": "2026-12-23 10:06:39",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "Venture Global與泰國國家石油公司（PTT）簽署20年液化天然氣採購協議。"
-    },
-    {
-      "id": "5297824",
-      "time": "2026-12-23 10:05:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "澳大利亞證券投資委員會（ASIC） ： 承認服務中斷暫停可能造成的影響*，不會對因服務暫停而產生的逾期費用採取監管行動或追究責任。"
-    },
-    {
-      "id": "5297823",
-      "time": "2026-12-23 10:04:41",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "比特幣跌破47000美元，日內跌2.16%。"
     }
   ]
 }
