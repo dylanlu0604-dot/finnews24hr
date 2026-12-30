@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-31 01:34:08",
-  "count": 8103,
+  "updated": "2026-12-31 01:38:06",
+  "count": 8101,
   "items": [
+    {
+      "id": "5311868",
+      "time": "2026-12-31 01:34:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "馬斯克：《紐約時報》堪稱地球上最糟糕的垃圾報紙，其可信度應為負。"
+    },
+    {
+      "id": "mkt:01a2c804-b0f5-7dd3-b2db-3c65ddd1f030",
+      "time": "2026-12-31 01:34:39",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Musk: The New York Times is the worst, most contemptible rag ever to exist on Earth and deserves no credibility whatsoever."
+    },
     {
       "id": "mkt:01a2c803-aa15-7dd3-b2db-36333e0fce09",
       "time": "2026-12-31 01:33:32",
@@ -71155,40 +71171,6 @@
         "國際"
       ],
       "text": "【民主黨即將掌控國會前夕，阿聯酋相關投資方退出特朗普關聯加密企業】週三披露的訊息顯示，阿聯酋關聯投資者退出了對 World Liberty Financial 的投資，並將這筆股份捐贈給由前民主黨參議員湯姆·哈金監管的慈善信託。該加密企業由特朗普及其兒子聯合創立。這筆阿聯酋投資佔 World Liberty 49% 股份，初始價值為5億美元。1月民主黨將接管國會、獲得傳票權，可調查特朗普盈利豐厚的加密業務，本次變動就在這一時間點的數週前發生。牽頭這筆投資的主體由阿聯酋國家安全顧問塔努恩·本·扎耶德·阿勒納哈揚掌管，民主黨此前已點名要求加強對該投資的審查。國會強制海外外籍人士作證或提交檔案的權力有限，但仍可發起問詢，並在美國境內開展大範圍調查。"
-    },
-    {
-      "id": "mkt:01a2a3fa-6fee-7ccf-864d-ebea4b81533f",
-      "time": "2026-12-24 01:37:07",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy"
-      ],
-      "text": "【Fewer Ukrainian attacks help Russian refineries recover; gasoline price rise slows to five-week low】Fewer Ukrainian attacks have allowed some damaged Russian refineries to resume processing, slowing retail gasoline price gains. In the week ended Dec. 21, the average price rose 0.4% week on week to 76.68 rubles per liter, its smallest increase in five weeks. Prices fell for the first time in six weeks in the Southern Federal District and five weeks in the North Caucasus Federal District. Only five refineries have been attacked in December; processing capacity is recovering but remains below the level for the same period before the attacks. Russian gasoline prices are up nearly 19% this year, versus about 7.8% inf. Deputy Prime Minister Novak said Russia plans to continue importing gasoline in January 2027 to ensure domestic supply."
-    },
-    {
-      "id": "5299297",
-      "time": "2026-12-24 01:36:21",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國民主黨參議員尋求對聯邦統計系統進行審查。"
-    },
-    {
-      "id": "5299296",
-      "time": "2026-12-24 01:35:17",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國法官暫時阻止特朗普政府將索馬利亞難民驅逐出美國的行動。"
-    },
-    {
-      "id": "mkt:01a2a3f8-bcb2-7ccf-864d-e61756b75d8c",
-      "time": "2026-12-24 01:35:16",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "A U.S. judge temporarily blocked the Trump administration’s effort to deport Somali refugees."
     }
   ]
 }

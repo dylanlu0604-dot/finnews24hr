@@ -1,7 +1,23 @@
 {
   "date": "2026-12-31",
-  "count": 90,
+  "count": 92,
   "items": [
+    {
+      "id": "5311868",
+      "time": "2026-12-31 01:34:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "馬斯克：《紐約時報》堪稱地球上最糟糕的垃圾報紙，其可信度應為負。"
+    },
+    {
+      "id": "mkt:01a2c804-b0f5-7dd3-b2db-3c65ddd1f030",
+      "time": "2026-12-31 01:34:39",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Musk: The New York Times is the worst, most contemptible rag ever to exist on Earth and deserves no credibility whatsoever."
+    },
     {
       "id": "mkt:01a2c803-aa15-7dd3-b2db-36333e0fce09",
       "time": "2026-12-31 01:33:32",
