@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-31 01:22:34",
-  "count": 8113,
+  "updated": "2026-12-31 01:26:31",
+  "count": 8107,
   "items": [
+    {
+      "id": "5311864",
+      "time": "2026-12-31 01:23:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴哈馬航空恢復飛往哈瓦那的客運航班。"
+    },
     {
       "id": "mkt:01a2c7f7-77d3-7dd3-b2db-1854236b8f09",
       "time": "2026-12-31 01:20:13",
@@ -71215,71 +71223,6 @@
         "國際"
       ],
       "text": "俄羅斯國防部：莫斯科時間8時至20時，防空部隊值班人員全天在別爾哥羅德州、布良斯克州、沃羅涅日州、沃洛格達州、卡盧加州、斯摩稜斯克州、羅斯托夫州、特維爾州、雅羅斯拉夫爾州、莫斯科州上空以及黑海上空攔截並摧毀了207架烏克蘭固定翼無人機。"
-    },
-    {
-      "id": "mkt:01a2a3f0-6f87-7ccf-864d-c38ff1cb5ffb",
-      "time": "2026-12-24 01:26:12",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Explosion at Shanxi chemical plant; 9 of 15 workers rescued】An explosion occurred at Dexin Chemical Co. in Xinjing County, Yuncheng, Shanxi province. Nine of the 15 workers on shift have been rescued, with rescue efforts ongoing."
-    },
-    {
-      "id": "5299288",
-      "time": "2026-12-24 01:24:59",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗議會議長卡利巴夫在瞻仰伊朗前最高領袖哈梅內伊陵墓時失聲痛哭。"
-    },
-    {
-      "id": "mkt:01a2a3ee-ebb6-7ccf-864d-ba1fdcef5c1c",
-      "time": "2026-12-24 01:24:33",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Russian Defence Ministry: Russian air defenses shot down 207 Ukrainian drones in multiple regions of Russia in one day."
-    },
-    {
-      "id": "5299287",
-      "time": "2026-12-24 01:24:19",
-      "tags": [
-        "市場"
-      ],
-      "text": "日產汽車ADR在有關其與本田進行談判的報道釋出後迅速上漲14%。"
-    },
-    {
-      "id": "5299286",
-      "time": "2026-12-24 01:23:59",
-      "tags": [
-        "公司"
-      ],
-      "text": "【山西新絳化工廠爆炸 目前已救出9人】記者從山西省運城市新絳縣相關部門瞭解到，德鑫化工有限公司發生爆炸，工廠當班15人，目前已救出9人。救援正在緊張進行。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a2a3ee-3179-7ccf-864d-b10ed536687d",
-      "time": "2026-12-24 01:23:45",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "7201.T",
-        "Impact bearish",
-        "7203.T",
-        "Impact mixed",
-        "7267.T"
-      ],
-      "text": "The Financial Times reported that Nissan, facing worsening cash flow, is seeking help from rivals including Toyota and Honda to sustain operations. Nissan has revived previously collapsed merger talks with Honda and held preliminary discussions with Toyota on using its hybrid engine technology in Nissan models. Toyota is also considering investing in Nissan."
-    },
-    {
-      "id": "5299285",
-      "time": "2026-12-24 01:22:37",
-      "tags": [
-        "國際"
-      ],
-      "text": "卡達外交部譴責對液化天然氣運輸船Al Shamal的襲擊，並呼籲伊朗停止敵對行動。"
     }
   ]
 }
