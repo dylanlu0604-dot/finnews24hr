@@ -1,7 +1,64 @@
 {
-  "updated": "2026-12-31 00:48:12",
-  "count": 8119,
+  "updated": "2026-12-31 00:52:05",
+  "count": 8125,
   "items": [
+    {
+      "id": "5311848",
+      "time": "2026-12-31 00:51:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "古巴常駐聯合國代表：遭美國襲擊的倉庫屬於古巴軍方。"
+    },
+    {
+      "id": "5311847",
+      "time": "2026-12-31 00:50:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "古巴常駐聯合國代表：古巴從未獲取用於攻擊美國的武器。古巴有權自衛。"
+    },
+    {
+      "id": "5311846",
+      "time": "2026-12-31 00:49:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "古巴常駐聯合國代表：古巴重申，美國發動襲擊毫無正當理由。"
+    },
+    {
+      "id": "5311845",
+      "time": "2026-12-31 00:48:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "古巴常駐聯合國代表：古巴不會在壓力下與美國談判。"
+    },
+    {
+      "id": "5311844",
+      "time": "2026-12-31 00:48:29",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "古巴常駐聯合國代表表示，古巴與美國之間沒有進行任何談判。"
+    },
+    {
+      "id": "5311843",
+      "time": "2026-12-31 00:48:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "彭博美元指數升至2025年4月2日以來最高水平。"
+    },
+    {
+      "id": "mkt:01a2c7da-0e4c-7dd3-b2da-9cc7618b7f0b",
+      "time": "2026-12-31 00:48:05",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Copa Airlines resumes Cuba route as first flight arrives in Havana】A Copa Airlines flight from Panama City arrived at Havana’s José Martí International Airport on Dec. 30 local time, the carrier’s first passenger flight to Cuba since the FAA lifted most flight restrictions over Havana airspace."
+    },
     {
       "id": "mkt:01a2c7d8-7684-7dd3-b2da-927d22e0de8f",
       "time": "2026-12-31 00:46:21",
@@ -71337,17 +71394,6 @@
         "WTI"
       ],
       "text": "The Islamic Revolutionary Guard Corps said two tankers exploded and caught fire after hitting mines while conducting unauthorized ship-to-ship crude transfers. The incidents bring the number of tankers to have exploded in the waterway to four."
-    },
-    {
-      "id": "mkt:01a2a3cf-5a90-7ccf-864d-3bdc7a2245c4",
-      "time": "2026-12-24 00:50:04",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Commodities",
-        "Energy"
-      ],
-      "text": "U.S. EIA natural gas inventories for the week ended Dec. 18 are due in 10 minutes."
     }
   ]
 }
