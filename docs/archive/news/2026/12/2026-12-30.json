@@ -1,7 +1,98 @@
 {
   "date": "2026-12-30",
-  "count": 611,
+  "count": 620,
   "items": [
+    {
+      "id": "mkt:01a2c4c7-4a35-7dd3-b2ca-ca1cd72eb402",
+      "time": "2026-12-30 10:28:44",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "1211.HK",
+        "Impact bullish"
+      ],
+      "text": "BYD shares in Hong Kong rose as much as 5%."
+    },
+    {
+      "id": "5310199",
+      "time": "2026-12-30 10:28:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "港股比亞迪股漲幅擴大至5%。"
+    },
+    {
+      "id": "5310198",
+      "time": "2026-12-30 10:28:40",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "恒生指數漲超1%，現報22722.979點；恒生科技指數現漲1.006%。"
+    },
+    {
+      "id": "mkt:01a2c4c6-6ff6-7dd3-b2ca-c3d2bbbe4110",
+      "time": "2026-12-30 10:27:48",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "Hang Seng Index",
+        "Impact bullish"
+      ],
+      "text": "HSI extends gains to 1%, while the Hang Seng Tech Index rises 0.9%."
+    },
+    {
+      "id": "mkt:01a2c4c6-4fba-7dd3-b2ca-bd793dcdd79c",
+      "time": "2026-12-30 10:27:39",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Sources: The Reserve Bank of India allows state-owned refiners to meet most of their foreign-exchange needs in the open market."
+    },
+    {
+      "id": "5310189",
+      "time": "2026-12-30 10:27:34",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【港股迅策盤中跌超40%】港股迅策盤中跌超40%，訊息面上，按公司2025年12月29日配發結果及2026年12月28日公告測算，扣除延長禁售部分，上市前股東所持約1.74億股H股的一年禁售期於12月29日屆滿，12月30日起解禁，約佔公司總股本的52.72%。"
+    },
+    {
+      "id": "5310187",
+      "time": "2026-12-30 10:27:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "國臺辦回應民進黨政客要將中草藥改臺草藥：再次證明民進黨當局為了謀“獨”政治私利無所不用其極，已經到了毫無底線、荒唐可笑的地步，必將遭到兩岸同胞的反對和抵制。（日月譚天）"
+    },
+    {
+      "id": "5310186",
+      "time": "2026-12-30 10:27:18",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "恒生指數漲超1%，現報22721.430點；恒生科技指數現漲0.905%。"
+    },
+    {
+      "id": "mkt:01a2c4c5-0efa-7dd3-b2ca-b13b37b3ef00",
+      "time": "2026-12-30 10:26:18",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China to launch oral health initiative】China’s National Health Commission issued a notice and plan for an oral health initiative during the 15th Five-Year Plan period, emphasizing prevention, integrated care, stronger primary services, research and innovation, and improved oral health nationwide."
+    },
     {
       "id": "mkt:01a2c4c4-5e10-7dd3-b2ca-aec2d02e6612",
       "time": "2026-12-30 10:25:32",
