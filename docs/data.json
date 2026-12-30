@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-31 07:10:08",
-  "count": 8065,
+  "updated": "2026-12-31 07:13:48",
+  "count": 8066,
   "items": [
+    {
+      "id": "5312040",
+      "time": "2026-12-31 07:12:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙烏地阿拉伯稱利雅得市的危險已經過去。"
+    },
+    {
+      "id": "5312039",
+      "time": "2026-12-31 07:12:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "【巴西利亞銀行因內部安全事件暫停即時支付系統 Pix 服務】據監管檔案顯示，巴西利亞銀行（Banco de Brasília，簡稱 BRB）在發生內部安全事件後，已暫停其即時支付系統 Pix 服務。"
+    },
+    {
+      "id": "mkt:01a2c939-4942-7dd3-b2de-e3e14ecedb27",
+      "time": "2026-12-31 07:11:43",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【South Korea December CPI beats expectations; 2026 average rises to 2.7%】South Korea’s December inflation accelerated more than expected, remaining above the Bank of Korea’s 2% target and lifting the 2026 average to 2.7% from 2.1% in 2025. Persistent price pressures could strengthen the case for further monetary tightening. The central bank has raised rates three times this year and signaled another hike in 2027. December CPI rose 2.9% YoY, up from a revised 2.8% in November and above the 2.7% median forecast, Statistics Korea said Thursday. CPI rose 0.4% MoM, versus expectations of 0.2%. Core CPI, excluding volatile food and energy prices, increased 3.0% YoY and 0.3% MoM."
+    },
+    {
+      "id": "mkt:01a2c939-17b1-7dd3-b2de-daa07b6ab3bc",
+      "time": "2026-12-31 07:11:31",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "Australia's S&P/ASX 200 opened down 56.10 points, or 0.62%, at 9,019.70 on Thursday, Dec. 31."
+    },
+    {
+      "id": "5312038",
+      "time": "2026-12-31 07:11:08",
+      "tags": [
+        "市場"
+      ],
+      "text": "澳大利亞S&P/ASX 200指數早盤下跌0.6%，報9021.90點。"
+    },
     {
       "id": "mkt:01a2c937-2df2-7dd3-b2de-d1edb9796283",
       "time": "2026-12-31 07:09:26",
@@ -31,6 +75,15 @@
         "其他"
       ],
       "text": "【沙特民防局釋出緊急警報，警告利雅得面臨敵對空中威脅】當地時間 12 月 31 日凌晨（02:03，GMT+3），沙烏地阿拉伯民防局透過國家緊急預警平臺釋出最新緊急警報，警告首都利雅得面臨敵對空中威脅，敦促當地民眾立即前往室內安全區域尋找掩體避險，並遠離窗戶及玻璃門。"
+    },
+    {
+      "id": "em:qqyh_mlc:202612313968536469",
+      "time": "2026-12-31 07:07:27",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【美聯儲12月會議紀要：幾乎所有與會者均認為有必要加息】當地時間12月30日，美聯儲公佈12月8日至9日貨幣政策會議紀要。紀要顯示，與會者一致支援加息25個基點，將聯邦基金利率目標區間上調至4.00%至4.25%。幾乎所有與會者均認為，在其基準經濟預期下，進一步加息可能是適宜的。"
     },
     {
       "id": "5312033",
@@ -70814,54 +70867,6 @@
         "國際"
       ],
       "text": "美國證券交易委員會曾向Anthropic施壓，要求其使用“超級智慧”一詞。"
-    },
-    {
-      "id": "5299464",
-      "time": "2026-12-24 07:13:01",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "【美國擬出臺規定禁止進口部分電網裝置】美國能源部擬出臺規定，禁止進口部分外國製造的變壓器及其他關鍵電網裝置，以落實總統唐納德·特朗普釋出的一項緊急行政命令。美國能源部週三發表宣告稱，此舉旨在建立一套審查機制，評估美國境外生產、可能對國家安全構成威脅的裝置。擬議規定將涵蓋與受到美國武器禁運或制裁的國家有關聯的裝置。特朗普8月以國家安全為由簽署了上述行政命令。上述行政命令總體上禁止美國採購、進口或安裝某些外國製造的大型電力系統電氣裝置及相關軟體，但將具體細節交由能源部制定。"
-    },
-    {
-      "id": "5299463",
-      "time": "2026-12-24 07:11:15",
-      "tags": [
-        "公司"
-      ],
-      "text": "【逾20家A股PCB企業千億元擴產 行業景氣度分化顯著】受AI算力需求驅動，今年以來高階PCB（印製電路板）景氣度持續向好，頭部企業紛紛擴產。上海證券報記者近日在江西採訪瞭解到，與高階市場形成反差的是，生產中低端PCB產品的企業正面臨“有訂單、缺材料”的困境，部分企業開工率回落至五成左右。但受訪企業認為，這樣的分化在未來也存在變數。對於高階PCB產業而言，本輪擴產視窗期集中、投資規模大，疊加折舊剛性約束，若後續需求不及預期，或出現供需錯配、產能下沉擠壓中低端產品訂單等風險。對於生產中低端PCB的企業而言，海外市場更新換代需求逐步釋放，為中低端產品提供了相對穩定的支撐；頭部企業資源向高階產線傾斜後，導致其中低端訂單成本抬升，部分訂單由此外溢，也給具備相應能力的中小企業留下了“撿漏”空間。據記者不完全統計，截至12月22日，今年以來已有勝宏科技、紅板科技、鵬鼎控股等超過20家A股PCB企業披露擴產及募資計劃，投資總額超過1000億元，新增產能覆蓋高多層板、高階HDI及採用mSAP工藝的精細線路板等品類。據公告，部分頭部廠商的高階產品已排單至2028年。（上海證券報）"
-    },
-    {
-      "id": "mkt:01a2a52b-cc23-7ccf-8651-be0c0b7e6243",
-      "time": "2026-12-24 07:10:40",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "Australia's S&P/ASX 200 opened up 49 points, or 0.55%, at 9,017.50 on Thursday, Dec. 24."
-    },
-    {
-      "id": "mkt:01a2a52b-c70e-7ccf-8651-b463a16c0528",
-      "time": "2026-12-24 07:10:38",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Chip Wars",
-        "000660.KS",
-        "Impact bullish"
-      ],
-      "text": "【SK Hynix plans $10 bln investment in AI and semiconductor fund】SK Hynix plans to invest 13.4 tln won ($10 bln) in a new fund focused on AI and semiconductors, according to a filing submitted Thursday. The investment will be made indirectly through an external fund, with quarterly contributions from January to December 2027. SK Hynix said the investment aims to capture AI growth opportunities and boost returns."
-    },
-    {
-      "id": "5299462",
-      "time": "2026-12-24 07:10:28",
-      "tags": [
-        "公司"
-      ],
-      "text": "【國泰海通：工程機械行業內需更新方興未艾 海外拓展空間廣闊】國泰海通釋出研報稱，工程機械行業國內週期性復甦，出口景氣度結構性改善，隨著逆週期政策的逐步發力，行業景氣度有望持續改善。該行認為隨著逆週期財政政策逐步發力和行業週期性向上，挖掘機國內銷量增速有望繼續回升，且龍頭公司海外佈局完善，逐步進入收穫期，行業經營槓桿有望逐步釋放。"
     }
   ]
 }
