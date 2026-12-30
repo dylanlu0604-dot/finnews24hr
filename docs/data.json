@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-31 01:41:54",
-  "count": 8099,
+  "updated": "2026-12-31 01:45:43",
+  "count": 8094,
   "items": [
+    {
+      "id": "5311869",
+      "time": "2026-12-31 01:42:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "調查顯示，預計美國能源資訊署週四釋出的報告將顯示，上週美國天然氣庫存減少920億立方英尺。"
+    },
     {
       "id": "5311868",
       "time": "2026-12-31 01:34:54",
@@ -71106,54 +71114,6 @@
         "AI Revolution"
       ],
       "text": "OpenAI released a new animation technology preview showcasing the animation capabilities of its GPT-Ada model in the Voyager project."
-    },
-    {
-      "id": "5299302",
-      "time": "2026-12-24 01:45:31",
-      "tags": [
-        "其他"
-      ],
-      "text": "OpenAI：一部影片中可能有幾秒鐘的鏡頭，你願意花一個月去打磨，而這幾秒鐘或許正是你想拍這部片子的原因。OpenAI希望藝術家能夠就圍繞這些時刻的工作尋求幫助，同時仍可選擇親手製作每一幀畫面。隨著這項研究的繼續，OpenAI希望瞭解這些能力如何幫助個人藝術家和小團隊承接此前力所不及的專案，並讓藝術家在製作過程中擁有更多實驗自由。"
-    },
-    {
-      "id": "5299301",
-      "time": "2026-12-24 01:45:07",
-      "tags": [
-        "其他"
-      ],
-      "text": "惠譽評級：2027年全球信貸前景看似平穩，實則暗藏深層不確定性。"
-    },
-    {
-      "id": "mkt:01a2a401-7bcb-7ccf-864e-00edd754b8eb",
-      "time": "2026-12-24 01:44:50",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Fitch Ratings: The 2027 global credit outlook is broadly benign, but deep-seated uncertainty remains."
-    },
-    {
-      "id": "mkt:01a2a401-6817-7ccf-864d-fcf44338a866",
-      "time": "2026-12-24 01:44:44",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Ukraine’s Foreign Minister Sybiha said Russian forces attacked the International Committee of the Red Cross’s premises in Kyiv."
-    },
-    {
-      "id": "5299300",
-      "time": "2026-12-24 01:44:24",
-      "tags": [
-        "其他"
-      ],
-      "text": "OpenAI：GPT-Ada幫助藝術家使用專業3D工具構建場景，讓藝術家能夠控制從攝像機穿過場景的路徑到網格上單個點的位置等一切內容。"
-    },
-    {
-      "id": "mkt:01a2a3ff-31a3-7ccf-864d-f546662aae80",
-      "time": "2026-12-24 01:42:19",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "TASS: Russian Security Council Secretary Sergei Shoigu said Russia is exploring opportunities to expand cooperation with Egypt on the peaceful use of nuclear energy."
     }
   ]
 }
