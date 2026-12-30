@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-31 01:53:33",
-  "count": 8094,
+  "updated": "2026-12-31 01:57:19",
+  "count": 8095,
   "items": [
+    {
+      "id": "mkt:01a2c815-f3d2-7dd3-b2db-614736cc52af",
+      "time": "2026-12-31 01:53:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Rubio spoke with Canada’s foreign minister about regional security and reforms in Cuba."
+    },
+    {
+      "id": "mkt:01a2c815-a4c3-7dd3-b2db-583419d9ba3c",
+      "time": "2026-12-31 01:53:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Secretary of State Rubio spoke with Colombia’s president to discuss Cuba and counterterrorism cooperation."
+    },
     {
       "id": "mkt:01a2c815-2c62-7dd3-b2db-573fc2cc1c7c",
       "time": "2026-12-31 01:52:40",
@@ -71100,14 +71116,6 @@
         "其他"
       ],
       "text": "倫敦金銀市場協會：作為預防措施，倫敦金銀市場協會入口網站的訪問許可權，包括歷史倫敦金銀市場協會貴金屬價格資料，已被暫時暫停。"
-    },
-    {
-      "id": "5299305",
-      "time": "2026-12-24 01:57:17",
-      "tags": [
-        "其他"
-      ],
-      "text": "穆迪將新思科技評級上調至A3，展望穩定。"
     }
   ]
 }

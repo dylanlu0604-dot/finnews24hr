@@ -1,7 +1,23 @@
 {
   "date": "2026-12-31",
-  "count": 101,
+  "count": 103,
   "items": [
+    {
+      "id": "mkt:01a2c815-f3d2-7dd3-b2db-614736cc52af",
+      "time": "2026-12-31 01:53:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Rubio spoke with Canada’s foreign minister about regional security and reforms in Cuba."
+    },
+    {
+      "id": "mkt:01a2c815-a4c3-7dd3-b2db-583419d9ba3c",
+      "time": "2026-12-31 01:53:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Secretary of State Rubio spoke with Colombia’s president to discuss Cuba and counterterrorism cooperation."
+    },
     {
       "id": "mkt:01a2c815-2c62-7dd3-b2db-573fc2cc1c7c",
       "time": "2026-12-31 01:52:40",
