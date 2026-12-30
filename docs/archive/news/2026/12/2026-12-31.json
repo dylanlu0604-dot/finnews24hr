@@ -1,7 +1,62 @@
 {
   "date": "2026-12-31",
-  "count": 84,
+  "count": 90,
   "items": [
+    {
+      "id": "mkt:01a2c803-aa15-7dd3-b2db-36333e0fce09",
+      "time": "2026-12-31 01:33:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Brazil’s federal public debt rose 1.82% MoM in November to 9.67 tln reais, the Finance Ministry said."
+    },
+    {
+      "id": "mkt:01a2c803-787c-7dd3-b2db-2f40fe59edd8",
+      "time": "2026-12-31 01:33:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Brazil central bank: Net outflows totaled $2.179 billion last week."
+    },
+    {
+      "id": "mkt:01a2c803-709e-7dd3-b2db-20b9271b5125",
+      "time": "2026-12-31 01:33:17",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Brazil's central bank: Net fund outflows totaled $4.814 bln month to date through Dec. 24."
+    },
+    {
+      "id": "5311867",
+      "time": "2026-12-31 01:31:51",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "巴西財政部：11月聯邦公共債務總額為9.67萬億雷亞爾。"
+    },
+    {
+      "id": "5311866",
+      "time": "2026-12-31 01:31:44",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "巴西央行：上週巴西資金淨流出總額為21.79億美元。本月截至12月24日，巴西資金淨流出總額為48.14億美元。"
+    },
+    {
+      "id": "5311865",
+      "time": "2026-12-31 01:31:27",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "巴西財政部表示，11月聯邦公共債務環比增長1.82%。"
+    },
     {
       "id": "5311864",
       "time": "2026-12-31 01:23:50",

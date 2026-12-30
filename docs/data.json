@@ -1,7 +1,62 @@
 {
-  "updated": "2026-12-31 01:30:15",
+  "updated": "2026-12-31 01:34:08",
   "count": 8103,
   "items": [
+    {
+      "id": "mkt:01a2c803-aa15-7dd3-b2db-36333e0fce09",
+      "time": "2026-12-31 01:33:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Brazil’s federal public debt rose 1.82% MoM in November to 9.67 tln reais, the Finance Ministry said."
+    },
+    {
+      "id": "mkt:01a2c803-787c-7dd3-b2db-2f40fe59edd8",
+      "time": "2026-12-31 01:33:20",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Brazil central bank: Net outflows totaled $2.179 billion last week."
+    },
+    {
+      "id": "mkt:01a2c803-709e-7dd3-b2db-20b9271b5125",
+      "time": "2026-12-31 01:33:17",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Brazil's central bank: Net fund outflows totaled $4.814 bln month to date through Dec. 24."
+    },
+    {
+      "id": "5311867",
+      "time": "2026-12-31 01:31:51",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "巴西財政部：11月聯邦公共債務總額為9.67萬億雷亞爾。"
+    },
+    {
+      "id": "5311866",
+      "time": "2026-12-31 01:31:44",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "巴西央行：上週巴西資金淨流出總額為21.79億美元。本月截至12月24日，巴西資金淨流出總額為48.14億美元。"
+    },
+    {
+      "id": "5311865",
+      "time": "2026-12-31 01:31:27",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "巴西財政部表示，11月聯邦公共債務環比增長1.82%。"
+    },
     {
       "id": "5311864",
       "time": "2026-12-31 01:23:50",
@@ -71134,61 +71189,6 @@
         "MKT News"
       ],
       "text": "A U.S. judge temporarily blocked the Trump administration’s effort to deport Somali refugees."
-    },
-    {
-      "id": "mkt:01a2a3f7-9109-7ccf-864d-da55d8106dc3",
-      "time": "2026-12-24 01:34:00",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "【Finland says it shot down unidentified object near eastern border】Finland’s air force shot down an unidentified object in Finnish airspace near the eastern border on the 23rd, the Finnish Defence Forces said. The object may have been a drone or missile; its type and origin are unknown, and it is unclear whether it carried explosives. It was flying in clouds and difficult to identify visually. Finnish media said it was the first aerial target shot down in Finnish airspace since World War II."
-    },
-    {
-      "id": "mkt:01a2a3f6-6706-7ccf-864d-d436090f8bc4",
-      "time": "2026-12-24 01:32:43",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bearish",
-        "WTI"
-      ],
-      "text": "Libya's National Oil Corp. chairman said the Az Zawiyah-Hamada oil pipeline has reopened and resumed operations."
-    },
-    {
-      "id": "5299295",
-      "time": "2026-12-24 01:32:23",
-      "tags": [
-        "公司"
-      ],
-      "text": "利比亞國家石油公司總裁表示，Az Zawiyah-Hamada輸油管道已重新開放，運營已經恢復。"
-    },
-    {
-      "id": "5299294",
-      "time": "2026-12-24 01:31:10",
-      "tags": [
-        "國際"
-      ],
-      "text": "【芬蘭稱在東部邊境領空擊落一個不明飛行物】芬蘭國防軍23日說，芬蘭空軍當天在芬東部邊境領空擊落一個不明飛行物，該飛行物可能是無人機或導彈。芬蘭國防軍當天釋出的最新通報說，該飛行物於當地時間11時18分進入芬蘭領空，芬蘭空軍戰鬥機隨即升空追蹤，並在芬蘭中部皮赫蒂普達斯市東北約20公里處將其擊落。芬蘭空軍在當天舉行的新聞釋出會上說，該飛行物在雲層中飛行，難以目視辨認。其具體型別和來源尚未查明，也無法確定其是否攜帶爆炸物。芬蘭邊防部門已就此事件涉嫌侵犯芬蘭領土啟動調查，並與俄羅斯邊防部門取得聯絡。芬蘭警方和軍方正在繼續搜尋飛行物殘骸。芬蘭總統斯圖布當天在社交媒體上發文表示，他已就此與芬蘭盟國取得聯絡。“戰爭正在我們周邊發生，其影響也波及芬蘭。”他說，此次事件再次表明芬蘭始終保持警惕並已做好應對準備。據芬蘭媒體報道，這是第二次世界大戰結束以來芬蘭首次在本國領空擊落空中目標。(新華社)"
-    },
-    {
-      "id": "5299293",
-      "time": "2026-12-24 01:30:47",
-      "tags": [
-        "國際"
-      ],
-      "text": "卡達外交部表示，伊朗針對天然氣油輪Al Shamal的行為屬於敵對行為。"
-    },
-    {
-      "id": "5299292",
-      "time": "2026-12-24 01:30:37",
-      "tags": [
-        "國際"
-      ],
-      "text": "烏克蘭外長：俄羅斯在對烏克蘭平民進行一晝夜的持續襲擊後，又襲擊了紅十字國際委員會駐烏克蘭代表團位於基輔市中心的辦公場所。"
     }
   ]
 }
