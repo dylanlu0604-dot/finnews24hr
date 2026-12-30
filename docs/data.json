@@ -1,7 +1,68 @@
 {
-  "updated": "2026-12-30 09:52:36",
+  "updated": "2026-12-30 09:56:21",
   "count": 8059,
   "items": [
+    {
+      "id": "mkt:01a2c4a8-fa41-7dd3-b2ca-0fc5482a9644",
+      "time": "2026-12-30 09:55:37",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China’s Southern Theater Command conducts patrols around Scarborough Shoal】China’s Southern Theater Command said it deployed air and naval forces on Dec. 30 for combat-readiness patrols in the waters and airspace around Huangyan Island, also known as Scarborough Shoal, which Beijing claims as Chinese territory. The command said patrols in the area have been stepped up since December to strengthen control and counter what it called incursions and provocations."
+    },
+    {
+      "id": "5310040",
+      "time": "2026-12-30 09:55:30",
+      "tags": [
+        "市場"
+      ],
+      "text": "網路安全概念持續活躍，天融信5連板，吉大正元、中新賽克、啟明星辰、電科數字、榕基軟體、中安科等多股漲停，三未信安、山石網科、浩瀚深度漲超10%。"
+    },
+    {
+      "id": "mkt:01a2c4a8-370a-7dd3-b2ca-036e480e4c2d",
+      "time": "2026-12-30 09:54:47",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "LME nickel falls 2.00% intraday to $14,350/mt."
+    },
+    {
+      "id": "5310036",
+      "time": "2026-12-30 09:54:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "【威勝資訊與中東合作伙伴簽署合作協議】據威勝資訊訊息，近日，威勝資訊與中東合作伙伴簽署合作協議。雙方將聚焦於智慧電網、智慧水務、智慧城市IOT、AIDC（人工智慧資料中心）四大核心領域，整合技術產品與屬地渠道優勢，攜手開拓中東及新興市場，共同推進區域能源數字化、城市智慧化轉型升級。"
+    },
+    {
+      "id": "mkt:01a2c4a6-530e-7dd3-b2c9-fe12a859d3a9",
+      "time": "2026-12-30 09:52:43",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Poll: Nearly 60% of Americans oppose U.S. airstrikes on Cuba】A Washington Post poll published on the 29th found that 58% of U.S. respondents opposed the U.S. military’s airstrikes on Cuba on the 28th, while 27% supported them and 15% were unsure. Strong opposition stood at 44%, compared with 13% who strongly supported the strikes. Many opponents said Cuba posed no real threat to the United States, the country should not be drawn into another war and President Trump had not justified the operation."
+    },
+    {
+      "id": "5310025",
+      "time": "2026-12-30 09:52:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國人民解放軍南部戰區位中國黃巖島領海領空及周邊區域組織戰備警巡】12月30日，中國人民解放軍南部戰區組織海空兵力位中國黃巖島領海領空及周邊海空域開展戰備警巡。黃巖島是中國固有領土。12月以來，戰區部隊組織海空兵力持續加強黃巖島領海周邊海空域巡邏警戒，進一步強化有關海空域管控力度，有力有效應對各類侵權挑釁行徑，堅決捍衛國家主權安全，堅定維護南海地區和平穩定。  （央視軍事）"
+    },
+    {
+      "id": "5310023",
+      "time": "2026-12-30 09:52:07",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "中證1000指數期貨連續主力合約日內跌1%，現報5767.00點。"
+    },
     {
       "id": "mkt:01a2c4a4-b803-7dd3-b2c9-f67feac26374",
       "time": "2026-12-30 09:50:58",
@@ -70802,74 +70863,6 @@
         "市場"
       ],
       "text": "【菸草概念走高 勁嘉股份漲停】菸草概念走高，勁嘉股份漲停，陝西金葉、恩捷股份、民豐特紙、順灝股份等漲幅居前。"
-    },
-    {
-      "id": "5297809",
-      "time": "2026-12-23 09:56:05",
-      "tags": [
-        "市場"
-      ],
-      "text": "恒生科技指數上漲2%至3,617.11點。"
-    },
-    {
-      "id": "5297808",
-      "time": "2026-12-23 09:55:34",
-      "tags": [
-        "公司"
-      ],
-      "text": "【美團-W港股漲超3%】美團-W港股漲3.73%，報70.85港元。"
-    },
-    {
-      "id": "mkt:01a2a09c-5b92-7ccf-863d-0f2608827348",
-      "time": "2026-12-23 09:55:31",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Macro & Rates",
-        "Treasury Yields",
-        "WTI",
-        "Impact bearish",
-        "DXY",
-        "Impact bullish",
-        "US10Y"
-      ],
-      "text": "【Saudi crude exports hit eight-month high; oil pullback weighs on Canadian dollar】USD/CAD ended a four-session losing streak in Asian trading on Wednesday, holding near 1.4350 as weaker oil pressured the Canadian dollar. WTI fell to around $83.90 a barrel after five straight sessions of gains, as markets absorbed a sharp rebound in Saudi supply in October. Saudi crude exports rose 16.5% MoM to 6.27 mln b/d, an eight-month high, as the East-West pipeline resumed flows and Gulf export terminal shipments increased, Joint Organisations Data Initiative data showed Monday. US crude inventories rose 2.484 mln barrels in the week ended Dec. 18, reversing a 1.432 mln-barrel decline the previous week, according to API data. Inflation concerns tied to energy prices also supported the dollar, lifting Treasury yields and reinforcing expectations of further Fed tightening."
-    },
-    {
-      "id": "5297807",
-      "time": "2026-12-23 09:55:24",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美媒爆料義大利計劃援烏12架“颱風”戰鬥機 意國防部斷然否認併發出警告】多家烏克蘭媒體援引義大利《晚郵報》訊息報道稱，針對有媒體爆料義大利計劃向烏克蘭提供12架“颱風”戰鬥機，義大利國防部予以否認併發出警告。據報道，美國彭博社早些時候爆料稱，義大利最新對烏軍援計劃包括12架“颱風”戰鬥機。意國防部否認了上述報道內容，並拒絕透露更多關於軍援計劃的細節。義大利國防部還強調，關於軍援計劃的資訊屬於機密。機密檔案受明確的國家安保法律條款約束。任何違反這些條款或非法強迫披露機密資訊的行為都可能導致法律訴訟，包括刑事訴訟。 (環球網)"
-    },
-    {
-      "id": "mkt:01a2a09b-2ea8-7ccf-863d-008652d61907",
-      "time": "2026-12-23 09:54:13",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "【ASIC to suspend online services over Christmas and New Year to reduce cyberattack exposure】Australia’s corporate regulator will suspend online registers, portals and transaction services from 5 p.m. local time on Dec. 23 until 9 a.m. on Jan. 4 as a precaution to reduce cyber risks. ASIC said the move follows advice from the Australian Signals Directorate and the government. During the outage, users will be unable to register companies or business names, update company details or file documents electronically. ASIC will not take regulatory action or charge late fees for obligations missed because of the disruption."
-    },
-    {
-      "id": "5297806",
-      "time": "2026-12-23 09:53:18",
-      "tags": [
-        "公司"
-      ],
-      "text": "【夢百合在上海成立大資料科技公司，含AI業務】企查查APP顯示，近日，夢佰和大資料科技（上海）有限公司成立，經營範圍包含：資料處理服務；資料處理和儲存支援服務；人工智慧應用軟體開發；人工智慧行業應用系統整合服務等。企查查股權穿透顯示，該公司由夢百合全資持股。"
-    },
-    {
-      "id": "5297805",
-      "time": "2026-12-23 09:52:39",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "【量子科技概念震盪回升 東信和平4天2板】早盤量子科技概念震盪回升，東信和平4天2板，此前恆寶股份3天2板，楚天龍、安妮股份、電科網安、雄帝科技等衝高。"
     }
   ]
 }

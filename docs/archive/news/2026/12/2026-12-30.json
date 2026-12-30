@@ -1,7 +1,68 @@
 {
   "date": "2026-12-30",
-  "count": 524,
+  "count": 531,
   "items": [
+    {
+      "id": "mkt:01a2c4a8-fa41-7dd3-b2ca-0fc5482a9644",
+      "time": "2026-12-30 09:55:37",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China’s Southern Theater Command conducts patrols around Scarborough Shoal】China’s Southern Theater Command said it deployed air and naval forces on Dec. 30 for combat-readiness patrols in the waters and airspace around Huangyan Island, also known as Scarborough Shoal, which Beijing claims as Chinese territory. The command said patrols in the area have been stepped up since December to strengthen control and counter what it called incursions and provocations."
+    },
+    {
+      "id": "5310040",
+      "time": "2026-12-30 09:55:30",
+      "tags": [
+        "市場"
+      ],
+      "text": "網路安全概念持續活躍，天融信5連板，吉大正元、中新賽克、啟明星辰、電科數字、榕基軟體、中安科等多股漲停，三未信安、山石網科、浩瀚深度漲超10%。"
+    },
+    {
+      "id": "mkt:01a2c4a8-370a-7dd3-b2ca-036e480e4c2d",
+      "time": "2026-12-30 09:54:47",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "LME nickel falls 2.00% intraday to $14,350/mt."
+    },
+    {
+      "id": "5310036",
+      "time": "2026-12-30 09:54:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "【威勝資訊與中東合作伙伴簽署合作協議】據威勝資訊訊息，近日，威勝資訊與中東合作伙伴簽署合作協議。雙方將聚焦於智慧電網、智慧水務、智慧城市IOT、AIDC（人工智慧資料中心）四大核心領域，整合技術產品與屬地渠道優勢，攜手開拓中東及新興市場，共同推進區域能源數字化、城市智慧化轉型升級。"
+    },
+    {
+      "id": "mkt:01a2c4a6-530e-7dd3-b2c9-fe12a859d3a9",
+      "time": "2026-12-30 09:52:43",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Poll: Nearly 60% of Americans oppose U.S. airstrikes on Cuba】A Washington Post poll published on the 29th found that 58% of U.S. respondents opposed the U.S. military’s airstrikes on Cuba on the 28th, while 27% supported them and 15% were unsure. Strong opposition stood at 44%, compared with 13% who strongly supported the strikes. Many opponents said Cuba posed no real threat to the United States, the country should not be drawn into another war and President Trump had not justified the operation."
+    },
+    {
+      "id": "5310025",
+      "time": "2026-12-30 09:52:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國人民解放軍南部戰區位中國黃巖島領海領空及周邊區域組織戰備警巡】12月30日，中國人民解放軍南部戰區組織海空兵力位中國黃巖島領海領空及周邊海空域開展戰備警巡。黃巖島是中國固有領土。12月以來，戰區部隊組織海空兵力持續加強黃巖島領海周邊海空域巡邏警戒，進一步強化有關海空域管控力度，有力有效應對各類侵權挑釁行徑，堅決捍衛國家主權安全，堅定維護南海地區和平穩定。  （央視軍事）"
+    },
+    {
+      "id": "5310023",
+      "time": "2026-12-30 09:52:07",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "中證1000指數期貨連續主力合約日內跌1%，現報5767.00點。"
+    },
     {
       "id": "mkt:01a2c4a4-b803-7dd3-b2c9-f67feac26374",
       "time": "2026-12-30 09:50:58",
