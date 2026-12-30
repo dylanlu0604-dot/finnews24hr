@@ -1,7 +1,50 @@
 {
-  "updated": "2026-12-31 07:43:39",
-  "count": 8072,
+  "updated": "2026-12-31 07:47:16",
+  "count": 8071,
   "items": [
+    {
+      "id": "mkt:01a2c959-51b6-7dd3-b2df-1bc1c1fc2d86",
+      "time": "2026-12-31 07:46:43",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "DXY",
+        "Impact bullish",
+        "US10Y",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "【Barclays sees further Fed tightening as inflation concerns mount】Barclays chief U.S. economist Marc Giannoni said Fed officials appear increasingly concerned about inflation risks, with the latest meeting minutes showing growing unease over the persistence and breadth of price pressures. The Fed is concerned that longer-term inflation is changing business pricing behavior, potentially entrenching high inflation. Barclays expects 25-bp rate hikes in January and March next year, lifting the target range to 4.50%-4.75%."
+    },
+    {
+      "id": "mkt:01a2c958-892a-7dd3-b2df-15738a808549",
+      "time": "2026-12-31 07:45:52",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Anthropic says it repelled cyberattack this week, makes security top priority for new year】Anthropic CEO Dario Amodei said the company will make security its top priority in the new year, stepping up efforts in January after shifting some of its strongest employees into security roles in recent months. The company repelled a cyberattack this week without a breach, but Amodei said avoiding an attack depended partly on luck and that defenses must improve significantly. Anthropic will substantially increase security investment even if that slows model development. Amodei called for an industry-wide race to improve safety and said Anthropic supports legislation tying access to AI research compute to clear security milestones or standards."
+    },
+    {
+      "id": "em:jjsj_zgsj:202612303968401667",
+      "time": "2026-12-31 07:45:07",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【廣東珠海“十五五”期間GDP年均增長目標為6%左右】12月30日，珠海市委副書記、市長吳澤桐在珠海市“十五五”規劃《綱要》新聞釋出會上表示，“十五五”期間，珠海要實現GDP年均增長6%左右的目標，到2030年人均GDP超過中等發達國家水平。珠海將堅持製造業當家、服務業興家，“十五五”末，珠海規上工業總產值突破10000億元，服務業增加值突破4000億元。"
+    },
+    {
+      "id": "5312075",
+      "time": "2026-12-31 07:44:43",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【司法部、國安部就《中華人民共和國反間諜法實施條例》答問】黨中央、國務院高度重視反間諜工作。反間諜工作本質上是反滲透、反顛覆、反竊密鬥爭，是國家安全重要領域。《中華人民共和國反間諜法實施細則》（以下簡稱實施細則）制定於2017年，是《中華人民共和國反間諜法》（以下簡稱反間諜法）的配套行政法規，為保障反間諜法實施發揮了重要作用。2023年修訂的反間諜法對反間諜法律制度作了系統修改，重點包括完善間諜行為定義、加強安全防範、健全調查處置措施、強化保障和監督等。當前，傳統安全和非傳統安全威脅相互交織，各類間諜情報活動的主體更加複雜、領域更加廣泛、手法更加隱蔽。為細化新修訂的反間諜法，適應反間諜鬥爭形勢變化需要，司法部、國家安全部對實施細則進行修訂，起草了《條例（草案）》，按照立法程式提請國務院常務會議審議後公佈施行。（國家安全部）"
+    },
     {
       "id": "5312074",
       "time": "2026-12-31 07:41:49",
@@ -70888,49 +70931,6 @@
         "公司"
       ],
       "text": "【經濟日報金觀平：穩住房地產市場的定盤星】中央經濟工作會議提出，推動房地產發展新模式基礎制度平穩落地，努力穩住房地產市場。最近幾年，我國房地產市場供求關係和交易結構發生重大變化。二手房交易佔比持續超過新房，市場正轉向存量交易為主階段。原有“高負債、高槓杆、高週轉”模式難以為繼，構建房地產發展新模式勢在必行。今年8月28日，住房城鄉建設部等5部門集中出臺8份檔案，內容涉及商品房銷售、房企融資、居民購房貸款等，以專案公司制、主辦銀行制和現房銷售制三項制度為重點，逐步改革完善房地產發展新模式基礎性制度。在房地產開發上，做實專案公司制。房地產專案公司依法行使獨立法人權利，嚴禁企業總部違規抽挪專案公司資金，專案執行更加規範安全。在房地產融資上，推行主辦銀行制。一個專案確定一家銀行或者銀團作為主辦銀行，專案開發、建設、銷售資金全部存入主辦銀行，由主辦銀行提供專案融資服務，滿足專案合理融資需求。在商品房銷售上，推行現房銷售制，購房實現“一手交錢一手交房”“所見即所得”，從根本上防範交付風險。目前，新模式相關制度政策檔案已全部出齊，推行的關鍵在於各地因地制宜出臺實施細則。全國已有4個省份、56個城市出臺有關三項制度的實施細則，預計還會有更多省市出臺過渡政策，細化實施方案，積極推動三項制度平穩落地。"
-    },
-    {
-      "id": "5299500",
-      "time": "2026-12-24 07:46:05",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "基準10年期日本國債期貨早盤下跌0.08點。"
-    },
-    {
-      "id": "5299499",
-      "time": "2026-12-24 07:46:00",
-      "tags": [
-        "市場"
-      ],
-      "text": "日經225指數期貨早盤上漲1.4%。"
-    },
-    {
-      "id": "5299498",
-      "time": "2026-12-24 07:45:44",
-      "tags": [
-        "觀點"
-      ],
-      "text": "【中金工控板塊2027年度展望：看好AI擴產、機器人放量與盈利修復】中金工控板塊2027年度展望指出，工控結構性機會清晰：AI產業鏈擴產貢獻確定性增量、成本回落支撐盈利修復、具身智慧量產提供向上彈性，行業有望迎來需求結構改善+毛利率逐季修復的雙重向上。持續看好AI鏈及伺服/PLC敞口相對較大的工控企業。"
-    },
-    {
-      "id": "5299497",
-      "time": "2026-12-24 07:44:44",
-      "tags": [
-        "公司",
-        "市場",
-        "觀點"
-      ],
-      "text": "【中金品牌服裝行業2027年度展望：看好供給收縮為中國運動服飾龍頭企業帶來的機會】中金髮布紡織服裝珠寶2027年度展望，品牌服裝行業，看好供給收縮為中國運動服飾龍頭企業帶來的機會，同時建議關注中高階男女裝品牌持續的產品創新。紡織製造行業，2027年龍頭企業預計延續利潤率修復趨勢，其中生產品類多元的公司有望表現出色。黃金珠寶內地基數壓力逐步緩解，關注板塊基本面和估值修復，設計特色突出的公司有望繼續跑贏行業。"
-    },
-    {
-      "id": "5299496",
-      "time": "2026-12-24 07:44:29",
-      "tags": [
-        "公司"
-      ],
-      "text": "【挖金客：簽訂AI電影《狄仁傑之持械入唐》片單合作協議，專案總投資不低於1500萬元】挖金客公告，公司近日與張漢生、華誼兄弟電影有限公司就《狄仁傑之持械入唐》（暫定名）專案簽訂《片單合作協議》，該專案根據《狄仁傑》影視系列IP改編創作，製作AI電影，專案總計投資不低於1500萬元且不超過2000萬元。本次協議僅約定各方合作意向及初步商洽結果，公司尚未確定具體投入金額、收益分配等核心條款，後續以另行簽訂的正式協議為準。公司負責OTT大屏、運營商渠道、社媒及出海分發和商業化對接，提供AI工具、算力等。"
     }
   ]
 }

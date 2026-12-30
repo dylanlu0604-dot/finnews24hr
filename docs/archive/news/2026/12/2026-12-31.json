@@ -1,7 +1,50 @@
 {
   "date": "2026-12-31",
-  "count": 370,
+  "count": 374,
   "items": [
+    {
+      "id": "mkt:01a2c959-51b6-7dd3-b2df-1bc1c1fc2d86",
+      "time": "2026-12-31 07:46:43",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)",
+        "DXY",
+        "Impact bullish",
+        "US10Y",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "【Barclays sees further Fed tightening as inflation concerns mount】Barclays chief U.S. economist Marc Giannoni said Fed officials appear increasingly concerned about inflation risks, with the latest meeting minutes showing growing unease over the persistence and breadth of price pressures. The Fed is concerned that longer-term inflation is changing business pricing behavior, potentially entrenching high inflation. Barclays expects 25-bp rate hikes in January and March next year, lifting the target range to 4.50%-4.75%."
+    },
+    {
+      "id": "mkt:01a2c958-892a-7dd3-b2df-15738a808549",
+      "time": "2026-12-31 07:45:52",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Anthropic says it repelled cyberattack this week, makes security top priority for new year】Anthropic CEO Dario Amodei said the company will make security its top priority in the new year, stepping up efforts in January after shifting some of its strongest employees into security roles in recent months. The company repelled a cyberattack this week without a breach, but Amodei said avoiding an attack depended partly on luck and that defenses must improve significantly. Anthropic will substantially increase security investment even if that slows model development. Amodei called for an industry-wide race to improve safety and said Anthropic supports legislation tying access to AI research compute to clear security milestones or standards."
+    },
+    {
+      "id": "em:jjsj_zgsj:202612303968401667",
+      "time": "2026-12-31 07:45:07",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【廣東珠海“十五五”期間GDP年均增長目標為6%左右】12月30日，珠海市委副書記、市長吳澤桐在珠海市“十五五”規劃《綱要》新聞釋出會上表示，“十五五”期間，珠海要實現GDP年均增長6%左右的目標，到2030年人均GDP超過中等發達國家水平。珠海將堅持製造業當家、服務業興家，“十五五”末，珠海規上工業總產值突破10000億元，服務業增加值突破4000億元。"
+    },
+    {
+      "id": "5312075",
+      "time": "2026-12-31 07:44:43",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【司法部、國安部就《中華人民共和國反間諜法實施條例》答問】黨中央、國務院高度重視反間諜工作。反間諜工作本質上是反滲透、反顛覆、反竊密鬥爭，是國家安全重要領域。《中華人民共和國反間諜法實施細則》（以下簡稱實施細則）制定於2017年，是《中華人民共和國反間諜法》（以下簡稱反間諜法）的配套行政法規，為保障反間諜法實施發揮了重要作用。2023年修訂的反間諜法對反間諜法律制度作了系統修改，重點包括完善間諜行為定義、加強安全防範、健全調查處置措施、強化保障和監督等。當前，傳統安全和非傳統安全威脅相互交織，各類間諜情報活動的主體更加複雜、領域更加廣泛、手法更加隱蔽。為細化新修訂的反間諜法，適應反間諜鬥爭形勢變化需要，司法部、國家安全部對實施細則進行修訂，起草了《條例（草案）》，按照立法程式提請國務院常務會議審議後公佈施行。（國家安全部）"
+    },
     {
       "id": "5312074",
       "time": "2026-12-31 07:41:49",
