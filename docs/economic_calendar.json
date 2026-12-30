@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 02:01:17",
+  "updated": "2026-12-31 06:47:20",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
@@ -5947,8 +5947,8 @@
               "importance": 1,
               "previous": "127",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "127",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179865",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -6005,8 +6005,8 @@
               "importance": 2,
               "previous": "477",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "477",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179866",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -6063,8 +6063,8 @@
               "importance": 1,
               "previous": "614",
               "forecast": "--",
-              "actual": "--",
-              "actual_released": false,
+              "actual": "614",
+              "actual_released": true,
               "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179864",
               "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
               "history": [
@@ -26221,8 +26221,8 @@
       "importance": 1,
       "previous": "127",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "127",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179865",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -26279,8 +26279,8 @@
       "importance": 2,
       "previous": "477",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "477",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179866",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
@@ -26337,8 +26337,8 @@
       "importance": 1,
       "previous": "614",
       "forecast": "--",
-      "actual": "--",
-      "actual_released": false,
+      "actual": "614",
+      "actual_released": true,
       "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1179864",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
       "history": [
