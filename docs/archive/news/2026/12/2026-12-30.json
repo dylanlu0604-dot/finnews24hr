@@ -1,7 +1,89 @@
 {
   "date": "2026-12-30",
-  "count": 636,
+  "count": 644,
   "items": [
+    {
+      "id": "5310276",
+      "time": "2026-12-30 10:44:03",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "中證1000指數期貨連續主力合約日內跌2%，現報5709.00點。"
+    },
+    {
+      "id": "mkt:01a2c4d4-a13f-7dd3-b2cb-05210a359569",
+      "time": "2026-12-30 10:43:18",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution",
+        "Chip Wars",
+        "ORCL.N",
+        "Impact mixed",
+        "AVGO.O"
+      ],
+      "text": "【Oracle arranges up to $15.7 bln in borrowing to buy OpenAI’s Jalapeño chips】Oracle has arranged to borrow nearly $16 bln to buy OpenAI-designed data center chips, The Information reported, citing two people familiar with the matter. The financing, provided by Broadcom, OpenAI’s partner in AI chip development, marks OpenAI’s first use of this type of arrangement. Broadcom and Oracle disclosed in regulatory filings that the loan could total up to $15.7 bln, drawable in tranches over several years. Neither company specified which chips the funds would buy."
+    },
+    {
+      "id": "mkt:01a2c4d4-6153-7dd3-b2ca-fa260c7195df",
+      "time": "2026-12-30 10:43:02",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "ORCL.N",
+        "AVGO.O"
+      ],
+      "text": "The Information reported that Oracle (ORCL) is borrowing from Broadcom (AVGO), an OpenAI partner in developing its Jalapeño AI chip."
+    },
+    {
+      "id": "5310272",
+      "time": "2026-12-30 10:42:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "【12月全國降水量為1961年以來歷史同期最多 氣溫略偏低】中國氣象局最新發布的12月全國天氣氣候特徵顯示，12月全國平均降水量27.3毫米，較常年同期偏多1.5倍，為1961年以來歷史同期最多；全國平均氣溫-2.9℃，較常年同期略偏低0.1℃，呈“北冷南暖”、冷暖起伏大的特點。12月，全國及江蘇、浙江、安徽等11個省（區）降水量均為1961年以來歷史同期最多，318個國家級氣象站日降水量突破12月或冬季極值。12至15日和17至19日，中東部連續出現大範圍低溫雨雪冰凍天氣，河南、湖北、安徽、浙江等地累計降雪量大，部分地區出現凍雨。月內3次明顯冷空氣過程影響我國，較常年同期偏少。5至9日強寒潮影響下，中東部出現大範圍雨雪降溫，24個國家級氣象站連續降溫幅度達到極端事件監測標準。（央視新聞）"
+    },
+    {
+      "id": "5310270",
+      "time": "2026-12-30 10:42:39",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【古巴駐華大使：古巴將堅定捍衛國家主權】古巴駐華大使白詩德29日在北京就美國對古巴發動打擊舉行新聞釋出會。白詩德表示，美國對古巴發動的襲擊是無理的侵略行徑，古方將堅定捍衛國家主權，同時採取審慎負責任態度防止事態升級。白詩德表示，為扼殺古巴經濟，美國長期以來對古巴實施嚴密的封鎖打壓，導致了古巴大範圍的物資匱乏。美方此次行徑公然違反國際法和《聯合國憲章》，也違反了拉美和加勒比國家共同體成員國領導人於2014年1月在哈瓦那透過並簽署的《宣佈拉美和加勒比為和平區的公告》。白詩德說，古巴不接受任何建立在脅迫、施壓和威脅基礎之上的談判。他表示，古巴是熱愛和平的國家，不會成為美國或任何國家的威脅。古巴宣佈與美國斷絕外交關係，是基於美方無理攻擊所作出的主權決定，並非意味著兩國民間斷絕來往。“古巴奉行全民防衛理念，古巴人民有著豐富的鬥爭經驗和堅定捍衛領土的決心。”白詩德強調，古方反對任何形式的封鎖脅迫，反對叢林法則，將繼續堅定捍衛國家主權。(新華社)"
+    },
+    {
+      "id": "mkt:01a2c4d3-d84b-7dd3-b2ca-f30435d844d9",
+      "time": "2026-12-30 10:42:27",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution",
+        "ORCL.N",
+        "Impact bearish"
+      ],
+      "text": "Oracle (ORCL.N) is borrowing up to $16 billion to buy OpenAI’s Jalapeño chips, The Information reports."
+    },
+    {
+      "id": "5310264",
+      "time": "2026-12-30 10:42:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "訊息人士稱，甲骨文的貸款來自博通，後者是 OpenAI 開發人工智慧晶片“Jalapeño”的合作伙伴。"
+    },
+    {
+      "id": "5310257",
+      "time": "2026-12-30 10:41:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "【中國氣象局啟動重大氣象災害四級應急響應】中央氣象臺釋出寒潮藍色預警。經綜合研判和應急會商，中國氣象局於30日9時啟動重大氣象災害（寒潮、大風）四級應急響應。受強冷空氣影響，預計12月30日至2027年1月2日，我國中東部大部氣溫普遍下降6℃至8℃，西北地區東部、華北西部和北部、內蒙古、東北地區、黃淮東部等地下降8℃至12℃，內蒙古中東部、黑龍江、吉林東部等地部分地區下降12℃至14℃，局地降溫16℃以上；江淮、江南、西南地區東南部等地部分地區下降8℃至10℃，局地降溫12℃以上。上述北方部分地區並伴有4至6級風，陣風7至8級，內蒙古中部、華北北部等地局地陣風8至9級；東部和南部海域有7至8級風，陣風9至10級。氣象專家提醒，本輪寒潮過程移動速度快、影響範圍廣，中東部地區降溫顯著，注意防範心腦血管疾病、呼吸道感染等。（新華社）"
+    },
     {
       "id": "5310249",
       "time": "2026-12-30 10:40:19",
