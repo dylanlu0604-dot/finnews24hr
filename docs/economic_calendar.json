@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-30 17:02:14",
+  "updated": "2026-12-30 17:06:05",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
-  "count": 348,
+  "count": 349,
   "history_summary": {
     "cached": 348,
-    "fetched": 0,
+    "fetched": 1,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -18,7 +18,7 @@
       "interval": "this_week",
       "label": "本週",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-      "count": 128,
+      "count": 129,
       "dates": [
         {
           "date": "2026-12-27",
@@ -2678,7 +2678,7 @@
         },
         {
           "date": "2026-12-30",
-          "count": 52,
+          "count": 53,
           "events": [
             {
               "id": "capital:1190695",
@@ -4477,6 +4477,64 @@
               ],
               "history_status": "cached",
               "history_checked_at": "2026-12-20 02:08:43"
+            },
+            {
+              "id": "capital:1198599",
+              "fid": "1198599",
+              "interval": "this_week",
+              "date": "2026-12-30",
+              "time": "17:00",
+              "datetime": "2026-12-30 17:00:00",
+              "display_time": "12/30 17:00",
+              "country": "西班牙",
+              "title": "西班牙10月經常帳(億歐元)",
+              "importance": 1,
+              "previous": "29.2",
+              "forecast": "--",
+              "actual": "11.5",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1198599",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "11/30",
+                  "actual": "29.2",
+                  "forecast": "-",
+                  "previous": "50.5"
+                },
+                {
+                  "date": "10/30",
+                  "actual": "50.5",
+                  "forecast": "-",
+                  "previous": "59.1"
+                },
+                {
+                  "date": "09/30",
+                  "actual": "59.1",
+                  "forecast": "-",
+                  "previous": "24.1"
+                },
+                {
+                  "date": "08/31",
+                  "actual": "24.1",
+                  "forecast": "-",
+                  "previous": "18.4"
+                },
+                {
+                  "date": "07/31",
+                  "actual": "18.4",
+                  "forecast": "-",
+                  "previous": "18.8"
+                },
+                {
+                  "date": "06/30",
+                  "actual": "18.8",
+                  "forecast": "-",
+                  "previous": "46.1"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2026-12-30 17:06:03"
             },
             {
               "id": "capital:1198508",
@@ -24699,6 +24757,64 @@
       ],
       "history_status": "cached",
       "history_checked_at": "2026-12-20 02:08:43"
+    },
+    {
+      "id": "capital:1198599",
+      "fid": "1198599",
+      "interval": "this_week",
+      "date": "2026-12-30",
+      "time": "17:00",
+      "datetime": "2026-12-30 17:00:00",
+      "display_time": "12/30 17:00",
+      "country": "西班牙",
+      "title": "西班牙10月經常帳(億歐元)",
+      "importance": 1,
+      "previous": "29.2",
+      "forecast": "--",
+      "actual": "11.5",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1198599",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "11/30",
+          "actual": "29.2",
+          "forecast": "-",
+          "previous": "50.5"
+        },
+        {
+          "date": "10/30",
+          "actual": "50.5",
+          "forecast": "-",
+          "previous": "59.1"
+        },
+        {
+          "date": "09/30",
+          "actual": "59.1",
+          "forecast": "-",
+          "previous": "24.1"
+        },
+        {
+          "date": "08/31",
+          "actual": "24.1",
+          "forecast": "-",
+          "previous": "18.4"
+        },
+        {
+          "date": "07/31",
+          "actual": "18.4",
+          "forecast": "-",
+          "previous": "18.8"
+        },
+        {
+          "date": "06/30",
+          "actual": "18.8",
+          "forecast": "-",
+          "previous": "46.1"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2026-12-30 17:06:03"
     },
     {
       "id": "capital:1198508",
