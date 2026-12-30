@@ -1,7 +1,65 @@
 {
-  "updated": "2026-12-31 01:49:42",
-  "count": 8090,
+  "updated": "2026-12-31 01:53:33",
+  "count": 8094,
   "items": [
+    {
+      "id": "mkt:01a2c815-2c62-7dd3-b2db-573fc2cc1c7c",
+      "time": "2026-12-31 01:52:40",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)",
+        "Nasdaq100",
+        "Impact bearish",
+        "Dow",
+        "S&P500"
+      ],
+      "text": "The Nasdaq Composite extended losses to 1%, while the Dow fell 0.9% and the S&P 500 dropped 0.88%."
+    },
+    {
+      "id": "5311874",
+      "time": "2026-12-31 01:51:39",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "納指跌1.00%，現報24686.892點；道指跌0.86%，現報50019.660點；標普500指數跌0.85%，現報7330.230點。"
+    },
+    {
+      "id": "5311873",
+      "time": "2026-12-31 01:51:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "LME期銅收漲86美元，報12005美元/噸。LME期鋁收跌44美元，報2506美元/噸。LME期鋅收跌24美元，報3599美元/噸。"
+    },
+    {
+      "id": "mkt:01a2c812-c80c-7dd3-b2db-4ed80db31038",
+      "time": "2026-12-31 01:50:03",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "The U.S. oil rig count for the week ended Jan. 1 is due in 10 minutes."
+    },
+    {
+      "id": "mkt:01a2c812-0ddb-7dd3-b2db-477aa15a7d68",
+      "time": "2026-12-31 01:49:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The FAA reported 30- to 60-minute flight delays at San Francisco International Airport due to staffing shortages."
+    },
+    {
+      "id": "5311872",
+      "time": "2026-12-31 01:49:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2026年全球超4400名難民和移民海上遇難或失蹤】聯合國難民署12月30日釋出資料顯示，儘管2026年部分海上移民路線抵達人數有所下降，但海上死亡和失蹤人數在一些地區不降反升。今年全球六條主要海上路線至少有4400名難民和移民遇難或失蹤，平均每週近90人。（央視新聞）"
+    },
     {
       "id": "5311871",
       "time": "2026-12-31 01:45:41",
@@ -71050,27 +71108,6 @@
         "其他"
       ],
       "text": "穆迪將新思科技評級上調至A3，展望穩定。"
-    },
-    {
-      "id": "5299304",
-      "time": "2026-12-24 01:51:19",
-      "tags": [
-        "其他",
-        "焦點"
-      ],
-      "text": "【烏拉圭宣佈明年1月1日起對中國公民實施免籤政策】當地時間12月22日，烏拉圭政府釋出行政決定，宣佈自2027年1月1日起，對持有含有晶片的普通護照、以旅遊或商務為目的短期赴烏的中國公民實施免籤政策。根據該決定，符合免籤條件的中國公民可經五個指定口岸入境，最長停留期限為90天，並可申請延長90天。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a2a406-4977-7ccf-864e-357d98760920",
-      "time": "2026-12-24 01:50:04",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Commodities",
-        "Energy",
-        "WTI"
-      ],
-      "text": "U.S. oil rig count for the week ended Dec. 25 due in 10 minutes."
     }
   ]
 }
