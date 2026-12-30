@@ -1,7 +1,62 @@
 {
   "date": "2026-12-31",
-  "count": 338,
+  "count": 344,
   "items": [
+    {
+      "id": "mkt:01a2c944-bb6d-7dd3-b2de-fa575662ac8d",
+      "time": "2026-12-31 07:24:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. official: Attacking some weaker cryptographic systems requires 'quite limited' resources】U.S. government use of vulnerable systems is not widespread because they have been barred under U.S. national security standards for years, a U.S. official said, following Wednesday's NSA guidance urging companies to accelerate migration to post-quantum cryptography. The government is concerned such systems remain in use across critical infrastructure and said owners and operators need to act urgently. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography should be addressed immediately, the official said, adding that attacks on these methods require 'quite limited' resources. Risks to elliptic-curve cryptography warrant attention but are less urgent. The call for immediate upgrades reflects the seriousness of the issue, a senior U.S. official said. Multiple U.S. agencies under the Trump administration are highly coordinated on the risks AI poses to cryptography, another senior official said."
+    },
+    {
+      "id": "mkt:01a2c944-9568-7dd3-b2de-f39f2e271303",
+      "time": "2026-12-31 07:24:04",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Brent",
+        "Impact bearish",
+        "WTI"
+      ],
+      "text": "Saudi Arabia says the threat to Riyadh has passed."
+    },
+    {
+      "id": "mkt:01a2c944-90f7-7dd3-b2de-ead1bd8d246c",
+      "time": "2026-12-31 07:24:03",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "Al Arabiya TV, citing a source, reports that Houthi forces fired a ballistic missile from the Riyashiyah area in southwestern Yemen’s al-Bayda province."
+    },
+    {
+      "id": "5312049",
+      "time": "2026-12-31 07:23:40",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【哥瑞利12月31日起招股，發售價每股66.13-77.63港元】哥瑞利公告，公司擬全球發售674.2萬股H股(視乎超額配股權行使與否而定)，其中，香港公開發售中初步提呈發售33.71萬股H股(可予重新分配)，佔全球發售項下初步可供認購發售股份總數約5%；國際發售中初步提呈發售640.49萬股H股(可予重新分配且視乎超額配股權行使與否而定)，佔全球發售項下初步可供認購發售股份總數約95%；2026年12月31日至2027年1月6日招股，預期定價日為2027年1月7日；發售價將為每股發售股份66.13港元-77.63港元，每手買賣單位將為50股，國泰君安國際為獨家保薦人；預期H股將於2027年1月11日開始於聯交所買賣。"
+    },
+    {
+      "id": "5312048",
+      "time": "2026-12-31 07:22:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以軍在敘南部開展軍事行動致一人死亡 】據敘利亞國家電視臺12月30日晚報道，以色列軍隊當晚在敘南部德拉省阿比丁村開展軍事行動，造成一人死亡、數人受傷，另有兩人被以軍帶走。據敘利亞國家通訊社報道，以軍出動一支由9輛軍車組成的車隊，突入位於德拉省西部的瑪麗亞村和阿比丁村。以軍在阿比丁村開展入戶搜查行動，並向村內和外圍地區開火。"
+    },
+    {
+      "id": "5312047",
+      "time": "2026-12-31 07:21:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "【人民日報頭版：百年變局中，塑造對外開放新格局（穩中求進，做好2027年經濟工作）】文章稱，面對世界變亂交織帶來的多重挑戰，中國將繼續積極擴大高水平自主開放，以自身開放推動世界共同開放，增強安全韌性，不斷為世界經濟增長和國際經貿合作注入穩定性和確定性。中央財辦有關負責同志表示，堅持自主推動，要積極擴大高水平自主開放，以自身開放推動世界共同開放，更好將我國產業競爭優勢轉化為國際規則優勢，引領塑造國際經貿合作新格局。中央財辦有關負責同志表示，要推進全球經濟金融治理改革，參與和引領數智經濟、綠色發展等領域規則制定，擴大經貿“朋友圈”，有效應對國際經貿摩擦。 要深入實施貿易投資一體化戰略，內外聯動、互促共進，最佳化全球產業分工合作，健全海外綜合服務體系，推動構建全球產業鏈供應鏈合作伙伴網路。"
+    },
     {
       "id": "5312046",
       "time": "2026-12-31 07:19:16",
