@@ -1,7 +1,27 @@
 {
   "date": "2026-12-31",
-  "count": 301,
+  "count": 303,
   "items": [
+    {
+      "id": "5312023",
+      "time": "2026-12-31 06:52:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國中情局近期評估認為古巴無人機無法抵達美國本土】三名訊息人士稱，美國中央情報局近期的評估發現，古巴的無人機無法飛抵美國本土，且古巴政府內部一些人士對發展遠端無人機能力持謹慎態度。"
+    },
+    {
+      "id": "mkt:01a2c926-ef08-7dd3-b2de-96fd941dc928",
+      "time": "2026-12-31 06:51:41",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Yemen’s Houthi movement called for the immediate evacuation of Riyadh’s Majdoul Tower, urging staff and civilians inside or nearby to leave, and said the building had become a legitimate target. It said the move was in response to what it called Saudi “massacres” of Yemenis and attacks on civilian infrastructure."
+    },
     {
       "id": "5312022",
       "time": "2026-12-31 06:50:30",
