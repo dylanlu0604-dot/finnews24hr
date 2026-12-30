@@ -1,7 +1,44 @@
 {
-  "updated": "2026-12-31 06:47:13",
-  "count": 8057,
+  "updated": "2026-12-31 06:50:57",
+  "count": 8059,
   "items": [
+    {
+      "id": "5312022",
+      "time": "2026-12-31 06:50:30",
+      "tags": [
+        "其他"
+      ],
+      "text": "胡塞武裝：此舉是對沙特方面針對其民眾的屠殺以及襲擊工廠、學校、住宅、港口等民用設施的回應。"
+    },
+    {
+      "id": "5312021",
+      "time": "2026-12-31 06:50:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "胡塞武裝：要求立即疏散沙特首都利雅得的Al-Majdol商業大廈，敦促該建築內及附近的所有員工和民眾立即撤離，該建築已成為武裝部隊的合法目標。"
+    },
+    {
+      "id": "mkt:01a2c924-fbcd-7dd3-b2de-89043db0d69d",
+      "time": "2026-12-31 06:49:33",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "People familiar with the matter said Trump’s senior national security advisers met Wednesday at Mar-a-Lago in Florida to discuss next steps on Iran, including possible military action. Cuba may also have been on the agenda. Trump previously suggested Iran may have supplied drones to Cuba."
+    },
+    {
+      "id": "5312020",
+      "time": "2026-12-31 06:48:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "【聯合國秘書長古特雷斯告別紐約聯合國總部】即將於12月31日卸任的聯合國秘書長古特雷斯30日在紐約聯合國總部發表簡短講話，隨後離開。古特雷斯說，31日他將在葡萄牙首都里斯本履職。（央視新聞）"
+    },
     {
       "id": "5312019",
       "time": "2026-12-31 06:45:24",
@@ -70753,23 +70790,6 @@
         "Europe & UK"
       ],
       "text": "【Poland to expand border drone detection system】Poland plans to extend drone detection coverage to all border sections adjoining Russia, Belarus and Ukraine by the end of 2027, Interior and Administration Minister Marcin Kierwiński said on the Polish-Belarusian border on the 23rd. The 200 million zloty project will install equipment on 26 border guard towers to detect drones and other low-flying objects."
-    },
-    {
-      "id": "5299448",
-      "time": "2026-12-24 06:49:29",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "【韓國央行工會宣佈與政府“全面開戰” 上千員工集會抗議搬遷】據報道，韓國政府23日公佈第二次公共機構地方遷移計劃，決定將首都圈340家納入搬遷評估範圍機構中的174家遷往地方，其中包括韓國銀行。韓國銀行工會當天發表宣告，批評政府的搬遷決定缺乏明確的原則和標準，並宣佈與政府“全面開戰”。23日晚，韓國銀行上千名員工在位於首爾的韓國銀行貨幣博物館前舉行抗議集會，兩名工會幹部現場剃髮，隨後抗議人員向青瓦臺方向行進，要求政府撤回搬遷決定、保障央行獨立性。（環球時報）"
-    },
-    {
-      "id": "5299447",
-      "time": "2026-12-24 06:48:17",
-      "tags": [
-        "國際"
-      ],
-      "text": "【Citadel Securities就美國SEC廢除交易穿透規則提出挑戰】Citadel Securities正在挑戰華爾街監管機構廢除一項旨在保證股票交易以最佳公開報價執行的規則的決定。這家做市商周三向美國聯邦上訴法院提交請願書，要求審查證券交易委員會（SEC）12月18日廢除所謂“交易穿透規則（trade-through rule）”的決定。SEC的兩名委員表示，該要求導致了過度複雜且碎片化的交易執行市場。"
     }
   ]
 }

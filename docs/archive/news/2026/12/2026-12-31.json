@@ -1,7 +1,44 @@
 {
   "date": "2026-12-31",
-  "count": 297,
+  "count": 301,
   "items": [
+    {
+      "id": "5312022",
+      "time": "2026-12-31 06:50:30",
+      "tags": [
+        "其他"
+      ],
+      "text": "胡塞武裝：此舉是對沙特方面針對其民眾的屠殺以及襲擊工廠、學校、住宅、港口等民用設施的回應。"
+    },
+    {
+      "id": "5312021",
+      "time": "2026-12-31 06:50:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "胡塞武裝：要求立即疏散沙特首都利雅得的Al-Majdol商業大廈，敦促該建築內及附近的所有員工和民眾立即撤離，該建築已成為武裝部隊的合法目標。"
+    },
+    {
+      "id": "mkt:01a2c924-fbcd-7dd3-b2de-89043db0d69d",
+      "time": "2026-12-31 06:49:33",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "People familiar with the matter said Trump’s senior national security advisers met Wednesday at Mar-a-Lago in Florida to discuss next steps on Iran, including possible military action. Cuba may also have been on the agenda. Trump previously suggested Iran may have supplied drones to Cuba."
+    },
+    {
+      "id": "5312020",
+      "time": "2026-12-31 06:48:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "【聯合國秘書長古特雷斯告別紐約聯合國總部】即將於12月31日卸任的聯合國秘書長古特雷斯30日在紐約聯合國總部發表簡短講話，隨後離開。古特雷斯說，31日他將在葡萄牙首都里斯本履職。（央視新聞）"
+    },
     {
       "id": "5312019",
       "time": "2026-12-31 06:45:24",
