@@ -1,7 +1,32 @@
 {
-  "updated": "2026-12-31 01:11:03",
-  "count": 8120,
+  "updated": "2026-12-31 01:14:49",
+  "count": 8118,
   "items": [
+    {
+      "id": "mkt:01a2c7ef-dcf3-7dd3-b2db-0bc0cb9d5cdf",
+      "time": "2026-12-31 01:11:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Cuba's UN ambassador denies talks with U.S.】Cuba's ambassador to the United Nations, Ernesto Soberón Guzmán, denied any negotiations with the United States on Dec. 30, saying Havana would not negotiate under pressure. His remarks directly countered President Donald Trump's claim that Secretary of State Marco Rubio was speaking with Cuban officials."
+    },
+    {
+      "id": "mkt:01a2c7ef-21d1-7dd3-b2db-0493c4b71a3e",
+      "time": "2026-12-31 01:11:07",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "Ukrainian President Zelenskiy said continued Russian attacks on energy infrastructure had caused widespread power outages again in northern, eastern and central Ukraine. He said Putin’s aim was to inflict suffering on Ukraine and its people, and that the war would last longer unless Russia’s actions were condemned internationally, particularly by the United States."
+    },
+    {
+      "id": "5311862",
+      "time": "2026-12-31 01:10:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "【古巴常駐聯合國代表否認古方與美國存在任何談判】當地時間12月30日，古巴常駐聯合國代表索韋龍·古斯曼明確否認與美國存在任何談判。索韋龍·古斯曼還表示，古巴不會在壓力下談判。有分析認為，索韋龍·古斯曼的表態直接回應了美國總統特朗普關於美國務卿魯比奧“正在與古巴官員對話”的說法。（央視新聞）"
+    },
     {
       "id": "mkt:01a2c7ee-203c-7dd3-b2da-fda2ac9901d8",
       "time": "2026-12-31 01:10:01",
@@ -71300,48 +71325,6 @@
         "國際"
       ],
       "text": "David O'Neil可能將美國眾議院法律辦公室的規模擴大一倍以上。"
-    },
-    {
-      "id": "5299278",
-      "time": "2026-12-24 01:14:38",
-      "tags": [
-        "其他"
-      ],
-      "text": "加拿大公共僱員工會：加拿大北方航空協議將飛行信貸費率恢復至最低工資的約三倍。"
-    },
-    {
-      "id": "5299277",
-      "time": "2026-12-24 01:14:29",
-      "tags": [
-        "公司",
-        "焦點",
-        "國際"
-      ],
-      "text": "美國參議員布盧門撒爾致信Meta、谷歌、OpenAI和SpaceXSI的執行長，警告不要對舉報人進行報復。"
-    },
-    {
-      "id": "5299276",
-      "time": "2026-12-24 01:14:20",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗革命衛隊稱，四艘參與未經授權石油轉運的油輪週三在霍爾木茲海峽附近觸雷起火。"
-    },
-    {
-      "id": "5299275",
-      "time": "2026-12-24 01:14:03",
-      "tags": [
-        "其他"
-      ],
-      "text": "伊拉克石油部負責天然氣事務的副部長在伊拉克電視臺就石油出口問題發表評論時表示，針對伊拉克港口油輪的襲擊影響了石油收入。伊拉克11月原油出口量為每日380萬桶。"
-    },
-    {
-      "id": "5299274",
-      "time": "2026-12-24 01:13:34",
-      "tags": [
-        "其他"
-      ],
-      "text": "加拿大公共僱員工會(CUPE)：加拿大北方航空乘務員批准新合同，首年平均工資漲幅達30%。"
     }
   ]
 }
