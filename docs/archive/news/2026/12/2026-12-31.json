@@ -1,7 +1,23 @@
 {
   "date": "2026-12-31",
-  "count": 74,
+  "count": 76,
   "items": [
+    {
+      "id": "mkt:01a2c7e8-9e59-7dd3-b2da-f113333160e5",
+      "time": "2026-12-31 01:04:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. intelligence assessment says Cuba's regime remains firmly entrenched, CNN reports."
+    },
+    {
+      "id": "5311861",
+      "time": "2026-12-31 01:03:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：美國情報評估認為，古巴政權仍然根深蒂固。"
+    },
     {
       "id": "5311860",
       "time": "2026-12-31 01:02:13",
