@@ -1,7 +1,34 @@
 {
   "date": "2026-12-31",
-  "count": 63,
+  "count": 66,
   "items": [
+    {
+      "id": "mkt:01a2c7e2-584a-7dd3-b2da-e9e96b2d8da6",
+      "time": "2026-12-31 00:57:09",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Poland’s president appointed Jarosław Kujawski to the central bank’s MPC."
+    },
+    {
+      "id": "mkt:01a2c7e2-2997-7dd3-b2da-e7d65832c933",
+      "time": "2026-12-31 00:56:56",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Cuba's ambassador to the United Nations: No Cuban leader is considering exile."
+    },
+    {
+      "id": "5311852",
+      "time": "2026-12-31 00:56:47",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "波蘭總統發言人表示，波蘭總統任命雅羅斯瓦夫·庫亞夫斯基為央行貨幣政策委員會成員。"
+    },
     {
       "id": "mkt:01a2c7e0-5c88-7dd3-b2da-d8bf4c202a31",
       "time": "2026-12-31 00:54:59",
