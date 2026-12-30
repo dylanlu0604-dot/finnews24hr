@@ -1,7 +1,35 @@
 {
   "date": "2026-12-31",
-  "count": 80,
+  "count": 83,
   "items": [
+    {
+      "id": "mkt:01a2c7f7-77d3-7dd3-b2db-1854236b8f09",
+      "time": "2026-12-31 01:20:13",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Yemen’s government forces said they shelled Houthi positions and gathering points on the southern front in Marib province, Al Jazeera reported."
+    },
+    {
+      "id": "mkt:01a2c7f7-0325-7dd3-b2db-1322a632bb2d",
+      "time": "2026-12-31 01:19:43",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Tesla",
+        "Market Themes",
+        "Magnificent 7"
+      ],
+      "text": "Musk: Tesla is to other cars what a smartphone is to a flip phone."
+    },
+    {
+      "id": "5311863",
+      "time": "2026-12-31 01:18:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "【AI資料中心開始“自帶電力” NRG斥資32億美元在得州建天然氣電廠】隨著AI資料中心用電需求激增，美國能源企業正加大天然氣發電投資。美國能源巨頭NRG Energy當地時間週三宣佈，將斥資32億美元，在得克薩斯州建設一座大型天然氣發電廠，為一家全球雲端計算及AI巨頭提供電力，雙方簽署了一份為期15年的供電協議。據悉，該專案將建設一座裝機容量為1.2吉瓦(GW)的天然氣發電廠，為客戶提供約1吉瓦的電力，剩餘200兆瓦則可接入得州電網運營商ERCOT的電力系統。"
+    },
     {
       "id": "mkt:01a2c7ef-dcf3-7dd3-b2db-0bc0cb9d5cdf",
       "time": "2026-12-31 01:11:54",
