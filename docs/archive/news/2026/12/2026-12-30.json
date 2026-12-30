@@ -1,7 +1,78 @@
 {
   "date": "2026-12-30",
-  "count": 629,
+  "count": 636,
   "items": [
+    {
+      "id": "5310249",
+      "time": "2026-12-30 10:40:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "訊息人士透露，甲骨文正借款至多160億美元用於購買OpenAI的晶片。"
+    },
+    {
+      "id": "5310248",
+      "time": "2026-12-30 10:40:03",
+      "tags": [
+        "市場"
+      ],
+      "text": "【主力資金：新易盛淨賣出超6億】截至目前，今日主力資金淨流出169.42億；淨流入白馬股、中特估、反內卷等板塊，其中白馬股板塊淨流入18.00億；淨流出融資融券、轉融券標的、深股通等板塊，其中融資融券板塊淨流出144.72億。\n  \n個股方面，寧德時代淨買入9.03億元位居首位，比亞迪、榕基軟體、紫光股份主力資金淨流入居前；新易盛淨賣出6.34億元位居首位，中際旭創、東山精密、強一股份淨流出額居前。"
+    },
+    {
+      "id": "mkt:01a2c4d1-5b29-7dd3-b2ca-ea8a8d0d408a",
+      "time": "2026-12-30 10:39:44",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SZSE Component"
+      ],
+      "text": "【China allocates first 2027 funding for equipment upgrades and consumer trade-ins】China’s National Development and Reform Commission and other agencies allocated 49 bln yuan from the first 2027 batch of ultra-long-term special Bond funding to about 2,500 equipment-upgrade projects, including in housing, industry, transport, education and healthcare. A further 40 bln yuan was allocated for consumer-goods trade-ins, with local governments to begin implementing the 2027 program ahead of the New Year and Lunar New Year holidays."
+    },
+    {
+      "id": "5310242",
+      "time": "2026-12-30 10:39:14",
+      "tags": [
+        "市場"
+      ],
+      "text": "【2027年第一批裝置更新專案清單和消費品以舊換新資金已經下達】近日，國家發展改革委會同有關部門，下達2027年第一批超長期特別國債支援裝置更新專案清單，共安排約490億元資金支援住宅老舊電梯、工業、交通運輸、教育、醫療、檢驗檢測等方面約2500個專案；下達2027年第一批400億元超長期特別國債支援消費品以舊換新資金，支援地方抓緊啟動實施2027年以舊換新政策，更好滿足元旦、春節假期群眾消費需求。下一步，國家發展改革委將會同各有關部門，強化統籌推進和跟蹤排程，加強專案和資金監管，加快裝置更新專案建設，合理把握以舊換新工作節奏，均衡有序使用中央資金，持續釋放“兩新”政策效能。"
+    },
+    {
+      "id": "5310241",
+      "time": "2026-12-30 10:38:53",
+      "tags": [
+        "公司",
+        "其他",
+        "焦點"
+      ],
+      "text": "【貴州茅臺漲超1%，重新整理階段新高】貴州茅臺漲超1%，現報1548.58元，重新整理階段新高，較9月低點反彈超27%。"
+    },
+    {
+      "id": "5310239",
+      "time": "2026-12-30 10:38:44",
+      "tags": [
+        "市場",
+        "國際",
+        "原創"
+      ],
+      "text": "【韓國股市明日至1月3日休市，新年首個交易日開盤推遲一小時】韓國交易所（KRX）週三表示，今年股票市場的最後一個交易日定於週三（12月30日）結束，明年首個交易日定於1月4日。新年首個交易日的開盤時間為當地時間上午10點，較通常的上午9點開盤推遲了一小時；收盤時間則維持在下午3點30分不變。 該交易所還表示，1月4日當天，衍生品市場的常規交易時段將於上午9點45分開始。"
+    },
+    {
+      "id": "mkt:01a2c4d0-69ee-7dd3-b2ca-e4f98239ae2e",
+      "time": "2026-12-30 10:38:42",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "03317.HK",
+        "Impact bearish"
+      ],
+      "text": "Xunce (03317.HK) fell as much as 40% intraday, leading losses among Hang Seng Tech Index constituents."
+    },
     {
       "id": "mkt:01a2c4cc-a6d2-7dd3-b2ca-dffff66a4a6c",
       "time": "2026-12-30 10:34:35",
