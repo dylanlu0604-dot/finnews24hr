@@ -1,7 +1,91 @@
 {
   "date": "2026-12-30",
-  "count": 658,
+  "count": 667,
   "items": [
+    {
+      "id": "mkt:01a2c4e5-e579-7dd3-b2cb-4b26dd7d2232",
+      "time": "2026-12-30 11:02:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Weather conditions broadly favorable for winter wheat to overwinter safely in northern China in January; monitoring stepped up for frost risk】Most winter wheat in northern China has entered dormancy. January 2027 temperatures and precipitation are expected to be near normal across most growing areas, broadly favoring safe overwintering, though frequent cold-air outbreaks could cause frost damage to late-sown or weak seedlings. Meteorological authorities will step up monitoring and issue risk alerts; farmers are advised to manage fields according to soil moisture and crop conditions and assess damage after severe cold."
+    },
+    {
+      "id": "5310353",
+      "time": "2026-12-30 11:01:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "【雄安城市文化廣場今日正式啟幕】今天（12月30日），雄安新區重要城市級公共文化設施——雄安城市文化廣場正式啟幕，這是雄安新區“城市—組團—社群”三級公共文化服務體系持續完善的重要標誌。雄安城市文化廣場是雄安新區首個集大型甲等劇院、專業音樂廳、美術館於一體的綜合性公共文化設施，具備演出、展覽、公共文化服務等多元化功能。雄安城市文化廣場坐落於啟動區金融島片區，西臨明珠島與城際站，南北由東西軸線圍合，透過人民橋與城際站銜接；專案佔地約9.1萬平方米，總建築面積約8.5萬平方米，包含1400座大型甲等劇院、200座實驗小劇場、1200座中型甲等音樂廳及一座中型美術館。（央視新聞）"
+    },
+    {
+      "id": "5310352",
+      "time": "2026-12-30 11:01:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2027年1月1日起實施！組合駕駛輔助系統首項強制性國家標準將實施】今天從國家標準委瞭解到，2027年1月1日起，《智慧網聯汽車組合駕駛輔助系統安全要求》強制性國家標準將實施。該標準將組合駕駛輔助系統分為基礎單車道、基礎多車道、領航駕駛輔助三類，針對產品在功能和場景方面的多樣化特徵，提出分類適配的技術要求，在嚴守安全底線的同時，豐富消費者的選購型別。該標準的實施，標誌著我國汽車組合駕駛輔助功能監管從推薦性標準引領向強制性標準護航的轉變，將進一步提升汽車產品創新設計與可靠性水平，強化企業全生命週期安全保障能力，助力智慧網聯汽車產業安全、健康、可持續發展。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2c4e5-1e06-7dd3-b2cb-47532e6e1d21",
+      "time": "2026-12-30 11:01:19",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China's first mandatory national standard for combined driver-assistance systems takes effect Jan. 1, 2027】China's Standardization Administration said a mandatory national standard for safety requirements for combined driver-assistance systems in intelligent and connected vehicles will take effect on Jan. 1, 2027. It sets tailored technical requirements for basic single-lane, basic multi-lane and navigation-assistance systems, shifting oversight from voluntary to mandatory standards."
+    },
+    {
+      "id": "5310351",
+      "time": "2026-12-30 11:01:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "【機構：11月辦公智慧體訪問量Workbuddy、千問辦公、豆包工作、WPS靈犀位列前四】易觀釋出《中國智慧體產業應用發展年度報告2026》，報告顯示，11月，20款AI原生辦公智慧體多端訪問量合計7.73億次，其中，Workbuddy、千問辦公、豆包工作、WPS靈犀位列前四。"
+    },
+    {
+      "id": "mkt:01a2c4e4-5b04-7dd3-b2cb-3ece6c3e788c",
+      "time": "2026-12-30 11:00:29",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Analysys: Workbuddy, Qianwen Office, Doubao Work and WPS Lingxi led office AI agent visits in November】Analysys’ 2026 annual report on China’s agent industry applications showed that 20 AI-native office agents recorded a combined 773 mln visits across platforms in November, with Workbuddy, Qianwen Office, Doubao Work and WPS Lingxi ranking as the top four."
+    },
+    {
+      "id": "5310350",
+      "time": "2026-12-30 11:00:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國公平交易委員會以競爭風險為由，阻止了Naver與加密貨幣交易所Dunamu價值110億美元的併購交易。"
+    },
+    {
+      "id": "5310346",
+      "time": "2026-12-30 10:59:41",
+      "tags": [
+        "公司",
+        "焦點"
+      ],
+      "text": "【中興通訊董事長方榕：一輪深刻的產業重塑正在展開】12月30日上午，中興通訊董事長方榕釋出新年致辭表示，展望未來，變局之中蘊新局，一輪深刻的產業重塑正在展開。一方面，國際環境更趨複雜，不確定性持續攀升，全球供應鏈加速重構；另一方面，智慧浪潮奔湧向前，詞元經濟蓬勃興起，不斷催生新場景、新業態，為公司開啟前所未有的戰略視窗。基於這些判斷，中興通訊把2027年定位為“連線+算力”戰略升級的攻堅之年，將秉持“和合興業，提質增利”的經營理念，聚力推進經營效益躍升、核心能力進化、生態合作升維。"
+    },
+    {
+      "id": "mkt:01a2c4e3-7a06-7dd3-b2cb-30cef68bdf3b",
+      "time": "2026-12-30 10:59:31",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Doubao Work launches creative hub】Doubao Work has launched a creative hub offering skills and output examples for professional use cases including e-commerce marketing, social media campaigns and brand visuals."
+    },
     {
       "id": "mkt:01a2c4e2-eec0-7dd3-b2cb-2fa6afacf771",
       "time": "2026-12-30 10:58:55",
