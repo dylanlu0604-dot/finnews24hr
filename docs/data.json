@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-31 01:45:43",
-  "count": 8094,
+  "updated": "2026-12-31 01:49:42",
+  "count": 8090,
   "items": [
+    {
+      "id": "5311871",
+      "time": "2026-12-31 01:45:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦航空管理局預計，舊金山機場將因人員配備問題出現延誤，將出現30至60分鐘的延誤。"
+    },
+    {
+      "id": "5311870",
+      "time": "2026-12-31 01:44:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國務卿魯比奧今天與加拿大外交部長通話，討論了古巴及西半球面臨的挑戰。"
+    },
     {
       "id": "5311869",
       "time": "2026-12-31 01:42:51",
@@ -71055,65 +71071,6 @@
         "WTI"
       ],
       "text": "U.S. oil rig count for the week ended Dec. 25 due in 10 minutes."
-    },
-    {
-      "id": "5299303",
-      "time": "2026-12-24 01:49:22",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "達拉斯聯儲11月核心PCE物價指數年化環比上升2.4%，10月為上升2.8%。"
-    },
-    {
-      "id": "mkt:01a2a404-8a5c-7ccf-864e-2ecb4d86290f",
-      "time": "2026-12-24 01:48:09",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "OpenAI is offering select businesses and research institutions early access to Voyager, aiming to lower barriers to animation production and enable individual creators and small teams to deliver projects previously requiring large production crews."
-    },
-    {
-      "id": "mkt:01a2a404-3042-7ccf-864e-2341a9ef9665",
-      "time": "2026-12-24 01:47:47",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "OpenAI: The model also supports generating sound effects synchronized with on-screen action."
-    },
-    {
-      "id": "mkt:01a2a404-0854-7ccf-864e-1d79aa19c3d3",
-      "time": "2026-12-24 01:47:36",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "OpenAI says GPT-Ada can simulate physical effects including cloth movement, fluids, gravity and light reflections, continuously adjust animations based on text prompts, and turn animated scenes into interactive games."
-    },
-    {
-      "id": "mkt:01a2a403-931e-7ccf-864e-14c657db9356",
-      "time": "2026-12-24 01:47:06",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "OpenAI says its GPT-Ada model can use code and professional 3D tools to create animated characters, scenes and camera movements."
-    },
-    {
-      "id": "mkt:01a2a402-c3b4-7ccf-864e-0d2c54794860",
-      "time": "2026-12-24 01:46:13",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "OpenAI released a new animation technology preview showcasing the animation capabilities of its GPT-Ada model in the Voyager project."
     }
   ]
 }
