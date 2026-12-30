@@ -1,7 +1,62 @@
 {
-  "updated": "2026-12-30 10:14:53",
-  "count": 8072,
+  "updated": "2026-12-30 10:18:36",
+  "count": 8068,
   "items": [
+    {
+      "id": "mkt:01a2c4bd-3674-7dd3-b2ca-6a8dd89c5c33",
+      "time": "2026-12-30 10:17:43",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "AI Revolution",
+        "China Tech Giants",
+        "Hang Seng Index",
+        "Impact bearish",
+        "Nasdaq100"
+      ],
+      "text": "【Huawei's Xu Zhijun: Supply shapes the competitive landscape; company to build a high-quality, competitive supply chain with suppliers】Huawei rotating chairman Xu Zhijun said in a 2027 New Year message that intensifying global competition for critical AI supplies and geopolitical uncertainty will keep advanced semiconductor processes, equipment and materials tight for an extended period, creating supply risks and competitiveness challenges across industries. Huawei will focus on securing continuous, scalable supplies of critical inputs, strengthening strategic supplier relationships and joint innovation, and raising supplier quality standards and capabilities."
+    },
+    {
+      "id": "5310140",
+      "time": "2026-12-30 10:17:19",
+      "tags": [
+        "公司",
+        "其他"
+      ],
+      "text": "【華為輪值董事長徐直軍：與供應商共建高質量、有競爭力的健康產業鏈】12月30日，華為輪值董事長徐直軍發表2027年新年致辭，其中提到，供應決定格局，我們要與供應商共建高質量、有競爭力的健康產業鏈。全球AI關鍵供應資源爭奪進入白熱化，地緣政治的不確定性導致半導體先進製程、底層裝備和材料將長時間持續緊張，我們一定要提高警惕，各產業都可能面臨供應風險與競爭力挑戰。我們要重視構建供應關鍵要素的持續、規模化供應能力；重視戰略供應商關係建設，構築長期有競爭力的供應格局；積極與供應商聯合創新，提高產品競爭力，實現共同成長；堅持質量優先，透過管理延伸與質量前移，提升供應商質量意識與管理能力，與產業鏈共建高質量。"
+    },
+    {
+      "id": "5310138",
+      "time": "2026-12-30 10:16:38",
+      "tags": [
+        "公司",
+        "其他"
+      ],
+      "text": "【華為輪值董事長徐直軍：堅持硬體戰略，以客戶需求與技術進步為導向研發硬體產品，以銷售硬體產品及服務來商業變現】華為輪值董事長徐直軍發表2027年新年致辭其中提到，堅持硬體戰略，以客戶需求與技術進步為導向研發硬體產品，以銷售硬體產品及服務來商業變現。基礎軟體及工具鏈等透過開源、開放，促進終端、算力的規模化和競爭力提升。盤古大模型定位為支援好華為自身產品、網元、網路和算力平臺的智慧化，並做好與昇騰親和，持續開源，促進昇騰生態繁榮。"
+    },
+    {
+      "id": "mkt:01a2c4bc-06a2-7dd3-b2ca-679ee085d517",
+      "time": "2026-12-30 10:16:26",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China Tech Giants",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Huawei Rotating Chairman Xu Zhijun: Stick to hardware strategy, developing products around customer needs and technological advances and monetizing through hardware and services】Huawei will stick to its hardware strategy, developing products based on customer needs and technological advances and monetizing through hardware and services, Rotating Chairman Xu Zhijun said in a 2027 New Year message. The company will use open-source and open-access foundational software and toolchains to scale up terminals and computing and boost competitiveness. Its Pangu large language model will focus on supporting AI capabilities across Huawei products, network elements, networks and computing platforms, while maintaining compatibility with Ascend chips and continued open-source development to expand the Ascend ecosystem."
+    },
+    {
+      "id": "5310137",
+      "time": "2026-12-30 10:16:21",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印尼盾兌美元匯率跌至歷史新低。"
+    },
     {
       "id": "5310136",
       "time": "2026-12-30 10:13:57",
@@ -70886,87 +70941,6 @@
         "焦點"
       ],
       "text": "南向資金淨賣出額達10億港元。"
-    },
-    {
-      "id": "5297845",
-      "time": "2026-12-23 10:18:32",
-      "tags": [
-        "公司"
-      ],
-      "text": "【杭州娃哈哈科技更名為宏勝恆楓科技】天眼查App顯示，12月21日，杭州娃哈哈科技有限公司發生工商變更，企業名稱變更為杭州宏勝恆楓科技有限公司。杭州宏勝恆楓科技有限公司成立於2011年5月，法定代表人為陳佳，註冊資本1500萬人民幣，經營範圍包括技術開發、技術諮詢、技術服務、成果轉讓等。股東資訊顯示，該公司由麗水宏博飲料有限公司、榮輝投資有限公司共同持股。"
-    },
-    {
-      "id": "5297844",
-      "time": "2026-12-23 10:17:54",
-      "tags": [
-        "宏觀",
-        "國際"
-      ],
-      "text": "【國臺辦：兩岸服務業優勢互補理應合作共贏】12月23日，國務院臺辦舉行例行新聞釋出會。有記者問：近日，臺灣商業總會成立80週年，商總理事長許舒博表示，要繼續深耕兩岸市場，臺灣服務業不必跟著科技業搶攻美國，兩岸也是佈局重心。請問對此有何評論？大陸方面如何支援服務業臺商臺企在大陸更好發展？發言人張晗表示，兩岸服務業優勢互補，理應合作共贏。大陸經濟新一輪轉型升級和消費升級，將為兩岸服務業合作帶來巨大增量空間。大陸方面將貫徹落實中央經濟工作會議精神，持續完善政策舉措，鼓勵兩岸在文創、養老、旅遊、健康、金融、電商等現代服務業領域深度合作，幫助臺資服務業主體更好融入大陸市場，參與新興業態，共享發展紅利。（央視新聞）"
-    },
-    {
-      "id": "5297843",
-      "time": "2026-12-23 10:17:41",
-      "tags": [
-        "市場"
-      ],
-      "text": "三大指數盤中全線翻紅。"
-    },
-    {
-      "id": "5297842",
-      "time": "2026-12-23 10:17:31",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "【CRO概念股短線拉昇，九典制藥漲超10%】CRO概念股短線拉昇，東方海洋漲停，九典制藥漲超10%，翰宇藥業、博騰股份、九洲藥業、奧浦邁、泰格醫藥跟漲。"
-    },
-    {
-      "id": "5297841",
-      "time": "2026-12-23 10:17:01",
-      "tags": [
-        "公司"
-      ],
-      "text": "【華誼兄弟王忠軍所持1億元股權被凍結】國家企業信用資訊公示系統網站顯示，12月22日，中創前海資本有限公司新增一則股權凍結資訊，被執行人為華誼兄弟創始人、董事長王忠軍，股權所在企業為該公司，凍結股權數額1億人民幣，凍結期限為三年，執行法院為廣州市中級人民法院。"
-    },
-    {
-      "id": "5297840",
-      "time": "2026-12-23 10:16:44",
-      "tags": [
-        "其他"
-      ],
-      "text": "【恒生電子與海光資訊達成戰略合作，共建聯合實驗室】近日，恒生電子與海光資訊正式簽署戰略合作協議。雙方將共建聯合實驗室，圍繞國產算力平臺與金融應用的軟硬體適配、效能最佳化及融合方案打造開展深度合作，推動國產算力在金融核心業務場景中的應用落地。"
-    },
-    {
-      "id": "5297839",
-      "time": "2026-12-23 10:16:40",
-      "tags": [
-        "行業",
-        "其他",
-        "國際"
-      ],
-      "text": "截至12月21日，越南銀行業信貸增長率為15.5%，2025年底為15.5%。"
-    },
-    {
-      "id": "mkt:01a2a0ae-dfb9-7ccf-863d-67561b9e853a",
-      "time": "2026-12-23 10:15:44",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "Nikkei 225",
-        "Impact bullish"
-      ],
-      "text": "Japan may allocate about 1 trillion yen in recovered funds to next year's defense budget, Asahi reports."
-    },
-    {
-      "id": "5297838",
-      "time": "2026-12-23 10:15:26",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "現貨黃金突破3610美元/盎司，日內漲0.30%。"
     }
   ]
 }
