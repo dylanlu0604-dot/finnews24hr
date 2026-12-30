@@ -1,7 +1,78 @@
 {
   "date": "2026-12-30",
-  "count": 531,
+  "count": 538,
   "items": [
+    {
+      "id": "mkt:01a2c4ac-2791-7dd3-b2ca-1f885b575945",
+      "time": "2026-12-30 09:59:05",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China",
+        "002373.SZ",
+        "Impact bullish"
+      ],
+      "text": "【Qianfang Technology makes strategic investment in urban freight autonomous driving platform Atom Leap】Qianfang Technology has made a strategic investment in urban freight autonomous driving operator Atom Leap, with CDH VGC, Jihe Ventures and Nanshan Strategic Emerging Industries Investment also participating. The partnership aims to integrate resources across vehicles, roads, logistics and energy, link vehicle manufacturing, systems and operations, and accelerate commercialization of autonomous freight and end-to-end urban delivery capabilities."
+    },
+    {
+      "id": "5310068",
+      "time": "2026-12-30 09:58:53",
+      "tags": [
+        "市場",
+        "國際",
+        "原創"
+      ],
+      "text": "【跨年現金管理提示：今日操作1天期逆回購可鎖4天利息，明日回賬資金可銜接國債ETF（511580）】跨年倒計時2天，受休市安排影響，今天（12月30日）為操作1天期國債逆回購、鎖定4天利息的關鍵視窗。據瞭解，國債逆回購按實際佔款天數計息，今天操作滬市1天期國債逆回購（GC001，204001），首次交收日為12月31日，到期交收日為2027年1月4日，計息共4個自然日。12月31日本息自動回到證券賬戶，資金當日可用，可用於買入場內證券，但轉出至銀行卡需等到1月4日。對於希望在保持場內流動性的同時提升資金效率的投資者，短久期利率債ETF可作為逆回購之外的銜接工具。以國債ETF招商（511580）為例，該基金跟蹤中證國債及政策性金融債0-3年指數，久期相對較短。截至12月29日，該基金近1年回報1.74%，同期貨幣ETF平均7日年化收益率0.96%；近6個月淨值最大回撤約0.04%，同期債券基金指數最大回撤1.13%。隨著年末現金管理需求升溫，資金持續流入。截至12月29日，國債ETF招商已連續22日淨流入126.23億元，最新規模202.83億元，年內日均成交額27.74億元。工具屬性也較完善，國債ETF招商已納入交易所質押庫，標準券質押率約104%，機構可透過正回購質押融入資金；同時該ETF為兩融標的，有信用賬戶的投資者可直接進行融資融券操作。"
+    },
+    {
+      "id": "5310067",
+      "time": "2026-12-30 09:58:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "【易加增材重啟IPO】12月29日，杭州易加三維增材技術股份有限公司（簡稱“易加增材”）在浙江證監局辦理輔導備案登記，擬首次公開發行股票並上市，輔導券商為華泰聯合證券。輔導備案報告顯示，易加增材公司曾於2025年6月申請上海證券交易所科創板首次公開發行，基於自身業務發展方向及戰略規劃考慮，公司及保薦人向上海證券交易所申請撤回上市申請。2026年3月，上海證券交易所決定終止公司首次公開發行股票並上市的稽核。"
+    },
+    {
+      "id": "mkt:01a2c4ab-0e6e-7dd3-b2ca-143fdbb5fdb5",
+      "time": "2026-12-30 09:57:53",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact mixed",
+        "DXY",
+        "Impact bullish"
+      ],
+      "text": "【Saxo Bank: Yen nears range that previously prompted FX intervention】The yen’s sustained weakness is bringing it close to levels that previously prompted joint U.S.-Japan intervention in the foreign-exchange market, Saxo Bank’s Asia-Pacific research team said. Safe-haven demand lifted the dollar after U.S. airstrikes on Cuba on Monday, sending the dollar briefly to 162.91 yen and the yen to its weakest level since July last year."
+    },
+    {
+      "id": "5310064",
+      "time": "2026-12-30 09:57:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "【千方科技戰略投資城市貨運自動駕駛運營平臺原子跳動】據千方科技訊息，近日，千方科技戰略投資城市貨運自動駕駛運營平臺原子跳動，鼎暉VGC、九合創投、南山戰新投共同參與。此次投資有望推動千方科技進一步整合“車、路、運、能”各環節資源，透過與原子跳動的戰略協同，加強整車、系統和運營環節的銜接，構建城市無人配送的全棧能力，加快在貨運自動駕駛領域的商業化落地。"
+    },
+    {
+      "id": "5310063",
+      "time": "2026-12-30 09:57:10",
+      "tags": [
+        "公司"
+      ],
+      "text": "【吉利董事長李書福新年致辭】李書福新年致辭：依賴短期流量、價格戰和低水平同質化競爭，無法支撐長期可持續發展，杜絕短平快理念造車。"
+    },
+    {
+      "id": "5310044",
+      "time": "2026-12-30 09:57:03",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "北證50日內跌幅達1.02%，成分股中，蘅東光跌6.05%，豐光精密跌5.41%，三協電機跌5.22%，奧迪威跌3.96%。"
+    },
     {
       "id": "mkt:01a2c4a8-fa41-7dd3-b2ca-0fc5482a9644",
       "time": "2026-12-30 09:55:37",

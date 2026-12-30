@@ -1,7 +1,78 @@
 {
-  "updated": "2026-12-30 09:56:21",
-  "count": 8059,
+  "updated": "2026-12-30 10:00:04",
+  "count": 8058,
   "items": [
+    {
+      "id": "mkt:01a2c4ac-2791-7dd3-b2ca-1f885b575945",
+      "time": "2026-12-30 09:59:05",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China",
+        "002373.SZ",
+        "Impact bullish"
+      ],
+      "text": "【Qianfang Technology makes strategic investment in urban freight autonomous driving platform Atom Leap】Qianfang Technology has made a strategic investment in urban freight autonomous driving operator Atom Leap, with CDH VGC, Jihe Ventures and Nanshan Strategic Emerging Industries Investment also participating. The partnership aims to integrate resources across vehicles, roads, logistics and energy, link vehicle manufacturing, systems and operations, and accelerate commercialization of autonomous freight and end-to-end urban delivery capabilities."
+    },
+    {
+      "id": "5310068",
+      "time": "2026-12-30 09:58:53",
+      "tags": [
+        "市場",
+        "國際",
+        "原創"
+      ],
+      "text": "【跨年現金管理提示：今日操作1天期逆回購可鎖4天利息，明日回賬資金可銜接國債ETF（511580）】跨年倒計時2天，受休市安排影響，今天（12月30日）為操作1天期國債逆回購、鎖定4天利息的關鍵視窗。據瞭解，國債逆回購按實際佔款天數計息，今天操作滬市1天期國債逆回購（GC001，204001），首次交收日為12月31日，到期交收日為2027年1月4日，計息共4個自然日。12月31日本息自動回到證券賬戶，資金當日可用，可用於買入場內證券，但轉出至銀行卡需等到1月4日。對於希望在保持場內流動性的同時提升資金效率的投資者，短久期利率債ETF可作為逆回購之外的銜接工具。以國債ETF招商（511580）為例，該基金跟蹤中證國債及政策性金融債0-3年指數，久期相對較短。截至12月29日，該基金近1年回報1.74%，同期貨幣ETF平均7日年化收益率0.96%；近6個月淨值最大回撤約0.04%，同期債券基金指數最大回撤1.13%。隨著年末現金管理需求升溫，資金持續流入。截至12月29日，國債ETF招商已連續22日淨流入126.23億元，最新規模202.83億元，年內日均成交額27.74億元。工具屬性也較完善，國債ETF招商已納入交易所質押庫，標準券質押率約104%，機構可透過正回購質押融入資金；同時該ETF為兩融標的，有信用賬戶的投資者可直接進行融資融券操作。"
+    },
+    {
+      "id": "5310067",
+      "time": "2026-12-30 09:58:27",
+      "tags": [
+        "公司"
+      ],
+      "text": "【易加增材重啟IPO】12月29日，杭州易加三維增材技術股份有限公司（簡稱“易加增材”）在浙江證監局辦理輔導備案登記，擬首次公開發行股票並上市，輔導券商為華泰聯合證券。輔導備案報告顯示，易加增材公司曾於2025年6月申請上海證券交易所科創板首次公開發行，基於自身業務發展方向及戰略規劃考慮，公司及保薦人向上海證券交易所申請撤回上市申請。2026年3月，上海證券交易所決定終止公司首次公開發行股票並上市的稽核。"
+    },
+    {
+      "id": "mkt:01a2c4ab-0e6e-7dd3-b2ca-143fdbb5fdb5",
+      "time": "2026-12-30 09:57:53",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "USDJPY",
+        "Impact mixed",
+        "DXY",
+        "Impact bullish"
+      ],
+      "text": "【Saxo Bank: Yen nears range that previously prompted FX intervention】The yen’s sustained weakness is bringing it close to levels that previously prompted joint U.S.-Japan intervention in the foreign-exchange market, Saxo Bank’s Asia-Pacific research team said. Safe-haven demand lifted the dollar after U.S. airstrikes on Cuba on Monday, sending the dollar briefly to 162.91 yen and the yen to its weakest level since July last year."
+    },
+    {
+      "id": "5310064",
+      "time": "2026-12-30 09:57:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "【千方科技戰略投資城市貨運自動駕駛運營平臺原子跳動】據千方科技訊息，近日，千方科技戰略投資城市貨運自動駕駛運營平臺原子跳動，鼎暉VGC、九合創投、南山戰新投共同參與。此次投資有望推動千方科技進一步整合“車、路、運、能”各環節資源，透過與原子跳動的戰略協同，加強整車、系統和運營環節的銜接，構建城市無人配送的全棧能力，加快在貨運自動駕駛領域的商業化落地。"
+    },
+    {
+      "id": "5310063",
+      "time": "2026-12-30 09:57:10",
+      "tags": [
+        "公司"
+      ],
+      "text": "【吉利董事長李書福新年致辭】李書福新年致辭：依賴短期流量、價格戰和低水平同質化競爭，無法支撐長期可持續發展，杜絕短平快理念造車。"
+    },
+    {
+      "id": "5310044",
+      "time": "2026-12-30 09:57:03",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "北證50日內跌幅達1.02%，成分股中，蘅東光跌6.05%，豐光精密跌5.41%，三協電機跌5.22%，奧迪威跌3.96%。"
+    },
     {
       "id": "mkt:01a2c4a8-fa41-7dd3-b2ca-0fc5482a9644",
       "time": "2026-12-30 09:55:37",
@@ -70768,101 +70839,6 @@
         "國際"
       ],
       "text": "韓國央行副行長：搬遷韓國央行需要修改法律。"
-    },
-    {
-      "id": "mkt:01a2a0a0-5f29-7ccf-863d-2c9378049a08",
-      "time": "2026-12-23 09:59:54",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Macro & Rates",
-        "The Fed (FOMC)",
-        "DXY",
-        "Impact bullish",
-        "US10Y",
-        "S&P500",
-        "Impact mixed"
-      ],
-      "text": "【AI optimism revives Fed rate-hike bets as NZD rebound faces key test】The NZD/USD traded near a two-week high in Asian hours on Wednesday, consolidating as it awaited a sustained break above 0.5400 to extend a rebound from its lowest level since March 2009. Traders were cautious ahead of key U.S. inflation data. Deutsche Bank strategists said a recent rally in U.S. equities and rising AI optimism had prompted another shift in Fed policy expectations: when investors grow more optimistic about AI-driven growth, markets tend to price in a greater chance of rate hikes. Bets on further hikes through September 2027 rose by a cumulative 12.7 bps over three sessions last week. Wednesday’s November U.S. PCE inflation data is among the week’s key events and could further shape policy expectations. Escalating Middle East tensions are also supporting safe-haven demand for the dollar. The RBNZ has signaled a cautious policy outlook, indicating it may not tighten further at every meeting, weighing on the kiwi and limiting gains in NZD/USD."
-    },
-    {
-      "id": "5297813",
-      "time": "2026-12-23 09:57:43",
-      "tags": [
-        "其他"
-      ],
-      "text": "【一體壓鑄概念震盪走高 廣東鴻圖2連板】一體壓鑄概念震盪走高，廣東鴻圖2連板，迪生力、銘利達、永茂泰、萬里揚等漲幅居前。"
-    },
-    {
-      "id": "5297812",
-      "time": "2026-12-23 09:57:40",
-      "tags": [
-        "公司"
-      ],
-      "text": "【思泉新材等成立科技公司，含電子元器件製造業務】企查查APP顯示，近日，廣東湍絡科技有限公司成立，經營範圍包含：五金產品製造；五金產品批發；電子元器件製造；通用裝置製造（不含特種裝置製造）等。企查查股權穿透顯示，該公司由思泉新材等共同持股。"
-    },
-    {
-      "id": "mkt:01a2a09e-565d-7ccf-863d-27faa1917339",
-      "time": "2026-12-23 09:57:40",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "002191.SZ",
-        "Impact bullish",
-        "000812.SZ",
-        "002812.SZ"
-      ],
-      "text": "China's A-share tobacco-related stocks rise, with Jinjia Group hitting the daily limit. Shaanxi Jinye, Enjie, Minfeng Special Paper and Shunhao are also among the top gainers."
-    },
-    {
-      "id": "mkt:01a2a09e-1cf8-7ccf-863d-1fa4faadc004",
-      "time": "2026-12-23 09:57:26",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "Market Themes",
-        "China Tech Giants",
-        "Star Stocks",
-        "Meituan",
-        "Tencent",
-        "Hang Seng Index",
-        "Impact bullish",
-        "3690.HK",
-        "0700.HK"
-      ],
-      "text": "The Hang Seng Tech Index rose more than 2%, while the HSI gained 1.85%. Chinese tech stocks advanced, with Meituan up nearly 4% and Tencent Music, NetEase and Tencent Holdings each rising more than 3%."
-    },
-    {
-      "id": "mkt:01a2a09d-b6fb-7ccf-863d-1092f5e6f05f",
-      "time": "2026-12-23 09:57:00",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "USDJPY",
-        "Impact bearish"
-      ],
-      "text": "【Japan tax revenue set to top 90 tln yen; fiscal expansion may bolster rate-hike expectations】USD/JPY held near 161.70 in Asian trading on Wednesday as traders awaited key U.S. inflation data due later in the day. Bank of Japan October meeting minutes showed policymakers unanimously saw a need for further rate hikes, with some urging a rapid move toward neutral. One member warned further hikes could weigh on the economy and lower underlying inflation. Daiwa Securities expects the BOJ to raise rates to 1.75% in March 2027 and later to 2.00%, viewing the next hike as part of normalization rather than the endpoint. Mitsubishi UFJ said Japanese government bond yields and the yen remained relatively stable. Tax revenue, reportedly set to top 90 tln yen for a record, is a key factor in avoiding further government bond issuance given the overall budget size. All else equal, a larger budget should reinforce expectations of further BOJ tightening. While fiscal expansion that lifted inflation expectations without monetary tightening has historically weighed on the yen, an unexpectedly large budget may not trigger yen selling as the BOJ is now actively raising rates."
-    },
-    {
-      "id": "5297811",
-      "time": "2026-12-23 09:56:43",
-      "tags": [
-        "市場"
-      ],
-      "text": "騰訊港股上漲超過3%。"
-    },
-    {
-      "id": "5297810",
-      "time": "2026-12-23 09:56:23",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "【菸草概念走高 勁嘉股份漲停】菸草概念走高，勁嘉股份漲停，陝西金葉、恩捷股份、民豐特紙、順灝股份等漲幅居前。"
     }
   ]
 }
