@@ -1,7 +1,40 @@
 {
   "date": "2026-12-31",
-  "count": 1297,
+  "count": 1300,
   "items": [
+    {
+      "id": "mkt:01a2cbea-fadd-7dd3-b2ea-46edeaff878b",
+      "time": "2026-12-31 19:45:04",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "CSI300",
+        "Impact bullish",
+        "SSE Composite",
+        "SZSE Component"
+      ],
+      "text": "【China’s “national team” sells first, buys later in 2026; broad-market ETFs see 1.3 trillion yuan in H2 buying】China-listed ETF assets fell to 5.48 trillion yuan by Dec. 30 from 6.02 trillion yuan at end-2025, as funds shifted from equities to bonds and money-market products. Equity ETF assets dropped 14.74% to 3.26 trillion yuan, while bond ETF assets rose 27.56% to 1.06 trillion yuan and money-market ETF assets climbed 46.46% to 250 billion yuan. Equity ETF flows reversed direction between half-years: investors redeemed after a first-half rally in Chinese technology stocks, then bought amid the H2 market decline. Broad-market ETFs led the reversal, with assets rebounding 91.8% from end-June to 1.89 trillion yuan by Dec. 30; their share of equity ETF assets rose to 58% from 37.4%."
+    },
+    {
+      "id": "mkt:01a2cbe9-5a66-7dd3-b2ea-3ef255fe358d",
+      "time": "2026-12-31 19:43:17",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Team behind ‘Are You Dead?’ app raises nearly 10 mln yuan at 200 mln yuan valuation】The team behind the ‘Are You Dead?’ app has completed a new funding round of nearly 10 mln yuan, valuing the company at 200 mln yuan. Founder Lü Gongchen said the next round will target an $80 mln valuation, equivalent to about 530 mln yuan, and is planned to launch in mid-next year."
+    },
+    {
+      "id": "5313753",
+      "time": "2026-12-31 19:43:06",
+      "tags": [
+        "公司",
+        "觀點"
+      ],
+      "text": "【高盛：亞馬遜AI 2028年營收與盈利堪比去年整個AWS部門】亞馬遜一直向AI基礎設施投入數十億美元，而高盛已給出一個數字，說明這項投資最終可能帶來多少回報。投資人Shay Boloor轉發並重點介紹了高盛的預測：到2028年，亞馬遜年度AI營收約為1370億美元。這比AWS在2025年全業務的營收還要高。但高盛這一預測中更令人印象深刻的，或許不是營收規模，而是這些營收能帶來多少利潤。"
+    },
     {
       "id": "5313752",
       "time": "2026-12-31 19:41:27",
