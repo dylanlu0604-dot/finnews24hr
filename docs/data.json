@@ -1,7 +1,39 @@
 {
-  "updated": "2027-01-01 02:55:43",
+  "updated": "2027-01-01 02:59:25",
   "count": 8111,
   "items": [
+    {
+      "id": "5314117",
+      "time": "2027-01-01 02:58:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "【波蘭外交部：已就無人機侵犯領空向俄方遞交抗議照會】當地時間12月31日，波蘭外交部發言人馬切伊·韋維烏爾表示，外交部已就俄羅斯攻擊型無人機12月26日侵犯波蘭領空一事，在莫斯科和華沙兩地同時向俄方遞交抗議照會，並附有明確證實無人機來源的圖片資料。此前，普京否認了有關“12月26日俄軍無人機飛入波蘭”的指控。（央視）"
+    },
+    {
+      "id": "mkt:01a2cd77-bb3a-7772-a63f-8c54a4e06f09",
+      "time": "2027-01-01 02:58:25",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "XAUUSD",
+        "Impact bullish",
+        "DAX",
+        "Impact bearish"
+      ],
+      "text": "【Poland protests to Russia over drone airspace violation】Poland's Foreign Ministry lodged protest notes with Russia in Moscow and Warsaw over a Russian attack drone's Dec. 26 incursion into Polish airspace, spokesman Maciej Wewior said on Dec. 31, attaching images he said clearly confirmed the drone's origin. Putin had denied the allegation."
+    },
+    {
+      "id": "5314116",
+      "time": "2027-01-01 02:56:48",
+      "tags": [
+        "市場",
+        "央行",
+        "國際"
+      ],
+      "text": "【美元漲勢延續，創2025年3月以來新高】油價上漲推升通脹擔憂，市場進一步強化美聯儲將繼續加息的預期，美元漲勢延續，觸及2025年3月以來最高水平。彭博美元現貨指數週四上漲0.2%，錄得連續第四個交易日走高，本月累計漲幅超2%。本輪上漲緊隨原油大漲，有訊息稱美國正考慮對伊朗發起新一輪軍事打擊，推動油價飆升；能源價格走高也帶動美債收益率上行。美國銀行策略師亞歷克斯·科恩表示：“2026年美元在高位收官。假日期間市場流動性偏淡，美債收益率大幅走高帶動美元走強。中東局勢升溫疊加昨日公佈的美聯儲會議紀要，持續凸顯通脹風險尚未消退。”"
+    },
     {
       "id": "mkt:01a2cd73-a60d-7772-a63f-87ef4612fd90",
       "time": "2027-01-01 02:53:57",
@@ -71182,38 +71214,6 @@
         "市場"
       ],
       "text": "恒指期貨夜盤收漲0.67%，報22772.40點，高水74.99點。"
-    },
-    {
-      "id": "5301454",
-      "time": "2026-12-25 02:59:03",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：眾議院民主黨領袖傑弗里斯今天與以色列總理艾森科特進行了交談。"
-    },
-    {
-      "id": "mkt:01a2a969-387a-7dd3-b28a-a95704f634ee",
-      "time": "2026-12-25 02:56:14",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bullish",
-        "Brent"
-      ],
-      "text": "Two vehicles belonging to Iran-backed Iraqi militia Kataib Hezbollah were attacked in Jurf al-Sakhar, killing five people, two security sources said."
-    },
-    {
-      "id": "mkt:01a2a969-1038-7dd3-b28a-a2b27e2cae90",
-      "time": "2026-12-25 02:56:04",
-      "tags": [
-        "MKT News",
-        "XAUUSD",
-        "Impact bullish",
-        "DXY",
-        "S&P500",
-        "Impact bearish"
-      ],
-      "text": "【Trump says U.S. will assess possible military action against Cuba in coming weeks】President Trump said the U.S. will assess in the coming weeks whether military action against Cuba is necessary, adding that it was unclear whether Havana was making weapons. He said he could not predict whether U.S. intervention would change Cuba’s government, citing Iran, where he said the U.S. had toppled two governments and a third was now in place. The Pentagon is reportedly planning training exercises involving hundreds of troops at Guantanamo Bay, but officials said no military operation has been ordered."
     }
   ]
 }
