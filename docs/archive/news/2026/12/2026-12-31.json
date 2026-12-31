@@ -1,7 +1,71 @@
 {
   "date": "2026-12-31",
-  "count": 1161,
+  "count": 1168,
   "items": [
+    {
+      "id": "mkt:01a2cbbf-5af9-7dd3-b2e9-6bde93b5cc85",
+      "time": "2026-12-31 18:57:24",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "India's external debt stood at $919.8 bln as of end-September 2026, the government said."
+    },
+    {
+      "id": "mkt:01a2cbbd-ff2b-7dd3-b2e9-640caece306b",
+      "time": "2026-12-31 18:55:55",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【2027 New Year holiday new-film box office tops 200 mln yuan】New films released for China’s 2027 New Year holiday have grossed more than 200 mln yuan, including previews and presales, as of 6:38 p.m. on Dec. 31, according to online platform data. A Cool Fish: Meaningful leads the box office."
+    },
+    {
+      "id": "5313647",
+      "time": "2026-12-31 18:55:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "【*ST開元：獲關聯方無償贈與現金資產合計2.2億元】*ST開元公告，公司第五屆董事會第十六次會議審議透過《關於公司及全資子公司受贈現金資產暨關聯交易的議案》，深圳嘉道成功投資企業（有限合夥）擬向公司及子公司上海恆企專修學院有限公司分別無償贈與現金資產6000萬元、1.6億元，本次贈與為無附義務的贈與。會議同時審議透過《關於簽署暨關聯交易的議案》，嘉道功程同意無償豁免公司向其合計1億元借款截至目前產生的利息、違約金，董事長趙君先生同意無償豁免公司向其借款本金2000萬元及截至2026年12月借款產生的利息。"
+    },
+    {
+      "id": "5313646",
+      "time": "2026-12-31 18:55:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗總統週四表示，伊朗已無法再出售每天175萬桶石油，而政府此前一直依賴這筆收入來資助公共支出。"
+    },
+    {
+      "id": "mkt:01a2cbbc-77ce-7dd3-b2e9-592ec0836529",
+      "time": "2026-12-31 18:54:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "600857.SS",
+        "Impact bearish"
+      ],
+      "text": "【Shanghai Stock Exchange questions Ningbo Zhongbai over planned major restructuring and cross-sector acquisition of Guangdong Yangji】The Shanghai Stock Exchange asked Ningbo Zhongbai to provide further disclosures on its planned cash acquisition of all or part of the shares in Guangdong Yangji Technology to obtain control. Yangji would become a consolidated subsidiary after the deal. The transaction involves no share issuance or related-party dealings and is expected to constitute a major asset restructuring. Ningbo Zhongbai focuses on department-store wholesale and retail, while Yangji makes precision structural components, including battery terminals for high-performance power batteries. The exchange requested further information on the deal’s purpose and rationale, Yangji’s operations, the impact on Ningbo Zhongbai and controls over inside information."
+    },
+    {
+      "id": "5313645",
+      "time": "2026-12-31 18:54:02",
+      "tags": [
+        "公司"
+      ],
+      "text": "【招標股份：擬使用不超過5億元自有資金及1.5億元閒置募集資金進行現金管理】招標股份公告，公司第四屆董事會第四次會議審議透過，同意公司及子公司在不影響正常運營資金需求、不影響募集資金使用並有效控制風險的前提下，使用總額度不超過5億元自有資金和不超過1.5億元（含超募資金）閒置募集資金進行現金管理，投資期限自股東會審議透過之日起十二個月，資金可迴圈滾動使用。該議案尚需提交2027年第一次臨時股東會審議。會議同時審議透過2027年度日常關聯交易預計議案及設立法務部議案，並同意於2027年1月18日召開2027年第一次臨時股東會。"
+    },
+    {
+      "id": "5313644",
+      "time": "2026-12-31 18:54:00",
+      "tags": [
+        "公司"
+      ],
+      "text": "【商務部：公佈《自動進口許可管理貨物目錄（2027年）》】依據《中華人民共和國對外貿易法》《中華人民共和國貨物進出口管理條例》《貨物自動進口許可管理辦法》《機電產品自動進口許可實施辦法》等法律、行政法規和規章，現公佈《自動進口許可管理貨物目錄（2027年）》。以加工貿易方式進口化肥（目錄序號第18和33項）報關時需提交自動進口許可證。目錄自2027年1月1日起執行。商務部、海關總署公告2025年第90號同時廢止。"
+    },
     {
       "id": "5313643",
       "time": "2026-12-31 18:52:46",
