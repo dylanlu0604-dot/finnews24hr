@@ -1,7 +1,64 @@
 {
-  "updated": "2026-12-31 12:02:49",
-  "count": 8073,
+  "updated": "2026-12-31 12:06:31",
+  "count": 8079,
   "items": [
+    {
+      "id": "5312944",
+      "time": "2026-12-31 12:04:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "澳大利亞S&P/ASX 200指數收官日跌0.9%報8994.5點，2026年全年漲3.2%，連漲四年但漲幅創2014年來新低。"
+    },
+    {
+      "id": "5312942",
+      "time": "2026-12-31 12:03:27",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期金突破3590美元/盎司，日內漲1.61%。"
+    },
+    {
+      "id": "5312941",
+      "time": "2026-12-31 12:02:42",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "現貨白銀突破42美元/盎司，日內漲3.75%。"
+    },
+    {
+      "id": "mkt:01a2ca43-a877-7dd3-b2e3-394535f8a064",
+      "time": "2026-12-31 12:02:40",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Precious Metals"
+      ],
+      "text": "Spot silver breaks above $42/oz, up 3.75% on the day."
+    },
+    {
+      "id": "5312940",
+      "time": "2026-12-31 12:02:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "紐約期銀日內漲4%，現報42.20美元/盎司。"
+    },
+    {
+      "id": "mkt:01a2ca43-1997-7dd3-b2e3-369c3397e19a",
+      "time": "2026-12-31 12:02:04",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Nasdaq100",
+        "Impact bullish"
+      ],
+      "text": "【Analysts see strong tech-stock performance in 2027 despite volatility】Yorkville Ives analysts see three mispriced AI opportunities in 2027: compute infrastructure, cybersecurity and software. They expect compute supply to remain tight despite investor concerns about a glut, while roughly 20% of AI data-center projects could be delayed, scaled back or canceled as scrutiny intensifies. Cybersecurity could become a larger AI investment opportunity as enterprise adoption of AI agents accelerates and vendors consolidate. 2027 could also mark a shift in AI software from pilot projects to production deployment and commercialization."
+    },
     {
       "id": "5312939",
       "time": "2026-12-31 12:01:37",
