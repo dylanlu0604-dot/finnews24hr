@@ -1,7 +1,28 @@
 {
   "date": "2027-01-01",
-  "count": 107,
+  "count": 109,
   "items": [
+    {
+      "id": "5314111",
+      "time": "2027-01-01 02:39:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "資料顯示：委內瑞拉2026年石油出口達到94.3萬桶/日，創最近八年新高。"
+    },
+    {
+      "id": "mkt:01a2cd66-7179-7772-a63f-6d9469a5a553",
+      "time": "2027-01-01 02:39:32",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "【Precious metals set for annual losses in 2026】Precious metals are broadly expected to end 2026 lower. Spot gold is poised to fall more than 16%, its biggest annual decline since 2013. Spot silver is set to drop more than 40%, its largest fall since LSEG records began in 1983. Spot palladium is also poised to lose more than 40%, its biggest annual decline since 2008, while spot platinum is set to fall about 29%, also its largest drop since 2008."
+    },
     {
       "id": "5314110",
       "time": "2027-01-01 02:35:26",

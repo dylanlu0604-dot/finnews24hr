@@ -1,7 +1,28 @@
 {
-  "updated": "2027-01-01 02:37:01",
+  "updated": "2027-01-01 02:40:48",
   "count": 8111,
   "items": [
+    {
+      "id": "5314111",
+      "time": "2027-01-01 02:39:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "資料顯示：委內瑞拉2026年石油出口達到94.3萬桶/日，創最近八年新高。"
+    },
+    {
+      "id": "mkt:01a2cd66-7179-7772-a63f-6d9469a5a553",
+      "time": "2027-01-01 02:39:32",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Precious Metals",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "【Precious metals set for annual losses in 2026】Precious metals are broadly expected to end 2026 lower. Spot gold is poised to fall more than 16%, its biggest annual decline since 2013. Spot silver is set to drop more than 40%, its largest fall since LSEG records began in 1983. Spot palladium is also poised to lose more than 40%, its biggest annual decline since 2008, while spot platinum is set to fall about 29%, also its largest drop since 2008."
+    },
     {
       "id": "5314110",
       "time": "2027-01-01 02:35:26",
@@ -71194,24 +71215,6 @@
         "Impact bullish"
       ],
       "text": "Brent crude futures settled at $90.80 a barrel, up 15 cents, or 0.17%."
-    },
-    {
-      "id": "mkt:01a2a95a-0289-7dd3-b28a-809c66bcad51",
-      "time": "2026-12-25 02:39:37",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "Turkey's market regulator will take steps next week to raise free-float ratios, the finance minister said."
-    },
-    {
-      "id": "5301448",
-      "time": "2026-12-25 02:38:26",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "土耳其財政部長：市場監管機構將於下週採取提高自由流通股比例的措施。"
     }
   ]
 }
