@@ -1,7 +1,71 @@
 {
   "date": "2026-12-31",
-  "count": 698,
+  "count": 705,
   "items": [
+    {
+      "id": "5312806",
+      "time": "2026-12-31 11:09:38",
+      "tags": [
+        "公司"
+      ],
+      "text": "【Qwen-Audio-4 系列模型正式釋出】千問宣佈，今天正式釋出 Qwen-Audio-4 系列模型。新一代 Qwen-Audio系列，進一步推進音訊理解、音訊生成與輪次式語音互動的統一建模，同時沿著實時互動、語音合成和語音識別三條技術路線，推出三款專項模型:Qwen-Audio-4-Live，新一代原生全雙工實時語音模型，增強了語義級互動控制與實時推理能力。依託前後臺協同，模型可以在持續對話中執行任務，實現“邊聽邊說、邊聊邊辦”。Qwen-Audio-4-TTS，支援 138 種語言，透過音色與韻律解耦，實現聲音身份與表達風格的獨立控制。創作者可以自由組合音色與說話風格，並對情緒、重音、節奏和生成時長進行細粒度控制。Qwen-Audio-4-ASR，支援 153 種語言，原生支援實時分角色識別、視覺上下文增強與可控文字潤色。模型能夠結合語音與畫面理解專業術語，在實時轉寫中區分發言人，並按使用者指令直接生成符合場景需求的文字。"
+    },
+    {
+      "id": "mkt:01a2ca12-53e1-7dd3-b2e2-6bce032f66a4",
+      "time": "2026-12-31 11:08:48",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "688046.SS",
+        "Impact bullish",
+        "688796.SS",
+        "688073.SS"
+      ],
+      "text": "China’s A-share medical R&D outsourcing stocks strengthened in choppy trading before midday. GemPharmatech rose more than 10%, while Biocytogen, Model Animal, Bide Pharmatech, InnoStar and ChemExpress also gained."
+    },
+    {
+      "id": "5312798",
+      "time": "2026-12-31 11:08:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "【醫療研發外包板塊走高，藥康生物漲超10%】醫療研發外包板塊走高，藥康生物漲超10%，百奧賽圖、南模生物、畢得醫藥、益諾思、皓元醫藥等跟漲。"
+    },
+    {
+      "id": "5312794",
+      "time": "2026-12-31 11:08:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "工信部公開徵求《石化化工行業標準體系建設指南（2026—2030年）》（徵求意見稿）意見。"
+    },
+    {
+      "id": "5312791",
+      "time": "2026-12-31 11:07:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "【北京懷柔科學城將建“科學詞元工廠”，5000P算力專供科研】從懷柔科學城獲悉，懷柔科學城算力服務中心已進入開工前的籌備階段，預計2027年夏天投入運營。專案計劃總投資約8億元，規劃智慧算力規模約5000P，建成後將為懷柔科學城重大科技基礎設施、科研院所和高校提供人工智慧算力供給。按照規劃，懷柔科學城算力服務中心將新建一棟算力樓和一棟運維樓，總建築面積約1.2萬平方米，設定148個高密度機櫃，單個機櫃功率可達50千瓦。"
+    },
+    {
+      "id": "5312789",
+      "time": "2026-12-31 11:07:16",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【某地市監部門對“網紅帶貨豬肉”開展專項檢查】記者獲悉，市場監管部門持續開展豬肉銷售情況專項檢查。檢查重點集中肉品來源。有地方市監部門透露，其對部分直播平臺網紅、大V帶貨低價豬肉的情況開展了專項檢查，排查新業態中豬肉流通安全隱患，以確保肉品來源可溯。（21財經）"
+    },
+    {
+      "id": "mkt:01a2ca10-5523-7dd3-b2e2-613053ca137e",
+      "time": "2026-12-31 11:06:37",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China targets more than 750 petrochemical industry standards by 2028 and 1,300 by 2030】China's Ministry of Industry and Information Technology issued draft guidelines for public comment targeting the formulation or revision of more than 750 petrochemical industry standards by 2028 and more than 1,300 by 2030. Standards outreach is intended to reach more than 2,000 companies."
+    },
     {
       "id": "5312777",
       "time": "2026-12-31 11:05:24",
