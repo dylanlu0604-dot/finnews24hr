@@ -1,7 +1,49 @@
 {
-  "updated": "2027-01-01 03:03:36",
-  "count": 8112,
+  "updated": "2027-01-01 03:07:13",
+  "count": 8116,
   "items": [
+    {
+      "id": "5314124",
+      "time": "2027-01-01 03:04:53",
+      "tags": [
+        "市場"
+      ],
+      "text": "在岸人民幣兌美元（CNY）北京時間03:00收報6.6650元，較週三夜盤收盤跌30點。成交量373.30億美元。"
+    },
+    {
+      "id": "5314123",
+      "time": "2027-01-01 03:04:48",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【美國聯邦航空管理局簽署協議，獲得 AI 技術承包商股權認購權】美國聯邦航空管理局（FAA）敲定一項協議，賦予美國政府一項股權認購權，最多可收購空管 AI 工具供應商 —— 波士頓初創企業 Air Space Intelligence 的 10% 股份。聯邦航空管理局官員敲定了這份協議，納稅人將因此有機會持有這家人工智慧承包商的股權，該公司開發的 AI 工具用於輔助空中交通管理。聯邦航空管理局預計最快將於週四對外公佈該協議。協議授予美國政府一份認股權證，可收購 Air Space Intelligence 最高 10% 的股權。條款清單顯示，這份認股權證允許 FAA 在特定期限內，按約定價格購買該公司股票。FAA 局長表示，該協議可以確保納稅人有機會分享新技術創造的價值。"
+    },
+    {
+      "id": "mkt:01a2cd7c-421d-7772-a63f-b2fb7b4fd959",
+      "time": "2027-01-01 03:03:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Wall Street Journal reports that the U.S. Federal Aviation Administration is expected to announce an agreement as early as Thursday."
+    },
+    {
+      "id": "5314122",
+      "time": "2027-01-01 03:03:14",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國五年期國債收益率漲15個基點，重新整理日高至5.04%。"
+    },
+    {
+      "id": "mkt:01a2cd7c-0b76-7772-a63f-af752914d221",
+      "time": "2027-01-01 03:03:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Wall Street Journal reported that an agreement allows the FAA to buy shares in Air Space Intelligence at a fixed price during a specified period."
+    },
     {
       "id": "mkt:01a2cd7b-83f0-7772-a63f-a6e0da482058",
       "time": "2027-01-01 03:02:32",
@@ -71216,14 +71258,6 @@
         "MKT News"
       ],
       "text": "Iranian Army Ground Forces have been equipped with various types of first-person-view (FPV) drones, the force’s commander said, according to Fars News."
-    },
-    {
-      "id": "5301461",
-      "time": "2026-12-25 03:06:30",
-      "tags": [
-        "市場"
-      ],
-      "text": "在岸人民幣兌美元（CNY）北京時間03:00收報6.6785元，較週三夜盤收盤漲255點。成交量478.62億美元。"
     }
   ]
 }
