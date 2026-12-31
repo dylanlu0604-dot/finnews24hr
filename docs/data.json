@@ -1,7 +1,15 @@
 {
-  "updated": "2027-01-01 03:14:46",
-  "count": 8112,
+  "updated": "2027-01-01 03:18:30",
+  "count": 8111,
   "items": [
+    {
+      "id": "5314126",
+      "time": "2027-01-01 03:15:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭軍方總參謀部表示，新年停火期間有3人死亡，並指出俄羅斯方面有3940次違反停火行為。"
+    },
     {
       "id": "5314125",
       "time": "2027-01-01 03:13:57",
@@ -71209,23 +71217,6 @@
         "國際"
       ],
       "text": "美國總統特朗普表示，古巴缺乏委內瑞拉曾向美國提供的、與石油相關的軍事幹預經濟激勵，並告訴媒體，古巴的海岸線價值不及石油。"
-    },
-    {
-      "id": "mkt:01a2a97c-c0c1-7dd3-b28a-c01001950ba4",
-      "time": "2026-12-25 03:17:34",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Punchbowl reported that House Minority Leader Hakeem Jeffries and Israeli Prime Minister Eisenkot discussed settler violence in the West Bank, the dissolution of Hamas and Gaza’s humanitarian crisis."
-    },
-    {
-      "id": "5301465",
-      "time": "2026-12-25 03:15:56",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "墨西哥央行將官方比索匯率定為1美元兌19.8510比索。"
     }
   ]
 }
