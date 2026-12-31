@@ -1,7 +1,66 @@
 {
-  "updated": "2027-01-01 02:59:25",
-  "count": 8111,
+  "updated": "2027-01-01 03:03:36",
+  "count": 8112,
   "items": [
+    {
+      "id": "mkt:01a2cd7b-83f0-7772-a63f-a6e0da482058",
+      "time": "2027-01-01 03:02:32",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Wall Street Journal reported that Air Space Intelligence, a closely held company, was valued at $3 billion earlier this year."
+    },
+    {
+      "id": "5314121",
+      "time": "2027-01-01 03:02:15",
+      "tags": [
+        "市場"
+      ],
+      "text": "布倫特原油日內漲7%，現報90.23美元/桶。"
+    },
+    {
+      "id": "mkt:01a2cd7b-2d68-7772-a63f-9c57937281d9",
+      "time": "2027-01-01 03:02:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The FAA finalized an agreement granting the U.S. government an option to acquire up to a 10% stake in Boston-based startup Air Space Intelligence, The Wall Street Journal reported."
+    },
+    {
+      "id": "mkt:01a2cd7a-c671-7772-a63f-945aad198b32",
+      "time": "2027-01-01 03:01:44",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "The Wall Street Journal reported that the FAA signed an agreement to take an equity stake in an AI technology contractor."
+    },
+    {
+      "id": "5314120",
+      "time": "2027-01-01 03:00:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦航空管理局簽署協議，入股一家人工智慧技術承包商。"
+    },
+    {
+      "id": "5314119",
+      "time": "2027-01-01 03:00:27",
+      "tags": [
+        "市場"
+      ],
+      "text": "恒指期貨夜盤收漲0.15%，報22802.10點，高水28.62點。"
+    },
+    {
+      "id": "5314118",
+      "time": "2027-01-01 03:00:13",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "墨西哥央行將官方比索匯率設定為1美元兌20.0343比索。"
+    },
     {
       "id": "5314117",
       "time": "2027-01-01 02:58:25",
@@ -71165,55 +71224,6 @@
         "市場"
       ],
       "text": "在岸人民幣兌美元（CNY）北京時間03:00收報6.6785元，較週三夜盤收盤漲255點。成交量478.62億美元。"
-    },
-    {
-      "id": "5301460",
-      "time": "2026-12-25 03:02:57",
-      "tags": [
-        "公司"
-      ],
-      "text": "【烏拉圭國家石油公司 Ancap 就海上油氣勘探禁令提起上訴】烏拉圭國有石油公司 Ancap 釋出宣告，已針對暫停烏拉圭海域海上油氣勘探的法院臨時禁令提起上訴。該公司稱：“透過本次上訴，Ancap 重申其信念，烏拉圭持續二十餘年的油氣勘探政策應當繼續推進。”"
-    },
-    {
-      "id": "5301459",
-      "time": "2026-12-25 03:02:12",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：眾議院民主黨領袖傑弗里斯與以色列總理艾森科特討論了約旦河西岸定居者暴力問題。"
-    },
-    {
-      "id": "5301458",
-      "time": "2026-12-25 03:01:00",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：眾議院民主黨領袖傑弗里斯與以色列總理艾森科特討論了瓦解哈馬斯的問題。"
-    },
-    {
-      "id": "5301457",
-      "time": "2026-12-25 03:00:41",
-      "tags": [
-        "國際"
-      ],
-      "text": "眾議院民主黨領袖傑弗里斯與以色列總理艾森科特討論了加沙人道主義危機。"
-    },
-    {
-      "id": "5301456",
-      "time": "2026-12-25 03:00:21",
-      "tags": [
-        "央行",
-        "其他"
-      ],
-      "text": "阿根廷央行今日外匯儲備為529.8億美元。"
-    },
-    {
-      "id": "5301455",
-      "time": "2026-12-25 03:00:03",
-      "tags": [
-        "市場"
-      ],
-      "text": "恒指期貨夜盤收漲0.67%，報22772.40點，高水74.99點。"
     }
   ]
 }

@@ -1,7 +1,66 @@
 {
   "date": "2027-01-01",
-  "count": 119,
+  "count": 126,
   "items": [
+    {
+      "id": "mkt:01a2cd7b-83f0-7772-a63f-a6e0da482058",
+      "time": "2027-01-01 03:02:32",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Wall Street Journal reported that Air Space Intelligence, a closely held company, was valued at $3 billion earlier this year."
+    },
+    {
+      "id": "5314121",
+      "time": "2027-01-01 03:02:15",
+      "tags": [
+        "市場"
+      ],
+      "text": "布倫特原油日內漲7%，現報90.23美元/桶。"
+    },
+    {
+      "id": "mkt:01a2cd7b-2d68-7772-a63f-9c57937281d9",
+      "time": "2027-01-01 03:02:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The FAA finalized an agreement granting the U.S. government an option to acquire up to a 10% stake in Boston-based startup Air Space Intelligence, The Wall Street Journal reported."
+    },
+    {
+      "id": "mkt:01a2cd7a-c671-7772-a63f-945aad198b32",
+      "time": "2027-01-01 03:01:44",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "The Wall Street Journal reported that the FAA signed an agreement to take an equity stake in an AI technology contractor."
+    },
+    {
+      "id": "5314120",
+      "time": "2027-01-01 03:00:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦航空管理局簽署協議，入股一家人工智慧技術承包商。"
+    },
+    {
+      "id": "5314119",
+      "time": "2027-01-01 03:00:27",
+      "tags": [
+        "市場"
+      ],
+      "text": "恒指期貨夜盤收漲0.15%，報22802.10點，高水28.62點。"
+    },
+    {
+      "id": "5314118",
+      "time": "2027-01-01 03:00:13",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "墨西哥央行將官方比索匯率設定為1美元兌20.0343比索。"
+    },
     {
       "id": "mkt:01a2cd77-bb3a-7772-a63f-8c54a4e06f09",
       "time": "2027-01-01 02:58:25",
