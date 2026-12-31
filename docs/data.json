@@ -1,7 +1,39 @@
 {
-  "updated": "2027-01-01 03:22:10",
-  "count": 8111,
+  "updated": "2027-01-01 03:25:51",
+  "count": 8112,
   "items": [
+    {
+      "id": "mkt:01a2cd90-38fd-7772-a63f-cf498cb5c377",
+      "time": "2027-01-01 03:25:10",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Treasury Secretary Scott Bessent criticized Iranian President Masoud Pezeshkian’s economic policies and accused Revolutionary Guard leaders of plundering Iran’s resource wealth."
+    },
+    {
+      "id": "mkt:01a2cd8e-b0a4-7772-a63f-c18197b2dad9",
+      "time": "2027-01-01 03:23:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump denied reports that he received and watched footage of soldiers being killed in a bombing and took pleasure in it, calling the claims entirely fabricated."
+    },
+    {
+      "id": "5314129",
+      "time": "2027-01-01 03:22:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國地震臺網自動測定：01月01日03時21分在寧夏固原市原州區附近（北緯36.00度，東經106.10度）發生3.8級左右地震，最終結果以正式速報為準。"
+    },
+    {
+      "id": "5314128",
+      "time": "2027-01-01 03:22:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：美國正取得前所未有的勝利。"
+    },
     {
       "id": "mkt:01a2cd8c-41e0-7772-a63f-bd4064bdb099",
       "time": "2027-01-01 03:20:50",
@@ -71192,36 +71224,6 @@
         "市場"
       ],
       "text": "納斯達克：截至12月15日，納斯達克資本市場1644只證券的賣空總量達44.2億股。"
-    },
-    {
-      "id": "5301469",
-      "time": "2026-12-25 03:25:34",
-      "tags": [
-        "其他"
-      ],
-      "text": "納斯達克：截至12月15日，3,839只納斯達克全球市場證券的賣空股數總計194.6億股。"
-    },
-    {
-      "id": "5301468",
-      "time": "2026-12-25 03:23:13",
-      "tags": [
-        "焦點",
-        "國際"
-      ],
-      "text": "【配合美國封鎖措施 以色列據稱制定對伊軍事行動方案】以色列總理埃森科特週四召開安全內閣會議，向部長通報首次會見美國總統特朗普的情況。埃森科特正優先確定伊朗境內的潛在打擊目標，並協調軍方與政治層面的行動計劃。埃森科特還向內閣表示，以色列正在制定一項軍事行動方案，以配合美國對伊朗實施的封鎖。"
-    },
-    {
-      "id": "mkt:01a2a981-3fd9-7dd3-b28a-cb1022d81df3",
-      "time": "2026-12-25 03:22:29",
-      "tags": [
-        "MKT News",
-        "Important",
-        "WTI",
-        "Impact bullish",
-        "Brent",
-        "XAUUSD"
-      ],
-      "text": "【Israel reportedly draws up military plan against Iran to support U.S. blockade】Israeli Prime Minister Eisenkot told ministers Israel is developing a military plan to support a U.S. blockade of Iran, Channel 12 reported. He is prioritizing potential targets inside Iran and coordinating military and political plans."
     }
   ]
 }

@@ -1,7 +1,39 @@
 {
   "date": "2027-01-01",
-  "count": 135,
+  "count": 139,
   "items": [
+    {
+      "id": "mkt:01a2cd90-38fd-7772-a63f-cf498cb5c377",
+      "time": "2027-01-01 03:25:10",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Treasury Secretary Scott Bessent criticized Iranian President Masoud Pezeshkian’s economic policies and accused Revolutionary Guard leaders of plundering Iran’s resource wealth."
+    },
+    {
+      "id": "mkt:01a2cd8e-b0a4-7772-a63f-c18197b2dad9",
+      "time": "2027-01-01 03:23:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump denied reports that he received and watched footage of soldiers being killed in a bombing and took pleasure in it, calling the claims entirely fabricated."
+    },
+    {
+      "id": "5314129",
+      "time": "2027-01-01 03:22:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國地震臺網自動測定：01月01日03時21分在寧夏固原市原州區附近（北緯36.00度，東經106.10度）發生3.8級左右地震，最終結果以正式速報為準。"
+    },
+    {
+      "id": "5314128",
+      "time": "2027-01-01 03:22:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普：美國正取得前所未有的勝利。"
+    },
     {
       "id": "mkt:01a2cd8c-41e0-7772-a63f-bd4064bdb099",
       "time": "2027-01-01 03:20:50",
