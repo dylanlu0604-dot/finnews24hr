@@ -1,7 +1,31 @@
 {
   "date": "2027-01-01",
-  "count": 318,
+  "count": 320,
   "items": [
+    {
+      "id": "mkt:01a2ce88-62d3-7772-a642-68379f8c33c1",
+      "time": "2027-01-01 07:56:14",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact mixed"
+      ],
+      "text": "【U.S. crude output fell for third straight month in October as demand eased】U.S. crude production fell 288,000 bpd in October to 13.64 million bpd, marking a third straight monthly decline, the EIA said Thursday. Petroleum product supplied, a measure of demand, slipped 39,000 bpd to 20.57 million bpd. Gasoline exports rose to 867,000 bpd from about 818,000 bpd in September, while distillate exports fell to 1.38 million bpd from 1.53 million bpd. Crude exports increased to about 4.17 million bpd from 4.10 million bpd."
+    },
+    {
+      "id": "mkt:01a2ce86-a764-7772-a642-67f9fa34c84e",
+      "time": "2027-01-01 07:54:20",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "DXY"
+      ],
+      "text": "Fox News reports that multiple U.S. aerial refueling aircraft landed in Tel Aviv, Israel, over the past hour."
+    },
     {
       "id": "5314261",
       "time": "2027-01-01 07:51:37",

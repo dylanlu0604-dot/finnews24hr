@@ -1,7 +1,31 @@
 {
-  "updated": "2027-01-01 07:54:36",
-  "count": 8093,
+  "updated": "2027-01-01 07:58:16",
+  "count": 8094,
   "items": [
+    {
+      "id": "mkt:01a2ce88-62d3-7772-a642-68379f8c33c1",
+      "time": "2027-01-01 07:56:14",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "WTI",
+        "Impact mixed"
+      ],
+      "text": "【U.S. crude output fell for third straight month in October as demand eased】U.S. crude production fell 288,000 bpd in October to 13.64 million bpd, marking a third straight monthly decline, the EIA said Thursday. Petroleum product supplied, a measure of demand, slipped 39,000 bpd to 20.57 million bpd. Gasoline exports rose to 867,000 bpd from about 818,000 bpd in September, while distillate exports fell to 1.38 million bpd from 1.53 million bpd. Crude exports increased to about 4.17 million bpd from 4.10 million bpd."
+    },
+    {
+      "id": "mkt:01a2ce86-a764-7772-a642-67f9fa34c84e",
+      "time": "2027-01-01 07:54:20",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "DXY"
+      ],
+      "text": "Fox News reports that multiple U.S. aerial refueling aircraft landed in Tel Aviv, Israel, over the past hour."
+    },
     {
       "id": "5314261",
       "time": "2027-01-01 07:51:37",
@@ -71143,14 +71167,6 @@
         "觀點"
       ],
       "text": "【中信建投：製冷劑外需有望轉好，供給協同持續強化】中信建投研報指出，三代製冷劑在全球配額制度的生產約束以及下游人均空調滲透率提升的趨勢下，供需格局持續向好，價格長期上漲趨勢確定。雖然短期價格斜率跟隨需求節奏等影響，但長期上漲空間廣闊。短期來看，2027年外需有望轉好，供給協同持續強化，供需共同作用下，價格有望繼續向上。長期視角來看，全球供給格局已經確定，三代製冷劑供給端在全球性的配額政策強制約束下將持續偏緊，具備較高漲價天花板。"
-    },
-    {
-      "id": "5301629",
-      "time": "2026-12-25 07:57:06",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "【經濟日報金觀平：更加註重政策與改革一體謀劃】經濟日報頭版刊登署名金觀平的評論文章稱，今年以來，我國經濟穩健前行，動能向新、結構向優態勢更趨明顯，實現了“十五五”良好開局。同時也要看到，我國經濟發展面臨的國際國內環境仍然複雜嚴峻，外部環境不確定難預料因素較多，週期性、結構性、體制性矛盾相互交織。一些政策傳導不暢、效果打折扣，背後往往存在體制機制壁壘。強化宏觀政策與改革舉措協同配合，就是要讓政策與改革同向發力、相互賦能，實現政策效應與改革紅利疊加共振。在這個問題上，一些模糊認識需要及時澄清。比如，有的觀點認為，經濟承壓時，當務之急是全力穩增長，改革可以“緩一緩”“等一等”；有的錯誤理解宏觀調控和深化改革，把宏觀調控等同於政府管控，將審慎把握節奏當成改革不夠堅決；還有的把穩增長和轉型發展簡單對立起來，一看到增速承壓就懷念過去粗放擴張的老路，片面認為改革轉型拖慢了增長。凡此種種，都是割裂了穩增長與調結構、當前與長遠、政策與改革之間的辯證關係。強化協同配合，是統籌政策與改革的關鍵。政策出臺要評估其對改革程序的影響，改革推進要考慮市場的承受能力和時度效。增強宏觀政策取向一致性，加強各類政策協調配合。出臺宏觀調控方案時同步謀劃配套改革，比如，擴大內需，要同步推進收入分配、社會保障、要素市場化等改革，打通從就業增收到消費擴容的通道。培育新質生產力，要把財稅金融支援與科技人才體制機制改革結合起來，推動創新資源向優質主體集聚。化解重點領域風險，要用改革辦法推動房地產發展新模式基礎制度平穩落地，完善資本市場穩市機制。還要堅持和落實“兩個毫不動搖”，持續最佳化營商環境，充分激發各類經營主體積極性主動性。"
     }
   ]
 }
