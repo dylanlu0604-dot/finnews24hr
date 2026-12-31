@@ -1,7 +1,44 @@
 {
-  "updated": "2027-01-01 02:25:52",
-  "count": 8110,
+  "updated": "2027-01-01 02:29:33",
+  "count": 8111,
   "items": [
+    {
+      "id": "mkt:01a2cd5c-609e-7772-a63f-58e4f663b2f1",
+      "time": "2027-01-01 02:28:32",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "【Zelenskiy dismisses Zaluzhnyi as Ukraine’s ambassador to UK】Ukrainian President Zelenskiy signed a decree on Dec. 31 dismissing Zaluzhnyi as Ukraine’s ambassador to the UK, according to the presidential website. He also dismissed State Bureau of Investigation chief Sukhachov."
+    },
+    {
+      "id": "5314106",
+      "time": "2027-01-01 02:27:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以色列多地開放人防設施 防長稱民防指導方針尚未變】據以色列媒體12月31日報道，因對以色列與伊朗重燃戰火的擔憂加深，以中部多地已決定向公眾開放防空避難設施。以色列國防部長阿維格多·利伯曼同日稱，以方已做好相關準備，但以方民防指導方針尚未改變。（新華社）"
+    },
+    {
+      "id": "mkt:01a2cd5b-5435-7772-a63f-531e6ba3a19f",
+      "time": "2027-01-01 02:27:23",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "【Israel opens public shelters in several areas; defense minister says civil defense guidelines unchanged】Several areas in central Israel have decided to open public shelters amid growing fears of renewed hostilities between Israel and Iran, Israeli media reported on Dec. 31. Defense Minister Avigdor Lieberman said Israel was prepared but that civil defense guidelines had not changed."
+    },
+    {
+      "id": "5314105",
+      "time": "2027-01-01 02:26:05",
+      "tags": [
+        "觀點"
+      ],
+      "text": "【澤連斯基簽署總統令 解除扎盧日內烏克蘭駐英國大使職務】當地時間12月31日，烏克蘭總統澤連斯基簽署總統令，解除扎盧日內烏克蘭駐英國特命全權大使職務。總統令已於當天在烏總統府網站公佈。扎盧日內的媒體顧問奧克薩娜·託羅普12月18日表示，烏克蘭駐英國大使、烏克蘭武裝部隊前任總司令扎盧日內當天已提交辭職申請。（央視新聞）"
+    },
     {
       "id": "mkt:01a2cd59-611c-7772-a63f-4b1f3a4cce14",
       "time": "2027-01-01 02:25:15",
@@ -71187,33 +71224,6 @@
         "市場"
       ],
       "text": "上期所原油期貨夜盤收跌0.72%，報568.60元人民幣/桶。滬金夜盤收漲0.53%，滬銀收漲2.47%。"
-    },
-    {
-      "id": "mkt:01a2a950-64a3-7dd3-b28a-6363842d05a7",
-      "time": "2026-12-25 02:29:07",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Wall Street (US)"
-      ],
-      "text": "ICI data show U.S. money market fund assets rose to $8.08 trillion."
-    },
-    {
-      "id": "5301445",
-      "time": "2026-12-25 02:27:42",
-      "tags": [
-        "其他"
-      ],
-      "text": "紐約州州長霍楚爾簽署法律，將針對某些資料中心的“暫停令”延長至2027年。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612253963707877",
-      "time": "2026-12-25 02:26:47",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "【美國貨幣市場基金資產升至8.08萬億美元】據美國投資公司協會資料顯示，美國貨幣市場基金資產升至8.08萬億美元。"
     }
   ]
 }
