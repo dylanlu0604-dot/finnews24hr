@@ -1,7 +1,45 @@
 {
   "date": "2027-01-01",
-  "count": 110,
+  "count": 114,
   "items": [
+    {
+      "id": "mkt:01a2cd6c-bf34-7772-a63f-7d513c15d150",
+      "time": "2027-01-01 02:46:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "MSNBC reports that Trump said Cuban drones pose no danger if the U.S. is aware of them."
+    },
+    {
+      "id": "5314114",
+      "time": "2027-01-01 02:45:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，如果古巴無人機為美方所知，就不構成危險。"
+    },
+    {
+      "id": "5314113",
+      "time": "2027-01-01 02:44:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "據報道，特朗普已聽取有關古巴無人機能夠打擊海湖莊園的簡報。"
+    },
+    {
+      "id": "mkt:01a2cd6b-1301-7772-a63f-732f335844f1",
+      "time": "2027-01-01 02:44:35",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "Meta Platforms",
+        "META.O"
+      ],
+      "text": "【Meta chief AI officer apologizes to staff for controversial remarks】Meta Platforms Chief AI Officer Alexandr Wang apologized to employees in an internal letter for remarks at a private gathering disparaging human abilities, saying the wording was wholly inappropriate, especially from someone representing Meta. He said he does not believe humans are “stupid or replaceable” and would be more careful in future. The New York Times previously reported that Wang called humans “stupid” and said AI would eventually surpass them in entrepreneurship and wealth creation. Wang said Meta is increasing investment in AI safety, model alignment and cybersecurity."
+    },
     {
       "id": "5314112",
       "time": "2027-01-01 02:43:38",

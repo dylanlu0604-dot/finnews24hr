@@ -1,7 +1,45 @@
 {
-  "updated": "2027-01-01 02:44:33",
-  "count": 8109,
+  "updated": "2027-01-01 02:48:22",
+  "count": 8111,
   "items": [
+    {
+      "id": "mkt:01a2cd6c-bf34-7772-a63f-7d513c15d150",
+      "time": "2027-01-01 02:46:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "MSNBC reports that Trump said Cuban drones pose no danger if the U.S. is aware of them."
+    },
+    {
+      "id": "5314114",
+      "time": "2027-01-01 02:45:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，如果古巴無人機為美方所知，就不構成危險。"
+    },
+    {
+      "id": "5314113",
+      "time": "2027-01-01 02:44:57",
+      "tags": [
+        "國際"
+      ],
+      "text": "據報道，特朗普已聽取有關古巴無人機能夠打擊海湖莊園的簡報。"
+    },
+    {
+      "id": "mkt:01a2cd6b-1301-7772-a63f-732f335844f1",
+      "time": "2027-01-01 02:44:35",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Magnificent 7",
+        "Star Stocks",
+        "Meta Platforms",
+        "META.O"
+      ],
+      "text": "【Meta chief AI officer apologizes to staff for controversial remarks】Meta Platforms Chief AI Officer Alexandr Wang apologized to employees in an internal letter for remarks at a private gathering disparaging human abilities, saying the wording was wholly inappropriate, especially from someone representing Meta. He said he does not believe humans are “stupid or replaceable” and would be more careful in future. The New York Times previously reported that Wang called humans “stupid” and said AI would eventually surpass them in entrepreneurship and wealth creation. Wang said Meta is increasing investment in AI safety, model alignment and cybersecurity."
+    },
     {
       "id": "5314112",
       "time": "2027-01-01 02:43:38",
@@ -71175,22 +71213,6 @@
         "國際"
       ],
       "text": "兩名安全訊息人士透露，伊拉克伊朗支援的“真主黨旅”所屬兩輛車輛在Jurf al-Sakhar遇襲，造成5人死亡。"
-    },
-    {
-      "id": "5301451",
-      "time": "2026-12-25 02:47:05",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美國國防部發布新網路戰略 尋求加強與私營企業合作】美國國防部計劃藉助私營企業的力量協助軍方開展網路行動，這是其新戰略的一部分，旨在提升網路戰在美國軍事行動中的地位，並充分利用人工智慧技術的快速發展。根據週四公佈的非機密版戰略檔案，美國國防部表示，將與私營企業建立合作機制，以實現“聯合實時資訊共享、威脅搜尋、主動防禦以及擾亂對手行動”。新戰略為網路安全企業發揮更大作用開啟了大門，使其業務不再侷限於傳統的向軍方提供軟體、工具和技術支援。透過這項名為“網路作戰效能服務”(Cyber Effects as a Service)的計劃，五角大樓可透過合同採購“可直接用於執行任務的成果和服務”，並對相關服務的提供進行指導和監督。"
-    },
-    {
-      "id": "5301450",
-      "time": "2026-12-25 02:46:42",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美國國防部發布新網路戰略 尋求加強與私營企業合作】美國國防部計劃藉助私營企業的力量協助軍方開展網路行動，這是其新戰略的一部分，旨在提升網路戰在美國軍事行動中的地位，並充分利用人工智慧技術的快速發展。根據週四公佈的非機密版戰略檔案，美國國防部表示，將與私營企業建立合作機制，以實現“聯合實時資訊共享、威脅搜尋、主動防禦以及擾亂對手行動”。新戰略為網路安全企業發揮更大作用開啟了大門，使其業務不再侷限於傳統的向軍方提供軟體、工具和技術支援。透過這項名為“網路作戰效能服務”(Cyber Effects as a Service)的計劃，五角大樓可透過合同採購“可直接用於執行任務的成果和服務”，並對相關服務的提供進行指導和監督。“國防部將不再在網路空間採取被動防禦姿態，僅僅對對手的行動作出反應，”美國國防部長皮特·赫格塞思在隨戰略檔案釋出的信中表示。“網路空間是一個作戰領域，我們將在這一領域採取果敢、協同且具有殺傷力的行動，以保衛本土、威懾侵略，並在有必要發生衝突時取得勝利。”"
     }
   ]
 }
