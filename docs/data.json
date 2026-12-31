@@ -1,7 +1,29 @@
 {
-  "updated": "2027-01-01 02:29:33",
-  "count": 8111,
+  "updated": "2027-01-01 02:33:18",
+  "count": 8108,
   "items": [
+    {
+      "id": "mkt:01a2cd60-3b36-7772-a63f-6215d1d54d93",
+      "time": "2027-01-01 02:32:44",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Greater China",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "Shanghai Gold Exchange gold T+D rose 0.11% to 766.5 yuan per gram at the evening close on Dec. 31. Silver T+D gained 2.72% to 10,116 yuan per kg."
+    },
+    {
+      "id": "5314107",
+      "time": "2027-01-01 02:30:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "【西昭高速通車 大涼山腹地再添川滇大通道】2027年1月1日0時，西昭高速通車，大涼山腹地新增一條連線川滇兩省的交通大動脈。記者瞭解到，西昭高速起於雲南昭通市牛欄江口，與G7611線雲南昭通段相接，途經金陽縣、布拖縣、昭覺縣、西昌市，在西昌市小廟鄉與G5京昆高速公路相接。線路全長182.622公里，其中新建里程166.405公里，採用雙向四車道標準建設。（新華社）"
+    },
     {
       "id": "mkt:01a2cd5c-609e-7772-a63f-58e4f663b2f1",
       "time": "2027-01-01 02:28:32",
@@ -71166,64 +71188,6 @@
         "宏觀"
       ],
       "text": "土耳其財政部長：市場監管機構將於下週採取提高自由流通股比例的措施。"
-    },
-    {
-      "id": "mkt:01a2a953-0e80-7dd3-b28a-7ea9fc1d92cd",
-      "time": "2026-12-25 02:32:01",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact bearish"
-      ],
-      "text": "WTI crude futures settled at $80.93/bbl, down 36 cents, or 0.44%."
-    },
-    {
-      "id": "mkt:01a2a952-69ab-7dd3-b28a-768269008ab6",
-      "time": "2026-12-25 02:31:19",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Precious Metals",
-        "Energy",
-        "XAUUSD",
-        "Impact bullish",
-        "WTI",
-        "Impact bearish",
-        "Brent"
-      ],
-      "text": "【Night-session front-month futures close】At the 2:30 a.m. close, the most-active Shanghai gold futures contract rose 0.53% to 785 yuan/gram, while the most-active Shanghai silver contract gained 2.47% to 10,176 yuan/kg. The most-active SC crude oil contract fell 0.72% to 569 yuan/barrel."
-    },
-    {
-      "id": "5301447",
-      "time": "2026-12-25 02:31:15",
-      "tags": [
-        "市場"
-      ],
-      "text": "WTI 2月原油期貨收報80.93美元/桶。NYMEX 1月天然氣期貨收報3.440美元/百萬英熱單位。NYMEX 1月汽油期貨收報2.4180美元/加侖，NYMEX 1月取暖油期貨收報3.16美元/加侖。"
-    },
-    {
-      "id": "mkt:01a2a951-b55c-7dd3-b28a-6fd7772ba2b9",
-      "time": "2026-12-25 02:30:33",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Precious Metals",
-        "Market Regions",
-        "Greater China",
-        "XAUUSD",
-        "Impact bullish"
-      ],
-      "text": "Shanghai Gold Exchange gold T+D rose 0.06% to 783 yuan per gram at Thursday evening's close on Dec. 24. Silver T+D gained 1.11% to 10,151 yuan per kilogram."
-    },
-    {
-      "id": "5301446",
-      "time": "2026-12-25 02:30:01",
-      "tags": [
-        "市場"
-      ],
-      "text": "上期所原油期貨夜盤收跌0.72%，報568.60元人民幣/桶。滬金夜盤收漲0.53%，滬銀收漲2.47%。"
     }
   ]
 }

@@ -1,7 +1,29 @@
 {
   "date": "2027-01-01",
-  "count": 102,
+  "count": 104,
   "items": [
+    {
+      "id": "mkt:01a2cd60-3b36-7772-a63f-6215d1d54d93",
+      "time": "2027-01-01 02:32:44",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Market Regions",
+        "Greater China",
+        "XAUUSD",
+        "Impact bullish"
+      ],
+      "text": "Shanghai Gold Exchange gold T+D rose 0.11% to 766.5 yuan per gram at the evening close on Dec. 31. Silver T+D gained 2.72% to 10,116 yuan per kg."
+    },
+    {
+      "id": "5314107",
+      "time": "2027-01-01 02:30:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "【西昭高速通車 大涼山腹地再添川滇大通道】2027年1月1日0時，西昭高速通車，大涼山腹地新增一條連線川滇兩省的交通大動脈。記者瞭解到，西昭高速起於雲南昭通市牛欄江口，與G7611線雲南昭通段相接，途經金陽縣、布拖縣、昭覺縣、西昌市，在西昌市小廟鄉與G5京昆高速公路相接。線路全長182.622公里，其中新建里程166.405公里，採用雙向四車道標準建設。（新華社）"
+    },
     {
       "id": "mkt:01a2cd5c-609e-7772-a63f-58e4f663b2f1",
       "time": "2027-01-01 02:28:32",
