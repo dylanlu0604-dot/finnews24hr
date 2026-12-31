@@ -1,7 +1,28 @@
 {
   "date": "2027-01-01",
-  "count": 133,
+  "count": 135,
   "items": [
+    {
+      "id": "mkt:01a2cd8c-41e0-7772-a63f-bd4064bdb099",
+      "time": "2027-01-01 03:20:50",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "【Iran says four tanker explosions occurred near Strait of Hormuz】Iran’s Islamic Revolutionary Guard Corps Navy said four tankers exploded near the Strait of Hormuz earlier on the 31st. One exploded and caught fire north of Qeshm Island, another exploded west of the strait, and two exploded and caught fire east of it."
+    },
+    {
+      "id": "5314127",
+      "time": "2027-01-01 03:18:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱霍爾木茲海峽附近發生四起油輪爆炸事件】當地時間31日晚，伊朗伊斯蘭革命衛隊海軍表示，當天早些時候，四艘油輪在霍爾木茲海峽附近發生爆炸。其中一艘油輪在蓋奈姆島以北發生爆炸並起火，另一艘在霍爾木茲海峽以西發生爆炸，另外兩艘則在霍爾木茲海峽以東發生爆炸並起火。（央視新聞）"
+    },
     {
       "id": "5314126",
       "time": "2027-01-01 03:15:55",
