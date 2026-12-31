@@ -1,7 +1,52 @@
 {
-  "updated": "2027-01-01 02:22:10",
-  "count": 8109,
+  "updated": "2027-01-01 02:25:52",
+  "count": 8110,
   "items": [
+    {
+      "id": "mkt:01a2cd59-611c-7772-a63f-4b1f3a4cce14",
+      "time": "2027-01-01 02:25:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【UN human rights chief urges Russia and Ukraine to fully observe New Year ceasefire】UN High Commissioner for Human Rights Volker Türk on Dec. 31 urged Russia and Ukraine to fully observe the New Year ceasefire, saying he hoped 2027 would bring a just and lasting peace in line with the UN Charter and international law, rather than a sixth year of death and destruction."
+    },
+    {
+      "id": "5314104",
+      "time": "2027-01-01 02:24:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "【聯合國人權高專敦促俄烏充分尊重新年停火】聯合國人權事務高階專員沃爾克·圖爾克12月31日敦促俄羅斯和烏克蘭充分尊重已經生效的新年停火安排。圖爾克當天透過聯合國人權事務高階專員辦公室網站發表講話說，他希望2027年“不要成為死亡與持續破壞的第6個年頭，而是能迎來公正且持久的和平，這符合《聯合國憲章》和國際法的精神”。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2cd57-4474-7772-a63f-4611d8a90d47",
+      "time": "2027-01-01 02:22:57",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "Chip Wars",
+        "MU.O",
+        "Impact bearish"
+      ],
+      "text": "【Micron set for ninth straight decline as buyback boost fades】Micron shares fell 2.85% Thursday to $678.30, putting them on track for a ninth consecutive decline and a roughly 20% drop over the period—the longest losing streak since November 2015. Broadly bullish analyst ratings and an average PT near $1,330, more than 90% above the current price, have failed to ease concerns about memory-chip cyclicality and AI demand. Micron trades at about 6 times earnings, near a historical low. A major agreement between SK Hynix and ASML could further erode Micron’s pricing power, intensifying concerns about its competitiveness and earnings outlook. The boost from Micron’s previously announced buyback plan is fading. Shares are still up about 120% in 2026 but have fallen 40% over the past six months."
+    },
+    {
+      "id": "mkt:01a2cd56-347b-7772-a63f-39e6c6b8eb0d",
+      "time": "2027-01-01 02:21:48",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Treasury Yields",
+        "US10Y",
+        "Impact bullish",
+        "DXY",
+        "XAUUSD",
+        "Impact bearish"
+      ],
+      "text": "The U.S. 10-year Treasury yield extended gains, rising 14.4 bps to 5.2%."
+    },
     {
       "id": "mkt:01a2cd52-ac49-7772-a63f-35e380c483b6",
       "time": "2027-01-01 02:17:56",
@@ -71169,36 +71214,6 @@
         "美國"
       ],
       "text": "【美國貨幣市場基金資產升至8.08萬億美元】據美國投資公司協會資料顯示，美國貨幣市場基金資產升至8.08萬億美元。"
-    },
-    {
-      "id": "5301444",
-      "time": "2026-12-25 02:25:49",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "美國投資公司協會資料顯示，美國貨幣市場基金資產升至8.08萬億美元。"
-    },
-    {
-      "id": "5301443",
-      "time": "2026-12-25 02:23:18",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗稱過去兩天12艘船在霍爾木茲海峽以東觸雷起火】伊朗軍隊海軍當地時間24日稱，又有一艘油輪在無視警告與相關規定的情況下航經霍爾木茲海峽，在觸雷後起火併停航。伊朗軍隊稱，算上這艘船，過去兩天內，在霍爾木茲海峽以東觸雷並起火的船隻總數已達12艘。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a2a94a-45f4-7dd3-b28a-59bb39179da2",
-      "time": "2026-12-25 02:22:26",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Industrial Metals",
-        "MP.N",
-        "Impact bullish",
-        "USAR.O"
-      ],
-      "text": "MP Materials (MP.N) and USA Rare Earth (USAR.O) rose 3.69% and 4.73%, respectively, after hours."
     }
   ]
 }
