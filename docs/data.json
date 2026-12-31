@@ -1,7 +1,83 @@
 {
-  "updated": "2026-12-31 11:21:13",
-  "count": 8085,
+  "updated": "2026-12-31 11:24:58",
+  "count": 8093,
   "items": [
+    {
+      "id": "5312896",
+      "time": "2026-12-31 11:24:16",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "紐約期銀突破42美元/盎司，日內漲3.53%。"
+    },
+    {
+      "id": "mkt:01a2ca20-3128-7dd3-b2e2-9b70b1551a5b",
+      "time": "2026-12-31 11:23:56",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【FlightAtlas: Four Chinese private space companies ranked among the top 10 in 2026】FlightAtlas data show that SpaceX remained the world’s top private commercial space company in 2026 by launch count, payload count and payload mass. China’s CAS Space, LandSpace, Galactic Energy and Orienspace also ranked in the top 10. CAS Space placed first among Chinese private rocket companies and second globally among commercial and private launch providers, putting 61 payloads weighing more than 18 tonnes into orbit. Chinese commercial and private rockets made 22 launches during the year, accounting for more than 22% of China’s total. The sector is moving from technology validation toward scaled delivery."
+    },
+    {
+      "id": "mkt:01a2ca20-29b0-7dd3-b2e2-91eb2fcbb132",
+      "time": "2026-12-31 11:23:54",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "CSI300"
+      ],
+      "text": "【Huatai-PB CSI 300 ETF turnover reaches 5 bln yuan】Huatai-PB CSI 300 ETF (510300) turnover reached 5 bln yuan, more than 3x the level at the same time in the previous session."
+    },
+    {
+      "id": "5312895",
+      "time": "2026-12-31 11:23:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "【滬深300ETF華泰柏瑞成交額達50億】滬深300ETF華泰柏瑞（510300）成交額達50億，較上一交易日同時刻放量超3倍。"
+    },
+    {
+      "id": "mkt:01a2ca1e-d5c5-7dd3-b2e2-8cbed86a9674",
+      "time": "2026-12-31 11:22:27",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals",
+        "Copper",
+        "Impact bullish"
+      ],
+      "text": "【Copper jumps after U.S. announces tariffs on imports】Copper surged after the U.S. announced a 15% tariff on refined copper imports from Jan. 1. LME copper rose as much as 8.1% to $12,974.50 a metric ton before paring gains, while U.S. copper futures jumped 16% to $6.3595 a pound. The tariffs also cover copper alloys, with the Commerce Department set to propose expanding the scope to copper derivative products in the coming weeks. A 30% tariff on refined copper is due to take effect on Jan. 1, 2028. The measures aim to support U.S. copper smelting. Tariff threats have already made for a volatile year, drawing large volumes of copper to the U.S. and squeezing supply elsewhere."
+    },
+    {
+      "id": "5312887",
+      "time": "2026-12-31 11:22:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "香港隔夜離岸人民幣同業拆息利率（HIBOR）升至3.86273%，為2025年2月10日以來最高水平。"
+    },
+    {
+      "id": "5312883",
+      "time": "2026-12-31 11:21:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2026全球民營商業航天發射排名：四家中國企業躋身前十】據航天資料平臺Flight Atlas資料顯示，截至12月31日，綜合2026年度全球發射次數、入軌載荷數量、入軌載荷質量三項指標，在民營商業航天企業中，SpaceX繼續穩居全球第一；中科宇航、藍箭航天、星河動力、東方空間四家中國企業躋身前十。其中，中科宇航入軌載荷數量61個、超18噸，國內民營火箭排名第一、全球民商火箭第二位。總量上，中國民商火箭全年實施22次發射，佔全國發射總量超22%。商業力量正從技術驗證邁向規模化批次交付。"
+    },
+    {
+      "id": "5312869",
+      "time": "2026-12-31 11:20:54",
+      "tags": [
+        "行業",
+        "其他"
+      ],
+      "text": "【《鋼鐵行業標準體系建設指南（2026—2030年）》（徵求意見稿）公開徵求意見】為推進鋼鐵行業標準體系建設與標準有效供給，工信部組織編制形成《鋼鐵行業標準體系建設指南（2026—2030年）》（徵求意見稿），現公開徵求社會各界意見。"
+    },
     {
       "id": "5312868",
       "time": "2026-12-31 11:20:36",
