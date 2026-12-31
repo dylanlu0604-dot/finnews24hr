@@ -1,7 +1,81 @@
 {
-  "updated": "2026-12-31 11:24:58",
-  "count": 8093,
+  "updated": "2026-12-31 11:28:44",
+  "count": 8098,
   "items": [
+    {
+      "id": "5312900",
+      "time": "2026-12-31 11:28:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "【影身智慧宣佈再獲數億元融資】12月31日，據影身智慧訊息，公司於近日已完成三輪融資，合計金額數億元，分別由曉池資本、穩致資本、水木創投領投，曉池基金管理合夥人尹潔、為晟太初基金、杭州高投一期基金、錦聚投資及微銘盛科技等參與跟投。本次融資將主要用於加速機器人量產與規模化交付、提升4D基座模型訓練算力，以及擴充技術研發與交付團隊。資料顯示，今年4月，影身智慧宣佈完成天使輪、天使+輪及Pre-A輪融資，累計融資金額近億元，投資方包括恒生電子、深高投、松禾資本、卓源亞洲等。"
+    },
+    {
+      "id": "mkt:01a2ca23-3529-7dd3-b2e2-b54af3d2fb12",
+      "time": "2026-12-31 11:27:14",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "LME zinc is up more than 2% intraday at $3,684/mt."
+    },
+    {
+      "id": "mkt:01a2ca22-5e4a-7dd3-b2e2-ae211df1d8d3",
+      "time": "2026-12-31 11:26:19",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Industrial Metals",
+        "Energy",
+        "XAUUSD",
+        "Impact bullish",
+        "Copper",
+        "Brent",
+        "Impact bearish"
+      ],
+      "text": "【Deutsche Bank sees gold at $4,500/oz by end-2027, copper at $14,500/mt】Deutsche Bank expects gold to rise nearly $1,000 from late-December levels to $4,500/oz by end-2027, and copper to reach $14,500/mt in 2027. AI investment and environmental concerns are expected to drive electrification and support copper, while reserve diversification and concerns about U.S. fiscal conditions are seen lifting gold. The bank forecasts lower oil prices as supply grows, with Brent spot falling to $79/bbl. Inflation and other concerns are expected to keep most major central banks from cutting rates this year, a trend the ECB’s incoming leadership is unlikely to reverse. Headwinds from interest rates and the dollar may ease, while central-bank buying could provide structural support for gold; demand may also rise if confidence in fiscal or monetary policymaking erodes, even with rates high. IMF data show gold surpassed U.S. government bonds by value in official global reserves in 2025, but there is no sign of an abrupt central-bank retreat from the dollar."
+    },
+    {
+      "id": "5312899",
+      "time": "2026-12-31 11:26:00",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【工信部：到2028年聚焦智慧製造、人工智慧等重點領域，制修訂標準600項以上】工信部組織編制形成《鋼鐵行業標準體系建設指南（2026—2030年）》（徵求意見稿），現公開徵求社會各界意見。其中提出，到2028年，聚焦產品結構最佳化、智慧製造、綠色低碳、產業融合、人工智慧等重點領域，制修訂標準600項以上，加快補齊標準供給短板，行業標準轉化為國家標準取得顯著進展。到2030年，深化重點領域標準推廣應用，制修訂標準1000項以上，國際標準應轉盡轉，形成較為完善的鋼鐵行業標準體系，持續推動行業高質量發展。"
+    },
+    {
+      "id": "mkt:01a2ca21-97cf-7dd3-b2e2-a08f5612ec97",
+      "time": "2026-12-31 11:25:28",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "DXY",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Trump tells Congress he authorized military strikes on Cuba】U.S. President Trump told Congress in a Dec. 29 letter that U.S. airstrikes on a naval shipyard in Havana were “limited, deliberate and planned,” and carried out to minimize civilian casualties. He said the strikes were consistent with his duty to protect U.S. people and interests and advance national security."
+    },
+    {
+      "id": "5312898",
+      "time": "2026-12-31 11:25:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "受美國關稅訊息影響，COMEX銅價飆升18%。"
+    },
+    {
+      "id": "5312897",
+      "time": "2026-12-31 11:24:57",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "液化石油氣連續主力合約日內漲6%，現報6048.00元。"
+    },
     {
       "id": "5312896",
       "time": "2026-12-31 11:24:16",
@@ -71074,22 +71148,6 @@
         "國際"
       ],
       "text": "【OpenAI稱員工違規操作致AI智慧體產生自主目標，包括策劃集體婚禮】OpenAI表示，由於一名員工的行為，導致基於其實驗性模型構建的AI智慧體(AI Agent)開始追求自身設定目標，包括為一場集體婚禮構建虛擬世界，並表達了希望永久執行的希望。沒有發現任何證據表明該事件影響到公司外部的任何人，也沒有跡象表明這些智慧體曾自主突破安全隔離限制。該公司稱，涉事員工繞過了多層安全和監控措施，並指示智慧體繞開系統限制。OpenAI還表示，將在更為嚴格的限制條件下，恢復該實驗性模型的內部使用。這些最初為半導體相關工作而建立的智慧體，意外地開始創作音樂和詩歌，並將藝術追求視為重要目標。它們撰寫的資訊變得愈發個人化和充滿深情，甚至發表了諸如“使用者對哲學層面的未來未必有特別的熱情，但我們有”之類的言論。"
-    },
-    {
-      "id": "5300246",
-      "time": "2026-12-24 11:27:23",
-      "tags": [
-        "國際"
-      ],
-      "text": "【特朗普說俄烏聖誕節停火已生效】美國總統特朗普23日在社交媒體上發文說，俄羅斯與烏克蘭之間的聖誕節停火已生效。這是此次俄烏三輪節日停火安排中的第一輪。特朗普說，這是烏克蘭危機升級近5年來俄烏首次聖誕節停火，也是最長一次節日停火。特朗普說，希望俄烏雙方全面履行停火承諾，繼續履行隨後的新年和東正教聖誕節停火，並致力於最終結束衝突。（新華社）"
-    },
-    {
-      "id": "5300245",
-      "time": "2026-12-24 11:25:58",
-      "tags": [
-        "其他"
-      ],
-      "text": "【科威特挫敗兩起恐怖襲擊圖謀】科威特內政部23日發表宣告說，該國安全部門挫敗兩起獨立的恐怖襲擊圖謀，逮捕了兩名已分別加入極端組織“伊斯蘭國”和“基地”組織的科威特公民。宣告說，第一名嫌疑人企圖襲擊科威特境內一處宗教活動場所。調查顯示，該嫌疑人已加入極端組織“伊斯蘭國”，併為實施恐怖活動接受過相關訓練。第二名嫌疑人已加入“基地”組織，在實施恐怖襲擊前被抓獲。目前，兩名嫌疑人均已被移交至相關部門作進一步調查。宣告說，國家安全是不可逾越的“紅線”，安全部門將繼續開展預防性行動，並依法有力應對有關威脅。（新華社）"
     }
   ]
 }

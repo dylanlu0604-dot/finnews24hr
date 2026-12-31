@@ -1,7 +1,81 @@
 {
   "date": "2026-12-31",
-  "count": 733,
+  "count": 740,
   "items": [
+    {
+      "id": "5312900",
+      "time": "2026-12-31 11:28:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "【影身智慧宣佈再獲數億元融資】12月31日，據影身智慧訊息，公司於近日已完成三輪融資，合計金額數億元，分別由曉池資本、穩致資本、水木創投領投，曉池基金管理合夥人尹潔、為晟太初基金、杭州高投一期基金、錦聚投資及微銘盛科技等參與跟投。本次融資將主要用於加速機器人量產與規模化交付、提升4D基座模型訓練算力，以及擴充技術研發與交付團隊。資料顯示，今年4月，影身智慧宣佈完成天使輪、天使+輪及Pre-A輪融資，累計融資金額近億元，投資方包括恒生電子、深高投、松禾資本、卓源亞洲等。"
+    },
+    {
+      "id": "mkt:01a2ca23-3529-7dd3-b2e2-b54af3d2fb12",
+      "time": "2026-12-31 11:27:14",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Industrial Metals"
+      ],
+      "text": "LME zinc is up more than 2% intraday at $3,684/mt."
+    },
+    {
+      "id": "mkt:01a2ca22-5e4a-7dd3-b2e2-ae211df1d8d3",
+      "time": "2026-12-31 11:26:19",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Precious Metals",
+        "Industrial Metals",
+        "Energy",
+        "XAUUSD",
+        "Impact bullish",
+        "Copper",
+        "Brent",
+        "Impact bearish"
+      ],
+      "text": "【Deutsche Bank sees gold at $4,500/oz by end-2027, copper at $14,500/mt】Deutsche Bank expects gold to rise nearly $1,000 from late-December levels to $4,500/oz by end-2027, and copper to reach $14,500/mt in 2027. AI investment and environmental concerns are expected to drive electrification and support copper, while reserve diversification and concerns about U.S. fiscal conditions are seen lifting gold. The bank forecasts lower oil prices as supply grows, with Brent spot falling to $79/bbl. Inflation and other concerns are expected to keep most major central banks from cutting rates this year, a trend the ECB’s incoming leadership is unlikely to reverse. Headwinds from interest rates and the dollar may ease, while central-bank buying could provide structural support for gold; demand may also rise if confidence in fiscal or monetary policymaking erodes, even with rates high. IMF data show gold surpassed U.S. government bonds by value in official global reserves in 2025, but there is no sign of an abrupt central-bank retreat from the dollar."
+    },
+    {
+      "id": "5312899",
+      "time": "2026-12-31 11:26:00",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【工信部：到2028年聚焦智慧製造、人工智慧等重點領域，制修訂標準600項以上】工信部組織編制形成《鋼鐵行業標準體系建設指南（2026—2030年）》（徵求意見稿），現公開徵求社會各界意見。其中提出，到2028年，聚焦產品結構最佳化、智慧製造、綠色低碳、產業融合、人工智慧等重點領域，制修訂標準600項以上，加快補齊標準供給短板，行業標準轉化為國家標準取得顯著進展。到2030年，深化重點領域標準推廣應用，制修訂標準1000項以上，國際標準應轉盡轉，形成較為完善的鋼鐵行業標準體系，持續推動行業高質量發展。"
+    },
+    {
+      "id": "mkt:01a2ca21-97cf-7dd3-b2e2-a08f5612ec97",
+      "time": "2026-12-31 11:25:28",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "DXY",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Trump tells Congress he authorized military strikes on Cuba】U.S. President Trump told Congress in a Dec. 29 letter that U.S. airstrikes on a naval shipyard in Havana were “limited, deliberate and planned,” and carried out to minimize civilian casualties. He said the strikes were consistent with his duty to protect U.S. people and interests and advance national security."
+    },
+    {
+      "id": "5312898",
+      "time": "2026-12-31 11:25:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "受美國關稅訊息影響，COMEX銅價飆升18%。"
+    },
+    {
+      "id": "5312897",
+      "time": "2026-12-31 11:24:57",
+      "tags": [
+        "市場",
+        "焦點"
+      ],
+      "text": "液化石油氣連續主力合約日內漲6%，現報6048.00元。"
+    },
     {
       "id": "5312896",
       "time": "2026-12-31 11:24:16",
