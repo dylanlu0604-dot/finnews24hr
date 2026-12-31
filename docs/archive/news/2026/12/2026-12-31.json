@@ -1,7 +1,124 @@
 {
   "date": "2026-12-31",
-  "count": 1168,
+  "count": 1180,
   "items": [
+    {
+      "id": "5313656",
+      "time": "2026-12-31 19:00:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "深交所完善LOF相關安排，助力基金市場平穩健康發展。"
+    },
+    {
+      "id": "5313655",
+      "time": "2026-12-31 19:00:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙烏地阿拉伯第三季度淨外國直接投資額為171.52億沙特里亞爾。"
+    },
+    {
+      "id": "mkt:01a2cbc2-766a-7dd3-b2e9-8b3eeefdd65a",
+      "time": "2026-12-31 19:00:48",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "SZSE Component"
+      ],
+      "text": "The Shenzhen Stock Exchange is refining arrangements for listed open-ended funds (LOFs) to support the stable, healthy development of China’s fund market."
+    },
+    {
+      "id": "5313653",
+      "time": "2026-12-31 18:59:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2027年1月1日起，一批國家標準將實施】2027年1月1日起，55項強制性國家標準和133項推薦性國家標準開始實施，包括智慧網聯汽車、汽車車門把手、兒童手錶、建築材料燃燒效能分級、產品能耗能效、農藥中文名稱、集裝箱鐵水聯運、社群心理服務、出租汽車無障礙運營服務等重要國家標準。"
+    },
+    {
+      "id": "mkt:01a2cbc0-634e-7dd3-b2e9-8414408bb8cd",
+      "time": "2026-12-31 18:58:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "【Singapore cyber incidents in December exceed total for previous four months】Singapore recorded more cybersecurity incidents in December than in the previous four months combined, Prime Minister Wong said Thursday. He warned that attacks are becoming more sophisticated and could shift from stealing personal data to disrupting essential services. The government is strengthening defenses for critical infrastructure and working with businesses and other organizations to identify and fix system vulnerabilities."
+    },
+    {
+      "id": "5313652",
+      "time": "2026-12-31 18:58:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "截至2026年12月31日，廣東省新增17款生成式人工智慧服務完成備案，累計已完成288款生成式人工智慧服務備案；新增32款生成式人工智慧服務完成登記，累計已完成151款生成式人工智慧服務登記。"
+    },
+    {
+      "id": "5313651",
+      "time": "2026-12-31 18:58:14",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "美國10年期國債收益率升至5.154%，創六週新高；美國30年期國債收益率升至5.558%，創近三個月新高。"
+    },
+    {
+      "id": "5313650",
+      "time": "2026-12-31 18:58:11",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【博睿資料：股票交易異常波動，公司仍處於虧損狀態且經營業績規模較小】博睿資料公告，公司股票於2026年12月29日、2026年12月30日、2026年12月31日連續三個交易日內收盤價格漲幅偏離值累計超過30%，屬於股票交易異常波動。經公司自查，公司目前生產經營活動正常，市場環境、行業政策及發展方向未發生重大調整。公司2026年前三季度實現營業收入8272.05萬元，較去年同期下降18.10%；歸屬於上市公司股東的淨利潤虧損5860.54萬元；歸屬於上市公司股東的扣除非經常性損益的淨利潤虧損5994.99萬元，公司仍處於虧損狀態且經營業績規模較小。目前公司股票市盈率為負，所屬行業最新滾動市盈率為53.19倍，公司市盈率水平明顯偏離行業平均水平。"
+    },
+    {
+      "id": "mkt:01a2cbc0-0f3a-7dd3-b2e9-7b97aa4104d8",
+      "time": "2026-12-31 18:58:10",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Macro & Rates",
+        "Treasury Yields",
+        "US10Y",
+        "Impact bullish",
+        "DXY",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "The U.S. 10-year Bond yield rose to 5.154%, a six-week high, while the 30-year Bond yield climbed to 5.558%, its highest in nearly three months."
+    },
+    {
+      "id": "mkt:01a2cbbf-de03-7dd3-b2e9-77abb47ff611",
+      "time": "2026-12-31 18:57:58",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "AI Revolution",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Guangdong files 17 new generative AI services by Dec. 31, 2026】As of Dec. 31, 2026, Guangdong had completed filings for 17 new generative AI services, bringing the total to 288. A further 32 services completed registration, taking the total to 151."
+    },
+    {
+      "id": "5313649",
+      "time": "2026-12-31 18:57:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "【2027年廣東汽車以舊換新工作自1月1日起啟動】廣東省商務廳釋出關於啟動實施2027年廣東省汽車以舊換新政策的公告。2027年廣東省汽車以舊換新工作自2027年1月1日起啟動實施，至12月31日結束。補貼資金按照年度專項資金總量控制，年度資金用完即止。政策支援內容和補貼標準：支援個人消費者報廢個人名下乘用車、皮卡車，併購置新能源乘用車、新能源皮卡車，補助車價的12%，每輛補助不超過2萬元。支援個人消費者置換個人名下乘用車、皮卡車，併購置新能源乘用車、新能源皮卡車，補助車價的8%，每輛補助不超過1.5萬元。支援個人消費者新購新能源乘用車、新能源皮卡車，補助車價的6%，每輛補助不超過1.3萬元。"
+    },
+    {
+      "id": "5313648",
+      "time": "2026-12-31 18:57:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗總統：我們此前已三次與他們（美國）坐在談判桌前，並且一直在進行對話。"
+    },
     {
       "id": "mkt:01a2cbbf-5af9-7dd3-b2e9-6bde93b5cc85",
       "time": "2026-12-31 18:57:24",
