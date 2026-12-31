@@ -1,7 +1,24 @@
 {
-  "updated": "2027-01-01 02:52:04",
+  "updated": "2027-01-01 02:55:43",
   "count": 8111,
   "items": [
+    {
+      "id": "mkt:01a2cd73-a60d-7772-a63f-87ef4612fd90",
+      "time": "2027-01-01 02:53:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "MSNBC reports that Trump said his administration is working to evacuate Americans stranded in Cuba."
+    },
+    {
+      "id": "5314115",
+      "time": "2027-01-01 02:51:55",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【美國國債在月末延續跌勢 期貨成交量巨大】在月末臨近提前收盤之際，各期限美國國債收益率進一步攀升，日內漲幅均達到至少10個基點，國債期貨成交量顯著放大。2027年3月到期的10年期美國國債期貨在紐約時間12:57至13:02期間成交約39.2萬份合約，相當於過去一個月日均成交量約165萬份的近四分之一。"
+    },
     {
       "id": "mkt:01a2cd6c-bf34-7772-a63f-7d513c15d150",
       "time": "2027-01-01 02:46:25",
@@ -71197,22 +71214,6 @@
         "Impact bearish"
       ],
       "text": "【Trump says U.S. will assess possible military action against Cuba in coming weeks】President Trump said the U.S. will assess in the coming weeks whether military action against Cuba is necessary, adding that it was unclear whether Havana was making weapons. He said he could not predict whether U.S. intervention would change Cuba’s government, citing Iran, where he said the U.S. had toppled two governments and a third was now in place. The Pentagon is reportedly planning training exercises involving hundreds of troops at Guantanamo Bay, but officials said no military operation has been ordered."
-    },
-    {
-      "id": "5301453",
-      "time": "2026-12-25 02:53:24",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：特朗普表示，我們會查清古巴是否在製造武器。"
-    },
-    {
-      "id": "5301452",
-      "time": "2026-12-25 02:53:00",
-      "tags": [
-        "國際"
-      ],
-      "text": "兩名安全訊息人士透露，伊拉克伊朗支援的“真主黨旅”所屬兩輛車輛在Jurf al-Sakhar遇襲，造成5人死亡。"
     }
   ]
 }
