@@ -1,7 +1,68 @@
 {
   "date": "2027-01-01",
-  "count": 308,
+  "count": 315,
   "items": [
+    {
+      "id": "mkt:01a2ce7c-7b94-7772-a642-510fc901f3b9",
+      "time": "2027-01-01 07:43:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Houthi media: Saudi airstrikes on Yemen’s Salif port kill 4】Houthi-run Al-Masirah TV reported on Dec. 31 that two Saudi airstrikes hit Salif port in Yemen’s western Hodeidah province, killing at least four people and injuring 11. It also reported a Saudi strike on a temporary shelter in southern Lahij province that killed eight people, including women and children."
+    },
+    {
+      "id": "5314258",
+      "time": "2027-01-01 07:42:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "【胡塞武裝媒體：沙特空襲葉門塞利夫港致4人死亡】薩那訊息：葉門胡塞武裝控制的馬西拉電視臺12月31日報道稱，沙烏地阿拉伯當天兩次空襲葉門西部荷臺達省塞利夫港，造成至少4人死亡、11人受傷。報道稱，沙特當天還空襲拉赫季省南部一處臨時住所，造成包括婦女和兒童在內8人死亡。胡塞武裝軍事發言人葉海亞·薩雷亞同日稱，沙特在過去24小時內對包括葉門首都薩那在內的多個目標發動206次空襲。(新華社)"
+    },
+    {
+      "id": "5314257",
+      "time": "2027-01-01 07:42:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "國家醫療保障局：我們加快數智醫保建設，深化醫保碼全流程應用，累計啟用量超過13億。全國完成醫保影像雲部署，上傳索引資料8億條，醫保影像跨省秒調閱加速推進，個人醫保雲建設試點穩步開展。智慧醫保大賽、醫保影像AI識圖、腦機介面×醫保、醫學模擬人和健康感測器等專項賽事成功舉辦，湧現出一批新點子、新技術，培育了醫保領域新質生產力。"
+    },
+    {
+      "id": "5314256",
+      "time": "2027-01-01 07:42:32",
+      "tags": [
+        "其他"
+      ],
+      "text": "國家醫療保障局：我們牢牢守住醫保基金安全底線，開展醫保領域群眾身邊不正之風和反腐敗問題集中整治，追回醫保基金300多億元。應用藥品追溯碼全鏈條治理倒賣“迴流藥”騙保，讓群眾用藥更放心。開啟全流程智慧監管，打擊欺詐騙保始終保持高壓態勢。基金預算剛性約束不斷強化，基金執行穩穩當當，這筆錢我們替大家守得牢牢的。"
+    },
+    {
+      "id": "mkt:01a2ce7a-ea56-7772-a642-4f3a3bbe1db5",
+      "time": "2027-01-01 07:41:31",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "【Explosions reported near Bandar Abbas airport and on Qeshm Island; Iran denies airport attack】Explosions were reported near Bandar Abbas airport and around Qeshm Island in southern Iran overnight amid rising U.S.-Iran tensions, but the reports could not be independently verified. Iran’s state news agency IRNA cited the Hormozgan provincial government as saying Bandar Abbas airport had not been attacked and the reports were unconfirmed. Reports of explosions in Isfahan were also denied by Iranian sources."
+    },
+    {
+      "id": "5314255",
+      "time": "2027-01-01 07:40:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "國家醫療保障局：我們持續支援醫療機構發展，深化醫保支付方式改革，釋出3.0版分組方案，引導醫療資源最佳化配置，幫助醫療機構輕裝上陣、良性運轉。積極開展醫保基金預付，推進醫保與定點醫療機構即時結算，資金及時回籠，緩解運營壓力，讓醫療機構能把更多精力放在提升診療質量、改善就醫服務上。"
+    },
+    {
+      "id": "5314254",
+      "time": "2027-01-01 07:39:58",
+      "tags": [
+        "其他"
+      ],
+      "text": "國家醫療保障局：刷臉支付、一碼支付、移動支付、信用支付等便民結算方式越來越順手，“看病當場不掏錢，回家有空再付費”，正逐漸變為現實。醫保錢包2.0全面上線，您個人賬戶的錢都能共濟給全國各地的家人用，兒女的一份孝心，用醫保也能送到爸媽手上。"
+    },
     {
       "id": "5314253",
       "time": "2027-01-01 07:38:17",
