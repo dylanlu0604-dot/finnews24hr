@@ -1,7 +1,103 @@
 {
-  "updated": "2026-12-31 19:34:57",
-  "count": 8102,
+  "updated": "2026-12-31 19:38:41",
+  "count": 8113,
   "items": [
+    {
+      "id": "5313748",
+      "time": "2026-12-31 19:37:52",
+      "tags": [
+        "市場"
+      ],
+      "text": "鈀金期貨日內漲5%，現報937.45美元/盎司。"
+    },
+    {
+      "id": "5313747",
+      "time": "2026-12-31 19:37:37",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "國務院任免國家工作人員。巴特爾兼任國家自然資源總督察。"
+    },
+    {
+      "id": "5313746",
+      "time": "2026-12-31 19:37:26",
+      "tags": [
+        "其他"
+      ],
+      "text": "【CoreWeave信貸利差從逾1200基點回落至928基點】圍繞CoreWeave的債市恐慌終於在年末降溫。Carson Investment Research的最新資料顯示，這家AI雲服務商的信貸利差已從2026年末的高位回落，為一隻受債務焦慮、高企利息成本和基礎設施支出拖累的股票帶來一絲喘息。週三隔夜交易中，CoreWeave股價微跌0.2%。該股本季度有望扭轉此前連續兩個月的跌勢。"
+    },
+    {
+      "id": "5313745",
+      "time": "2026-12-31 19:36:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "【外交部發言人就秘魯特大泥石流災害答記者問】外交部發言人毛寧31日在答記者問時表示，中方對秘魯特大泥石流災害遇難者表示深切哀悼，向傷者和遇難者家屬致以誠摯慰問。中國政府將向秘方提供緊急救災物資援助。相信在秘魯政府領導下，秘魯人民一定能夠戰勝災情、重建家園。（新華社）"
+    },
+    {
+      "id": "mkt:01a2cbe3-3d93-7dd3-b2ea-23dad9ceff0c",
+      "time": "2026-12-31 19:36:36",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【State Council meeting calls for sustained, healthy development of supply and marketing cooperatives】A Chinese State Council executive meeting chaired by Premier Li Qiang called for supply and marketing cooperatives to focus on serving agriculture, prioritizing farm input supplies, agricultural services, urban-rural commerce and recycling. It also called for institutional reforms, clearer cooperative-enterprise relations and stronger policy support."
+    },
+    {
+      "id": "5313744",
+      "time": "2026-12-31 19:36:18",
+      "tags": [
+        "市場"
+      ],
+      "text": "【華爾街知名科技多頭2027年押注五大科技股 微軟潛在漲幅超50%】在AI投資回報率備受質疑之際，華爾街知名科技股大多頭丹·艾夫斯正逆勢押注2027年企業級AI商業化加速，年內跑輸標普500指數約11個百分點的微軟，成為其眼中最具估值修復潛力的科技巨頭之一。這位華爾街資深分析師認為，微軟股價有望衝擊700美元，意味著約51.5%的潛在上漲空間。與此同時，AI智慧體的大規模普及有望推動網路安全預算在未來兩至三年翻倍，催生新一輪科技股超額收益。據艾夫斯最新測算，微軟Azure現有企業客戶中，真正完成AI基礎設施及應用系統搭建的客戶佔比尚不足10%。"
+    },
+    {
+      "id": "5313743",
+      "time": "2026-12-31 19:36:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "【今天國際：邵澤天受讓8.43%股份符合外國投資者戰投辦法規定】今天國際公告，湖南西辰律師事務所就邵健偉向邵澤天協議轉讓公司股份出具法律盡職調查報告。邵健偉擬以每股5.4元向邵澤天轉讓53552997股股份，佔總股本8.43%，轉讓總價款2.89億元。報告認為，受讓方邵澤天為香港特別行政區居民，本次協議轉讓屬於外國投資者戰略投資，符合《外國投資者戰投辦法》相關規定；本次協議轉讓尚需深圳證券交易所合規性稽核，並在中國證券登記結算有限責任公司深圳分公司辦理股份過戶登記手續。"
+    },
+    {
+      "id": "5313742",
+      "time": "2026-12-31 19:35:50",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "李強主持召開國務院常務會議，會議指出，要進一步鞏固安全生產治本攻堅三年行動成果，接續實施好深化治本攻堅行動。（央視）"
+    },
+    {
+      "id": "5313741",
+      "time": "2026-12-31 19:35:31",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "李強主持召開國務院常務會議，會議指出，主動適應就業形態多樣化發展趨勢，積極穩妥推進新就業群體參加社會保險。（央視）"
+    },
+    {
+      "id": "mkt:01a2cbe2-2519-7dd3-b2ea-1bed65e9cc2b",
+      "time": "2026-12-31 19:35:24",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "Chinese Premier Li Qiang chaired a State Council executive meeting that called for adapting to more diverse forms of employment and steadily expanding social insurance coverage for workers in new forms of employment."
+    },
+    {
+      "id": "mkt:01a2cbe1-9873-7dd3-b2ea-110cdc6e9aab",
+      "time": "2026-12-31 19:34:48",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "Chinese Premier Li Qiang chaired a State Council executive meeting that called for better coordination of the “two major” initiatives with key projects under the 15th Five-Year Plan and the “six networks” infrastructure program, to strengthen the foundations for Chinese modernization, CCTV reported."
+    },
     {
       "id": "5313740",
       "time": "2026-12-31 19:33:48",
