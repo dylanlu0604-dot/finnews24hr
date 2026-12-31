@@ -1,7 +1,45 @@
 {
   "date": "2026-12-31",
-  "count": 752,
+  "count": 756,
   "items": [
+    {
+      "id": "5312913",
+      "time": "2026-12-31 11:35:21",
+      "tags": [
+        "公司"
+      ],
+      "text": "【火聖宇航“火聖一號”發動機啟動投產】火聖宇航（北京）科技有限公司12月31日釋出訊息，“火聖一號”全流量補燃迴圈液氧甲烷發動機完成模樣階段總裝設計，透過系列設計評審，近日正式啟動批次投產。同時隨著各專業零部元件陸續交付，“火聖一號”發動機即將進入整機裝配階段。下一步，火聖宇航將加快推進產品總裝、測試和試驗工作，推動發動機研製由設計轉入產品驗證階段。“火聖一號”發動機進入批次投產階段，標誌著公司在可重複使用火箭動力技術路線上取得實質性進展。"
+    },
+    {
+      "id": "mkt:01a2ca29-5955-7dd3-b2e2-dddfbb75fadb",
+      "time": "2026-12-31 11:33:56",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "【U.S. Embassy in Cuba again urges Americans to shelter in place】The U.S. Embassy in Cuba issued a security alert on Dec. 30, citing a complex and potentially fast-changing security environment. It urged all U.S. citizens in Cuba to shelter in place and avoid public view, and advised them to consider leaving the country."
+    },
+    {
+      "id": "mkt:01a2ca28-4cde-7dd3-b2e2-d5e382f85b64",
+      "time": "2026-12-31 11:32:48",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China issues 2026 guidelines for smart coal mine construction】China’s National Energy Administration and National Mine Safety Administration have jointly revised and issued the 2026 guidelines for smart coal mine construction. The guidelines cover underground mines, open-pit mines and coal preparation plants, setting out system architecture, construction priorities and performance targets. They call for wider adoption of mature technologies, exploration of emerging technologies and measurable functional requirements to accelerate mine upgrades."
+    },
+    {
+      "id": "5312910",
+      "time": "2026-12-31 11:32:12",
+      "tags": [
+        "宏觀",
+        "行業"
+      ],
+      "text": "【工信部：到2028年制修訂標準250項以上，綠色低碳、數智轉型等重點領域標準更趨完善】工信部組織編制形成《建材行業標準體系建設指南（2026—2030年）》（徵求意見稿），現公開徵求社會各界意見。其中提出，力爭到2028年，制修訂標準250項以上，強制性國家標準保障作用持續增強，綠色低碳、數智轉型、新材料、非金屬礦等重點領域標準更趨完善，標準引領行業最佳化升級作用充分凸顯；到2030年，制修訂標準400項以上，制定國際標準10項以上，國際標準應轉盡轉，標準外文版翻譯不少於50項，國際影響力進一步增強，開展標準宣貫和實施推廣的企業超過1000家，持續推動傳統建築材料產業轉型升級、先進無機非金屬材料產業創新發展和非金屬礦產資源高質高效利用。"
+    },
     {
       "id": "5312909",
       "time": "2026-12-31 11:31:44",
