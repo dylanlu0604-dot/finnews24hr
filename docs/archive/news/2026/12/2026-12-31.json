@@ -1,7 +1,54 @@
 {
   "date": "2026-12-31",
-  "count": 805,
+  "count": 810,
   "items": [
+    {
+      "id": "mkt:01a2ca4c-377f-7dd3-b2e3-504d528b59ee",
+      "time": "2026-12-31 12:12:01",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "ISRG.O",
+        "Impact bullish"
+      ],
+      "text": "【China's NMPA approves four innovative medical devices】China's National Medical Products Administration approved registration of an insulin pump made by Suzhou Hechun Medical Technology and three products from Intuitive Surgical: an endoscopic single-port surgical system, a 3D electronic endoscope, and instruments and accessories for the system. Regulators will strengthen post-market oversight to ensure patient safety."
+    },
+    {
+      "id": "5312953",
+      "time": "2026-12-31 12:11:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【金山雲成立子公司 含雲端計算裝置業務】企查查APP顯示，近日，金昌金山雲網路技術有限公司成立，經營範圍包含網際網路資料服務；雲端計算裝置銷售；計算機及通訊裝置租賃等。企查查股權穿透顯示，該公司由北京金山雲網路技術有限公司全資持股。"
+    },
+    {
+      "id": "5312952",
+      "time": "2026-12-31 12:11:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "【國家藥監局批准4款創新醫療器械上市】近日，國家藥監局批准了蘇州和淳醫療科技有限公司“胰島素泵”、直觀醫療公司Intuitive Surgical, Inc.“內窺鏡單孔手術系統” 、“三維電子內窺鏡”和“內窺鏡單孔手術系統用手術器械和附件”創新產品註冊申請。藥品監管部門將加強上述產品上市後監管，保護患者用械安全。"
+    },
+    {
+      "id": "5312951",
+      "time": "2026-12-31 12:10:38",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "【馬來西亞11月官方儲備資產降至1313億美元 黃金儲備同比大增32%】馬來西亞國家銀行資料顯示，11月馬來西亞官方儲備資產環比減少13.4億美元（降幅1%）至1313億美元，降至今年5月以來最低水平，但同比仍增長5.8%。分項來看，11月外匯資產環比下降1.2%至1155億美元（同比增長5.2%）；黃金儲備環比增長1.9%、同比大增32%至63億美元；特別提款權（SDR）環比持平於59.6億美元；IMF儲備頭寸環比增2.2%至13.3億美元；其他儲備資產環比降4.9%至22.3億美元。"
+    },
+    {
+      "id": "mkt:01a2ca4a-dce5-7dd3-b2e3-48ca09a0eb0d",
+      "time": "2026-12-31 12:10:33",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China waterway passenger trips seen at 2.25 mln over New Year holiday, with island tourism popular】China is expected to handle 2.25 mln waterway passenger trips over the three-day New Year holiday, with island tourism and inter-island travel drawing strong demand. Zhejiang province forecasts 545,000 waterway passengers, with traffic peaking on Jan. 2, and plans to deploy an average of 1,215 passenger vessels daily. Some routes may adjust schedules or suspend services depending on winds and sea conditions as a strong cold-air front moves in."
+    },
     {
       "id": "5312950",
       "time": "2026-12-31 12:09:00",
