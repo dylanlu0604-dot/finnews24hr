@@ -1,7 +1,61 @@
 {
   "date": "2026-12-31",
-  "count": 1291,
+  "count": 1297,
   "items": [
+    {
+      "id": "5313752",
+      "time": "2026-12-31 19:41:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "12月以來，歐洲液化天然氣（LNG）進口量已達約1450萬噸，超過2月創下的單月紀錄。"
+    },
+    {
+      "id": "5313751",
+      "time": "2026-12-31 19:41:10",
+      "tags": [
+        "市場"
+      ],
+      "text": "MSCI新興市場股票指數年內上漲4.3%，有望連續第四年收漲，MSCI新興市場貨幣指數年內上漲3.3%。"
+    },
+    {
+      "id": "5313750",
+      "time": "2026-12-31 19:41:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "【智慧戒指製造商Oura提交空白招股書，21億美元IPO重啟在即】智慧戒指製造商 Oura(OURA.US) 在週三提交了一份新的空白申報檔案(指 SEC 允許發行人在正式提交招股書前，先以空白形式提交註冊檔案，保留後續填寫發行條款的靈活性)，撤回了此前 21 億美元 IPO 的定價條款。據瞭解，這家總部位於舊金山、2013 年成立於芬蘭的健康科技公司三個月前剛剛在距離敲鐘僅一步之遙時踩下剎車。"
+    },
+    {
+      "id": "mkt:01a2cbe7-305e-7dd3-b2ea-315d24b7610f",
+      "time": "2026-12-31 19:40:55",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets",
+        "DXY",
+        "Impact bullish"
+      ],
+      "text": "【Emerging-market stocks set for fourth straight annual gain despite 14% fourth-quarter drop】As 2026 nears its close, the MSCI Emerging Markets equity index is up 4.3% year to date and on track for a fourth consecutive annual gain; the MSCI Emerging Markets currency index has risen 3.3%. After a strong rally earlier in the year, a resurgent dollar has driven EM stocks lower for two straight quarters, with a 14% drop in the fourth quarter. India’s Nifty 50 is down about 3% this year, potentially its first annual decline since 2015. The South African rand broke through 18 per dollar late Wednesday for the first time since August 2025 and hovered near that level Thursday, with short-term volatility rising. The Turkish lira is on track for a 14th consecutive annual decline, while local-currency Bonds are also down year to date."
+    },
+    {
+      "id": "mkt:01a2cbe6-a2a0-7dd3-b2ea-2a7105fab169",
+      "time": "2026-12-31 19:40:19",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Turkey's central bank gross foreign exchange reserves rose to $60.38 bln as of Dec. 25, from $57.08 bln a week earlier."
+    },
+    {
+      "id": "5313749",
+      "time": "2026-12-31 19:39:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "【瑞豐銀行因貸款管理不審慎被罰350萬元】12月31日，國家金融監督管理總局紹興監管分局披露的罰單顯示，浙江紹興瑞豐農村商業銀行股份有限公司（瑞豐銀行，601528.SH）因貸款管理不審慎等，被罰款350萬元。同時，相關責任人肖國海、邱月祥、於森輝、餘立軍、章佳青被警告，俞水英被警告並罰款5萬元。"
+    },
     {
       "id": "5313748",
       "time": "2026-12-31 19:37:52",
