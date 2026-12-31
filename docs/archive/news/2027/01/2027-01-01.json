@@ -1,7 +1,23 @@
 {
   "date": "2027-01-01",
-  "count": 315,
+  "count": 317,
   "items": [
+    {
+      "id": "mkt:01a2ce82-7341-7772-a642-5c469e3b7c49",
+      "time": "2027-01-01 07:49:45",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump said he signed an executive order today aimed at preventing extremist or insurrectionist groups, including foreign-linked organizations, from operating in the United States, conspiring unlawfully with the Cuban regime or seeking to overthrow the U.S. government."
+    },
+    {
+      "id": "5314260",
+      "time": "2027-01-01 07:48:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "據日經新聞，富士通將從2027財年起在5年內向量子領域投資3000億日元。"
+    },
     {
       "id": "mkt:01a2ce7c-7b94-7772-a642-510fc901f3b9",
       "time": "2027-01-01 07:43:14",
