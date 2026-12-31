@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-01 03:25:56",
+  "updated": "2027-01-01 07:39:54",
   "timezone": "Asia/Taipei",
   "source": "群益期貨 財經日曆",
   "source_home": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar",
   "important": 0,
-  "count": 349,
+  "count": 350,
   "history_summary": {
     "cached": 349,
-    "fetched": 0,
+    "fetched": 1,
     "pending": 0,
     "failed": 0,
     "limit": 120
@@ -18,7 +18,7 @@
       "interval": "this_week",
       "label": "本週",
       "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
-      "count": 129,
+      "count": 130,
       "dates": [
         {
           "date": "2026-12-27",
@@ -6982,7 +6982,7 @@
         },
         {
           "date": "2027-01-01",
-          "count": 9,
+          "count": 10,
           "events": [
             {
               "id": "capital:1193436",
@@ -7331,6 +7331,64 @@
               ],
               "history_status": "cached",
               "history_checked_at": "2026-12-20 02:08:43"
+            },
+            {
+              "id": "capital:1199508",
+              "fid": "1199508",
+              "interval": "this_week",
+              "date": "2027-01-01",
+              "time": "05:30",
+              "datetime": "2027-01-01 05:30:00",
+              "display_time": "01/01 05:30",
+              "country": "美國",
+              "title": "美國至12月30日當週外國央行持有美國國債(億美元)",
+              "importance": 1,
+              "previous": "50.86",
+              "forecast": "--",
+              "actual": "-19.79",
+              "actual_released": true,
+              "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1199508",
+              "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+              "history": [
+                {
+                  "date": "12/29",
+                  "actual": "50.86",
+                  "forecast": "-",
+                  "previous": "287.67"
+                },
+                {
+                  "date": "12/18",
+                  "actual": "287.67",
+                  "forecast": "-",
+                  "previous": "-56.47"
+                },
+                {
+                  "date": "12/11",
+                  "actual": "-56.47",
+                  "forecast": "-",
+                  "previous": "-154.74"
+                },
+                {
+                  "date": "12/04",
+                  "actual": "-154.74",
+                  "forecast": "-",
+                  "previous": "-470"
+                },
+                {
+                  "date": "11/28",
+                  "actual": "-470",
+                  "forecast": "-",
+                  "previous": "198.22"
+                },
+                {
+                  "date": "11/20",
+                  "actual": "198.22",
+                  "forecast": "-",
+                  "previous": "-195.11"
+                }
+              ],
+              "history_status": "fetched",
+              "history_checked_at": "2027-01-01 07:39:52"
             },
             {
               "id": "capital:1193440",
@@ -27599,6 +27657,64 @@
       ],
       "history_status": "cached",
       "history_checked_at": "2026-12-20 02:08:43"
+    },
+    {
+      "id": "capital:1199508",
+      "fid": "1199508",
+      "interval": "this_week",
+      "date": "2027-01-01",
+      "time": "05:30",
+      "datetime": "2027-01-01 05:30:00",
+      "display_time": "01/01 05:30",
+      "country": "美國",
+      "title": "美國至12月30日當週外國央行持有美國國債(億美元)",
+      "importance": 1,
+      "previous": "50.86",
+      "forecast": "--",
+      "actual": "-19.79",
+      "actual_released": true,
+      "url": "https://www.capitalfutures.com.tw/zh-tw/Financial/CalendarArticle?fid=1199508",
+      "source_url": "https://www.capitalfutures.com.tw/zh-tw/financial/calendar?interval=this_week&important=0",
+      "history": [
+        {
+          "date": "12/29",
+          "actual": "50.86",
+          "forecast": "-",
+          "previous": "287.67"
+        },
+        {
+          "date": "12/18",
+          "actual": "287.67",
+          "forecast": "-",
+          "previous": "-56.47"
+        },
+        {
+          "date": "12/11",
+          "actual": "-56.47",
+          "forecast": "-",
+          "previous": "-154.74"
+        },
+        {
+          "date": "12/04",
+          "actual": "-154.74",
+          "forecast": "-",
+          "previous": "-470"
+        },
+        {
+          "date": "11/28",
+          "actual": "-470",
+          "forecast": "-",
+          "previous": "198.22"
+        },
+        {
+          "date": "11/20",
+          "actual": "198.22",
+          "forecast": "-",
+          "previous": "-195.11"
+        }
+      ],
+      "history_status": "fetched",
+      "history_checked_at": "2027-01-01 07:39:52"
     },
     {
       "id": "capital:1193440",
