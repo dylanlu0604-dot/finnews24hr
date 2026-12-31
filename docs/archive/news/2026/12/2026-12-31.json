@@ -1,7 +1,28 @@
 {
   "date": "2026-12-31",
-  "count": 756,
+  "count": 758,
   "items": [
+    {
+      "id": "mkt:01a2ca2c-068f-7dd3-b2e2-e0104d1a9d61",
+      "time": "2026-12-31 11:36:52",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "SSE Composite",
+        "Impact bullish",
+        "SZSE Component"
+      ],
+      "text": "【A-share midday: ChiNext up 0.47% after choppy session; cybersecurity stocks surge】China’s three major A-share indexes rose by midday after opening slightly mixed and rallying intraday. The Shanghai Composite gained 0.15%, the Shenzhen Composite Index rose 0.96%, the ChiNext Index added 0.47% and the STAR 50 gained 0.48%. Turnover exceeded 700 billion yuan, with more than 4,500 stocks higher. Cybersecurity stocks surged again, with several hitting the daily limit. Copper miners jumped on news, while robotics and commercial aerospace stocks were active. Paper stocks fell and property shares remained weak."
+    },
+    {
+      "id": "5312914",
+      "time": "2026-12-31 11:36:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【京能電力：石景山熱電分散式光伏專案實現全容量併網】據京能電力訊息，12月31日，石景山熱電統籌推進的北汽福田歐輝工廠分散式光伏專案與金隅興發科技園北區（三期）分散式光伏專案順利實現全容量併網，兩專案合計裝機5.71MWp，年發電量預計超過600萬kWh。"
+    },
     {
       "id": "5312913",
       "time": "2026-12-31 11:35:21",

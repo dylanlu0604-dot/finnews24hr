@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-31 11:36:16",
-  "count": 8099,
+  "updated": "2026-12-31 11:39:56",
+  "count": 8098,
   "items": [
+    {
+      "id": "mkt:01a2ca2c-068f-7dd3-b2e2-e0104d1a9d61",
+      "time": "2026-12-31 11:36:52",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "SSE Composite",
+        "Impact bullish",
+        "SZSE Component"
+      ],
+      "text": "【A-share midday: ChiNext up 0.47% after choppy session; cybersecurity stocks surge】China’s three major A-share indexes rose by midday after opening slightly mixed and rallying intraday. The Shanghai Composite gained 0.15%, the Shenzhen Composite Index rose 0.96%, the ChiNext Index added 0.47% and the STAR 50 gained 0.48%. Turnover exceeded 700 billion yuan, with more than 4,500 stocks higher. Cybersecurity stocks surged again, with several hitting the daily limit. Copper miners jumped on news, while robotics and commercial aerospace stocks were active. Paper stocks fell and property shares remained weak."
+    },
+    {
+      "id": "5312914",
+      "time": "2026-12-31 11:36:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【京能電力：石景山熱電分散式光伏專案實現全容量併網】據京能電力訊息，12月31日，石景山熱電統籌推進的北汽福田歐輝工廠分散式光伏專案與金隅興發科技園北區（三期）分散式光伏專案順利實現全容量併網，兩專案合計裝機5.71MWp，年發電量預計超過600萬kWh。"
+    },
     {
       "id": "5312913",
       "time": "2026-12-31 11:35:21",
@@ -71127,36 +71148,6 @@
         "公司"
       ],
       "text": "【丁磊卸任網易有道關聯公司董事長】天眼查App顯示，近日，網易有道資訊科技（北京）有限公司發生工商變更，丁磊卸任董事長，由周楓接任。網易有道資訊科技（北京）有限公司成立於2006年3月，法定代表人為周楓，註冊資本約1.1億美元，經營範圍包括技術服務、技術開發、技術諮詢、技術交流、技術轉讓、技術推廣等。股東資訊顯示，該公司由有道（香港）有限公司全資持股。"
-    },
-    {
-      "id": "5300272",
-      "time": "2026-12-24 11:39:42",
-      "tags": [
-        "公司"
-      ],
-      "text": "【量子等技術進管網拉動1500億投資】國家管網集團牽頭的戰略基礎設施場景入選國家發展改革委首批標誌性重大應用場景。量子測量、量子通訊、工業世界模型等前沿技術已在管網試驗場完成真實工況驗證，管網排程預測精度達98%。在國家管網戰略基礎設施應用場景中，多項前沿技術正在協同發揮作用：量子測量實現廣覆蓋洩漏監測與地質災害預警，人工智慧實現秒級預測性維護與排程，量子通訊提供加密指令傳輸，再加上工業世界模型和國產工業作業系統，共同構建起覆蓋感知、決策、控制和傳輸的安全體系。按規劃，戰略基礎設施應用場景將攻關28項新技術、研發21項新產品，直接帶動光纖網路、網路安全裝置、資料中心、智慧感知終端等領域投資約330億元，間接激發上下游配套產業活力，形成有效投資拉動超1500億元，推動前沿技術從行業試驗場走向廣闊產業大市場。 (央視財經)"
-    },
-    {
-      "id": "5300271",
-      "time": "2026-12-24 11:38:29",
-      "tags": [
-        "國際"
-      ],
-      "text": "伊朗外交部長阿拉格齊週四上午啟程前往塔什干，開始對烏茲別克的正式訪問。 訪問期間，他預計將與烏茲別克高階官員會晤，討論雙邊關係以及地區和國際局勢的最新發展。"
-    },
-    {
-      "id": "mkt:01a2a61f-b73f-7ccf-8655-8023adf3a657",
-      "time": "2026-12-24 11:37:05",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "SSE Composite",
-        "Impact bearish",
-        "SZSE Component",
-        "Impact bullish"
-      ],
-      "text": "【A-share midday: major indexes retreat from intraday highs; humanoid robotics leads】China’s major A-share indexes were mixed in morning trade. The Shanghai Composite recovered from an early dip to briefly turn higher, while the Shenzhen Composite Index and ChiNext stayed in positive territory. All three indexes pared gains after rising intraday; ChiNext and the STAR 50 briefly gained more than 1%. At the midday break, the Shanghai Composite was down 0.1%, the Shenzhen Composite Index was up 0.21% and ChiNext was up 0.1%. Turnover on the Shanghai and Shenzhen exchanges totaled 780.6 bln yuan, with more than 2,600 stocks advancing. Humanoid robotics led gains, with Slinge Intelligent Drive, Henggong Precision and Xianglou New Materials hitting their 20% limit-up; several others, including Lianyu, Zhenghe Industrial, Beite Technology and Jack Technology, hit their daily limit. Data security stocks also outperformed, while rare-earth and permanent-magnet shares fell, with Zhangyuan Tungsten down more than 8%."
     }
   ]
 }
