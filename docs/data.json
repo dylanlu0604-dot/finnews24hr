@@ -1,7 +1,35 @@
 {
-  "updated": "2027-01-01 02:14:40",
-  "count": 8110,
+  "updated": "2027-01-01 02:18:26",
+  "count": 8109,
   "items": [
+    {
+      "id": "mkt:01a2cd52-ac49-7772-a63f-35e380c483b6",
+      "time": "2027-01-01 02:17:56",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)"
+      ],
+      "text": "The Fed allotted $22.276 bln to 16 counterparties in its fixed-rate reverse repo operation."
+    },
+    {
+      "id": "5314103",
+      "time": "2027-01-01 02:15:54",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "16 家交易對手在美聯儲逆回購操作中獲得 222.76 億美元。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202701013969606498",
+      "time": "2027-01-01 02:12:19",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "據美國投資公司協會（ICI），美國貨幣市場基金資產升至8.088萬億美元。"
+    },
     {
       "id": "mkt:01a2cd4d-4478-7772-a63f-2f797548fbe2",
       "time": "2027-01-01 02:12:02",
@@ -71171,43 +71199,6 @@
         "USAR.O"
       ],
       "text": "MP Materials (MP.N) and USA Rare Earth (USAR.O) rose 3.69% and 4.73%, respectively, after hours."
-    },
-    {
-      "id": "em:qqyh_mlc:202612253963706072",
-      "time": "2026-12-25 02:16:48",
-      "tags": [
-        "央行",
-        "美聯儲"
-      ],
-      "text": "美聯儲週四隔夜逆回購協議（RRP）使用規模為8.5億美元。"
-    },
-    {
-      "id": "em:jjsj_mgsj:202612253963706072",
-      "time": "2026-12-25 02:16:48",
-      "tags": [
-        "經濟數據",
-        "美國"
-      ],
-      "text": "美聯儲週四隔夜逆回購協議（RRP）使用規模為8.5億美元。"
-    },
-    {
-      "id": "5301442",
-      "time": "2026-12-25 02:16:18",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "週四（12月24日），美聯儲隔夜逆回購協議（RRP）使用規模為8.5億美元（交易對手1家），上個交易日報14.15億美元。"
-    },
-    {
-      "id": "mkt:01a2a944-8440-7dd3-b28a-51c7f5e72179",
-      "time": "2026-12-25 02:16:08",
-      "tags": [
-        "MKT News",
-        "Macro & Rates",
-        "The Fed (FOMC)"
-      ],
-      "text": "The Fed accepted $850 million from one counterparty in its fixed-rate reverse repo operation."
     }
   ]
 }

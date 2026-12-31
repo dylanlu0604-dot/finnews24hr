@@ -1,7 +1,35 @@
 {
   "date": "2027-01-01",
-  "count": 91,
+  "count": 94,
   "items": [
+    {
+      "id": "mkt:01a2cd52-ac49-7772-a63f-35e380c483b6",
+      "time": "2027-01-01 02:17:56",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "The Fed (FOMC)"
+      ],
+      "text": "The Fed allotted $22.276 bln to 16 counterparties in its fixed-rate reverse repo operation."
+    },
+    {
+      "id": "5314103",
+      "time": "2027-01-01 02:15:54",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "16 家交易對手在美聯儲逆回購操作中獲得 222.76 億美元。"
+    },
+    {
+      "id": "em:jjsj_mgsj:202701013969606498",
+      "time": "2027-01-01 02:12:19",
+      "tags": [
+        "經濟數據",
+        "美國"
+      ],
+      "text": "據美國投資公司協會（ICI），美國貨幣市場基金資產升至8.088萬億美元。"
+    },
     {
       "id": "mkt:01a2cd4d-4478-7772-a63f-2f797548fbe2",
       "time": "2027-01-01 02:12:02",
