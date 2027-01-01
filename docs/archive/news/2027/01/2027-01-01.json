@@ -1,7 +1,107 @@
 {
   "date": "2027-01-01",
-  "count": 320,
+  "count": 331,
   "items": [
+    {
+      "id": "5314265",
+      "time": "2027-01-01 08:01:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "【華爾茲就美軍打擊古巴行動與國會共和黨人舉行電話會議】據《華盛頓太陽報》報道，美國常駐聯合國大使（即將出任白宮新聞秘書）邁克·華爾茲（Mike Waltz）已與國會參眾兩院的共和黨人舉行了電話會議，就美軍近期對古巴實施的軍事打擊行動進行溝通與說明。"
+    },
+    {
+      "id": "5314264",
+      "time": "2027-01-01 08:00:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "韓國12月出口同比 103.3%，預期 89%，前值 100.2%。韓國12月進口同比 39%，預期 35%，前值 42.4%。"
+    },
+    {
+      "id": "mkt:01a2ce8b-f8f5-7772-a642-a44b9a75d220",
+      "time": "2027-01-01 08:00:08",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's December imports rose 39% YoY, versus 35% expected and 42.4% previously."
+    },
+    {
+      "id": "mkt:01a2ce8b-f6b6-7772-a642-9e0da5695403",
+      "time": "2027-01-01 08:00:08",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea December exports rose 103.3% YoY, versus 87.9% expected; the previous reading was revised up to 100.3% from 100.2%."
+    },
+    {
+      "id": "mkt:01a2ce8b-eef6-7772-a642-92d63e92600e",
+      "time": "2027-01-01 08:00:06",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea's preliminary December trade balance was $61.58 bln, above the $53.05 bln forecast. November's figure was revised to $48.65 bln from $48.609 bln."
+    },
+    {
+      "id": "mkt:01a2ce8b-e923-7772-a642-8ace7277ae18",
+      "time": "2027-01-01 08:00:04",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. Republican Rep. Nancy Mace accused of overclaiming more than $11,000 in housing reimbursements】A House Ethics Committee staff report cited by the Wall Street Journal said outgoing U.S. Republican Rep. Nancy Mace received more than $11,000 in excess housing reimbursements in 2023 and 2024 and should repay the money to the U.S. Treasury. The report said her conduct did not appear sufficiently knowing and intentional to warrant criminal charges. The reimbursements involved a $1.6 mln Washington townhouse she co-owned with her former fiancé."
+    },
+    {
+      "id": "mkt:01a2ce8b-d67a-7772-a642-84539ab3d891",
+      "time": "2027-01-01 08:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "South Korea | Trade Balance Flash (Dec) | actual 61579999999.99999B | consensus 53050000000B | previous 48609000000B"
+    },
+    {
+      "id": "mkt:01a2ce8b-d66f-7772-a642-794ff4d070a9",
+      "time": "2027-01-01 08:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "South Korea | Exports (YoY) (Dec) | actual 103.3% | consensus 87.9% | previous 100.20%"
+    },
+    {
+      "id": "mkt:01a2ce8b-d646-7772-a642-7286c50f66bc",
+      "time": "2027-01-01 08:00:00",
+      "tags": [
+        "MKT News",
+        "Economic Calendar",
+        "Important"
+      ],
+      "text": "South Korea | Imports (YoY) (Dec) | actual 39% | consensus 35.00% | previous 42.40%"
+    },
+    {
+      "id": "5314263",
+      "time": "2027-01-01 07:59:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "【新版醫保商保目錄今起落地執行，多地要求定點醫院1月底前開藥事會】2027年1月1日，2026版基本醫保藥品目錄和創新藥目錄（簡稱“雙目錄”）正式落地執行，這意味著相關患者在醫院使用目錄內藥品可以享受醫保報銷資格。根據此前醫保部門要求，醫保定點醫療機構、工傷保險協議醫療機構和工傷康復協議機構原則上應於2027年2月底前召開藥事會。記者注意到，多個省市主動將時限提前，以加速藥品進院，比如江蘇要求自“兩目錄”公佈執行之日起1個月內召開專題藥事會；浙江要求在2027年1月底前召開藥事會，根據需要及時調整藥品配備或設立臨時採購綠色通道，定點醫療機構每個季度配備數量在20（按包裝單位計）以上的國談藥品品種不低於規定配備率。（澎湃）"
+    },
+    {
+      "id": "5314262",
+      "time": "2027-01-01 07:58:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "【Foxit披露管理控制檯系統遭網路攻擊】文件生產力平臺Foxit表示，攻擊者利用跨租戶授權漏洞訪問了其管理控制檯中的客戶整合設定和憑據。Foxit於12月29日檢測到異常活動。攻擊者獲取了SAML單點登入憑據以及用於目錄同步的Microsoft Entra ID客戶端金鑰。Foxit於12月30日釋出了該漏洞的緊急修復程式，並限制了內部系統訪問許可權、重置了密碼並更換了部分服務憑據。Foxit表示，目前沒有證據表明攻擊者直接登入過任何受影響客戶的管理控制檯。"
+    },
     {
       "id": "mkt:01a2ce88-62d3-7772-a642-68379f8c33c1",
       "time": "2027-01-01 07:56:14",
