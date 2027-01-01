@@ -1,7 +1,23 @@
 {
-  "updated": "2027-01-02 04:52:45",
+  "updated": "2027-01-02 04:56:21",
   "count": 7642,
   "items": [
+    {
+      "id": "5314818",
+      "time": "2027-01-02 04:55:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國地質調查局：湯加龐艾東南偏南117公里處發生5.2級地震。"
+    },
+    {
+      "id": "5314817",
+      "time": "2027-01-02 04:54:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：特朗普預計將授權對伊朗發動更多打擊。"
+    },
     {
       "id": "mkt:01a2d306-3e85-7772-a64a-586b0ddb5849",
       "time": "2027-01-02 04:52:11",
@@ -67024,29 +67040,6 @@
         "XAUUSD"
       ],
       "text": "【Iraqi militia group says it attacked U.S. base in Kuwait】The Islamic Resistance in Iraq said it attacked a U.S. military base in Kuwait on June 24 in response to what it called recent U.S. aggression against Iraq from bases in Kuwait. Kuwait’s Foreign Ministry said earlier that day that Iraqi militias carried out a drone attack in Kuwait on the evening of June 24, condemned the attack and reserved the right to defend itself."
-    },
-    {
-      "id": "mkt:01a2aefc-89bd-7dd3-b295-3eb6d1555491",
-      "time": "2026-12-26 04:55:15",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK",
-        "EURUSD",
-        "Impact bearish",
-        "DAX",
-        "XAUUSD",
-        "Impact bullish"
-      ],
-      "text": "【Finland says Russian military aircraft suspected of violating its airspace】Finland’s Defence Ministry said a Russian military aircraft was suspected of violating Finnish airspace near Porvoo on the evening of Dec. 25. Defence Minister Antti Häkkänen said the incident was being taken seriously and an investigation had begun. The Finnish Border Guard is investigating; Russia has not commented."
-    },
-    {
-      "id": "5303164",
-      "time": "2026-12-26 04:53:58",
-      "tags": [
-        "國際"
-      ],
-      "text": "【芬蘭稱一俄羅斯軍機涉嫌侵犯芬領空】當地時間12月25日，芬蘭國防部通報稱，當日晚間，一架俄羅斯武裝部隊飛機涉嫌在波羅的海波爾沃附近侵犯了芬蘭領空。據芬蘭國防部長海凱寧稱，芬蘭對此次涉嫌的領空侵犯事件予以高度重視，並已立即展開調查。他還表示，芬蘭邊防部門負責調查此次涉嫌的領空侵犯事件，並負責該事件後續資訊的釋出。目前，俄羅斯方面對此暫無回應。（央視新聞）"
     }
   ]
 }
