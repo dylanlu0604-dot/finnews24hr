@@ -1,7 +1,27 @@
 {
   "date": "2027-01-01",
-  "count": 355,
+  "count": 357,
   "items": [
+    {
+      "id": "mkt:01a2cea3-b04f-7772-a642-e6b40622584c",
+      "time": "2027-01-01 08:26:03",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bearish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "The United States has not carried out any strikes inside Iran, and the official was unaware of attacks on Iran by other countries' forces, Politico reported, citing a U.S. official."
+    },
+    {
+      "id": "5314282",
+      "time": "2027-01-01 08:25:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美軍中央司令部訊息人士否認對伊朗發動襲擊，伊朗多地跨年夜傳出爆炸聲】據美媒 NewsNation 援引美國中央司令部（CENTCOM）訊息人士報道，針對伊朗南部多地於跨年夜（當地時間2026年12月31日晚至2027年1月1日凌晨）傳出爆炸聲的訊息，美軍方面已明確否認對伊朗發動了任何軍事襲擊。此前，伊朗南部阿巴斯港、格什姆島及中部伊斯法罕等地接連傳出爆炸聲，伊朗國家電視臺隨後亦否認阿巴斯港機場遭到襲擊。目前，美、以、伊三國官方尚未就爆炸具體起因釋出正式宣告。"
+    },
     {
       "id": "5314281",
       "time": "2027-01-01 08:23:01",
