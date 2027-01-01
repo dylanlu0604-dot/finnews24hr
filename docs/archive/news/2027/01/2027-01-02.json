@@ -1,7 +1,20 @@
 {
   "date": "2027-01-02",
-  "count": 84,
+  "count": 85,
   "items": [
+    {
+      "id": "mkt:01a2d323-4b05-7772-a64a-a121fa9c7abe",
+      "time": "2027-01-02 05:23:54",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "【UK Prime Minister Holds Unannounced Meeting on Possible US Resumption of Strikes on Iran】UK Prime Minister Burnham convened senior ministers and government officials at short notice on Friday to discuss Iran’s security situation, sources said. The meeting was not publicly announced by Downing Street, and a government spokesperson declined to comment on security matters. The meeting does not indicate that the United States is about to resume military strikes on Iran, sources said, but reflects growing UK concern about a possible renewed conflict in the Middle East."
+    },
     {
       "id": "5314827",
       "time": "2027-01-02 05:19:17",
