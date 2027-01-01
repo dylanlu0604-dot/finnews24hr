@@ -1,7 +1,25 @@
 {
   "date": "2027-01-02",
-  "count": 85,
+  "count": 88,
   "items": [
+    {
+      "id": "mkt:01a2d32d-29ea-7772-a64a-acfc834d6ae6",
+      "time": "2027-01-02 05:34:41",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Storm Eric leaves 550,000 French households without power】Storm Eric left 550,000 households without power in France on Jan. 1, Prime Minister Sébastien Lecornu said. Grid operator Enedis was working to restore supply. Three people were injured, one seriously, and rail and road traffic was disrupted in some areas."
+    },
+    {
+      "id": "5314828",
+      "time": "2027-01-02 05:32:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國首相伯納姆週五臨時召集高階部長及政府官員開會，討論伊朗安全域性勢。"
+    },
     {
       "id": "mkt:01a2d323-4b05-7772-a64a-a121fa9c7abe",
       "time": "2027-01-02 05:23:54",
@@ -23,6 +41,14 @@
         "焦點"
       ],
       "text": "比特幣跌破48000美元，日內跌2.85%。"
+    },
+    {
+      "id": "5314826",
+      "time": "2027-01-02 05:16:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗高階官員：如敵人發動新的侵略 將面臨伊朗的反擊】當地時間1月1日晚，伊朗最高國家安全委員會秘書雷扎伊在社交媒體發文表示，敵人應當知曉，若對伊朗發動任何新的侵略，他們將面臨來自伊朗武裝部隊的前所未有的攻擊。雷扎伊說，“你們將要為一場史無前例的全球經濟危機承擔責任”。（央視新聞）"
     },
     {
       "id": "5314825",
