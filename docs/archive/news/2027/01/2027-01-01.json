@@ -1,7 +1,2557 @@
 {
   "date": "2027-01-01",
-  "count": 588,
+  "count": 889,
   "items": [
+    {
+      "id": "5314720",
+      "time": "2027-01-01 20:43:04",
+      "tags": [
+        "市場"
+      ],
+      "text": "【世界黃金協會：2027年金價上行潛力大於下行風險】截至2026年12月31日收盤，國際金價全年累計下跌約17%，創2013年以來最大年度跌幅，並終結了自2023年以來連續三年上漲的勢頭。從歷史最高到年內最低，價差約39%，金價年內波動率之高，歷史罕見。世界黃金協會稱，2027年金價上行潛力大於下行風險。"
+    },
+    {
+      "id": "mkt:01a2d145-acd0-7772-a648-0dabdcacb1ec",
+      "time": "2027-01-01 20:42:13",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Cuba's deputy foreign minister: How many countries are within 90 miles of another? Under the U.S. government's new aggressive policy, geographical proximity alone is enough to justify one country launching military aggression against another."
+    },
+    {
+      "id": "mkt:01a2d141-235f-7772-a648-077d4c6de03f",
+      "time": "2027-01-01 20:37:15",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Cuba’s deputy foreign minister accused the United States of committing a crime by launching a military attack on Cuba and suppressing U.S. citizens for engaging with the country, calling it a dangerous and absurd form of “new McCarthyism.”"
+    },
+    {
+      "id": "5314719",
+      "time": "2027-01-01 20:36:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【安全事件發生後，幣安錢包暫停加密貨幣中繼服務】據報道，幣安旗下加密貨幣錢包服務幣安錢包1月1日表示，在發生一起安全事件後，已暫停由第三方“Relay Protocol”所提供的服務。該安全事件導致Relay停止了所有受支援區塊鏈上的運營。Relay Protocol允許使用者在不同區塊鏈網路之間轉移和兌換加密貨幣。目前其尚未明確恢復服務的時間表。"
+    },
+    {
+      "id": "5314718",
+      "time": "2027-01-01 20:34:54",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【涉地方選舉“缺票”案 韓國投票系統供應商被查】韓國電子投票系統製造商Miru Systems公司被捲入2026年6月韓國地方選舉“選票短缺”事件的調查中。據法新社1月1日報道，一個特別檢察組正在調查韓國中央選舉管理委員會相關違規和腐敗嫌疑，Miru Systems是被查的多家企業之一，但目前尚未受到指控。Miru Systems1999年創立於韓國，生產選票印表機、電子計票機、選舉結果傳輸機等選舉相關軟硬體產品，是韓國電子投票系統主要供應商之一。訊息人士確認，韓國2026年6月地方選舉中採用了Miru Systems的選票印表機。（新華社）"
+    },
+    {
+      "id": "mkt:01a2d13e-ee7c-7772-a647-fe69e5f52d46",
+      "time": "2027-01-01 20:34:51",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Yemen government forces said they carried out 2,101 strikes across all fronts over the past several hours, including 62 airstrikes, 1,990 artillery strikes, 31 drone strikes and 18 rocket attacks. They said the strikes put 593 Houthi fighters out of action and destroyed or damaged 72 military vehicles and pieces of equipment."
+    },
+    {
+      "id": "5314717",
+      "time": "2027-01-01 20:34:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "歐盟委員會主席：熱烈歡迎立陶宛接任輪值主席國！ 未來幾個月的工作將決定我們的聯盟在未來多年的發展方向。我們的下一份長期預算必須滿足當今時代的需求，從競爭力到安全，無一例外。 同時，要確保在烏克蘭保衛整個歐洲的過程中，為其提供強有力且可預期的支援。"
+    },
+    {
+      "id": "mkt:01a2d13e-8855-7772-a647-f364b1faa358",
+      "time": "2027-01-01 20:34:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Yemen’s government forces said they continued operations on multiple fronts as part of the “Yemen Dawn” campaign. In Taiz, government forces and popular resistance fighters repelled Houthi attacks on the Mashra and Hadnan fronts and thwarted two infiltration attempts. The forces also carried out 42 airstrikes, destroying Houthi military facilities, command centers and equipment. The fighting left 427 Houthi fighters combat-ineffective and destroyed numerous vehicles and military assets."
+    },
+    {
+      "id": "5314716",
+      "time": "2027-01-01 20:33:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "【珠海機場2026年旅客吞吐量達1323萬人次】珠海機場1日披露的2026年度執行資料顯示，珠海機場全年完成旅客吞吐量1323萬人次，保障航班起降9.08萬架次，全年通達航點增至83個。"
+    },
+    {
+      "id": "5314715",
+      "time": "2027-01-01 20:29:42",
+      "tags": [
+        "公司"
+      ],
+      "text": "【2027年西安市汽車以舊換新政策公佈】2026年12月31日，西安市商務局釋出關於2027年西安市汽車以舊換新工作的公告，具體內容如下。1.支援個人消費者報廢個人名下乘用車、皮卡車，併購置新能源乘用車、新能源皮卡車，補助車價的12%，每輛補助不超過2萬元。2.支援個人消費者置換個人名下乘用車、皮卡車，併購置新能源乘用車、新能源皮卡車，補助車價的8%，每輛補助不超過1.5萬元。3.支援個人消費者新購新能源乘用車、新能源皮卡車，補助車價的6%，每輛補助不超過1.3萬元。以上具體實施細則和補貼申領平臺另行釋出，在未釋出前，自2027年1月1日起，報廢或轉讓舊車，購置新能源乘用車、新能源皮卡車的個人消費者，符合補貼政策的均納入補貼範圍。"
+    },
+    {
+      "id": "5314712",
+      "time": "2027-01-01 20:26:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "【歐盟12月儲氣庫採氣量低於往年同期】據分析歐洲天然氣基礎設施運營商協會（GIE）資料，歐盟在2026年冬季第一個月從地下儲氣庫抽取了111億立方米天然氣，為2023年以來12月的最低水平。"
+    },
+    {
+      "id": "mkt:01a2d137-2889-7772-a647-e9c6d437c349",
+      "time": "2027-01-01 20:26:22",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "【Mass rally in Istanbul backs Palestinians】A mass rally in Istanbul on Jan. 1 drew about 670,000 people, according to organizers, who said participants called for attention to the humanitarian situation in Gaza. The rally took place near Galata Bridge, with Turkish ministers, civil society representatives and public figures in attendance."
+    },
+    {
+      "id": "5314711",
+      "time": "2027-01-01 20:25:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "【俄常駐歐盟代表團：歐盟拒購俄液化氣將波及歐洲民眾】俄羅斯常駐歐盟代表團表示，歐盟在取暖季出於政治動機拒絕俄羅斯供應的液化氣，將使歐洲普通民眾承受沉重的經濟開銷。俄羅斯常駐歐盟代表團表示：\"歐盟在取暖季需求正旺之時出於政治動機拒絕俄羅斯供應的液化氣，將使歐洲普通民眾承受沉重的經濟開銷，天然氣和電力價格持續增長，通脹壓力加大。\""
+    },
+    {
+      "id": "5314710",
+      "time": "2027-01-01 20:23:09",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【美國紐約州RAISE AI法案週五正式生效 AI企業72小時內需上報重大安全事件】紐約州《負責任人工智慧安全與教育法案》（RAISE）於2025年透過，本週五正式落地。這是美國目前最嚴苛的人工智慧安全法規之一，對大型AI模型開發者新增安全事件上報要求。紐約州金融服務局下屬數字創新、治理、誠信與信任辦公室（DIGIT）表示，Anthropic、谷歌、Meta、微軟、OpenAI以及SpaceXSI均已註冊為前沿大型模型開發主體，將受新規約束。該法案要求AI企業在發現重大安全事件後72小時內向DIGIT上報，遠短於加州現行15天的安全事件上報時限。伊利諾伊州一項同類法案同樣於週五生效，該法案還要求在2028年前完成強制第三方審計並公開風險緩釋方案。"
+    },
+    {
+      "id": "mkt:01a2d133-0ae8-7772-a647-e74de2f73e72",
+      "time": "2027-01-01 20:21:52",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China Railway Guangzhou Group expects to carry 2.967 mln passengers on New Year’s Day】China Railway Guangzhou Group expects to carry 2.967 mln passengers on the first day of the New Year holiday, up 25,000, or 0.8%, from a year earlier and a record for the period."
+    },
+    {
+      "id": "5314709",
+      "time": "2027-01-01 20:14:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "【粵港澳大灣區開出2027年首趟中歐班列】1月1日，粵港澳大灣區2027年首趟中歐班列從廣州東部公鐵聯運樞紐(增城西站)鳴笛啟程，班列滿載廣東製造的工業分揀裝置、家電廚衛、日用消費品等，貨值約2000萬元，將經滿洲里口岸出境後，預計15天后抵達歐洲市場。（中新網）"
+    },
+    {
+      "id": "5314708",
+      "time": "2027-01-01 20:14:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "【元旦國鐵廣州局預計傳送旅客296.7萬人次】據國鐵廣州局1日通報，元旦假期首日，國鐵廣州局迎來客流高峰，預計傳送旅客296.7萬人次，較去年同期增加2.5萬人次，增幅0.8%，將創下歷史同期新高。"
+    },
+    {
+      "id": "5314707",
+      "time": "2027-01-01 20:13:22",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【國會將迎“藍色浪潮” 多項限制特朗普法案待表決】“藍色浪潮” 將於當地時間週日正式席捲國會山。民主黨將接管參眾兩院控制權，作為制衡特朗普總統的新在野力量，迅速推動立法與監督議程落地。這次新一屆國會罕見地在週末啟動，是依據美國憲法第20修正案，該條款規定每屆兩年任期於1月3日正午開幕。除首日的儀式環節之外，領導層要正式就任，當選議員宣誓就職，眾議院議事規則也需敲定。眾議院透過民主黨版議事規則方案，將定下傑弗里斯執掌眾議院的基調，確定眾議院執行方式，同時安排一批早期投票專案。議事規則方案末尾通常會附帶一批法案清單，是新一屆多數黨希望儘快提交全院表決的法案。規則決議文字尚未公開，但傑弗里斯以及其他民主黨高層已經放出訊號，首日以及首周優先推進的法案大機率包含這些內容。預期納入其中的法案包括：撤銷共和黨主導的醫療補助削減方案，以及一份戰爭權力決議，限制特朗普繼續在古巴發動打擊的許可權。"
+    },
+    {
+      "id": "mkt:01a2d12a-f2f7-7772-a647-de7798b1c11b",
+      "time": "2027-01-01 20:13:02",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Al Arabiya TV: Yemeni government forces are closing in on Al-Rashidah, on the outskirts of Taiz governorate."
+    },
+    {
+      "id": "mkt:01a2d129-ac7e-7772-a647-d6fd6a86a263",
+      "time": "2027-01-01 20:11:38",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "Norway’s foreign minister said Ukraine will remain a core issue on the OSCE agenda."
+    },
+    {
+      "id": "mkt:01a2d128-2e70-7772-a647-cc2d1df80d77",
+      "time": "2027-01-01 20:10:00",
+      "tags": [
+        "MKT News",
+        "Star Stocks",
+        "Tesla",
+        "Market Regions",
+        "Europe & UK",
+        "Market Themes",
+        "Magnificent 7",
+        "TSLA.O",
+        "Impact bearish"
+      ],
+      "text": "Tesla led Norway’s new-car registrations for a sixth consecutive year, with a 15.9% market share in 2026, down from 19.1% in 2025."
+    },
+    {
+      "id": "5314706",
+      "time": "2027-01-01 20:09:56",
+      "tags": [
+        "公司"
+      ],
+      "text": "【網傳尚界合作模式調整，客服回應：“尚界退出鴻蒙智行”訊息並不屬實】今日，關於“尚界退出鴻蒙智行”的傳聞再次引發關注。有網友發現，鴻蒙智行近日釋出了邀請好友購車得積分的活動。但參與的只有智界、享界、尊界三個車型，沒有問界和尚界。引發“尚界退出鴻蒙智行”的猜測。另外，網路上還流傳出一則《尚界關於鴻蒙智行合作模式的說明》，該說明稱，尚界仍然是鴻蒙智行大家庭的核心成員之一。即日起，尚界將在鴻蒙智行合作框架下探索新合作模式：產品定義、產品設計、品牌營銷、渠道零售、 服務體系由上汽集團主導，引望集團與華為終端參與賦能。對於上述說明的真實性，截至發稿前，鴻蒙智行和上汽方面均暫無回應。尚界客服則表示，網傳的“尚界退出鴻蒙智行”訊息並不屬實。但對於尚界未參與鴻蒙智行邀請好友購車得積分活動一事，客服表示暫未同步到相關資訊。（新浪科技）"
+    },
+    {
+      "id": "5314705",
+      "time": "2027-01-01 20:08:07",
+      "tags": [
+        "公司"
+      ],
+      "text": "【遠洋集團：境內債券重組涉及的股票經濟收益權選項等，未能在2026年實施】2026年12月31日，遠洋集團（03377.HK）釋出公告，其全資附屬公司北京遠洋控股集團有限公司（以下簡稱“遠洋控股”）境內債券重組現金購回選項已實施完成；原計劃於2026年12月31日前依次實施的股票經濟收益權選項、住宅專案收益抵債選項及商業專案收益抵債選項，因相關前置工作尚未完成，未能釋出相關重組選項的申報登記公告。"
+    },
+    {
+      "id": "5314704",
+      "time": "2027-01-01 20:04:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "【今日特朗普行程】\n1月1日 21:00（北京時間，下同）：特朗普總統在海湖莊園參加政策會議，閉門進行。\n1月1日 22:00：在海湖莊園接受媒體電話採訪，對隨行記者開放。"
+    },
+    {
+      "id": "5314703",
+      "time": "2027-01-01 20:04:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "登記資料顯示，2026年挪威新登記的汽車中，約98.2%為純電動汽車，2025年為95.9%。"
+    },
+    {
+      "id": "5314702",
+      "time": "2027-01-01 20:04:31",
+      "tags": [
+        "公司",
+        "焦點",
+        "國際"
+      ],
+      "text": "特斯拉連續第六年位居挪威新車註冊量榜首，2026年市場份額為15.9%，2025年為19.1%。"
+    },
+    {
+      "id": "5314701",
+      "time": "2027-01-01 20:04:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "【萬億分之一秒內實現逆轉 新方法有望大幅提升電子裝置運算速度】據科技日報，德國雷根斯堡大學研究團隊發現，無需藉助磁場，僅利用光的電場，就能在不到萬億分之一秒的時間內逆轉電子自旋方向，使原本不具有磁性的材料表面短暫呈現磁性。這種操控電子自旋的速率約為傳統電子裝置時脈頻率的1000倍，為突破現有電子裝置的資訊處理速度極限開闢了新路徑。相關研究成果發表於新一期《自然·光子學》雜誌。"
+    },
+    {
+      "id": "5314700",
+      "time": "2027-01-01 20:04:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "註冊資料顯示，中國汽車製造商在挪威的合併市場份額從2025年的13.8%和2019年的零上升至2026年的20.1%。"
+    },
+    {
+      "id": "5314699",
+      "time": "2027-01-01 20:02:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國國會即將換屆 特朗普面臨“跛腳鴨”執政新局面】民主黨拿下參眾兩院多數席位，特朗普正面對跛腳鴨總統的全新現實。在他想要鞏固自身政治遺產的階段，這構成了迄今為止對其政治影響力最大的挑戰。除兩黨議會均由民主黨掌控之外，在任期最後幾年，特朗普可能還會遇到國會共和黨人更願意和他的政府分道揚鑣的情況。一名共和黨策略師談及特朗普政府時表示：“他們很快就會意識到，國會共和黨人的立場，很大程度上不再由白宮的想法決定。”該策略師稱：“此前共和黨還把持眾議院議長、多數黨領袖職位的時候，白宮就已經顯得無足輕重。往後情況只會更糟。”不過有跡象表明，特朗普甚至未必需要依靠國會，他可以動用行政權力推進政策。特朗普第一任期的前立法事務總監馬克·肖特表示：“在第二任期裡，很明顯他並不覺得自己必須和國會密切配合，我認為他還會繼續這樣做。”"
+    },
+    {
+      "id": "mkt:01a2d120-c688-7772-a647-c75335d29b79",
+      "time": "2027-01-01 20:01:55",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "India's coal production rose 9.48% in December 2026 to 111.22 mln tonnes."
+    },
+    {
+      "id": "5314698",
+      "time": "2027-01-01 20:01:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度煤炭部：12月煤炭產量增長9.48%，達到1.1122億噸。"
+    },
+    {
+      "id": "5314697",
+      "time": "2027-01-01 20:01:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "Bridgepoint正考慮對EKF Diagnostics發起收購要約。"
+    },
+    {
+      "id": "mkt:01a2d11f-e8b6-7772-a647-ba1320c002a4",
+      "time": "2027-01-01 20:00:58",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "India’s coal dispatches rose 16.46% in December 2026 to 104.95 mln tonnes."
+    },
+    {
+      "id": "mkt:01a2d11f-c9d9-7772-a647-b0133e93f600",
+      "time": "2027-01-01 20:00:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Russian Defense Ministry said Ukrainian forces lost more than 595 militants in areas of responsibility of its military groupings in the week before the ceasefire."
+    },
+    {
+      "id": "5314696",
+      "time": "2027-01-01 20:00:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度2026年12月煤炭發運量增長16.46%，達到1.0495億噸。"
+    },
+    {
+      "id": "mkt:01a2d11e-fd8f-7772-a647-a9f2ddb3eaf8",
+      "time": "2027-01-01 19:59:58",
+      "tags": [
+        "MKT News",
+        "6862.HK"
+      ],
+      "text": "【Haidilao launches wedding banquet bookings】Haidilao has launched wedding banquet bookings through its mini-program, with reservations available up to 45 days in advance and staff typically contacting couples within 48 hours. The service offers customized menus, seating, venue decor and activities."
+    },
+    {
+      "id": "5314695",
+      "time": "2027-01-01 19:59:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2026年港股IPO募資超4100億港元：31只新股首日翻倍，年末超七成破發】據Wind資料統計，2026年港股共138家企業IPO掛牌，較2025年的117家增加21家，同比增長17.95%；IPO募資總額達4130.85億港元，較2025年的2869.10億港元增加1261.75億港元，同比增長43.98%。在全球主要股票市場中，港股IPO募資額僅次於納斯達克，排名全球第二。（澎湃）"
+    },
+    {
+      "id": "5314694",
+      "time": "2027-01-01 19:59:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "【數碼產品開啟元旦促銷：有新機比前一天還便宜】記者對比2026年12月31日和2027年1月1日多個手機品牌在電商平臺的銷售頁面發現，除了部分品牌主動下調中高階機型售價外，地方政府購新補貼、電商平臺會員優惠券等，也在接續釋放。不過，降價的幅度和持續時間也因品牌、地區、銷售渠道而有所不同。部分機型在元旦當天的銷售價格甚至低於前一天享受“國補”後的價格。但不可否認的是，當前儲存晶片等核心零部件的採購成本仍處於高位，消費電子市場也面臨一定的去庫存壓力。多家手機品牌集中降價，更多可能是為了把握元旦及春節前的銷售視窗，而並不意味著手機市場的漲價趨勢已經開始逆轉。（21財經）"
+    },
+    {
+      "id": "5314693",
+      "time": "2027-01-01 19:58:25",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【1月1日《新聞聯播》主要內容】今天《新聞聯播》主要內容有： 1.《求是》雜誌發表習近平總書記重要文章《深入學習貫徹黨的二十屆五中全會精神》； 2.習近平向瑞士新任聯邦主席致賀電； 3.團結一心拼搏進取 走好新的長征路——習近平主席二〇二七年新年賀詞引發熱烈反響； 4.央視快評：積聚奮發向上的力量 成就每個人的榮光和夢想； 5.加強國際傳播能力建設 為深化文明交流互鑑 推動構建人類命運共同體作出新貢獻——習近平總書記致信祝賀中國國際電視臺開播10週年引發熱烈反響； 6.電視專題片《續寫中國奇蹟新篇章——習近平總書記2026年治國理政紀實》今晚播出； 7.北京天安門廣場隆重舉行2027年元旦升國旗儀式； 8.天南地北迎新年 喜氣洋洋慶元旦； 9.國內聯播快訊： （1）第四次全國農業普查登記工作全面展開； （2）個人消費貸款可繼續享受財政貼息； （3）全國統一軍人家屬證今天起正式啟用； （4）第33屆世界大學生冬季運動會火炬傳遞舉行； （5）2026年約12億人次走進電影院； 10.立己達人美美與共 攜手同行共創未來——國際人士高度評價習近平主席二〇二七年新年賀詞； 11.國際聯播快訊： （1）伊朗稱已準備好果斷回應任何侵略； （2）古巴領導人：古美對話應以平等為基礎； 12.神州永珍。"
+    },
+    {
+      "id": "5314692",
+      "time": "2027-01-01 19:57:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "【高鐵寵物託運車站增至180座】2027年1月1日起，鐵路“愛寵行”服務再擴容，新增三門峽南、桂林、陽朔等10座辦理車站，總數達到180座。截至目前，鐵路部門已累計運輸寵物3.65萬餘單。這項服務有兩種模式，可根據情況選擇：一種是“攜寵出行”，在鐵路12306客戶端進入“寵物託運”模組提出預約；另一種是寵物自己坐高鐵，透過12306客戶端“寵物託運”模組選擇“愛寵單獨行”。（央視財經）"
+    },
+    {
+      "id": "5314691",
+      "time": "2027-01-01 19:56:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【海底撈正式上線婚宴預訂服務】海底撈正式上線婚宴預訂服務，消費者可透過海底撈小程式提交需求，提前45天預約，通常48小時內將有專人與新人聯絡。據瞭解，海底撈此前已在多地門店積累婚宴接待經驗，婚宴服務以個性化定製為主，可根據新人需求和賓客情況，在菜品搭配、桌位安排、現場佈置及互動環節等方面進行調整。"
+    },
+    {
+      "id": "5314690",
+      "time": "2027-01-01 19:55:23",
+      "tags": [
+        "市場"
+      ],
+      "text": "巴基斯坦KSE-100指數收盤上漲0.3%，報168,812.90點。"
+    },
+    {
+      "id": "5314689",
+      "time": "2027-01-01 19:54:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "【珠海兩大口岸客流車流創歷史新高】從珠海邊檢總站獲悉，2026年12月31日，橫琴口岸單日出入境車流首次突破1.5萬輛次，創該口岸啟用以來新高；截至當日12時，青茂口岸年內驗放出入境人員突破3900萬人次，重新整理歷史紀錄，同比增長約8%。"
+    },
+    {
+      "id": "mkt:01a2d119-5a86-7772-a647-a162cfa4cf5c",
+      "time": "2027-01-01 19:53:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Netanyahu is seeking to bring down the Eisenkot government, CNN reports, citing sources close to him."
+    },
+    {
+      "id": "5314688",
+      "time": "2027-01-01 19:52:30",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【報道：內塔尼亞胡謀劃推翻剛將他趕下臺的以色列新政府】反對黨領袖本雅明・內塔尼亞胡出於安全理由，從不出現在抗議人群當中。但每逢週六晚間，數萬名支持者聚集在特拉維夫卡普蘭路口，大螢幕上就會出現他的面孔，號召大家合力推翻取代他的現任政府。來自利庫德集團的訊息人士表示，內塔尼亞胡的核心目標是阻止另一大極端正統派政黨沙斯黨跟進倒向政府。“如果沙斯黨保持在聯盟之外，就更容易把聯合托拉猶太教黨拉出來；一旦該黨退出，整個政府就會崩塌。” 這名訊息人士還說，抗議活動的目的，就是在沙斯黨選民中消解本屆政府的合法性。接近這位前總理的訊息人士透露，內塔尼亞胡不打算短期內收手，他計劃向海外支持者募資，設立抗議指揮部，仿照 2023 年自由派針對他政府司法改革的抗議模式。"
+    },
+    {
+      "id": "5314687",
+      "time": "2027-01-01 19:50:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "古巴領導人：古巴革命在面臨最嚴峻威脅和風險之際迎來又一個週年紀念日。"
+    },
+    {
+      "id": "5314686",
+      "time": "2027-01-01 19:50:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "古巴領導人表示，走到今天需要許多代人作出巨大犧牲和非凡努力。"
+    },
+    {
+      "id": "mkt:01a2d115-92e9-7772-a647-9cf0c325d6d5",
+      "time": "2027-01-01 19:49:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Cuba's president vows to defend the country, saying Cuba will prevail."
+    },
+    {
+      "id": "5314685",
+      "time": "2027-01-01 19:49:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "【從俄氣到美氣：歐盟只是換了依賴而非贏得自主】2027年1月1日起，歐盟針對進口俄羅斯液化天然氣的禁令正式生效。管道天然氣禁令將於2027年9月30日生效。據歐洲媒體報道，這是“歐盟能源復甦計劃”的關鍵一步，該計劃旨在幫助歐洲能源市場擺脫對俄羅斯的依賴。不過，就在禁令生效前數週，歐洲買家仍在持續採購俄羅斯天然氣。芬蘭能源與清潔空氣研究中心（CREA）的資料顯示，2026年11月，歐洲從俄羅斯進口的天然氣量環比增長84%，主要原因是俄羅斯對法國和西班牙的出口量激增。該智庫將這一現象形容為一場名副其實的“最後一刻搶購潮”。（央視）"
+    },
+    {
+      "id": "5314684",
+      "time": "2027-01-01 19:48:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "【馬斯克： Grok 5 以 BF16 精度訓練，推理採用 MXFP8】有網友發文表示，“我想知道 Grok 5 是否採用 FP8（或更低精度）訓練，是否存在失效神經元。”馬斯克回應稱，“以 BF16 精度訓練，推理採用 MXFP8。下一輪大規模訓練將主要使用 MXFP8，目標是推理大部分採用 NVFP4。”"
+    },
+    {
+      "id": "5314683",
+      "time": "2027-01-01 19:47:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "馬斯克：NLL 目前還不如 1.8T，但它的表現絕對在向更好的方向發展，最終會明顯優於 1.8T。"
+    },
+    {
+      "id": "5314682",
+      "time": "2027-01-01 19:46:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗稱 2026 年 9 個月查獲源自阿富汗毒品超 320 噸、冰毒 30 噸。"
+    },
+    {
+      "id": "mkt:01a2d111-a003-7772-a647-95aba96fa8bf",
+      "time": "2027-01-01 19:45:22",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran seized more than 320 tonnes of various narcotics and 30 tonnes of methamphetamine in the first nine months of 2026, all originating in Afghanistan."
+    },
+    {
+      "id": "5314681",
+      "time": "2027-01-01 19:44:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度儲備銀行推出四項關鍵數字化舉措。"
+    },
+    {
+      "id": "5314680",
+      "time": "2027-01-01 19:42:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度電子和資訊科技部發布年齡估算檔案，以限制兒童內容。"
+    },
+    {
+      "id": "5314679",
+      "time": "2027-01-01 19:42:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "【高市早苗發文哀悼】據共同社1月1日報道，1日是觀測到最大震度7（日本標準），導致石川、新潟、富山3縣包括災害相關死亡在內770人喪生的能登半島地震發生三週年。當天在石川縣輪島市舉行了追悼儀式，參加者集體默哀。該縣在地震中有756人死亡，2024年9月的奧能登暴雨也造成21人死亡。日本首相高市早苗1日在自己的社交平臺X賬號發帖，強調將全力推進災區的恢復與重建，並向遇難者表示哀悼。（參考訊息）"
+    },
+    {
+      "id": "5314678",
+      "time": "2027-01-01 19:42:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度提議設立專家團隊，對兒童線上內容進行審查。"
+    },
+    {
+      "id": "5314677",
+      "time": "2027-01-01 19:41:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "根據歐洲天然氣輸送系統運營商網路（ENTSOG）資料計算，俄羅斯2026年經“土耳其溪”管道對歐洲的天然氣出口量維持在2025年創紀錄的180.6億立方米水平。"
+    },
+    {
+      "id": "5314676",
+      "time": "2027-01-01 19:40:26",
+      "tags": [
+        "公司"
+      ],
+      "text": "【Visa、萬事達信用卡境外盜刷又現】人在國內，信用卡也在身邊，卻突然收到境外消費通知。近期，部分持卡人在社交平臺反映，名下Visa、萬事達信用卡出現非本人發起的境外交易，部分交易被銀行風控系統攔截，也有交易成功扣款。記者從一家頭部網路安全廠商瞭解到，據其研判，近期信用卡盜刷事件數量未見明顯增長。另有一家股份行信用卡業務人士透露，該行近期已就相關情況開展內部核查，暫未發現信用卡盜刷集中出現的情況。有業內人士建議，國際卡組織進一步加強跨機構風險情報共享，髮卡行則可最佳化境外支付許可權的預設設定，考慮預設關閉境外無卡支付功能，由持卡人按需開啟。"
+    },
+    {
+      "id": "5314675",
+      "time": "2027-01-01 19:36:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗：埃及外交部長將參加定於星期日在德黑蘭舉行的多國地區外交部長會議，與會國家包括伊朗、巴基斯坦、土耳其、埃及、沙烏地阿拉伯和卡達。"
+    },
+    {
+      "id": "5314674",
+      "time": "2027-01-01 19:35:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以軍襲擊加沙多地致15人死亡】據巴勒斯坦通訊社1月1日報道，以軍當天在加沙地帶多地發動襲擊，共造成15人死亡。報道援引加沙城希法醫院的報告說，以軍襲擊加沙城東部圖法地區一處住宅，造成7人死亡，其中包括2名兒童和1名婦女。（新華社）"
+    },
+    {
+      "id": "mkt:01a2d108-7e70-7772-a647-8dfb63668715",
+      "time": "2027-01-01 19:35:23",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian Foreign Ministry spokesman Baghaei said the visit was part of diplomatic consultations with Egypt aimed at strengthening bilateral ties and discussing issues of mutual concern."
+    },
+    {
+      "id": "5314673",
+      "time": "2027-01-01 19:35:15",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【伊朗稱兩艘超級油輪在霍爾木茲海峽附近發生爆炸】當地時間2027年1月1日，伊朗伊斯蘭革命衛隊海軍表示，有兩艘超級油輪在觸雷後發生劇烈爆炸，並引發火災，一艘位於霍爾木茲海峽以東海域，另一艘位於蓋奈姆島以北海域。這兩艘超級油輪當時正在進行“船對船”轉運作業。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d108-4619-7772-a647-837948500b6c",
+      "time": "2027-01-01 19:35:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian Foreign Ministry spokesman Baghaei: Egyptian Foreign Minister Badr Abdelatty will visit Tehran on Jan. 2."
+    },
+    {
+      "id": "5314672",
+      "time": "2027-01-01 19:34:25",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【Anthropic空頭持倉半月激增近八成】據金融資料平臺MarketBeat釋出的資料，截至12月15日，Anthropic未平倉空頭股數達1.96億股，較11月底激增78.6%。同期，該公司股價上漲約21.4%。相比之下，SpaceX同期未平倉空頭股數僅增長6.9%，至1.68億股。"
+    },
+    {
+      "id": "5314671",
+      "time": "2027-01-01 19:33:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "【澤連斯基：2026年烏方接回3738名被扣押人員】當地時間1月1日，烏克蘭總統澤連斯基在其官方社交平臺釋出訊息稱，2026年，透過被扣押人員交換行動，烏克蘭方面共接回了3738名烏克蘭人。談及停火安排，澤連斯基表示，烏克蘭希望能夠首次實現三次為期48小時的停火，如實現，這將是衝突開始以來第一次迎來總計六天的停火。（央視新聞）"
+    },
+    {
+      "id": "5314670",
+      "time": "2027-01-01 19:33:30",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "印度央行：任命雷尼·阿吉特為新任執行董事。"
+    },
+    {
+      "id": "5314669",
+      "time": "2027-01-01 19:31:37",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印度10年期基準國債收益率收於7.3418%；前一交易日收盤報7.3040%。"
+    },
+    {
+      "id": "5314668",
+      "time": "2027-01-01 19:31:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "【土耳其伊斯坦布林舉行大規模集會聲援巴勒斯坦】土耳其最大城市伊斯坦布林1月1日舉行大規模集會，聲援巴勒斯坦、呼籲關注加沙地帶人道主義局勢。活動組織方稱約有67萬人參加。集會地點位於伊斯坦布林歐洲一側的加拉塔大橋附近。當天清晨，參加者陸續在伊斯坦布林多座歷史悠久的清真寺周邊集結，隨後組成隊伍向加拉塔大橋行進。在集會現場，民眾揮舞土耳其國旗和巴勒斯坦國旗，高呼支援巴勒斯坦的口號，並透過橫幅、標語及現場文藝表演表達對加沙民眾的聲援。據土耳其阿納多盧通訊社援引組織方訊息，約67萬人參加此次集會。多名土耳其部長級官員、民間組織代表和知名人士參加活動。（新華社）"
+    },
+    {
+      "id": "5314667",
+      "time": "2027-01-01 19:31:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "黎巴嫩軍方：抗議活動中還發生針對軍方人員和安全部隊的襲擊，襲擊者使用了軍用武器，包括在哈姆拉布利斯街向他們投擲手榴彈，造成24人受傷，其中兩名士兵傷勢危重。"
+    },
+    {
+      "id": "mkt:01a2d103-ea67-7772-a647-7ed9a83f90c4",
+      "time": "2027-01-01 19:30:23",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Al Jazeera reports an Israeli drone airstrike east of Deir al-Balah in central Gaza."
+    },
+    {
+      "id": "5314666",
+      "time": "2027-01-01 19:30:06",
+      "tags": [
+        "市場"
+      ],
+      "text": "巴基斯坦KSE-100指數初值上漲0.4%，至168,981.30點。"
+    },
+    {
+      "id": "mkt:01a2d103-3240-7772-a647-70851ea115ad",
+      "time": "2027-01-01 19:29:36",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iran says U.S. chose wrong target, will be decisively defeated in 2027】Iranian Assembly of Experts Deputy Chairman Akbari said Iran would decisively defeat the United States in 2027. He called 2026 a year that would be remembered globally, saying Washington had made a strategic miscalculation by acting against Iran, which he said was neither Venezuela nor Cuba."
+    },
+    {
+      "id": "5314665",
+      "time": "2027-01-01 19:28:58",
+      "tags": [
+        "公司"
+      ],
+      "text": "【中國首個藏語大模型DeepZang完成升級】從西藏覺羅數字產業管理有限公司(以下簡稱“西藏覺羅數字”)獲悉，DeepZang研發團隊已於近日完成新一代2.0版本全面升級，計劃1月底正式釋出，將首次推出三大藏語方言離線語音識別功能。據悉，DeepZang作為中國首個透過國家生成式人工智慧演算法和模型“雙備案”的原生藏語大模型，由西藏覺羅數字自主攻關研發，是中國首個完成國家生成式人工智慧備案的藏語大語言模型，填補了全球該領域技術空白，並獲得世界紀錄認證機構(WRCA)頒發的“世界首個藏語大語言模型”認證證書。"
+    },
+    {
+      "id": "5314664",
+      "time": "2027-01-01 19:28:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "【今冬珠江枯水期補水7.6億立方米 壓制河口鹹潮】水利部珠江水利委員會(下稱“珠江委”)1日通報稱，2026年12月上旬，按照水利部統一部署，該委統籌供水、生態、航運、發電等用水需求，實施2026—2027年枯水期首次“壓鹹補淡”集中補水，累計補水7.6億立方米，成功壓制河口鹹潮上溯。"
+    },
+    {
+      "id": "5314663",
+      "time": "2027-01-01 19:27:44",
+      "tags": [
+        "公司"
+      ],
+      "text": "【青藏高原鐵路2026年旅客傳送量創20年最高】中國鐵路青藏集團有限公司(以下簡稱“青藏集團公司”)1月1日訊息稱，2026年青藏高原鐵路全年累計傳送旅客達1965萬人次，創下青藏鐵路開通運營20年以來歷史最高紀錄。"
+    },
+    {
+      "id": "mkt:01a2d100-a83b-7772-a647-6f0baa29ac84",
+      "time": "2027-01-01 19:26:50",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China-Laos Railway cross-border passenger traffic rises more than 19% in 2026】China’s Mohan Entry-Exit Border Inspection Station said on Jan. 1, 2027, that the China-Laos Railway carried more than 340,000 cross-border passenger trips in 2026, up more than 19% YoY, involving travelers from 106 countries and regions."
+    },
+    {
+      "id": "5314662",
+      "time": "2027-01-01 19:26:49",
+      "tags": [
+        "市場"
+      ],
+      "text": "【中指研究院：2026年中國百城新房價格累計漲1.69% 二手房價累計跌6.12%】中指研究院2027年1月1日釋出的資料顯示，2026年12月，中國百城二手住宅均價為每平方米12219元(人民幣，下同)，全年累計下跌6.12%，跌幅較2025年收窄2.24個百分點；百城新建住宅均價為每平方米17372元，全年累計上漲1.69%，漲幅較2025年收窄0.89個百分點。"
+    },
+    {
+      "id": "5314661",
+      "time": "2027-01-01 19:26:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中老鐵路2026年運送跨境人員同比增長超19%】磨憨出入境邊防檢查站2027年1月1日通報，2026年，中老鐵路共運送來自106個國家和地區的出入境人員34萬餘人次，同比增長超19%。"
+    },
+    {
+      "id": "mkt:01a2d0ff-f15c-7772-a647-664a435ba028",
+      "time": "2027-01-01 19:26:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukrainian ombudsman Dmytro Lubinets said Ukraine and Russia have agreed in principle to a 500-for-500 prisoner exchange on Jan. 7."
+    },
+    {
+      "id": "5314660",
+      "time": "2027-01-01 19:24:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "烏克蘭監察員德米特羅·盧比涅茨表示，烏克蘭和俄羅斯已原則上同意於1月7日進行500對500的換俘。"
+    },
+    {
+      "id": "5314659",
+      "time": "2027-01-01 19:22:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度儲備銀行：面向歐洲清算銀行和海外商業銀行的互換便利將開放至1月15日。"
+    },
+    {
+      "id": "mkt:01a2d0fc-7b12-7772-a647-5d933a93ee6a",
+      "time": "2027-01-01 19:22:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "IRNA: Hassan-Zadeh, commander of Iran’s Rasoulollah Corps, said a military exercise codenamed “Defensive-Security Forces” will be held in Tehran on Jan. 6-9, 2027."
+    },
+    {
+      "id": "5314658",
+      "time": "2027-01-01 19:21:03",
+      "tags": [
+        "市場",
+        "觀點",
+        "焦點"
+      ],
+      "text": "【新浪財經整理：2026年華爾街28家機構標普500指數預測成績單】隨著2026年美股正式收官，新浪財經整理了華爾街28家機構年初對標普500指數的年末點位預測，並根據實際收盤點位計算其預測偏差，按預測準確度進行排名，供投資者參考。"
+    },
+    {
+      "id": "mkt:01a2d0fa-4a67-7772-a647-55717eeb432d",
+      "time": "2027-01-01 19:19:53",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Reserve Bank of India: Foreign exchange reserves stood at $702.43 bln in the week ended Dec. 25, up from $700.87 bln the previous week."
+    },
+    {
+      "id": "5314657",
+      "time": "2027-01-01 19:19:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度儲備銀行：截至12月25日當週，透過公開市場操作買入1億盧比債券。"
+    },
+    {
+      "id": "5314656",
+      "time": "2027-01-01 19:19:14",
+      "tags": [
+        "公司"
+      ],
+      "text": "【皖能新疆塔城托里80萬千瓦風電單日發電量創新高】皖能集團公眾號訊息，2026年12月29日，皖能新疆公司塔城托里80萬千瓦風電專案單日發電量達到970.1567萬千瓦時，重新整理專案投產發電紀錄，結算電費366.97萬元。該專案位於新疆塔城地區托里縣，總裝機規模79.965萬千瓦，已全容量投產並轉入商業運營，是皖能新疆公司成立以來首個全資收購的新能源專案。"
+    },
+    {
+      "id": "5314655",
+      "time": "2027-01-01 19:19:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【患者總體治療負擔降90%左右 百萬“抗癌針”醫保支付今起落地】作為新版醫保目錄最受關注的創新療法之一，CAR‑T（嵌合抗原受體T細胞）治療藥品也首次被納入國家基本醫保。今天（1月1日），多名接受治療的患者陸續拿到醫保直接結算的CAR‑T藥物治療單，曾經百萬元級的“天價抗癌藥”實現臨床可及。（央視新聞）"
+    },
+    {
+      "id": "5314654",
+      "time": "2027-01-01 19:18:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度儲備銀行：截至12月25日當週，印度外匯儲備 為7024.3億美元，前一週為7008.7億美元。"
+    },
+    {
+      "id": "5314653",
+      "time": "2027-01-01 19:17:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度外匯儲備在12月25日當週增至7024.3億美元。"
+    },
+    {
+      "id": "5314652",
+      "time": "2027-01-01 19:17:24",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "印度央行：截至12月31日，銀行透過掉期工具累計籌集外匯資金1668.8億美元。"
+    },
+    {
+      "id": "5314651",
+      "time": "2027-01-01 19:17:07",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【沃爾沃汽車韓國公司稱遭駭客攻擊】沃爾沃汽車韓國公司週五表示，在其中一個計算機系統遭到駭客攻擊後，公司正在調查客戶個人資料可能洩露的情況。該公司在致客戶的公告中稱，疑似洩露發生在週三，當時一個經銷商管理系統被未經授權的主體入侵。據信洩露的個人資訊包括姓名、電子郵件地址、電話號碼和生日，目前正在調查是否發生了洩露以及損失規模。該公司表示：“我們為此次事件給客戶造成的擔憂深表歉意。我們將努力確保類似事件不再發生。”"
+    },
+    {
+      "id": "5314650",
+      "time": "2027-01-01 19:15:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "敘利亞外交部表示，外交與僑民事務部長接到約旦雜湊姆王國外交大臣的電話。"
+    },
+    {
+      "id": "mkt:01a2d0f6-449e-7772-a647-4c3c4c7fa596",
+      "time": "2027-01-01 19:15:29",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "The Reserve Bank of India said banks had raised a cumulative $166.88 billion in foreign currency funding through forex swap facilities as of Dec. 31."
+    },
+    {
+      "id": "5314649",
+      "time": "2027-01-01 19:13:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【樂道汽車將於二季度推出全新戰略產品】1月1日，蔚來創始人、董事長、CEO李斌宣佈，樂道汽車將於今年二季度推出全新戰略產品，定位智慧雙艙中大型SUV，瞄準家庭油轉電市場。"
+    },
+    {
+      "id": "5314648",
+      "time": "2027-01-01 19:12:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "【幻方招聘刷屏！百億量化私募2026年淨增近650人，追求極致人才密度、AI槓桿、研究“品味”，量化私募“搶人”策略變了】近期，幻方量化一則招聘刷屏：投研、資料分析、戰略研究及人力、財務、市場等崗位，上海、杭州、北京三地同步在招，955工作制、提供六險一金與全球培訓體系等福利。量化“一哥”也下場搶人，量化私募在2026年的招聘節奏明顯加快。私募排排網資料顯示，截至2026年11月底，國記憶體續的7114家證券類私募員工合計7.12萬人，比年初淨增2715人（不含年內新備案私募）；其中百億量化私募淨增646人，佔全行業淨增量約24%，斷層領跑。75家百億量化私募中近九成實現人員淨增長。"
+    },
+    {
+      "id": "5314647",
+      "time": "2027-01-01 19:11:46",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【韓國選票短缺風波擴大 全球選舉裝置供應商遭調查】韓國去年6月地方選舉因選票短缺引發爭議，當局隨後對中央選舉管理委員會展開調查。媒體調查發現，業務遍及全球的韓國主要選舉裝置供應商Miru Systems也捲入調查，涉嫌行賄及違反採購合約。三名知情人士證實，Miru是特別檢察組調查的企業之一，韓國去年6月地方選舉提前投票環節使用的選票印表機，正是由這家公司提供的。"
+    },
+    {
+      "id": "5314646",
+      "time": "2027-01-01 19:11:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "【微軟：2027 年將是 Windows Server 2028 大有看頭的一年】繼 2026 年 11 月公佈 Windows Server 2028 預覽版後，微軟趁著歲末年初再度為新系統預熱，宣稱 2027 年將是 Windows Server 2028 的“重頭年”，AI、安全、儲存和虛擬化等方面均有重大升級。"
+    },
+    {
+      "id": "mkt:01a2d0f1-fffa-7772-a647-45e67334d79e",
+      "time": "2027-01-01 19:10:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iran denies supplying drones and offensive weapons to Cuba】Iranian Foreign Ministry spokesman Baghaei on Dec. 31, 2026, denied claims that Tehran had supplied drones and offensive weapons to Cuba, calling them “complete lies.” He accused Israel of spreading misinformation to the United States and Washington of using the claims to justify an attack on Cuba, saying there was no basis for such action under international law. Baghaei also criticized some European countries for not opposing U.S. attacks on Cuba."
+    },
+    {
+      "id": "5314645",
+      "time": "2027-01-01 19:09:19",
+      "tags": [
+        "公司"
+      ],
+      "text": "【博道基金莫泰山：2027年權益投資將重回阿爾法時代】在博道基金董事長莫泰山看來，經過2026年下半年的調整，市場已站在一個賠率與勝率都相對友好的位置上。2027年上市公司盈利仍將增長但增速放緩，市場估值處於合理略偏低水平，指數大機率均衡震盪，權益投資或將重回阿爾法時代。（新華財經）"
+    },
+    {
+      "id": "mkt:01a2d0f0-2b04-7772-a647-3f7190f91113",
+      "time": "2027-01-01 19:08:50",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "India cuts windfall tax on diesel exports to zero from 0.5 rupees per liter, effective Jan. 1."
+    },
+    {
+      "id": "5314644",
+      "time": "2027-01-01 19:08:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "根據命令，自1月1日起，印度將柴油出口暴利稅從每升0.5盧比下調至零。"
+    },
+    {
+      "id": "mkt:01a2d0ee-c75d-7772-a647-369f5cc09a4c",
+      "time": "2027-01-01 19:07:18",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China",
+        "SSE Composite",
+        "Impact mixed",
+        "Hang Seng Index"
+      ],
+      "text": "【Bodao Fund’s Mo Taishan: China equity investing to return to an alpha-driven era in 2027】China’s A-share market rose early in 2026 before retreating: the Shanghai Composite briefly reached 4,466 in mid-May, then ended the year at 3,786.04, down 9.06%. Bodao Fund Chairman Mo Taishan said the H2 correction has left the market with a relatively favorable balance of risk and return. Corporate earnings are expected to grow in 2027, but at a slower pace, while valuations are reasonable to slightly low. The index is likely to trade in a balanced range, with equity investing potentially returning to an alpha-driven era. Liquidity and policy are key variables: U.S. inf that triggers rate hikes or keeps rates higher for longer would weigh on global risk assets, while the opposite would support a rebound. Hong Kong stocks, which are more liquidity-sensitive, may feel the impact more directly."
+    },
+    {
+      "id": "5314643",
+      "time": "2027-01-01 19:06:18",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【馬斯克 SpaceX 曬 2026 成績：人類首次“雙回收”、火箭複用 37 次創紀錄、平均約 2.7 天發射一次】全球首富埃隆 · 馬斯克（Elon Musk）旗下航天公司 SpaceX 今天（2027 年 1 月 1 日）在 X 平臺釋出推文，宣佈團隊在 2026 年完成 136 次獵鷹火箭發射任務和 5 次星艦飛行任務。根據官方曬出的資料，2026 年獵鷹 9 號執行 133 次發射任務，獵鷹重型執行 3 次，全年將數千個有效載荷送入軌道，平均不到三天發一枚火箭。在載人航天和貨運方面，龍飛船全年將 8 名宇航員送往國際空間站，併為美國宇航局執行兩次補給任務，運送科學研究物資。複用方面，一枚獵鷹 9 號第一級火箭完成第 37 次發射和著陸，是首枚達到這一次數的火箭。SpaceX 稱星艦專案在 2026 年取得突破性進展，搭載猛禽 3 發動機的星艦與超重型 V3 首次亮相。據 SpaceX 介紹，此後每次飛行都在前一次的基礎上推進，星艦陸續實現首次入軌飛行，以及首次回收。"
+    },
+    {
+      "id": "mkt:01a2d0ec-16a3-7772-a647-2a0709d95c31",
+      "time": "2027-01-01 19:04:22",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "Beijing ports handled 23.475 million inbound and outbound passenger trips in 2026, up 9.3% YoY and the highest level since 2020, the Beijing General Station of Exit and Entry Frontier Inspection said on Jan. 1."
+    },
+    {
+      "id": "mkt:01a2d0ec-022b-7772-a647-27df854ec936",
+      "time": "2027-01-01 19:04:17",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "DAX",
+        "Impact bearish"
+      ],
+      "text": "【Russian Defence Ministry says Ukraine violated ceasefire more than 4,000 times】The Russian Defence Ministry said Ukraine violated the New Year ceasefire 4,007 times from 00:01 local time on Dec. 31, 2026, when it took effect, to midday on Jan. 1, 2027. It reported one missile strike, 3,840 drone uses, 431 bombings, 162 artillery strikes and four attacks on Russian positions. Ukraine had not commented."
+    },
+    {
+      "id": "5314642",
+      "time": "2027-01-01 19:04:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "Maruti Suzuki 12月產量同比下降至159,199輛，上年同期為211,939輛。"
+    },
+    {
+      "id": "5314641",
+      "time": "2027-01-01 19:02:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "【40克大金鐲暴跌26000元】2026年最後一個交易日（12月31日），現貨黃金漲1.46%，收報3577.17美元/盎司。但縱觀全年，現貨黃金2026年累計下跌超17%，創下2013年以來最大年度跌幅。國內金飾價格也同步回落。記者據13家主流品牌門店掛牌價統計，12月31日，周大福、老廟黃金、謝瑞麟等品牌金價已回落至1055元至1068元/克區間，中國黃金低至958元/克，較年初單克平均下跌302元，較年內最高點單克平均下跌652元。按此計算，年末購買40克大金鐲可較年初少花約1.2萬元，較年內最高點可節省約2.6萬元。（中新經緯）"
+    },
+    {
+      "id": "5314640",
+      "time": "2027-01-01 19:01:59",
+      "tags": [
+        "其他"
+      ],
+      "text": "【北京口岸2026年出入境人員超2347萬人次 創2020年以來新高】北京邊檢總站1月1日釋出，2026年北京口岸全年出入境人員總量達2347.5萬人次，同比增長9.3%，創2020年以來新高。"
+    },
+    {
+      "id": "5314639",
+      "time": "2027-01-01 19:01:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度證券交易委員會：取消附加披露框架。"
+    },
+    {
+      "id": "5314638",
+      "time": "2027-01-01 19:00:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "【俄國防部：停火期間烏軍違規超4000次】當地時間2027年1月1日午間，俄羅斯國防部通報稱，2026年12月31日0時01分新年停火實施起至2027年1月1日通報時，烏方共違反停火制度4007次，包括實施導彈襲擊1次，使用無人機3840架，投彈431次，炮擊162次，以及向俄軍陣地發起攻擊4次。目前，烏克蘭方面對此暫無回應。（央視新聞）"
+    },
+    {
+      "id": "5314637",
+      "time": "2027-01-01 18:59:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "MOIL將電解二氧化錳價格每噸下調10,000盧比至170,000盧比。"
+    },
+    {
+      "id": "5314636",
+      "time": "2027-01-01 18:59:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "MOIL下調部分電解二氧化錳片價格。"
+    },
+    {
+      "id": "5314635",
+      "time": "2027-01-01 18:59:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2027年1月全國自然災害風險形勢釋出】近日，國家防災減災救災委員會辦公室、應急管理部會同自然資源部、水利部、農業農村部、中國氣象局、國家能源局、國家林草局等部門召開會商會，對2027年1月全國自然災害風險形勢進行會商研判。綜合分析認為，1月份，東北、西北和內蒙古等部分地區階段性雪災風險高，華東、華中、西南、華南等部分地區階段性低溫雨雪冰凍災害風險較高；廣東、四川、雲南局地森林火險等級高；華東、中南、西南、西北等部分地區地質災害風險較高；西南部分地區可能出現階段性乾旱。"
+    },
+    {
+      "id": "5314634",
+      "time": "2027-01-01 18:54:27",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【困難群眾一次性生活補助發放元旦前已有序完成】日前，記者從民政部獲悉，為切實改善困難群眾基本生活，民政部、財政部日前啟動向特困人員、孤兒等困難群眾發放一次性生活補助。補助所需資金全部由中央和省級財政承擔，其中中央財政承擔95%。發放工作已於元旦前有序完成。（新華社）"
+    },
+    {
+      "id": "5314633",
+      "time": "2027-01-01 18:53:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "豐田印度2026年總銷量增長1%，至391,308輛。"
+    },
+    {
+      "id": "5314632",
+      "time": "2027-01-01 18:52:19",
+      "tags": [
+        "公司"
+      ],
+      "text": "豐田基洛斯卡汽車公司2026年銷量為391,308輛。"
+    },
+    {
+      "id": "5314631",
+      "time": "2027-01-01 18:51:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "【寧波空港口岸去年進出境人員超92萬人次】據寧波海關資料，2026年寧波海關所屬寧波機場海關共監管進出境人員超92萬人次，寧波空港口岸進出境人員保持高位執行，國際及地區客運航班穩步加密，航線網路進一步拓展。"
+    },
+    {
+      "id": "5314630",
+      "time": "2027-01-01 18:50:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗否認向古巴提供無人機和進攻性武器】伊朗外交部發言人巴加埃2026年12月31日接受伊朗伊斯蘭共和國廣播電視臺採訪時，否認有關伊朗向古巴提供無人機和進攻性武器的說法，稱相關指控“完全是謊言”。巴加埃表示，以色列向美國散佈虛假資訊，美方重複這些謊言，並以此作為襲擊古巴的藉口。這一藉口毫無國際法依據，實質上是在為侵略行徑和罪行辯護。巴加埃說，古巴長期遭受嚴厲制裁，古巴人民所追求的是自主決定本國政治和經濟制度的權利。他還批評部分歐洲國家對美國襲擊古巴的行為袖手旁觀。（新華社）"
+    },
+    {
+      "id": "5314629",
+      "time": "2027-01-01 18:50:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "幣安：幣安錢包的跨鏈橋接服務迅速暫停了 Relay 提供的路由。"
+    },
+    {
+      "id": "5314628",
+      "time": "2027-01-01 18:49:56",
+      "tags": [
+        "市場"
+      ],
+      "text": "幣安：經我們調查，本次事件中損失的資金存放在 Relay 的託管合約中。"
+    },
+    {
+      "id": "5314627",
+      "time": "2027-01-01 18:49:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "幣安：我們尚未發現任何使用幣安錢包跨鏈橋服務的使用者出現資產損失。"
+    },
+    {
+      "id": "5314626",
+      "time": "2027-01-01 18:49:50",
+      "tags": [
+        "市場"
+      ],
+      "text": "幣安：我們還將受影響的合約列入黑名單，防止幣安錢包使用者向其授予新的批准。"
+    },
+    {
+      "id": "mkt:01a2d0de-c261-7772-a647-1a742d7906cc",
+      "time": "2027-01-01 18:49:49",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "【Iran’s IRGC: U.S. has failed, but must not be underestimated】Iranian Revolutionary Guard Corps commander Vahidi said the United States had lost the military conflict but was counting on eroding Iranian society’s resilience and triggering economic collapse. He said Iran must prevent those efforts from undermining its gains and warned against underestimating a weakened enemy."
+    },
+    {
+      "id": "5314625",
+      "time": "2027-01-01 18:49:46",
+      "tags": [
+        "其他"
+      ],
+      "text": "幣安：所有支援的鏈上中繼服務已暫停，恢復時間尚未確定。"
+    },
+    {
+      "id": "mkt:01a2d0dd-df03-7772-a647-10dcbbece9a5",
+      "time": "2027-01-01 18:48:50",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "IRGC Commander Vahidi said the enemy had already lost the military war but was now banking on weakening social resilience in Iran and an economic collapse."
+    },
+    {
+      "id": "5314624",
+      "time": "2027-01-01 18:48:27",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "澤連斯基：烏克蘭現在擁有與農業部門相當的國防工業，這在戰前是沒有的。現在我們擁有大量就業崗位——僅烏克蘭就有超過500家公司，海外聯合生產也有許多機會。"
+    },
+    {
+      "id": "5314623",
+      "time": "2027-01-01 18:48:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "澤連斯基：烏克蘭能給出的是經驗、技術和一支強大的軍隊，當今歐洲無人能及。我們可以分享經驗，所有軍隊都將達到同一水平。"
+    },
+    {
+      "id": "5314622",
+      "time": "2027-01-01 18:47:35",
+      "tags": [
+        "其他"
+      ],
+      "text": "【上海口岸2026年出入境外籍人員增長19.5%】從上海邊檢總站獲悉，2026年，上海口岸出入境外籍人員超1509萬人次，同比增長19.5%。其中，享受各類免籤政策入境的外籍人員達501.3萬人次，佔入境外籍人員總量的近七成。外籍人員來華熱度持續攀升，成為上海口岸出入境客流增長的一大亮點。（新華社）"
+    },
+    {
+      "id": "5314621",
+      "time": "2027-01-01 18:47:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗革命衛隊總司令稱敵方軍事對抗失利，寄望於社會動盪與經濟崩潰】瓦希迪將軍表示，敵人在軍事衝突中已經失敗，但正寄希望於社會韌性瓦解以及經濟崩潰。伊朗伊斯蘭革命衛隊總司令艾哈邁德・瓦希迪將軍在布什爾省與伊瑪目薩迪克革命衛隊分部副手及官員會面時，談及該省的重要地位。他稱：“該省擁有豐富的海洋、陸地、經濟、商貿、農業、漁業以及石化資源。阿薩盧耶是本國核心石化樞紐，布什爾港是伊朗重要商貿港口之一。”“因此，布什爾應當成為問題最少的省份之一。即便出現問題，也要把影響降到最低，該省還應當具備支援其他省份的能力。”"
+    },
+    {
+      "id": "5314620",
+      "time": "2027-01-01 18:46:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "【今日特朗普要聞】\n1、特朗普表示，尚未就是否恢復對伊朗的大規模軍事打擊作出決定，目前沒有“迫在眉睫”的行動。\n2、特朗普拒絕排除向古巴派遣美國地面部隊的可能性，稱“所有選項都在桌面上”，並預計卡斯特羅家族將離開古巴。\n3、特朗普證實，他已聽取以色列方面的情報簡報，內容涉及古巴無人機可能對其海湖莊園構成威脅。\n4、特朗普表示，美國正努力撤離滯留在古巴的美國公民。\n5、特朗普宣佈設立汽車投資激勵計劃，對在美國新建工廠的合資格汽車製造商提供進口關稅優惠，並將2027年12月31日設為汽車產能擴張承諾的最後期限。同時，特朗普宣佈將加拿大汽車關稅從25%上調至35%，但未明確生效日期。\n6、特朗普簽署《2026年網聯汽車安全法案》。\n7、特朗普此前宣佈的進口櫥櫃和浴室櫃關稅於1月1日從25%上調至50%，部分軟體木製品關稅從25%上調至30%。\n8、特朗普宣佈任命美國國家環境保護局局長李·澤爾丁兼任美國常駐聯合國代理代表，即刻生效。\n9、卡達埃米爾與特朗普通電話，討論透過外交努力緩和地區緊張局勢、防止衝突擴大。"
+    },
+    {
+      "id": "5314619",
+      "time": "2027-01-01 18:45:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "【寒潮影響趨於結束，還有冷空氣和強降雪嗎？】跨年寒潮影響將趨於結束，明後天，我國大部地區將迎來短暫的升溫。4日至6日還有冷空氣影響我國，部分地區降溫將超8℃。乾冷空氣持續控場，未來7天全國大部降水稀少，小雨雪將主要集中在西南地區。今天，寒潮繼續南下，黃河以南多地降溫明顯，其中，準靜止鋒向西推進，雲南東南部一帶降溫幅度達到了8至16℃。（央視新聞）"
+    },
+    {
+      "id": "5314618",
+      "time": "2027-01-01 18:45:03",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【美國本土銀行越來越難找到下一代管理層】美國數以千計的本土銀行正越來越難找到下一代管理層。資訊調研機構 Bank Director 和獵頭公司 Chartwell Partners 聯合調查顯示，資產規模低於 1000 億美元的銀行中，僅有 9% 表示已經確定首席繼任人選、時間安排和執行方案，這一比例較前一年的 17% 有所下降。"
+    },
+    {
+      "id": "mkt:01a2d0d8-a32b-7772-a647-0ada227ed38b",
+      "time": "2027-01-01 18:43:07",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Zelenskiy: Ukraine began domestic production of ballistic missiles last year and is gradually moving closer to building its own ballistic missile defense system. Both developments are crucial."
+    },
+    {
+      "id": "mkt:01a2d0d8-948e-7772-a647-04eb33cc1f77",
+      "time": "2027-01-01 18:43:04",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukrainian President Zelenskiy said Putin fears an open announcement of mass mobilization would provoke a strong reaction from Russian society, so he is pursuing it more covertly. Russia’s military is set to shrink from 2026, with 42,000 recruits per month versus 52,000 losses."
+    },
+    {
+      "id": "mkt:01a2d0d8-4895-7772-a646-f944d756d0b2",
+      "time": "2027-01-01 18:42:44",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Ukrainian President Zelenskiy said Russia loses more than 50,000 troops a month while recruiting more than 40,000, leaving its forces in net decline. Moscow wants to expand its army but fears a domestic backlash."
+    },
+    {
+      "id": "mkt:01a2d0d8-3c0d-7772-a646-f0fecdf8d37c",
+      "time": "2027-01-01 18:42:41",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "Ukrainian President Zelenskiy said Russia launched multiple major attacks on civilians over the past year but is paying a heavy price on the battlefield, losing thousands more personnel each month than it recruits."
+    },
+    {
+      "id": "5314617",
+      "time": "2027-01-01 18:42:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度銀行：截至12月31日的總存款同比增長12.8%。"
+    },
+    {
+      "id": "5314616",
+      "time": "2027-01-01 18:42:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "澤連斯基：去年烏克蘭開始生產自己的彈道導彈。當然，我們也在逐步接近建立自己的反導系統。"
+    },
+    {
+      "id": "5314615",
+      "time": "2027-01-01 18:41:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "澤連斯基：俄羅斯每月損失超過5萬人，而動員人數超過4萬人。他們處於負增長狀態——軍隊規模並未擴大。"
+    },
+    {
+      "id": "5314614",
+      "time": "2027-01-01 18:40:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦總理：我誠摯祈禱新的一年為地區和世界帶來更多和平與穩定，並透過集體努力和對人類的共同承諾，創造一個所有人都能安全、有尊嚴和繁榮生活的未來。"
+    },
+    {
+      "id": "5314613",
+      "time": "2027-01-01 18:38:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度已通知鋼鐵行業的溫室氣體排放強度目標。"
+    },
+    {
+      "id": "5314612",
+      "time": "2027-01-01 18:38:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗革命衛隊：兩艘超級油輪在迦納姆島以北海域觸雷起火，指其走私石油】伊朗革命衛隊海軍週五表示，兩艘超級油輪在霍爾木茲海峽以東、迦納姆島以北觸雷後起火。宣告稱，爆炸威力巨大，伊朗沿海地區都能聽到。革命衛隊指責這兩艘船透過隱蔽的船對船轉運走私石油，但未提供證據，也未說明油輪身份。伊朗常規海軍此前報告稱，兩艘油輪在海峽以東觸雷，目前尚不清楚兩份宣告是否指同一批船隻。"
+    },
+    {
+      "id": "5314611",
+      "time": "2027-01-01 18:37:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "澤連斯基：遺憾的是，在這些停火的前一天和後一天，俄羅斯為所欲為地發動襲擊，因為它不想要和平。"
+    },
+    {
+      "id": "5314610",
+      "time": "2027-01-01 18:36:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "澤連斯基：我感謝美國人、烏克蘭人和歐洲人——所有談判團隊——以及我們在中東和聖座的夥伴。"
+    },
+    {
+      "id": "5314609",
+      "time": "2027-01-01 18:35:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "【追覓重啟：核心供應商背水一戰，暫時不付錢“也願意繼續幹”】2026年12月22日，京東集團宣佈決定向追覓科技注資。對彼時處於風口浪尖上的追覓科技而言，京東注資為其迎來了喘息之機，也給供應商和行業釋放了確定性。近日，有清潔電器業內資深人士向記者透露：“京東注資訊息釋放後，強化了供應商對追覓的信心，整個清潔電器行業上下游都鬆了一口氣。畢竟一個品牌成敗背後，影響的是眾多上下游企業。”同時，有追覓科技核心大供應商坦言：“只要俞浩（追覓科技創始人兼CEO）有信心把追覓挽救回來，我們就能看到希望，就怕他躺平。”（每經）"
+    },
+    {
+      "id": "5314608",
+      "time": "2027-01-01 18:33:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "TVS Supply Chain完成五個業務部門的合併。"
+    },
+    {
+      "id": "5314607",
+      "time": "2027-01-01 18:29:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "【生態環境部（國家核安全域性）組織開展核電駐場監督影片直報活動】2027年1月1日上午，新年伊始，生態環境部（國家核安全域性）在京組織開展月度例行核電駐場監督影片直報活動。生態環境部副部長、國家核安全域性局長董保同出席，代表部黨組、部領導班子向元旦假期堅守在核電一線的駐場監督員致以新年慰問，聽取各核電駐場監督員重點關注問題及近期監督計劃的報告，對後續監督工作作出部署要求。活動強調，駐場監督員要督促營運單位落實核安全主體責任，緊盯執行和建造事件處理、大修質量、異物處置、新機組除錯、重大施工節點、裝置調配等問題，強化縱深防禦有效性核查；持續提高監督能力、精準識別核安全風險，做到早識別、早研判、早處置；對直報反映的核電基地重點問題事項閉環跟蹤、動態評估，守牢核安全防線。"
+    },
+    {
+      "id": "mkt:01a2d0cc-159a-7772-a646-e94ab1d91865",
+      "time": "2027-01-01 18:29:25",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "NIO.N",
+        "Impact bullish"
+      ],
+      "text": "【Nio CEO Li Bin says 2027 is a pivotal year for the company】Nio will focus in 2027 on strengthening its premium-market lead, deepening operational and organizational capabilities, and laying the groundwork for growth over the next three to five years. Nio, Onvo and Firefly will launch new models on schedule. The company will fully implement a six-layer AI-native CBU operating structure to shorten decision-making times and improve efficiency, while continuing full-stack smart EV R&D, expanding its charging and battery-swap and sales-service networks, and using Firefly to lead its global expansion."
+    },
+    {
+      "id": "5314606",
+      "time": "2027-01-01 18:29:20",
+      "tags": [
+        "央行",
+        "其他"
+      ],
+      "text": "斯里蘭卡央行開始釋出美元兌斯里蘭卡盧比即期參考匯率。"
+    },
+    {
+      "id": "5314605",
+      "time": "2027-01-01 18:27:38",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【中國國際問題研究院世界經濟與發展研究所所長王瑞彬：美方將加拿大汽車關稅提高至35%是希望在加大談判籌碼和延緩產業衝擊】當地時間2026年12月31日，美國白宮釋出由總統特朗普簽署的公告，宣佈對加拿大乘用車加徵關稅，稅率將從目前的25%提高至35%，並對汽車核心零部件徵收35%的關稅。針對美國最新關稅措施，加拿大總理卡尼和總理府隨即做出強硬回應。中國國際問題研究院世界經濟與發展研究所所長王瑞彬表示：美方此次加稅的主要依據是美國《1962年貿易擴充套件法》第232條款，理由是加拿大的報復性關稅措施損害了美國汽車產業安全，其目的在於保護和強化美國本土汽車製造能力。與此同時，此次加稅是2026年8月美加貿易談判破裂後，美方進一步施壓的舉措，意在迫使加拿大重返談判桌。美方此舉還意在配合對在美擴產的企業給予關稅減免的政策，促使相關投資進一步向美國汽車產業傾斜。王瑞彬認為，美方此舉是希望在加大談判籌碼和延緩產業衝擊之間尋求平衡。（央視）"
+    },
+    {
+      "id": "5314604",
+      "time": "2027-01-01 18:26:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外交部：祝賀古巴政府和人民迎來解放日。伊朗堅定聲援古巴反對美國軍事侵略，古巴的獨立、尊嚴和人民意志理應得到國際社會尊重。"
+    },
+    {
+      "id": "5314603",
+      "time": "2027-01-01 18:25:33",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【李斌釋出全員信：預計2027年Q4純電在新車的滲透率有機會突破三分之二】2027年1月1日，蔚來汽車創始人、董事長李斌發全員信，稱中國汽車產業已經進入到一個全新的階段。李斌認為，剛剛出臺的2027年“兩新”政策，進一步利好純電車型的銷量增長，他預計2027年Q4純電在新車的滲透率有機會突破三分之二。隨著對換電體系優勢的理解深入，換電技術路線也成為越來越多汽車企業的共識。他還提到，市場正在逐步驗證蔚來堅持可換電的純電技術路線的合理性，但也要清醒看到，2027年的競爭將更加殘酷，蔚來將面對全方面的產品競爭、品牌競爭和體系競爭。產品方面，蔚來全新ET5T和第三代ES6將在2027年上市，樂道將在二季度推出全新戰略產品，定位智慧雙艙中大型SUV，firefly螢火蟲將繼續推出多個限量特別版。李斌還提到，2027年是體系能力建設與全員經營組織變革深化落地的關鍵之年，也是為未來三到五年持續增長打好基礎的關鍵之年。蔚來將繼續圍繞智慧電動汽車12全棧技術進行堅決投入，新車型的開發要確保技術與體驗領先，蔚來世界模型NWM和Nomi Intelligence都將繼續進行大的版本研發與更新，下一代晶片、下一代電驅的研發確保按計劃推進，大圓柱電池按計劃量產上車。2027年將至少建設1,000座換電站，並將繼續推進換電聯盟拓展，與同行一起在更廣泛的領域深化產業協同。SKY門店將新增至220家以上，加強過去尚未充分觸達的市場的服務能力。（第一財經）"
+    },
+    {
+      "id": "mkt:01a2d0c7-0d32-7772-a646-e32c9a394c5d",
+      "time": "2027-01-01 18:23:54",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran’s Revolutionary Guard: Americans make the promises, but you pay the price when they go unfulfilled. Don’t risk your assets on Washington’s false assurances."
+    },
+    {
+      "id": "mkt:01a2d0c6-e1f5-7772-a646-d8e86e05f23d",
+      "time": "2027-01-01 18:23:44",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Iran’s Revolutionary Guard Corps: There is a vast gap between U.S. officials’ assurances and the ability of the already-beaten U.S. military to actually protect tankers, as the current reality in the Strait of Hormuz makes clear."
+    },
+    {
+      "id": "5314602",
+      "time": "2027-01-01 18:20:07",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【網路安全從業者：AI攻擊造成服務頻繁中斷，應急響應團隊已經跟不上節奏】網路安全從業者表示，人工智慧驅動的網路攻擊、AI突破線上防禦的威脅，正造成服務頻繁中斷，應急響應團隊已經跟不上節奏。 網路安全公司Counter Hack的創始人兼執行長埃德·斯庫迪斯說：“這些安全服務商的業務已經飽和，甚至連和客戶簽訂的應急服務協議都難以履約。” 銀行服務、儲蓄賬戶通道、交通、政府補助等美國人日常依賴的服務不斷遭到破壞，加劇了人們對網際網路安全的擔憂。專家稱，雖然不能斷定近期每一起網路故障都由AI引發，但這項技術能夠放大攻擊者的能力，讓他們行動更快、攻擊目標更多。 網路安全頭部企業CrowdStrike的年度威脅報告顯示，2026年7月至11月，依託人工智慧發起的網路入侵數量增長了91倍。CrowdStrike資料顯示，2025年網路犯罪分子攻入目標系統平均耗時29分鐘，相比2024年加快65%。 該機構在報告中寫道：“用於檢測、研判、處置攻擊的視窗期被大幅壓縮。”"
+    },
+    {
+      "id": "5314601",
+      "time": "2027-01-01 18:17:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗：阿巴斯港未遭襲 爆炸聲實為己方開火所致】伊朗霍爾木茲甘省政府知情人士稱，阿巴斯港沒有發生任何襲擊事件，民眾不要輕信謠言。據該知情人士透露，阿巴斯港傳出的聲響是伊朗己方部隊朝霍爾木茲海峽方向開火所致。"
+    },
+    {
+      "id": "mkt:01a2d0c1-4f43-7772-a646-d4b3a3691f1f",
+      "time": "2027-01-01 18:17:38",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact mixed",
+        "Brent"
+      ],
+      "text": "【Iran says Bandar Abbas was not attacked; blasts caused by Iranian forces firing】An informed source in Iran’s Hormozgan provincial government said Bandar Abbas had not been attacked and that the reported blasts were caused by Iranian forces firing toward the Strait of Hormuz."
+    },
+    {
+      "id": "5314600",
+      "time": "2027-01-01 18:12:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "【韓股2026年遭史無前例的拋售攻勢】韓國交易所（KRX）資料顯示，2026年外資在KOSPI市場淨賣出232.558萬億韓元。如果疊加替代交易所Nextrade（NXT）的資料，全年外資淨賣出合計高達262.6萬億韓元。對比往年：2025年外資在KOSPI淨賣出4.655萬億韓元，2024年還是淨買入1.279萬億韓元。2026年如此規模的拋售攻勢，史無前例。"
+    },
+    {
+      "id": "5314599",
+      "time": "2027-01-01 18:12:12",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【劉國中在北京調研農業普查工作時強調 精心組織開展現場登記 高質量完成農業普查任務】\n中共中央政治局委員、國務院副總理劉國中1日上午到北京調研農業普查工作。他強調，第四次全國農業普查是一項重大國情國力調查，要深入學習貫徹習近平總書記關於“三農”工作的重要論述，落實中央經濟工作會議、中央農村工作會議部署，加強組織領導，強化普查保障，精心組織開展現場登記，確保普查資料真實準確、完整可信，如期高質量完成各項普查任務。\n劉國中來到大興區龐各莊鎮，走進農戶、農業生產經營單位和基層普查辦公室，詳細瞭解現場登記過程、普查表填報等情況，看望慰問普查物件和普查人員。他強調，現場登記是農業普查的關鍵環節，直接關係普查資料質量和工作成效。要嚴格執行普查方案，規範操作流程，耐心細緻做好現場登記，嚴把資料質量關。各級普查機構和人員要切實履行法定職責，準確把握普查內容，認真核實普查資訊，依法蒐集、報送普查資料，嚴格落實保密要求，保護普查物件合法權益。廣大普查物件要積極支援配合普查工作，依法履行普查義務，如實填報普查資料。\n第四次全國農業普查現場登記1月1日起全面開展，將於5月底前完成。全國300多萬名普查人員將使用手持移動終端，逐村、逐戶、逐單位完成對2億多農戶和單位基礎資料的採集。（新華社）"
+    },
+    {
+      "id": "5314598",
+      "time": "2027-01-01 18:09:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "【印尼上線新出口監管系統，強化大宗商品貿易管控】印尼週五上線棕櫚油、煤炭、鐵合金貨運新監測系統，旨在加強重點大宗商品出口監管、增加收入。根據該制度，三類商品出口商須透過印尼國有企業 Danantara Sumberdaya Indonesia 運營的國家資料與情報平臺（NADI）提交銷售合同與海關申報單。平臺可在海關放行前核驗申報價格、貨量與產品規格，企業仍可直接向海外買家銷售。印尼是全球最大棕櫚油、動力煤出口國，同時也是鐵合金主要供應國，這套系統能否平穩落地對全球市場意義重大。政府希望遏制低報貨值、不合理轉移定價等行為，避免國家出口收入與稅收流失。馬奧尼稱，這三類商品 2025 年出口額超 600 億美元，約佔印尼總出口收入的四分之一。"
+    },
+    {
+      "id": "5314597",
+      "time": "2027-01-01 18:03:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "【駐蘇丹使館臨時代辦許劍會見蘇丹外交部長薩利姆】12月31日，中國駐蘇丹使館臨時代辦許劍會見蘇丹外交部長薩利姆，祝賀蘇丹即將迎來獨立71週年紀念日。雙方就中蘇關係及共同關心的問題交換意見。許代辦還向對方宣介習近平主席關於各方建設性參與非洲熱點問題解決的4條原則等。薩感謝中方長期以來堅定支援蘇丹維護主權、獨立和領土完整及為蘇丹經濟社會發展提供的寶貴幫助。"
+    },
+    {
+      "id": "5314596",
+      "time": "2027-01-01 18:01:18",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【阿達尼集團計劃佈局 AI 與算力服務，業務從資料中心向外延伸】億萬富豪高塔姆・阿達尼公佈計劃，將提供人工智慧模型與算力服務，業務不再侷限於資料中心。這是決定其集團擴張方向的五項 “世代級佈局” 之一。 阿達尼週五在 X 平臺發文稱，其餘四大重點方向為可再生能源與儲能、核電、鋁業以及飛機制造。 該集團此前承諾投入 1000 億美元，到 2035 年建成 5 吉瓦綠電資料中心。向 AI 服務拓展的戰略，契合這位亞洲第二富豪跳出傳統基建業務、推進多元化佈局的目標。在美國的法律糾紛了結後，集團獲得海外資本的渠道更加順暢，相關計劃也隨之提速。 阿達尼表示：“這五項佈局並非彼此獨立的業務板塊，而是一套聯動飛輪。低成本能源賦能智慧技術；智慧技術最佳化我們所有的建設專案；本土材料保障產業自主。”"
+    },
+    {
+      "id": "5314595",
+      "time": "2027-01-01 18:00:55",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "截至印度標準時間下午 3:30，印度盧比  下跌 0.1%，報 93.5525 兌 1 美元；此前收盤價為 93.46。"
+    },
+    {
+      "id": "5314594",
+      "time": "2027-01-01 18:00:36",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印度Nifty指數臨時收盤報25,292.80點，基本持平。"
+    },
+    {
+      "id": "5314593",
+      "time": "2027-01-01 18:00:30",
+      "tags": [
+        "市場",
+        "國際"
+      ],
+      "text": "印度Sensex指數初步收盤持平於82,228.13點。"
+    },
+    {
+      "id": "mkt:01a2d0b0-d3dc-7772-a646-cea9d0db57ae",
+      "time": "2027-01-01 17:59:38",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Cuban president: Any dialogue with the United States must be conducted without preconditions and on an equal footing."
+    },
+    {
+      "id": "5314592",
+      "time": "2027-01-01 17:57:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "【以太坊研究員預警：5億美元加密隱私池面臨密碼學攻擊風險】以太坊基金會研究員賈斯汀・德雷克呼籲 Tornado Cash、RAILGUN、Privacy Pools 使用者提取資金，警示這些隱私協議中約 5 億美元資產可能遭受密碼學攻擊。 週四他在 X 平臺發文警示：使用 BN254 橢圓曲線的資金池可能在數日到數週內被盜。他著重說明，該觀點僅代表個人評估，不代表以太坊基金會官方立場，同時承認沒有公開可核驗的證據。 他補充，RAILGUN 技術團隊告知他，計劃遷移至 BLS12‑381 橢圓曲線，整個過程大約需要一個月。德雷克評價這個時間安排 “杯水車薪，為時已晚”。"
+    },
+    {
+      "id": "5314591",
+      "time": "2027-01-01 17:56:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "古巴國家主席迪亞斯-卡內爾重申古巴捍衛祖國的決心，並表示與美國的任何對話都必須在沒有先決條件、平等的基礎上進行。"
+    },
+    {
+      "id": "5314590",
+      "time": "2027-01-01 17:56:45",
+      "tags": [
+        "其他"
+      ],
+      "text": "【湖北宜來高速全線貫通】2027年1月1日零時，湖北宜來高速（宜都至來鳳）全線貫通。宜來高速全長187.7公里，是鄂西南武陵山區重要的東西向通道，通車後宜昌至恩施車程縮短至1.5小時，沿線30萬居民出行條件將得到改善。（新華社）"
+    },
+    {
+      "id": "5314589",
+      "time": "2027-01-01 17:51:28",
+      "tags": [
+        "公司"
+      ],
+      "text": "【2026年吉利汽車集團銷量超312萬輛，再創三大歷史新高，2027年年度銷量目標350萬輛，向Al科技型企業轉變】吉利汽車集團公佈最新銷量資料：2026年全年，吉利汽車集團累計銷量3120533輛，同比增長3%，創歷史新高。新能源產品銷量（含吉利、領克、極氪）1959603輛，同比增長16%，創歷史新高，新能源銷量佔比63%；吉利中國星i-HEV智擎混動車型年內累計銷量超11萬輛。全球化市場佈局以及本地化產業建設快速鋪開，海外出口銷量超百萬。2026年海外出口銷量1080242輛，同比增長157%，創歷史新高，超額完成年度目標。其中，新能源產品出口銷量700937輛，同比激增464%，新能源出口銷量佔比65%。2027年，吉利汽車集團將全年銷量目標定為350萬輛。吉利將依託AI生態技術體系，從智慧製造型企業進一步向AI科技型企業轉變，向吉利AI科技2030邁進。"
+    },
+    {
+      "id": "5314588",
+      "time": "2027-01-01 17:50:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "全球基金在交易日前淨買入價值27.3億盧比的印度股票。"
+    },
+    {
+      "id": "5314587",
+      "time": "2027-01-01 17:49:47",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "印度煤炭公司：12月電力行業供應量達605萬噸，同比增長19%。"
+    },
+    {
+      "id": "5314586",
+      "time": "2027-01-01 17:49:40",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "印度煤炭公司：2026-27財年12月煤炭供應量達7660萬噸，同比增長16%。"
+    },
+    {
+      "id": "5314585",
+      "time": "2027-01-01 17:39:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "【騰訊客服回應聊天記錄同步iCloud】1月1日，針對微信聊天記錄同步iCloud，騰訊客服回應：“微信聊天記錄目前不支援同步到 iCloud。同步到 iCloud 這項能力僅在 iOS 版 WeChat（海外賬號）小範圍測試中，微信本身不支援。如果你想給微信聊天記錄做備份，可以試試「我 > 設定 > 聊天記錄管理 > 備份與恢復」，支援備份到電腦或 U 盤、行動硬碟等外部儲存裝置。”"
+    },
+    {
+      "id": "mkt:01a2d09b-3b47-7772-a646-c71575b6006f",
+      "time": "2027-01-01 17:36:03",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Ukraine’s gas storage facilities form Europe’s largest underground storage system, with capacity exceeding 30 bcm, First Deputy Prime Minister and Energy Minister Denys Shmyhal said. They could provide an additional strategic reserve for the European gas market. Ukraine has domestic natural gas and biomethane resources and made its first biomethane exports to the EU in 2025, turning the sector into a practical area for cooperation."
+    },
+    {
+      "id": "5314584",
+      "time": "2027-01-01 17:35:15",
+      "tags": [
+        "其他"
+      ],
+      "text": "上海市氣象臺2027年01月01日16時33分發布上海市低溫黃色預警訊號：預計明天早晨，中心城區最低氣溫將降至零下1℃左右，郊區零下4℃至零下6℃，請注意防寒保暖。"
+    },
+    {
+      "id": "mkt:01a2d099-4178-7772-a646-bff4056ab467",
+      "time": "2027-01-01 17:33:53",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Ukraine's First Deputy Prime Minister and Energy Minister Denys Shmyhal: The EU has formally banned all imports of Russian LNG from today. We welcome this historic decision, an important step toward ending Europe's dependence on Russian energy that will also weaken Russia's ability to fund its war effort."
+    },
+    {
+      "id": "5314583",
+      "time": "2027-01-01 17:33:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "【印尼中蘇拉威西省洪水致5人死亡】印度尼西亞國家搜救局1月1日說，印尼中蘇拉威西省帕裡吉莫烏通縣12月31日發生洪水，已造成5人死亡、約12人失蹤。國家搜救局當地負責人穆·裡扎爾說，31日下午，強降雨引發洪水，造成多個村莊受災。救援人員當天發現一名遇難者，1日上午又發現4名遇難者。據當地救災部門初步統計，洪水造成8座橋樑和一處醫療設施受損，兩棟房屋被沖毀，部分受災地區交通中斷。目前洪水已消退，搜救工作仍在進行。（新華社）"
+    },
+    {
+      "id": "mkt:01a2d098-9029-7772-a646-b241c1a45e40",
+      "time": "2027-01-01 17:33:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iran says it has never interfered in other countries’ internal affairs】Iran’s Foreign Ministry said Tehran respects national sovereignty and that disarming countries would create conditions for U.S. and Israeli aggression. It urged regional countries and political factions in Lebanon and Iraq to draw lessons from developments over the past two years and use dialogue to protect their security, strength and sovereignty."
+    },
+    {
+      "id": "5314582",
+      "time": "2027-01-01 17:33:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2026年全國機場旅客吞吐量排名出爐】2026年1月1日—12月31日，全國機場累計完成旅客吞吐量153417.1萬人次，同比增長0.3%；累計客運起降1035.4萬架次，航班執行率85.1%，客座率85.5%。 -- 2026旅客吞吐量排名前十（萬人次） 第一廣州白雲機場 9070.1 ，第二上海浦東機場 8842.1 。第三北京首都機場 7438.3 ，第四深圳寶安機場 6726.3，第五北京大興機場 5620.2 ，第六成都天府機場 5576.4 ，第七上海虹橋機場 5111.6 ，第八重慶江北機場 5083.9 ，第九杭州蕭山機場 5030.7 ，第十昆明長水機場 4816.2。"
+    },
+    {
+      "id": "5314581",
+      "time": "2027-01-01 17:32:14",
+      "tags": [
+        "其他"
+      ],
+      "text": "【湖北省委書記關志鷗在武漢調研重大專案建設工作】據湖北日報訊息，1月1日，湖北省委書記關志鷗在武漢市調研重大專案建設工作。調研中，關志鷗指出，新的一年，各地各部門要鼓足幹勁、乘勢而上，推動經濟持續向新向優向好發展，以實幹實績展示新作為新氣象。要狠抓專案建設，加強現場服務、包保服務，及時研究解決專案落地建設中的困難問題，強化用工、用地、用能等要素保障，進一步擴大有效投資、增強發展動能。要把重點產業鏈建設擺在突出位置，全力支援鏈主企業做強做大，推動鏈主企業各展其長、協同聯動，提升產業發展能級和水平。要完善科技、產業、金融等支援政策，建好用好光谷科技成果轉化中心，健全人才引育留用機制，打造一流的產業發展生態。"
+    },
+    {
+      "id": "5314580",
+      "time": "2027-01-01 17:30:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗將舉行地區國家外長會議】伊朗外交部發言人巴加埃1月1日說，伊朗將於近日在首都德黑蘭舉行地區國家外長會議，旨在推動地區內部對話、增進互信，共同應對威脅和挑戰。巴加埃說，巴基斯坦、土耳其、埃及、沙烏地阿拉伯和卡達五國外長預計將出席此次會議。巴加埃表示，會議將重點討論地區安全問題以及如何加強地區國家間的互信與合作，以推動建立由地區國家自主構建的安全機制。與會各方還計劃在會議期間舉行雙邊會談。（新華社）"
+    },
+    {
+      "id": "5314579",
+      "time": "2027-01-01 17:29:18",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【澤連斯基再批星鏈限速稱遭背叛】當地時間2026年12月31日，烏克蘭總統澤連斯基發表新年致辭時再提美國太空探索技術公司（SpaceX）對烏方使用“星鏈”和“星盾”（“星鏈”軍用版本）系統限速一事，稱這對烏方“不公平”。澤連斯基說，烏方有時會因遭到“背叛”和“不公平”對待而感到痛苦，比如“當烏方遭背叛時，在襲擊中‘失明’時，當情報變成商品時，當‘星鏈’被切斷時……”同時他還強調，烏克蘭依然在“尋找通往和平的道路”，“也許是透過外交手段，也許是依靠力量”。（CCTV國際時訊）"
+    },
+    {
+      "id": "mkt:01a2d094-4c08-7772-a646-adcad17b3ca3",
+      "time": "2027-01-01 17:28:29",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Peru’s consumer price index rose 1.37% in December."
+    },
+    {
+      "id": "5314578",
+      "time": "2027-01-01 17:28:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中共一大紀念館單日接待觀眾創歷史新高】記者1日從中共一大紀念館獲悉，2026年該館全年接待觀眾365萬餘人次，同比增長12.78%；單日接待觀眾超3.5萬人次，創歷史新高。全年接待國際遊客突破20萬人次，較上年翻番。（新華社）"
+    },
+    {
+      "id": "mkt:01a2d093-ef7e-7772-a646-a0ec88679854",
+      "time": "2027-01-01 17:28:05",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "China EV Leaders",
+        "002594.SZ",
+        "Impact bullish"
+      ],
+      "text": "【BYD's Li Yunfei: 2026 sales exceed 4.6 mln】BYD's Li Yunfei said 2026 sales exceeded 4.6 mln vehicles. Overseas sales topped 1.8 mln for the first time, up 76.5% YoY."
+    },
+    {
+      "id": "5314577",
+      "time": "2027-01-01 17:27:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "【今日宜休創始人王騰釋出2027年七大預判】今日宜休科技創始人王騰在新年首日發文，對 2027 年 AI、硬體、消費、就業等方向作出預判。他認為，美國頭部大模型企業逐步落地 RSI，疊加技術封鎖，中美頂尖模型差距或進一步拉大；AI 自進化將推高算力資源成本，手機、電腦等終端存在漲價壓力。國內手機出貨量或繼續下行，AI 手機體驗質變存疑；同時有望出現現象級 AI 硬體，中國供應鏈具備優勢。他還提到，AI 將減少新增就業崗位，收入預期不穩會令消費更謹慎，但健康、情緒類消費需求上升；人的注意力、精力將更加稀缺，AI + 睡眠科技會迎來更多需求。王騰表示該系列預判留待年底驗證。"
+    },
+    {
+      "id": "mkt:01a2d090-8e2f-7772-a646-9c21a54dea10",
+      "time": "2027-01-01 17:24:23",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "【Iran says regional countries know who genuinely seeks peace and diplomacy】Iran’s Foreign Ministry said Iranian forces mounted a strong counterattack within one to two hours despite the killing of the supreme commander, the IRGC commander and the defense minister, and attacks on senior defense, military and government officials. It said Iranian forces struck bases involved in the attack and its points of origin, with public support sustaining the response. The ministry accused the U.S. and Israel of seeking to obstruct diplomacy, saying their actions had exposed who rejects peace. It said Israel was the only party to benefit from a lack of regional diplomacy and was the region’s biggest source of insecurity."
+    },
+    {
+      "id": "5314576",
+      "time": "2027-01-01 17:24:19",
+      "tags": [
+        "市場"
+      ],
+      "text": "秘魯12月消費者物價指數上漲1.37%。"
+    },
+    {
+      "id": "5314575",
+      "time": "2027-01-01 17:22:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯國防部表示，俄羅斯武裝力量已對烏克蘭武裝力量的所有違反停火行為作出適當回應。"
+    },
+    {
+      "id": "5314574",
+      "time": "2027-01-01 17:21:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "塔塔汽車乘用車業務表示，大宗商品成本上升、利率和供應端挑戰仍是需要重點關注的方面。"
+    },
+    {
+      "id": "5314573",
+      "time": "2027-01-01 17:20:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "塔塔汽車乘用車部門12月出口2,022輛，上年同期為473輛。"
+    },
+    {
+      "id": "5314572",
+      "time": "2027-01-01 17:20:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "塔塔汽車乘用車業務：展望第四季度，預計需求將保持健康，儘管與高基數相比，增長率可能會有所放緩。"
+    },
+    {
+      "id": "5314571",
+      "time": "2027-01-01 17:20:38",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "#2027金價走勢預測 金價2026年跌了約17%】2026年的黃金市場，在一片喧鬧聲中開場。 1月29日，國際金價盤中觸及每盎司5626.8美元，創歷史最高紀錄。11月25日，國際金價盤中觸及每盎司3425.2美元，跌至年內最低點。從歷史最高到年內最低，價差約39%，金價年內波動率之高，歷史罕見。 截至2026年12月31日收盤，國際金價全年累計下跌約17%，創2013年以來最大年度跌幅，並終結了自2023年以來連續三年上漲的勢頭。 展望2027年，世界黃金協會以2026年11月均價為基準給出三種情景：基準情景下，金價在上下5%區間內波動；若經濟走弱或金融市場回撥，金價可能上漲10%至20%；若利率高企、美元持續走強，金價或再跌約10%。世界黃金協會中國區執行長王立新介紹：“我們報告預測的核心結論就是，金價上升的空間更大一點，比下行風險要大。” （央視財經）"
+    },
+    {
+      "id": "5314570",
+      "time": "2027-01-01 17:20:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "塔塔汽車乘用車部門12月銷量增長20%。"
+    },
+    {
+      "id": "5314569",
+      "time": "2027-01-01 17:20:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "塔塔汽車乘用車部門12月印度國內銷量為58,689輛。"
+    },
+    {
+      "id": "5314568",
+      "time": "2027-01-01 17:19:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "塔塔汽車乘用車部門12月汽車銷量為60,711輛。"
+    },
+    {
+      "id": "5314567",
+      "time": "2027-01-01 17:19:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "塔塔汽車乘用車公司（TMPV）2027財年第三季度總銷量為198,295輛。"
+    },
+    {
+      "id": "5314566",
+      "time": "2027-01-01 17:19:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯國防部稱，儘管已宣佈停火，烏克蘭武裝部隊仍在部分地區繼續實施炮擊。"
+    },
+    {
+      "id": "mkt:01a2d08c-24be-7772-a646-9774c607584e",
+      "time": "2027-01-01 17:19:34",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Russia's Defence Ministry says Ukraine violated the ceasefire 4,007 times."
+    },
+    {
+      "id": "5314565",
+      "time": "2027-01-01 17:19:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【加沙地帶多地遭以軍襲擊 造成15人死亡】當地時間1月1日，據巴勒斯坦方面訊息，自當天黎明以來，以軍對加沙地帶多地發動襲擊，截至目前已造成15人死亡。據位於加沙地帶中部的阿克薩烈士醫院訊息，不久前以軍一架無人機空襲了加沙地帶中部代爾拜拉赫的一輛汽車，造成1人死亡、多人受傷。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d08c-15e2-7772-a646-8c9f29dcc9ef",
+      "time": "2027-01-01 17:19:30",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Russian Defence Ministry: Russian forces are strictly observing the ceasefire in Ukraine."
+    },
+    {
+      "id": "mkt:01a2d08b-b9b1-7772-a646-814ea4c6ce07",
+      "time": "2027-01-01 17:19:07",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【China agencies coordinate New Year holiday safety measures】China’s State Council Work Safety Committee Office, National Disaster Prevention, Reduction and Relief Committee Office and Ministry of Emergency Management held a video conference on Jan. 1, urging local authorities and relevant departments to strengthen holiday safety measures."
+    },
+    {
+      "id": "5314564",
+      "time": "2027-01-01 17:18:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯國防部：烏克蘭違反停火協議 4007 次。"
+    },
+    {
+      "id": "5314563",
+      "time": "2027-01-01 17:18:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯國防部：俄羅斯軍隊在烏克蘭嚴格遵守停火協議。"
+    },
+    {
+      "id": "5314562",
+      "time": "2027-01-01 17:17:51",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【國務院安委辦等三部門排程元旦假期安全防範工作】1月1日，國務院安委辦、國家防減救災辦、應急管理部影片排程元旦假期安全防範工作，部署各地各有關部門抓實抓細安全防範責任措施，確保安全形勢持續穩定，為人民群眾歡度節日營造平安祥和的社會環境。會議強調：要以高度的政治責任感做好安全防範工作，緊盯重點行業領域，精準研判風險，有針對性地對礦山、化工、消防、煙花爆竹、工貿、交通運輸、建築施工等重點行業領域開展排查整治，堅決防範遏制重特大事故發生。要盯緊看牢關鍵點位，強化人群密集場所安全管控，加強節慶裝飾消防安全管理，壓緊壓實大型活動場所運營方和主辦方的主體責任，聚焦消防安全、用電安全、人流管控等重點環節，全面開展隱患排查，確保問題提前整改和動態清零；利用各類平臺渠道廣泛開展節日安全科普宣傳，引導公眾自覺遵守安全管理規定，文明有序參與節慶活動。會議要求：要全力做好防災減災救災各項工作，深入研判、科學防範超強厄爾尼諾事件致災風險，加強低溫雨雪冰凍、強對流天氣等防範應對；全力防控森林草原火災，及時釋出火險形勢預測資訊，嚴格野外火源管控，預置裝備、物資和力量，出現火情打早打小打了；深入細緻做好受災群眾安置和基本生活保障，加快推進災後重建，確保安全溫暖過冬。要嚴格值班值守和資訊報送，強化應急救援力量前置駐防，及時高效處置各類險情。（央視新聞）"
+    },
+    {
+      "id": "5314561",
+      "time": "2027-01-01 17:17:27",
+      "tags": [
+        "央行",
+        "市場"
+      ],
+      "text": "【巴基斯坦通脹高於預期，利率承壓】受住房與電力費用上漲推動，巴基斯坦 12 月通脹增速超出預期，令央行維持高利率的壓力上升。巴基斯坦統計局週五公佈資料，居民消費價格同比上漲 10%。彭博調查預期中值為 9.7%，11 月通脹為 9.7%。巴基斯坦央行於 12 月 14 日將基準利率維持在 12%，該行曾在 10 月加息 50 個基點，政策制定者在經濟提速和通脹風險之間權衡。下一次利率決議將於 1 月 25 日公佈。JS Global 的報告稱，基數偏低也推高了 12 月通脹資料。去年 12 月消費價格環比下跌 0.4%。統計局資料顯示，食品價格同比上漲 11.49%，11 月漲幅為 9.55%；住房及能源成本同比上升 11.38%。"
+    },
+    {
+      "id": "5314560",
+      "time": "2027-01-01 17:16:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "問界汽車：問界汽車2026大資料年鑑釋出，與超126萬使用者同行，以127億公里累計輔助駕駛里程。"
+    },
+    {
+      "id": "5314559",
+      "time": "2027-01-01 17:15:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "真主黨警告稱，任何在對抗抵抗力量時站在以色列一邊的人，都將被視為敵對勢力，並強調黎巴嫩絕不會成為以色列的實體。"
+    },
+    {
+      "id": "5314558",
+      "time": "2027-01-01 17:15:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗外交部：伊朗談判期間兩度遭襲 到底誰應感到羞愧？】伊朗外交部：目前，我們計劃在未來一週及接下來的幾天內，在德黑蘭舉行一次會議，邀請地區國家參加。事實上，你們最近看到的這些喧囂，以及以色列政權和美國近幾天散佈的不良言論，其目的之一就是阻止伊朗地區外交程序繼續推進。我們必須認識到這一點，所有伊朗人都應當始終牢記：伊朗作為伊朗文明和歷史傳統的凝聚與體現，作為一個源自人民意願的政治體制，始終將外交作為基本立場。我們從未逃避外交，因為我們有自己的邏輯，也有充分的自信；因為我們知道自己所追求的是正當權利，也清楚地知道，絕不會允許談判桌變成迫使伊朗投降的桌子。正因如此，我們始終歡迎外交，並以誠意參與外交程序。美國和以色列政權曾兩次在我們進行談判期間對我們發動襲擊。試問，我們應該為此感到羞愧，還是對方應該感到羞愧？"
+    },
+    {
+      "id": "5314557",
+      "time": "2027-01-01 17:14:37",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "比亞迪李雲飛：比亞迪2026年銷售超460萬輛，海外年銷量首次突破180萬輛，同比增長76.5% 。"
+    },
+    {
+      "id": "5314556",
+      "time": "2027-01-01 17:13:33",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【Gucci母公司一年扔掉15.7萬件包和鞋，寧可銷燬也不打折】Gucci母公司開雲集團首次公開披露未售庫存的浪費規模：2025年，該公司丟棄了超過15萬件手提包、鞋子和其他奢侈品，估計零售價值高達數千萬美元。根據歐盟新規要求提交的報告顯示，這家法國奢侈品集團表示，已將157000件產品送去回收，其中包括53600件手提包、錢包和其他皮革製品，67500雙鞋和21500件成衣。據計算，這些被丟棄的物品重達88.4公噸，約相當於59輛歐洲乘用車。按每件商品平均零售價500美元計算，這些產品的總價值約為7850萬美元（約合人民幣5.23億元）。"
+    },
+    {
+      "id": "5314555",
+      "time": "2027-01-01 17:12:09",
+      "tags": [
+        "資料",
+        "市場"
+      ],
+      "text": "巴基斯坦統計局：巴基斯坦12月消費者價格指數（CPI）同比上漲10.0%。"
+    },
+    {
+      "id": "5314554",
+      "time": "2027-01-01 17:11:49",
+      "tags": [
+        "其他"
+      ],
+      "text": "【新增31家 北京經開區智慧財產權試點優勢單位持續擴容】據北京亦莊公眾號訊息，近日，北京市智慧財產權局公佈2026年認定北京市智慧財產權試點優勢單位及複審透過單位名單。根據名單，北京經濟技術開發區（北京亦莊）共計31家企業被認定為2026年北京市智慧財產權試點優勢單位，其中，北京市智慧財產權試點單位25家，北京市智慧財產權優勢單位6家。截至目前，北京經開區擁有北京市智慧財產權試點優勢單位375家。"
+    },
+    {
+      "id": "5314553",
+      "time": "2027-01-01 17:09:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "【數十年最強厄爾尼諾或將推高 2027 年航運與食品價格】有記錄以來最強的厄爾尼諾現象預計將持續至 3 月，甚至可能延續到 5 月。分析師預測，它將對零售、航運、汽車、食品等多個行業產生廣泛影響。世界氣象組織秘書長塞萊斯特・薩烏洛在 12 月 3 日的釋出會上表示：“2026/2027 年厄爾尼諾的強度遠超其他同期事件，是自 1950 年現代觀測資料集啟用以來最強的一次厄爾尼諾。對於這一現象，我們已經找不到更貼切的詞來形容。”富恩特斯表示，船舶載貨量下降之外，運河通行時段也可能受限，類似 2023 年厄爾尼諾期間的情況 —— 當時每日通行船舶由 36 艘降至 22 艘。船企若不願繞行、堅持走巴拿馬運河，可能需要支付高額溢價。"
+    },
+    {
+      "id": "5314552",
+      "time": "2027-01-01 17:09:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國家醫療保障局英文官網上線】2027年1月1日，國家醫療保障局英文官方網站正式上線，面向國際宣介醫保“中國方案”，推動中外醫保領域交流，並提供相關資訊與服務。網站共設立AboutUs（關於我們）、News&Media（新聞和媒體）、Policies&Regulations（政策與法規）、Services（醫保服務）、Resources（資源中心）五個一級欄目。其中，“新聞和媒體”欄目主要釋出中國醫療保障領域工作動態，並設國際交流合作和特色專題，釋出外籍在華人員在華醫保使用指南等。“政策法規”欄目主要釋出醫療保障政策法規檔案及解讀。“醫保服務”欄目主要面向港澳臺居民、外籍在華人員和出國留學人員等，提供參保、就醫及醫保服務指引。後續將常態化釋出相關政策和醫保動態。為港澳臺同胞、外籍人士、涉外機構和國際合作夥伴，持續提供最新政策解讀、辦事指南和常見問題解答。"
+    },
+    {
+      "id": "5314551",
+      "time": "2027-01-01 17:03:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "【馬克龍回顧十年執政經歷：歷史終將做出評判】法國總統馬克龍2026年12月31日發表其兩屆總統任期內的最後一次新年致辭。馬克龍在致辭中表示，過去這十年間世界發生了變化，“我們也歷經了諸多危機與動盪”，但人們始終團結在一起。回顧其十年執政經歷，他坦言，“我們並沒有在所有事情上都取得成功，我承擔我的那份責任”，並表示“歷史終將做出評判”。法國定於2027年舉行總統選舉。法國總統任期5年，可連任兩屆。馬克龍2017年5月首次當選，2022年4月贏得連任。（新華社）"
+    },
+    {
+      "id": "5314550",
+      "time": "2027-01-01 17:01:24",
+      "tags": [
+        "市場"
+      ],
+      "text": "伊斯坦布林商會：12月份伊斯坦布林消費者價格指數同比上漲32.47%。"
+    },
+    {
+      "id": "5314549",
+      "time": "2027-01-01 17:01:16",
+      "tags": [
+        "市場"
+      ],
+      "text": "伊斯坦布林商會：12月伊斯坦布林消費者價格指數環比上漲2.47%。"
+    },
+    {
+      "id": "5314548",
+      "time": "2027-01-01 17:00:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "【奈及利亞因駐聯合國代表未經授權發表涉古巴言論將其召回】奈及利亞召回本國常駐聯合國代表吉莫・易卜拉欣，此前他在美國襲擊古巴後表態將向古巴提供外交支援。奈及利亞資訊部長穆罕默德・伊德里斯週四晚間在部官網釋出宣告稱，總統博拉・提努佈下令易卜拉欣立即返回阿布賈。易卜拉欣在一場國際會議上譴責美國對古巴實施軍事打擊，並表示持續對主權國家使用武力違背《聯合國憲章》核心條款。伊德里斯稱：“該發言未經政府批准，不代表奈及利亞聯邦共和國立場，請各方不予採信。”"
+    },
+    {
+      "id": "5314547",
+      "time": "2027-01-01 16:57:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "【印度與巴基斯坦互換核設施清單】印度外交部2027年1月1日釋出宣告稱，根據印度與巴基斯坦之間有關禁止攻擊對方核設施的協議，兩國當天透過外交渠道交換了核設施清單。印方表示這是兩國連續第36次交換此類清單。巴基斯坦外交部當天也發表宣告稱，根據巴基斯坦與印度簽署的協議，兩國當天交換了各自的核設施清單。1988年12月31日，印巴簽署一份有關禁止攻擊對方核設施的協議，規定雙方每年1月1日互換核資訊。協議於1991年1月27日生效。（央視新聞）"
+    },
+    {
+      "id": "5314546",
+      "time": "2027-01-01 16:54:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國家海洋預報臺根據《海洋災害應急預案》釋出海浪藍色警報】國家海洋預報臺根據《海洋災害應急預案》釋出海浪藍色警報。受較強冷空氣的影響，預計：1月1日下午到2日上午，黃海、東海、臺灣海峽將出現3到5米的大浪到巨浪區；福建近岸海域將出現2到3.4米的中浪到大浪，遼東半島南部、山東北部、山東東部、上海、浙江近岸海域將出現2到3米的中浪到大浪，近岸海域海浪預警級別為藍色。預計1月2日上午視情況解除此次海浪警報。請在上述海域作業的船隻注意安全，沿海各有關單位提前採取防浪避浪措施。"
+    },
+    {
+      "id": "5314545",
+      "time": "2027-01-01 16:54:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "【法國汽車工業協會：電動車拉動下，2026 年法國新車註冊量增長 6.6%】法國汽車工業協會（PFA）週五公佈資料，2026 年法國乘用車新車註冊量達到 1739059 輛，2025 年為 1632140 輛。法國 2026 年新車總銷量同比上升 6.6%，扭轉 2025 年的跌勢。單看 12 月，新車註冊量大增 18.3%，至 204597 輛。增長由電動車帶動，電動車銷量幾乎翻倍，佔總銷量約 35%；混動車型佔比為 47%。"
+    },
+    {
+      "id": "5314544",
+      "time": "2027-01-01 16:53:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "【巴基斯坦外交部：印巴交換在押人員名單】巴基斯坦外交部2027年1月1日釋出宣告稱，當天，巴基斯坦與印度透過外交渠道在伊斯蘭堡和新德里交換了雙方在押人員名單。根據2008年簽署的《領事准入協議》，兩國每年1月1日和7月1日同步交換相關名單。巴基斯坦政府向印度駐巴基斯坦高階專員公署代表移交了252名在巴被關押的印度人員名單，其中包括55名平民和197名漁民。與此同時，印度政府向巴方提供了487名在印度監獄服刑或被關押的巴基斯坦籍或據信為巴基斯坦籍人員名單，其中包括432名平民和55名漁民。（央視新聞）"
+    },
+    {
+      "id": "5314543",
+      "time": "2027-01-01 16:52:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國情報部門未認定古巴有能威脅美國的導彈】美國情報部門日前稱，並未認定古巴有能威脅美國的導彈。這再次令美國政府對古巴動武的理由站不住腳。路透社2026年12月31日以3名知情人士為訊息源報道，美國情報界無法認定古巴正在測試或製造能夠襲擊美國本土的導彈。雖然他們沒有提供更多細節，但其他可靠渠道也顯示，並無證據顯示古巴有足以對美國構成威脅的導彈開發專案。（新華社）"
+    },
+    {
+      "id": "5314542",
+      "time": "2027-01-01 16:50:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "【國會換屆在即 美首都規劃委員會趕批特朗普改建專案 】美國國家首都規劃委員會不顧民眾強烈反對，於2026年12月31日批准總統特朗普推行的計劃：將首都華盛頓的一座公共高爾夫球場和公園改造成錦標賽級球場。此舉旨在確保該改造計劃在2027年1月3日國會換屆、親特朗普派失去在該委員會的主導地位之前獲批透過。首都規劃委員會以7票贊成、4票反對，批准對歷史悠久的東波托馬克公園和高爾夫球場進行改造，在公園裡興建一座錦標賽級高爾夫球場。有一名支援特朗普的委員未參加投票。該委員會承認，在投票會議前逾4200人發表的書面意見中，絕大多數對改造專案表示反對。據美聯社報道，這是一處能開展豐富多樣休閒活動的公共場所，改造後將擠掉騎行、慢跑、釣魚、觀鳥等活動設施，三座面向不同水平高爾夫球手的球場將被拆除。反對改造專案的組織“拯救東波托馬克”代表亞歷克斯·羅森告訴路透社記者，支援改造專案就是“協助和教唆竊取一處珍貴的公共空間”。親特朗普的首都規劃委員會主席、白宮法律顧問馬克·保萊塔在開場發言中承認，此次會議的時間安排，是防止國會換屆後主導參眾兩院的民主黨阻撓特朗普發起的一系列首都改造專案。保萊塔稱，“根據法律和章程，委員會完全有權在換屆前儘可能推進更多專案。”（新華社）"
+    },
+    {
+      "id": "5314541",
+      "time": "2027-01-01 16:48:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門胡塞武裝控制的Al Masirah電視臺稱，沙特對薩那以北一家水泥廠宿舍發動空襲，造成11人死亡、17人受傷；沙特方面未予置評。"
+    },
+    {
+      "id": "5314540",
+      "time": "2027-01-01 16:42:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "馬魯蒂鈴木公司高管：乾旱對農村市場的影響將在3月和4月之後顯現，屆時厄爾尼諾現象的影響將顯現出來。"
+    },
+    {
+      "id": "5314539",
+      "time": "2027-01-01 16:37:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度與亞洲開發銀行簽署2億美元貸款協議，用於改善比哈爾邦道路連通性。"
+    },
+    {
+      "id": "5314538",
+      "time": "2027-01-01 16:35:54",
+      "tags": [
+        "公司"
+      ],
+      "text": "馬魯蒂鈴木公司高管：力爭今年第一季度實現至少10%的增長。"
+    },
+    {
+      "id": "5314537",
+      "time": "2027-01-01 16:35:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "【泰國進口電動車消費稅上調正式生效 特斯拉泰國大幅上調車型售價】泰國自2027年1月1日起對進口電動汽車實施新的消費稅結構，將純電動車消費稅由10%上調至35%，增程式電動車由15%上調至35%。特斯拉成為首批調整售價的汽車品牌之一。2027年1月1日，特斯拉泰國上調Model 3和Model Y共7款車型的售價，新訂單售價較調整前上調52萬至94萬泰銖，最高漲幅約45%。其中，此前售價約200萬泰銖的Model Y L Premium車型，消費者現在可能需要額外增加約90萬泰銖預算才能購買。"
+    },
+    {
+      "id": "5314536",
+      "time": "2027-01-01 16:32:29",
+      "tags": [
+        "公司"
+      ],
+      "text": "【京昆高速廣綿段擴容專案全線通車】記者從四川高速公路建設開發集團有限公司獲悉，1日0時起，G5京昆高速公路廣元至綿陽段擴容專案全線建成通車，這也是四川省內設計時速120公里的雙向六車道山區高速公路。京昆高速是四川重要出川通道，其中綿陽至廣元至陝西段日均車流量1.6萬輛次左右，貨車佔比達70%，承擔著四川40%的貨物運輸量。但因2002年通車的綿陽至廣元高速為雙向四車道、設計時速100公里的高速公路，通行能力不足，一旦遇到擁堵或者事故，全線通行效率將受到較大影響。四川高速公路建設開發集團有限公司相關負責人介紹，為此，該段啟動擴容專案，在京昆高速原有道路旁修建了一條平行的高速新通道，線形更直、坡度更小，透過更高橋隧比減少盤旋山路，不僅兩地通行時間由約2小時縮短至70分鐘，而且也減少了長下坡、急彎等容易引發事故的路段，預計區域物流運輸效率將提升30%以上，有效降低物流運輸成本。（新華社）"
+    },
+    {
+      "id": "5314535",
+      "time": "2027-01-01 16:25:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱霍爾木茲海峽以東兩艘油輪起火】當地時間2027年1月1日，伊朗軍隊海軍表示，當天黎明時分，兩艘油輪在霍爾木茲海峽以東的限制區域內觸雷起火。伊朗軍隊海軍再次向船東發出警告，要求其遵守既定規定並與伊朗武裝部隊進行協調。伊朗軍方強調，霍爾木茲海峽處於伊朗武裝部隊的全面監管之下，遵守相關框架的船隻可安全透過該海域，而違規者則將面臨嚴重風險。（央視新聞）"
+    },
+    {
+      "id": "5314534",
+      "time": "2027-01-01 16:25:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "【樂道汽車全系改配85度電池，2027年將推全新戰略車型】蔚來旗下樂道汽車宣佈，自2027年1月1日起，在國補至高2萬元基礎上，購樂道全系車型可疊加1萬元現金補貼及1年免費換電權益。同日，樂道L60標配升級為85kWh長續航電池，CLTC續航達740公里，整車購買22.18萬元起，樂道由此全系車型標配85度長續航電池。樂道稱2027年還將推全新戰略車型。"
+    },
+    {
+      "id": "5314533",
+      "time": "2027-01-01 16:25:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2026年訪港旅客超5500萬人次】香港特區政府入境事務處1日表示，2026年全年訪港旅客超過5500萬人次。全年香港海、陸、空各管制站合共錄得超過3.6億人次出入境，較2025年升逾9%，再創歷史新高。入境事務處表示，全年各口岸人流持續高企，今年會繼續全力以赴，善用科技，為香港居民和訪港旅客提供高效、便捷出入境服務。（新華社）"
+    },
+    {
+      "id": "5314532",
+      "time": "2027-01-01 16:22:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "【盧卡申科宣佈2027年為白俄羅斯“愛之年”】白俄羅斯總統官網訊息，當地時間12月31日，白俄羅斯總統盧卡申科發表新年致辭，宣佈將2027年定為白俄羅斯“愛之年”。據瞭解，2026年是白俄羅斯官方確定的“女性年”，該國在全年圍繞女性權益、女性發展、家庭扶持等推出系列配套活動。不少民眾希望這份對女性的關注延續到2027年，繼續設立“女性年”。盧卡申科沒有沿用同一名稱，而是升級為“愛之年”，把對女性的尊重、家庭溫情、社會和睦的內涵一併納入，“愛之年”也被視作送給女性的延續性禮物。（中新社）"
+    },
+    {
+      "id": "5314531",
+      "time": "2027-01-01 16:18:47",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "【一油輪在阿曼蘇哈爾港以北海域遭襲發生爆炸】當地時間1月1日，英國海上貿易行動辦公室通報，一艘油輪在阿曼蘇哈爾港以北約9海里處遭不明飛行物襲擊，油輪左舷發生爆炸。目前，油輪受損情況及是否造成環境影響尚不明確，暫無人員傷亡報告。相關部門正在對此事件展開調查。英國海上貿易行動辦公室提醒過往船隻謹慎航行，如發現任何可疑活動，應及時向該機構報告。（央視新聞）"
+    },
+    {
+      "id": "5314530",
+      "time": "2027-01-01 16:16:51",
+      "tags": [
+        "公司",
+        "其他"
+      ],
+      "text": "嵐圖：2026年全年累計交付145377輛，30萬以上車型佔比64%。"
+    },
+    {
+      "id": "5314529",
+      "time": "2027-01-01 16:15:55",
+      "tags": [
+        "其他"
+      ],
+      "text": "【Grok 5綜合智慧評分出爐：全球第四】權威AI評測機構Artificial Analysis於美東時間2026年12月31日公佈Grok 5的評測結果。結果顯示，該模型在綜合智慧指數中獲得60分，較上一代Grok 4.7的35分大幅提升，位居全球第四，僅次於Anthropic的Claude Opus 5.6、Claude Fable 5.2及OpenAI的GPT-6.3 Astra。在細分能力測試中，Grok 5以1822分的Elo評分位居智慧體知識工作能力榜首，科學推理終端測試和通用終端操作測試的得分分別由上一代的13%和25%提升至79%和68%，知識問答測試中的幻覺率僅為6%。與此同時，Grok 5在不同推理檔位下的單項任務成本較上一代降低52%至89%，其中High和Max推理模式均獲得60分，但前者的平均任務成本僅為2.98美元，較後者低57%。"
+    },
+    {
+      "id": "5314528",
+      "time": "2027-01-01 16:15:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "歐盟委員會主席馮德萊恩：二十年前，保加利亞和羅馬尼亞加入歐盟。今天，歐洲更強大、更富裕。二十年來，我們共同成長。而我們的旅程才剛剛開始。"
+    },
+    {
+      "id": "5314527",
+      "time": "2027-01-01 16:12:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "【印巴交換囚犯與核設施清單】印度外交部宣告稱，印度與巴基斯坦於週五透過外交渠道，在新德里與伊斯蘭堡同步交換雙方各自關押的平民囚犯及漁民名單。印度關押著據信為巴基斯坦公民的375名平民囚犯和50名漁民。巴基斯坦提供了其關押的55名平民囚犯、197名漁民的名單。印度敦促巴基斯坦釋放196名刑期已滿的印度漁民和平民囚犯。印度要求巴基斯坦允許其領事探視據信為印度公民的16名平民囚犯。印巴同時依照一份協議交換核設施清單，該協議要求雙方在每年1月1日互相通報核設施資訊。"
+    },
+    {
+      "id": "5314526",
+      "time": "2027-01-01 16:08:43",
+      "tags": [
+        "公司",
+        "其他"
+      ],
+      "text": "【三亞機場2026年旅客吞吐量達2334萬人次】據三亞鳳凰國際機場訊息，該機場2026年累計保障運輸航班起降14.09萬架次，旅客吞吐量達2334萬人次，其中國際旅客吞吐量達121萬人次，同比分別增長1.7%、2.9%、30%，各項指標均重新整理機場通航以來歷史紀錄，展現出三亞航空市場良好發展態勢。"
+    },
+    {
+      "id": "5314525",
+      "time": "2027-01-01 16:07:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度和巴基斯坦交換核設施清單。"
+    },
+    {
+      "id": "5314524",
+      "time": "2027-01-01 16:04:51",
+      "tags": [
+        "行業",
+        "焦點",
+        "國際"
+      ],
+      "text": "【中國機電產品進出口商會回應美方將《2026年網聯汽車安全法案》簽署成法：嚴重關切和堅決反對】12月30日，美方將《2026年網聯汽車安全法案》簽署成法。該法以“國家安全”為名，行產業保護之實，對中國網聯汽車及相關軟硬體企業設定系統性市場準入壁壘。中國機電商會對此表示嚴重關切和堅決反對。\n\n中國機電商會始終代表和維護中國汽車產業的整體利益，也始終支援全球汽車產業在開放、公平、非歧視的基礎上開展合作。我們將密切關注法案簽署後的實施細則、授權清單、合規認定標準及執法動向，協同產業界評估其對中國汽車企業和全球供應鏈的具體影響，並在必要時透過行業磋商和法律途徑，堅決維護中國汽車企業的正當合法權益和全球產供鏈的安全穩定。中國機電商會注意到中方將公佈反制措施，我們對此表示歡迎。\n\n中國汽車產業不會因為一項歧視性法律而改變開放合作的方向。我們願與各國行業組織、企業和消費者一道，維護以規則為基礎的多邊貿易體制，維護汽車產業全球化配置資源的客觀規律，維護各國消費者獲得高質量、可負擔、安全可靠的綠色出行產品的權利。"
+    },
+    {
+      "id": "5314523",
+      "time": "2027-01-01 16:00:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中原地產：香港二手房價格按周下跌0.2%】中原地產在網站上表示，在12月21日至27日當週，衡量香港二手房價格的中原城市領先指數按周下跌0.2%，至157.81。"
+    },
+    {
+      "id": "5314522",
+      "time": "2027-01-01 15:58:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度尋求為在巴基斯坦的16名囚犯爭取領事探視權。"
+    },
+    {
+      "id": "5314521",
+      "time": "2027-01-01 15:58:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度外交部：巴基斯坦扣押55名印度囚犯和197名漁民。"
+    },
+    {
+      "id": "5314520",
+      "time": "2027-01-01 15:57:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度公佈了一份在押（巴基斯坦）人員名單，包括375名囚犯和50名漁民。"
+    },
+    {
+      "id": "5314519",
+      "time": "2027-01-01 15:57:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度與巴基斯坦交換囚犯名單。"
+    },
+    {
+      "id": "5314518",
+      "time": "2027-01-01 15:56:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "【寧夏釋出道路結冰黃色預警】寧夏回族自治區氣象臺2027年1月1日15時30分釋出道路結冰黃色預警訊號：受降雪和低溫天氣影響，預計1日夜間到3日白天，全區大部道路仍有積雪或結冰，對交通有影響，請相關部門和廣大群眾注意預防。（央視新聞）"
+    },
+    {
+      "id": "5314517",
+      "time": "2027-01-01 15:51:40",
+      "tags": [
+        "公司",
+        "其他"
+      ],
+      "text": "昊鉑埃安： 昊鉑埃安BU 2026年全年終端銷量410407輛，同比上升24.75%；12月終端銷量45132輛，創年內新高，連續10個月同比正增長。"
+    },
+    {
+      "id": "5314516",
+      "time": "2027-01-01 15:42:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍和以色列安全總局：擊斃了兩名哈馬斯恐怖組織成員，其中一人在10月7日潛入以色列境內。"
+    },
+    {
+      "id": "5314515",
+      "time": "2027-01-01 15:41:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【新年首發 重慶中歐班列駛向歐洲】新年伊始，一列裝載汽摩配件、電子產品等貨物的中歐班列從重慶團結村中心站鳴笛啟程，這是重慶新年開出的首趟中歐班列。自2021年統一品牌以來，中歐班列（成渝）累計開行超3.1萬列，執行線路超50條，輻射亞歐超50個國家、連線177個境外集散分撥點。（新華社）"
+    },
+    {
+      "id": "5314514",
+      "time": "2027-01-01 15:40:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "【重慶江北國際機場口岸流量2026年同比增長超三成】2026年全年，重慶邊檢總站在江北國際機場口岸查驗的出入境人員（含旅客、機組）總量突破320萬人次、出入境航班突破2.4萬架次，同比均增長約30.5%，創下近6年來江北國際機場口岸年度出入境人員數量新高。（新華社）"
+    },
+    {
+      "id": "5314513",
+      "time": "2027-01-01 15:39:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "【英媒：英國“格拉斯哥”號護衛艦還沒海試就發生進水事故，英國防部發聲】綜合英國天空新聞網等媒體12月31日報道，英國“格拉斯哥”號護衛艦近日在造船廠進水，英國國防部對此發聲。據英媒報道，“格拉斯哥”號是英國皇家海軍新一代26型護衛艦首艦，於2022年年末下水，尚未進行海試。當地時間12月26日上午，該護衛艦在英國航空航天系統公司造船廠發生進水事故，有關機構在接到報告後前往現場處理，將水抽出。英國國防部發言人就此事表示，“我們正在對事件的來龍去脈和影響進行全面調查，但已確定並非人為破壞所致”。英國航空航天系統公司一名發言人也表示，已排除“任何敵對活動的可能性”，對事故原因的調查正在進行中。（環球網）"
+    },
+    {
+      "id": "em:jjsj_zgsj:202701013969842717",
+      "time": "2027-01-01 15:39:00",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【2026年12月31日全社會跨區域人員流動量20170.5萬人次】據交通運輸部訊息，2026年12月31日（元旦假期前1日，下同），全社會跨區域人員流動量20170.5萬人次，環比增長29.4%，比2025年同期下降2.9%。"
+    },
+    {
+      "id": "5314512",
+      "time": "2027-01-01 15:38:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普：美國正努力將滯留在古巴的美國公民撤離】據埃菲社2026年12月31日報道，美國總統特朗普12月31日表示，美國正努力將滯留在古巴的美國公民撤離，而目前大多數航空公司仍暫停兩國間的直飛航班。“我們正努力將他們接回。”特朗普在接受美國全國廣播公司新聞臺電話採訪時表示，但未透露更多細節。（參考訊息）"
+    },
+    {
+      "id": "5314511",
+      "time": "2027-01-01 15:38:20",
+      "tags": [
+        "公司"
+      ],
+      "text": "【蔡磊發公開信披露近況】1月1日，漸凍症患者、京東集團原副總裁蔡磊透過社交平臺釋出致漸凍症病友的新年公開信。在信中，談及自己的情況，蔡磊表示，“我已經近兩年沒有嘗過飯菜的味道，快三年幾乎沒有離開過臥室。躺下時必須佩戴呼吸機，全身癱軟，完全喪失語言能力，甚至連自己的一口唾液都無法吞嚥。沒有肌肉的支撐，坐下臀部和腿部壓痛麻木難忍，躺下全身如同磁鐵一樣被重力牢牢捆綁在床榻動彈不得，全身關節韌帶拉扯痠痛，每晚疼醒十多次；下巴脫落，牙床變形，牙齒逐漸“地包天”，有了齲齒牙疼只能生生忍受，得了腎結石也只能硬扛——因為這具隨時可能窒息的軀體，已經無法再去醫院接受常規處理。”蔡磊稱，“2027年，站在新一輪科技爆發的浪潮之巔，我們將全面擁抱‘人工智慧+’，打造一臺永不停歇的‘全天候科研引擎’。我們將聯合全球頂尖科技力量，構建全自動化的‘AI科研流水線’，用近乎無限的算力去窮盡所有可能的靶點探索，將過去需要數年才能完成的篩選壓縮到幾個月。我們不會停止合作的步伐，將繼續竭盡全力傾注資金與資源，支援頂尖科學家、臨床醫生和藥企的研發工作，打破科研孤島，以極限速度推進藥物管線從實驗室走向臨床，為患者搶奪生命通道。”"
+    },
+    {
+      "id": "5314510",
+      "time": "2027-01-01 15:38:09",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【PC 記憶體價格連漲八個月後停止上漲】自去年 4 月起連續上漲八個月的 PC 通用 DRAM（DDR4）價格，在 12 月停止上漲。DDR5 晶片價格單月下跌近 10%，用於儲存卡和 U 盤的 NAND 快閃記憶體價格兩個月內下跌 21%。市場研究機構 DRAM Exchange 上月 31 日資料顯示，12 月 PC 通用 DDR4 8Gb（千兆位元）DRAM 產品的平均固定交易價為 28 美元，與上月持平。環比漲幅從 10 月的 5.8% 放緩至 11 月的 1.8%，12 月則為 0%。固定交易價是三星電子、SK 海力士等儲存企業向 PC 製造商等大客戶長期供貨時採用的價格。記憶體價格飆升正導致需求收縮。集邦諮詢資料顯示，受膝上型電腦出貨疲軟影響，PC 製造商的 DRAM 庫存從去年第四季度初的 7 至 10 周用量，增至 12 月的 12 至 15 周用量。集邦諮詢將今年第一季度 PC DRAM 價格環比漲幅預測從 3% 至 8% 下調至 0% 至 5%。集邦諮詢表示：“部分伺服器和 PC 製造商以及記憶體模組企業已將此前囤積的投機性庫存投放市場。”該機構補充稱：“隨著伺服器供應鏈需求前景轉弱，實際買家目前持觀望態度。”"
+    },
+    {
+      "id": "5314509",
+      "time": "2027-01-01 15:37:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "【印尼中蘇拉威西省洪災已致5人死亡 約12人失蹤】據印尼災害管理機構2027年1月1日訊息，印尼中蘇拉威西省帕裡吉莫烏通縣前一日發生洪災，目前死亡人數已升至5人，另有約12人失蹤。（央視新聞）"
+    },
+    {
+      "id": "em:jjsj_zgsj:202701013969842655",
+      "time": "2027-01-01 15:37:35",
+      "tags": [
+        "經濟數據",
+        "中國"
+      ],
+      "text": "【12月31日，全社會跨區域人員流動量20170.5萬人次】12月31日（元旦假期前1日，下同），全社會跨區域人員流動量20170.5萬人次，環比增長29.4%，比2025年同期下降2.9%（以下同比均為與2025年同期比較）。"
+    },
+    {
+      "id": "5314508",
+      "time": "2027-01-01 15:34:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中央社會工作部副部長李君兵同時擔任全國性行業協會商會黨委書記】據中央社會工作部官網2026年12月31日訊息，近日，全國性行業協會商會新任職負責人集體談話暨警示教育會在京召開。中央社會工作部副部長、全國性行業協會商會黨委書記李君兵出席會議並講話，中央紀委國家監委駐中央社會工作部紀檢監察組有關負責同志通報了全國性行業協會商會違紀違法典型案例。上述訊息顯示，中央社會工作部副部長李君兵同時擔任全國性行業協會商會黨委書記職務。"
+    },
+    {
+      "id": "5314507",
+      "time": "2027-01-01 15:32:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "【大雪、強風擾亂日本航空與鐵路出行】日本遭遇大雪與強風，多地釋出暴雪預警，全國交通受到影響，多家航司取消航班，鐵路停運。截至下午4時（北京時間下午3時），東日本鐵路暫停包括東海道線在內的多條線路。西日本鐵路多條線路同樣停運，並提示部分線路直至週日仍可能出現取消或延誤。日本航空、全日空迄今分別取消36班、29班國內航班，全日空還計劃在週六再取消7班國內航班。日本氣象廳週四表示，自1月1日起，日本北部及西部日本海沿岸地區將持續約一週受到強降雪影響。氣象廳同時預警，受日本海極地氣團輻合帶這一冬季強降雪帶影響，北陸地區及其周邊自週五下午至週六，積雪可能在短時間內快速堆積。"
+    },
+    {
+      "id": "5314506",
+      "time": "2027-01-01 15:28:37",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【美國的櫥櫃和浴室櫃關稅將提高一倍至50%】美國對進口櫥櫃和浴室櫃徵收的關稅定於1月1日翻倍至50%，比原定時間晚一年。某些軟體木製品的關稅將從25%提高到30%。美國商務部於2025年7月認定，木材、木料及其衍生產品的進口可能損害國家安全。自2025年秋季以來，相關產品被徵收25%的關稅。美國總統唐納德·特朗普最初計劃從2026年1月1日起提高關稅，但在生效日前一天釋出公告，以仍在與貿易伙伴進行談判為由推遲一年。美國商務部未在相關截止時間前回應置評請求。"
+    },
+    {
+      "id": "5314505",
+      "time": "2027-01-01 15:28:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "【內塔尼亞胡：已準備好與美國共同行動，必要時先單獨行動】以色列前總理內塔尼亞胡週四在耶路撒冷表示，以色列已經做好了與華盛頓並肩作戰或單獨升級衝突的準備。內塔尼亞胡說：“幾個月來，我一直告訴特朗普總統，我們必須對伊朗給予決定性打擊，併為推翻伊朗最高領袖政權奠定基礎。”內塔尼亞胡補充說，他“已經讓以色列國防軍做好了兩種準備——與美國共同行動，以及在必要時首先單獨行動”。（中新社）"
+    },
+    {
+      "id": "5314504",
+      "time": "2027-01-01 15:25:29",
+      "tags": [
+        "公司",
+        "其他"
+      ],
+      "text": "馬斯克：2027年快樂。今年將會非常精彩！"
+    },
+    {
+      "id": "5314503",
+      "time": "2027-01-01 15:25:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【日照港轉型升級工程東二護岸順利合龍】據日照港訊息，日前，山東港口日照港轉型升級工程東二護岸順利合龍，成為首個實現合龍的區塊，專案建設取得階段性進展。日照港轉型升級工程按7個區塊組織圍海填海施工，東二護岸長700餘米，合龍後，該區塊將進行倒濾結構施工，承接疏浚納泥，支撐陸域形成。"
+    },
+    {
+      "id": "5314502",
+      "time": "2027-01-01 15:22:30",
+      "tags": [
+        "行業",
+        "資料"
+      ],
+      "text": "【國鐵集團鄭州局元旦假期預計傳送旅客398.7萬人】鐵路元旦假期運輸自2026年12月31日至2027年1月4日，為期5天。國鐵集團鄭州局預計傳送旅客398.7萬人，日均傳送80萬人。計劃開行旅客列車1633列，其中增開臨客列車124列，加開熱門方向直通臨客列車69列、管內臨客列車55列。（新華社）"
+    },
+    {
+      "id": "5314501",
+      "time": "2027-01-01 15:18:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "【SK集團會長崔泰源瞄準AI模型與代幣經濟】SK集團會長崔泰源提出新年願景：依託集團在人工智慧基礎設施和電氣化領域的競爭力，拓展AI模型與服務以及“代幣經濟”生態。對於今年的核心戰略，他提出依託儲存晶片競爭力和全球合作，擴大AI基礎設施業務與電氣化佈局。在此基礎上，崔泰源設想將SK集團在AI時代的舞臺拓展至“AI模型與服務”以及“代幣經濟生態”。他說：“讓我們迎接過去甚至不敢設想的挑戰。”他再次呼籲推動適配AI時代的管理體系創新，稱集團不能僅停留在將AI應用於現有工作以提高效率，而要改變決策和執行的根本方式。崔泰源表示：“我們不能只是在熟悉的管理實踐中簡單加入AI，而要從根本上重新設計公司的運營原則。”"
+    },
+    {
+      "id": "5314500",
+      "time": "2027-01-01 15:16:28",
+      "tags": [
+        "行業",
+        "資料",
+        "其他"
+      ],
+      "text": "【12月31日，全社會跨區域人員流動量20170.5萬人次】2026年12月31日（元旦假期前1日，下同），全社會跨區域人員流動量20170.5萬人次，環比增長29.4%，比2025年同期下降2.9%（以下同比均為與2025年同期比較）。其中：鐵路客運量1723萬人次，環比增長58.5%，同比增長3.3%。公路人員流動量（包括高速公路及普通國省道非營業性小客車人員出行量、公路營業性客運量）18175萬人次，環比增長27.7%，同比下降3.5%。其中，公路營業性客運量3392萬人次，環比增長14.1%，同比下降5.9%；高速公路及普通國省道非營業性小客車人員出行量14783萬人次，環比增長31.3%，同比下降2.9%。水路客運量56.7萬人次，環比下降0.3%，同比下降9.5%。民航客運量215.8萬人次，環比增長5.3%，同比下降0.5%。（交通運輸部）"
+    },
+    {
+      "id": "5314499",
+      "time": "2027-01-01 15:06:04",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "【胡塞武裝媒體稱沙特空襲葉門致10人死亡】葉門胡塞武裝控制的馬西拉電視臺1月1日報道稱，沙烏地阿拉伯當天對葉門北部阿姆蘭省發動空襲，造成10人死亡。（新華社）"
+    },
+    {
+      "id": "5314498",
+      "time": "2027-01-01 15:01:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "OpenAI總裁格雷格：新年快樂！確保通用人工智慧（AGI）造福全人類的使命比以往任何時候都更加重要。我相信，我們攜手能夠創造更加光明的未來，並期待在2027年繼續為此努力。"
+    },
+    {
+      "id": "5314497",
+      "time": "2027-01-01 14:58:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度釋出2026年電信、電視和廣播服務規則。"
+    },
+    {
+      "id": "5314496",
+      "time": "2027-01-01 14:56:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "【韓國12月晶片出口暴增258.5%創歷史新高】韓國產業通商資源部最新資料顯示，受全球AI資料中心建設及下游補庫需求強勁拉動，韓國12月半導體出口額同比暴增258.5%至744.5億美元，創單月歷史新高，佔當月總出口額的52.7%；全年晶片出口額達5342億美元，同比增長約208%。同期，AI伺服器帶動計算機出口飆升421.9%，相關鋼鐵與機械出口亦同步走高。但儲存晶片漲價推高了消費電子成本並抑制需求，導致12月顯示面板與無線通訊裝置出貨量逆勢下滑。"
+    },
+    {
+      "id": "5314495",
+      "time": "2027-01-01 14:55:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "【河北省委書記羅文在雄安新區走訪慰問】河北日報1月1日訊息，在2027年元旦假期到來之際，河北省委書記羅文到雄安新區走訪慰問一線工作者，向大家致以新年的美好祝福。他強調，要深入學習貫徹習近平總書記對河北工作重要講話和重要指示批示精神，認真落實省第十一次黨代會部署，深入推進雄安新區高質量建設和發展，加快建設創新之城、魅力之城、未來之城。"
+    },
+    {
+      "id": "5314494",
+      "time": "2027-01-01 14:54:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "【瑞士銀行從業者過剩：金融業失業率創歷史新高】隨著瑞信倒閉以及人工智慧的應用重塑就業市場，瑞士銀行從業者失業率攀升至歷史高位。瑞士是全球主要金融中心之一。政府資料顯示，11 月登記失業的金融服務業從業者達 4762 人，超過全球金融危機時期的水平；自 2023 年瑞銀收購瑞信以來，這一數字幾乎翻倍。金融服務業失業率達到 3.8%，為 1993 年有記錄以來最高，高於全國平均水平 3.1%。瑞士也尤其容易受到人工智慧帶來的衝擊。國際貨幣基金組織 8 月警告稱，與多數歐洲國家相比，瑞士面臨更大的 AI 相關崗位替代風險，並將金融服務業列為最脆弱的行業之一。儘管瑞士多家大型銀行和財富管理機構利潤創紀錄，失業率仍在上升。但強勁的營收並未帶來相應的大規模招聘。日內瓦一位資深銀行高管表示，由於各銀行準備應對潛在經濟下行，人員編制預算 “保持持平”。"
+    },
+    {
+      "id": "5314493",
+      "time": "2027-01-01 14:51:44",
+      "tags": [
+        "公司"
+      ],
+      "text": "雷諾印度公司12月零售銷量增長25%，至6410輛。"
+    },
+    {
+      "id": "5314492",
+      "time": "2027-01-01 14:50:39",
+      "tags": [
+        "資料",
+        "國際"
+      ],
+      "text": "據印度政府資料，印度12月商品及服務稅收入為2.16萬億盧比，同比增長24%。"
+    },
+    {
+      "id": "5314491",
+      "time": "2027-01-01 14:48:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "【米吉珠單抗納入新版醫保目錄】1月1日，新版國家醫保藥品目錄今日起實施，禮來旗下藥物米吉珠單抗（商品名：安妥來利、安妥來）納入醫保報銷，用於成人中度至重度活動性潰瘍性結腸炎和克羅恩病。該藥2026年2月獲批上市，有靜脈和皮下注射兩種劑型。"
+    },
+    {
+      "id": "5314490",
+      "time": "2027-01-01 14:46:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以軍空襲加沙地帶北部和中部 致多人死亡】總檯記者當地時間1月1日自巴勒斯坦方面獲悉，據加沙地帶醫院訊息，自當天黎明以來，以軍先後對加沙地帶北部加沙城和加沙地帶中部的代爾拜拉赫發動空襲，目前已造成包括1名兒童和1名婦女在內的多人死亡。以色列方面尚未對此作出回應。"
+    },
+    {
+      "id": "5314489",
+      "time": "2027-01-01 14:42:33",
+      "tags": [
+        "公司"
+      ],
+      "text": "【飛捷科思完成股改】物理AI底層技術公司飛捷科思智慧科技（上海）有限公司已完成股份制改造，名稱正式變更為飛捷科思智慧科技（上海）股份有限公司；同期，該公司完成數億元A2輪融資，由優勢未來、嘉榮基金、踴躍資本、國沃資本、亞昌投資、矽港資本、銀盛泰資本等機構參與。據披露，本輪募集資金將主要用於核心技術研發、產業合作拓展與商業化應用推進。"
+    },
+    {
+      "id": "5314488",
+      "time": "2027-01-01 14:36:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "【美團黑珍珠十週年發榜在即，元旦假期黑珍珠餐廳預訂量同比增長11%】臨近元旦假期，“轉場式跨年”成假日消費新趨勢，帶動品質餐飲預訂升溫。家庭團聚、好友聚會等需求集中釋放，除了菜品口味，消費者也更加註重用餐環境、服務品質和節日儀式感。美團資料顯示，2027年元旦假期三天，黑珍珠餐廳預訂量同比增長11.01%，預訂量排名前十的城市中，有9座城市實現同比增長。"
+    },
+    {
+      "id": "5314487",
+      "time": "2027-01-01 14:35:53",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【AI威脅加劇，頂尖網路安全負責人薪酬暴漲50%】隨著企業亟需能夠抵禦人工智慧相關網路安全威脅的高管，過去三年，頂尖首席資訊保安官（CISO）的薪酬最高上漲了 50%。市場調查、獵頭及網路安全高管表示，薪酬最高的 CISO 年薪已達數百萬美元，企業難以找到頂尖人才來勝任這一要求日益提高的崗位。專注科技領域的高管獵頭公司 Heller 負責人瑪莎·海勒表示：“過去三年，CISO 層級的薪酬包上漲了 30% 至 50%。”獵頭公司 Artico Search 本月釋出的報告顯示，薪酬排名前 1% 的 CISO 年收入約為 270 萬美元或更高；負責 AI 安全的高管通常獲得更大幅度的加薪。"
+    },
+    {
+      "id": "5314486",
+      "time": "2027-01-01 14:35:34",
+      "tags": [
+        "公司",
+        "其他"
+      ],
+      "text": "問界：2026年問界M9累計交付超80000臺，全新一代M9系列成交均價超60萬元。"
+    },
+    {
+      "id": "5314485",
+      "time": "2027-01-01 14:30:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2027元旦檔新片票房破3億】據燈塔專業版，2027年元旦檔新片總票房（含點映及預售）突破3億，影片《無名之輩：意義非凡》領跑元旦檔新片票房榜。"
+    },
+    {
+      "id": "5314484",
+      "time": "2027-01-01 14:30:46",
+      "tags": [
+        "公司"
+      ],
+      "text": "【美晶片法案對公司是否有影響？珂瑪科技回應】近日，公司回答表示，截至目前，公司原材料及裝置採購、產品外銷暫未受到上述事件影響。公司將持續關注海外政策變化，做好供應鏈管理、市場應對及出口合規工作，保障生產經營穩定。"
+    },
+    {
+      "id": "5314483",
+      "time": "2027-01-01 14:28:24",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司近期訂單是否被同行擠壓？睿創微納回應】近日，公司回答表示，根據《科創板股票上市規則》，公司日常經營範圍內的交易達到總資產、營業收入、營業成本或淨利潤的50%以上的才應進行披露。此外，考慮到公司與客戶的保密因素和資訊披露的一致性原則，公司未進行經營類訂單的自願性披露。目前公司訂單情況持續向好。"
+    },
+    {
+      "id": "5314482",
+      "time": "2027-01-01 14:26:28",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司是否涉及商業航天業務？貴繩股份回應】有投資者向貴繩股份（600992.SH）提問，公司有相關涉及商業航天業務嗎？近日，公司回答表示，公司在航空航天領域業務及收入佔比極小。"
+    },
+    {
+      "id": "5314481",
+      "time": "2027-01-01 14:24:22",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司石墨烯產品是否已拿到小批次訂單？中石科技回應】近日，公司回答表示，公司自主研發的垂直取向石墨烯導熱墊片已完成研發，目前已初步具備量產能力。該產品具有高導熱、低介面熱阻及高可靠性等特點，可應用於GPU、ASIC等高功率晶片熱管理場景。目前，公司正持續開展產品效能最佳化、可靠性驗證及客戶送樣測試，積極推進重點客戶驗證和產品匯入。相關客戶驗證及訂單情況，請以公司公開披露的資訊為準。後續公司將根據客戶驗證結果及市場需求，有序推進產品產業化。"
+    },
+    {
+      "id": "5314480",
+      "time": "2027-01-01 14:22:28",
+      "tags": [
+        "公司",
+        "市場"
+      ],
+      "text": "【虹軟科技：具身智慧機器人領域，核心視覺演算法引擎已量產交付頭部機器人客戶】公司回答表示，AI眼鏡方面，公司已和多家廠商開展合作，部分專案已實現量產出貨並逐步確認收入；具身智慧機器人領域，核心視覺演算法引擎已量產交付頭部機器人客戶，持續深化合作並拿下新專案合約。公司業務更新的進展請持續關注公司在上海證券交易所網站刊登的公告。"
+    },
+    {
+      "id": "5314479",
+      "time": "2027-01-01 14:20:31",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司與紅果短劇、位元組跳動是否存在業務合作？銀座股份回應】近日，公司回答表示，公司現階段未開展短劇相關業務。關於抖音平臺，公司系藉助抖音等第三方平臺開展線上營銷、短影片與直播引流、本地生活團券等日常經營業務。"
+    },
+    {
+      "id": "5314478",
+      "time": "2027-01-01 14:17:23",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司超級充電樁檢測裝置是否已經批次生產？紅相股份回應】近日，公司回答表示，公司超級充電樁檢測裝置已經有小批次生產；公司目前沒有無線充電裝置檢測相關技術。"
+    },
+    {
+      "id": "5314477",
+      "time": "2027-01-01 14:16:38",
+      "tags": [
+        "公司"
+      ],
+      "text": "【粵宏遠A：金旺達僅透過人形機器人部件企業間接供貨】有投資者向粵宏遠A提問，公司對“機器人相關”的界定標準是什麼？工業機器人、協作機器人是否和人形機器人一併納入統計？近日，公司回答表示，目前金旺達業務收入中佔比較大的主要領域如下，3C佔比約40%、新能源（鋰電+光伏）佔比約40%、面板佔比約6%，其他如汽車製造裝備、醫療裝置等應用約佔14%。金旺達沒有直接向人形機器人企業客戶供貨，僅透過人形機器人部件企業間接供貨，截至目前，其2026年相關已交付訂單金額僅約56.15萬元（含稅），未交付訂單金額僅約81.70萬元（含稅），合計金額對比其收入的比例不足1%，對經營影響甚微。再次提醒廣大投資者理性投資，注意風險。"
+    },
+    {
+      "id": "5314476",
+      "time": "2027-01-01 14:16:19",
+      "tags": [
+        "市場"
+      ],
+      "text": "【2026年度冠軍基金業績接近翻倍】2026年A股行情正式收官，基金業績年度榜單也隨之出爐。這一年，A股先揚後挫：二季度科技主線極致單邊上揚，下半年整體承壓。全年滬深300指數下跌13.91%，創業板指跌幅達30.47%。上半年全市場199只主動權益基金收益翻倍，而走完全年，已無一隻“翻倍基”。在這樣的市場環境中，主動權益基金年度排名出現明顯分化。全市場5048只主動權益基金（按基金主程式碼計）2026年平均單位淨值增長率為-12.12%，僅957只產品取得正收益，正收益佔比為18.96%，年度回報率首尾相差166個百分點。（中國基金報）"
+    },
+    {
+      "id": "5314475",
+      "time": "2027-01-01 14:14:19",
+      "tags": [
+        "公司"
+      ],
+      "text": "【金鷹重工：目前暫無股份回購或增持計劃】近日，公司回答表示，公司目前暫無股份回購或增持計劃。股份回購需綜合考慮公司財務狀況、現金流、股價表現及股東回報安排等因素。公司將結合自身實際研究論證，後續如有相關安排，將及時履行資訊披露義務。"
+    },
+    {
+      "id": "5314474",
+      "time": "2027-01-01 14:12:12",
+      "tags": [
+        "公司"
+      ],
+      "text": "【信維通訊：高頻高速聯結器及線纜等相關產品已匯入兩家北美頭部低軌衛星客戶】近日，公司回答表示，商業衛星通訊業務作為核心第二增長曲線，相控陣天線、高頻高速聯結器及線纜等相關產品已匯入兩家北美頭部低軌衛星客戶並持續批次交付，同時今年車載衛星接收終端實現量產出貨，預計未來形成新的增長點；在產業佈局方面，公司依託中央研究院為核心的全球研發體系，已建成11個研發中心、26家子公司以及5個主要生產基地，業務版圖覆蓋7個國家的17個地區。自2012年啟動海外佈局以來，公司先後在2019年建成越南生產基地，2024年完成越南基地擴建並新增墨西哥生產基地，同時啟動深圳新總部基地建設，持續強化深圳技術研發與智慧製造核心能力。這一完善的國際化佈局，有效對沖了國際貿易局勢帶來的不確定性，進一步加大海外產能建設及業務規模，為全球客戶提供了更高效、更全面的產品與服務支撐。"
+    },
+    {
+      "id": "5314473",
+      "time": "2027-01-01 14:11:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "【2026年韓國對美貿易順差1444億美元，較2024年前紀錄激增近1.6倍】韓國產業通商資源部週五公佈的資料顯示，2026年韓國對美國貿易順差達到1444億美元，較2024年創下的556億美元前紀錄激增近1.6倍。2026年韓國對中國貿易順差為655億美元，是四年來首次錄得貿易順差。"
+    },
+    {
+      "id": "5314472",
+      "time": "2027-01-01 14:11:11",
+      "tags": [
+        "公司"
+      ],
+      "text": "【公司的子公司人形機器人產品應用到哪些部位？東方電熱回應】近日，公司回答表示，公司控股子公司溫擎智控（上海）機器人有限公司專注機器人熱管理賽道。公司的液冷及風冷散熱模組產品，主要用於機器人關節、電池包、計算單元、靈巧手等部位的散熱。其他具體業務及技術情況，請以公司在指定資訊披露媒體披露的公告為準。"
+    },
+    {
+      "id": "5314471",
+      "time": "2027-01-01 14:09:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "【廣州地鐵客流再破全國紀錄】記者從廣州地鐵獲悉，2026年12月31日，廣州地鐵線網總客運量達1415.23萬人次，重新整理廣州以及全國地鐵單日客運量歷史紀錄。此前，全國地鐵最高客運量紀錄也是由廣州地鐵創造，是2025年12月31日的1409.32萬人次。此外，昨日廣東城際客運量為33.23萬人次，有軌電車客運量為3.07萬人次。（21財經）"
+    },
+    {
+      "id": "5314470",
+      "time": "2027-01-01 14:08:31",
+      "tags": [
+        "公司"
+      ],
+      "text": "【日本光刻膠漲價及斷供對公司產品是否有影響？鼎龍股份回應】近日，公司回答表示，從業務層面看，海外供給趨緊客觀上加快了國內晶圓廠國產晶圓光刻膠匯入節奏，為公司 KrF、ArF 光刻膠驗證匯入和商業化帶來機遇。截至今年三季度末，公司已佈局四十餘款高階晶圓光刻膠，十款產品已實現批次訂單交付，前三季度實現高階晶圓光刻膠產品銷售收入1,025萬元，潛江光刻膠產線按計劃推進產能爬坡。此外，公司持續開發ArF、KrF光刻膠專用樹脂及高純度單體、光致產酸劑等核心原材料，供應鏈自主可控程度較高。公司將持續推進產品驗證、產能釋放，把握國產替代視窗。相關進展請以公司在巨潮資訊網披露的公告為準。"
+    },
     {
       "id": "5314456",
       "time": "2027-01-01 13:18:09",
