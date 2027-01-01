@@ -1,7 +1,25 @@
 {
-  "updated": "2027-01-01 20:57:31",
-  "count": 7664,
+  "updated": "2027-01-01 21:01:42",
+  "count": 7660,
   "items": [
+    {
+      "id": "mkt:01a2d156-5a9a-7772-a648-25448183f65c",
+      "time": "2027-01-01 21:00:26",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli Prime Minister Eisenkot, on Iran: We will make decisions after careful consideration and thorough planning."
+    },
+    {
+      "id": "mkt:01a2d153-7876-7772-a648-1def0f268839",
+      "time": "2027-01-01 20:57:17",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "The Reserve Bank of India said deposits rose 19.25% YoY to 9 trillion rupees."
+    },
     {
       "id": "5314732",
       "time": "2027-01-01 20:56:04",
@@ -67237,71 +67255,6 @@
         "公司"
       ],
       "text": "【健之佳：第七屆董事會完成換屆，選舉藍波為董事長並聘任其為總經理】健之佳公告，公司第七屆董事會第一次會議於2026年12月25日召開，應參會董事7人，實際參會董事7人，審議透過全部8項議案。會議選舉藍波先生為公司第七屆董事會董事長，並聘任藍波先生為公司總經理；聘任李子波女士為董事會秘書和證券事務代表；聘任李恆先生、江燕銀女士、施豔春女士、柴治琦先生、楊非先生為副總經理，聘任李恆先生為財務總監，聘任何中磊先生為內部審計負責人。同時選舉產生戰略、審計、提名、薪酬與考核四個董事會專門委員會委員及主任委員。上述議案均獲7票同意透過，無需提請股東會審議。"
-    },
-    {
-      "id": "mkt:01a2ad4a-4eb5-7dd3-b293-a78d68774f9d",
-      "time": "2026-12-25 21:00:57",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy"
-      ],
-      "text": "The most-active fuel oil futures contract is up 2.00% intraday at 3,676 yuan/mt."
-    },
-    {
-      "id": "mkt:01a2ad4a-1650-7dd3-b293-9a90b6f1a996",
-      "time": "2026-12-25 21:00:43",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "Chip Wars",
-        "AI Revolution",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【MetaX Senior Vice President Sun Guoliang: China-made AI computing has cleared the usability threshold; semiconductor supply chains will be “very tight” in 2027】MetaX Senior Vice President Sun Guoliang said China-made chips can now handle primary inference workloads for leading domestic models. Chipmakers and model developers have moved beyond basic compatibility testing to joint development and optimization. He expects semiconductor supply chains to be “very tight” in 2027, with AI servers requiring not only GPUs but also CPUs, network cards, switch chips, storage and cooling components. MetaX said it is prepared and has substantial domestic supply-chain reserves."
-    },
-    {
-      "id": "5302811",
-      "time": "2026-12-25 21:00:31",
-      "tags": [
-        "公司"
-      ],
-      "text": "【拓爾思：披露投資者關係活動 回應業績及業務佈局】拓爾思公告稱，公司於2026年12月24日開展特定物件調研，副總經理、董事會秘書李黨生接待。2026年前三季度公司實現營業收入2.05億元，同比下降39.02%；歸母淨虧損2.34億元；第三季度單季營收7912.30萬元，同比下降14.17%、環比增長29.79%，歸母淨虧損6484.18萬元，同比虧損收窄24.99%。業績承壓主因專案驗收延遲、客戶預算縮減及主動壓縮低毛利業務。公司將聚焦AI大模型、行業智慧體等高毛利核心業務，以“降本增效、恢復增長、扭虧為盈”為核心經營方針。"
-    },
-    {
-      "id": "mkt:01a2ad49-a31c-7dd3-b293-9364816be977",
-      "time": "2026-12-25 21:00:13",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Commodities",
-        "Industrial Metals",
-        "Precious Metals",
-        "Energy",
-        "Copper",
-        "Impact bullish"
-      ],
-      "text": "China’s domestic futures were mostly lower at the night-session open. Cotton fell more than 2%; Shanghai nickel and silver, low-sulfur fuel oil, caustic soda and cotton yarn dropped more than 1%, while Shanghai tin and ethylene glycol fell nearly 1%. Synthetic rubber and Shanghai copper rose more than 1%; asphalt, international copper, fuel oil, No. 1 soybean and starch gained nearly 1%."
-    },
-    {
-      "id": "5302809",
-      "time": "2026-12-25 21:00:03",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "白銀連續主力合約日內跌1%，現報10019.00元。"
-    },
-    {
-      "id": "mkt:01a2ad47-82ab-7dd3-b293-89bb266c3e5c",
-      "time": "2026-12-25 20:57:54",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact bullish"
-      ],
-      "text": "【Fuel ship hit at Yemen’s Ras Isa port】A ship attempting to unload fuel at Yemen’s Ras Isa port was hit in an airstrike, two Yemeni military sources said. Casualties and damage to the vessel were unclear. The Red Sea port in Hodeidah province is a key entry point for fuel into Houthi-controlled areas."
     }
   ]
 }

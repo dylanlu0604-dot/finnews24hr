@@ -1,7 +1,25 @@
 {
   "date": "2027-01-01",
-  "count": 900,
+  "count": 902,
   "items": [
+    {
+      "id": "mkt:01a2d156-5a9a-7772-a648-25448183f65c",
+      "time": "2027-01-01 21:00:26",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli Prime Minister Eisenkot, on Iran: We will make decisions after careful consideration and thorough planning."
+    },
+    {
+      "id": "mkt:01a2d153-7876-7772-a648-1def0f268839",
+      "time": "2027-01-01 20:57:17",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "The Reserve Bank of India said deposits rose 19.25% YoY to 9 trillion rupees."
+    },
     {
       "id": "5314732",
       "time": "2027-01-01 20:56:04",
