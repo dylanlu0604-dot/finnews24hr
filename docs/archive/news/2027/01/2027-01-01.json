@@ -1,7 +1,38 @@
 {
   "date": "2027-01-01",
-  "count": 931,
+  "count": 934,
   "items": [
+    {
+      "id": "mkt:01a2d178-936b-7772-a648-81a54aaee560",
+      "time": "2027-01-01 21:37:49",
+      "tags": [
+        "MKT News",
+        "Important",
+        "XAUUSD",
+        "Impact bullish",
+        "S&P500",
+        "Impact bearish",
+        "DXY"
+      ],
+      "text": "U.S. President Trump does not rule out sending ground troops to Cuba."
+    },
+    {
+      "id": "mkt:01a2d176-71b7-7772-a648-7d23e013aeef",
+      "time": "2027-01-01 21:35:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump: All options are on the table regarding Cuba."
+    },
+    {
+      "id": "5314750",
+      "time": "2027-01-01 21:35:22",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【特朗普不排除向古巴派遣地面部隊】美國總統特朗普在接受採訪時表示，他不排除向古巴派遣地面部隊的可能性。當被問及能否在不出動地面部隊的情況下實現其所提出的“自由古巴”目標時，特朗普回應稱：“所有選項都擺在桌面上。”"
+    },
     {
       "id": "5314749",
       "time": "2027-01-01 21:34:21",
