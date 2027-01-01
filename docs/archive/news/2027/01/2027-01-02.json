@@ -1,7 +1,27 @@
 {
   "date": "2027-01-02",
-  "count": 81,
+  "count": 83,
   "items": [
+    {
+      "id": "5314825",
+      "time": "2027-01-02 05:12:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "開源情報研究團隊Faytuks Network：以色列和美國戰鬥機在伊拉克東北部蘇萊曼尼亞西北的皮拉馬古恩上空活動頻繁。幾乎可以肯定，一個打擊方案正在準備中，或許只是在等待攻擊伊朗的綠燈。"
+    },
+    {
+      "id": "mkt:01a2d318-9d2d-7772-a64a-9edcdf61f97e",
+      "time": "2027-01-02 05:12:15",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Faytuks Network, an open-source intelligence research group, reported frequent Israeli and U.S. fighter-jet activity over Piramagrun, northwest of Sulaymaniyah in northeastern Iraq. It said a strike plan was almost certainly being prepared, possibly awaiting approval to attack Iran."
+    },
     {
       "id": "mkt:01a2d315-01c5-7772-a64a-977655c8fc33",
       "time": "2027-01-02 05:08:18",

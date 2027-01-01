@@ -1,7 +1,27 @@
 {
-  "updated": "2027-01-02 05:10:43",
+  "updated": "2027-01-02 05:14:20",
   "count": 7651,
   "items": [
+    {
+      "id": "5314825",
+      "time": "2027-01-02 05:12:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "開源情報研究團隊Faytuks Network：以色列和美國戰鬥機在伊拉克東北部蘇萊曼尼亞西北的皮拉馬古恩上空活動頻繁。幾乎可以肯定，一個打擊方案正在準備中，或許只是在等待攻擊伊朗的綠燈。"
+    },
+    {
+      "id": "mkt:01a2d318-9d2d-7772-a64a-9edcdf61f97e",
+      "time": "2027-01-02 05:12:15",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Faytuks Network, an open-source intelligence research group, reported frequent Israeli and U.S. fighter-jet activity over Piramagrun, northwest of Sulaymaniyah in northeastern Iraq. It said a strike plan was almost certainly being prepared, possibly awaiting approval to attack Iran."
+    },
     {
       "id": "mkt:01a2d315-01c5-7772-a64a-977655c8fc33",
       "time": "2027-01-02 05:08:18",
@@ -67121,22 +67141,6 @@
         "市場"
       ],
       "text": "富時A50期指連續夜盤收漲0.06%，報12691點。"
-    },
-    {
-      "id": "5303196",
-      "time": "2026-12-26 05:12:40",
-      "tags": [
-        "國際"
-      ],
-      "text": "【據悉美國藉助巴基斯坦與塔利班建立秘密溝通渠道】據Axios援引訊息人士透露，今年4月，美國與伊朗在伊斯蘭堡舉行和平談判期間，美國中東問題特使威特科夫曾會見巴基斯坦特使烏默爾·法魯克。法魯克是巴基斯坦陸軍參謀長、陸軍元帥阿西姆·穆尼爾的親信。幾個月前，威特科夫曾請求法魯克協助處理阿富汗商人哈比比案件。同年秋季，法魯克在威特科夫與塔利班領導層之間建立了一條秘密溝通渠道。自10月以來，法魯克至少三次在塔利班情報官員與白宮官員之間傳遞書面資訊。這為另外兩名仍被阿富汗拘押的美國人爭取獲釋創造了溝通渠道，反映出巴基斯坦在美國與塔利班之間的外交協調作用有所擴大。"
-    },
-    {
-      "id": "mkt:01a2af0c-6738-7dd3-b295-539e44fd1539",
-      "time": "2026-12-26 05:12:34",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【U.S. reportedly used Pakistan to establish secret channel with Taliban】The U.S. established a secret channel to the Taliban through Pakistan, Axios reported, citing sources. In April, during U.S.-Iran peace talks in Islamabad, U.S. Middle East envoy Steve Witkoff met Pakistani envoy Umer Farooq, a close aide to army chief Asim Munir. Witkoff had earlier asked Farooq to help with the case of Afghan businessman Habibi. Farooq later facilitated at least three exchanges of written messages between Taliban intelligence officials and White House officials since October, opening a channel aimed at securing the release of two other Americans still detained in Afghanistan and expanding Pakistan’s role in U.S.-Taliban diplomacy."
     }
   ]
 }
