@@ -1,7 +1,24 @@
 {
   "date": "2027-01-01",
-  "count": 922,
+  "count": 924,
   "items": [
+    {
+      "id": "5314746",
+      "time": "2027-01-01 21:24:26",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "【2027元旦檔票房破2億！】截至目前，元旦檔電影總票房（含預售）已突破2億元！（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d16c-4f48-7772-a648-633e8c351cf0",
+      "time": "2027-01-01 21:24:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran's Supreme Leader Mojtaba Khamenei said he hopes to improve conditions for the Iranian people, whom he described as leaders in the pursuit of justice."
+    },
     {
       "id": "5314745",
       "time": "2027-01-01 21:21:55",
