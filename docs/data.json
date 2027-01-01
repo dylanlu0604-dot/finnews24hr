@@ -1,7 +1,17 @@
 {
-  "updated": "2027-01-02 04:49:10",
-  "count": 7641,
+  "updated": "2027-01-02 04:52:45",
+  "count": 7642,
   "items": [
+    {
+      "id": "mkt:01a2d306-3e85-7772-a64a-586b0ddb5849",
+      "time": "2027-01-02 04:52:11",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "CENC automatic estimate: A magnitude 4.2 earthquake struck offshore Yilan County, Taiwan, at 04:49 on Jan. 2, at 24.18°N, 122.54°E. Final magnitude subject to the official report."
+    },
     {
       "id": "5314816",
       "time": "2027-01-02 04:43:10",
