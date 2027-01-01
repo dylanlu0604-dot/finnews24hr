@@ -1,7 +1,38 @@
 {
-  "updated": "2027-01-02 05:07:09",
-  "count": 7648,
+  "updated": "2027-01-02 05:10:43",
+  "count": 7651,
   "items": [
+    {
+      "id": "mkt:01a2d315-01c5-7772-a64a-977655c8fc33",
+      "time": "2027-01-02 05:08:18",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "XAUUSD",
+        "Impact bullish",
+        "DAX",
+        "Impact bearish"
+      ],
+      "text": "With the New Year ceasefire between Russia and Ukraine expiring, missile alerts were issued for Kyiv and across northern and central Ukraine."
+    },
+    {
+      "id": "mkt:01a2d314-3a38-7772-a64a-89d64ae6b996",
+      "time": "2027-01-02 05:07:27",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "【Pentagon reportedly preparing second military operation against Cuba】The Pentagon is moving offensive military assets in preparation for a possible second strike on Cuba, the Wall Street Journal reported, citing U.S. officials. President Donald Trump has not made a final decision and wants to leave room for diplomacy. Since the initial U.S. strike on Monday, the administration has demanded that Havana privatize state-owned companies, reform its banking system, open the internet, release prisoners and end security cooperation with U.S. adversaries. Washington has also offered some senior Cuban officials exile as it seeks concessions under military pressure. The Pentagon has asked U.S. Southern Command to update contingency plans for a possible Cuban attack on the Guantanamo Bay base or other U.S. assets in the region, as well as a potential collapse of the Cuban government. The United States has recently deployed additional Marines and special operations personnel to Guantanamo and waters near Cuba. Havana has publicly rejected talks under military threat."
+    },
+    {
+      "id": "5314824",
+      "time": "2027-01-02 05:07:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "新年停火到期之際，烏克蘭基輔及北部、中部多地釋出導彈警報。"
+    },
     {
       "id": "5314823",
       "time": "2027-01-02 05:05:10",
