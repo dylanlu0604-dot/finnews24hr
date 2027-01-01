@@ -1,7 +1,26 @@
 {
   "date": "2027-01-01",
-  "count": 935,
+  "count": 937,
   "items": [
+    {
+      "id": "5314752",
+      "time": "2027-01-01 21:42:35",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【特朗普暗示伊朗問題將有新訊息】美國總統特朗普在接受採訪時被問及伊朗昨晚發生爆炸的相關報道，以及他是否支援或已批准以色列對伊朗發動進一步打擊時回應稱：“你們會聽到相關訊息的。”"
+    },
+    {
+      "id": "mkt:01a2d17c-d575-7772-a648-8878828804e0",
+      "time": "2027-01-01 21:42:28",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Saudi Arabia’s finance minister approved the 2027 borrowing plan, with financing needs of about 253 bln riyals."
+    },
     {
       "id": "5314751",
       "time": "2027-01-01 21:40:57",
