@@ -1,7 +1,59 @@
 {
   "date": "2027-01-01",
-  "count": 902,
+  "count": 910,
   "items": [
+    {
+      "id": "5314738",
+      "time": "2027-01-01 21:03:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦12月進口額同比增長16.48%。"
+    },
+    {
+      "id": "5314737",
+      "time": "2027-01-01 21:03:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "巴基斯坦12月出口同比增長26.06%。"
+    },
+    {
+      "id": "mkt:01a2d158-bb89-7772-a648-35df467164ac",
+      "time": "2027-01-01 21:03:02",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Pakistan's trade deficit was $4.224 bln in December."
+    },
+    {
+      "id": "5314736",
+      "time": "2027-01-01 21:02:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "NLC India旗下子公司在Neyveli投運1兆瓦漂浮式太陽能電站。"
+    },
+    {
+      "id": "5314735",
+      "time": "2027-01-01 21:02:09",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列報道稱，昨天在赫爾佐格與以色列總理艾森科特會面期間，總理向總統通報了安全事務。"
+    },
+    {
+      "id": "mkt:01a2d157-db8a-7772-a648-2b3f890e27b7",
+      "time": "2027-01-01 21:02:04",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China's New Year's Day box office reached 185 mln yuan as of 9 p.m. on Jan. 1, according to Beacon."
+    },
     {
       "id": "mkt:01a2d156-5a9a-7772-a648-25448183f65c",
       "time": "2027-01-01 21:00:26",
@@ -9,6 +61,23 @@
         "MKT News"
       ],
       "text": "Israeli Prime Minister Eisenkot, on Iran: We will make decisions after careful consideration and thorough planning."
+    },
+    {
+      "id": "5314734",
+      "time": "2027-01-01 20:59:44",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【新年開始特斯拉韓國漲價至多170萬韓元】特斯拉在新年第一天將韓國國內銷售的旗艦電動汽車車型Model 3和Model Y的價格上調了至多170萬韓元。不過，該公司凍結了售價低於5000萬韓元、可享受全額政府電動汽車購置補貼的入門級車型價格。"
+    },
+    {
+      "id": "5314733",
+      "time": "2027-01-01 20:58:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "俄羅斯駐荷蘭大使弗拉基米爾·塔拉布林在接採訪時表示，莫斯科已警告海牙，荷蘭正日益面臨成為烏克蘭衝突參與方的風險。"
     },
     {
       "id": "mkt:01a2d153-7876-7772-a648-1def0f268839",
