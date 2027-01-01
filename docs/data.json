@@ -1,7 +1,16 @@
 {
-  "updated": "2027-01-01 20:53:47",
+  "updated": "2027-01-01 20:57:31",
   "count": 7664,
   "items": [
+    {
+      "id": "5314732",
+      "time": "2027-01-01 20:56:04",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "伊朗央行行長：企圖使伊朗貨幣失控只是美方幻想。"
+    },
     {
       "id": "5314731",
       "time": "2027-01-01 20:52:01",
@@ -67293,15 +67302,6 @@
         "Impact bullish"
       ],
       "text": "【Fuel ship hit at Yemen’s Ras Isa port】A ship attempting to unload fuel at Yemen’s Ras Isa port was hit in an airstrike, two Yemeni military sources said. Casualties and damage to the vessel were unclear. The Red Sea port in Hodeidah province is a key entry point for fuel into Houthi-controlled areas."
-    },
-    {
-      "id": "5302808",
-      "time": "2026-12-25 20:57:20",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "【*ST航圖：股票及可轉債交易異常波動 提示多重風險】*ST航圖公告稱，公司股票2026年12月23日至25日連續三個交易日收盤價格跌幅偏離值累計超30%，屬交易異常波動；12月14日至25日連續十個交易日跌幅偏離值累計超50%，屬嚴重異常波動；宏圖轉債同期連續三個交易日跌幅偏離值累計超30%，屬交易異常波動。經核查，公司及控股股東、實控人無應披露未披露重大事項，目前生產經營正常。公司預計年底前無法完成重整程式，股票及可轉債存在交易類、財務類終止上市風險，還存在債務、可轉債兌付等風險，敬請投資者注意。"
     }
   ]
 }
