@@ -1,7 +1,40 @@
 {
-  "updated": "2027-01-01 21:31:16",
-  "count": 7663,
+  "updated": "2027-01-01 21:35:01",
+  "count": 7662,
   "items": [
+    {
+      "id": "5314749",
+      "time": "2027-01-01 21:34:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普稱在古巴問題上“所有選項都擺在桌面上”。"
+    },
+    {
+      "id": "mkt:01a2d174-a441-7772-a648-73ea3583610f",
+      "time": "2027-01-01 21:33:31",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli Prime Minister Eisenkot: Reports of forming a unity government are false."
+    },
+    {
+      "id": "mkt:01a2d174-8ad9-7772-a648-6cb2b3c14330",
+      "time": "2027-01-01 21:33:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli Prime Minister Eisenkot: Reports of an agreement to withdraw from the Syrian border are false."
+    },
+    {
+      "id": "5314748",
+      "time": "2027-01-01 21:32:54",
+      "tags": [
+        "央行",
+        "國際"
+      ],
+      "text": "【美國稱扣押數億美元“關聯伊朗”的加密貨幣資產】美軍中央司令部2026年12月31日通報，美方過去2個月內查獲一批關聯伊朗中央銀行的加密貨幣資產，價值1.25億美元。加上2026年10月通報的一批，美國政府過去一年扣押的“關聯伊朗”加密貨幣資產累計達4.75億美元。美方聲稱，依據美國法院先前裁決，被美方扣押的上述資產將作為賠償金分發給美國軍人、平民承包商以及2003年至2019年間在伊拉克和阿富汗因“受伊朗資助的恐怖襲擊”陣亡的人員家屬。伊朗方面暫未回應美軍中央司令部上述說法。伊朗央行並未對外公佈所持加密貨幣資產規模。（新華社）"
+    },
     {
       "id": "5314747",
       "time": "2027-01-01 21:30:14",
@@ -294,12 +327,28 @@
       "text": "【尼泊爾2026年入境遊客量創新高 中國遊客增近四成】尼泊爾旅遊委員會1月1日公佈的資料顯示，2026年，尼泊爾共接待國際遊客約122.83萬人次，同比增長6%，創歷史新高。其中，中國遊客同比增長約38.5%。"
     },
     {
+      "id": "5314724",
+      "time": "2027-01-01 20:47:56",
+      "tags": [
+        "其他"
+      ],
+      "text": "2026年12月31日晚，朝鮮新年慶祝演出在首都平壤的五一體育場舉行。朝鮮勞動黨總書記、國務委員長金正恩攜家人到場觀看演出，並發表新年講話。（CCTV國際時訊）"
+    },
+    {
       "id": "5314723",
       "time": "2027-01-01 20:46:44",
       "tags": [
         "國際"
       ],
       "text": "市場訊息：伊朗波斯灣梅赫爾煉油廠一期工程將於今年年底前投產。"
+    },
+    {
+      "id": "5314722",
+      "time": "2027-01-01 20:45:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "古巴副外長：有多少國家與另一國相距不超過90英里？按照美國新政府的激進理論，僅僅這一地理事實，就足以成為國家間發動軍事侵略的理由，藉口就是地理位置鄰近。"
     },
     {
       "id": "5314721",
@@ -67219,73 +67268,6 @@
         "公司"
       ],
       "text": "【感知人工智慧“國家隊”中星微科創板IPO獲受理】12月25日，據上交所官網披露，中星微技術股份有限公司科創板IPO首發申請獲受理，保薦機構為中國銀河證券，擬募資38.5億元。招股書顯示，公司主營感知人工智慧產品、方案、服務以及底層核心晶片的研發、設計與銷售，業務覆蓋面向國家戰略需求的政府機關、特種安全和重大安保等領域，以及城市安全、智慧治理、國土生態感知及關鍵基礎設施等行業應用領域，並逐步拓展至智算等新興人工智慧場景。公司源自成功研發出中國第一代具有自主智慧財產權的超大規模影象處理晶片的“星光中國芯工程”，創始人為中國工程院院士鄧中翰。（中證報）"
-    },
-    {
-      "id": "5302834",
-      "time": "2026-12-25 21:34:50",
-      "tags": [
-        "其他"
-      ],
-      "text": "市場訊息：克里米亞大橋在封閉兩個多小時後恢復汽車通行。"
-    },
-    {
-      "id": "5302833",
-      "time": "2026-12-25 21:34:21",
-      "tags": [
-        "公司"
-      ],
-      "text": "【天域生物：衢江區沿江景觀帶PPP專案將被提前回購】天域生物公告稱，公司參與的衢江區沿江景觀帶PPP專案將由政府方提前回購，回購總價款為1.04億元（含稅）。支付安排為2026年12月底前支付5300萬元，2027年12月底前財政資金到位後支付剩餘款項，移交完畢30日內支付移交保證金300萬元。該專案2020年10月進入運營期，截至2026年9月30日運營已滿6年。本次事項不構成關聯交易及重大資產重組，無需提交股東會審議。"
-    },
-    {
-      "id": "mkt:01a2ad68-b32b-7dd3-b293-c1203a84330c",
-      "time": "2026-12-25 21:34:09",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC",
-        "7201.T",
-        "Impact bullish",
-        "7267.T",
-        "Impact mixed"
-      ],
-      "text": "KYODO: Honda is considering acquiring a small stake in Nissan."
-    },
-    {
-      "id": "mkt:01a2ad68-60ae-7dd3-b293-ba3aaccc15c6",
-      "time": "2026-12-25 21:33:48",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "【Math PhD applications rise at top U.S. universities despite AI disruption】Math PhD applications rose at some top U.S. universities despite AI rapidly reshaping research and raising questions about the discipline’s future. Stanford applications increased nearly 25% from the previous cycle, while the University of Connecticut’s rose 7.5% from 2025 and 85% from 2019. Rutgers applications were roughly unchanged from last year. AI may also create new research opportunities for mathematicians."
-    },
-    {
-      "id": "mkt:01a2ad67-99a3-7dd3-b293-b56bcff6c864",
-      "time": "2026-12-25 21:32:57",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "【DeepSeek Search API adds image search】DeepSeek’s Search API now supports text-to-image and image-to-image search, including searches of specified image regions and optional text prompts. Results include images and text, with pricing unchanged from text search. The API uses DeepSeek’s in-house search engine. DeepSeek launched its Search and Fetch APIs on Oct. 17 to provide real-time web content for agent and RAG applications; its Nov. 13 application API supports web and image searches with cited responses."
-    },
-    {
-      "id": "5302832",
-      "time": "2026-12-25 21:32:55",
-      "tags": [
-        "公司"
-      ],
-      "text": "【岳陽興長：公司MOFs材料產品已實現市場化銷售】岳陽興長(000819)12月25日在互動平臺表示，公司已建成100噸/年MOFs材料中試生產裝置，具備多種MOFs材料的自主智慧財產權。MOFs材料產業化專案正按計劃推進建設。公司MOFs材料產品已實現市場化銷售，正在持續最佳化和豐富產品型別，拓展下游應用領域。"
-    },
-    {
-      "id": "5302831",
-      "time": "2026-12-25 21:31:36",
-      "tags": [
-        "其他",
-        "焦點"
-      ],
-      "text": "【DeepSeek SearchAPI更新：支援圖片搜尋】DeepSeek API 官方文件更新，Search API 現已支援圖片搜尋，由 DeepSeek 自研搜尋引擎提供支援：支援以文搜圖與以圖搜圖，可附帶文字描述輔助搜尋，也可只對圖片中的指定區域進行搜尋。結果包含圖片與文字，計費標準與文字搜尋一致。 DeepSeek 官方於 10 月 17 日宣佈 Search / Fetch API 已正式上線，兩項介面均使用 DeepSeek 自研搜尋引擎，為 Agent 與 RAG 應用提供實時網頁內容。 Search 介面按 query 搜尋網頁並返回結構化結果，Fetch 介面則抓取單個網頁，以 Markdown 文字返回標題與正文。兩者均為原始 JSON API，Base URL 為 api.deepseek.com，使用與 DeepSeek API 相同的 Bearer 鑑權。 11 月 13 日，DeepSeek 釋出全家桶應用 API，聯網搜尋可按需求發起網頁或圖片搜尋並附引用作答。"
     }
   ]
 }
