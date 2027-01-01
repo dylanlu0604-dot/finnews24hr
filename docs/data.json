@@ -1,7 +1,24 @@
 {
-  "updated": "2027-01-02 05:03:33",
-  "count": 7646,
+  "updated": "2027-01-02 05:07:09",
+  "count": 7648,
   "items": [
+    {
+      "id": "5314823",
+      "time": "2027-01-02 05:05:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "俄烏雙方的新年停火正式結束。"
+    },
+    {
+      "id": "5314822",
+      "time": "2027-01-02 05:04:08",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【報道：美國準備對古巴發動可能的第二輪打擊，重申全面要求】據美國官員透露，美國正在將進攻性軍事裝備部署到位，以便在特朗普總統下令時對古巴發動潛在的第二輪打擊。與此同時，自週一發動襲擊以來，特朗普政府已向該島領導人傳達了一系列全面要求。部分官員謹慎地表示，特朗普尚未就下令發動更多打擊做出最終決定，並希望為外交留出空間。然而，政府試圖透過對古巴無人機設施的打擊來加速與該政權進行正式談判的努力，迄今為止進展不順。特朗普本週表示，他已派遣國務卿魯比奧去“傳達我們的條件”，並稱魯比奧正“每小時”與古巴方面進行通話。但據一位知情人士透露，儘管魯比奧在週一的襲擊後與勞爾·卡斯特羅的孫子通了電話，但對話十分簡短，且沒有實質性內容。此次打擊的部分目的，是迫使古巴領導層做出過去一年來一直抵制的讓步。"
+    },
     {
       "id": "mkt:01a2d310-60f7-7772-a64a-83c552738fc4",
       "time": "2027-01-02 05:03:15",
@@ -14,6 +31,14 @@
         "Impact bearish"
       ],
       "text": "The New Year ceasefire between Russia and Ukraine has officially ended."
+    },
+    {
+      "id": "5314821",
+      "time": "2027-01-02 05:03:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：美國正在部署進攻性軍事裝備，以便在美國總統特朗普下令時對古巴實施可能的第二輪打擊。"
     },
     {
       "id": "mkt:01a2d30f-c450-7772-a64a-7a042f4e54e9",
@@ -67081,18 +67106,6 @@
         "MKT News"
       ],
       "text": "【U.S. reportedly used Pakistan to establish secret channel with Taliban】The U.S. established a secret channel to the Taliban through Pakistan, Axios reported, citing sources. In April, during U.S.-Iran peace talks in Islamabad, U.S. Middle East envoy Steve Witkoff met Pakistani envoy Umer Farooq, a close aide to army chief Asim Munir. Witkoff had earlier asked Farooq to help with the case of Afghan businessman Habibi. Farooq later facilitated at least three exchanges of written messages between Taliban intelligence officials and White House officials since October, opening a channel aimed at securing the release of two other Americans still detained in Afghanistan and expanding Pakistan’s role in U.S.-Taliban diplomacy."
-    },
-    {
-      "id": "mkt:01a2af05-39e8-7dd3-b295-481f4c58f616",
-      "time": "2026-12-26 05:04:44",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bullish"
-      ],
-      "text": "Al Jazeera reports that Qatar’s Foreign Ministry has written to the United Nations and Security Council over Iran’s attack on the Qatari gas carrier Al Shamal, demanding that Iran immediately halt all hostile actions against neighboring countries."
     }
   ]
 }
