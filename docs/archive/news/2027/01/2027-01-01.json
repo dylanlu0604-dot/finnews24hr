@@ -1,7 +1,25 @@
 {
   "date": "2027-01-01",
-  "count": 357,
+  "count": 359,
   "items": [
+    {
+      "id": "mkt:01a2ceaa-47d0-7772-a642-edfe10947a47",
+      "time": "2027-01-01 08:33:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)"
+      ],
+      "text": "【Ohio cuts data-center sales-tax exemption to 50%, requires operators to cover full power costs】Ohio Gov. Mike DeWine signed a bill tightening data-center tax breaks, barring developers from confidentiality agreements with public officials and requiring operators to pay the full cost of electricity and other utilities amid power-supply constraints. The law cuts the sales-tax exemption to 50% from 100%; qualifying projects must receive the exemption, removing state discretion. Data centers seeking property-tax breaks must sign community-benefit agreements with local governments to generate revenue that offsets residents’ property-tax burden. DeWine had suspended the full exemption in May. The change comes as 18 Ohio communities have voted overwhelmingly to restrict or ban data-center construction. DeWine said the law would make local taxpayers the main beneficiaries; Democratic lawmakers criticized the bill and its rushed passage, while an industry group warned the rules could push projects to other states."
+    },
+    {
+      "id": "5314283",
+      "time": "2027-01-01 08:32:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "【一艘油輪在阿曼蘇哈爾港以北遭不明拋射物襲擊併發生爆炸，暫無人員傷亡報告】據英國海上貿易行動辦公室（UKMTO）釋出的通報，一艘油輪在霍爾木茲海峽入口附近的阿曼蘇哈爾（Sohar）以北9海里處遭遇不明拋射物襲擊並引發爆炸。目前暫無人員傷亡報告，船隻受損程度及對環境的影響尚不明確。英國海上貿易行動辦公室已建議過往船隻謹慎航行，並在當局調查期間及時報告任何可疑活動。"
+    },
     {
       "id": "mkt:01a2cea3-b04f-7772-a642-e6b40622584c",
       "time": "2027-01-01 08:26:03",

@@ -1,7 +1,25 @@
 {
-  "updated": "2027-01-01 08:31:25",
+  "updated": "2027-01-01 08:35:06",
   "count": 8086,
   "items": [
+    {
+      "id": "mkt:01a2ceaa-47d0-7772-a642-edfe10947a47",
+      "time": "2027-01-01 08:33:15",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Wall Street (US)"
+      ],
+      "text": "【Ohio cuts data-center sales-tax exemption to 50%, requires operators to cover full power costs】Ohio Gov. Mike DeWine signed a bill tightening data-center tax breaks, barring developers from confidentiality agreements with public officials and requiring operators to pay the full cost of electricity and other utilities amid power-supply constraints. The law cuts the sales-tax exemption to 50% from 100%; qualifying projects must receive the exemption, removing state discretion. Data centers seeking property-tax breaks must sign community-benefit agreements with local governments to generate revenue that offsets residents’ property-tax burden. DeWine had suspended the full exemption in May. The change comes as 18 Ohio communities have voted overwhelmingly to restrict or ban data-center construction. DeWine said the law would make local taxpayers the main beneficiaries; Democratic lawmakers criticized the bill and its rushed passage, while an industry group warned the rules could push projects to other states."
+    },
+    {
+      "id": "5314283",
+      "time": "2027-01-01 08:32:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "【一艘油輪在阿曼蘇哈爾港以北遭不明拋射物襲擊併發生爆炸，暫無人員傷亡報告】據英國海上貿易行動辦公室（UKMTO）釋出的通報，一艘油輪在霍爾木茲海峽入口附近的阿曼蘇哈爾（Sohar）以北9海里處遭遇不明拋射物襲擊並引發爆炸。目前暫無人員傷亡報告，船隻受損程度及對環境的影響尚不明確。英國海上貿易行動辦公室已建議過往船隻謹慎航行，並在當局調查期間及時報告任何可疑活動。"
+    },
     {
       "id": "mkt:01a2cea3-b04f-7772-a642-e6b40622584c",
       "time": "2027-01-01 08:26:03",
@@ -71097,22 +71115,6 @@
         "國際"
       ],
       "text": "【日本內閣批准2027財年創紀錄的9370億美元預算】日本首相高市早苗的內閣批准了下一財年高達9370億美元的創紀錄預算，以資助其雄心勃勃的政策舉措，並應對不斷攀升的社會保障及償債成本。這份將於4月開啟的新財年支出計劃總額達151.7萬億日元（約合9370億美元），較本財年增長了24%。得益於高達99.8萬億日元的創紀錄稅收及其他資金來源，政府得以將新發國債規模控制在39.5萬億日元，這與此前高市早苗釋放的訊號一致。內閣還批准了本財年（2026財年）14.1萬億日元的第二次補充預算案，用於災後救援和燃油補貼等措施，且未增加額外債務——該補充預算的大部分資金來源於增加的稅收收入。政府力爭在3月底前獲得國會對該2027財年預算的批准。這是高市政府全面主導編制的首份年度支出計劃，已引發投資者的密切關注，他們對日本沉重的債務負擔感到擔憂。自去年10月上任以來，高市早苗推出了一系列耗資巨大的舉措，包括為期兩年的食品消費稅減免、擴充軍備以及一項長期投資計劃。"
-    },
-    {
-      "id": "5301668",
-      "time": "2026-12-25 08:31:34",
-      "tags": [
-        "國際"
-      ],
-      "text": "日本11月原油進口量增長1.0%。"
-    },
-    {
-      "id": "5301667",
-      "time": "2026-12-25 08:31:29",
-      "tags": [
-        "國際"
-      ],
-      "text": "日本11月煤炭進口總量下降6.5%。日本11月動力煤進口量同比下降8.4%，煉焦煤進口量環比下降2.2%，無煙煤進口量下降6.8%。"
     }
   ]
 }
