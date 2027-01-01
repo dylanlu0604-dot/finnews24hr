@@ -1,7 +1,66 @@
 {
-  "updated": "2027-01-02 04:59:58",
-  "count": 7642,
+  "updated": "2027-01-02 05:03:33",
+  "count": 7646,
   "items": [
+    {
+      "id": "mkt:01a2d310-60f7-7772-a64a-83c552738fc4",
+      "time": "2027-01-02 05:03:15",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "The New Year ceasefire between Russia and Ukraine has officially ended."
+    },
+    {
+      "id": "mkt:01a2d30f-c450-7772-a64a-7a042f4e54e9",
+      "time": "2027-01-02 05:02:35",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "DXY",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "The U.S. is positioning offensive military assets to enable a second round of strikes on Cuba if President Trump orders one, the Wall Street Journal reported."
+    },
+    {
+      "id": "mkt:01a2d30f-14b7-7772-a64a-73453b7bc3b7",
+      "time": "2027-01-02 05:01:50",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "The Wall Street Journal reports that the U.S. is preparing a potential second round of strikes against Cuba and has reiterated its full set of demands."
+    },
+    {
+      "id": "5314820",
+      "time": "2027-01-02 05:01:06",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "市場訊息：美國正準備應對可能對古巴發動的第二輪打擊，並再次提出全面要求。"
+    },
+    {
+      "id": "mkt:01a2d30e-03d5-7772-a64a-6b64e85cd707",
+      "time": "2027-01-02 05:00:40",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Themes",
+        "The Trump Trade",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Report: Trump leans toward approving new airstrikes on Iran】U.S. President Donald Trump is leaning toward approving a new round of large-scale airstrikes on Iran, the New York Times reported, citing people familiar with the matter. Trump has largely decided to resume military action, though the timing remains unclear, two sources said. With U.S.-Iran talks stalled, he appears increasingly inclined to use force, another source said. White House Chief of Staff Miller and Secretary of State Rubio support a tougher stance, the report said. Trump has said no military action is imminent but has not ruled out further strikes."
+    },
     {
       "id": "5314819",
       "time": "2027-01-02 04:58:49",
@@ -67034,14 +67093,6 @@
         "Impact bullish"
       ],
       "text": "Al Jazeera reports that Qatar’s Foreign Ministry has written to the United Nations and Security Council over Iran’s attack on the Qatari gas carrier Al Shamal, demanding that Iran immediately halt all hostile actions against neighboring countries."
-    },
-    {
-      "id": "5303166",
-      "time": "2026-12-26 05:01:08",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗稱兩艘油輪在霍爾木茲海峽以東海域起火】伊朗軍隊海軍稱當天21時40分至22時45分之間，兩艘油輪在霍爾木茲海峽以東海域起火。伊朗海軍強調，維護霍爾木茲海峽的海上安全、遵守既定法規與指令，是一項不可推卸的責任。伊朗軍方敦促各船隻避免進入禁航區，並確保其航線與武裝部隊保持協調，同時符合相關法規要求。（央視新聞）"
     }
   ]
 }
