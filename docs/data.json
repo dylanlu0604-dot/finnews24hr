@@ -1,7 +1,29 @@
 {
-  "updated": "2027-01-01 12:18:13",
-  "count": 7987,
+  "updated": "2027-01-01 12:21:49",
+  "count": 7989,
   "items": [
+    {
+      "id": "mkt:01a2cf79-16d6-7772-a644-ab6c3a3f87d3",
+      "time": "2027-01-01 12:19:08",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "China EV Leaders",
+        "Market Regions",
+        "Greater China",
+        "ZK.N",
+        "Impact bullish"
+      ],
+      "text": "【Zeekr delivered more than 380,000 vehicles in 2026, up 70.4%】Zeekr delivered 381,927 vehicles in 2026, up 70.4% year on year and reaching 127.3% of its annual target. Its global average transaction price exceeded 435,000 yuan, while overseas sales topped 120,000 vehicles, making it China’s largest exporter of premium vehicles. Industry insiders expect exports to approach 50% of sales in 2027 as Zeekr expands globally."
+    },
+    {
+      "id": "5314423",
+      "time": "2027-01-01 12:17:51",
+      "tags": [
+        "其他"
+      ],
+      "text": "【浙江沿海96條水上客運航線停航】從浙江海事局獲悉，受寒潮大風天氣影響，今天上午，浙江沿海水上客運航線停航96條，水上工程專案全部停工，海島旅遊、島際通勤和探親返鄉出行受到不同程度影響。"
+    },
     {
       "id": "5314422",
       "time": "2027-01-01 12:17:29",
