@@ -1,7 +1,30 @@
 {
-  "updated": "2027-01-02 04:56:21",
+  "updated": "2027-01-02 04:59:58",
   "count": 7642,
   "items": [
+    {
+      "id": "5314819",
+      "time": "2027-01-02 04:58:49",
+      "tags": [
+        "宏觀",
+        "焦點",
+        "國際"
+      ],
+      "text": "【特朗普擬批准更多伊朗打擊行動，白宮高層持支援態度】週五多名訊息人士向透露，特朗普預計將批准對伊朗實施更多打擊。與此同時，民主黨正準備出臺限制措施，約束特朗普為迫使伊朗放棄核計劃而採取施壓手段的許可權。兩名訊息人士稱，特朗普已在考量相關行動；不過特朗普過去也曾多次放出動武威脅，之後又改變主意。"
+    },
+    {
+      "id": "mkt:01a2d30a-b4e2-7772-a64a-66a2d6f43c83",
+      "time": "2027-01-02 04:57:03",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "The New York Times reports, citing sources, that Trump is expected to authorize a new round of heavy airstrikes against Iran."
+    },
     {
       "id": "5314818",
       "time": "2027-01-02 04:55:05",
@@ -67019,27 +67042,6 @@
         "國際"
       ],
       "text": "【伊朗稱兩艘油輪在霍爾木茲海峽以東海域起火】伊朗軍隊海軍稱當天21時40分至22時45分之間，兩艘油輪在霍爾木茲海峽以東海域起火。伊朗海軍強調，維護霍爾木茲海峽的海上安全、遵守既定法規與指令，是一項不可推卸的責任。伊朗軍方敦促各船隻避免進入禁航區，並確保其航線與武裝部隊保持協調，同時符合相關法規要求。（央視新聞）"
-    },
-    {
-      "id": "5303165",
-      "time": "2026-12-26 04:57:37",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊拉克民兵武裝稱對美軍駐科威特基地發動襲擊】當地時間25日，伊拉克民兵武裝“伊斯蘭抵抗組織”發表宣告稱，為回應美軍近期從科威特境內軍事基地針對伊拉克實施的侵略行為，該組織24日對位於科威特的美軍基地發動了襲擊。科威特外交部當天早些時候表示，24日晚針對科威特境內的無人機襲擊由伊拉克境內民兵組織發動，科方予以譴責，並保留自衛權。（央視）"
-    },
-    {
-      "id": "mkt:01a2aefe-9a80-7dd3-b295-47176f273037",
-      "time": "2026-12-26 04:57:30",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets",
-        "WTI",
-        "Impact bullish",
-        "XAUUSD"
-      ],
-      "text": "【Iraqi militia group says it attacked U.S. base in Kuwait】The Islamic Resistance in Iraq said it attacked a U.S. military base in Kuwait on June 24 in response to what it called recent U.S. aggression against Iraq from bases in Kuwait. Kuwait’s Foreign Ministry said earlier that day that Iraqi militias carried out a drone attack in Kuwait on the evening of June 24, condemned the attack and reserved the right to defend itself."
     }
   ]
 }
