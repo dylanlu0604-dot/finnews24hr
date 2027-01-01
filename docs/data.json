@@ -1,7 +1,17 @@
 {
-  "updated": "2027-01-01 21:45:55",
-  "count": 7660,
+  "updated": "2027-01-01 21:49:35",
+  "count": 7658,
   "items": [
+    {
+      "id": "mkt:01a2d180-4949-7772-a648-910bcd51559d",
+      "time": "2027-01-01 21:46:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Greece becomes first EU country to ban social media use by under-15s】Greece’s ban on social media use by children under 15 took effect on Jan. 1, making it the first EU member state to impose such a prohibition. Platforms must take steps to block under-15s or face penalties, including fines. Children and their parents will not be penalized."
+    },
     {
       "id": "5314752",
       "time": "2027-01-01 21:42:35",
@@ -67230,37 +67240,6 @@
         "其他"
       ],
       "text": "LCC Projects Ltd獲得信實工業的服務訂單，合同金額為4.697億盧比。"
-    },
-    {
-      "id": "5302844",
-      "time": "2026-12-25 21:47:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "【為超低軌領域研究提供參考 136個關鍵科技問題清單釋出】25日，中國科學院力學研究所和文獻情報中心等單位聯合釋出了《超低軌空間認知與利用136個關鍵科技問題》。該問題體系面向100—350公里超低軌這一全新空間環境邊界，形成涵蓋空間環境認知、持續飛行與長期駐留、規模化利用等6個領域方向、34個主題方向的136個關鍵科技問題（科學類79個、技術類57個）。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a2ad74-e4a1-7dd3-b293-c8a49104866e",
-      "time": "2026-12-25 21:47:28",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Market Regions",
-        "Emerging Markets",
-        "WTI",
-        "Impact bullish",
-        "Brent"
-      ],
-      "text": "【Russia says new refinery units could ease domestic fuel tightness】Some Russian refineries have commissioned new units that could boost crude processing capacity and refined-fuel supplies, the government said on the 25th. Deputy Prime Minister Novak chaired a meeting on the domestic fuel market. Ukrainian drone strikes on Russian refineries have disrupted supplies; Russia has pledged to increase fuel imports and postpone maintenance at some plants. Seaborne imports of motor fuel are forecast to rise 13% MoM to about 440,000 tonnes in December. Lower refinery output has forced oilfields to cut production, and Russia expects oil output this year to fall to a 17-year low."
-    },
-    {
-      "id": "5302843",
-      "time": "2026-12-25 21:46:16",
-      "tags": [
-        "國際"
-      ],
-      "text": "【求是網：晶片管制換不來技術優勢】求是網發文稱，近日，美國國會透過《2026年出口管制現代化法案》，以立法形式將近年來持續收緊的晶片出口限制固定下來，並待總統簽署後正式生效。人工智慧不能成為“富國和富人的遊戲”。晶片製造、人工智慧研發等高度依賴全球分工，中國始終主張維護全球半導體產供鏈穩定，堅持開放合作、自主創新，讓智慧技術安全、可靠、普惠。面對外部限制，中國不會關上合作的大門，將繼續推動技術交流與產業協作，讓更多國家共享數字技術成果。管制擋不住技術進步，壁壘撐不起長期領先，尊重產業規律、維護開放合作才是正途。"
     }
   ]
 }

@@ -1,7 +1,17 @@
 {
   "date": "2027-01-01",
-  "count": 937,
+  "count": 938,
   "items": [
+    {
+      "id": "mkt:01a2d180-4949-7772-a648-910bcd51559d",
+      "time": "2027-01-01 21:46:14",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Greece becomes first EU country to ban social media use by under-15s】Greece’s ban on social media use by children under 15 took effect on Jan. 1, making it the first EU member state to impose such a prohibition. Platforms must take steps to block under-15s or face penalties, including fines. Children and their parents will not be penalized."
+    },
     {
       "id": "5314752",
       "time": "2027-01-01 21:42:35",
