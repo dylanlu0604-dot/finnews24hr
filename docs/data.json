@@ -1,7 +1,23 @@
 {
-  "updated": "2027-01-01 13:05:35",
-  "count": 8018,
+  "updated": "2027-01-01 13:09:12",
+  "count": 8019,
   "items": [
+    {
+      "id": "5314450",
+      "time": "2027-01-01 13:07:57",
+      "tags": [
+        "公司"
+      ],
+      "text": "【跨年夜深圳地鐵客流創新高】據深視新聞訊息，記者從深鐵集團獲悉，2026年12月31日，深圳城市軌道交通（含有軌電車）客運量達1359.74萬人次，創下全市單日最高客流紀錄。深圳城市軌道交通連續4年在跨年夜重新整理客流紀錄。"
+    },
+    {
+      "id": "5314449",
+      "time": "2027-01-01 13:07:42",
+      "tags": [
+        "公司"
+      ],
+      "text": "【吉利將推出人形機器人Eva Bot，領克2027年推出首款換電車型】據內部人士透露，吉利汽車集團近日召開內部戰略解析會，計劃成立能源、電子、智慧體三大產業軍團，均為事業群級別。吉利汽車集團CEO淦家閱在會上提出，吉利要從智慧製造型企業進一步向AI科技型企業轉變，AI定義汽車，企業使命升級為“造每個人的AI智慧精品車”。圍繞此次轉型，吉利將構建“1+3+N”AI科技生態。其中，能源、電子和智慧體三大產業將成為接下來吉利研發投入和技術突破的重點方向。此外，吉利還計劃圍繞超級Eva佈局智慧汽車及具身機器人業務。據悉，超級Eva將延伸出三種智慧形態，其中EvaCar面向個人使用者，是自主智慧移動空間。EvaCab面向城市交通運營方，把定製車輛、運營平臺、補能、維保和排程連成體系。EvaBot則是具身機器人，2027年將實現特定場景使用，在自有製造基地和門店跑通任務。會上還透露，領克將於2027年推出首款換電車型。（新浪科技）"
+    },
     {
       "id": "5314448",
       "time": "2027-01-01 13:05:03",
@@ -70396,15 +70412,6 @@
         "Greater China"
       ],
       "text": "【Chengdu wraps up annual land auctions, raising 63 bln yuan】Chengdu sold a 61-mu residential plot in the central Wuhou district on Dec. 25 for 799 mln yuan, at the reserve price, with a floor-area price of 10,900 yuan per square meter. The sale closed the city’s 2026 residential land auctions. Chengdu recorded 165 residential land sales this year, with planned gross floor area of about 10.5 mln square meters and proceeds of about 63 bln yuan, according to the China Index Academy. The market saw higher transaction volumes and lower land prices, with proceeds concentrated in core districts."
-    },
-    {
-      "id": "em:qqyh_zgyh:202612253964262832",
-      "time": "2026-12-25 13:08:00",
-      "tags": [
-        "央行",
-        "中國央行"
-      ],
-      "text": "【“深匯保”落地深圳：已有超2.5萬家企業領取保單】記者從中國人民銀行深圳市分行獲悉，深圳市商務局會同國家外匯管理局深圳市分局，創新推出“深匯保”匯率避險支援政策，銜接出口信用保險“大統保”政策，為領取保單的中小微外貿企業提供免初始保證金、免資產抵押、免存款餘額條件的遠期結匯服務。目前，已有超2.5萬家企業領取“深匯保”保單。"
     }
   ]
 }
