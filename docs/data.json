@@ -1,7 +1,33 @@
 {
-  "updated": "2027-01-01 21:16:25",
-  "count": 7666,
+  "updated": "2027-01-01 21:20:06",
+  "count": 7668,
   "items": [
+    {
+      "id": "5314743",
+      "time": "2027-01-01 21:19:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "富蘭克林鄧普頓共同基金買入BlueStone 273萬股股票。"
+    },
+    {
+      "id": "mkt:01a2d166-b192-7772-a648-5d85b0ddc262",
+      "time": "2027-01-01 21:18:17",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli Foreign Minister Lapid said the government will vote on Sunday on establishing a ministerial C.BANK to advance the India-Middle East-Europe Economic Corridor (IMEC), which aims to make Israel a global trade hub, create jobs and expand business activity."
+    },
+    {
+      "id": "mkt:01a2d166-8233-7772-a648-56573afdc1a8",
+      "time": "2027-01-01 21:18:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Israeli Foreign Minister Lapid said Jerusalem will host the foreign ministers of Austria and Germany next week, after hosting the foreign ministers of France and Cyprus and a European Commission vice president. India’s foreign minister is also expected to visit later this month."
+    },
     {
       "id": "5314742",
       "time": "2027-01-01 21:15:54",
@@ -67304,14 +67330,6 @@
         "國際"
       ],
       "text": "【美媒：紐約市皇后區一變電站突發爆炸並引發大火，現場畫面曝光】據美國《紐約郵報》等媒體報道，美國紐約市皇后區愛迪生聯合公司一座變電站當地時間25日凌晨發生爆炸，引發大火和濃煙，數十名消防員趕赴現場，爆炸原因尚不明確。（環球網）"
-    },
-    {
-      "id": "5302821",
-      "time": "2026-12-25 21:18:41",
-      "tags": [
-        "公司"
-      ],
-      "text": "【湖南—貴州電力靈活互濟工程進入電氣裝置安裝階段】湖南—貴州電力靈活互濟工程湘黔背靠背換流站完成首臺柔性直流變壓器附件安裝，標誌著該工程正式進入電氣裝置安裝階段。湖南—貴州電力靈活互濟工程是國家電力規劃重大工程專案之一，是落實國家能源安全新戰略、服務全國統一電力市場建設、推動湘黔兩省電力資源最佳化配置的關鍵樞紐。工程位於貴州省銅仁市萬山區，工程包括新建容量300萬千瓦柔性直流背靠背換流站，配套建設湖南、貴州兩側500千伏交流輸電線路。工程建成投產後，將形成跨省電力互濟、餘缺互補的能源輸送通道，提升區域電網安全保供水平，助力新型電力系統建設和“雙碳”目標落地。“柔性直流變壓器、換流閥等核心電氣裝置是換流站的‘心臟’，投運後將承擔電力傳輸、調節的核心功能。”南網超高壓公司貴陽局湘黔背靠背換流站籌備組組長李兵介紹，該工程裝置精密程度高、絕緣防護要求嚴苛，裝置就位、接線、除錯各環節容錯空間小，對安裝工藝精度、全過程質量管控提出更高標準。（新華社）"
     }
   ]
 }

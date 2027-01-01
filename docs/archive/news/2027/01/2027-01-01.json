@@ -1,7 +1,33 @@
 {
   "date": "2027-01-01",
-  "count": 917,
+  "count": 920,
   "items": [
+    {
+      "id": "5314743",
+      "time": "2027-01-01 21:19:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "富蘭克林鄧普頓共同基金買入BlueStone 273萬股股票。"
+    },
+    {
+      "id": "mkt:01a2d166-b192-7772-a648-5d85b0ddc262",
+      "time": "2027-01-01 21:18:17",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israeli Foreign Minister Lapid said the government will vote on Sunday on establishing a ministerial C.BANK to advance the India-Middle East-Europe Economic Corridor (IMEC), which aims to make Israel a global trade hub, create jobs and expand business activity."
+    },
+    {
+      "id": "mkt:01a2d166-8233-7772-a648-56573afdc1a8",
+      "time": "2027-01-01 21:18:05",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "Israeli Foreign Minister Lapid said Jerusalem will host the foreign ministers of Austria and Germany next week, after hosting the foreign ministers of France and Cyprus and a European Commission vice president. India’s foreign minister is also expected to visit later this month."
+    },
     {
       "id": "5314742",
       "time": "2027-01-01 21:15:54",
