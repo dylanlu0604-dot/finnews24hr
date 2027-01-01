@@ -1,7 +1,51 @@
 {
   "date": "2027-01-01",
-  "count": 552,
+  "count": 557,
   "items": [
+    {
+      "id": "5314427",
+      "time": "2027-01-01 12:24:35",
+      "tags": [
+        "公司"
+      ],
+      "text": "【我國自主高引數中性束離子源關鍵技術實現重大突破】從中核集團獲悉，近日核工業西南物理研究院（以下簡稱“西物院”）在中性束離子源關鍵技術研發方面取得重要進展，成功實現最高加速電壓122 kV、最高引出束流54 A，技術引數達到國際先進水平，標誌著我國在高功率中性束離子源領域實現重大突破，研發水平邁上新臺階，為探索開發聚變能源提供關鍵加熱技術支撐。中性束加熱是可控核聚變裝置最有效的加熱方式之一，主要用於提高離子溫度，推動聚變裝置達到點火條件。離子源是中性束系統的最核心部件，西物院瞄準自主設計研製高引數、高可靠性離子源，開展離子源結構、高壓絕緣與傳輸及控制策略的攻關，先後攻克高束壓載入、強束流引出、高壓絕緣傳輸與快速故障聯鎖保護等關鍵技術難題，實現高束壓下強流穩定引出，推動強流離子源的工程化。"
+    },
+    {
+      "id": "mkt:01a2cf7c-f2ab-7772-a644-b51c0fc45237",
+      "time": "2027-01-01 12:23:21",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "【Construction of Hualong One units at Zhejiang’s Sanmen nuclear plant fully underway】China National Nuclear Corp. poured first concrete for the nuclear island of Sanmen Unit 6, marking the start of full-scale construction on the plant’s third phase. The site is planned to have six 1-GW-class pressurized-water reactors. Its two first-phase units have generated more than 150 bln kWh, while two second-phase units are undergoing commissioning. Once the third-phase units enter service, total capacity will reach 7.4 GW, with annual output of up to 60 bln kWh and estimated annual CO2 reductions of about 45 mln tonnes."
+    },
+    {
+      "id": "5314426",
+      "time": "2027-01-01 12:23:01",
+      "tags": [
+        "公司"
+      ],
+      "text": "【浙江三門核電“華龍一號”機組建設全面鋪開】今天，中核集團浙江三門核電6號機組順利澆築核島第一罐混凝土，標誌著三門核電三期工程建設全面鋪開。三門核電三期工程6號機組採用我國完全自主智慧財產權的三代核電“華龍一號”技術，每臺機組年發電超100億度，能夠滿足中等發達國家100萬人口的年度生產和生活用電需求。中核三門核電基地規劃建設6臺百萬千瓦級壓水堆核電機組。目前，一期兩臺機組已累計安全發電超1500億千瓦時。二期兩臺機組正在高質量推進除錯工作。三期兩臺機組建成投產後。基地總裝機容量將達到740萬千瓦，年發電量可達600億千瓦時。每年可減少二氧化碳排放約4500萬噸。"
+    },
+    {
+      "id": "5314425",
+      "time": "2027-01-01 12:22:38",
+      "tags": [
+        "市場"
+      ],
+      "text": "巴基斯坦KSE-100指數開盤後上漲0.2%，至168,635.90點。"
+    },
+    {
+      "id": "5314424",
+      "time": "2027-01-01 12:22:22",
+      "tags": [
+        "公司",
+        "市場",
+        "國際"
+      ],
+      "text": "【因再度向卡達能源發出不可抗力通知，Petronet LNG 股價下跌 2.6%】受供應恢復前景持續存在不確定性影響，印度最大的液化天然氣（LNG）進口商 Petronet LNG 股價下跌 2.6%。此前該公司在交易所檔案中披露，已向卡達能源公司（QatarEnergy）再度發出不可抗力通知，以豁免其作為買方在 1 月無法按期派船提貨的履約責任。檔案指出，此前賣家卡達能源宣佈的不可抗力期限已於 2026 年 12 月 31 日屆滿，但目前尚未就 2027 年 1 月起的船貨裝運安排傳達決定。"
+    },
     {
       "id": "mkt:01a2cf79-16d6-7772-a644-ab6c3a3f87d3",
       "time": "2027-01-01 12:19:08",
