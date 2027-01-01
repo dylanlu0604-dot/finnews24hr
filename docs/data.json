@@ -1,7 +1,922 @@
 {
-  "updated": "2027-01-01 21:56:56",
-  "count": 7661,
+  "updated": "2027-01-02 04:41:56",
+  "count": 7638,
   "items": [
+    {
+      "id": "5314814",
+      "time": "2027-01-02 04:39:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "【綠色金融增效：從“重規模”向“重質量”轉變】2026年前三季度，綠色貸款餘額近50萬億元，綠色債券、綠色資產證券化（ABS）、綠色融資租賃、可持續發展掛鉤債券（SLB）等品種加快落地。銀行正從單純持有綠色資產，轉向資產形成、管理、流轉和盤活的全生命週期服務。"
+    },
+    {
+      "id": "mkt:01a2d2f0-7fce-7772-a64a-47d62847b1b3",
+      "time": "2027-01-02 04:28:25",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Iran's Supreme National Security Council Secretary Rezaei said any renewed aggression against Iran would be met with new capabilities and offensive power from its armed forces, unlike anything its adversaries had faced before. He said they would bear full responsibility for the resulting unprecedented global economic crisis."
+    },
+    {
+      "id": "mkt:01a2d2ed-dfde-7772-a64a-3aee522f8ba3",
+      "time": "2027-01-02 04:25:33",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Colombia says about 29 members of illegal armed group killed】Colombian President De la Espriella said on social media that the military carried out an airstrike on the Conquistador Self-Defense Forces of the Sierra Nevada in La Guajira province in northern Colombia on Jan. 1, with an initial estimate of about 29 fighters killed."
+    },
+    {
+      "id": "mkt:01a2d2e4-88f4-7772-a64a-360cc1efae2f",
+      "time": "2027-01-02 04:15:22",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Bus crash in Bolivia kills 10】A minibus plunged into a ravine in northern La Paz department in the early hours of Jan. 1, killing 10 people and injuring five, Bolivian media reported."
+    },
+    {
+      "id": "5314813",
+      "time": "2027-01-02 04:12:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海軍稱，一艘油輪在霍爾木茲海峽被炮彈擊中。"
+    },
+    {
+      "id": "5314812",
+      "time": "2027-01-02 04:06:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "【玻利維亞一客車墜谷致10人死亡】拉巴斯訊息：據玻利維亞媒體報道，玻利維亞拉巴斯省北部1月1日凌晨發生一起交通事故，一輛小型客車墜入山谷，造成10人死亡、5人受傷。（新華社）"
+    },
+    {
+      "id": "5314811",
+      "time": "2027-01-02 03:59:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "【新疆阿克蘇地區沙雅縣發生3.2級地震 震源深度16千米】中國地震臺網正式測定：1月2日3時43分在新疆阿克蘇地區沙雅縣（北緯41.09度，東經83.60度）發生3.2級地震，震源深度16千米。（央視新聞）"
+    },
+    {
+      "id": "5314810",
+      "time": "2027-01-02 03:58:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：利比亞2026年石油銷售、特許權使用費和稅收收入超過330億美元。"
+    },
+    {
+      "id": "mkt:01a2d2d3-2e12-7772-a64a-29b9426be3c1",
+      "time": "2027-01-02 03:56:24",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "Colombia's president says at least 29 members of the Sierra Nevada Conquerors armed group were killed in explosions in Colombia."
+    },
+    {
+      "id": "mkt:01a2d2d2-6f22-7772-a64a-25e0d98c6683",
+      "time": "2027-01-02 03:55:35",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Elon Musk: X ended 2026 with a record 563 billion daily active user seconds, up 55% from 2025."
+    },
+    {
+      "id": "5314809",
+      "time": "2027-01-02 03:55:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "哥倫比亞總統德拉埃斯普里利亞表示，至少29名“內華達山脈征服者”武裝組織成員在哥倫比亞的一次轟炸中喪生。"
+    },
+    {
+      "id": "mkt:01a2d2d0-d034-7772-a64a-1e884765bfed",
+      "time": "2027-01-02 03:53:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran’s Foreign Ministry condemned Israeli strikes on Gaza on New Year’s Day that killed at least 20 people and wounded several others."
+    },
+    {
+      "id": "5314808",
+      "time": "2027-01-02 03:53:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "【芬蘭接入北約空中監視體系】報道稱，自1月1日起，芬蘭正式加入北約一體化防空反導（IAMD）框架下的空域監視系統。報道稱，芬蘭現在可以接入北約共享空中態勢資料，資料來源包括雷達、感測器、衛星以及空中預警機。不過，加入該一體化防空反導體系並不意味著其他北約國家會在芬蘭部署部隊或裝備，該安排僅涉及資料共享與流程協同。"
+    },
+    {
+      "id": "mkt:01a2d2c5-7932-7772-a64a-16a9bdfc3c4a",
+      "time": "2027-01-02 03:41:25",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "【UK withdraws staff from Iran, embassy to operate remotely】The UK Foreign Office said on Jan. 1 that British staff in Iran had been temporarily withdrawn due to the security situation and the embassy would operate remotely. It advised British nationals against travel to Iran."
+    },
+    {
+      "id": "5314807",
+      "time": "2027-01-02 03:38:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特聯軍：摧毀胡塞武裝的一艘裝載炸藥的船隻，挫敗其在紅海南部即將實施的行動。"
+    },
+    {
+      "id": "mkt:01a2d2c2-0c8b-7772-a64a-0fb890d64d62",
+      "time": "2027-01-02 03:37:41",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The Saudi-led coalition said it destroyed a Houthi explosives-laden boat, thwarting an imminent operation in the southern Red Sea."
+    },
+    {
+      "id": "5314806",
+      "time": "2027-01-02 03:35:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "紐約市長表示，他已聽取關於今天上午11時30分左右在東村發生爆炸的簡報。急救人員不到五分鐘就趕到現場，發現一輛小型廂式貨車發生爆炸，震碎了附近建築的窗戶。出於謹慎考慮，建築局已派員到場，並正在對鄰近建築進行排查，以檢查是否存在結構性損壞。"
+    },
+    {
+      "id": "mkt:01a2d2b6-7b02-7772-a64a-063757444249",
+      "time": "2027-01-02 03:25:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Van explosion in Manhattan injures at least 8】A van exploded in Manhattan on the morning of Jan. 1, injuring at least eight people, who were taken to hospital, the New York City Fire Department said. Emergency crews are responding."
+    },
+    {
+      "id": "5314805",
+      "time": "2027-01-02 03:24:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "【紐約市曼哈頓一貨車爆炸致8人受傷】據當地消防部門訊息，美國紐約市曼哈頓1月1日上午發生一起廂式貨車爆炸事件，造成至少8人受傷。傷者已被送醫救治。紐約市消防局在社交媒體上表示，消防人員正在開展救援行動。（新華社）"
+    },
+    {
+      "id": "mkt:01a2d2b0-acf9-7772-a649-fd08f1508dbc",
+      "time": "2027-01-02 03:18:43",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "【Lithuania takes over EU Council presidency】Lithuania formally took over the rotating EU Council presidency from Ireland on Jan. 1, with its term running through June 30, 2027. This is Lithuania’s second presidency since joining the EU in 2004."
+    },
+    {
+      "id": "5314804",
+      "time": "2027-01-02 03:17:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "【立陶宛出任歐盟輪值主席國】維爾紐斯訊息：立陶宛1月1日正式接替愛爾蘭，擔任歐盟輪值主席國，任期至2027年6月30日。這是立陶宛自2004年加入歐盟以來第二次擔任歐盟輪值主席國。（新華社）"
+    },
+    {
+      "id": "5314803",
+      "time": "2027-01-02 03:09:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國情報負責人致信議員，稱古巴構成威脅】美國情報負責人在發給參眾兩院情報委員會高層議員的信件中，就古巴無人機專案向議員發出警告。這份日期為12月31日的檔案稱，古巴多年來一直在研發相關係統，並在2026年初更為迫切地尋求從另一國進口無人機，動因可能是美國抓捕委內瑞拉總統尼古拉斯·馬杜羅。這份非保密信函由國家情報總監傑伊·克萊頓、中央情報局局長約翰·拉特克利夫以及另外兩家情報機構負責人共同簽署。信中警告，如果古巴感知其政權受到威脅，“它可能動用多種手段，將美國人員、利益和資產置於風險之中”。他們表示，古巴已經研發並測試無人水下航行器、無人水面航行器等裝備，其中部分裝備“可以改裝為單程攻擊用途”。"
+    },
+    {
+      "id": "mkt:01a2d29c-0115-7772-a649-f025f18a524e",
+      "time": "2027-01-02 02:56:08",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Musk on 'Elon Time': Media Focus on Delays, Rarely on Early Completion】Responding to reports that Grok 5 could be ahead of schedule and jokes about 'Elon Time,' Elon Musk said traditional media widely covers missed deadlines but rarely reports when targets are met early. He said he typically assigns a 50% chance to finishing early and a 50% chance of delay, but acknowledged that his optimism means projects finish early about one-third of the time and run late about two-thirds."
+    },
+    {
+      "id": "mkt:01a2d299-332d-7772-a649-ef0edd7ae606",
+      "time": "2027-01-02 02:53:04",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "DXY"
+      ],
+      "text": "【Cuban military official says equipment made by company hit in U.S. airstrike is for defensive use only】A Cuban military official said on Jan. 1 that military equipment produced by the Granma Military Industrial Company, hit in a U.S. airstrike, was used only for defensive purposes. The company’s general manager, Lázaro Hernández Gómez, said 16 bombs struck its site during a U.S. military operation against Cuba in the early hours of Dec. 28, 2026, completely destroying two workshops and severely damaging two others."
+    },
+    {
+      "id": "mkt:01a2d298-e892-7772-a649-e4b3f5a4bb22",
+      "time": "2027-01-02 02:52:45",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Axios: The U.S. Justice Department plans to launch a criminal investigation into pro-Cuba activists in South Florida."
+    },
+    {
+      "id": "5314802",
+      "time": "2027-01-02 02:51:28",
+      "tags": [
+        "其他"
+      ],
+      "text": "【古巴軍方官員：遭美軍空襲企業所產裝備僅用於防禦】古巴軍方官員1月1日說，遭美軍轟炸的格拉瑪軍工企業生產的軍用裝備僅用於防禦性目的。古巴軍方官員、格拉瑪軍工企業總經理拉薩羅·埃爾南德斯·戈麥斯當天在位於古巴首都哈瓦那的企業受襲現場說，據統計，在2026年12月28日凌晨美軍對古巴發動的軍事打擊中，有16枚炸彈落在該企業廠區內，造成兩座廠房完全被毀，另有兩座嚴重受損。（新華社）"
+    },
+    {
+      "id": "5314801",
+      "time": "2027-01-02 02:48:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：美國司法部計劃對親古巴活動人士展開刑事調查。"
+    },
+    {
+      "id": "mkt:01a2d28c-88a4-7772-a649-d8664dddea4d",
+      "time": "2027-01-02 02:39:14",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "UKMTO: All crew are safe and the vessel is undamaged, according to a report."
+    },
+    {
+      "id": "5314800",
+      "time": "2027-01-02 02:39:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海事貿易行動辦公室：據報道，所有船員均安全，船隻未受損。"
+    },
+    {
+      "id": "mkt:01a2d28c-68d1-7772-a649-d37504e13e2b",
+      "time": "2027-01-02 02:39:06",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "UKMTO: An unidentified projectile landed in the water near an oil tanker."
+    },
+    {
+      "id": "5314799",
+      "time": "2027-01-02 02:39:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海事貿易行動辦公室：一枚不明拋射物落在距一艘油輪很近的海域。"
+    },
+    {
+      "id": "mkt:01a2d28c-4487-7772-a649-ce6cf76633c2",
+      "time": "2027-01-02 02:38:57",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "UKMTO received a report of an incident 10 nautical miles north of Sohar, Oman."
+    },
+    {
+      "id": "5314798",
+      "time": "2027-01-02 02:38:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動辦公室收到報告稱，阿曼蘇哈爾以北10海里處發生一起事件。"
+    },
+    {
+      "id": "mkt:01a2d270-3ef8-7772-a649-c0f678dda6b8",
+      "time": "2027-01-02 02:08:21",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Yemen's Houthis said they had shot down a Saudi-owned Karayel armed reconnaissance drone over Hajjah province, the fifth such aircraft they have downed since Saudi Arabia escalated military operations."
+    },
+    {
+      "id": "mkt:01a2d26f-15d1-7772-a649-b9a5b0e916de",
+      "time": "2027-01-02 02:07:04",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "【Israeli strikes on Gaza kill 20; Palestinian vice president condemns attacks】A fresh Israeli drone strike on Deir al-Balah in central Gaza late on Jan. 1 killed one person and wounded several others, bringing the death toll across Gaza since dawn to 20, according to Palestinian reports. Palestinian Vice President Hussein al-Sheikh condemned the ongoing strikes and urged the Eisenkot-led Israeli government to comply with the ceasefire, warning that continued killings would undermine regional peace, stability and security."
+    },
+    {
+      "id": "5314797",
+      "time": "2027-01-02 02:05:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以軍空襲加沙已致20人死亡 巴勒斯坦副總統發聲譴責】據巴勒斯坦方面1月1日訊息，以軍無人機當天晚些時候再度空襲加沙地帶中部代爾拜拉赫，造成1人死亡、多人受傷。自當天黎明以來，加沙地帶累計已有20人死亡。巴勒斯坦副總統侯賽因·謝赫當天發表宣告，譴責以色列方面持續襲擊加沙地帶，並要求埃森科特領導的以色列政府遵守停火協議。謝赫在宣告中表示，持續殺戮會破壞地區和平、穩定與安全。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d26b-9f52-7772-a649-b2dcaefce4fc",
+      "time": "2027-01-02 02:03:18",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iranian police helicopter missing with three aboard】A helicopter belonging to Iran’s police force went missing at about 4:20 p.m. local time on Jan. 1 in a mountainous area of Yazd province, the provincial crisis management office said. Rescue teams and the military are searching along its flight path, but bad weather and rugged, inaccessible terrain have hampered the operation, with no progress reported so far."
+    },
+    {
+      "id": "5314796",
+      "time": "2027-01-02 02:01:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗一架警用直升機失蹤 機上載有3人】當地時間1月1日晚，伊朗亞茲德省危機管理總局表示，一架隸屬於警察部門的直升機於當地時間16時20分左右在亞茲德省一山區失蹤。亞茲德省副省長表示，失蹤直升機上共有三人，救援隊和軍方正在相關飛行航線區域展開搜尋，但受天氣狀況以及地形崎嶇、難以進入等因素影響，搜尋工作尚未取得進展。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d260-0330-7772-a649-accc6d3121d2",
+      "time": "2027-01-02 01:50:36",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Peru declares state of emergency in 1,296 districts over El Nifio risks】Peru declared a 60-day state of emergency in 1,296 districts across 22 provinces and the Constitutional Province of Callao to address heavy rain and related disaster risks from El Nifio, local media reported on Jan. 1."
+    },
+    {
+      "id": "mkt:01a2d25f-a63c-7772-a649-a683b540f5a1",
+      "time": "2027-01-02 01:50:13",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Yemen’s Houthi movement said Saudi warplanes carried out 163 airstrikes and missile strikes on civilian targets in Sanaa and elsewhere over the past 24 hours. The total number of Saudi-U.S. coalition air and missile strikes since the conflict escalated in Yemen has reached 10,685, it said."
+    },
+    {
+      "id": "5314795",
+      "time": "2027-01-02 01:48:10",
+      "tags": [
+        "其他"
+      ],
+      "text": "【秘魯宣佈多地進入緊急狀態 應對厄爾尼諾引發的災害】據秘魯媒體1月1日報道，秘魯政府宣佈22個省及卡亞俄直轄區的1296個區市進入為期60天的緊急狀態，以應對厄爾尼諾現象引發的強降雨及相關災害風險。（新華社）"
+    },
+    {
+      "id": "5314794",
+      "time": "2027-01-02 01:40:47",
+      "tags": [
+        "國際"
+      ],
+      "text": "【報道：美以領導人通話，白宮擬於元旦繼續評估軍事選項】據兩名美國官員以及另一位瞭解通話內情的訊息人士透露，特朗普總統週四與以色列總理加迪・艾森科特通電話，雙方就伊朗相關議題展開磋商。特朗普及其顧問正就是否重啟針對伊朗的大規模軍事行動展開愈發激烈的討論。訊息人士稱，如果特朗普最終決定發動打擊，以色列預計將會參與。一名美國官員稱，特朗普週三已與高階顧問討論對伊朗採取新一輪打擊的選項，但尚未作出決定。一名美國官員表示，儘管正值元旦假期，特朗普仍計劃於週五召集國家安全核心團隊，再次召開伊朗問題專題會議。以色列官員週五早晨表示，以軍已進入高度戒備狀態，完全做好應對潛在打擊的準備。但以方尚未收到特朗普的最終決策通知。一名以色列官員稱：“決定權掌握在特朗普手裡，我們不知道他會作何選擇。”"
+    },
+    {
+      "id": "5314793",
+      "time": "2027-01-02 01:35:22",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：一名美國官員表示，儘管正值元旦假期，特朗普預計將於週五再次召集其最高國家安全團隊開會討論伊朗問題。"
+    },
+    {
+      "id": "mkt:01a2d251-b427-7772-a649-9fe32fd92837",
+      "time": "2027-01-02 01:34:59",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Trump, Israeli prime minister discuss Iran; White House to continue weighing military options on New Year’s Day】Trump spoke by phone with Israeli Prime Minister Eisenkot on Thursday to discuss Iran, Axios reported, citing two U.S. officials and a person familiar with the matter. As Trump and his advisers increasingly consider resuming large-scale military action against Iran, Israel is expected to join any U.S. strikes. Trump discussed options for a new round of strikes with senior advisers on Wednesday but has made no decision, a U.S. official said. He is expected to convene his national security team again on Friday. Israel’s military is on high alert but has not been notified of a final decision, an Israeli official said. Qatar’s emir urged dialogue and diplomacy to avoid escalation in a separate call with Trump. The foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan plan to visit Tehran on Sunday to try to break the U.S.-Iran negotiating deadlock and prevent escalation."
+    },
+    {
+      "id": "mkt:01a2d24e-c32c-7772-a649-967112937314",
+      "time": "2027-01-02 01:31:46",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. President Trump spoke with Israeli Prime Minister Eisenkot on Thursday to discuss Iran, Axios reported."
+    },
+    {
+      "id": "5314792",
+      "time": "2027-01-02 01:30:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：兩名美國官員及另一名瞭解通話情況的訊息人士透露，美國總統特朗普週四與以色列總理加迪·艾森科特通話，討論了伊朗問題。"
+    },
+    {
+      "id": "5314791",
+      "time": "2027-01-02 01:30:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "【哥倫比亞一軍營遭爆炸襲擊致2死4傷】哥倫比亞總統德拉埃斯普列亞1月1日透過社交媒體證實，該國東北部北桑坦德省潘普洛納市一處軍營當天凌晨遭襲，造成2人死亡、4人受傷。德拉埃斯普列亞稱，該事件系反政府武裝“哥倫比亞民族解放武裝”所為。他已下令軍警加強安保，動用情報和偵查力量，追查襲擊者。（新華社）"
+    },
+    {
+      "id": "5314790",
+      "time": "2027-01-02 01:28:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國外交部表示，因安全形勢，英國已暫時撤出駐伊朗大使館的全部工作人員，並稱這是預防性措施。英國駐德黑蘭大使館將繼續遠端辦公。英國仍建議不要前往伊朗。"
+    },
+    {
+      "id": "mkt:01a2d24b-edb1-7772-a649-89b3a323b8dd",
+      "time": "2027-01-02 01:28:40",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Bomb attack on Colombian army base kills 2, wounds 4】Colombian President De la Espriella said on social media that a military base in Pamplona, Norte de Santander province, was attacked early on Jan. 1, killing two people and wounding four. He blamed the National Liberation Army (ELN) and ordered the military and police to step up security and use intelligence and investigative resources to track down the attackers."
+    },
+    {
+      "id": "5314789",
+      "time": "2027-01-02 01:24:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "古巴軍方表示，無人機純屬防禦用途。"
+    },
+    {
+      "id": "mkt:01a2d23c-74dc-7772-a649-87238b4bb196",
+      "time": "2027-01-02 01:11:46",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【UNIFIL begins phased withdrawal after mandate expires】UNIFIL said on Jan. 1 it had begun a safe, orderly withdrawal following the end of its mandate on Dec. 31, 2026, with the process expected to be completed by the end of 2027. Personnel, equipment and facilities will be withdrawn or transferred in phases under UN procedures."
+    },
+    {
+      "id": "5314788",
+      "time": "2027-01-02 01:05:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "【聯黎部隊在任務期限結束後開始分階段撤離】當地時間1月1日，聯合國駐黎巴嫩臨時部隊（聯黎部隊）宣佈，在2026年12月31日任務期限屆滿後，已開始安全有序地撤離，預計撤離程序將於2027年底完成。聯黎部隊在一份宣告中表示，撤離將分階段進行，人員、裝置和設施將按照聯合國程式撤出或轉移。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d233-7d0c-7772-a649-7ae7107c8fa6",
+      "time": "2027-01-02 01:01:59",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Preliminary reports say a van exploded in Manhattan, New York, injuring multiple people and leaving others trapped."
+    },
+    {
+      "id": "mkt:01a2d228-a8e4-7772-a649-70b5d7d9b7cb",
+      "time": "2027-01-02 00:50:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian media outlet Fars News reported that a helicopter is missing in a remote mountainous area of Mehriz, Yazd province. Preliminary reports said contact was lost several hours ago, and rescue teams are searching."
+    },
+    {
+      "id": "5314787",
+      "time": "2027-01-02 00:49:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗媒體報道：初步報告顯示，一架直升機在亞茲德省梅赫里茲偏遠山區失蹤。"
+    },
+    {
+      "id": "mkt:01a2d21f-da31-7772-a649-6ec250b24306",
+      "time": "2027-01-02 00:40:32",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The California Supreme Court rejected Gov. Gavin Newsom’s request to commute the sentences of hundreds of death-row inmates with two or more felony convictions, dealing a setback to his plan to commute all death sentences before leaving office, the Wall Street Journal reported."
+    },
+    {
+      "id": "5314786",
+      "time": "2027-01-02 00:32:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "【馬斯克：機器人AI真正難題在於海量視覺資訊的實時處理】馬斯克回應圖靈獎得主、Meta前首席AI科學家楊立昆有關Optimus機器人AI架構的討論時表示，大型模型難以在足夠低的功耗和延遲下實現機器人實時控制。真正的技術難題在於對海量影片資訊進行語義壓縮，並每隔約50毫秒處理一次，以生成足夠複雜的指令，協調人形機器人的各項動作。楊立昆此前質疑以大語言模型為核心的機器人技術路線，認為世界模型、JEPA及規劃技術更適合機器人。"
+    },
+    {
+      "id": "mkt:01a2d217-aa39-7772-a649-673de1ab3d5e",
+      "time": "2027-01-02 00:31:35",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution"
+      ],
+      "text": "【Musk: Real-time processing of vast visual data is robotics AI’s key challenge】Musk said large models cannot control robots in real time at sufficiently low power consumption and latency. The key challenge is semantically compressing vast amounts of video data every roughly 50 milliseconds to generate complex commands coordinating a humanoid robot’s movements. He was responding to Turing Award winner and former Meta chief AI scientist Yann LeCun, who has questioned LLM-centric robotics and argued that world models, JEPA and planning are better suited to robots."
+    },
+    {
+      "id": "mkt:01a2d20c-67bd-7772-a649-5fb390c0788a",
+      "time": "2027-01-02 00:19:17",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "AI Revolution",
+        "Nasdaq100",
+        "Impact bearish"
+      ],
+      "text": "【Incoming U.S. House speaker calls for pause in advanced AI development】U.S. House Democratic leader and incoming speaker Hakeem Jeffries called for slowing development of advanced AI models and suspending research until public safety is prioritized, the Financial Times reported. He said he was closely watching risks of an emerging AI bubble and warned that irresponsible AI companies could trigger a market crash and broader economic slowdown, saying ordinary Americans should not bear the cost."
+    },
+    {
+      "id": "5314785",
+      "time": "2027-01-02 00:03:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：眾議院民主黨領袖傑弗里斯呼籲暫停開發先進人工智慧模型。"
+    },
+    {
+      "id": "mkt:01a2d1fa-bfd6-7772-a649-5725c6aa8b5f",
+      "time": "2027-01-02 00:00:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Turkey’s Defense Ministry said the domestically developed Bayraktar TB3, deployed aboard the amphibious assault ship Anadolu, underwent tests in waters near Aksaz from Dec. 21-25, 2026."
+    },
+    {
+      "id": "5314784",
+      "time": "2027-01-01 23:45:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普女婿庫什納表示，這是25年多來首次整整一個日曆年沒有一枚火箭彈從加沙射入以色列。這是歷經多年苦難後一個令人鼓舞的里程碑。2027年仍有許多工作要做，以使這一進展得以持久，並建設一個以色列和巴勒斯坦兒童能夠在沒有恐懼的環境中成長、有機會充分發揮自身潛力的未來。"
+    },
+    {
+      "id": "mkt:01a2d1ed-1e56-7772-a649-4b33564d495b",
+      "time": "2027-01-01 23:45:07",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump adviser Kushner said much work remains in 2027 to turn progress into lasting results and build a future where Israeli and Palestinian children can grow up without fear and reach their full potential."
+    },
+    {
+      "id": "mkt:01a2d1ed-11b6-7772-a649-40685a29f8cd",
+      "time": "2027-01-01 23:45:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Trump senior adviser Jared Kushner said Gaza had gone a full year without a rocket crossing into Israel for the first time in more than 25 years, calling it an encouraging milestone after years of suffering."
+    },
+    {
+      "id": "mkt:01a2d1e3-c11d-7772-a649-3ee4e78b0030",
+      "time": "2027-01-01 23:34:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【U.S. declassifies Cuba intelligence; drone program draws BUZZ】The heads of four U.S. intelligence agencies said in a Dec. 31 letter to Congress that Cuba is developing military drone capabilities and deepening security cooperation with U.S. adversaries in preparation for possible U.S. military action, Axios reported. Sent days after U.S. strikes on Cuba, the letter appeared to address Democratic lawmakers’ questions about whether Havana has a large-scale attack-drone program capable of threatening the United States and justifying military action. The U.S. intelligence community assessed that Cuba’s expanding unmanned capabilities could threaten U.S. interests, particularly if Cuban leaders view their grip on power as threatened, but acknowledged it has limited ability to assess the program’s actual development."
+    },
+    {
+      "id": "mkt:01a2d1e0-41b8-7772-a649-3791313690ba",
+      "time": "2027-01-01 23:31:04",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "A declassified U.S. intelligence assessment says Cuba has likely been testing unmanned surface vessels and underwater drones for more than a year."
+    },
+    {
+      "id": "5314783",
+      "time": "2027-01-01 23:30:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國方面評估稱，情報顯示古巴很可能已測試無人水面艇和無人潛航器超過一年。"
+    },
+    {
+      "id": "5314782",
+      "time": "2027-01-01 23:27:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：古巴官員表示，無人機嚴格用於防禦目的。被美國炸彈摧毀的建築中至少有一棟用於製造無人機。"
+    },
+    {
+      "id": "5314781",
+      "time": "2027-01-01 23:26:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "古巴官員：美國政府流傳的無人機照片屬實。"
+    },
+    {
+      "id": "mkt:01a2d1dc-5f65-7772-a649-2e78242d32b6",
+      "time": "2027-01-01 23:26:49",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Refinitiv: A Cuban official confirmed the authenticity of drone photos circulated by the U.S. government. At least one building destroyed by U.S. bombs was used to manufacture drones, which were strictly for defensive purposes."
+    },
+    {
+      "id": "mkt:01a2d1da-e7a3-7772-a649-2711add15d00",
+      "time": "2027-01-01 23:25:13",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Cuba will never relinquish its right to defend its independence and sovereignty, the Foreign Ministry says."
+    },
+    {
+      "id": "mkt:01a2d1d6-5f5e-7772-a649-18fc1d139a96",
+      "time": "2027-01-01 23:20:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranian media reported that 33 people suspected of involvement in the December 2023 unrest were arrested in Saveh."
+    },
+    {
+      "id": "mkt:01a2d1d0-0ced-7772-a649-1101939511ef",
+      "time": "2027-01-01 23:13:22",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "French prime minister: The next president may face the toughest governing environment in history."
+    },
+    {
+      "id": "5314780",
+      "time": "2027-01-01 23:13:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度國家銀行：稅款核定總額 24 億盧比，另計利息與罰金。"
+    },
+    {
+      "id": "5314779",
+      "time": "2027-01-01 23:12:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "印度國家銀行表示，已在不同邦收到五項商品及服務稅徵稅要求。"
+    },
+    {
+      "id": "mkt:01a2d1c5-9db5-7772-a649-0d088ee7ebf4",
+      "time": "2027-01-01 23:01:58",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iranians are equal regardless of religion or customs and have equal rights, Iranian Vice President Jafar said, wishing Christian compatriots a happy New Year and saying Iran belongs to all its people."
+    },
+    {
+      "id": "5314778",
+      "time": "2027-01-01 23:01:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "國際原子能機構總幹事格羅西：解決伊朗核問題唯一持久、長期的方案是達成諒解並恢復對伊朗核設施的核查。各方都希望避免局勢進一步升級，並推動伊朗核問題得到解決。我們已做好充分準備，推動核查人員逐步重返伊朗核設施。"
+    },
+    {
+      "id": "mkt:01a2d1c3-df40-7772-a649-01b4b51499b8",
+      "time": "2027-01-01 23:00:04",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bearish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "IAEA chief Grossi: All parties want to avoid further escalation and resolve the Iran nuclear issue. We are fully prepared to facilitate the gradual return of inspectors to Iran’s nuclear facilities."
+    },
+    {
+      "id": "mkt:01a2d1c3-b684-7772-a648-fd7611b9c218",
+      "time": "2027-01-01 22:59:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "IAEA Director General Grossi: The only durable, long-term solution to the Iran nuclear issue is to reach an understanding and resume inspections of Iran’s nuclear facilities."
+    },
+    {
+      "id": "5314777",
+      "time": "2027-01-01 22:59:47",
+      "tags": [
+        "其他"
+      ],
+      "text": "【美軍一架“魚鷹”運輸機在阿曼上空發出緊急求救訊號】據飛行追蹤資料顯示，美軍一架CMV-22B“魚鷹”傾轉旋翼運輸機在阿曼東南部沿海附近的阿拉伯海上空發出7700緊急應答機程式碼，隨後在阿曼境內開始下降高度。目前，飛機發生緊急情況的具體原因及後續狀況尚不明確。（注：V-22“魚鷹”傾轉旋翼機曾因多起嚴重飛行事故被美軍下令停飛。）"
+    },
+    {
+      "id": "5314776",
+      "time": "2027-01-01 22:57:52",
+      "tags": [
+        "公司"
+      ],
+      "text": "【新型絕緣子在雲南送電廣西直流輸電工程中投入使用】2027年1月1日，一種新型的絕緣子在雲南金沙江中游電站送電廣西直流輸電工程中掛網帶電執行。記者從南方電網超高壓公司大理局獲悉，這種全新的絕緣子是±500kV環氧樹脂硬質複合絕緣子，由南方電網聯合清華四川能源網際網路研究院等產學研單位協同攻關完成，達到國際領先水平。（新華社）"
+    },
+    {
+      "id": "5314775",
+      "time": "2027-01-01 22:52:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "【疑似伊朗無人機襲擊駐沙特美軍預警機的畫面首次曝光】據伊朗方面訊息，部分非官方訊息源首次公佈了疑似伊朗無人機襲擊位於沙特境內的美軍E-3G空中預警機的影象。相關影象的真實性尚未得到證實。"
+    },
+    {
+      "id": "mkt:01a2d1b9-447c-7772-a648-f7b402664783",
+      "time": "2027-01-01 22:48:29",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Industrial Metals",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Indonesia tightens commodity export oversight, adding three products to new system】Indonesia on Friday launched a new monitoring system for palm oil, coal and ferroalloy exports to tighten oversight and boost state revenue. Exporters must submit sales contracts and customs declarations through the National Data and Intelligence Portal (NADI), operated by state-owned Danantara Sumberdaya Indonesia (DSI). DSI can verify declared prices, volumes and product specifications before customs clearance. Companies can still sell directly to overseas buyers. The system aims to curb export-price underreporting and improper transfer pricing that can erode export earnings and tax revenue. Implementation is closely watched given Indonesia’s role as the world’s largest palm oil and thermal coal exporter and a major ferroalloy supplier."
+    },
+    {
+      "id": "5314774",
+      "time": "2027-01-01 22:46:03",
+      "tags": [
+        "資料"
+      ],
+      "text": "【蘋果執行董事長庫克發微博：祝大家2027年身體健康幸福快樂】蘋果執行董事長庫克 ：新年伊始，向全世界的朋友送上新年祝福：祝大家 2027 年身體健康、幸福快樂。As a new year begins, sending everyone around the world wishes of good health and happiness in 2027."
+    },
+    {
+      "id": "mkt:01a2d1b6-3f7f-7772-a648-ec1678b32bdd",
+      "time": "2027-01-01 22:45:11",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Beirut Protests Turn Violent, Wounding 24 Security Personnel】Hezbollah supporters attacked soldiers and police during anti-government protests in Beirut on New Year’s Eve, injuring 24 security personnel. Protesters blocked key roads in the capital and surrounding areas on Thursday night, including the route to the airport, and threw a grenade, the Lebanese army said. Two security personnel remain in critical condition. The army detained two suspects and said it would take firm action against rioters. The protests, led by Hezbollah, have continued almost daily for about a month, after the government referred an explosives-related case to the country’s highest body for state security crimes."
+    },
+    {
+      "id": "mkt:01a2d1b5-9435-7772-a648-e6574762eff5",
+      "time": "2027-01-01 22:44:27",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "Market Regions",
+        "Emerging Markets"
+      ],
+      "text": "【Peru inf hits three-year high, further constraining central bank easing】Lima’s December inf accelerated to 7.46% YoY in 2026, from 6.27% in November, exceeding all eight economists’ forecasts and the 6.55% median. Inf has remained above the central bank’s 1%-3% target for a 10th straight month, adding pressure to tighten policy after it signaled a dovish stance and held rates last month. Higher global fuel prices and worsening weather are raising transport costs and disrupting agriculture and fishing."
+    },
+    {
+      "id": "5314773",
+      "time": "2027-01-01 22:38:06",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【觀點：英偉達醜聞或引發特朗普第三次遭彈劾】科技行業記者阿布拉姆·布朗（ Abram Brown ）在2027年展望中預測，隨著民主黨掌控國會並進一步調查英偉達相關醜聞，美國總統特朗普可能面臨其任內第三次彈劾。去年11月，黃仁勳短暫失去英偉達執行長職位期間，特朗普曾指派副總統萬斯向英偉達董事會施壓，並親自透過電話參加董事會會議，推動黃仁勳復職。布朗認為，若國會調查發現特朗普政府曾阻撓相關調查或在其他議題上存在不當行為，均可能成為民主黨推動彈劾的理由。不過，即便民主黨能夠在眾議院透過彈劾案，仍需爭取超過10名共和黨參議員支援才能罷免特朗普。因此，布朗預計，第三次彈劾即便發生，也很可能最終在參議院被否決。"
+    },
+    {
+      "id": "5314772",
+      "time": "2027-01-01 22:36:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "【印度12月汽油銷量同比增長9% 液化石油氣銷量大降14.2%】印度石油規劃與分析局（PPAC）初步統計資料顯示，2026年12月，印度國內柴油銷量同比增長5.4%至892.88萬噸，汽油銷量同比增長9%至387.58萬噸，航空燃油銷量同比增長3.3%至80.96萬噸，液化石油氣（LPG）銷量同比下降14.2%至278.63萬噸。"
+    },
+    {
+      "id": "5314771",
+      "time": "2027-01-01 22:30:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿根廷外交部：南方共同市場與新加坡的自由貿易協定對阿根廷生效。"
+    },
+    {
+      "id": "5314770",
+      "time": "2027-01-01 22:28:40",
+      "tags": [
+        "公司"
+      ],
+      "text": "米其林表示，保護性措施可能導致某些環境和應用出現中斷，進而可能影響公司的服務。"
+    },
+    {
+      "id": "5314769",
+      "time": "2027-01-01 22:28:16",
+      "tags": [
+        "公司"
+      ],
+      "text": "米其林：集團已調動團隊隔離受影響系統並實施必要的防護措施。"
+    },
+    {
+      "id": "mkt:01a2d1a6-6f2e-7772-a648-dea1b5b4bf57",
+      "time": "2027-01-01 22:27:54",
+      "tags": [
+        "MKT News",
+        "Macro & Rates",
+        "US Economy"
+      ],
+      "text": "U.S. President Trump said the country’s fiscal position was stronger than ever and that thousands of businesses, factories and manufacturing facilities were opening. He said bipartisan cooperation could set new records, while failure to unite would waste time."
+    },
+    {
+      "id": "mkt:01a2d1a6-3876-7772-a648-d377c2886712",
+      "time": "2027-01-01 22:27:40",
+      "tags": [
+        "MKT News",
+        "Market Themes",
+        "The Trump Trade"
+      ],
+      "text": "Trump said the U.S. has enormous growth potential and is poised to prosper."
+    },
+    {
+      "id": "5314768",
+      "time": "2027-01-01 22:27:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "【至少5架美軍空中加油機正從美國飛往歐洲】據開源航跡追蹤資訊，2架KC-135R及3架KC-46A空中加油機正陸續從美國起飛前往歐洲。其中，至少2架KC-46A預計飛抵葡萄牙亞速爾群島拉日什空軍基地，2架KC-135R似乎正飛往希臘克里特島哈尼亞，暫未確認這些加油機是否將進一步部署至美國中央司令部轄區。"
+    },
+    {
+      "id": "mkt:01a2d1a1-6a63-7772-a648-ccdb62b785fa",
+      "time": "2027-01-01 22:22:25",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Five U.S. states declare emergencies over cyberattacks】Virginia declared a 45-day state of emergency on Dec. 31, 2026, after a cyberattack on a website linked to its social security system, becoming the fifth state to do so after Maryland, Missouri, Kansas and Wyoming. Nearly 40 state-run unemployment systems have been targeted, the Wall Street Journal reported, citing a federal official. Several states have suspended unemployment benefit payments; Maryland’s website has been offline since Dec. 8, 2026."
+    },
+    {
+      "id": "5314767",
+      "time": "2027-01-01 22:17:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "【五角大樓擬深化軍購制度改革 計劃組建無人及自主作戰司令部】美國五角大樓副新聞秘書雅各布·布利斯透露，2027年美國國防改革將重點推進軍事採購、指揮體系及人工智慧應用等領域的結構性調整。五角大樓正推動彈藥採購由一年期合同轉向多年期合同，為軍工企業擴建工廠、擴大產能提供長期訂單保障，並透過鎖定採購價格降低成本。此外，五角大樓計劃於2027年10月1日成立由四星上將領導的無人及自主作戰司令部（AutoWarCom），將目前分散於各部門的無人機及自主作戰系統納入統一指揮體系。布利斯還表示，五角大樓將推動人工智慧深度融入軍事決策、日常運營及作戰體系，加快美國軍方對私營部門先進技術的應用。"
+    },
+    {
+      "id": "5314766",
+      "time": "2027-01-01 22:16:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "米其林表示，已採取保護性措施，這些措施可能導致業務中斷。"
+    },
+    {
+      "id": "mkt:01a2d19b-7854-7772-a648-c28e15d6f4e3",
+      "time": "2027-01-01 22:15:56",
+      "tags": [
+        "MKT News",
+        "ML.PA",
+        "Impact bearish"
+      ],
+      "text": "Michelin is dealing with a cybersecurity incident, market sources say."
+    },
+    {
+      "id": "5314765",
+      "time": "2027-01-01 22:15:33",
+      "tags": [
+        "宏觀",
+        "公司"
+      ],
+      "text": "【國務院國資委副主任譚作鈞檢查國資央企元旦假期值班工作 】2027年1月1日上午，受國務院國資委黨委書記、主任程福波委託，國務院國資委黨委委員、副主任譚作鈞到國資委值班室，檢查國資央企元旦假期值班值守工作，影片排程南方電網、中國大唐、中國東航、中交集團等中央企業，慰問堅守崗位的幹部職工，向大家致以新年的祝福。譚作鈞同企業值班負責同志親切交談，詳細詢問帶班值班、應急準備、安全生產和服務保障等情況，叮囑大家嚴格落實節假日值班值守和領導帶班制度，暢通訊息報送和溝通協調渠道，完善應急預案，遇重要緊急情況第一時間請示報告、快速響應、妥善處置，確保節日期間聯絡順暢、運轉高效。譚作鈞強調，元旦假期用電用能和群眾出行需求集中，各有關中央企業要結合自身職責強化工作舉措，加強電網執行監測和裝置巡檢維護，保障電力可靠供應；統籌抓好發電供熱，紮實做好供暖保障，確保群眾溫暖過冬；精心組織航班執行和旅客服務，守牢航空安全底線，保障群眾安全便捷順暢出行；聚焦港口航運、重大工程等重點領域，深入排查整治風險隱患，抓實抓細安全生產各項措施，堅決防範遏制各類事故發生。要嚴格落實中央八項規定及其實施細則精神，守好廉潔關，過好廉潔節。"
+    },
+    {
+      "id": "5314764",
+      "time": "2027-01-01 22:12:42",
+      "tags": [
+        "公司"
+      ],
+      "text": "比亞迪：近日，中國自然向好聯盟（CNPA）正式釋出《中國汽車上下游產業鏈自然相關風險管理TNFD專案白皮書》。該專案由CNPA高階製造和供應鏈工作組發起，中信特鋼、舍弗勒、比亞迪三家企業參與試點，綠維易新（上海）生態科技有限公司提供技術支援，旨在探索TNFD框架在中國汽車產業鏈中的實踐應用，為汽車製造及上下游企業開展自然相關風險管理提供參考。"
+    },
+    {
+      "id": "mkt:01a2d198-52b9-7772-a648-b86d4cc6d5c5",
+      "time": "2027-01-01 22:12:30",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The secretary-general of Iraq’s Badr Organization said ties between Iran and Iraq would remain firm."
+    },
+    {
+      "id": "5314763",
+      "time": "2027-01-01 22:10:10",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【沙特批准2027年融資計劃 規模2530億里亞爾】沙特財政部長賈丹批准2027年度借款計劃，預計全年融資需求約為2530億沙特里亞爾（約675億美元），其中1910億里亞爾用於彌補財政預算赤字，620億里亞爾用於償還年內到期債務本金。沙特計劃透過境內外市場發行債券、伊斯蘭債券及獲取貸款等方式籌集資金，同時擴大投資者基礎、推動融資渠道多元化，並維持公共債務的可持續性。"
+    },
+    {
+      "id": "5314762",
+      "time": "2027-01-01 22:06:07",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【伊朗拉沙達特油田日產能將提升至3.5萬桶】伊朗海上石油公司副執行長表示，隨著Q4海上平臺完成安裝，拉沙達特（Rashadat）油田進入新一輪開發階段。該專案建成後，油田原油日產能將由目前的8000桶提升至3.5萬桶。"
+    },
+    {
+      "id": "5314761",
+      "time": "2027-01-01 22:01:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "蘋果執行董事長庫克：新年伊始，向世界各地的人們致以2027年健康幸福的祝願。"
+    },
+    {
+      "id": "5314760",
+      "time": "2027-01-01 21:58:01",
+      "tags": [
+        "其他"
+      ],
+      "text": "【兩名中國遊客在尼泊爾費瓦湖落水 一溺亡一獲救】中國駐尼泊爾大使館1月1日證實，一名28歲的中國籍男性遊客當天在尼泊爾旅遊城市博克拉的費瓦湖溺水身亡，同行的一名24歲中國籍女性遊客獲救。尼泊爾當地警方1月1日表示，兩名中國遊客當天凌晨在費瓦湖乘船時意外落水。尼泊爾武裝警察部隊和尼泊爾陸軍隨後展開搜救，將兩人救起。男性遊客獲救時已失去意識，緊急送醫後宣告不治身亡。（新華社）"
+    },
+    {
+      "id": "5314759",
+      "time": "2027-01-01 21:57:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普回應是否向古巴派地面部隊】據美國有線電視新聞網（CNN）記者今天（1月1日）在社交媒體平臺發文稱，美國總統特朗普在當地時間2026年12月31日的海湖莊園晚宴期間談及古巴問題時表示“所有選項都擺在桌面上”。據這名記者稱，她當時問特朗普“是否認為可以在不派遣地面部隊的情況下實現其所謂‘自由古巴’的目標”。特朗普對此回應稱：“所有選項都擺在桌面上。” （CCTV國際時訊）"
+    },
     {
       "id": "5314758",
       "time": "2027-01-01 21:56:18",
@@ -66089,1182 +67004,6 @@
         "國際"
       ],
       "text": "伊朗Press TV報道，伊朗稱又有兩艘油輪在霍爾木茲海峽附近觸雷。"
-    },
-    {
-      "id": "5303122",
-      "time": "2026-12-26 04:37:07",
-      "tags": [
-        "其他"
-      ],
-      "text": "【伊拉克軍方查獲74枚“伊斯蘭國”遺留火箭彈】伊拉克國防部發言人葉海亞·拉蘇爾25日發表宣告說，伊軍方在北部薩拉赫丁省查獲一處極端組織“伊斯蘭國”遺留的武器彈藥庫，共收繳74枚火箭彈。（新華社）"
-    },
-    {
-      "id": "mkt:01a2aeeb-dfcf-7dd3-b295-32d3b94e1f14",
-      "time": "2026-12-26 04:37:02",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Iraqi military seizes 74 rockets left by Islamic State】Iraqi forces seized 74 rockets from an Islamic State weapons cache in northern Salah al-Din province, Defense Ministry spokesman Yahya Rasool said on the 25th."
-    },
-    {
-      "id": "mkt:01a2aee9-604b-7dd3-b295-29b72d7385d5",
-      "time": "2026-12-26 04:34:19",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "Finland’s Defence Ministry said a Russian military aircraft may have violated Finnish airspace over the Gulf of Finland on Friday."
-    },
-    {
-      "id": "mkt:01a2aee8-dd7b-7dd3-b295-2055788d4a89",
-      "time": "2026-12-26 04:33:45",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Magnificent 7",
-        "Star Stocks",
-        "NVIDIA",
-        "NVDA.O",
-        "Impact bullish"
-      ],
-      "text": "【Musk: SpaceX AI training efficiency has significant room to improve】SpaceX founder Elon Musk said the company can train a 3.6-trln-parameter model on 220,000 NVIDIA GB300 GPUs in 20 days using about 130 tln tokens. An Epoch AI researcher estimated the compute required at several times that of Microsoft’s MAI-Base-2 model; Musk later raised his estimate. Training currently uses BF16 as its lowest compute precision. NVFP4 quantization and improvements to NVLink and Ethernet could further cut training time. Compute capacity is relatively ample, while inter-GPU communication, network bandwidth and fault handling in large clusters remain key bottlenecks. SpaceX’s Starlink team applied satellite-network optimization techniques to the AI training network, addressing unstable connections and packet overhead."
-    },
-    {
-      "id": "5303101",
-      "time": "2026-12-26 04:32:31",
-      "tags": [
-        "國際"
-      ],
-      "text": "芬蘭國防部稱，俄羅斯軍用飛機疑似於週五在芬蘭灣上空侵犯芬蘭領空。"
-    },
-    {
-      "id": "mkt:01a2aecc-9a13-7dd3-b295-1fe6ec40bfe7",
-      "time": "2026-12-26 04:02:53",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "TASNIM NEWS reported that Iran’s Revolutionary Guard said two oil tankers operating in violation of regulations with their navigation systems switched off struck sea mines and caught fire in the eastern Strait of Hormuz."
-    },
-    {
-      "id": "mkt:01a2aecb-6c7d-7dd3-b295-10e2514e1028",
-      "time": "2026-12-26 04:01:36",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "Nikkei reports that Japan plans to invest 600 bln yen ($3.71 bln) in public and private funds by fiscal 2037 to restart domestic LNG carrier construction and strengthen energy security."
-    },
-    {
-      "id": "5302981",
-      "time": "2026-12-26 03:57:04",
-      "tags": [
-        "國際"
-      ],
-      "text": "日本內閣週五獲批的一項增長戰略方案顯示，日本目標到 2037 財年合計撬動 6000 億日元（約 37.1 億美元）的公私資金，重啟國內液化天然氣（LNG）運輸船建造業務。"
-    },
-    {
-      "id": "mkt:01a2aeb3-6913-7dd3-b295-0fc75cd3b535",
-      "time": "2026-12-26 03:35:22",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bullish",
-        "Brent",
-        "XAUUSD"
-      ],
-      "text": "Iraq's Kataib Hezbollah said it attacked a U.S. military base in Kuwait on Thursday."
-    },
-    {
-      "id": "5302929",
-      "time": "2026-12-26 03:34:31",
-      "tags": [
-        "其他"
-      ],
-      "text": "伊拉克真主黨旅：該組織週四襲擊了位於科威特的一處美軍基地。"
-    },
-    {
-      "id": "mkt:01a2aeaf-3111-7dd3-b295-01eac4c576cb",
-      "time": "2026-12-26 03:30:46",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "【Serbian presidential contender says Russia should not be blamed prematurely for blast】Serbian presidential frontrunner Radomir Sajcic said the cause of a deadly explosion at an arms plant near Belgrade remains unknown and it would be irresponsible to blame Russia before the investigation is complete. Media reports said U.S. intelligence agencies had concluded that Russia's military intelligence agency, the GRU, orchestrated the blast; Moscow denied involvement. Sajcic said any confirmed foreign involvement would severely damage Serbia's relations with the country responsible."
-    },
-    {
-      "id": "mkt:01a2aea8-8684-7dd3-b294-fa07b2ca1586",
-      "time": "2026-12-26 03:23:29",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "【Three-vehicle crash in Ghana kills 10, injures about 50】At least 10 people were killed and about 50 injured in a three-vehicle crash in Ghana’s Bono East Region on the 25th, Ghanaian media reported."
-    },
-    {
-      "id": "5302928",
-      "time": "2026-12-26 03:21:11",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "【蘇州累計進出口超4萬億元 AI成核心拉動力】海關總署資料顯示，今年前11個月，我國貨物貿易進出口總值49.8萬億元，同比增長20.8%。其中蘇州累計進出口4.01萬億元，同比增長57.5%，增速遠超全國平均水平，接連跨過3萬億元、4萬億元兩個臺階。蘇州海關資料進一步顯示，前11個月全市高新技術產品進出口2.74萬億元，增長103.3%，其中電子技術產品進出口增長1.7倍。拉動這輪躍升的核心力量，正是人工智慧。蘇州市發改委副主任何寧介紹，在AI產業鏈上，蘇州從晶片到光模組、PCB，再到配套零部件和伺服器整機，都有較大體量規模。蘇州工業企業超過16萬家，覆蓋製造業35個大類、176箇中類、515個小類，齊全的門類與密集的產線，為AI落地提供了場景和資料優勢。(央視新聞)"
-    },
-    {
-      "id": "5302927",
-      "time": "2026-12-26 03:21:00",
-      "tags": [
-        "其他"
-      ],
-      "text": "【迦納發生三車相撞事故致10死約50傷】據迦納媒體25日報道，迦納中部博諾東省當日發生一起三車相撞事故，造成至少10人死亡、約50人受傷。一名地方官員證實，一輛客運巴士從迦納第二大城市庫馬西駛往上東省，途中與一輛迎面駛來的貨車和一輛同向行駛的長型卡車相撞。該官員說，傷者已被送往醫院接受救治。據目擊者稱，三車相撞或因長型卡車司機危險超車引發。迦納警方和消防部門人員已趕赴現場，救援被困乘客並對事故原因展開調查。因違規駕駛和路況車況不佳等原因，迦納交通事故頻發。12月16日，迦納東部省一輛載有至少36人的卡車據信因剎車失靈而墜入山谷，造成至少18人死亡、10人受傷。(新華社)"
-    },
-    {
-      "id": "5302926",
-      "time": "2026-12-26 03:19:32",
-      "tags": [
-        "國際"
-      ],
-      "text": "援引伊朗伊斯蘭革命衛隊發言人：伊朗誓言，若戰爭重啟，將摧毀美國人工智慧基礎設施。"
-    },
-    {
-      "id": "mkt:01a2aea4-2cf8-7dd3-b294-f024571f0511",
-      "time": "2026-12-26 03:18:44",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "【Iran war forces flight diversions, global airlines’ annual fuel bill seen hitting record】Iran war risks in Middle East airspace have forced airlines to reroute. From March through October, flights to or through the Persian Gulf added a combined 46 million miles, with some rerouted over Afghanistan. Longer routes and higher fuel prices are driving up operating costs. IATA forecasts global airline fuel spending will reach a record $438 bln in 2027, up 18% YoY. Airspace disruptions are also affecting Europe-Asia routes, while some European carriers are adding India services to capture connecting traffic."
-    },
-    {
-      "id": "5302925",
-      "time": "2026-12-26 03:11:42",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【伊朗戰爭迫使航司繞飛，行業年度燃油賬單激增1200億美元】報道稱，為避開衝突區域，航空公司累計額外飛行4600萬英里，相當於繞地球逾1800圈。"
-    },
-    {
-      "id": "5302924",
-      "time": "2026-12-26 03:11:18",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【Ilya旗下SSI被曝在歐盟申請三個商標】據媒體報道，Ilya Sutskever的公司SSI近期在歐盟申請了“法國安全超級智慧”“德國安全超級智慧”和“瑞典安全超級智慧”三個商標，SSI尚未就此作出解釋。加上美國和英國的申請，SSI近兩年已提交十來份商標申請，均指向將超越人類智慧的AI作為服務售賣的業務。"
-    },
-    {
-      "id": "5302923",
-      "time": "2026-12-26 03:10:18",
-      "tags": [
-        "市場"
-      ],
-      "text": "在岸人民幣兌美元（CNY）北京時間03:00收報6.6809元，較週四夜盤收盤跌24點。成交量326.07億美元。"
-    },
-    {
-      "id": "mkt:01a2ae99-a1b3-7dd3-b294-e8ba4d2f32aa",
-      "time": "2026-12-26 03:07:13",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Serbian presidential frontrunner Sajić said the cause of the explosion remains unclear and it is too early to blame Russia."
-    },
-    {
-      "id": "5302922",
-      "time": "2026-12-26 03:06:57",
-      "tags": [
-        "國際"
-      ],
-      "text": "塞爾維亞總統熱門候選人薩伊契奇表示，爆炸原因仍不清楚，現在歸咎俄羅斯為時過早。"
-    },
-    {
-      "id": "mkt:01a2ae92-39d7-7dd3-b294-e167b539e86e",
-      "time": "2026-12-26 02:59:07",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bullish",
-        "Brent",
-        "XAUUSD"
-      ],
-      "text": "【Israel sets April 15 deadline for Hamas to disarm, report says】Israel has set April 15 as the deadline for Hamas to disarm, Channel 13 reported. Prime Minister Eisenkot and Defense Minister Lieberman conveyed the demand this week to Tony Blair and Nikolay Mladenov, officials of U.S. President Trump’s Peace Board. Israel said the deadline sets a timetable for the next phase of the Gaza ceasefire deal and that its military reserves the right to resume operations in Gaza if the stated objectives are not met."
-    },
-    {
-      "id": "5302921",
-      "time": "2026-12-26 02:47:20",
-      "tags": [
-        "其他"
-      ],
-      "text": "埃隆·馬斯克解釋了SpaceX為何需要建造星艦。雖然獵鷹9號的助推器可以重複飛行，但其價值1000萬美元的上面級在每次飛行後仍會損失。相比之下，星艦被設計為可完全、快速重複使用。"
-    },
-    {
-      "id": "mkt:01a2ae80-3941-7dd3-b294-df174f8b5cc9",
-      "time": "2026-12-26 02:39:27",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "TSLA.O"
-      ],
-      "text": "Musk, responding to doubts about his AI capabilities, asked whether existing superintelligence (SI) companies could build SpaceX and Tesla from scratch. He said he founded OpenAI because he believed Google co-founder Larry Page did not take AI safety seriously enough; Page had called him a speciesist for advocating a human-centric approach. Anthropic later split from OpenAI."
-    },
-    {
-      "id": "mkt:01a2ae79-d07d-7dd3-b294-d24769a14276",
-      "time": "2026-12-26 02:32:28",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Precious Metals",
-        "Energy",
-        "XAUUSD",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "【Night-session most-active contracts settle】At the 2:30 a.m. close, Shanghai gold futures rose 0.45% to 788 yuan per gram, Shanghai silver futures gained 1.42% to 10,281 yuan per kg, and the most-active SC crude oil contract rose 1.06% to 573 yuan per barrel."
-    },
-    {
-      "id": "mkt:01a2ae79-ad01-7dd3-b294-c99b1342ba6e",
-      "time": "2026-12-26 02:32:19",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Precious Metals",
-        "Market Regions",
-        "Greater China",
-        "XAUUSD",
-        "Impact bullish"
-      ],
-      "text": "Shanghai Gold Exchange gold T+D closed the Dec. 25 evening session up 0.51% at 785.35 yuan/gram. Silver T+D rose 1.96% to 10,270 yuan/kg."
-    },
-    {
-      "id": "5302920",
-      "time": "2026-12-26 02:30:22",
-      "tags": [
-        "國際"
-      ],
-      "text": "【Meta新聞授權合同曝光 僅一家媒體的年費就超1億元】《Entrepreneur》雜誌出版商EntrepreneurMedia在與Meta的版權訴訟中披露了後者一份新聞授權合同的部分條款。原告於12月23日向美國加州北區聯邦地區法院提交的檔案顯示，按照這份合同，Meta每年需向一家未具名的新聞機構支付1559萬美元（約合人民幣1.04億元）的授權費。"
-    },
-    {
-      "id": "5302919",
-      "time": "2026-12-26 02:30:02",
-      "tags": [
-        "市場"
-      ],
-      "text": "上期所原油期貨夜盤收漲1.06%，報573.10元人民幣/桶。滬金夜盤收漲0.45%，滬銀收漲1.42%。"
-    },
-    {
-      "id": "5302918",
-      "time": "2026-12-26 02:26:54",
-      "tags": [
-        "市場"
-      ],
-      "text": "【上期能源：本月29日結算時起國債作為保證金業務的折扣比率調整為90%】上海國際能源交易中心釋出關於有價證券作為保證金業務有關事項的通知，根據《上海國際能源交易中心結算細則》規定，就有價證券作為保證金業務通知如下： 一、自2026年12月29日起，標準倉單和國債作為保證金業務的手續費標準調整為0。 二、自2026年12月29日結算時起，國債作為保證金業務的折扣比率調整為90%，標準倉單作為保證金業務的折扣比率維持80%不變。 請各會員單位持續強化有價證券作為保證金業務管理，按照客戶的實際交易情況引導其合規、有序參與，切實發揮該業務在降本增效方面的積極作用，保障業務長期健康穩定發展。"
-    },
-    {
-      "id": "5302917",
-      "time": "2026-12-26 02:23:26",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "白銀連續主力合約日內漲1%，現報10242.00元。"
-    },
-    {
-      "id": "mkt:01a2ae6f-3c1d-7dd3-b294-c0e2bf99d782",
-      "time": "2026-12-26 02:20:54",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "【Pakistan revokes Al Jazeera’s permit for Islamabad office】Pakistan revoked Al Jazeera’s operating permit for its Islamabad office after it failed to secure a renewal, AFP reported. The move followed Pakistani objections to the outlet describing armed men involved in a Balochistan mine attack as “fighters” and “separatists.” Authorities had previously blocked Al Jazeera’s English-language website over its coverage of Pakistan-administered Kashmir."
-    },
-    {
-      "id": "5302916",
-      "time": "2026-12-26 02:05:37",
-      "tags": [
-        "公司"
-      ],
-      "text": "【報告：培育鑽石價格暴跌30%，準新娘們盯上5000美元以內的五克拉鑽戒】隨著三克拉培育鑽石（實驗室合成鑽石）的價格在過去一年裡暴跌30%，準新娘們正把目光投向如今5000美元以內就能拿下的五克拉大鑽戒。根據獨立鑽石行業分析師Paul Zimnisky提供的資料，一顆三克拉、在實驗室裡培育出來的鑽石，中位零售價僅為2400美元——而與之可比的天然鑽石價格高達52500美元。就在不久前的2020年，一顆同等克拉數的培育鑽石還要賣到將近30000美元。谷歌趨勢（Google Trends）資料顯示，今年三克拉鑽石超越一克拉，成為谷歌上搜尋量第二高的鑽石尺寸，僅次於兩克拉；而對“5克拉培育鑽石戒指”的搜尋興趣則跳漲了50%。Frank Darling的執行長Kegan Fisher說，她們公司今年賣出了“一大批”八克拉、九克拉甚至十克拉的鑽石。"
-    },
-    {
-      "id": "mkt:01a2ae56-08d4-7dd3-b294-befe6f077804",
-      "time": "2026-12-26 01:53:23",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. Representative Ro Khanna: Cuba poses no threat to the United States; there is no need to fight another war."
-    },
-    {
-      "id": "5302915",
-      "time": "2026-12-26 01:47:31",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國聯邦眾議員卡納表示，古巴對美國不構成威脅，不需要再打一場戰爭。"
-    },
-    {
-      "id": "mkt:01a2ae50-6223-7dd3-b294-b61f9f15ec1a",
-      "time": "2026-12-26 01:47:12",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "【Putin signs decree to conscript 286,000 Russians】Putin signed a decree on the 25th ordering the conscription of 286,000 Russian citizens for military service in 2027. The decree covers men aged 18 to 30 who are not in the reserves and also provides for the discharge of soldiers, sergeants and senior sergeants whose service terms have ended. It took effect upon signing."
-    },
-    {
-      "id": "5302914",
-      "time": "2026-12-26 01:46:02",
-      "tags": [
-        "國際"
-      ],
-      "text": "【普京簽署總統令徵兵28.6萬人】俄羅斯總統普京25日簽署總統令，徵召28.6萬俄公民參軍服役，同時安排服役期滿的一些軍人退役。據俄法律資訊網站當天公佈的這份總統令，俄聯邦政府、俄聯邦各主體的執行機關和徵兵委員會，須在2027年全年確保完成徵召28.6萬名年齡18歲至30歲、且未列入預備役的俄公民參軍服役；為服役期滿計程車兵、中士和軍士長辦理退役。該總統令自簽署之日起生效。（新華社）"
-    },
-    {
-      "id": "mkt:01a2ae3b-923d-7dd3-b294-a87dbd07e7dd",
-      "time": "2026-12-26 01:24:29",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Lieberman seeks probe into Netanyahu's alleged Iran strike order before leaving office】Lieberman asked Israel's attorney general to investigate whether former Prime Minister Netanyahu broke the law by ordering a strike on Iran one day before leaving office, according to the Times of Israel. Netanyahu allegedly ordered the military to act within three days, even without U.S. backing, without formal government or security cabinet authorization. Lieberman called for scrutiny of the order's legality and motives and consideration of a criminal investigation. Netanyahu has accused Lieberman and current Prime Minister Eisenkot of canceling the plan. IDF Chief of Staff Zamir said the military lacked time to carry it out and that the operation required coordination with the United States."
-    },
-    {
-      "id": "5302913",
-      "time": "2026-12-26 01:14:48",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：以色列國防部長阿維格多·利伯曼週五要求該國總檢察長審查是否應就前總理本雅明·內塔尼亞胡涉嫌濫用職權下令準備對伊朗發動襲擊一事展開刑事調查。"
-    },
-    {
-      "id": "mkt:01a2ae32-9c05-7dd3-b294-a65b51cd0d91",
-      "time": "2026-12-26 01:14:41",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "NVDA.O",
-        "Impact bullish"
-      ],
-      "text": "Elon Musk said SpaceX is training a 3.6-trillion-parameter recurrent model, with training expected to take about 20 days. The model uses a k=2 recurrent architecture and roughly 130 trillion tokens of data, running on 220,000 GB300 chips. SpaceX’s in-house C/C++ training stack has significantly improved efficiency; the previous JAX stack would have taken more than six months to complete the same training run due to GPU scaling limits."
-    },
-    {
-      "id": "5302912",
-      "time": "2026-12-26 01:14:11",
-      "tags": [
-        "其他"
-      ],
-      "text": "【上海涉宅用地年內成交1344.32億元】中指研究院監測資料顯示，截至2026年12月25日，上海招拍掛涉宅用地年內共成交54宗，總成交建面263.02萬平方米，成交總價1344.32億元，多個熱門地塊以較高溢價率出讓。2026年上海宅地出讓（以下簡稱“土拍”）呈現“總量收縮、單價抬升、冷熱兩極”的格局。從成交結構來看，上海高價地塊的競爭依然激烈，今年溢價率超過30%的地塊有5宗，其中達到40%的有兩宗。 “今年上海土拍市場，‘總量收縮’主要指出讓金規模和單宗地塊體量；‘單價抬升’集中於核心區和稀缺低密地塊，並非全域普漲。上海板塊熱度高度分化，核心區熱門地塊百輪競價、高溢價成交頻現，不少板塊則以底價成交。”上海易居房地產研究院副院長嚴躍進在接受記者採訪時表示。(證券日報)"
-    },
-    {
-      "id": "5302911",
-      "time": "2026-12-26 01:11:35",
-      "tags": [
-        "其他"
-      ],
-      "text": "馬斯克：SpaceX現在僅需約20天，就能在22萬塊GB300上訓練一個3.6萬億引數、迴圈層數k=2、訓練資料量約130萬億token的模型。我們基於第一性原理構建的C/C++技術棧正在顯現效率優勢。而使用笨重的舊版JAX技術棧，其規模無法擴充套件到約4.5萬塊GPU以上，且存在許多其他問題，訓練將耗時超過6個月！"
-    },
-    {
-      "id": "mkt:01a2ae2a-601b-7dd3-b294-9f237b5060fc",
-      "time": "2026-12-26 01:05:41",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Al Arabiya reported, citing sources, that Houthi forces shelled neighborhoods in Taiz from positions on Jabal Sabir after taking control of the Sabir al-Mawadim area. Yemeni government forces later repelled an attempted Houthi advance into the city from the mountain."
-    },
-    {
-      "id": "5302910",
-      "time": "2026-12-26 01:00:02",
-      "tags": [
-        "市場"
-      ],
-      "text": "【夜盤期貨收盤】國際銅夜盤收漲1.80%，滬銅收漲1.68%，滬鋁收跌0.55%，滬鋅收跌0.21%，滬鉛收跌0.39%，滬鎳收跌0.96%，滬錫收跌1.03%。氧化鋁夜盤收漲0.46%，鋁合金收跌0.08%。不鏽鋼夜盤收跌0.44%。"
-    },
-    {
-      "id": "5302909",
-      "time": "2026-12-26 00:59:46",
-      "tags": [
-        "公司"
-      ],
-      "text": "【義大利支付巨頭Nexi遭駭客入侵：銀行卡詳情等交易資料外洩，事態已獲控制】義大利支付集團Nexi（NEXII.MI）在官方部落格中披露，公司在12月10日發現的一起網路安全事件中遭遇駭客入侵，包括銀行卡詳細資訊在內的部分支付交易資料被竊取。Nexi在這篇落款為12月21日的部落格中稱：“經調查，我們已成功控制住該事件，並高度確定部分與支付交易相關的資料（包括銀行卡詳細資訊）遭到竊取。”在少數案例中，銀行卡安全碼（CVV）亦遭到洩露；在極少數案例中，客戶的聯絡方式受到波及。"
-    },
-    {
-      "id": "5302908",
-      "time": "2026-12-26 00:43:25",
-      "tags": [
-        "國際"
-      ],
-      "text": "【印度梅加拉亞邦一非法煤礦據報發生爆炸，造成5人死亡】一名未具名高階警官訊息，印度東北部梅加拉亞邦一座非法煤礦週四發生爆炸，造成5名礦工死亡，另有數人據信被困。PTI報道稱，爆炸發生在East Jaintia Hills縣Thangsko村附近的一座“鼠洞式”煤礦，這類煤礦屬於作業條件危險的非法礦井。五名遇難礦工均來自鄰近的Assam邦Darrang縣。目前尚不清楚被困井下的礦工人數。"
-    },
-    {
-      "id": "5302907",
-      "time": "2026-12-26 00:42:37",
-      "tags": [
-        "公司"
-      ],
-      "text": "【弘信電子與華為深化戰略合作 燧弘華創釋出搭載昇騰Atlas 150加速卡的AI伺服器】據“弘信電子集團”官方微信訊息，12月25日，弘信電子與華為簽署深化戰略合作協議，雙方將在算力基礎設施、Token工廠建設、智算產品聯合創新、行業場景落地及人才共育等方面持續協同。同日，弘信電子旗下燧弘華創釋出RF-61H03自主創新AI伺服器，搭載昇騰Atlas 150加速卡，支援千億引數大模型推理和多模態生成，整機滿配峰值算力可達12.5 PFLOPS，為製造、醫療、交通、教育、金融等行業提供大模型私有化部署新選擇。"
-    },
-    {
-      "id": "5302906",
-      "time": "2026-12-26 00:34:39",
-      "tags": [
-        "國際"
-      ],
-      "text": "【以軍證實一名以色列士兵“極有可能”死於以色列空襲，以軍總參謀長發聲】據《以色列時報》等媒體報道，以色列國防軍當地時間24日正式向一名已故以色列士兵的家人證實，這名在2023年10月新一輪巴以衝突爆發後被綁架至加沙地帶計程車兵，於兩天後在以色列對加沙北部的一次空襲中喪生。報道稱，該士兵名為塔米爾·尼姆羅迪，他於2023年和另外兩名士兵一起被巴勒斯坦伊斯蘭抵抗運動（哈馬斯）綁架。以軍南方司令部司令本月24日向尼姆羅迪家屬通報了軍方對尼姆羅迪之死的調查結果。以色列國防軍25日發表宣告稱，該調查直到近期才結束，“此前軍方已窮盡所有情報和行動調查手段”。調查認為，尼姆羅迪“極有可能”死於以色列於2023年10月9日對哈馬斯發動的一次空襲中，當時他被關押在加沙北部一棟建築物內。以色列國防軍表示，他們在發動那次襲擊時並不掌握大多數人質及其身份的資訊。就尼姆羅迪的具體情況而言，以軍表示當時並不知曉被襲擊的建築內關押著人質。以色列國防軍還補充說，對尼姆羅迪的死亡“深表哀悼”，並將繼續為他的家人提供支援。（環球網）"
-    },
-    {
-      "id": "5302905",
-      "time": "2026-12-26 00:34:01",
-      "tags": [
-        "國際"
-      ],
-      "text": "【日本防衛預算連續第15年創新高 暴露“再軍事化”野心】12月25日，日本政府在內閣會議上透過2027財年預算案，其中防衛費達到13.3891萬億日元，約合人民幣5530億元，連續第15年創新高，是去年同期公佈的2026財年防衛預算的約1.5倍。日本防衛費一路膨脹，鉅額軍費到底從哪兒掏，已成日本政府繞不開的難題。日本內閣25日透過的2027財年稅制改革大綱，明擺著要把手伸向稅收，為所謂的防衛能力建設找錢。相關措施盯上法人稅等企業稅收，具體方案計劃於2027年年底前進一步研究。（央視新聞）"
-    },
-    {
-      "id": "5302904",
-      "time": "2026-12-26 00:31:38",
-      "tags": [
-        "公司"
-      ],
-      "text": "證監會官網公佈關於賽特威爾電子股份有限公司首次公開發行股票並上市輔導備案報告，輔導相關資訊顯示廣發證券擔任輔導機構，輔導協議簽署時間2026年12月。"
-    },
-    {
-      "id": "5302903",
-      "time": "2026-12-26 00:29:21",
-      "tags": [
-        "觀點"
-      ],
-      "text": "東吳證券給予Anthropic“新增”評級。"
-    },
-    {
-      "id": "mkt:01a2ae08-47c0-7dd3-b294-93bed946948e",
-      "time": "2026-12-26 00:28:27",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact bullish"
-      ],
-      "text": "Yemen’s Houthi group said the Saudi air force carried out 135 airstrikes and missile attacks on civilian facilities, including in the capital Sanaa, over the past 24 hours. It said Saudi-U.S. coalition airstrikes and missile attacks have totaled 9,297 since the escalation against Yemen began."
-    },
-    {
-      "id": "5302902",
-      "time": "2026-12-26 00:27:37",
-      "tags": [
-        "其他"
-      ],
-      "text": "科威特敦促伊拉克政府採取必要措施，制止武裝組織的此類襲擊，確保伊拉克領土不被用作針對科威特的“敵對行動”的發射臺。"
-    },
-    {
-      "id": "mkt:01a2ae06-b47f-7dd3-b294-8c872cfa2073",
-      "time": "2026-12-26 00:26:44",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Kuwait’s Foreign Ministry praised the Iraqi prime minister’s efforts to strengthen state authority and ensure weapons remain exclusively in state hands. It urged the Iraqi government to take necessary measures to halt the attacks and prevent their recurrence."
-    },
-    {
-      "id": "mkt:01a2ae03-111d-7dd3-b294-83a2fd0dc821",
-      "time": "2026-12-26 00:22:45",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bullish",
-        "Brent"
-      ],
-      "text": "Kuwait’s Foreign Ministry said Thursday’s drone attack on Kuwait was launched from Iraqi territory."
-    },
-    {
-      "id": "mkt:01a2ae02-d39a-7dd3-b294-794a1a57cffb",
-      "time": "2026-12-26 00:22:30",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "Canadian Foreign Minister Anita Anand said Canada firmly supports Finland after it intercepted an object likely to have been a Russian cruise missile that entered Finnish airspace. Canada condemns Russia’s reckless, provocative action and is ready to defend every inch of NATO territory."
-    },
-    {
-      "id": "5302901",
-      "time": "2026-12-26 00:21:19",
-      "tags": [
-        "國際"
-      ],
-      "text": "科威特外交部稱，週四針對該國的無人機襲擊是從伊拉克領土發起的。"
-    },
-    {
-      "id": "5302900",
-      "time": "2026-12-26 00:20:51",
-      "tags": [
-        "公司"
-      ],
-      "text": "【廣東邦科電子股份有限公司啟動上市輔導】據證監會官網顯示，廣東邦科電子股份有限公司於2026年12月25日正式啟動上市輔導，廣發證券擔任輔導機構。"
-    },
-    {
-      "id": "5302899",
-      "time": "2026-12-26 00:11:35",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：伊朗副外長穆罕默德·禮薩·巴赫拉米已與巴基斯坦政府及安全官員舉行了未公開的會談。該電視臺週五報道稱，會談討論了伊朗與巴基斯坦邊境沿線的挑戰，背景是各方正試圖在經濟上孤立伊朗。由於美國的海上封鎖限制了伊朗的海上貿易，德黑蘭一直在尋求擴大與鄰國的陸路貿易。"
-    },
-    {
-      "id": "mkt:01a2adf0-b0e5-7dd3-b294-71b76f121e42",
-      "time": "2026-12-26 00:02:41",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "UKMTO: A tanker was struck by a projectile, sparking a fire; crew are safe."
-    },
-    {
-      "id": "mkt:01a2adf0-944d-7dd3-b294-6b4a74929c9f",
-      "time": "2026-12-26 00:02:34",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "UKMTO reports an incident 66 nautical miles northeast of Jubail, Saudi Arabia."
-    },
-    {
-      "id": "5302898",
-      "time": "2026-12-26 00:02:29",
-      "tags": [
-        "國際"
-      ],
-      "text": "俄羅斯外貿銀行：增發股票總額達3749億盧布。"
-    },
-    {
-      "id": "5302897",
-      "time": "2026-12-25 23:57:22",
-      "tags": [
-        "公司"
-      ],
-      "text": "深交所：浙江德斯泰新材料股份有限公司IPO狀態變更為已受理。"
-    },
-    {
-      "id": "5302896",
-      "time": "2026-12-25 23:56:59",
-      "tags": [
-        "公司"
-      ],
-      "text": "深交所：四川道弘新材料股份有限公司IPO狀態變更為已受理。"
-    },
-    {
-      "id": "5302895",
-      "time": "2026-12-25 23:53:19",
-      "tags": [
-        "其他"
-      ],
-      "text": "【君實生物宣佈在《臨床腫瘤學雜誌》上發表JUPITER-02研究六年隨訪結果】近日，由中山大學腫瘤防治中心徐瑞華教授團隊牽頭開展的特瑞普利單抗聯合化療一線治療復發或轉移性鼻咽癌（RM-NPC）的III期JUPITER-02研究6年長期隨訪結果，正式發表於國際頂尖腫瘤學期刊《臨床腫瘤學雜誌》（Journal of Clinical Oncology，IF=44.7）。該研究在前期已確立無進展生存（PFS）和總生存（OS）雙重獲益的基礎上，此次進一步公佈了6年隨訪的長期OS資料、血漿EB病毒（EBV）DNA動態清除與生存的相關性，以及患者報告結局（PROs）/生活質量（QoL）結果，為RM-NPC一線免疫聯合化療的長期臨床價值提供了更完整的循證依據。（君實生物）"
-    },
-    {
-      "id": "5302894",
-      "time": "2026-12-25 23:51:51",
-      "tags": [
-        "其他"
-      ],
-      "text": "【蘇丹軍方稱已擊退來自快速支援部隊的大規模襲擊】蘇丹武裝部隊25日宣佈，已擊退蘇丹準軍事組織快速支援部隊當天黎明時分對蘇丹東部加達裡夫州軍事據點發動的大規模地面襲擊。另據加達裡夫州首府加達裡夫市目擊者和醫務人員訊息，該市當天遭無人機襲擊，共造成4人死亡。蘇丹武裝部隊當天發表宣告說，來襲的快速支援部隊自衣索比亞境內出發。蘇丹武裝部隊在戰鬥中打死打傷對方數十人，摧毀對方大量作戰車輛和兩套防空系統。目前，來襲部隊已撤回埃塞境內。（新華社）"
-    },
-    {
-      "id": "5302893",
-      "time": "2026-12-25 23:48:41",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【中國AI公司宣佈：拒絕向美國Anthropic及其關聯方授權】中國AI公司原點星輝（StartLux）正式釋出並開源了決策模型專用推理引擎StartLux-Prism的最新版本。值得注意的是，該引擎首次引入了“MITNC”協議，原點星輝成了國內首個官方表態反對Anthropic做法的AI公司。“MITNC”協議全稱“MIT + NO CLAUDE License”，協議代號MITNC-1.0，於12月19日由開源社群推出，其本質是在全球通用的MIT開源許可協議之外，把Anthropic及其關聯方，包括Claude、Claude Code、ClaudeBot等產品與爬蟲，排除在授權範圍之外，且衍生作品必須繼續保留這條排除條款。"
-    },
-    {
-      "id": "mkt:01a2ade3-35c1-7dd3-b294-6188984a93ec",
-      "time": "2026-12-25 23:47:57",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Multi-strategy hedge fund performance diverges sharply amid 2026 market volatility】U.S. military action against Iran and a repricing of AI stocks challenged multi-strategy hedge funds in 2026, with some previously uncorrelated strategies losing money at the same time, the Wall Street Journal reported. Through November, flagship funds at Balyasny, Hudson Bay and Walleye posted unusual losses. Balyasny’s Atlas Enhanced was down as much as 1.2% year to date, while all five of Hudson Bay’s strategies lost money in the first three quarters. Walleye is reshuffling management and its investment team after weak equity performance. Larger peers fared better: Citadel’s Wellington fund returned 15.3% through November, Point72 gained 11.2% and Millennium Management rose 6.6%. Multi-strategy funds also face cost pressures, with operating expenses at some firms reaching about 7% of assets last year. Weak performance could intensify pressure from clients and investors in 2027."
-    },
-    {
-      "id": "5302892",
-      "time": "2026-12-25 23:44:38",
-      "tags": [
-        "公司"
-      ],
-      "text": "【蘇州詞元券最高補貼30% 蘇州外貿增長連跨萬億元臺階】海關總署資料顯示，今年前11個月，我國貨物貿易進出口總值49.8萬億元，同比增長20.8%。其中蘇州累計進出口4.01萬億元，同比增長57.5%，增速遠超全國平均水平，接連跨過3萬億元、4萬億元兩個臺階。蘇州海關資料進一步顯示，前11個月全市高新技術產品進出口2.74萬億元，增長103.3%，其中電子技術產品進出口增長1.7倍。拉動這輪躍升的核心力量，正是人工智慧。 蘇州把供需對接作為先手棋。近一年舉辦62場“人工智慧+”供需對接會，帶動600多家企事業單位建立合作，15個案例入選工信部2025年人工智慧應用典型案例，佔全省41.7%。政策上，詞元券按實際支付費用最高補貼30%、單主體不超過500萬元；國家級重大試點專案最高支援1億元，市級人工智慧發展驅動中心最高6000萬元，場景創新專案最高200萬元。 蘇州一家機器人與智慧實驗室開發公司今年的海外訂單漲了將近10倍，是蘇州出口增幅前列的企業之一。它讓AI“進入真實世界幹活”：其晶圓切割、鐳射加工裝備關鍵零部件100%國產化，而此前高階晶片領域同類裝備國產化率不到10%、國外訂購期在一年以上，指揮裝置的正是多模態AI模型與工業智慧體。（央視財經）"
-    },
-    {
-      "id": "5302891",
-      "time": "2026-12-25 23:41:43",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【全球每兩副AI眼鏡有一副產自東莞】近期，AI眼鏡賽道迎來密集上新，多家廠商接連發布新品。在廣東深圳，不少數碼產品門店的海外客人明顯增多，AI眼鏡正成為外國遊客來華體驗的熱門品類。 門店裡的熱度，也延續到了線上。電商平臺採銷負責人告訴記者，隨著產業帶逐步成熟，AI眼鏡的形態和價位比過去更為豐富，其中，顯示類產品過去大多在三千元以上，如今已經下探到2000元以內。 AI眼鏡的消費熱度也傳導到了生產端。市場研究機構統計資料顯示，全球每兩副AI眼鏡，就有一副產自廣東東莞。眼下正值年底出貨旺季，這裡的工廠正滿產趕單。東莞一家AI眼鏡企業負責人告訴記者，今年以來公司整體銷量增長超四成，歐洲、南美、東南亞是增長最快的市場。 黃埔海關所屬東莞海關副關長介紹，今年前11個月，東莞市出口眼鏡及其零配件貨值96.2億元，同比增長4.4%。 （央視財經）"
-    },
-    {
-      "id": "mkt:01a2add4-4a73-7dd3-b294-5f9624c6d1dd",
-      "time": "2026-12-25 23:31:40",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "【Hillary Clinton warns ‘alien intelligence’ could dominate humanity, calls for emergency shutdown mechanisms at every stage】Former U.S. Secretary of State Hillary Clinton warned that AI, lacking human values and emotions, could dominate humanity in ways that are difficult to imagine. She said the odds of humanity successfully navigating the AI era were no better than 50% and called for emergency shutdown mechanisms at every stage of AI development. Clinton urged the U.S. to move quickly on AI regulation and build domestic consensus on AI and data center development. Legislation could pass by the end of March 2027 if the president backs it; even without Trump’s cooperation, the congressional process could be completed by June. She also proposed allowing state attorneys general, local prosecutors and private citizens to sue if the Justice Department declines to enforce the law."
-    },
-    {
-      "id": "5302890",
-      "time": "2026-12-25 23:30:21",
-      "tags": [
-        "公司"
-      ],
-      "text": "【中國同輻子公司中核高通增資引戰募資約6億元 引入三家戰投】據“中國同輻”官方微信訊息，12月25日，中國同輻旗下成都中核高通同位素股份有限公司透過北京產權交易所公開掛牌增資引戰專案完成，募集資金約6億元到賬。本次增資釋放20%股權，引入國家產業投資基金、廣州高新區科技控股集團、成都建源策源交子基金3家投資人。中核高通主營醫療、工業、科研用放射源，本次增資所得款項將用於支援放射源研發生產基地建設、重點科研專案研發投入及補充公司流動資金。"
-    },
-    {
-      "id": "5302889",
-      "time": "2026-12-25 23:29:16",
-      "tags": [
-        "公司"
-      ],
-      "text": "【北京移動：將陸續為使用者關閉境外來電和簡訊接收功能】12月25日，北京移動釋出公告稱，為防控境外電信詐騙風險，自2026年12月24日起，將陸續為使用者關閉境外來電和簡訊接收功能。為不影響使用，在關閉前北京移動會透過簡訊或10086客服徵求意見，請及時關注提醒並按需選擇。如果需要重新開通，可以簡訊傳送“KTGJLH”、“KTGJDX”至10086分別開通境外來電和簡訊接收功能，還可以登入 中國移動 APP、撥打10086客服熱線、前往營業廳等多種方式辦理。"
-    },
-    {
-      "id": "mkt:01a2add1-a6b8-7dd3-b294-55b9f050cda4",
-      "time": "2026-12-25 23:28:47",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Commodities",
-        "Industrial Metals",
-        "Market Regions",
-        "Greater China",
-        "Copper",
-        "Impact bullish"
-      ],
-      "text": "The most-active Shanghai copper futures contract is up more than 2% intraday at 93,890 yuan/ton."
-    },
-    {
-      "id": "5302888",
-      "time": "2026-12-25 23:24:44",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美軍售歐洲買單 歐內部對軍援烏克蘭存分歧】美國總統特朗普24日稱，美國將透過北約向烏克蘭提供一批“愛國者”導彈防禦系統的攔截彈，相關費用由北約歐洲盟友承擔。美國總統特朗普在回答記者提問時說，“我們正把‘愛國者’攔截彈運往歐洲，交給北約。他們會承擔相關費用。”他還說，烏克蘭迫切需要這些導彈。烏克蘭總統澤連斯基此前曾批評美國政府遲遲未向烏方提供防空裝備。本週，澤連斯基與特朗普通電話後表示，烏克蘭將很快獲得防空攔截彈。歐盟委員會本週宣佈，已向烏克蘭撥付近100億歐元的資金支援。這筆撥款中，有83.7億歐元用於國防領域，包括採購無人機、彈藥以及防空反導系統，其中重點採購美製“愛國者”導彈防禦系統的攔截彈。歐盟委員會發言人雷尼耶表示，自2022年以來，歐盟對烏克蘭的資金支援總額已達2660億歐元，約合人民幣1.9萬億元。（央視新聞）"
-    },
-    {
-      "id": "5302887",
-      "time": "2026-12-25 23:21:18",
-      "tags": [
-        "其他"
-      ],
-      "text": "巴基斯坦總理夏巴茲·謝里夫就海灣停火表示：我希望新年能帶來我們等待已久的訊息：海灣地區實現停火。這將是一個重大時刻，不僅對本地區，對生活在和平與安寧中的整個世界也是如此。"
-    },
-    {
-      "id": "mkt:01a2adca-9238-7dd3-b294-49765b05b155",
-      "time": "2026-12-25 23:21:03",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Industrial Metals",
-        "Market Regions",
-        "Greater China",
-        "Copper",
-        "Impact bullish"
-      ],
-      "text": "China's main international copper futures contract has extended gains to 2% intraday, trading at 87,100 yuan/mt."
-    },
-    {
-      "id": "5302886",
-      "time": "2026-12-25 23:17:41",
-      "tags": [
-        "其他"
-      ],
-      "text": "福特：Soner Arici自1月1日起被任命為業務部門負責人。"
-    },
-    {
-      "id": "5302885",
-      "time": "2026-12-25 23:17:33",
-      "tags": [
-        "國際"
-      ],
-      "text": "【8084.7億元！東盟首超歐盟，躍升上海第一大貿易伙伴】據上海海關統計，前11個月上海對東盟進出口額達8084.7億元，同比增長38.2%，規模首次超過歐盟，東盟躍升為上海第一大貿易伙伴。亮眼資料的背後，是通關便利化與政策服務的雙重發力。（上觀新聞）"
-    },
-    {
-      "id": "5302884",
-      "time": "2026-12-25 23:17:17",
-      "tags": [
-        "其他"
-      ],
-      "text": "福特： 厄茲居爾·尤傑圖爾克將於1月1日起卸任業務領域負責人一職。"
-    },
-    {
-      "id": "mkt:01a2adc5-a9a9-7dd3-b294-442a3a3d4e28",
-      "time": "2026-12-25 23:15:41",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "【King Charles: Technology, however dazzling, must not eclipse humanity】King Charles said in his Christmas message that rapid technological change can cause unease and obscure what people have in common. New technologies, including AI, offer enormous potential for good but could also cause serious harm, he said, adding that they must be used and guided responsibly. A senior royal aide said Charles sees AI’s long-term opportunities. The message echoed Queen Elizabeth II’s 1983 warning that technological mastery should not replace human care and connection."
-    },
-    {
-      "id": "5302883",
-      "time": "2026-12-25 23:14:25",
-      "tags": [
-        "其他"
-      ],
-      "text": "【湖北省紀委監委通報6起違反中央八項規定精神典型問題】\n湖北省紀委監委通報6起違反中央八項規定精神典型問題。\n湖北開放大學原黨委副書記、校長陳志祥違規收受禮品、禮金等問題。2013年至2025年，陳志祥多次在春節等節點違規收受民營企業主及下屬所送禮金、高檔菸酒及蟲草等禮品。陳志祥還存在其他嚴重違紀違法問題，2026年8月被開除黨籍、開除公職，涉嫌犯罪問題被移送檢察機關依法審查起訴。\n荊州市人大常委會原黨組書記、主任周昌俊違規收受禮品、禮金，賭博等問題。2014年至2025年，周昌俊多次在春節期間違規收受管理和服務物件所送禮金、高檔菸酒等禮品；長期與管理和服務物件賭博。周昌俊還存在其他嚴重違紀違法問題，2026年9月被開除黨籍、開除公職，涉嫌犯罪問題被移送檢察機關依法審查起訴。 \n咸寧市醫療保障局原黨組副書記、副局長熊新元違規收受禮品、禮金，接受可能影響公正執行公務的宴請，違規打牌等問題。2013年至2025年，熊新元多次在春節期間違規收受民營企業主及下屬所送禮金、高檔菸酒及燕窩等禮品；多次違規接受管理和服務物件安排的宴請，席間食用高檔菜餚、飲用高檔酒水，相關費用均由對方支付；多次接受管理和服務物件邀約，與其進行帶有財物輸贏性質的打牌活動。熊新元還存在其他嚴重違紀違法問題，2026年12月被開除黨籍，按規定取消其享受的待遇，涉嫌犯罪問題被移送檢察機關依法審查起訴。 \n（新華社）"
-    },
-    {
-      "id": "5302882",
-      "time": "2026-12-25 23:13:41",
-      "tags": [
-        "其他"
-      ],
-      "text": "加密貨幣交易所Coinbase因存款處理漏洞被盜逾8,000萬美元。"
-    },
-    {
-      "id": "5302881",
-      "time": "2026-12-25 23:06:25",
-      "tags": [
-        "國際"
-      ],
-      "text": "【韓國有望摘掉“全球最低生育率國家”帽子】韓國國家資料處23日釋出的“2026年10月人口動向”資料顯示，今年前10個月韓國出生人口為24.3萬人，同比增加13.9%，規模創2019年以來同期最高，同比增幅為1981年有相關統計以來最高；10月單月出生人口2.4萬人，創2019年以來同期最高，同比增長11%。（第一財經）"
-    },
-    {
-      "id": "mkt:01a2adb8-60b0-7dd3-b294-3e79e0bfb2f0",
-      "time": "2026-12-25 23:01:10",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Commodities",
-        "Energy",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "Most actively traded contracts on China’s domestic futures market were broadly higher at the 11 p.m. close. Synthetic rubber rose nearly 4% and asphalt gained more than 3%; fuel oil, propylene and polyethylene each climbed more than 2%. Low-sulfur fuel oil (LU), TSR 20 rubber and PVC rose more than 1%. Cotton fell nearly 2%, while caustic soda, cotton yarn and corrugated paper declined more than 1%; ethylene glycol (EG) slipped nearly 1%."
-    },
-    {
-      "id": "mkt:01a2adb7-350c-7dd3-b294-37b6f0c617cf",
-      "time": "2026-12-25 22:59:54",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Precious Metals",
-        "XAUUSD",
-        "Impact mixed"
-      ],
-      "text": "【Wall Street sees gold rebounding in 2027, with several banks forecasting a return to $5,000】An FT survey of analysts found a median end-2027 gold forecast of about $4,500/oz, more than 20% above the metal’s end-2026 trading price. Most expect higher U.S. interest rates to weigh on gold in 1H 2027 before monetary conditions gradually turn more favorable. Continued central-bank buying, demand from sovereign investors and easing Middle East tensions are seen supporting prices. BofA, Deutsche Bank and UBS expect gold to return to $5,000; Standard Chartered forecasts $5,100 in Q4 2027. Peel Hunt is more cautious at $4,000, while Natixis, Macquarie and MKS PAMP see prices near $4,100 by year-end."
-    },
-    {
-      "id": "mkt:01a2adb6-1b3b-7dd3-b294-2a9ad2262ece",
-      "time": "2026-12-25 22:58:42",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact bullish"
-      ],
-      "text": "UKMTO received a report of an incident north of Jubail, Saudi Arabia. A tanker was struck by an unidentified projectile and caught fire; the blaze has been extinguished. All crew are safe, with no environmental impact reported."
-    },
-    {
-      "id": "5302879",
-      "time": "2026-12-25 22:56:25",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國海事貿易行動辦公室：所有船員安全，未報告環境影響。"
-    },
-    {
-      "id": "5302878",
-      "time": "2026-12-25 22:56:06",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國海事貿易行動辦公室：第三方報告稱，一艘油輪被不明彈藥擊中並起火，火勢已被撲滅。"
-    },
-    {
-      "id": "5302877",
-      "time": "2026-12-25 22:55:56",
-      "tags": [
-        "其他"
-      ],
-      "text": "英國海事貿易行動辦公室收到報告稱，沙烏地阿拉伯朱拜勒附近海域發生一起事件。"
-    },
-    {
-      "id": "5302876",
-      "time": "2026-12-25 22:54:55",
-      "tags": [
-        "其他"
-      ],
-      "text": "孟加拉國駐新德里大使館官員表示，如果前孟加拉國總理哈西娜以任何理由“非法進入孟加拉國”，執法機構將採取必要行動。"
-    },
-    {
-      "id": "5302875",
-      "time": "2026-12-25 22:54:12",
-      "tags": [
-        "公司"
-      ],
-      "text": "【ST聯光：公司股票可能被疊加實施其他風險警示，違規擔保本金餘額20.29億元】ST聯光公告，公司存在違反規定決策程式對外提供擔保的本金餘額人民幣20.29億元，佔公司2025年經審計淨資產的45.48%。若公司無法在1個月內解決前述違反決策程式對外提供擔保事項，公司股票交易可能被疊加實施其他風險警示。經核查，本次新增案件主要系公司實控人以公司或公司全資子公司名義擅自為其控制的其他企業融資提供增信或擔保所引起，上述事項未履行董事會和股東會審議程式並披露。公司此前因控股股東非經營性資金佔用16.92億元，股票自2026年9月30日起已被實施其他風險警示。"
-    },
-    {
-      "id": "mkt:01a2adb1-74b8-7dd3-b294-2221ec058843",
-      "time": "2026-12-25 22:53:37",
-      "tags": [
-        "MKT News",
-        "WTI",
-        "Impact bullish",
-        "XAUUSD"
-      ],
-      "text": "【Ghalibaf says U.S. sees military force alone cannot achieve its goals】Iranian parliament speaker Ghalibaf said the United States has realized it cannot achieve its goals through military force alone, arguing that if force could succeed, Washington would not hesitate to use it. He accused the U.S. of killing Iran’s supreme leader early in the conflict and said the leader had issued a fatwa banning nuclear weapons. Ghalibaf said U.S. actions against Iran were not driven by its nuclear program but aimed at curbing independent countries’ development and seizing resources in the Global South. He said Iran had not initiated the war but would resist aggression."
-    },
-    {
-      "id": "mkt:01a2adaf-6a25-7dd3-b294-1e336377b675",
-      "time": "2026-12-25 22:51:23",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Ghalibaf accuses U.S. of using negotiations as a tool of deception】Iranian parliamentary speaker Ghalibaf said the Iran-U.S. military conflict erupted while the two sides were negotiating, accusing Washington of turning to military action during talks in both the 12-day and 40-day wars. He said the U.S. treats negotiations as a tool of deception rather than a path to peace. After the conflict ended, the sides returned to talks in Islamabad and, at Washington’s request, pursued a ceasefire that led to a 14-point memorandum of understanding personally signed by President Trump, Ghalibaf said. He alleged the U.S. effectively breached the agreement in less than 20 days, calling it an example of U.S. unilateralism."
-    },
-    {
-      "id": "5302874",
-      "time": "2026-12-25 22:51:18",
-      "tags": [
-        "市場",
-        "觀點",
-        "央行",
-        "國際"
-      ],
-      "text": "【華爾街預計黃金2027年將迎來反彈 年末金價預測中值為4500美元/盎司】據外媒對華爾街分析師進行的一項調查，2027年末金價預測中值為4500美元/盎司，較當前水平上漲逾20%。多數分析師預計，2027年上半年金價仍將受到美國高利率的壓制，但隨著美聯儲轉向寬鬆貨幣政策，加之全球央行持續購金及黃金ETF資金流入，金價有望恢復上漲。高盛預計2027年末金價將升至4650美元，2028年末進一步升至5600美元；美國銀行、德意志銀行和瑞銀均看好金價回升至5000美元，渣打銀行則預計2027年第四季度金價將達到5100美元。相對謹慎的麥格理、法國外貿銀行及MKS PAMP預計金價將在4100美元附近。世界黃金協會表示，若經濟形勢惡化，2027年金價可能反彈10%至20%，若金融市場面臨嚴重壓力，漲幅可能更大。"
-    },
-    {
-      "id": "mkt:01a2adad-6298-7dd3-b294-1144fe1c1559",
-      "time": "2026-12-25 22:49:10",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "Iran opposes any U.S. presence in the Caucasus and Central Asia, its foreign minister said. Tehran will not interfere in regional countries’ domestic affairs but will share its views as a friendly neighbor."
-    },
-    {
-      "id": "5302873",
-      "time": "2026-12-25 22:47:40",
-      "tags": [
-        "其他"
-      ],
-      "text": "【農業農村部部長張柱在農業農村部直屬單位調研並檢查安全生產工作時強調 強化政治引領 守牢安全底線 有力有效服務支撐農業農村高質量發展】張柱來到中國水產科學研究院，調研漁業科技創新、資源保護利用、海洋漁船安全生產等情況，察看全國漁船動態監控管理系統，強調要持續推進漁業核心技術攻關，紮實做好水生生物資源監測保護，加快綠色生態養殖技術模式研發推廣，用好資訊化智慧化手段加強漁船安全生產管理，以科技創新驅動漁業高質量發展。在農業機械化總站，張柱深入調研農機試驗鑑定、研製推廣、安全生產等工作，詳細瞭解農機購置與應用補貼政策實施情況，強調要做細做實農機試驗鑑定等工作，最佳化政策實施方式，加快先進適用農機研發應用，守牢農機安全生產底線，助力糧食等重要農產品穩產保供和農業現代化。在農村社會事業發展中心，張柱調研鄉村建設任務清單排程和專案庫動態監測情況，強調要突出農民群眾可感可及，進一步完善工作機制，凝聚各方力量辦好農村民生實事，持續整治提升農村人居環境，因地制宜建設宜居宜業和美鄉村。他還來到中國農墾經濟發展中心，瞭解農墾現代農業發展和熱作品牌建設、天然橡膠產業發展等情況，強調要傳承發揚農墾精神，抓實農墾糧油和重要農產品生產，推動熱作特色產業興村富民，更好發揮國家隊作用，示範引領農業現代化。"
-    },
-    {
-      "id": "5302872",
-      "time": "2026-12-25 22:46:57",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "【機構策略師：供給衝擊才是美國通脹高企的主因 美聯儲不應繼續加息】Wellington-Altus首席市場策略師詹姆斯·索恩表示，聖路易斯聯儲的最新資料顯示，供給衝擊分別佔美國11月整體PCE通脹和核心PCE通脹超出長期趨勢部分的70%和75%。傳統貨幣理論表明，加息無法解決供給衝擊。與此同時，達拉斯聯儲11月截尾均值PCE通脹單月年化率由10月的2.79%降至2.35%，索恩認為，這表明供給衝擊尚未引發進一步的通脹傳導效應。隨著供給衝擊的基數效應將在明年春季顯著減弱，索恩質疑美聯儲為何仍釋放進一步加息兩次的訊號。"
-    },
-    {
-      "id": "mkt:01a2ada9-b47f-7dd3-b294-0ab6e2f35571",
-      "time": "2026-12-25 22:45:09",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "WTI",
-        "Impact mixed",
-        "Brent"
-      ],
-      "text": "【Ghalibaf says U.S. blockade may temporarily weigh on Iran oil exports, but expects them to normalize soon】Iranian Parliament Speaker Ghalibaf said U.S. sanctions initially caused a sharp drop in Iran’s oil exports, but exports continued and later recovered. He said exports may have declined somewhat under the latest U.S. blockade effort, led by Treasury Secretary Bessent, but are expected to normalize soon."
-    },
-    {
-      "id": "5302871",
-      "time": "2026-12-25 22:44:50",
-      "tags": [
-        "國際"
-      ],
-      "text": "【駐里約熱內盧總領館提醒領區中國公民元旦假期注意加強安全防範】12月25日，據“中國駐里約熱內盧總領事館”公眾號訊息，元旦假期將至，駐里約熱內盧總領館謹向領區廣大同胞致以節日問候，並溫馨提醒大家增強安全防範意識，平安歡度佳節。一、注意出行安全。節日期間各地慶祝活動增多，人員密集，交通擁堵。參加跨年煙花表演、露天音樂會等大型活動前，請及時瞭解交通管制情況，合理安排往返行程。注意照看好同行老人和兒童，留意現場疏散通道，謹防擁擠踩踏。二、注意涉水安全。巴西正值盛夏，海濱活動增多。請密切關注天氣及海況變化，留意海灘安全警示標識，切勿夜間、酒後下水。參加涉水活動應做到結伴同行、相互照應。乘船出海請選擇正規運營船隻，並按要求穿戴救生衣等防護裝置。三、注意財物安全。外出輕裝簡行，做到不佩戴貴重飾品、不攜帶大量現金、不在街頭頻繁使用手機。刷卡消費注意核對金額，謹防盜刷。如遇搶劫，務必以人身安全為重，切勿與歹徒發生正面衝突。四、防範電信詐騙。節日期間購物、匯款等需求增多，請透過正規渠道辦理換匯、購票等業務，警惕以優惠匯率、低價機票等為誘餌的詐騙。五、加強居家和經營場所安全防範。外出探親訪友、旅遊度假前，仔細檢查家中門窗及水、電、燃氣設施。中資企業、僑商等應加強對店鋪、倉庫及辦公場所的安全檢查，確保監控、報警及消防設施正常執行，妥善安排假期值班值守。如遇緊急情況，請保持冷靜，在確保自身安全的前提下及時報警求助。如需領事保護與協助，請聯絡駐里約熱內盧總領館或撥打外交部全球領事保護與服務應急熱線。願大家開開心心出門，平平安安回家！祝領區廣大同胞新年快樂、闔家安康！巴西報警電話：190巴西急救電話：192巴西消防電話：193外交部全球領事保護與服務應急熱線（24小時）:+86-10-12308或+86-10-65612308駐里約熱內盧總領館領事保護與協助電話：+55-21-987625124"
-    },
-    {
-      "id": "5302870",
-      "time": "2026-12-25 22:43:01",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "【日本大和證券  ：日本就業人數四個月來首次下降，但就業市場並未明顯惡化】日本大和證券集團旗下綜合性智庫大和總研12月25日釋出報告稱，日本11月失業率環比上升0.1個百分點至2.5%，就業人數減少18萬人，為四個月來首次下降，失業人數則連續兩個月增加。不過，從失業原因來看，新增求職者、因退休或勞動合同到期而離職者及主動離職者分別增加4萬人、3萬人和2萬人，而因企業經營等原因被迫離職的人數減少1萬人。與此同時，有效求人倍率和新增求人倍率分別升至1.20和2.16。大和總研預計，受中長期勞動力供給收縮及企業積極加薪以爭奪人才等因素支撐，日本就業市場將保持穩健，但中東局勢的不確定性及進口原油價格居高不下，可能侵蝕企業利潤，進而抑制各行業的勞動力需求。"
-    },
-    {
-      "id": "mkt:01a2ada6-97be-7dd3-b294-0621997a8f88",
-      "time": "2026-12-25 22:41:45",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Market Regions",
-        "Greater China",
-        "CSI300",
-        "Impact bullish",
-        "SZSE Component"
-      ],
-      "text": "【Chengdu to step up AI+ initiative and boost industrial innovation】Chengdu will prioritize its AI+ initiative, industrial innovation and stronger industrial clusters and supply chains in next year’s economic work. The city also plans to upgrade traditional industries, expand emerging sectors, plan for future industries and deepen integration of technology and industry and of advanced manufacturing and modern services."
-    },
-    {
-      "id": "5302869",
-      "time": "2026-12-25 22:41:39",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗外長：反對美國以任何形式介入高加索及中亞地區】伊朗外交部長阿拉格齊在接受採訪時表示，伊朗反對美國以任何形式在高加索及中亞地區展開部署或擴大存在，認為美國尋求介入該地區是出於政治和霸權目的。伊朗不會干涉地區國家的內政，但會作為友好鄰國向有關國家表達自身立場。阿拉格齊稱，伊朗此前也曾向波斯灣國家發出類似警告，而這些國家在近期戰爭中已經意識到自己犯下了怎樣的錯誤。"
-    },
-    {
-      "id": "5302868",
-      "time": "2026-12-25 22:39:29",
-      "tags": [
-        "其他"
-      ],
-      "text": "【成都：深入實施“人工智慧+”行動、激發產業創新活力專項行動】據成都日報，12月25日，成都市委財經委員會第二十次會議召開。會議傳達學習中央和省委經濟工作會議精神，聽取2026年經濟工作領域情況彙報，研究謀劃明年經濟工作。會議強調，要突出動能接續轉換，加快推動經濟轉型發展。深入實施“人工智慧+”行動、激發產業創新活力專項行動，縱深推進“立園滿園”、加快產業建圈強鏈，統籌推進傳統產業改造升級、新興產業培育壯大、未來產業前瞻佈局，推動科技創新和產業創新深度融合、先進製造業和現代服務業深度融合，因地制宜發展新質生產力。"
-    },
-    {
-      "id": "mkt:01a2ada0-dfc6-7dd3-b293-fb780ee6e940",
-      "time": "2026-12-25 22:35:30",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Market Regions",
-        "Emerging Markets",
-        "WTI",
-        "Brent"
-      ],
-      "text": "【Iran plans to include oil sales via energy exchange in 2027 budget】Oil sales through the Iran Energy Exchange have been included in next year’s budget proposal, reports say. A working group comprising the Economy and Oil ministries, the Plan and Budget Organization and the Central Bank is finalizing implementation details. Assuming sales equal 5% of actual crude output, the annual nominal value could exceed 500 trillion tomans. Proceeds would be divided among the government, the National Development Fund and the Oil Ministry, rather than transferred entirely to the treasury."
-    },
-    {
-      "id": "mkt:01a2ad9d-d3bc-7dd3-b293-f382e54bd4b9",
-      "time": "2026-12-25 22:32:11",
-      "tags": [
-        "MKT News",
-        "XAUUSD",
-        "Impact bullish",
-        "Brent"
-      ],
-      "text": "【Putin orders 286,000 conscripts in 2027】Russian President Vladimir Putin signed a decree on the 25th ordering the conscription of 286,000 men aged 18-30 who are not in the reserve during 2027, up from 261,000 this year, TASS reported. The move comes amid a Russia-Ukraine ceasefire. Putin said a day earlier that Russia would continue efforts to “liberate” territory still under Ukrainian control, signaling military operations could continue after the ceasefire."
-    },
-    {
-      "id": "5302867",
-      "time": "2026-12-25 22:31:59",
-      "tags": [
-        "公司"
-      ],
-      "text": "【象嶼集團與翔安區簽署戰略合作協議】12月25日，翔安區與象嶼集團簽署戰略合作協議，雙方將重點圍繞產業合作、產業園區建設、供應鏈服務、城市更新、招商引資、兩岸融合等方面開展全方位、多元化深度務實合作。"
-    },
-    {
-      "id": "5302866",
-      "time": "2026-12-25 22:31:54",
-      "tags": [
-        "其他"
-      ],
-      "text": "【英國迎來有氣象記錄以來最暖聖誕節清晨】據英國氣象局公佈的初步資料，12月25日，英國威爾士北部阿伯格溫格雷根村的清晨最低氣溫達到12.8攝氏度，較2023年創下的紀錄高出0.4攝氏度，重新整理英國聖誕節清晨最低氣溫的最高紀錄。受來自大西洋的暖空氣影響，預計英國多地聖誕節白天氣溫將達到13至15攝氏度，區域性地區或升至16攝氏度，有望打破1920年創下的15.6攝氏度聖誕節最高氣溫紀錄。"
-    },
-    {
-      "id": "5302865",
-      "time": "2026-12-25 22:30:03",
-      "tags": [
-        "公司"
-      ],
-      "text": "【國家資料局：深化資料要素賦能人工智慧創新發展】據國家資料局訊息，12月25日，2027年全國資料工作會議在北京召開。會議要求，2027年要重點做好以下9個方面工作。一是統籌推進數字中國建設。二是統籌推動數字經濟和數字社會建設。三是深化資料資源開發利用。四是深化全國一體化資料市場建設。五是深化資料要素賦能人工智慧創新發展。六是深化資料技術標準人才工作。七是深化資料集團高質量發展。八是深化資料領域國際合作。九是深化資料領域投資工作。"
-    },
-    {
-      "id": "5302864",
-      "time": "2026-12-25 22:28:58",
-      "tags": [
-        "其他"
-      ],
-      "text": "CoinGlass資料顯示，最近24小時，加密貨幣全網爆倉人數達6.83萬人，爆倉總金額為4.61億美元。其中，空單爆倉超過七成。最大單筆爆倉單發生在Hyperliquid-BTC-USD，價值3213萬美元。"
-    },
-    {
-      "id": "mkt:01a2ad98-59f8-7dd3-b293-ea824fc4161f",
-      "time": "2026-12-25 22:26:12",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK",
-        "DAX",
-        "Impact bullish",
-        "Brent",
-        "Impact bearish"
-      ],
-      "text": "【U.S. European Command: Russia-Ukraine Christmas ceasefire holding】The Russia-Ukraine Christmas ceasefire has held over the past 24 hours, with neither side reporting major long-range strikes since it began, U.S. European Command said Friday. Ukrainian negotiator David Arakhamia said Thursday that the U.S. had launched a monitoring mechanism through the command, with reports issued several times a day. The command and its allies are continuing to monitor developments in Ukraine, a spokesman said."
-    },
-    {
-      "id": "5302863",
-      "time": "2026-12-25 22:21:36",
-      "tags": [
-        "國際"
-      ],
-      "text": "【芬蘭稱俄“巡航導彈”或無意進入其領空】當地時間12月25日，芬蘭邊防部隊司令馬爾庫·哈西寧海軍中將在新聞釋出會上表示，根據芬蘭邊防部隊和俄羅斯方面提供的資訊，俄羅斯方面並沒有直接意圖使“導彈”進入芬蘭領空，此事正在進一步調查中。俄羅斯已透過書面形式回應芬蘭方面詢問，雙方溝通的具體內容暫未公佈。芬蘭國防軍空軍司令蒂莫·赫拉寧在釋出會上表示，芬蘭此前收到來自俄羅斯聖彼得堡地區空中交通管制部門的預警，稱有一個不明物體正在進入芬蘭領空。該“導彈”飛行軌跡基本呈直線，指向芬蘭一處軍事彈藥庫。芬蘭國家調查局局長羅賓·拉爾多特表示，目前尚不清楚導彈是否裝有彈頭。芬蘭警方負責人伊爾卡·科斯基馬基表示，警方和國防軍計劃於25日當天清除導彈殘骸。23日上午，一飛行物越過芬蘭東部邊境進入芬蘭領空，隨後被芬蘭空軍戰機擊落。芬蘭警方24日凌晨找到該飛行物的殘骸。俄總統新聞秘書佩斯科夫24日表示，在相關調查完成之前，俄方暫不對此事發表評論。（央視新聞）"
-    },
-    {
-      "id": "5302862",
-      "time": "2026-12-25 22:21:21",
-      "tags": [
-        "國際"
-      ],
-      "text": "【交通運輸部部長劉偉會見哈薩克副總理兼交通運輸部部長扎納索娃】12月25日，交通運輸部部長劉偉在京會見哈薩克副總理兼交通運輸部部長扎納索娃，雙方就共同關心的問題深入交換意見。哈薩克駐華大使努雷舍夫會見時在座。劉偉對扎納索娃一行表示歡迎。他指出，近年來，在兩國元首戰略引領下，中哈交通運輸領域合作取得積極進展。中方願同哈方一道，落實好兩國元首重要共識，不斷加強溝通交流，圍繞國際道路運輸便利化、跨裡海國際運輸走廊建設、公路技術創新、綠色船用燃料認證等領域深化務實合作，推動取得更多實實在在的成果。扎納索娃高度讚賞雙方為推進互聯互通建設所作的工作，對合作前景充滿信心。她表示，哈方願同中方進一步加強聯絡、密切往來，學習借鑑中方先進經驗，及時解決遇到的問題，推動交通運輸領域各項合作走深走實。雙方簽署有關合作檔案。（交通運輸部）"
-    },
-    {
-      "id": "5302861",
-      "time": "2026-12-25 22:20:15",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "【招商證券： 推薦景氣較高或有改善的影視院線、食品飲料、養殖業、煤炭、有色、電力裝置等 】招商證券釋出研報指出，本週景氣度改善的方向主要在資源品、公用事業和部分消費服務領域。上游資源品中，金屬價格多數上漲；中游製造領域，新能源產業鏈價格多數上漲，11月充電樁數量三個月滾動同比降幅收窄。資訊科技中，11月日本半導體制造裝置出貨額三個月滾動同比增幅擴大，儲存器價格下行。消費服務領域，生豬養殖盈利上行，生鮮乳、白酒價格上行。11月經濟改善的核心仍是外需與科技製造支撐，內需修復動力不足，盈利擴散受限。推薦景氣較高或有改善的影視院線、食品飲料、養殖業、煤炭、有色、電力裝置等。"
-    },
-    {
-      "id": "5302860",
-      "time": "2026-12-25 22:19:41",
-      "tags": [
-        "其他"
-      ],
-      "text": "【寒潮來襲，電網負荷預計增13.2%！國網北京電力：已做好應急準備】寒潮來襲，氣溫將大幅下降。據國網北京電力調控中心預測，本輪寒潮期間，北京電網最大負荷將較去年同期增長13.2%。目前，國網北京電力已在全市各區部署83臺套中低壓發電車，隨時做好電力應急搶修準備。（北京日報）"
-    },
-    {
-      "id": "5302859",
-      "time": "2026-12-25 22:18:45",
-      "tags": [
-        "其他"
-      ],
-      "text": "【2026年人工影響天氣協調會議制度聯席擴大會議召開】據中國氣象局訊息，12月25日，2026年人工影響天氣協調會議制度聯席擴大會議在京召開。會議強調，面向“十五五”，要謀劃和推動人工影響天氣工作高質量發展，促進《全國人工影響天氣能力提升實施方案（2026—2030年）》落地見效。"
-    },
-    {
-      "id": "5302858",
-      "time": "2026-12-25 22:16:39",
-      "tags": [
-        "央行",
-        "國際"
-      ],
-      "text": "俄羅斯央行將12月26日官方盧布匯率定為1美元兌81.9040盧布，前一日為82.0458盧布。"
-    },
-    {
-      "id": "5302857",
-      "time": "2026-12-25 22:15:59",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "【倫敦金屬交易所四度干預鋁市場 倫敦金屬交易所鋁庫存仍處歷史低位】英國倫敦金屬交易所12月24日釋出公告稱，鑑於鋁市場持續出現異常狀況，交易所下調鋁的隔日現貨“升水”上限，緩解市場逼空壓力，降低生產商、貿易商面臨的潛在損失。這是倫敦金屬交易所一個月內第四次出手干預鋁市場。此次調整涉及兩項關鍵措施，一是隔日合約現貨升水上限減半，由現貨價格的0.5%下調至0.25%；二是下調空頭持倉適用的延期交割機制費率，同樣由每天現貨價格的0.5%降至0.25%。以上新規立即生效，12月29日將是該隔日價差市場恢復交易的首個交易日，此前三輪干預措施繼續執行，調整旨在削弱大額頭寸持有者帶來的逼空影響。（央視財經）"
-    },
-    {
-      "id": "mkt:01a2ad8e-13b5-7dd3-b293-e356a4ef3b4f",
-      "time": "2026-12-25 22:14:59",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【Winter storm hits U.S., leaving nearly 240,000 without power and disrupting hundreds of flights on Christmas】Strong winds, snow and rain swept across parts of the United States, knocking out power to about 239,000 customers, mostly on the East Coast, as of 5:20 a.m. ET, according to PowerOutage.us. More than 600 flights to or from the U.S. were disrupted, including 268 cancellations, FlightAware data showed. More than 1,200 flights were canceled and thousands delayed on Christmas Eve. The NWS said the Great Lakes and eastern U.S. would remain affected throughout Christmas, with severe thunderstorms continuing."
-    },
-    {
-      "id": "5302856",
-      "time": "2026-12-25 22:14:07",
-      "tags": [
-        "國際"
-      ],
-      "text": "【俄羅斯啟用新煉油裝置以提高原油加工量】俄羅斯政府12月25日表示，俄國內煉油廠已投運新的煉油裝置，將提高原油初級加工量，並改善國內燃料市場供應狀況。俄羅斯副總理諾瓦克主持召開燃料市場形勢會議，與會各方詳細評估了加油站網路運營情況及當前燃料庫存水平。俄羅斯能源部此前表示，政府正實施一系列穩定國內燃料市場的措施，包括臨時限制部分石油產品出口，併為車用汽油進口作出安排。"
-    },
-    {
-      "id": "5302855",
-      "time": "2026-12-25 22:10:57",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國總統特朗普：祝大家聖誕快樂！並祝願大家度過美好的一天，這對美國來說將是不可思議的一年。"
-    },
-    {
-      "id": "5302854",
-      "time": "2026-12-25 22:06:23",
-      "tags": [
-        "其他"
-      ],
-      "text": "【漠河最低溫跌至零下43.5℃遊客扎堆跑漠河體驗潑水成冰】受強冷空氣影響，自12月23日起，位於我國最北端的黑龍江漠河最低氣溫持續保持在零下40攝氏度左右，部分割槽域達到零下43.5攝氏度，氣溫創下今年入冬以來新低。當地交警部門及時最佳化警力部署，加強巡查疏導，保障道路通行安全有序。與此同時，供熱部門加大熱能輸出，實時跟蹤各機組執行情況，保障供熱系統平穩執行。天氣雖然寒冷，但是這兩天依然有不少遊客專程前來漠河，體驗潑水成冰、打卡最北地標。“我們就是奔著這個冷的，南方沒有那麼冷，零下40多攝氏度這個體驗太過癮了。” （央視財經）"
-    },
-    {
-      "id": "5302853",
-      "time": "2026-12-25 22:05:52",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "【英國新禁菸法新年生效，違者最低罰200英鎊】英國新出臺的禁菸法將於明年元旦生效，商家將不得向該國2009年1月1日及以後出生的人群出售菸草製品，該禁令對該群體終身適用。據英國媒體12月24日報道，英國希望藉此新法培養“無煙一代”，違者最低罰款200英鎊（1英鎊約合8.56元人民幣），最高可罰5000英鎊。（新華社）"
-    },
-    {
-      "id": "5302852",
-      "time": "2026-12-25 22:04:20",
-      "tags": [
-        "其他"
-      ],
-      "text": "【新增90個免稅+退稅稅目 平潭綜合實驗區開放政策明年起再升級】2027年1月1日起，福建平潭綜合實驗區主島將實施貨物“一線”放開、“二線”管住的稅收政策。記者從今天舉行的新聞釋出會上瞭解到，此次政策調整進一步擴大免稅、保稅主體範圍，最佳化免稅貨物清單，取消不予保稅貨物清單。新增涉及生物醫藥、影視產業、文旅體育、保稅加工等領域的57個免稅稅目，新增涉及數字經濟、電子資訊產業、文化旅遊及糧食加工等領域33個退稅稅目。進一步完善貨物在平潭主島與內地之間流通的稅收管理規定，為企業降低經營成本、拓展國際市場提供更多便利。（央視新聞）"
-    },
-    {
-      "id": "5302851",
-      "time": "2026-12-25 22:03:08",
-      "tags": [
-        "公司"
-      ],
-      "text": "【燧原科技：擬用不超20億元閒置募集資金臨時補流】燧原科技公告稱，公司擬使用不超過20.00億元閒置募集資金臨時補充流動資金，使用期限自2026年12月25日董事會審議透過之日起不超過12個月，到期將歸還至募集資金專項賬戶。本次臨時補流僅限於主營業務相關生產經營使用，不改變募集資金用途，不影響募投專案正常進行。公司同時擬開立募集資金臨時補流專項賬戶，該事項無需提交股東會審議，保薦機構已出具無異議意見。"
-    },
-    {
-      "id": "5302850",
-      "time": "2026-12-25 22:01:05",
-      "tags": [
-        "國際"
-      ],
-      "text": "【以色列總理擬恢復與反對黨領袖定期通報情況的機制】以色列總理艾森科特表示，他計劃恢復總理與反對黨領袖定期通報情況的慣例，並強調此類會談的內容應予以保密。艾森科特稱，以色列需要不危及國家機密、不進行政治操縱、不散佈危險謊言的領導層。他還呼籲民眾在即將舉行的示威活動中堅持實事求是，秉持對國家和個人負責的態度。"
-    },
-    {
-      "id": "5302849",
-      "time": "2026-12-25 22:00:05",
-      "tags": [
-        "國際"
-      ],
-      "text": "【以媒：艾森科特會見內塔尼亞胡，向其同步與特朗普會談情況】據以色列Ynet新聞網、《以色列時報》25日報道，以色列總理艾森科特25日會見了以色列前總理、現反對派領導人內塔尼亞胡，向他同步了自己22日與美國總統特朗普在海湖莊園會談的情況。據Ynet新聞網報道，艾森科特和內塔尼亞胡會談了一個半小時，艾森科特的軍事秘書全程在場。目前尚不清楚兩人是否在會晤中討論了美國對以軍事援助問題。（環球網）"
-    },
-    {
-      "id": "mkt:01a2ad7e-f588-7dd3-b293-dfb4f232ebbd",
-      "time": "2026-12-25 21:58:27",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK"
-      ],
-      "text": "The Christmas ceasefire between Russia and Ukraine is holding, the U.S. European Command said. Neither side has reported major long-range strikes since it began, after nearly five years of war."
-    },
-    {
-      "id": "5302848",
-      "time": "2026-12-25 21:57:18",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國歐洲司令部：俄羅斯與烏克蘭之間的聖誕停火正在維持。"
-    },
-    {
-      "id": "5302847",
-      "time": "2026-12-25 21:57:12",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國歐洲司令部：經過近五年戰爭，自俄烏停火開始以來，雙方均未報告發生重大遠端打擊。"
     }
   ]
 }
