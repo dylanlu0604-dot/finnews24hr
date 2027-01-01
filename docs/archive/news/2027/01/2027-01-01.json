@@ -1,7 +1,33 @@
 {
   "date": "2027-01-01",
-  "count": 364,
+  "count": 367,
   "items": [
+    {
+      "id": "mkt:01a2ceb3-5d7c-7772-a642-f59b350a51e9",
+      "time": "2027-01-01 08:43:10",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "France's auto industry association: New-car registrations rose 18.31% YoY to 204,596 in December 2026. Full-year registrations increased 6.55% from 2025."
+    },
+    {
+      "id": "5314290",
+      "time": "2027-01-01 08:42:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "法國汽車行業協會：12月法國新車註冊量同比增長18.31%，達到204,596輛。2026年法國新車註冊量較2025年增長6.55%。"
+    },
+    {
+      "id": "5314289",
+      "time": "2027-01-01 08:42:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "行業機構：2026年法國新車註冊量較2025年增長6.55%。"
+    },
     {
       "id": "5314288",
       "time": "2027-01-01 08:42:00",
