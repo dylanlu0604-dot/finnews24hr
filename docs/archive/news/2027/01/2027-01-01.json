@@ -1,7 +1,36 @@
 {
   "date": "2027-01-01",
-  "count": 571,
+  "count": 574,
   "items": [
+    {
+      "id": "mkt:01a2cf98-fdef-7772-a644-c8f41a167831",
+      "time": "2027-01-01 12:53:59",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Japan & APAC",
+        "Nikkei 225",
+        "Impact bullish",
+        "USDJPY"
+      ],
+      "text": "【Japan's Takaichi vows fiscal stimulus to boost economy】Japanese Prime Minister Takaichi pledged on Friday to drive growth through proactive fiscal spending, aiming to create a virtuous cycle of stronger investment, business growth and wage increases. In her New Year address, she called 2027 the first year of “responsible and proactive fiscal policy” and said the government would work with the private sector to boost domestic investment under its growth strategy. She reiterated that the government would continue measures to ease the cost-of-living burden, including a temporary cut to the food consumption tax, until household take-home income growth outpaces inf."
+    },
+    {
+      "id": "5314441",
+      "time": "2027-01-01 12:53:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "據國家電影局今天釋出資料，2026年全年電影票房為341.1億元，城市院線觀影人次為8.69億。國產影片票房為254.16億元，佔比為74.51%。平均票價39.25元，為2021年以來最低票價。全年票房過億元影片共45部，其中國產影片29部。全年共生產故事影片452部，影片總產量為699部。全年城市院線淨增銀幕數2886塊，銀幕總數達到96073塊。全國共有開展電影公益放映的農村數字電影院線263條，放映隊4.7萬個。全年開展電影公益放映784萬場，其中故事影片放映493萬場，科教影片放映286萬場；觀影人次約3.33億。今年中國電影市場，國產佳作集中湧現。《飛馳人生3》《歡迎來龍餐館》《功夫女足》《八仙！》《給阿嬤的情書》等年度票房榜單前五均為國產影片。"
+    },
+    {
+      "id": "5314440",
+      "time": "2027-01-01 12:52:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "印尼因反洗錢和內部控制漏洞對5家券商處以罰款。"
+    },
     {
       "id": "5314439",
       "time": "2027-01-01 12:50:35",
