@@ -1,7 +1,53 @@
 {
   "date": "2027-01-01",
-  "count": 336,
+  "count": 341,
   "items": [
+    {
+      "id": "5314273",
+      "time": "2027-01-01 08:11:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動辦公室：未接獲人員傷亡報告。"
+    },
+    {
+      "id": "5314272",
+      "time": "2027-01-01 08:11:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海事貿易行動辦公室：一艘油輪報告稱，船體左側遭到不明炮彈襲擊併發生爆炸。"
+    },
+    {
+      "id": "mkt:01a2ce96-25ac-7772-a642-b4d025f18796",
+      "time": "2027-01-01 08:11:15",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "CNH",
+        "Impact mixed"
+      ],
+      "text": "【Zhu Hexin: Advance FX management reform and build a more convenient, open, secure and digitally enabled framework】China will press ahead with foreign exchange management reform in 2027, PBOC Deputy Governor and SAFE Chief Zhu Hexin said in an article in China Forex. Priorities include implementing and refining packages of current- and capital-account facilitation measures, supporting new trade models and selected services sectors, integrating bank FX business reforms with policies for high-level cross-border trade opening, and orderly allocating more QDII investment quotas. China will expand capital-account opening, broaden FX market products and participants, and improve trading and clearing services. The framework will combine macroprudential management with micro-level supervision, strengthen reserve management and comprehensive FX oversight, advance revisions to FX regulations, use AI and big data in supervision, and crack down on fraudulent transactions and underground banks."
+    },
+    {
+      "id": "5314271",
+      "time": "2027-01-01 08:11:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海事貿易行動辦公室：收到阿曼蘇哈爾以北9海里處發生事件的報告。"
+    },
+    {
+      "id": "em:qqyh_mlc:202701013969805573",
+      "time": "2027-01-01 08:10:01",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【跨年夜“突生變局”！交易員火速押注美聯儲年中前加息三次】在剛剛過去的2026年最後一個交易日，隨著中東地緣局勢再度引爆油價，利率期貨交易員大幅上調了對美聯儲進一步收緊貨幣政策的押注——市場眼下普遍預計，美聯儲決策者將在2027年上半年加快抗擊通脹的步伐，年中前極有可能累計加息三次，每次25個基點。"
+    },
     {
       "id": "5314269",
       "time": "2027-01-01 08:08:52",

@@ -1,7 +1,53 @@
 {
-  "updated": "2027-01-01 08:09:23",
-  "count": 8094,
+  "updated": "2027-01-01 08:13:08",
+  "count": 8091,
   "items": [
+    {
+      "id": "5314273",
+      "time": "2027-01-01 08:11:33",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海上貿易行動辦公室：未接獲人員傷亡報告。"
+    },
+    {
+      "id": "5314272",
+      "time": "2027-01-01 08:11:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海事貿易行動辦公室：一艘油輪報告稱，船體左側遭到不明炮彈襲擊併發生爆炸。"
+    },
+    {
+      "id": "mkt:01a2ce96-25ac-7772-a642-b4d025f18796",
+      "time": "2027-01-01 08:11:15",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Greater China",
+        "CNH",
+        "Impact mixed"
+      ],
+      "text": "【Zhu Hexin: Advance FX management reform and build a more convenient, open, secure and digitally enabled framework】China will press ahead with foreign exchange management reform in 2027, PBOC Deputy Governor and SAFE Chief Zhu Hexin said in an article in China Forex. Priorities include implementing and refining packages of current- and capital-account facilitation measures, supporting new trade models and selected services sectors, integrating bank FX business reforms with policies for high-level cross-border trade opening, and orderly allocating more QDII investment quotas. China will expand capital-account opening, broaden FX market products and participants, and improve trading and clearing services. The framework will combine macroprudential management with micro-level supervision, strengthen reserve management and comprehensive FX oversight, advance revisions to FX regulations, use AI and big data in supervision, and crack down on fraudulent transactions and underground banks."
+    },
+    {
+      "id": "5314271",
+      "time": "2027-01-01 08:11:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海事貿易行動辦公室：收到阿曼蘇哈爾以北9海里處發生事件的報告。"
+    },
+    {
+      "id": "em:qqyh_mlc:202701013969805573",
+      "time": "2027-01-01 08:10:01",
+      "tags": [
+        "央行",
+        "美聯儲"
+      ],
+      "text": "【跨年夜“突生變局”！交易員火速押注美聯儲年中前加息三次】在剛剛過去的2026年最後一個交易日，隨著中東地緣局勢再度引爆油價，利率期貨交易員大幅上調了對美聯儲進一步收緊貨幣政策的押注——市場眼下普遍預計，美聯儲決策者將在2027年上半年加快抗擊通脹的步伐，年中前極有可能累計加息三次，每次25個基點。"
+    },
     {
       "id": "5314269",
       "time": "2027-01-01 08:08:52",
@@ -71098,75 +71144,6 @@
         "國際"
       ],
       "text": "【美金融公司Navient調查駭客組織聲稱竊取約110萬條貸款記錄事件】美國學生貸款金融公司Navient的一名發言人週四表示，該公司正在調查一個網路勒索組織聲稱竊取了約110萬條貸款記錄的事件。這個名為Redwire的組織在其網站上聲稱，這些記錄包含借款人的信用評分，以及債務、未付餘額、還款和逾期付款等資訊。"
-    },
-    {
-      "id": "mkt:01a2aa8b-3685-7dd3-b28c-bcc81d59aafc",
-      "time": "2026-12-25 08:12:59",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "【Malaysia Calls for Stronger Personal Data Protection】Malaysia raised its national cyber threat level from moderate to alert effective on the 24th, urging heightened vigilance and stronger personal data protection. It also announced age verification requirements for underage social media users."
-    },
-    {
-      "id": "5301647",
-      "time": "2026-12-25 08:12:38",
-      "tags": [
-        "國際"
-      ],
-      "text": "【馬來西亞政府呼籲加強個人資料保護】馬來西亞24日起將國家網路安全威脅等級由“中等”上調至“警戒”，呼籲各方提高警惕，加強個人資料保護，同時宣佈實施針對社交媒體平臺未成年使用者的年齡驗證機制。（央視）"
-    },
-    {
-      "id": "5301646",
-      "time": "2026-12-25 08:12:01",
-      "tags": [
-        "國際"
-      ],
-      "text": "古巴駐聯合國代表表示，古巴已準備好應對美國在該國領土上任何可能的軍事行動。"
-    },
-    {
-      "id": "5301645",
-      "time": "2026-12-25 08:11:09",
-      "tags": [
-        "市場",
-        "觀點"
-      ],
-      "text": "【中信建投煉化行業2027年展望：核心標的配置價效比凸顯】中信建投釋出煉化行業2027年展望稱，原油供給端逐步形成新平衡，2027年油價或進入下跌通道。油價下跌會帶來一定的庫損壓力，煉化企業2027年的業績同比增速或有壓力；但中信建投認為當前估值端已提前消化部分庫存壓力，部分具備底部利潤+股息率邏輯的白馬標的配置價效比已經凸顯，協同減產下PTA價差改善兌現明顯，中長期看煉化行業的供給端邏輯值得重點關注，行業有望從增量競爭轉向存量最佳化，煉化進入配置區間。"
-    },
-    {
-      "id": "mkt:01a2aa89-85b3-7dd3-b28c-b581b147bb9f",
-      "time": "2026-12-25 08:11:08",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "U.S. President Trump: Those who say the strikes on Iran were wrong are fools."
-    },
-    {
-      "id": "5301644",
-      "time": "2026-12-25 08:10:08",
-      "tags": [
-        "國際"
-      ],
-      "text": "特朗普回應副總統萬斯此前遭噓： JD·萬斯遭到了噓聲，但也有人歡呼。他也受到了歡呼。你知道，我也看到了。 歡呼他的聲音遠多於噓他的聲音，而且他們也歡呼了其他一些我喜歡的人。 我看了整個過程，他基本上都是受到歡呼的。"
-    },
-    {
-      "id": "em:qqyh_rbyh:202612253963951440",
-      "time": "2026-12-25 08:09:35",
-      "tags": [
-        "央行",
-        "日本央行"
-      ],
-      "text": "【日本東京通脹率超過3% 日本央行料繼續沿加息軌道前行】日本東京通脹率升至今年以來最高水平，使日本央行有望繼續沿著加息軌道前行。日本總務省週五公佈的資料顯示，東京12月剔除生鮮食品的消費者價格指數(CPI)同比上漲3.1%，為2025年6月以來最大漲幅。該資料略低於經濟學家的預估中值3.2%。作為全國價格趨勢的領先指標，東京資料進一步印證了持續存在的通脹壓力，而日本央行當下正努力防止潛在通脹率超出其目標。"
-    },
-    {
-      "id": "em:jjsj_rbsj:202612253963951440",
-      "time": "2026-12-25 08:09:35",
-      "tags": [
-        "經濟數據",
-        "日本"
-      ],
-      "text": "【日本東京通脹率超過3% 日本央行料繼續沿加息軌道前行】日本東京通脹率升至今年以來最高水平，使日本央行有望繼續沿著加息軌道前行。日本總務省週五公佈的資料顯示，東京12月剔除生鮮食品的消費者價格指數(CPI)同比上漲3.1%，為2025年6月以來最大漲幅。該資料略低於經濟學家的預估中值3.2%。作為全國價格趨勢的領先指標，東京資料進一步印證了持續存在的通脹壓力，而日本央行當下正努力防止潛在通脹率超出其目標。"
     }
   ]
 }
