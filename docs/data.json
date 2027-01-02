@@ -1,7 +1,45 @@
 {
-  "updated": "2027-01-02 10:21:48",
-  "count": 7905,
+  "updated": "2027-01-02 10:25:25",
+  "count": 7907,
   "items": [
+    {
+      "id": "5315457",
+      "time": "2027-01-02 10:24:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗27個省遭襲】當地時間1月1日晚，美國總統特朗普在接受美國福克斯新聞頻道採訪時表示，美國和以色列對伊朗發動的軍事行動“遠未結束”，並稱此次軍事行動將持續很長時間，“無論付出什麼代價”。特朗普稱，此次軍事行動的火力是2026年2月啟動、持續38天的“史詩怒火”軍事行動的兩倍。他還聲稱，“擊敗他們比與他們達成協議更容易”。（CCTV國際時訊）"
+    },
+    {
+      "id": "mkt:01a2d436-7d4d-7772-a64f-ae86e59e9e60",
+      "time": "2027-01-02 10:24:30",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "Australian Prime Minister Albanese expressed concern about the consequences of U.S. and Israeli strikes on Iran, calling for de-escalation and an end to the conflict in the Middle East."
+    },
+    {
+      "id": "5315441",
+      "time": "2027-01-02 10:21:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "【伊拉克總理譴責針對本國多地襲擊】當地時間2日凌晨，伊拉克總理媒體辦公室發表宣告稱，伊拉克總理兼武裝部隊總司令扎伊迪堅決反對針對伊拉克境內發動的襲擊，這些襲擊侵犯了伊拉克主權，威脅其安全與穩定。宣告強調，伊拉克政府絕不會姑息任何針對伊領土、公民或機構的侵犯行為。伊拉克不會成為各方清算恩怨的場所，也不會成為對任何國家發動攻擊的跳板，伊拉克拒絕其領土成為任何一方發動襲擊的目標。伊拉克將依據本國憲法、國際法等應對當前事態發展，確保維護國家最高利益。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d434-1a9b-7772-a64f-a37c27b81a83",
+      "time": "2027-01-02 10:21:53",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "U.S. Embassy in Baghdad: Americans in Iraq should consider sheltering in place."
+    },
     {
       "id": "5315437",
       "time": "2027-01-02 10:20:46",
@@ -69485,23 +69523,6 @@
         "Market Regions"
       ],
       "text": "【Sudan military says it repelled major RSF attack】Sudan’s armed forces said they repelled a large-scale ground assault by the paramilitary Rapid Support Forces on a military position in eastern Gedaref state at dawn on the 25th. Drone strikes in Gedaref city killed four people that day, according to witnesses and medical staff."
-    },
-    {
-      "id": "5303494",
-      "time": "2026-12-26 10:23:59",
-      "tags": [
-        "市場"
-      ],
-      "text": "國內主流黃金品牌金飾價格仍小幅上調，逼近1100元關口。老廟黃金足金飾品報1095元/克，單日漲了5元；老鳳祥足金飾品報1098元/克，單日漲了3元。"
-    },
-    {
-      "id": "5303493",
-      "time": "2026-12-26 10:21:49",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "【網路金融營銷監管持續加碼，兩名財經大V被查處】近日，廣東證監局連續查處了兩名財經大V，一個是微信公眾號“販財局”，另一個是抖音賬號“財經劉掌櫃”。兩人都無證券投資諮詢從業資格，卻透過公開引流等方式，有償薦股。監管認為其行為違反了相關規定，督促規範網路賬號的使用，清理相關違規內容，並加強證券法律法規知識學習。（證券時報）"
     }
   ]
 }
