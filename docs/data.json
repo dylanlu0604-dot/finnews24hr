@@ -1,7 +1,90 @@
 {
-  "updated": "2027-01-02 10:03:35",
-  "count": 7875,
+  "updated": "2027-01-02 10:07:12",
+  "count": 7881,
   "items": [
+    {
+      "id": "mkt:01a2d426-37e2-7772-a64f-1ce2fcebace8",
+      "time": "2027-01-02 10:06:43",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "A senior U.S. government official said all members of the Gang of Eight had been briefed by Secretary of State Marco Rubio or Director of National Intelligence Tulsi Gabbard before U.S. forces struck Iran."
+    },
+    {
+      "id": "mkt:01a2d425-d277-7772-a64f-17e3832d2e1a",
+      "time": "2027-01-02 10:06:17",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "【U.S.-Israeli airstrikes damage section of Iranian railway line】Iran has suspended all passenger trains to and from Mashhad until noon Saturday local time after U.S.-Israeli airstrikes damaged a section of track, ISNA reported. Iran’s state railway said no trains were operating at the time."
+    },
+    {
+      "id": "mkt:01a2d425-c82b-7772-a64f-0ac6e9ab59fe",
+      "time": "2027-01-02 10:06:15",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Israel’s chief of staff: We are in ongoing coordination with the U.S. military and are participating in this military operation alongside it."
+    },
+    {
+      "id": "5315373",
+      "time": "2027-01-02 10:06:09",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【美軍目前部署在中東地區的部分兵力裝備】美國中央司令部表示，截至中東當地時間週六凌晨，針對伊朗的打擊仍在持續。其社交媒體釋出的畫面顯示，F/A‑18戰鬥機從航母起飛，F‑16戰鬥機從一處未公開的跑道升空。雖然官方沒有公佈航母名稱，但這批F/A‑18戰機尾翼帶有“黑騎士”攻擊戰鬥機第154中隊標識，該中隊部署在西奧多·羅斯福號航母上。據美國海軍學會艦隊追蹤資料，羅斯福號是第9航母打擊群的旗艦，部署於阿拉伯海。除F/A‑18戰機外，該艦搭載F‑35C戰鬥機，配套電子戰飛機、空中預警指揮機以及直升機。美國海軍學會資訊顯示，由喬治·赫伯特·沃克·布什號航母領銜的第10航母打擊群同樣部署在阿拉伯海。布什號搭載機型配置相近，沒有配備F‑35戰機。兩支航母打擊群均配有導彈驅逐艦，第9打擊群還編入一艘導彈巡洋艦。這些艦艇可發射“戰斧”巡航導彈，但目前無法確認本輪打擊是否動用了該型導彈。該地區其他海上力量還包括“馬金島”號兩棲攻擊艦，艦上搭載F‑35B戰鬥機，其兩棲戒備群配屬約2000名美國海軍陸戰隊員。"
+    },
+    {
+      "id": "mkt:01a2d425-8d11-7772-a64f-0239440a8632",
+      "time": "2027-01-02 10:06:00",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Trump says Iran strikes are far from over, with twice the firepower of Operation Epic Fury】U.S. President Trump told Fox News the operation was “far from over” and would continue “for a long time,” adding that it involved twice the firepower of Operation Epic Fury. U.S. forces have used Tomahawk cruise missiles and B-1 bombers, with B-2s ready to deploy if needed. Trump said the U.S. was highly likely to strike the underground facility at Pickaxe Mountain before the operation ends."
+    },
+    {
+      "id": "5315364",
+      "time": "2027-01-02 10:04:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "科威特表示正在應對伊朗導彈。"
+    },
+    {
+      "id": "mkt:01a2d423-4759-7772-a64e-fc22f4665160",
+      "time": "2027-01-02 10:03:31",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Iran's former top security official killed in attack】Saeed Jalili was killed in an earlier U.S.-Israeli airstrike on Iran, Tasnim News Agency reported early Jan. 2 local time. He served as secretary of Iran's Supreme National Security Council from 2007 to 2013 and as a nuclear negotiator and deputy foreign minister."
+    },
     {
       "id": "5315357",
       "time": "2027-01-02 10:02:29",
@@ -69177,14 +69260,6 @@
         "MKT News"
       ],
       "text": "【China to deepen development of unified national data market in 2027】China will deepen development of a unified national data market in 2027, the National Data Administration said. It plans detailed guidance on data rights, revenue distribution and security; policies allowing lawfully obtained data to be used for AI training and inference; and accountability rules to expand access to public data. Authorities will also promote the recognition of corporate data assets on balance sheets cautiously and draft a national data infrastructure action plan to improve secure data transfers and use of the national integrated computing network, lowering barriers to AI development and deployment. Newly established National Data Group plans to expand cooperation on data resource development and infrastructure."
-    },
-    {
-      "id": "5303486",
-      "time": "2026-12-26 10:04:07",
-      "tags": [
-        "其他"
-      ],
-      "text": "【流失海外80載 國之瑰寶子彈庫帛書（第一卷）已迴歸祖國】國家文物局今天（26日）在北京舉行新聞釋出會。釋出會上介紹，子彈庫帛書（第一卷）已於2026年11月11日安全運抵北京。第二、三卷已於去年5月迴歸祖國。“子彈庫帛書”分三卷，字數超過900字，是我國發現的首個典籍意義上的古書，對於中國古文字、古文獻研究以及中國學術史、思想史研究都是不可忽視的源頭，價值巨大、無可替代。1942年，帛書在長沙子彈庫一座楚墓中被盜掘出土，因此稱為“子彈庫帛書”，它是目前已知唯一的戰國帛書，也是迄今發現的中國最早的帛書。被盜掘出土後幾經輾轉，於1946年非法流失美國。（央視新聞）"
     }
   ]
 }
