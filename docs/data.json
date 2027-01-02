@@ -1,7 +1,82 @@
 {
-  "updated": "2027-01-02 10:47:13",
-  "count": 7947,
+  "updated": "2027-01-02 10:50:53",
+  "count": 7954,
   "items": [
+    {
+      "id": "mkt:01a2d44d-8a9f-7772-a650-89e59672aa91",
+      "time": "2027-01-02 10:49:41",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "Qatar's defense ministry says it is currently intercepting enemy airstrikes."
+    },
+    {
+      "id": "mkt:01a2d44d-79f7-7772-a650-8493dfd8761b",
+      "time": "2027-01-02 10:49:36",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Israeli military says it has detected missiles launched from Iran for the ninth time."
+    },
+    {
+      "id": "mkt:01a2d44d-6de3-7772-a650-7fd110b7d9f5",
+      "time": "2027-01-02 10:49:33",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Trump said strikes on Iran will continue until U.S. objectives are achieved, however long it takes, the New York Times reported."
+    },
+    {
+      "id": "5315564",
+      "time": "2027-01-02 10:49:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達稱將對敵對空襲做出回應。"
+    },
+    {
+      "id": "5315563",
+      "time": "2027-01-02 10:49:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列軍方稱，第九次識別到從伊朗發射的導彈。"
+    },
+    {
+      "id": "5315561",
+      "time": "2027-01-02 10:48:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍表示，不久前，以軍發現從伊朗向以色列領土發射的導彈。"
+    },
+    {
+      "id": "mkt:01a2d44b-2fa7-7772-a650-77e899c8fdc0",
+      "time": "2027-01-02 10:47:06",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bearish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "The New York Times reported that Trump acknowledged the U.S. has found no evidence Iran ever tried to obtain its roughly 20,000 pounds of stored nuclear material. “It’s buried underground,” Trump said."
+    },
     {
       "id": "mkt:01a2d44a-9d85-7772-a650-6c5455c84358",
       "time": "2027-01-02 10:46:29",
