@@ -1,7 +1,43 @@
 {
   "date": "2027-01-02",
-  "count": 897,
+  "count": 901,
   "items": [
+    {
+      "id": "mkt:01a2d5c4-3e5d-7772-a659-025f720f6d6c",
+      "time": "2027-01-02 17:38:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The UAE Foreign Ministry said it would not hesitate to defend the country’s security and sovereignty under any circumstances."
+    },
+    {
+      "id": "5315999",
+      "time": "2027-01-02 17:38:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿聯酋外交部表示，在任何情況下，阿聯酋都會毫不猶豫地保護其安全和主權。"
+    },
+    {
+      "id": "mkt:01a2d5c3-c25c-7772-a658-fbc5096c69ff",
+      "time": "2027-01-02 17:38:25",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Japan & APAC"
+      ],
+      "text": "South Korea’s Finance Ministry said it would swiftly take all necessary measures if financial market volatility increased sharply."
+    },
+    {
+      "id": "5315998",
+      "time": "2027-01-02 17:38:05",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "韓國財政部：若金融市場波動大幅加劇，將迅速採取一切必要措施。"
+    },
     {
       "id": "5315997",
       "time": "2027-01-02 17:35:03",
