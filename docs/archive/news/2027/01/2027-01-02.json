@@ -1,7 +1,91 @@
 {
   "date": "2027-01-02",
-  "count": 382,
+  "count": 391,
   "items": [
+    {
+      "id": "mkt:01a2d418-80a2-7772-a64e-b20b045cf675",
+      "time": "2027-01-02 09:51:44",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Fox News reports that Trump said defeating Iran would be easier than reaching a deal."
+    },
+    {
+      "id": "5315332",
+      "time": "2027-01-02 09:51:32",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，擊敗伊朗比達成協議更容易。"
+    },
+    {
+      "id": "mkt:01a2d418-433e-7772-a64e-a99b03895e4e",
+      "time": "2027-01-02 09:51:29",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Fox News: U.S. President Trump said strikes against Iran are far from over."
+    },
+    {
+      "id": "5315331",
+      "time": "2027-01-02 09:50:56",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "特朗普表示，對伊朗的打擊遠未結束。"
+    },
+    {
+      "id": "5315330",
+      "time": "2027-01-02 09:50:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "【總投資6.89億元，海口空港綜保區擴區建設專案開工】據海口日報，1月1日上午，海口空港綜合保稅區擴區建設專案開工儀式在海口空港綜合保稅區舉行。該專案總投資6.89億元，計劃於2027年12月建成投用，將有效提升海口空港綜保區產業承載能力。"
+    },
+    {
+      "id": "5315329",
+      "time": "2027-01-02 09:50:20",
+      "tags": [
+        "其他"
+      ],
+      "text": "【伊拉克西部一軍事指揮部遭空襲 已致2死6傷】當地時間2日凌晨，據伊拉克武裝部隊總司令辦公室宣告，伊拉克西部安巴爾省魯特拜鎮附近的一處軍事指揮部遭到空襲，襲擊已造成2人死亡，另有6人受傷。據伊拉克武裝部隊總司令辦公室當天早些時候釋出的宣告，伊拉克境內包括“人民動員組織”第19旅指揮部在內的4個地區當天凌晨遭到空襲。（央視新聞）"
+    },
+    {
+      "id": "5315328",
+      "time": "2027-01-02 09:49:57",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【伊朗無人機襲擊美軍基地】當地時間1月2日凌晨，伊朗軍隊發表公告稱，針對該地區美軍基地的無人機行動已於稍早前展開。公告稱，鑑於美以對伊朗領土的公然侵略，伊朗軍隊已於此前發起了無人機行動。此次行動動用了自殺式攻擊無人機，目標直指美國在該地區的軍事基地。 伊朗軍隊重申，伊朗擁有捍衛領土完整、獨立和國家安全的合法權利。在威脅被徹底消除、侵略者受到懲罰之前，伊朗軍隊將全力以赴繼續針對侵略者採取行動，讓美以敵人付出慘痛代價，並給予他們終生難忘的教訓。 伊朗軍隊表示，任何針對伊朗的侵略行徑，不僅無法動搖伊朗武裝部隊的決心，反而會讓敵人因其誤判和侵略行為付出沉重代價，伊朗武裝部隊將給予敵人毀滅性打擊。 （CCTV國際時訊）"
+    },
+    {
+      "id": "mkt:01a2d416-d70b-7772-a64e-a5887a7711c0",
+      "time": "2027-01-02 09:49:55",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Leaders from several countries failed to persuade Trump to hold off on Iran action, U.S. media report】Trump decided Thursday night to resume military action against Iran, a U.S. official said. In internal discussions over the previous 24 hours, several aides tried to change his mind and hoped he would ultimately abandon the decision. Hours before the strikes, Saudi Crown Prince Mohammed bin Salman called Trump to urge him not to attack and to pursue dialogue. British Prime Minister Andy Burnham also spoke with Trump before Friday’s strikes. A British government spokesperson said Burnham urged all sides to consider alternatives to military action in the region and reiterated the need for Iran to engage in meaningful diplomacy."
+    },
     {
       "id": "mkt:01a2d415-c078-7772-a64e-9dd4d36aeb47",
       "time": "2027-01-02 09:48:44",
@@ -24,6 +108,15 @@
         "Impact bearish"
       ],
       "text": "Iranian state TV: Iran’s military says it has begun drone operations against U.S. bases in the region."
+    },
+    {
+      "id": "5315327",
+      "time": "2027-01-02 09:48:29",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗軍方宣佈對侵略者發動大規模無人機打擊行動。（新華社）"
     },
     {
       "id": "5315326",
