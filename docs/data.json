@@ -1,7 +1,42 @@
 {
-  "updated": "2027-01-02 17:30:54",
-  "count": 8173,
+  "updated": "2027-01-02 17:34:33",
+  "count": 8176,
   "items": [
+    {
+      "id": "mkt:01a2d5be-ef22-7772-a658-f799328848ac",
+      "time": "2027-01-02 17:33:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Qatar Airways has canceled all flights to destinations in Iraq, Kuwait and Bahrain, as well as Damascus, Amman and Beirut, its website shows."
+    },
+    {
+      "id": "5315996",
+      "time": "2027-01-02 17:33:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達航空取消飛往伊拉克、科威特、巴林、大馬士革、安曼、貝魯特所有目的地的航班。"
+    },
+    {
+      "id": "mkt:01a2d5bd-c556-7772-a658-e95f41d48097",
+      "time": "2027-01-02 17:31:53",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "【Pakistan foreign minister, Araghchi call for immediate de-escalation and diplomatic resolution】Pakistan Deputy Prime Minister and Foreign Minister Ishaq Dar spoke by phone with Iranian Foreign Minister Abbas Araghchi, discussing the latest regional developments. Araghchi said Iran was preparing to host a foreign ministers’ meeting in Tehran tomorrow with Pakistan, Saudi Arabia, Turkey, Egypt and Qatar, when the unprovoked attacks occurred. Dar urged restraint, engagement with Gulf Cooperation Council states and an immediate de-escalation, calling for dialogue and diplomacy to preserve regional peace and stability."
+    },
+    {
+      "id": "5315995",
+      "time": "2027-01-02 17:30:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "埃及航空暫停飛往安曼、貝魯特、科威特、埃爾比勒、巴格達和大馬士革的航班。"
+    },
     {
       "id": "mkt:01a2d5bb-ea1b-7772-a658-e34276bd5f38",
       "time": "2027-01-02 17:29:51",
@@ -71903,14 +71938,6 @@
         "其他"
       ],
       "text": "【阿根廷超萬人因河水水位暴漲被迫撤離】受超級厄爾尼諾事件影響，阿根廷東北部地區多條河流近期水位暴漲。25日，巴拉那河在阿根廷境內部分河段水位打破歷史紀錄。阿根廷東北部多省超萬人被迫撤離家園。據阿根廷《號角報》報道，受超級厄爾尼諾影響，巴拉那河位於阿根廷福莫薩省河段水位25日達到9.24米，超過1983年5月創下的9.22米的歷史紀錄。（新華社）"
-    },
-    {
-      "id": "5303629",
-      "time": "2026-12-26 17:33:00",
-      "tags": [
-        "公司"
-      ],
-      "text": "【比亞迪擬明年再建3000座閃充高速站，覆蓋全國所有服務區】“閃充高速站明年還會再建3000座，覆蓋全國所有的服務區。”比亞迪閃充業務總經理王俊保12月26日在第3000座閃充高速站落成儀式上表示。 當天，比亞迪第3000座閃充高速站在吉林松原查干湖服務區落成，超額完成今年建站目標。（貝殼財經）"
     }
   ]
 }

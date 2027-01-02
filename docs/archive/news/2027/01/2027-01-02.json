@@ -1,7 +1,42 @@
 {
   "date": "2027-01-02",
-  "count": 892,
+  "count": 896,
   "items": [
+    {
+      "id": "mkt:01a2d5be-ef22-7772-a658-f799328848ac",
+      "time": "2027-01-02 17:33:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Qatar Airways has canceled all flights to destinations in Iraq, Kuwait and Bahrain, as well as Damascus, Amman and Beirut, its website shows."
+    },
+    {
+      "id": "5315996",
+      "time": "2027-01-02 17:33:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達航空取消飛往伊拉克、科威特、巴林、大馬士革、安曼、貝魯特所有目的地的航班。"
+    },
+    {
+      "id": "mkt:01a2d5bd-c556-7772-a658-e95f41d48097",
+      "time": "2027-01-02 17:31:53",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "【Pakistan foreign minister, Araghchi call for immediate de-escalation and diplomatic resolution】Pakistan Deputy Prime Minister and Foreign Minister Ishaq Dar spoke by phone with Iranian Foreign Minister Abbas Araghchi, discussing the latest regional developments. Araghchi said Iran was preparing to host a foreign ministers’ meeting in Tehran tomorrow with Pakistan, Saudi Arabia, Turkey, Egypt and Qatar, when the unprovoked attacks occurred. Dar urged restraint, engagement with Gulf Cooperation Council states and an immediate de-escalation, calling for dialogue and diplomacy to preserve regional peace and stability."
+    },
+    {
+      "id": "5315995",
+      "time": "2027-01-02 17:30:36",
+      "tags": [
+        "國際"
+      ],
+      "text": "埃及航空暫停飛往安曼、貝魯特、科威特、埃爾比勒、巴格達和大馬士革的航班。"
+    },
     {
       "id": "mkt:01a2d5bb-ea1b-7772-a658-e34276bd5f38",
       "time": "2027-01-02 17:29:51",
