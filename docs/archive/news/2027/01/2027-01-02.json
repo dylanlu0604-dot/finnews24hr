@@ -1,7 +1,43 @@
 {
   "date": "2027-01-02",
-  "count": 846,
+  "count": 850,
   "items": [
+    {
+      "id": "5315966",
+      "time": "2027-01-02 17:00:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列：以色列鑽井平臺的天然氣供應將實行配給。"
+    },
+    {
+      "id": "5315965",
+      "time": "2027-01-02 16:59:03",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達內政部表示，安全威脅已被消除。"
+    },
+    {
+      "id": "mkt:01a2d59f-9dd7-7772-a658-75d2f5bce91b",
+      "time": "2027-01-02 16:58:57",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "WTI"
+      ],
+      "text": "The U.S. Embassy in Riyadh was attacked, with no casualties reported, the Wall Street Journal said."
+    },
+    {
+      "id": "mkt:01a2d59f-7e05-7772-a658-6fcebb9806f6",
+      "time": "2027-01-02 16:58:48",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Qatar’s Interior Ministry: The security threat has been neutralized."
+    },
     {
       "id": "mkt:01a2d59e-338d-7772-a658-67b12eeb21f7",
       "time": "2027-01-02 16:57:24",
