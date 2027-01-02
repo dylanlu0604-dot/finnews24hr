@@ -1,7 +1,47 @@
 {
-  "updated": "2027-01-02 17:19:51",
-  "count": 8161,
+  "updated": "2027-01-02 17:23:39",
+  "count": 8163,
   "items": [
+    {
+      "id": "5315986",
+      "time": "2027-01-02 17:22:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍表示，已識別到從伊朗向以色列發射的導彈。"
+    },
+    {
+      "id": "mkt:01a2d5b4-6c6a-7772-a658-d763c3b1363e",
+      "time": "2027-01-02 17:21:40",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "DANA.AD",
+        "Impact bearish"
+      ],
+      "text": "Dana Gas has suspended gas production after the U.S.-Israeli war with Iran resumed, the Kurdistan Region of Iraq’s Ministry of Electricity said."
+    },
+    {
+      "id": "5315985",
+      "time": "2027-01-02 17:21:19",
+      "tags": [
+        "公司"
+      ],
+      "text": "伊拉克庫爾德斯坦地區自然資源部：達納天然氣公司暫停在庫爾德斯坦的天然氣生產，導致發電量減少3000兆瓦。"
+    },
+    {
+      "id": "mkt:01a2d5b4-17ab-7772-a658-ca341b68ad4d",
+      "time": "2027-01-02 17:21:19",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【IRGC commander Vahidi speaks via Iranian media】Iranian media reported on the 2nd that IRGC commander Vahidi said the enemy would again be heard in desperation, pleading for an end to the war, and that only the Iranian people could decide when it ends. The United States had previously said Vahidi was targeted while attending a meeting with Supreme Leader Mojtaba Khamenei."
+    },
     {
       "id": "mkt:01a2d5b1-d204-7772-a658-c24784a39d72",
       "time": "2027-01-02 17:18:49",
@@ -71784,23 +71824,6 @@
         "公司"
       ],
       "text": "【比亞迪擬明年再建3000座閃充高速站，覆蓋全國所有服務區】“閃充高速站明年還會再建3000座，覆蓋全國所有的服務區。”比亞迪閃充業務總經理王俊保12月26日在第3000座閃充高速站落成儀式上表示。 當天，比亞迪第3000座閃充高速站在吉林松原查干湖服務區落成，超額完成今年建站目標。（貝殼財經）"
-    },
-    {
-      "id": "5303628",
-      "time": "2026-12-26 17:23:23",
-      "tags": [
-        "公司",
-        "國際"
-      ],
-      "text": "馬斯克談FSD V15.2的Grok語音功能：現在，你可以對你的特斯拉說話，就像有一位專業司機一樣。"
-    },
-    {
-      "id": "5303627",
-      "time": "2026-12-26 17:22:09",
-      "tags": [
-        "國際"
-      ],
-      "text": "【首輪節日停火結束後俄恢復對烏打擊 烏稱多地遭襲】俄羅斯國防部26日通報說，首輪節日停火結束後，俄軍繼續使用陸基高精度武器對烏方實施打擊。烏克蘭空軍同日發文稱，烏境內10處地點遭空襲。俄國防部通報說，俄軍擊中了位於基輔的一座熱電廠，該熱電廠為烏克蘭軍工企業供電。此外，俄軍還打擊了一艘載有烏方軍用物資的乾貨船，該船正前往敖德薩港。通報還說，過去一夜，俄防空部隊在阿斯特拉罕州、布良斯克州、別爾哥羅德州、羅斯托夫州等多地攔截並摧毀了87架烏克蘭固定翼無人機。烏克蘭空軍26日在社交媒體上發文稱，25日23時至26日8時30分，俄軍向烏境內發射了多枚彈道導彈和73架無人機，烏境內10處地點遇襲。另據基輔市政府和基輔市市長克利奇科釋出於社交媒體的訊息，截至26日清晨，空襲已造成基輔市11人受傷，基輔市部分割槽域停水。（新華社）"
     }
   ]
 }

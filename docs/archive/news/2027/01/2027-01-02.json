@@ -1,7 +1,47 @@
 {
   "date": "2027-01-02",
-  "count": 878,
+  "count": 882,
   "items": [
+    {
+      "id": "5315986",
+      "time": "2027-01-02 17:22:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍表示，已識別到從伊朗向以色列發射的導彈。"
+    },
+    {
+      "id": "mkt:01a2d5b4-6c6a-7772-a658-d763c3b1363e",
+      "time": "2027-01-02 17:21:40",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "DANA.AD",
+        "Impact bearish"
+      ],
+      "text": "Dana Gas has suspended gas production after the U.S.-Israeli war with Iran resumed, the Kurdistan Region of Iraq’s Ministry of Electricity said."
+    },
+    {
+      "id": "mkt:01a2d5b4-17ab-7772-a658-ca341b68ad4d",
+      "time": "2027-01-02 17:21:19",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【IRGC commander Vahidi speaks via Iranian media】Iranian media reported on the 2nd that IRGC commander Vahidi said the enemy would again be heard in desperation, pleading for an end to the war, and that only the Iranian people could decide when it ends. The United States had previously said Vahidi was targeted while attending a meeting with Supreme Leader Mojtaba Khamenei."
+    },
+    {
+      "id": "5315985",
+      "time": "2027-01-02 17:21:19",
+      "tags": [
+        "公司"
+      ],
+      "text": "伊拉克庫爾德斯坦地區自然資源部：達納天然氣公司暫停在庫爾德斯坦的天然氣生產，導致發電量減少3000兆瓦。"
+    },
     {
       "id": "mkt:01a2d5b1-d204-7772-a658-c24784a39d72",
       "time": "2027-01-02 17:18:49",
