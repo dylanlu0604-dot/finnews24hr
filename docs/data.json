@@ -1,7 +1,103 @@
 {
-  "updated": "2027-01-02 10:29:02",
-  "count": 7919,
+  "updated": "2027-01-02 10:32:40",
+  "count": 7927,
   "items": [
+    {
+      "id": "mkt:01a2d43d-b0f4-7772-a650-00a2cb4f256b",
+      "time": "2027-01-02 10:32:22",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi Civil Defense issued an alert warning of a possible threat in Al-Sulayyil Governorate, Riyadh Region."
+    },
+    {
+      "id": "mkt:01a2d43c-8bca-7772-a64f-fa18aa557c0a",
+      "time": "2027-01-02 10:31:07",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "【Trump says he cannot confirm whether Iran's supreme leader and IRGC chief were killed】Trump said U.S. forces struck a meeting on Jan. 1 believed to include Iran's supreme leader and the head of the Islamic Revolutionary Guard Corps. He put the odds that both were killed at 50%, possibly as high as 70%, and said results were expected within 24-48 hours."
+    },
+    {
+      "id": "5315487",
+      "time": "2027-01-02 10:30:43",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特民防部門釋出警報，稱阿爾卡吉省可能存在危險。"
+    },
+    {
+      "id": "5315486",
+      "time": "2027-01-02 10:30:31",
+      "tags": [
+        "宏觀"
+      ],
+      "text": "【三部門聯合印發《網路交易小程式平臺合規經營指引》】記者今天（2日）瞭解到，市場監管總局、稅務總局、國家網信辦聯合印發《網路交易小程式平臺合規經營指引》（以下簡稱《指引》），為小程式平臺經營者的規範化發展提供了明確的制度框架和行為準則。（央視新聞）"
+    },
+    {
+      "id": "5315485",
+      "time": "2027-01-02 10:30:21",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【特朗普稱尚無法確認伊朗最高領袖及革命衛隊負責人是否死亡】當地時間1月1日晚，美國總統特朗普稱，美軍襲擊了一場據信有伊朗最高領袖和伊朗伊斯蘭革命衛隊負責人參加的會議。特朗普聲稱，兩人均已死亡的可能性為50%，甚至可能達到70%。特朗普稱，預計將在24至48小時內獲知結果。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d43b-89c1-7772-a64f-f7610fc8a312",
+      "time": "2027-01-02 10:30:01",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "CENTCOM said U.S. forces dropped a GBU-43 Massive Ordnance Air Blast bomb on an island in Iran during the first hour after resuming Operation Epic Fury. The strike targeted the IRGC’s military presence on the island, which the IRGC had used to threaten regional neighbors and commercial shipping transiting the Strait of Hormuz."
+    },
+    {
+      "id": "mkt:01a2d43b-28ce-7772-a64f-e9a63b2cfd55",
+      "time": "2027-01-02 10:29:36",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "CENTCOM said the U.S. dropped a GBU-43 Massive Ordnance Air Blast bomb on an Iranian island in the first hour after resuming Operation Epic Fury. The strike targeted the IRGC’s military presence there; the IRGC had used the island to threaten regional neighbors and commercial vessels transiting the Strait of Hormuz."
+    },
+    {
+      "id": "5315484",
+      "time": "2027-01-02 10:29:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "【伊拉克多地遭空襲已致5人死亡 全境領空臨時關閉24小時】當地時間1月2日凌晨，伊拉克武裝部隊總司令辦公室發表多份宣告，確認首都巴格達及安巴爾、卡爾巴拉、薩拉赫丁和瓦西特等省多處目標遭到空襲，已造成至少5人死亡，另有多人受傷。遇襲目標包括位於巴格達“綠區”內的“人民動員組織”總參謀部及多處軍事設施。伊拉克武裝部隊總司令辦公室在宣告中將相關襲擊事件稱為“野蠻襲擊”，伊拉克武裝部隊已要求各級軍事指揮官立即歸隊。伊拉克民航局自當天凌晨起已臨時關閉全境領空24小時。巴格達國際機場新聞負責人表示，原計劃途經伊拉克領空的航班已被要求調整航線，伊領空開放時間將根據未來局勢重新評估。"
+    },
+    {
+      "id": "5315479",
+      "time": "2027-01-02 10:29:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國對伊朗使用了GBU-43大型空爆炸彈】美國中央司令部：在重啟“史詩怒火行動”（Operation Epic Fury）的首個小時內，美軍在伊朗一座島嶼投下了一枚GBU-43大型空爆炸彈（又稱“炸彈之母”）。伊朗伊斯蘭革命衛隊（IRGC）利用該島威脅地區鄰國，以及經由霍爾木茲海峽通行的商船。此次空襲的目標是伊朗伊斯蘭革命衛隊在該島上的軍事存在。"
+    },
+    {
+      "id": "5315478",
+      "time": "2027-01-02 10:28:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普：伊朗最高領袖和革命衛隊負責人被擊斃機率“五五開”】美國總統特朗普週五晚間與美媒進行了15分鐘交談，他表示，美國打擊了一場據信涉及伊朗最高領袖和伊斯蘭革命衛隊負責人的會議。特朗普稱，兩人均被擊斃的可能性為“五五開，也許七三開”。他說：“我們也許會在24或48小時內知道結果”，並表示“遺體運出時”他就會知道。"
+    },
     {
       "id": "mkt:01a2d439-d40e-7772-a64f-e042c569bfa1",
       "time": "2027-01-02 10:28:09",
@@ -69617,24 +69713,6 @@
         "其他"
       ],
       "text": "【今年北京最後一期油車搖號結果公佈，近六成指標被無車家庭搖中】12月26日上午，北京配置今年最後一期普通小客車（油車）指標。從搖號現場結果看，本期9600個家庭和個人普通小客車指標中，近六成被無車家庭搖中，家庭中籤機率高於個人。（北京日報）"
-    },
-    {
-      "id": "5303495",
-      "time": "2026-12-26 10:31:52",
-      "tags": [
-        "宏觀",
-        "其他"
-      ],
-      "text": "【中共山西省委召開黨外人士座談會】12月23日，中共山西省委召開黨外人士座談會，就山西省今年經濟形勢和明年經濟工作聽取各民主黨派省委會、省工商聯負責人和無黨派人士代表的意見建議。大家表示，完全贊同中共山西省委對當前經濟形勢的分析判斷和明年經濟工作的謀劃考慮，並就落實就業優先戰略、發展先進製造業、材料產業數智化發展、煤礦瓦斯抽採利用、激發文旅消費內需潛力、工業園區減汙降碳、激發民營經濟活力動力、推進教育數字化等提出意見建議。（山西日報）"
-    },
-    {
-      "id": "mkt:01a2b02e-f9f8-7dd3-b296-3bd735240664",
-      "time": "2026-12-26 10:29:58",
-      "tags": [
-        "MKT News",
-        "Market Regions"
-      ],
-      "text": "【Sudan military says it repelled major RSF attack】Sudan’s armed forces said they repelled a large-scale ground assault by the paramilitary Rapid Support Forces on a military position in eastern Gedaref state at dawn on the 25th. Drone strikes in Gedaref city killed four people that day, according to witnesses and medical staff."
     }
   ]
 }
