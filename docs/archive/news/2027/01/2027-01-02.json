@@ -1,7 +1,45 @@
 {
   "date": "2027-01-02",
-  "count": 507,
+  "count": 511,
   "items": [
+    {
+      "id": "mkt:01a2d451-964f-7772-a650-a0d76f612f32",
+      "time": "2027-01-02 10:54:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israel's defense minister says the coming days will be challenging."
+    },
+    {
+      "id": "mkt:01a2d450-e5b1-7772-a650-9888b550c9e8",
+      "time": "2027-01-02 10:53:20",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Israel’s defense minister: We have the capability and patience to complete the mission."
+    },
+    {
+      "id": "mkt:01a2d450-bbc5-7772-a650-9154238ac0e2",
+      "time": "2027-01-02 10:53:10",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Israel's defense minister: The entire security establishment has been preparing for this military operation for months."
+    },
+    {
+      "id": "5315579",
+      "time": "2027-01-02 10:52:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國解密情報稱伊朗正“持續完善”化學、生物作戰方案】美國國家情報總監傑伊·克萊頓於週五解密的一份情報報告發出警告：伊朗正“持續完善其化學與生物作戰方案”，包括爭取產出足夠原料，為至少一枚導彈裝填相關製劑。這份報告被特朗普政府拿來作為本輪打擊行動的依據。報告稱，伊朗很可能在“未來數週內”具備為一枚導彈裝填製劑的條件。目前尚不清楚這份報告的成文時間。報告推演了一系列假想場景：假設伊朗向特拉維夫發射中程彈道導彈，透過集束彈藥釋放沙林、炭疽、VX 神經毒劑或另一處被塗黑處理的武器。報告並未認定伊朗即將發動這類襲擊，也沒有確認伊朗已經成功將上述製劑裝填進導彈。報告寫道：“依據（塗黑內容）模型推演，（塗黑內容）襲擊的效果取決於毒劑種類、所用武器、天氣以及目標區域的人口密度。”報告其餘部分取自國家反恐中心 12 月 1 日的公開情報分析，內容列舉伊朗在全球範圍針對美國官員與軍事據點開展的廣泛行動；自 2026 年初特朗普對伊朗開戰以來，這類行動還在擴張。報告稱：“在 2026 年美伊衝突之前，德黑蘭的行動範圍相對有限，主要針對美國官員，大機率是出於對等報復。”"
+    },
     {
       "id": "mkt:01a2d44d-8a9f-7772-a650-89e59672aa91",
       "time": "2027-01-02 10:49:41",
