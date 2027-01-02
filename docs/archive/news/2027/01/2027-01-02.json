@@ -1,7 +1,53 @@
 {
   "date": "2027-01-02",
-  "count": 857,
+  "count": 862,
   "items": [
+    {
+      "id": "5315974",
+      "time": "2027-01-02 17:08:09",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿聯酋稱探測到針對該國的導彈威脅。"
+    },
+    {
+      "id": "mkt:01a2d5a7-e17d-7772-a658-97847c0b5dd7",
+      "time": "2027-01-02 17:07:58",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Chinese Foreign Ministry spokesperson responds to questions on renewed U.S. and Israeli strikes on Iran】China condemned renewed U.S. and Israeli strikes on Iran on Jan. 2, saying they ignored international efforts to promote peace and regional calls for peace. Iran retaliated by striking U.S. military bases in the region. China said military action cannot resolve the issue and urged an immediate halt to hostilities, warning against further escalation. It said dialogue and negotiations are the only right path and pledged to continue efforts to promote peace and de-escalation."
+    },
+    {
+      "id": "5315973",
+      "time": "2027-01-02 17:07:06",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【外交部發言人就美國、以色列再次打擊伊朗答記者問】問：1月2日，美國和以色列對伊朗德黑蘭、馬什哈德、伊斯法罕等多地發動新一輪軍事打擊。伊朗予以反擊，打擊了美軍在地區的軍事基地。中方對此有何評論？答：美國和以色列罔顧國際社會促和努力、無視地區國家期盼和平的共同願望，再次發動對伊朗的大規模軍事打擊，中方對此表示反對和譴責。事實已經反覆證明，軍事手段解決不了問題，對話談判是唯一的正確道路。中方敦促立即停止軍事行動，避免局面進一步惡化。中方將繼續積極致力於促和止戰，為緩和局勢緊張發揮建設性作用。"
+    },
+    {
+      "id": "5315972",
+      "time": "2027-01-02 17:06:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "【Anthropic收緊Claude年齡核驗】據Anthropic官網訊息，近日，Anthropic更新了官方幫助文件，宣佈為應對美國加利福尼亞州、科羅拉多州和紐約州的新監管要求，進一步加強年齡驗證機制。文件稱，使用者必須年滿18歲才能使用Claude。自2027年1月1日起，上述三個州的部分使用者透過網頁版或桌面端註冊Claude新賬號後，在傳送第一條訊息前，可能需要接受年齡驗證。文件指出，如果年齡驗證未能透過，使用者賬號將被暫停使用，在透過核驗前無法與Claude對話。年滿18歲使用者24小時內最多可以嘗試驗證3次，若認為系統存在誤判，還可以申請人工複核。若核驗次數已用盡，頁面也會顯示下次可核驗的時間。對於透過網頁版或桌面端購買付費訂閱的使用者，若未能透過年齡驗證，Anthropic將取消其訂閱，並原路全額退款。"
+    },
+    {
+      "id": "5315971",
+      "time": "2027-01-02 17:05:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗革命衛隊稱伊朗人民將決定何時止戰】伊朗伊斯蘭革命衛隊總司令艾哈邁德·瓦希迪在個人社交媒體上表示，“我們將再次聽到你們（美國、以色列）苦苦哀求結束戰爭的聲音。而只有伊朗人民才能決定何時結束戰爭。”"
+    },
     {
       "id": "5315970",
       "time": "2027-01-02 17:04:18",
