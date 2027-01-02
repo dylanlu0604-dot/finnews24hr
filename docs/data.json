@@ -1,7 +1,90 @@
 {
-  "updated": "2027-01-02 10:18:08",
-  "count": 7898,
+  "updated": "2027-01-02 10:21:48",
+  "count": 7905,
   "items": [
+    {
+      "id": "5315437",
+      "time": "2027-01-02 10:20:46",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "美國國務院已對波斯灣地區至少七個國家釋出4級旅行警告，建議不要前往。這些國家是巴林、約旦、科威特、阿曼、卡達、沙烏地阿拉伯和阿聯酋。此前，美國總統特朗普與以色列對伊朗發動新一輪空襲。該地區多個阿拉伯國家表示，伊朗已向它們發射導彈作為回應。其中一些國家設有美國軍事基地和資產。"
+    },
+    {
+      "id": "mkt:01a2d432-d8a4-7772-a64f-9db63b308b4c",
+      "time": "2027-01-02 10:20:31",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "【Iran urges regional states not to assist U.S.-Israeli attacks】Iran’s Foreign Ministry on the 2nd condemned renewed U.S. and Israeli military strikes, urging regional states, especially its neighbors, not to assist the attacks or allow their territory or facilities to be used for military operations against Iran. It said the strikes violated the U.N. Charter and international law, and that Iran would take all necessary measures to defend its sovereignty and territorial integrity. The ministry said the attacks came as regional states planned to meet in Tehran in the coming days to discuss security cooperation, and called on the U.N. Security Council and member states to respond."
+    },
+    {
+      "id": "5315436",
+      "time": "2027-01-02 10:20:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "市場訊息：四名公民在針對阿巴斯港的襲擊中遇難。"
+    },
+    {
+      "id": "mkt:01a2d432-7012-7772-a64f-9387a6fc14d2",
+      "time": "2027-01-02 10:20:04",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【U.S. prepared for several days of strikes on Iran】The U.S. is prepared to conduct strikes on Iran for several consecutive days in a new round of military action after joining Israel in attacks on Iranian targets on Friday, AP reported, citing two people familiar with the plans. One said the U.S. had identified enough targets in Iran for strikes over the coming days."
+    },
+    {
+      "id": "5315435",
+      "time": "2027-01-02 10:19:12",
+      "tags": [
+        "市場",
+        "觀點",
+        "焦點",
+        "國際"
+      ],
+      "text": "【分析師警告：打擊伊朗或將推高原油與汽油價格】能源分析師表示，美以對伊朗發動大規模打擊，有可能引發油價、汽油價格再度飆升。受假期影響，原油期貨場內交易暫停，但研究人員預計，恢復交易後油價可能大幅走高。大宗商品研究機構Commodity Context創始人、原油市場研究員羅裡·約翰斯頓稱：“總體而言，這顯然對原油構成強烈利好。我預計油價會出現相當明顯的跳漲，後續很大程度上取決於接下來48小時局勢如何發展。”"
+    },
+    {
+      "id": "5315434",
+      "time": "2027-01-02 10:18:48",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "一名以色列高階官員表示，以色列在襲擊發生後已向美國通報，稱有“強烈跡象”表明，哈梅內伊當時身處遭襲的建築群內。"
+    },
+    {
+      "id": "mkt:01a2d431-1f9a-7772-a64f-8d452fa9c9cc",
+      "time": "2027-01-02 10:18:38",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Axios reported that Israel told the U.S. after the strike there were “strong indications” that Khamenei was inside the targeted compound. Israel is still trying to confirm whether he was killed, an Israeli senior official said."
+    },
+    {
+      "id": "5315428",
+      "time": "2027-01-02 10:18:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美國參議員Roger Wicker力挺特朗普】美國參議員Roger Wicker發文稱，特朗普總統決定對伊朗恐怖主義政權開展這場必要的軍事行動，是正確的選擇。事實上，這項行動早在六個月前就應該實施，以確保伊朗永遠無法再次威脅美國及其盟友。德黑蘭方面毫無誠意談判的意願。進一步談判只會給伊朗爭取更多時間，讓其重建軍事能力。"
+    },
     {
       "id": "5315424",
       "time": "2027-01-02 10:17:31",
@@ -69419,14 +69502,6 @@
         "市場"
       ],
       "text": "【網路金融營銷監管持續加碼，兩名財經大V被查處】近日，廣東證監局連續查處了兩名財經大V，一個是微信公眾號“販財局”，另一個是抖音賬號“財經劉掌櫃”。兩人都無證券投資諮詢從業資格，卻透過公開引流等方式，有償薦股。監管認為其行為違反了相關規定，督促規範網路賬號的使用，清理相關違規內容，並加強證券法律法規知識學習。（證券時報）"
-    },
-    {
-      "id": "5303492",
-      "time": "2026-12-26 10:18:22",
-      "tags": [
-        "其他"
-      ],
-      "text": "【南珠高鐵玉林北至岑溪東段開通運營】記者獲悉，12月26日，南珠高鐵玉林北至岑溪東段開通運營，容縣南站、岑溪東站同步啟用，廣西南寧至玉林容縣、梧州岑溪實現高鐵直達。從南寧東站出發，到容縣南站最快63分鐘，到岑溪東站最快90分鐘，有效促進沿線地區的人文交流與融合加速。（央視新聞）"
     }
   ]
 }
