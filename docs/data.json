@@ -1,7 +1,65 @@
 {
-  "updated": "2027-01-02 16:46:45",
-  "count": 8117,
+  "updated": "2027-01-02 16:50:26",
+  "count": 8122,
   "items": [
+    {
+      "id": "mkt:01a2d597-5f2d-7772-a658-282b3acb6598",
+      "time": "2027-01-02 16:49:56",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Market Regions",
+        "Japan & APAC",
+        "WTI",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "【Japan to step up Middle East evacuation preparations, monitor oil prices and provide energy subsidies as needed】Prime Minister Sanae Takaichi said Japan is gathering and analyzing information on Iran, securing Japanese vessels and protecting Japanese nationals in the Middle East. Tokyo has issued evacuation advisories for Iran and some other countries and expects to issue avoid-travel advisories soon for Gulf states and neighboring countries. No Japanese nationals have been reported harmed. The government will monitor international crude prices and take flexible measures as needed, including fuel subsidies, electricity and gas bill support, and implementation of a law to diversify crude oil and other procurement sources."
+    },
+    {
+      "id": "5315954",
+      "time": "2027-01-02 16:49:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "【阿曼蘇哈爾港已要求船隻駛離港口】當地時間1月2日，兩名訊息人士透露，阿曼蘇哈爾港已要求船隻駛離港口，前往國際水域。此前，伊朗威脅稱，將把停靠在海灣地區石油碼頭的油輪作為打擊目標。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d596-cc6c-7772-a658-20a6cace6a6e",
+      "time": "2027-01-02 16:49:19",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Qatar issued a security alert, warning of a heightened threat level."
+    },
+    {
+      "id": "mkt:01a2d596-ac2b-7772-a658-1aa028b78a0e",
+      "time": "2027-01-02 16:49:10",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "Explosions were heard in Riyadh, Saudi Arabia’s capital, Xinhua reports."
+    },
+    {
+      "id": "5315953",
+      "time": "2027-01-02 16:48:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達向手機發布安全警報，警告威脅等級升高。"
+    },
+    {
+      "id": "5315952",
+      "time": "2027-01-02 16:48:12",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙烏地阿拉伯首都利雅得2日上午傳出爆炸聲。（新華社）"
+    },
     {
       "id": "mkt:01a2d594-04af-7772-a658-17b38b38cce7",
       "time": "2027-01-02 16:46:16",
@@ -71373,16 +71431,6 @@
         "其他"
       ],
       "text": "【上海釋出中心城區低溫藍色預警：最低氣溫將降至零下2℃左右】上海市氣象臺2026年12月26日16時50分發布中心城區低溫藍色預警訊號：預計明天早晨中心城區大部最低氣溫將降至零下2℃左右，請敏感人群做好防寒保暖措施。"
-    },
-    {
-      "id": "mkt:01a2b18a-9549-7dd3-b297-9fa7f7aab302",
-      "time": "2026-12-26 16:49:38",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Japan & APAC"
-      ],
-      "text": "【Japan cucumber prices surge to 40-year high, retailer says】Cucumbers are selling for more than 300 yen each at supermarkets in Tokyo and other parts of Japan, with some stores charging over 400 yen. A Tokyo produce retailer said he had not seen prices this high in nearly 40 years. Unusual weather has hurt crop growth and reduced supply, while seasonal demand is also supporting prices. Japan’s agriculture ministry expects cucumber prices to remain high next month."
     }
   ]
 }
