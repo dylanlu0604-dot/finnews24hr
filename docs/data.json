@@ -1,7 +1,87 @@
 {
-  "updated": "2027-01-02 09:45:24",
-  "count": 7848,
+  "updated": "2027-01-02 09:49:02",
+  "count": 7856,
   "items": [
+    {
+      "id": "mkt:01a2d415-c078-7772-a64e-9dd4d36aeb47",
+      "time": "2027-01-02 09:48:44",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "Iran's Foreign Ministry urged all regional countries and neighbors not to provide any form of assistance to the United States or Israel."
+    },
+    {
+      "id": "mkt:01a2d415-b382-7772-a64e-93d79e486b12",
+      "time": "2027-01-02 09:48:41",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Iranian state TV: Iran’s military says it has begun drone operations against U.S. bases in the region."
+    },
+    {
+      "id": "5315326",
+      "time": "2027-01-02 09:48:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗外交部發表宣告，呼籲所有地區及鄰國避免向美國和以色列提供任何形式的協助。"
+    },
+    {
+      "id": "mkt:01a2d414-f487-7772-a64e-8894f7b4ce18",
+      "time": "2027-01-02 09:47:52",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Saudi Arabia’s Defense Ministry said it intercepted and destroyed five ballistic missiles launched from Iran toward Al Kharj in Riyadh Province."
+    },
+    {
+      "id": "mkt:01a2d414-b682-7772-a64e-82bcdb512a47",
+      "time": "2027-01-02 09:47:36",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Axios: U.S.-Israeli operation codenamed Operation True Alliance】The U.S. and Israeli militaries struck multiple targets in Iran on Friday, Axios reported. An Israeli official said the operation was codenamed Operation True Alliance. Iranian state media reported strikes in Tehran, Qom, Isfahan, Karaj and other cities. The strikes followed a Friday meeting between Trump and his national security team and came less than 48 hours before the new Democratic-controlled Congress convenes. Democratic leaders have said they will push to end the war with Iran. A U.S. defense official said B-1 strategic bombers secretly took off from the continental United States to join the strikes, flying for more than 15 hours."
+    },
+    {
+      "id": "5315325",
+      "time": "2027-01-02 09:46:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿聯酋國防部表示，防空系統已探測到針對該國的威脅。"
+    },
+    {
+      "id": "5315324",
+      "time": "2027-01-02 09:44:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗國家電視臺稱，伊朗軍隊已開始對中東地區的美國基地發動無人機行動。"
+    },
+    {
+      "id": "5315320",
+      "time": "2027-01-02 09:44:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "沙特國防部表示，已攔截並摧毀五枚從伊朗發射、飛向阿爾哈吉的彈道導彈。"
+    },
     {
       "id": "mkt:01a2d411-33f1-7772-a64e-7af47200700e",
       "time": "2027-01-02 09:43:46",
