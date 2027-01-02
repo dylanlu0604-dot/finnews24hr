@@ -1,7 +1,91 @@
 {
   "date": "2027-01-02",
-  "count": 480,
+  "count": 488,
   "items": [
+    {
+      "id": "mkt:01a2d444-29f4-7772-a650-3a56071acf9e",
+      "time": "2027-01-02 10:39:26",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "The U.S. State Department said U.S. interests could be targeted by Iran, the Houthis and various militia groups."
+    },
+    {
+      "id": "5315523",
+      "time": "2027-01-02 10:39:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿聯酋航空表示，已暫時停止辦理從迪拜出發的航班的登機手續。"
+    },
+    {
+      "id": "mkt:01a2d443-c69a-7772-a650-30b7ffe2388c",
+      "time": "2027-01-02 10:39:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Emirates has temporarily suspended check-in for flights departing Dubai."
+    },
+    {
+      "id": "mkt:01a2d443-a236-7772-a650-284007bb7808",
+      "time": "2027-01-02 10:38:51",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "The New York Times reported that Trump said he did not want further negotiations with Iran and wanted victory."
+    },
+    {
+      "id": "mkt:01a2d442-a072-7772-a650-2499c11ddebe",
+      "time": "2027-01-02 10:37:45",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Trump said he had negotiated with Iran and given it every opportunity, The New York Times reported."
+    },
+    {
+      "id": "5315517",
+      "time": "2027-01-02 10:37:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特民防部門表示，海爾季省的危險已經過去。"
+    },
+    {
+      "id": "5315510",
+      "time": "2027-01-02 10:37:05",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【特朗普：美國已切斷伊朗幾乎全部石油收入】美國總統特朗普表示，美國已切斷伊朗幾乎全部石油收入，但他認為僅靠經濟制裁贏得這場衝突耗時過長。他說：“我認為這會持續很長時間。別忘了，他們是一個以物易物的國家。他們一直都是以物易物的國家。他們不像其他地方那樣需要錢。”他還說，自己更傾向於採取“動能”手段，因為伊朗能夠“比預期堅持更久”。"
+    },
+    {
+      "id": "mkt:01a2d441-900a-7772-a650-198443ef4eac",
+      "time": "2027-01-02 10:36:35",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Israeli official: Trump and Eisenkot discussed resuming strikes on Iran weeks ago】An Israeli official told CNN that U.S. President Donald Trump and Israeli Prime Minister Eisenkot had discussed resuming military strikes on Iran for weeks before the latest attack, including during their meeting at Mar-a-Lago last week."
+    },
     {
       "id": "5315502",
       "time": "2027-01-02 10:35:24",

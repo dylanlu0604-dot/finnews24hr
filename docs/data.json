@@ -1,7 +1,91 @@
 {
-  "updated": "2027-01-02 10:36:17",
-  "count": 7931,
+  "updated": "2027-01-02 10:39:53",
+  "count": 7936,
   "items": [
+    {
+      "id": "mkt:01a2d444-29f4-7772-a650-3a56071acf9e",
+      "time": "2027-01-02 10:39:26",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "The U.S. State Department said U.S. interests could be targeted by Iran, the Houthis and various militia groups."
+    },
+    {
+      "id": "5315523",
+      "time": "2027-01-02 10:39:04",
+      "tags": [
+        "其他"
+      ],
+      "text": "阿聯酋航空表示，已暫時停止辦理從迪拜出發的航班的登機手續。"
+    },
+    {
+      "id": "mkt:01a2d443-c69a-7772-a650-30b7ffe2388c",
+      "time": "2027-01-02 10:39:00",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Emirates has temporarily suspended check-in for flights departing Dubai."
+    },
+    {
+      "id": "mkt:01a2d443-a236-7772-a650-284007bb7808",
+      "time": "2027-01-02 10:38:51",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "The New York Times reported that Trump said he did not want further negotiations with Iran and wanted victory."
+    },
+    {
+      "id": "mkt:01a2d442-a072-7772-a650-2499c11ddebe",
+      "time": "2027-01-02 10:37:45",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Trump said he had negotiated with Iran and given it every opportunity, The New York Times reported."
+    },
+    {
+      "id": "5315517",
+      "time": "2027-01-02 10:37:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特民防部門表示，海爾季省的危險已經過去。"
+    },
+    {
+      "id": "5315510",
+      "time": "2027-01-02 10:37:05",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【特朗普：美國已切斷伊朗幾乎全部石油收入】美國總統特朗普表示，美國已切斷伊朗幾乎全部石油收入，但他認為僅靠經濟制裁贏得這場衝突耗時過長。他說：“我認為這會持續很長時間。別忘了，他們是一個以物易物的國家。他們一直都是以物易物的國家。他們不像其他地方那樣需要錢。”他還說，自己更傾向於採取“動能”手段，因為伊朗能夠“比預期堅持更久”。"
+    },
+    {
+      "id": "mkt:01a2d441-900a-7772-a650-198443ef4eac",
+      "time": "2027-01-02 10:36:35",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Israeli official: Trump and Eisenkot discussed resuming strikes on Iran weeks ago】An Israeli official told CNN that U.S. President Donald Trump and Israeli Prime Minister Eisenkot had discussed resuming military strikes on Iran for weeks before the latest attack, including during their meeting at Mar-a-Lago last week."
+    },
     {
       "id": "5315502",
       "time": "2027-01-02 10:35:24",
@@ -69728,30 +69812,6 @@
         "其他"
       ],
       "text": "【中國工商銀行與中國農業發展銀行全面加強戰略協作】據中國工商銀行訊息，12月25日，工商銀行與中國農業發展銀行簽署了全面戰略合作協議。工商銀行將提供全面金融解決方案，與中國農業發展銀行圍繞服務實體經濟、數智化轉型等領域加強合作，加大對“三農”重點領域和薄弱環節的金融支援。"
-    },
-    {
-      "id": "mkt:01a2b037-fcdd-7dd3-b296-47a7d2eb0c14",
-      "time": "2026-12-26 10:39:48",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【U.S.-Cuba tensions rise as U.S. Navy ship appears off Cuba】The U.S. Navy ship Hershel “Woody” Williams was spotted off Cuba during the Christmas holiday, as concern grows over a possible U.S. military strike on the island. Refinitiv verified social media footage showing the vessel about 12 km off Cayo Varadero beach on Dec. 24. Ship-tracking data showed it passing the cruise ship MS Volendam; the vessel’s identity was confirmed by comparing its stern and deck with historical images."
-    },
-    {
-      "id": "5303498",
-      "time": "2026-12-26 10:37:03",
-      "tags": [
-        "公司"
-      ],
-      "text": "【A股年內分紅超2.5萬億元】年終的派息列車正在進站。元旦前，尚有23家A股公司將完成派息，合計派現62.09億元——這是2026年A股分紅的最後一批“紅包”。據Wind資料，截至12月23日，以股權登記日計算，年內A股上市公司現金分紅規模已達2.51萬億元，連續第五年站上2萬億元臺階。（中國基金報）"
-    },
-    {
-      "id": "5303497",
-      "time": "2026-12-26 10:36:56",
-      "tags": [
-        "其他"
-      ],
-      "text": "【首批試點養老理財平穩收官，成立以來年化均超2%】12月24日，工銀理財旗下頤享安泰固定收益類封閉淨值型養老理財產品正式到期，至此，首批4只試點養老理財產品迎來集體收官。從業績表現來看，4只產品成立以來年化收益率均超2%，成立以來漲幅均超10%。 受訪專家認為，首批養老理財五年試點平穩收官，既凸顯了理財機構的專業投資能力，也驗證了養老理財產品獨有的跨週期穩健增值、低波動低迴撤等優勢，為後續業務推廣積累了可參考的樣本。（中國基金報）"
     }
   ]
 }
