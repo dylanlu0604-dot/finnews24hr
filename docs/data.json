@@ -1,7 +1,75 @@
 {
-  "updated": "2027-01-02 17:01:34",
-  "count": 8137,
+  "updated": "2027-01-02 17:05:14",
+  "count": 8143,
   "items": [
+    {
+      "id": "5315970",
+      "time": "2027-01-02 17:04:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗最高國家安全委員會秘書穆赫森·雷扎伊表示，伊朗武裝力量已經找出了敵方的弱點，並堅信國家將實現又一個歷史性里程碑。"
+    },
+    {
+      "id": "mkt:01a2d5a4-6791-7772-a658-8e8c051dbbb5",
+      "time": "2027-01-02 17:04:10",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Israel's Lieberman says joint U.S.-Israeli operation aims to eliminate threats; plans underway to bring Israelis abroad home】Israel's Defense Minister Lieberman said the joint U.S.-Israeli operation aims to eliminate existential threats posed by Iran's efforts to rebuild its nuclear program and develop weapons of mass destruction. Israel is coordinating the return of citizens abroad and working to keep civilian services running during the war."
+    },
+    {
+      "id": "mkt:01a2d5a4-1ab4-7772-a658-840b2dc69b79",
+      "time": "2027-01-02 17:03:51",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "Market sources: Israel to ration natural gas supplies to ensure essential services remain operational."
+    },
+    {
+      "id": "5315969",
+      "time": "2027-01-02 17:02:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以色列防長稱美以聯合行動旨在消除威脅 已部署接返海外以公民】以色列國防部長利伯曼2日發表宣告稱，鑑於伊朗試圖重建核計劃、發展大規模殺傷性武器，以軍與美軍展開聯合行動，旨在消除以色列面臨的“生存威脅”。利伯曼表示，過去數小時已與安全部門進行多輪形勢評估，並與後方事務協調機制舉行討論，以確保戰爭期間民事領域持續運轉。他要求減少官僚程式，迅速回應民眾需求。利伯曼還表示，將與交通部合作，負責安排身處海外的以色列人返回。利伯曼同時向以軍總參謀長、指揮官、士兵及安全部門人員表示支援，並稱以色列不會允許敵方增強實力，將在威脅萌芽階段予以消除。"
+    },
+    {
+      "id": "mkt:01a2d5a2-9dfc-7772-a658-7dad6bede881",
+      "time": "2027-01-02 17:02:13",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Iranian media quoted senior Islamic Revolutionary Guard Corps commander Vahidi as saying: “We will once again hear you plead for an end to the war.”"
+    },
+    {
+      "id": "5315968",
+      "time": "2027-01-02 17:01:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗伊斯蘭革命衛隊高階指揮官瓦希迪表示，我們將會再次聽到你們懇求結束戰爭。"
+    },
+    {
+      "id": "5315967",
+      "time": "2027-01-02 17:01:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列：透過天然氣供應配給維持基本服務運轉。"
+    },
     {
       "id": "5315966",
       "time": "2027-01-02 17:00:06",
@@ -71576,14 +71644,6 @@
         "其他"
       ],
       "text": "【中共中央紀委印發《關於做好2027年元旦春節期間正風肅紀工作的通知》】各級紀檢監察機關要真正擔負起正風肅紀政治責任，發揚鬥爭精神，實事求是、依規依紀依法開展工作。嚴格落實值班值守和外出報備制度，加強安全和保密檢查，做好各類突發事件應急處置準備，遇有重要緊急情況第一時間請示報告、及時穩妥處置。廣大紀檢監察干部要帶頭樹新風、揚正氣、講規矩，主動接受最嚴格的約束和監督，堅決防治“燈下黑”。（央視新聞）"
-    },
-    {
-      "id": "5303623",
-      "time": "2026-12-26 17:05:10",
-      "tags": [
-        "其他"
-      ],
-      "text": "【黃河內蒙古河段進入穩定封凍期】從內蒙古自治區水利廳獲悉，12月25日15時，黃河順利封河至內蒙古自治區三盛公水利樞紐，內蒙古河段封凍長度583千米，標誌著黃河內蒙古河段進入穩定封凍期，較去年偏早18天。下一步，自治區水利廳將密切關注天氣變化及凌情發展，指導各地落實落細防範應對措施，做好巡查值守工作，確保封河安全。"
     }
   ]
 }

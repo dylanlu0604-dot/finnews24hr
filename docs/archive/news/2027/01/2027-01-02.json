@@ -1,7 +1,75 @@
 {
   "date": "2027-01-02",
-  "count": 850,
+  "count": 857,
   "items": [
+    {
+      "id": "5315970",
+      "time": "2027-01-02 17:04:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗最高國家安全委員會秘書穆赫森·雷扎伊表示，伊朗武裝力量已經找出了敵方的弱點，並堅信國家將實現又一個歷史性里程碑。"
+    },
+    {
+      "id": "mkt:01a2d5a4-6791-7772-a658-8e8c051dbbb5",
+      "time": "2027-01-02 17:04:10",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Israel's Lieberman says joint U.S.-Israeli operation aims to eliminate threats; plans underway to bring Israelis abroad home】Israel's Defense Minister Lieberman said the joint U.S.-Israeli operation aims to eliminate existential threats posed by Iran's efforts to rebuild its nuclear program and develop weapons of mass destruction. Israel is coordinating the return of citizens abroad and working to keep civilian services running during the war."
+    },
+    {
+      "id": "mkt:01a2d5a4-1ab4-7772-a658-840b2dc69b79",
+      "time": "2027-01-02 17:03:51",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "Market sources: Israel to ration natural gas supplies to ensure essential services remain operational."
+    },
+    {
+      "id": "5315969",
+      "time": "2027-01-02 17:02:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以色列防長稱美以聯合行動旨在消除威脅 已部署接返海外以公民】以色列國防部長利伯曼2日發表宣告稱，鑑於伊朗試圖重建核計劃、發展大規模殺傷性武器，以軍與美軍展開聯合行動，旨在消除以色列面臨的“生存威脅”。利伯曼表示，過去數小時已與安全部門進行多輪形勢評估，並與後方事務協調機制舉行討論，以確保戰爭期間民事領域持續運轉。他要求減少官僚程式，迅速回應民眾需求。利伯曼還表示，將與交通部合作，負責安排身處海外的以色列人返回。利伯曼同時向以軍總參謀長、指揮官、士兵及安全部門人員表示支援，並稱以色列不會允許敵方增強實力，將在威脅萌芽階段予以消除。"
+    },
+    {
+      "id": "mkt:01a2d5a2-9dfc-7772-a658-7dad6bede881",
+      "time": "2027-01-02 17:02:13",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Iranian media quoted senior Islamic Revolutionary Guard Corps commander Vahidi as saying: “We will once again hear you plead for an end to the war.”"
+    },
+    {
+      "id": "5315968",
+      "time": "2027-01-02 17:01:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗伊斯蘭革命衛隊高階指揮官瓦希迪表示，我們將會再次聽到你們懇求結束戰爭。"
+    },
+    {
+      "id": "5315967",
+      "time": "2027-01-02 17:01:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列：透過天然氣供應配給維持基本服務運轉。"
+    },
     {
       "id": "5315966",
       "time": "2027-01-02 17:00:06",
