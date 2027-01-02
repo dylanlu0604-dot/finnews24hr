@@ -1,7 +1,69 @@
 {
   "date": "2027-01-02",
-  "count": 871,
+  "count": 878,
   "items": [
+    {
+      "id": "mkt:01a2d5b1-d204-7772-a658-c24784a39d72",
+      "time": "2027-01-02 17:18:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "A German government spokesman said Chancellor Merz had been in contact with advisers since early morning and was holding talks with the foreign, defense and finance ministers."
+    },
+    {
+      "id": "5315984",
+      "time": "2027-01-02 17:18:40",
+      "tags": [
+        "其他"
+      ],
+      "text": "默茨發言人表示，德國安全內閣電話會議定於今天上午晚些時候舉行。"
+    },
+    {
+      "id": "mkt:01a2d5b1-a0ba-7772-a658-ba1a48fa6353",
+      "time": "2027-01-02 17:18:37",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Europe & UK"
+      ],
+      "text": "A German government spokesperson said the security cabinet is scheduled to meet later this morning."
+    },
+    {
+      "id": "5315983",
+      "time": "2027-01-02 17:18:33",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "德國總理默茨發言人表示，默茨從清晨起就一直在與顧問們聯絡，並正在與外交部長、國防部長和財政部長舉行會談。"
+    },
+    {
+      "id": "5315982",
+      "time": "2027-01-02 17:17:13",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "巴林解除警報，威脅結束。"
+    },
+    {
+      "id": "mkt:01a2d5af-f39a-7772-a658-b337d9c085dd",
+      "time": "2027-01-02 17:16:47",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Iran rejects U.S. claims of chemical weapons, assassination plots】Iran’s Islamic Revolutionary Guard Corps said on the 2nd that U.S. claims Iran was making chemical weapons and plotting to assassinate Americans were lies. It said the United States had launched its war on Iran without justification and was fabricating claims to defend it."
+    },
+    {
+      "id": "mkt:01a2d5af-4a82-7772-a658-ae860d4a5e15",
+      "time": "2027-01-02 17:16:04",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Afghanistan’s foreign minister says ISIS has been eradicated in the country】Afghanistan’s Foreign Minister Muttaqi told local media on the 2nd that ISIS had been completely eradicated in the country since the government took control of all of Afghanistan."
+    },
     {
       "id": "5315981",
       "time": "2027-01-02 17:15:34",
