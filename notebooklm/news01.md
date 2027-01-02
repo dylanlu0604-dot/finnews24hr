@@ -1,7 +1,2447 @@
 # 24HR 財經快訊 - 第 1 部分（共 5 部分）
 
-_更新時間：2027-01-02 10:54:29_
-_本檔包含 1735 則快訊，約 278935 字_
+_更新時間：2027-01-02 17:49:05_
+_本檔包含 1788 則快訊，約 279718 字_
+
+---
+
+### 2027-01-02 17:47:32  #其他
+
+約旦國家危機管理中心表示，未來幾分鐘內，約旦東部和南部地區可能會受到墜落殘骸或碎片的影響。
+
+---
+
+### 2027-01-02 17:47:27  #國際
+
+沙特譴責伊朗對阿聯酋、巴林、卡達、科威特和約旦的襲擊，稱其公然侵犯主權。沙特表示與這些國家完全團結一致，並支援其為捍衛安全和利益所採取的措施。沙特呼籲立即停止伊朗的襲擊，敦促尊重國際法和睦鄰原則。
+
+---
+
+### 2027-01-02 17:47:16  #MKT News
+
+Jordan's National Center for Security and Crisis Management said eastern and southern parts of the country could face a risk from falling fragments or debris in the coming minutes.
+
+---
+
+### 2027-01-02 17:47:02  #國際
+
+【伊外長：美以發動襲擊時 伊朗正籌備與地區五國外長舉行會議】伊朗外交部長阿拉格齊2日與巴基斯坦副總理兼外長達爾通電話。阿拉格齊表示，美以發動此次無端襲擊之際，伊朗正籌備於3日在德黑蘭舉行會議，巴基斯坦、沙烏地阿拉伯、土耳其、埃及和卡達五國外長擬出席。達爾呼籲保持克制，強調與海灣阿拉伯國家合作委員會（海合會）成員國保持溝通的重要性。達爾還強調，應立即緩和緊張局勢，透過對話和外交途徑維護地區和平與穩定。
+
+---
+
+### 2027-01-02 17:45:07  #國際
+
+比利時外交大臣普雷沃表示，伊朗針對那些努力保持對話渠道開放的國家是不可接受的。
+
+---
+
+### 2027-01-02 17:45:06  #MKT News
+
+Qatar’s Interior Ministry said a drone struck a building in Education City. No injuries were reported.
+
+---
+
+### 2027-01-02 17:45:03  #MKT News
+
+Belgian Foreign Minister Maxime Prévot said Iran’s targeting of countries working to keep channels for dialogue open was unacceptable.
+
+---
+
+### 2027-01-02 17:44:57  #MKT News
+
+Belgian Foreign Minister Maxime Prévot said restoring the conditions for dialogue with Tehran, once they no longer exist, is a collective responsibility.
+
+---
+
+### 2027-01-02 17:44:54  #其他
+
+比利時外交大臣普雷沃表示，當與德黑蘭對話的條件不再存在時，恢復這些條件是集體責任。
+
+---
+
+### 2027-01-02 17:44:54  #MKT News #Brent #Impact bullish #XAUUSD #S&P500 #Impact bearish
+
+Belgian Foreign Minister Prévot said he was deeply concerned by the renewed hostilities between the United States, Israel and Iran, and called for a coordinated international response.
+
+---
+
+### 2027-01-02 17:44:00  #其他
+
+卡達內政部：事件造成該建築受損，目前暫無人員傷亡報告。
+
+---
+
+### 2027-01-02 17:43:29  #其他
+
+卡達稱無人機襲擊了教育城的一棟建築。
+
+---
+
+### 2027-01-02 17:42:27  #國際
+
+【伊朗最高領袖穆傑塔巴社媒賬號釋出影片】伊朗最高領袖穆傑塔巴·哈梅內伊的社交媒體賬號最新更新一則帖文。帖文內容引用《古蘭經》經文，並配有一段影片。影片內容包括穆傑塔巴及其父親、遭美以襲擊身亡的伊朗前最高領袖阿里·哈梅內伊的影像資料，以及伊朗的導彈、無人機等軍事裝備，戰爭場景和美國總統特朗普迎接死亡美軍棺槨的影片資料等。
+
+---
+
+### 2027-01-02 17:38:57  #MKT News
+
+The UAE Foreign Ministry said it would not hesitate to defend the country’s security and sovereignty under any circumstances.
+
+---
+
+### 2027-01-02 17:38:55  #國際
+
+阿聯酋外交部表示，在任何情況下，阿聯酋都會毫不猶豫地保護其安全和主權。
+
+---
+
+### 2027-01-02 17:38:25  #MKT News #Important #Market Regions #Japan & APAC
+
+South Korea’s Finance Ministry said it would swiftly take all necessary measures if financial market volatility increased sharply.
+
+---
+
+### 2027-01-02 17:38:05  #宏觀 #國際
+
+韓國財政部：若金融市場波動大幅加劇，將迅速採取一切必要措施。
+
+---
+
+### 2027-01-02 17:35:03  #其他
+
+卡達航空取消了週六和週日的更多航班，其中包括部分飛往倫敦希思羅機場、曼徹斯特、巴黎、聖保羅和達拉斯的航班。
+
+---
+
+### 2027-01-02 17:33:09  #MKT News
+
+Qatar Airways has canceled all flights to destinations in Iraq, Kuwait and Bahrain, as well as Damascus, Amman and Beirut, its website shows.
+
+---
+
+### 2027-01-02 17:33:08  #其他
+
+卡達航空取消飛往伊拉克、科威特、巴林、大馬士革、安曼、貝魯特所有目的地的航班。
+
+---
+
+### 2027-01-02 17:31:53  #MKT News #XAUUSD #Impact bullish #WTI
+
+【Pakistan foreign minister, Araghchi call for immediate de-escalation and diplomatic resolution】Pakistan Deputy Prime Minister and Foreign Minister Ishaq Dar spoke by phone with Iranian Foreign Minister Abbas Araghchi, discussing the latest regional developments. Araghchi said Iran was preparing to host a foreign ministers’ meeting in Tehran tomorrow with Pakistan, Saudi Arabia, Turkey, Egypt and Qatar, when the unprovoked attacks occurred. Dar urged restraint, engagement with Gulf Cooperation Council states and an immediate de-escalation, calling for dialogue and diplomacy to preserve regional peace and stability.
+
+---
+
+### 2027-01-02 17:30:36  #國際
+
+埃及航空暫停飛往安曼、貝魯特、科威特、埃爾比勒、巴格達和大馬士革的航班。
+
+---
+
+### 2027-01-02 17:29:51  #MKT News #WTI #Impact bullish #Brent #XAUUSD
+
+Iranian Supreme National Security Council Secretary Rezaei said assassinations would only strengthen the resolve of the Iranian people and armed forces, Mehr News Agency reported.
+
+---
+
+### 2027-01-02 17:29:25  #國際
+
+伊朗最高國家安全委員會秘書穆赫森·雷扎伊表示，暗殺行動只會更加堅定伊朗人民和武裝部隊的決心。
+
+---
+
+### 2027-01-02 17:28:55  #國際
+
+伊朗中央省政治、安全和社會事務副省長：敵人襲擊沙贊德石化廠，造成8人死傷。
+
+---
+
+### 2027-01-02 17:28:21  #其他
+
+漢莎航空：即日起暫停飛往特拉維夫、貝魯特、迪拜、安曼、埃爾比勒和巴格達的航班，為期72小時，至1月4日。
+
+---
+
+### 2027-01-02 17:28:05  #國際
+
+【馬來西亞總理譴責美以試圖暗殺伊朗最高領袖】馬來西亞總理安瓦爾1月2日在社交媒體發文，譴責美國和以色列針對伊朗最高領袖穆傑塔巴的暗殺企圖。安瓦爾說，與去年2月的襲擊一樣，美以此次襲擊侵犯伊朗主權，違反《聯合國憲章》。他還表示，有報道稱美以試圖暗殺伊朗最高領袖穆傑塔巴，這同樣令人憤慨。“襲擊必須立即停止，美國和伊朗必須重返談判桌。”（新華社）
+
+---
+
+### 2027-01-02 17:27:48  #公司 #觀點
+
+何小鵬：每年1.1對新能源汽車的銷量都是一個重要的年度判斷節點。 從今年1號的鎖單情況看，同比有巨大幅度的提高，整體新能源汽車市場在2027年的上升趨勢應該會比原來判斷要加速得更快一些。
+
+---
+
+### 2027-01-02 17:27:28  #其他
+
+【雲南文蒙鐵路新寨隧道順利貫通】今天（2日），隨著最後一方岩土開挖完成，雲南文蒙鐵路新寨隧道順利貫通，工程建設取得重要進展。文蒙鐵路全長約116公里，設計時速160公里，正線橋隧比74.45%，線路自文山站引出，接入玉河鐵路紅河站，是滇東南沿邊鐵路重要組成部分。專案建成後，將完善滇東南鐵路路網，拉近文山、蒙自兩地時空距離，助力沿線特色產業、邊境貿易發展。
+
+---
+
+### 2027-01-02 17:26:28  #國際
+
+【美以對伊發動新一輪軍事行動，卡達呼籲恢復對話】卡達外交部1月2日發表宣告，對美國和以色列再次對伊朗發動軍事行動以及伊朗採取反擊行動深表關切，呼籲立即緩和局勢，重回對話和外交解決問題的軌道。宣告強調，對話和外交仍是解決衝突的最佳途徑。卡達近日已多次向有關各方強調避免軍事升級、優先尋求外交解決方案的重要性。卡達重申，願繼續與國際夥伴協調開展斡旋努力，推動達成全面、持久的解決方案，維護地區安全與穩定。（央視新聞）
+
+---
+
+### 2027-01-02 17:24:40  #MKT News #LHA.DE #Impact bearish
+
+Lufthansa has suspended flights to several destinations in the Middle East, Agence France-Presse reported.
+
+---
+
+### 2027-01-02 17:23:38  #國際
+
+德國漢莎航空暫停飛往多箇中東目的地的航班。
+
+---
+
+### 2027-01-02 17:22:39  #國際
+
+以色列國防軍表示，已識別到從伊朗向以色列發射的導彈。
+
+---
+
+### 2027-01-02 17:21:40  #MKT News #Commodities #Energy #DANA.AD #Impact bearish
+
+Dana Gas has suspended gas production after the U.S.-Israeli war with Iran resumed, the Kurdistan Region of Iraq’s Ministry of Electricity said.
+
+---
+
+### 2027-01-02 17:21:19  #公司
+
+伊拉克庫爾德斯坦地區自然資源部：達納天然氣公司暫停在庫爾德斯坦的天然氣生產，導致發電量減少3000兆瓦。
+
+---
+
+### 2027-01-02 17:21:19  #MKT News #WTI #Impact bullish #Brent #XAUUSD
+
+【IRGC commander Vahidi speaks via Iranian media】Iranian media reported on the 2nd that IRGC commander Vahidi said the enemy would again be heard in desperation, pleading for an end to the war, and that only the Iranian people could decide when it ends. The United States had previously said Vahidi was targeted while attending a meeting with Supreme Leader Mojtaba Khamenei.
+
+---
+
+### 2027-01-02 17:18:49  #MKT News #Market Regions #Europe & UK
+
+A German government spokesman said Chancellor Merz had been in contact with advisers since early morning and was holding talks with the foreign, defense and finance ministers.
+
+---
+
+### 2027-01-02 17:18:40  #其他
+
+默茨發言人表示，德國安全內閣電話會議定於今天上午晚些時候舉行。
+
+---
+
+### 2027-01-02 17:18:37  #MKT News #Market Regions #Europe & UK
+
+A German government spokesperson said the security cabinet is scheduled to meet later this morning.
+
+---
+
+### 2027-01-02 17:18:33  #宏觀 #國際
+
+德國總理默茨發言人表示，默茨從清晨起就一直在與顧問們聯絡，並正在與外交部長、國防部長和財政部長舉行會談。
+
+---
+
+### 2027-01-02 17:17:13  #其他 #國際
+
+巴林解除警報，威脅結束。
+
+---
+
+### 2027-01-02 17:16:47  #MKT News
+
+【Iran rejects U.S. claims of chemical weapons, assassination plots】Iran’s Islamic Revolutionary Guard Corps said on the 2nd that U.S. claims Iran was making chemical weapons and plotting to assassinate Americans were lies. It said the United States had launched its war on Iran without justification and was fabricating claims to defend it.
+
+---
+
+### 2027-01-02 17:16:04  #MKT News
+
+【Afghanistan’s foreign minister says ISIS has been eradicated in the country】Afghanistan’s Foreign Minister Muttaqi told local media on the 2nd that ISIS had been completely eradicated in the country since the government took control of all of Afghanistan.
+
+---
+
+### 2027-01-02 17:15:34  #國際
+
+巴基斯坦外長達爾與伊朗外長阿拉格齊討論了地區最新事態。
+
+---
+
+### 2027-01-02 17:14:48  #焦點 #國際
+
+【伊朗稱將讓特朗普後悔】伊朗伊斯蘭革命衛隊發表宣告稱，美國總統特朗普“在毫無正當理由的情況下發動對伊朗戰爭，為擺脫美國國內及國際社會的強烈反對，再次編造謊言，為其非法戰爭辯護”。宣告稱，鑑於有關“伊朗試圖製造核武器”的說法已被揭穿且不再奏效，美國總統此次又編造了“伊朗製造化學武器、策劃暗殺所有美國知名人士”等謊言。 宣告強調，美國無端發動侵略、殘酷殺害平民，旨在滿足其擴張野心、控制他國人民。這些圖謀永遠不會得逞。此次侵略將遭到歷史性的、令其後悔的回擊，使美國總統陷入更加艱難的境地。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 17:14:20  #MKT News
+
+Office of Iraq’s Commander-in-Chief of the Armed Forces: An attack in Baghdad’s Kadhimiya district killed several people and wounded others.
+
+---
+
+### 2027-01-02 17:13:48  #其他
+
+伊拉克總司令辦公室稱，巴格達卡迪米亞區發生襲擊，造成數人死亡，另有多人受傷。
+
+---
+
+### 2027-01-02 17:13:29  #MKT News
+
+Iran’s Revolutionary Guard said U.S. allegations that Iran is developing chemical weapons and plotting to assassinate Americans are false.
+
+---
+
+### 2027-01-02 17:13:13  #國際
+
+伊朗革命衛隊稱，美國關於伊朗正在研發化學武器並密謀暗殺美國人物的指控是不實的。
+
+---
+
+### 2027-01-02 17:12:40  #國際
+
+巴基斯坦外長伊沙克·達爾今天與伊朗外長阿拉格齊通了電話。
+
+---
+
+### 2027-01-02 17:11:12  #國際
+
+以色列軍方發言人表示，伊朗對以色列沒有迫在眉睫的化學攻擊威脅。他說，伊朗正試圖發展這種能力，以方正在加以阻止。
+
+---
+
+### 2027-01-02 17:09:16  #國際
+
+【阿富汗外交部長：已將阿境內極端組織“伊斯蘭國”徹底摧毀】當地時間2日，阿富汗政府外交部長穆塔基向當地媒體表示，在阿政府控制阿富汗全境後，已將境內極端組織“伊斯蘭國”（ISIS）徹底摧毀。目前，該組織在阿富汗領土上沒有任何據點。他補充說，該組織有時會從境外潛入阿富汗發動襲擊，但影響非常有限。（央視）
+
+---
+
+### 2027-01-02 17:08:09  #其他
+
+阿聯酋稱探測到針對該國的導彈威脅。
+
+---
+
+### 2027-01-02 17:07:58  #MKT News #Important #WTI #Impact bullish #Brent #XAUUSD
+
+【Chinese Foreign Ministry spokesperson responds to questions on renewed U.S. and Israeli strikes on Iran】China condemned renewed U.S. and Israeli strikes on Iran on Jan. 2, saying they ignored international efforts to promote peace and regional calls for peace. Iran retaliated by striking U.S. military bases in the region. China said military action cannot resolve the issue and urged an immediate halt to hostilities, warning against further escalation. It said dialogue and negotiations are the only right path and pledged to continue efforts to promote peace and de-escalation.
+
+---
+
+### 2027-01-02 17:07:06  #焦點 #國際
+
+【外交部發言人就美國、以色列再次打擊伊朗答記者問】問：1月2日，美國和以色列對伊朗德黑蘭、馬什哈德、伊斯法罕等多地發動新一輪軍事打擊。伊朗予以反擊，打擊了美軍在地區的軍事基地。中方對此有何評論？答：美國和以色列罔顧國際社會促和努力、無視地區國家期盼和平的共同願望，再次發動對伊朗的大規模軍事打擊，中方對此表示反對和譴責。事實已經反覆證明，軍事手段解決不了問題，對話談判是唯一的正確道路。中方敦促立即停止軍事行動，避免局面進一步惡化。中方將繼續積極致力於促和止戰，為緩和局勢緊張發揮建設性作用。
+
+---
+
+### 2027-01-02 17:06:51  #國際
+
+【Anthropic收緊Claude年齡核驗】據Anthropic官網訊息，近日，Anthropic更新了官方幫助文件，宣佈為應對美國加利福尼亞州、科羅拉多州和紐約州的新監管要求，進一步加強年齡驗證機制。文件稱，使用者必須年滿18歲才能使用Claude。自2027年1月1日起，上述三個州的部分使用者透過網頁版或桌面端註冊Claude新賬號後，在傳送第一條訊息前，可能需要接受年齡驗證。文件指出，如果年齡驗證未能透過，使用者賬號將被暫停使用，在透過核驗前無法與Claude對話。年滿18歲使用者24小時內最多可以嘗試驗證3次，若認為系統存在誤判，還可以申請人工複核。若核驗次數已用盡，頁面也會顯示下次可核驗的時間。對於透過網頁版或桌面端購買付費訂閱的使用者，若未能透過年齡驗證，Anthropic將取消其訂閱，並原路全額退款。
+
+---
+
+### 2027-01-02 17:05:43  #國際
+
+【伊朗革命衛隊稱伊朗人民將決定何時止戰】伊朗伊斯蘭革命衛隊總司令艾哈邁德·瓦希迪在個人社交媒體上表示，“我們將再次聽到你們（美國、以色列）苦苦哀求結束戰爭的聲音。而只有伊朗人民才能決定何時結束戰爭。”
+
+---
+
+### 2027-01-02 17:04:18  #國際
+
+伊朗最高國家安全委員會秘書穆赫森·雷扎伊表示，伊朗武裝力量已經找出了敵方的弱點，並堅信國家將實現又一個歷史性里程碑。
+
+---
+
+### 2027-01-02 17:04:10  #MKT News #Brent #Impact bullish #XAUUSD #S&P500 #Impact bearish
+
+【Israel's Lieberman says joint U.S.-Israeli operation aims to eliminate threats; plans underway to bring Israelis abroad home】Israel's Defense Minister Lieberman said the joint U.S.-Israeli operation aims to eliminate existential threats posed by Iran's efforts to rebuild its nuclear program and develop weapons of mass destruction. Israel is coordinating the return of citizens abroad and working to keep civilian services running during the war.
+
+---
+
+### 2027-01-02 17:03:51  #MKT News #Commodities #Energy
+
+Market sources: Israel to ration natural gas supplies to ensure essential services remain operational.
+
+---
+
+### 2027-01-02 17:02:29  #國際
+
+【以色列防長稱美以聯合行動旨在消除威脅 已部署接返海外以公民】以色列國防部長利伯曼2日發表宣告稱，鑑於伊朗試圖重建核計劃、發展大規模殺傷性武器，以軍與美軍展開聯合行動，旨在消除以色列面臨的“生存威脅”。利伯曼表示，過去數小時已與安全部門進行多輪形勢評估，並與後方事務協調機制舉行討論，以確保戰爭期間民事領域持續運轉。他要求減少官僚程式，迅速回應民眾需求。利伯曼還表示，將與交通部合作，負責安排身處海外的以色列人返回。利伯曼同時向以軍總參謀長、指揮官、士兵及安全部門人員表示支援，並稱以色列不會允許敵方增強實力，將在威脅萌芽階段予以消除。
+
+---
+
+### 2027-01-02 17:02:13  #MKT News #Important #WTI #Impact bullish #Brent #XAUUSD
+
+Iranian media quoted senior Islamic Revolutionary Guard Corps commander Vahidi as saying: “We will once again hear you plead for an end to the war.”
+
+---
+
+### 2027-01-02 17:01:37  #國際
+
+伊朗伊斯蘭革命衛隊高階指揮官瓦希迪表示，我們將會再次聽到你們懇求結束戰爭。
+
+---
+
+### 2027-01-02 17:01:10  #國際
+
+以色列：透過天然氣供應配給維持基本服務運轉。
+
+---
+
+### 2027-01-02 17:00:06  #國際
+
+以色列：以色列鑽井平臺的天然氣供應將實行配給。
+
+---
+
+### 2027-01-02 16:59:03  #其他
+
+卡達內政部表示，安全威脅已被消除。
+
+---
+
+### 2027-01-02 16:58:57  #MKT News #XAUUSD #Impact bullish #Brent #WTI
+
+The U.S. Embassy in Riyadh was attacked, with no casualties reported, the Wall Street Journal said.
+
+---
+
+### 2027-01-02 16:58:48  #MKT News
+
+Qatar’s Interior Ministry: The security threat has been neutralized.
+
+---
+
+### 2027-01-02 16:57:24  #MKT News #Market Regions #Greater China
+
+China's 2027 New Year's Day holiday box office, including presales, has topped 300 million yuan.
+
+---
+
+### 2027-01-02 16:57:06  #其他
+
+【2027元旦檔票房破3億】截至目前，2027元旦檔電影總票房（含預售）已突破3億元。 (央視新聞)
+
+---
+
+### 2027-01-02 16:56:30  #MKT News #WTI #Impact bullish #Brent #XAUUSD
+
+【Former Iranian science minister killed in attack】Former Iranian science minister Kamran Daneshjoo and his family were killed in U.S.-Israeli attacks on Iran, Iran's Science Minister Hossein Simaei Saraf said in a condolence message on Jan. 2.
+
+---
+
+### 2027-01-02 16:56:08  #焦點 #國際
+
+【伊朗前科學部長遭襲身亡】伊朗科學部長侯賽因·西邁·薩拉夫今天（1月2日）發表唁電說，前科學部長卡姆蘭·達內什朱及其家人在美以對伊朗發動的襲擊中身亡。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 16:55:05  #MKT News #Commodities #Energy #Brent #Impact bullish
+
+QatarEnergy said all vessels, including oil and gas carriers, had been instructed to leave its ports at Ras Laffan and Mesaieed Industrial City immediately.
+
+---
+
+### 2027-01-02 16:54:50  #公司
+
+卡達能源公司：已接到指令，撤離拉斯拉凡港及梅賽義德港。所有港口作業暫停，直至另行通知。
+
+---
+
+### 2027-01-02 16:54:33  #MKT News #Important #Commodities #Energy
+
+QatarEnergy said port operations have been suspended.
+
+---
+
+### 2027-01-02 16:53:22  #公司
+
+卡達能源公司所有港口作業暫停。
+
+---
+
+### 2027-01-02 16:53:14  #國際
+
+以色列：部分天然氣儲氣庫的作業已暫停。
+
+---
+
+### 2027-01-02 16:52:50  #MKT News #Market Regions #Emerging Markets #Brent #Impact bullish #WTI #XAUUSD
+
+A UAE official said Iran made a mistake by attacking the UAE and the Gulf region.
+
+---
+
+### 2027-01-02 16:52:39  #國際
+
+伊朗最高領袖的社媒賬號釋出了《古蘭經》中《勝利章》的經文。
+
+---
+
+### 2027-01-02 16:52:06  #國際
+
+阿聯酋官員表示，伊朗正在加深地區危機。
+
+---
+
+### 2027-01-02 16:51:21  #MKT News #XAUUSD #Impact bullish #WTI
+
+A fire broke out at the U.S. Embassy in Riyadh after it was attacked, officials said, AP reported.
+
+---
+
+### 2027-01-02 16:51:15  #國際
+
+阿聯酋：伊朗攻擊阿聯酋和海灣地區是錯誤的。
+
+---
+
+### 2027-01-02 16:50:43  #MKT News #Important #Market Regions #WTI #Impact bullish #XAUUSD
+
+【Iranian supreme leader's social media account posts update】Iranian Supreme Leader Mojtaba Khamenei's official social media account posted a religious message on the 2nd, without mentioning a resumption of U.S.-Israeli strikes on Iran. An Israeli military spokesman earlier confirmed Mojtaba was among the targets and said Israel was closely monitoring the outcome of the strikes.
+
+---
+
+### 2027-01-02 16:50:07  #焦點 #國際
+
+【伊朗最高領袖社媒賬號更新動態】伊朗最高領袖穆傑塔巴·哈梅內伊的社交媒體官方賬號2日更新動態，釋出一條帖文。帖文內容關於宗教，未提及美以重啟對伊朗軍事打擊。 稍早前，以色列國防軍發言人證實，穆傑塔巴是襲擊目標之一，以方正在密切關注襲擊結果。（新華社）
+
+---
+
+### 2027-01-02 16:49:58  #宏觀 #國際
+
+【高市早苗：日本將加強中東撤僑準備，密切監測油價並適時出臺能源補貼】日本首相高市早苗表示，關於伊朗局勢，日本政府正全力開展資訊收集與分析，並確保日本相關船舶的安全，同時全力保障中東地區日本公民的安全。目前，日本已對包括伊朗在內的部分國家釋出了“撤離建議”，預計很快還將對海灣國家等周邊國家釋出“停止前往建議”。截至目前，尚未收到日本公民受害的相關報告，但日本政府將繼續採取一切必要措施，全力保障日本公民安全。此外，能源穩定供應是保障國民生活和經濟活動的基礎。日本政府將密切關注並分析未來國際原油價格走勢，同時靈活採取必要措施，包括實施燃油補貼、電費和燃氣費補助，以及落實在臨時國會上透過的《原油等採購多元化法》等。
+
+---
+
+### 2027-01-02 16:49:56  #MKT News #Commodities #Energy #Market Regions #Japan & APAC #WTI #Impact bullish #Brent
+
+【Japan to step up Middle East evacuation preparations, monitor oil prices and provide energy subsidies as needed】Prime Minister Sanae Takaichi said Japan is gathering and analyzing information on Iran, securing Japanese vessels and protecting Japanese nationals in the Middle East. Tokyo has issued evacuation advisories for Iran and some other countries and expects to issue avoid-travel advisories soon for Gulf states and neighboring countries. No Japanese nationals have been reported harmed. The government will monitor international crude prices and take flexible measures as needed, including fuel subsidies, electricity and gas bill support, and implementation of a law to diversify crude oil and other procurement sources.
+
+---
+
+### 2027-01-02 16:49:51  #國際
+
+【阿曼蘇哈爾港已要求船隻駛離港口】當地時間1月2日，兩名訊息人士透露，阿曼蘇哈爾港已要求船隻駛離港口，前往國際水域。此前，伊朗威脅稱，將把停靠在海灣地區石油碼頭的油輪作為打擊目標。（央視新聞）
+
+---
+
+### 2027-01-02 16:49:19  #MKT News
+
+Qatar issued a security alert, warning of a heightened threat level.
+
+---
+
+### 2027-01-02 16:49:10  #MKT News #Brent #Impact bullish #XAUUSD
+
+Explosions were heard in Riyadh, Saudi Arabia’s capital, Xinhua reports.
+
+---
+
+### 2027-01-02 16:48:31  #其他
+
+卡達向手機發布安全警報，警告威脅等級升高。
+
+---
+
+### 2027-01-02 16:48:12  #其他
+
+沙烏地阿拉伯首都利雅得2日上午傳出爆炸聲。（新華社）
+
+---
+
+### 2027-01-02 16:46:16  #MKT News
+
+Military means cannot resolve the issue, Oman’s foreign minister says.
+
+---
+
+### 2027-01-02 16:45:16  #其他
+
+科威特取消、改道或推遲部分航班。
+
+---
+
+### 2027-01-02 16:44:26  #國際
+
+阿曼外交部長：沒有軍事解決方案。
+
+---
+
+### 2027-01-02 16:43:48  #公司
+
+【廣州“高鐵進城”重點控制性工程全隧貫通】從中國鐵路廣州局集團有限公司獲悉，2027年1月1日下午，隨著中鐵十八局“眷誠號”盾構機在西塱豎井平穩破壁出洞，廣（廣州站）南（廣州南站）聯絡線重點控制性工程西塱隧道實現全隧貫通。（新華社）
+
+---
+
+### 2027-01-02 16:43:36  #其他
+
+上海市氣象臺2027年01月02日16時40分發布上海市低溫黃色預警訊號：預計明天早晨，本市大部郊區最低氣溫將降至零下3℃以下，請注意防寒保暖。
+
+---
+
+### 2027-01-02 16:43:20  #MKT News
+
+Emirates: Several flights have been cancelled amid the current situation.
+
+---
+
+### 2027-01-02 16:42:23  #國際
+
+美國總統特朗普2日在社交媒體上釋出圖片稱，伊朗27個省的159個地點遭到美以打擊。伊朗共有31個省。 （新華社）
+
+---
+
+### 2027-01-02 16:42:14  #公司 #國際 #原創
+
+【印尼總統計劃本月訪問印度信實集團煉油廠】據知情人士稱，印尼總統普拉博沃計劃於本月訪問印度億萬富翁穆克什·安巴尼（Mukesh Ambani）在印度西部擁有的煉油綜合體。報道稱，普拉博沃預計將於1月下旬訪問印度，參加一場多邊活動並與印度總理納倫德拉·莫迪舉行會晤。在此期間，他可能會參觀信實工業集團位於古吉拉特邦賈姆納加爾（Jamnagar）的設施，旨在探討進口成品油的相關協議。信實工業旗下的賈姆納加爾綜合體擁有兩座煉油廠，合計原油加工能力約為每天140萬桶。
+
+---
+
+### 2027-01-02 16:42:00  #公司
+
+阿聯酋航空表示，由於當前局勢，該公司已取消多架航班。
+
+---
+
+### 2027-01-02 16:40:09  #公司 #國際
+
+【美軍暫停霍爾木茲海峽護航】據彭博社援引參與霍爾木茲海峽油氣運輸訊息人士的話報道，在美國、以色列對伊朗發動新一輪空襲後，美軍今天（1月2日）通知航運公司，已暫停為尋求穿越霍爾木茲海峽的船隻提供安全保障支援。報道稱，美軍建議船隻不要過海峽，並表示無法保障船隻及船員安全。報道未說明該項支援服務將於何時恢復。 （CCTV國際時訊）
+
+---
+
+### 2027-01-02 16:37:06  #焦點 #國際
+
+【以軍稱正查刺殺穆傑塔巴結果】以色列國防軍發言人埃菲·德弗林發表宣告，確認以軍對伊朗最高領袖穆傑塔巴·哈梅內伊實施了刺殺，稱其結果仍在核查中。以軍200多架戰機空襲伊朗以軍史上最大規模空中行動德弗林表示，以色列空軍此次出動超過200架戰鬥機，是其歷史上規模最大的空中行動之一。打擊目標還包括以方所稱負責向以色列發射數百枚導彈的人員，以及伊朗核計劃中的“關鍵點”。他稱，此次行動經過周密規劃，依託情報及對伊朗導彈發射陣地、防空系統的持續監視，協調數百架飛機同時行動。談及黎巴嫩真主黨可能參戰，德弗林表示，以軍已為多戰線戰爭作好準備，並加強北部防禦及進攻能力。他警告稱，真主黨若採取行動，將付出沉重代價。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 16:36:50  #MKT News #Important #WTI #Impact bullish #XAUUSD #S&P500 #Impact bearish
+
+【Israeli military checking outcome of operation targeting Mojtaba Khamenei】The Israeli military said it targeted Iran’s Supreme Leader Mojtaba Khamenei in an assassination operation and is still assessing the outcome. More than 200 Israeli fighter jets took part in what the military described as one of its largest-ever air operations, striking personnel it said were responsible for firing hundreds of missiles at Israel and key points in Iran’s nuclear program. The military said it was prepared for a multi-front war and had strengthened its defenses and offensive capabilities in northern Israel, warning Hezbollah it would pay a heavy price if it joined the conflict.
+
+---
+
+### 2027-01-02 16:35:58  #MKT News #Important #Commodities #Energy #Brent #Impact bullish #WTI
+
+Oman’s Sohar Port has told vessels to leave for international waters after Iran threatened to strike tankers docked at oil terminals in the Gulf, two sources said.
+
+---
+
+### 2027-01-02 16:35:52  #國際
+
+在伊朗威脅要襲擊停靠在海灣石油碼頭的油輪後，阿曼的蘇哈爾港已通知船隻離開前往國際水域。
+
+---
+
+### 2027-01-02 16:35:17  #MKT News #WTI #Impact bullish #Brent #XAUUSD
+
+Israeli military: More than 200 aircraft have completed a wave of strikes on Iran.
+
+---
+
+### 2027-01-02 16:34:41  #國際
+
+以色列國防軍表示，已對伊朗的導彈指揮中心和防空系統實施打擊。
+
+---
+
+### 2027-01-02 16:34:18  #國際
+
+以色列國防軍：超過200架飛機參與了對伊朗的一連串空襲。
+
+---
+
+### 2027-01-02 16:34:06  #MKT News #Important #XAUUSD #Impact bullish #Brent #S&P500 #Impact bearish
+
+【Israel confirms Iran's supreme leader was a target, says it is monitoring outcome】An Israeli military spokesman said on the 2nd that Iran's Supreme Leader Mojtaba Khamenei was among the targets and that Israel was closely monitoring the outcome.
+
+---
+
+### 2027-01-02 16:33:58  #其他
+
+沙特稱Al Khobar的危險已經過去。
+
+---
+
+### 2027-01-02 16:33:49  #國際
+
+以色列軍方發言人表示，以色列近幾個月發現伊朗試圖研發非常規武器。
+
+---
+
+### 2027-01-02 16:33:19  #國際
+
+【伊媒稱美以襲擊致伊朗25人死亡】綜合伊朗媒體今天（1月2日）的報道以及伊朗紅新月會今天（1月2日）釋出的訊息，伊朗27個省份的多個地點遭到美國和以色列的襲擊。目前已有至少25人死亡、超過100人受傷。 另據以色列媒體今天（1月2日）報道，根據以色列國家急救服務機構“紅色大衛盾”統計，有108人在前往避難所過程中受輕傷。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 16:32:52  #其他
+
+沙特稱達曼的危險已經過去。
+
+---
+
+### 2027-01-02 16:32:29  #其他 #焦點 #國際
+
+以色列國防軍發言人2日證實，伊朗最高領袖穆傑塔巴·哈梅內伊是襲擊目標之一，以方正在密切關注襲擊結果。（新華社）
+
+---
+
+### 2027-01-02 16:29:51  #其他
+
+沙烏地阿拉伯就胡拜爾地區潛在危險發出警告。
+
+---
+
+### 2027-01-02 16:29:42  #焦點 #國際
+
+以色列國防軍發言人證實，以色列在夜間空襲中試圖擊殺伊朗最高領袖哈梅內伊，結果仍在評估中。
+
+---
+
+### 2027-01-02 16:29:01  #其他
+
+沙烏地阿拉伯就達曼的潛在危險發出警告。
+
+---
+
+### 2027-01-02 16:28:35  #MKT News #XAUUSD #Impact bullish #Brent
+
+An Israeli military spokesperson said Israel had detected Iranian efforts to develop unconventional weapons in recent months.
+
+---
+
+### 2027-01-02 16:28:30  #國際
+
+以色列總理：政府將於上午11:30召開安全簡報會。
+
+---
+
+### 2027-01-02 16:28:30  #MKT News
+
+Bahrain’s Interior Ministry issued an alert over a potential threat.
+
+---
+
+### 2027-01-02 16:27:58  #國際
+
+以色列總理將舉行安全形勢評估會議。
+
+---
+
+### 2027-01-02 16:27:15  #焦點 #國際
+
+【美媒稱美軍暫停在霍爾木茲海峽提供護航】據美國媒體2日報道，美國軍方通知航運公司，在美以對伊朗重啟軍事打擊後，已暫停為尋求穿越霍爾木茲海峽的船隻提供安全支援。（新華社）
+
+---
+
+### 2027-01-02 16:26:47  #其他
+
+巴林釋出潛在威脅警報。
+
+---
+
+### 2027-01-02 16:26:10  #國際
+
+以色列國防軍：納哈爾奧茲的警報聲被證實為虛假警報。
+
+---
+
+### 2027-01-02 16:24:58  #MKT News #Commodities #Energy #Market Regions #Japan & APAC
+
+Japanese Prime Minister Sanae Takaichi said the government is closely monitoring oil prices and will take measures as needed. Travel advisories will be issued.
+
+---
+
+### 2027-01-02 16:24:53  #國際
+
+【沙特呼籲重返外交途徑】沙烏地阿拉伯呼籲結束美國與伊朗之間的緊張升級並重回外交途徑，同時敦促為卡達和巴基斯坦恢復調解努力創造條件。
+
+---
+
+### 2027-01-02 16:24:08  #國際
+
+日本首相高市早苗：正密切關注油價，並將根據需要採取措施。
+
+---
+
+### 2027-01-02 16:23:19  #其他
+
+伊拉克武裝部隊總司令辦公室2日發表宣告說，位於伊拉克北部的埃爾比勒機場遭到4次襲擊。（新華社）
+
+---
+
+### 2027-01-02 16:23:03  #MKT News #AIRARABIA.DU #Impact bearish
+
+Air Arabia: Some flights to and from the UAE may be delayed due to the current regional situation.
+
+---
+
+### 2027-01-02 16:22:34  #國際
+
+以色列國防軍：納哈爾奧茲地區拉響警報。
+
+---
+
+### 2027-01-02 16:22:25  #國際
+
+日本首相稱將釋出旅行警告。
+
+---
+
+### 2027-01-02 16:22:02  #其他
+
+阿拉伯航空：受當前地區局勢影響，部分往返阿聯酋的航班可能出現延誤。
+
+---
+
+### 2027-01-02 16:21:46  #MKT News #Important #Commodities #Energy #WTI #Impact bullish #Brent
+
+Iran’s Shazand Petrochemical Complex in Markazi province was just attacked, the official IRNA news agency reported.
+
+---
+
+### 2027-01-02 16:21:11  #國際
+
+日本將建議民眾避免前往伊朗周邊國家旅行。
+
+---
+
+### 2027-01-02 16:21:03  #MKT News
+
+【Iranian Railways restores passenger service on most lines】Iranian Railways said passenger trains resumed on all lines from noon today, except services originating in Mashhad. Repair and debris-clearing work is underway after a U.S.-Israeli strike hit a site along the Tehran-Mashhad railway, the company said in a second notice.
+
+---
+
+### 2027-01-02 16:20:55  #焦點 #國際
+
+位於伊朗中央省沙贊德石化綜合體剛剛遭到襲擊。
+
+---
+
+### 2027-01-02 16:20:39  #國際
+
+【美以襲擊伊朗馬什哈德市致9死68傷】據伊朗學生通訊社2日報道，美國和以色列對伊朗東北部城市馬什哈德發動的襲擊已造成9人死亡、68人受傷，救援人員正在遇襲地點開展救援工作。另據伊朗伊斯蘭共和國廣播電視臺當天報道，德黑蘭市消防和安全服務部門在襲擊發生後展開救援行動，已從廢墟和受損建築物中救出30名被困人員。（新華社）
+
+---
+
+### 2027-01-02 16:19:28  #國際
+
+美國《紐約時報》2日援引兩名官員的話報道，美國駐沙烏地阿拉伯大使館當天遭無人機襲擊。尚不清楚是誰發動的襲擊。 還有外媒報道，該使館當天遭無人機3次襲擊。目擊者稱，使館上方升起了煙霧。（新華社）
+
+---
+
+### 2027-01-02 16:19:20  #MKT News
+
+【Israel's Ben Gurion airport expected to remain closed until Jan. 6】Israel's Ben Gurion International Airport is expected to remain closed at least until Wednesday, Jan. 6, due to the security situation, Channel 12 reported, citing a senior Transport Ministry official. Tens of thousands of Israelis are estimated to be stranded abroad, with authorities preparing repatriation flights.
+
+---
+
+### 2027-01-02 16:18:30  #國際
+
+【以色列機場關閉至1月6日】據以色列第12頻道電視臺援引交通部高階官員訊息報道，受當前安全域性勢影響，以色列特拉維夫的本-古裡安國際機場預計將至少關閉至下週三（1月6日）。據估計，數萬名以色列人將因此滯留海外。有關方面正為啟動接返航班作準備。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 16:15:40  #MKT News #Brent #Impact bullish #XAUUSD #S&P500 #Impact bearish
+
+Saudi air defenses intercepted and destroyed two ballistic missiles launched from Iran toward the Riyadh region, the Defense Ministry said.
+
+---
+
+### 2027-01-02 16:15:30  #MKT News #WTI #Impact bullish #XAUUSD #S&P500 #Impact bearish
+
+【Israeli media reports deputy Iranian armed forces official killed in strike】An Israeli television channel reported on the 2nd that Ahmad Abdullah Zadeh, deputy head of intelligence and security at Iran’s Armed Forces General Staff, and his wife were killed in U.S.-Israeli strikes. Iran has not commented, and the report could not be verified.
+
+---
+
+### 2027-01-02 16:15:08  #MKT News #WTI #Impact bullish #XAUUSD #S&P500 #Impact bearish
+
+【Iran's Revolutionary Guard outlines scope of retaliation】After U.S.-Israeli strikes on Iran on Jan. 2, the Islamic Revolutionary Guard Corps said its aerospace, ground and naval forces launched a large-scale coordinated operation, dubbed Clear Victory, using missiles and drones to target U.S. military assets across the Middle East and Israeli military targets. A map of the operation's initial waves showed areas spanning Oman's Duqm port, military bases on the southern Persian Gulf coast, northern Iraq, Jordan and Israeli territory along the Mediterranean. Targets included Israeli air bases, naval logistics centers and defense industry facilities, as well as U.S. bases in several Middle Eastern countries. The IRGC said it would retaliate without geographic limits under orders from Iran's commander-in-chief.
+
+---
+
+### 2027-01-02 16:14:50  #國際
+
+沙烏地阿拉伯攔截了兩枚射向利雅得的伊朗導彈。
+
+---
+
+### 2027-01-02 16:14:35  #焦點 #國際
+
+以色列“新訊息”電視臺2日報道稱，伊朗武裝部隊總參謀部情報與安全副部長艾哈邁德·阿卜杜拉·扎德及其妻子在美以襲擊中身亡。目前伊朗方面尚未就此作出回應，無法證實這一訊息的真實性。（新華社）
+
+---
+
+### 2027-01-02 16:14:25  #國際
+
+據報道，美國駐沙特首都大使館起火。
+
+---
+
+### 2027-01-02 16:13:50  #國際
+
+【伊朗革命衛隊公佈反擊覆蓋範圍】據伊朗伊斯蘭革命衛隊釋出宣告，今天（1月2日），美以對伊朗發動襲擊後，革命衛隊航空航天部隊、地面部隊和海軍隨即展開代號“明確勝利”大規模協同打擊，使用導彈和無人機打擊美國在中東地區的軍事目標以及以色列的軍事目標。革命衛隊還發布地圖展示其“明確勝利”行動最初幾波攻勢所涉及的部分交戰區域，從阿拉伯海沿岸的阿曼杜庫姆港、波斯灣南岸的軍事基地，到伊拉克北部、約旦，直至地中海沿岸的以色列縱深地區——打擊目標覆蓋中東多個國家，涉及多種型別，包括以色列空軍基地、海軍後勤保障中心、國防工業設施以及美軍在中東多國的軍事基地。 革命衛隊宣告稱，將根據武裝力量總司令的命令，不受任何地理範圍限制地對敵方作出回擊。
+
+---
+
+### 2027-01-02 16:12:36  #其他
+
+伊拉克卡爾巴拉省遭第二次襲擊，多人死傷。
+
+---
+
+### 2027-01-02 16:12:29  #MKT News
+
+Iraq’s Security Media Cell said a second attack in Karbala province killed several people and wounded many others.
+
+---
+
+### 2027-01-02 16:11:11  #公司
+
+美軍週六通知航運公司，暫停為計劃穿越霍爾木茲海峽的船隻提供安全保障。
+
+---
+
+### 2027-01-02 16:10:30  #MKT News #Important #Brent #Impact bullish #WTI #XAUUSD
+
+【U.S. military suspends protection for ships transiting Strait of Hormuz】The U.S. military notified shipping companies on Saturday that it had suspended protection for vessels planning to transit the Strait of Hormuz, following a new round of U.S. airstrikes on Iran.
+
+---
+
+### 2027-01-02 16:10:17  #公司 #國際
+
+【中東多國稱遭伊朗襲擊 部分國家報告人員傷亡和損失】美國和以色列2日對伊朗發動新一輪軍事行動，伊朗隨後展開反擊，軍事衝突波及中東多國。伊拉克、阿聯酋等國報告人員傷亡和設施受損，部分國家採取關閉領空等緊急措施，地區民航運輸受到影響。伊拉克什葉派民兵武裝“人民動員組織”2日上午發表宣告說，該組織在伊拉克多個省份的多處軍事設施及部分民用區域當天遭襲，初步統計已造成10人死亡、10人受傷，另有財產損失。伊拉克一名安全人士2日告訴新華社記者，美國駐伊拉克大使館當天上午遭到無人機襲擊。伊拉克民航局2日宣佈關閉伊拉克領空，所有航班停飛24小時。阿聯酋迪拜媒體辦公室2日說，迪拜防空系統當天攔截來襲導彈時產生的碎片墜落至一棟建築，造成1名印度籍人員死亡、2人受傷。阿聯酋阿布扎比媒體辦公室當天說，防空系統成功攔截空中威脅後，部分碎片墜落至一棟辦公樓，造成建築輕微受損，另有1名尼泊爾籍人員受輕傷。阿聯酋迪拜機場公司2日表示，鑑於當前地區局勢發展，阿聯酋當天早些時候採取臨時關閉部分領空的措施，迪拜國際機場和阿勒馬克圖姆國際機場部分航班出現延誤或取消。（新華社）
+
+---
+
+### 2027-01-02 16:09:50  #國際
+
+【美國駐伊拉克大使館遭5次無人機襲擊】伊拉克武裝部隊總司令辦公室2日發表宣告說，位於伊拉克首都巴格達“綠區”的美國駐伊拉克大使館當天遭到5次無人機襲擊。新華社記者多次聽到爆炸聲。（新華社）
+
+---
+
+### 2027-01-02 16:09:34  #國際
+
+【約旦譴責伊朗對該國的襲擊】約旦譴責其所稱的“伊朗對約旦王國發動的野蠻且不負責任的襲擊”。此前，約旦軍隊攔截並摧毀了來襲的彈道導彈。約旦外交部發言人福阿德·馬賈利表示，儘管約旦主張透過“外交工具和對話結束升級”，併為政治解決作出自身努力，襲擊仍然發生。約旦外交部還譴責伊朗對海灣合作委員會其他國家的襲擊，並申明有權“採取一切必要措施”保護本國公民安全和領土安全。
+
+---
+
+### 2027-01-02 16:07:21  #MKT News #WTI #Impact bullish #Brent
+
+Iraq’s Security Media Cell said Erbil airport was attacked four times on Saturday.
+
+---
+
+### 2027-01-02 16:06:22  #國際
+
+官員透露，美國駐利雅得大使館週六遭到襲擊。
+
+---
+
+### 2027-01-02 16:06:07  #MKT News #Brent #Impact bullish #WTI #XAUUSD
+
+【U.S. Embassy in Riyadh reportedly attacked】CNN reported that the U.S. Embassy in Riyadh was attacked on Saturday, citing two officials briefed on the incident. It was unclear whether Iran or Iran-backed Yemen-based Houthi forces carried out the attack. The Houthis have recently attacked Saudi Arabia.
+
+---
+
+### 2027-01-02 16:05:56  #其他
+
+伊拉克稱埃爾比勒機場遭到襲擊。
+
+---
+
+### 2027-01-02 16:05:29  #國際
+
+【以色列稱伊朗導彈致1人傷】以色列總理辦公室表示，以色列總理埃森科特將於當地時間今天（1月2日）上午10時30分（北京時間16時30分），與國防部長利伯曼及安全、軍事部門負責人舉行安全形勢評估。此後埃森科特將召開安全內閣會議，聽取安全情況通報，並全面評估形勢。
+
+---
+
+### 2027-01-02 16:00:54  #國際
+
+【以媒稱以軍持續向以北部增兵】據以色列媒體報道，以色列國防軍2日持續向以北部增兵，包括步兵、裝甲兵、工程兵和炮兵部隊。以軍擔心黎巴嫩真主黨可能加入美以伊戰事，屆時以軍方可能需要發動大規模軍事行動。（新華社）
+
+---
+
+### 2027-01-02 16:00:25  #國際
+
+以色列救援部門表示，週六上午，一枚導彈攔截器的碎片落入東耶路撒冷一個巴勒斯坦人聚居區並引發火災，有兩人受傷。
+
+---
+
+### 2027-01-02 15:58:39  #MKT News #Brent #Impact bullish
+
+The Russian Defence Ministry said it struck a vessel carrying Ukrainian military cargo in the Black Sea.
+
+---
+
+### 2027-01-02 15:57:42  #國際
+
+俄羅斯國防部稱其部隊在黑海襲擊了一艘運載烏克蘭軍事貨物的船隻。
+
+---
+
+### 2027-01-02 15:56:43  #國際
+
+伊拉克軍方稱，美國駐巴格達大使館週六上午遭到五次無人機襲擊。
+
+---
+
+### 2027-01-02 15:56:28  #MKT News #WTI #Impact bullish #Brent #XAUUSD
+
+The U.S. Embassy in Baghdad came under five drone attacks on Saturday morning, the Iraqi military said.
+
+---
+
+### 2027-01-02 15:55:45  #MKT News #WTI #Impact bullish #XAUUSD #S&P500 #Impact bearish
+
+【IAEA: Iran confirms Fordow nuclear facility was attacked】The IAEA said on Jan. 2 it had received formal notification from Iran’s nuclear regulator confirming that Fordow was hit by air and missile strikes early that day. No elevated off-site radiation levels had been reported, the regulator said. The IAEA said it was closely monitoring developments.
+
+---
+
+### 2027-01-02 15:55:34  #國際
+
+【國際原子能機構：伊朗證實福爾多核設施遭襲】國際原子能機構當地時間1月2日表示，已收到伊朗核監管機構的正式通報，證實福爾多核設施當天凌晨遭到空襲和導彈襲擊。據伊朗核監管機構通報，目前尚未收到有關該核設施場外輻射水平升高的報告。國際原子能機構表示，將繼續密切關注事態發展。（央視）
+
+---
+
+### 2027-01-02 15:55:24  #MKT News #Brent #Impact bullish #WTI
+
+Kuwait’s air defenses are intercepting hostile missile attacks from Iran, the military said.
+
+---
+
+### 2027-01-02 15:55:20  #MKT News #Brent #Impact bullish #WTI #XAUUSD
+
+【Iranian school in Minab hit again in U.S.-Israeli strike】Iran’s Islamic Revolutionary Guard Corps Navy said the U.S. and Israel struck Shajareh Tayyebeh Elementary School in Minab, Hormozgan province, at 9:50 a.m. local time on Jan. 2. The school was hit in a U.S.-Israeli military campaign on Feb. 28, 2026, killing 168 children. Its ruins were designated a national historic site on April 29 that year.
+
+---
+
+### 2027-01-02 15:55:14  #市場
+
+【元旦假期深圳水貝黃金珠寶市場迎來一波消費熱潮】元旦假期，深圳水貝黃金珠寶市場迎來一波消費熱潮。記者走進水貝商圈，各個金鋪櫃檯前圍滿了顧客，試戴、詢價、消費的市民絡繹不絕。不少門店工作人員忙得腳不沾地，熱門款式剛擺上櫃檯就被搶購一空，有的甚至直接賣斷貨。有銷售表示：由於最近黃金價格下跌，很多顧客一出手就是大金鐲子。作為農曆羊年的應景產品，羊年生肖金飾成為今年元旦的絕對主角，有店主表示：有些款式一出來直接就賣斷貨了。（廣東廣播電視臺）
+
+---
+
+### 2027-01-02 15:53:59  #國際
+
+【伊朗米納卜小學再遭美以襲擊】伊朗伊斯蘭革命衛隊海軍公共關係部門釋出宣告說，當地時間今天（1月2日）上午9時50分，美國和以色列再次襲擊位於伊朗南部霍爾木茲甘省米納卜市的沙賈雷·塔耶貝小學。2026年2月28日，美國和以色列對伊朗發動大規模軍事行動，沙賈雷·塔耶貝小學遭到襲擊，造成168名兒童遇害。同年4月29日，該校廢墟被列為伊朗國家級歷史遺蹟。 (CCTV國際時訊)
+
+---
+
+### 2027-01-02 15:53:21  #國際
+
+科威特表示正在應對伊朗導彈襲擊。
+
+---
+
+### 2027-01-02 15:52:29  #其他 #國際
+
+【伊拉克安巴爾省一處軍事基地遭空襲，造成3名士兵死亡】伊拉克國防部表示，安巴爾省魯特拜地區一處伊拉克陸軍基地遭空襲，死亡士兵人數升至3人，另有14人受傷。死者包括一名中尉和兩名准尉。伊拉克國防部譴責此次襲擊是“對伊拉克主權和領土完整的侵犯”，但未說明其認為何方應對此負責。軍方此前表示，巴格達及其他地區的什葉派民兵武裝“人民動員力量”所屬基地，以及卡爾巴拉一處什葉派宗教場所也遭到空襲。
+
+---
+
+### 2027-01-02 15:50:46  #MKT News #Market Regions #Emerging Markets
+
+Saudi Arabia’s Civil Defense said the danger alert in Riyadh has been lifted.
+
+---
+
+### 2027-01-02 15:50:35  #其他
+
+沙特表示，阿爾卡吉的危險已經過去。
+
+---
+
+### 2027-01-02 15:50:11  #其他
+
+沙烏地阿拉伯表示，利雅得市的危險已經過去。
+
+---
+
+### 2027-01-02 15:49:43  #MKT News #Market Regions #Greater China
+
+【China cross-regional travel tops 200 mln on first day of New Year holiday】Cross-regional passenger trips in China totaled 205.083 mln on Jan. 1, 2027, the Ministry of Transport said.
+
+---
+
+### 2027-01-02 15:49:37  #國際
+
+【烏克蘭多地遭空襲 基輔拉響防空警報】烏克蘭空軍2日在社交媒體發文稱，1日晚至2日凌晨，俄軍對烏克蘭多地發動導彈和無人機襲擊，9處地點遭襲。烏空軍稱，俄軍在此次空襲中共發射107架無人機，但未透露發射導彈數量。截至2日8時，烏防空火力和電子戰部隊攔截和壓制了92架俄無人機。烏國家緊急情況局2日在社交媒體發文稱，當天凌晨，蘇梅市遭俄軍空襲。截至當天早上，襲擊已造成11人受傷，54名居民被疏散。自2日凌晨起，記者在烏克蘭首都基輔聽到兩輪防空警報，基輔市第聶伯區附近空域實施多輪防空作業。截至發稿時，空襲警報尚未解除。（新華社）
+
+---
+
+### 2027-01-02 15:48:02  #國際
+
+伊朗司法總監埃傑伊：伊朗將對侵略者予以果斷回擊。
+
+---
+
+### 2027-01-02 15:47:17  #經濟數據 #中國
+
+【元旦假期第二天 全社會跨區域人員流動量預計18625萬人次】據央視新聞，從交通運輸部瞭解到，今天，也就是元旦假期第2天，預計全社會跨區域人員流動量18625萬人次，比2026年同期增長0.8%。
+
+---
+
+### 2027-01-02 15:46:54  #MKT News #WTI #Impact bullish #XAUUSD #S&P500 #Impact bearish
+
+【Israel says it continues strikes on Iran missile launch sites and air defenses】Dozens of Israeli fighter jets carried out multiple waves of strikes with large quantities of munitions on Iranian missile launch sites, air defenses and personnel operating at the sites over the past several hours, the Israeli military said on the morning of the 2nd. Iran had been rebuilding its ballistic missile program for planned attacks on Israel and the wider region, the military said, adding that it was continuing to intensify strikes on Iran’s missile and air defense systems.
+
+---
+
+### 2027-01-02 15:46:43  #國際
+
+據官方媒體報道，美以襲擊伊朗馬什哈德，造成8人死亡。
+
+---
+
+### 2027-01-02 15:46:33  #MKT News #Market Regions #Greater China
+
+【Cross-regional passenger trips forecast at 186.25 mln on second day of New Year holiday】China's Ministry of Transport forecasts 186.25 mln cross-regional passenger trips on the second day of the New Year holiday, up 0.8% from the same day in 2026. Rail trips are expected to rise 2.4% to 12.51 mln, road trips 0.8% to 171.11 mln and waterway trips 11% to 950,000. Air passenger trips are forecast at 1.68 mln.
+
+---
+
+### 2027-01-02 15:45:52  #其他
+
+【元旦假期首日我國交通出行人數超2億人次】交通運輸部發布資料顯示，2027年1月1日，全社會跨區域人員流動量20508.3萬人次。
+
+---
+
+### 2027-01-02 15:45:38  #MKT News #Important #WTI #Impact bullish #Brent #XAUUSD
+
+The IAEA said it had formally received a notification from the Atomic Energy Organization of Iran that the Fordow nuclear facility was hit by airstrikes and missile attacks early today local time. No increase in off-site radiation levels has been reported.
+
+---
+
+### 2027-01-02 15:45:20  #其他
+
+【元旦假期第二天 全社會跨區域人員流動量預計18625萬人次】從交通運輸部瞭解到，今天，也就是元旦假期第2天，預計全社會跨區域人員流動量18625萬人次，比2026年同期增長0.8%。其中：鐵路客運量預計1251萬人次，同比增長2.4%。公路人員流動量預計17111萬人次，同比增長0.8%。水路客運量預計95萬人次，同比增長11%。民航客運量預計168萬人次。
+
+---
+
+### 2027-01-02 15:44:59  #國際
+
+國際原子能機構：據伊朗原子能組織稱，“未報告場外輻射水平上升”。
+
+---
+
+### 2027-01-02 15:44:47  #國際
+
+國際原子能機構：已正式收到伊朗原子能組織通知，稱福爾多核設施於當地時間今日凌晨“遭到空襲和導彈襲擊”。
+
+---
+
+### 2027-01-02 15:44:37  #國際
+
+在伊拉克首都巴格達拍攝的影片顯示，天空中出現爆炸，似乎是無人機在戒備森嚴的綠區上空被攔截。美國大使館及多個外交機構和政府建築均位於綠區。美國大使館發言人拒絕置評。與此同時，伊拉克北部埃爾比勒機場附近區域可見煙霧升起，當地居民聽到爆炸聲。美軍此前曾駐紮在埃爾比勒機場附近的一處基地，但美國已於去年完成從伊拉克撤出剩餘部隊。
+
+---
+
+### 2027-01-02 15:42:41  #國際
+
+以色列前國防部長卡茨週六表示，他在離任前已監督了數月的美以聯合打擊伊朗的準備工作。卡茨在X平臺上發文稱，此次行動對於應對他所稱的伊朗化學武器威脅迅速發展和進一步削弱德黑蘭核計劃是必要的。他表示，以色列軍方是在與美國中央司令部充分協調下籌備此次行動的。
+
+---
+
+### 2027-01-02 15:42:02  #其他
+
+【伊拉克宣佈臨時關閉全境領空24小時】伊拉克民航局2日發表宣告說，出於安全原因，伊拉克臨時關閉全境領空24小時，所有入境、出境以及飛越航班全部停飛。（新華社）
+
+---
+
+### 2027-01-02 15:40:34  #MKT News #WTI #Impact bullish #XAUUSD #S&P500 #Impact bearish
+
+【U.S. media: After resuming strikes, U.S. privately urges Iran not to retaliate】The White House privately urged Iran through direct and indirect channels not to retaliate, to avoid escalation, shortly after the U.S. and Israel resumed hostilities against Iran, U.S. media reported on the 2nd, citing people familiar with the matter.
+
+---
+
+### 2027-01-02 15:40:23  #焦點 #國際
+
+【以軍稱對伊朗導彈發射場和防空系統等進行精確打擊】以色列國防軍2日在社交媒體上說，過去幾個小時裡，數十架以軍戰機分多次、使用多種彈藥，對伊朗的導彈發射場、防空系統以及在發射場活動的人員進行了精確打擊。伊朗一直在努力恢復其彈道導彈陣列，以色列國防軍將繼續加強對伊朗導彈陣列和防空系統的打擊。（新華社）
+
+---
+
+### 2027-01-02 15:39:15  #公司 #國際
+
+【伊朗領空關閉至1月3日】伊朗民航機構釋出公告說，鑑於美國和以色列持續對伊朗發動襲擊，為保障飛行安全，伊朗領空關閉時間將延長至當地時間1月3日12時（北京時間1月3日16時30分）。伊朗民航機構發言人呼籲民眾和旅客暫勿前往機場，透過媒體或伊朗民航機構官方網站了解航班最新動態。
+
+---
+
+### 2027-01-02 15:38:43  #其他
+
+【95.48萬人次 元旦假期首日深圳鐵路客流創新高】據深視新聞，從深圳鐵路部門獲悉，2027年1月1日，深圳鐵路到發旅客95.48萬人次，同比增長5.43%，其中傳送54.85萬人次、到達40.63萬人次，創下歷史同期新高。
+
+---
+
+### 2027-01-02 15:38:27  #其他
+
+沙烏地阿拉伯釋出哈爾吉地區潛在危險警報。
+
+---
+
+### 2027-01-02 15:38:15  #其他
+
+【沙特首都利雅得收到防空警報】當地時間2日，沙特首都利雅得收到防空警報。（央視新聞）
+
+---
+
+### 2027-01-02 15:38:02  #國際
+
+【伊朗最高領袖顧問：將打擊所有用於攻擊伊朗的基地和補給線】伊朗最高領袖的顧問穆罕默德·穆赫貝爾在X平臺上表示：“他們在任何地點用來對付我們的每一個基地、補給線和重要利益都將是我們果斷反擊的目標。這場戰爭不再是區域性的，而是跨區域的。侵略者已經將戰火蔓延到區域之外，他們必須明白，伊朗的威懾力量也是針對這一領域而設計的。敵人選擇了這場戰爭的開始，但我們將決定戰爭結束的時間、規模和強度。”
+
+---
+
+### 2027-01-02 15:37:39  #MKT News #Brent #Impact bullish #WTI #XAUUSD
+
+Israel's military says it will continue striking Iran's rebuilt missile systems.
+
+---
+
+### 2027-01-02 15:35:31  #國際
+
+以色列國防軍：加強對伊朗導彈陣列的打擊。
+
+---
+
+### 2027-01-02 15:35:21  #MKT News
+
+Saudi civil defense authorities issued an alert over a potential hazard in Riyadh.
+
+---
+
+### 2027-01-02 15:35:18  #其他
+
+沙特釋出利雅得市潛在危險警報。
+
+---
+
+### 2027-01-02 15:34:20  #國際
+
+印度航空表示，由於西亞局勢不斷變化以及由此導致的空域關閉，部分航班已改道，另有多個航班被取消。
+
+---
+
+### 2027-01-02 15:34:12  #焦點 #國際
+
+【美媒：重啟打擊後 美國傳話伊朗勿報復】據美國媒體2日報道，知情人士透露，美國和以色列對伊朗重啟戰事後不久，白宮透過直接和間接渠道向伊朗私下傳話，敦促其不要報復，以免引發局勢升級。白宮傳話稱，最新一輪戰事可能很快結束，但報復會導致軍事行動延長。（新華社）
+
+---
+
+### 2027-01-02 15:33:53  #國際
+
+以色列國防軍：繼續打擊伊朗導彈基地和防空系統。
+
+---
+
+### 2027-01-02 15:31:26  #國際
+
+新加坡外交部建議公民推遲所有前往中東的旅行。
+
+---
+
+### 2027-01-02 15:30:51  #國際
+
+伊朗：將打擊所有用於攻擊伊朗的基地和補給線。
+
+---
+
+### 2027-01-02 15:30:32  #MKT News #Brent #Impact bullish #XAUUSD
+
+【Qatar strongly condemns renewed Iranian attacks on Qatar and six Arab states】Qatar’s Foreign Ministry condemned renewed Iranian attacks on Qatar, Jordan, the UAE, Bahrain, Saudi Arabia, Oman and Kuwait, warning that military escalation could widen and threaten regional and international security. It urged Iran to halt attacks and return to dialogue, and said Qatar has the right under Article 51 of the U.N. Charter to take all necessary measures to protect its sovereignty, security and interests. Qatar voiced full support for the six Arab states and measures they take to safeguard their security, stability, sovereignty and territorial integrity.
+
+---
+
+### 2027-01-02 15:30:21  #國際
+
+特朗普表示，美國週六襲擊伊朗時投下了其武器庫中威力最強的非核武器，被稱為“炸彈之母”。
+
+---
+
+### 2027-01-02 15:29:25  #MKT News #Market Regions #Brent #Impact bullish #WTI #XAUUSD
+
+【Oman and Qatar report damage at multiple sites】Multiple sites in Oman were hit by falling debris and projectiles amid an escalation in regional tensions, the Oman News Agency reported early Saturday, citing a security source. The source of the projectiles was not identified. Oman has mediated between Washington and Tehran but was hit by Iranian attacks several times last year. Qatar’s Interior Ministry said a drone struck a facility in the Wadi Aba Saleel Logistics Area, causing property damage but no injuries. The drone’s origin was not identified.
+
+---
+
+### 2027-01-02 15:27:58  #國際
+
+【美以軍事行動持續 伊朗稱將展開毀滅性回擊】伊朗總統佩澤希齊揚2日表示，美國在以色列煽動和支援下，再次開始對伊朗的侵略，伊朗將進行毀滅性回擊。據以色列媒體報道，以色列國防軍總參謀長扎米爾當天與美軍中央司令部司令庫珀討論了未來24小時內針對伊朗的聯合行動。佩澤希齊揚說，伊朗勇敢的戰士們將像過去一樣，在戰場上展現出堅定不移的意志，進行毀滅性回擊，讓敵人蒙羞、後悔。伊朗政府和官員將與軍方並肩作戰。（新華社）
+
+---
+
+### 2027-01-02 15:27:57  #MKT News #XAUUSD #Impact bullish #WTI #Brent
+
+【U.S. and Israel strike civilian infrastructure across Iran】On Jan. 2 local time, Iran’s Islamic Revolutionary Guard Corps said U.S. and Israeli strikes hit civilian infrastructure across Iran, disrupting road and rail transport and damaging airport facilities, power assets, industrial sites and a broadcaster. Two bridges, including the Lake Urmia crossing, were hit, disrupting the Tabriz-Urmia road and prompting closures on highways including Khorramabad-Borujerd. Damage to the rail line to Mashhad halted passenger trains. Struck sites also included Mehrabad, Payam and Isfahan airports, facilities at Chabahar and Konarak airports, the Shiraz power plant, a substation, an aluminum plant, a copper smelter, an industrial zone and state broadcaster IRIB’s East Azerbaijan provincial branch.
+
+---
+
+### 2027-01-02 15:27:18  #國際
+
+【美以襲擊伊朗多處民用基礎設施】美國和以色列今天（1月2日）對伊朗多處民用基礎設施發動襲擊，涉及公路、鐵路、電力、工業、航空運輸及廣播電視等領域。公路運輸方面，包括烏魯米耶湖跨湖大橋在內的兩座橋樑遭襲，大不里士至烏魯米耶的道路交通中斷，霍拉馬巴德至博魯傑爾德等高速公路封閉。鐵路運輸方面，通往馬什哈德的鐵路線受損，旅客列車停運。航空運輸方面，梅赫拉巴德機場、帕亞姆機場、伊斯法罕機場以及恰巴哈爾和科納拉克的機場設施遭襲。此外，設拉子發電廠、一座變電站、一家鋁廠、一家銅冶煉廠和一處工業區也遭到襲擊。伊朗伊斯蘭共和國廣播電視臺東亞塞拜然省分臺同樣遭襲。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 15:25:14  #國際
+
+以色列表示，對伊朗的打擊將至少再持續24小時。
+
+---
+
+### 2027-01-02 15:24:26  #MKT News
+
+Qatar said it is willing to continue coordinating mediation efforts with Pakistan and regional and international partners.
+
+---
+
+### 2027-01-02 15:24:10  #MKT News
+
+Qatar said further escalation is not in any party’s interest.
+
+---
+
+### 2027-01-02 15:23:44  #MKT News #XAUUSD #Impact bullish #Brent
+
+【Israel weakens Hezbollah preemptively to deter it from joining military action against Iran】Israel feared Hezbollah would join the fighting and launch missiles from Lebanon, Axios reported. The killing of a senior Hezbollah military commander days earlier was also part of preparations to resume military operations against Iran, a senior Israeli official said. The move was intended to weaken Hezbollah and deter it from joining Iran’s side. Since the airstrikes began, Israel has warned Hezbollah publicly and privately not to intervene.
+
+---
+
+### 2027-01-02 15:23:34  #MKT News
+
+Qatar called for immediate de-escalation and a return to dialogue and diplomacy.
+
+---
+
+### 2027-01-02 15:23:02  #MKT News #Commodities #Energy #Market Regions #Emerging Markets #RELIANCE.NS #Impact bullish
+
+【Indonesia seeks to bolster fuel security as Prabowo plans meeting with Indian refining giant】Indonesian President Prabowo Subianto plans to visit billionaire Mukesh Ambani’s refinery in western India this month as Southeast Asia’s largest economy seeks to secure fuel supplies and deepen economic ties with New Delhi, people familiar with the matter said. Prabowo is expected to visit India in the second half of January for a multilateral event and talks with Prime Minister Narendra Modi. He may also visit Reliance Industries’ Jamnagar complex in Gujarat to discuss a potential deal to import refined petroleum products.
+
+---
+
+### 2027-01-02 15:22:09  #國際
+
+印尼總統普拉博沃將參觀安巴尼的煉油廠，討論燃料問題。
+
+---
+
+### 2027-01-02 15:22:09  #MKT News #Commodities #Energy
+
+Indonesian President Prabowo will visit the Ambani refinery to discuss fuel issues.
+
+---
+
+### 2027-01-02 15:21:28  #MKT News
+
+Smoke was seen rising near the U.S. Embassy in Baghdad, Iraq, Al Arabiya TV reported.
+
+---
+
+### 2027-01-02 15:20:57  #MKT News #WTI #Impact bullish #XAUUSD #S&P500 #Impact bearish
+
+【Israel's prime minister approved military action against Iran on Wednesday】Axios reported that Eisenkot convened Israel's new security cabinet several times over the past two weeks to discuss Iran. He approved the military's final operational plan on Wednesday. The following day, the cabinet authorized Eisenkot and Defense Minister Avigdor Lieberman to order the operation.
+
+---
+
+### 2027-01-02 15:20:49  #MKT News
+
+Lebanon's President Aoun urged the public not to let the country be drawn into further conflict stemming from the current confrontation or a war that does not serve its interests.
+
+---
+
+### 2027-01-02 15:20:41  #其他
+
+卡達呼籲立即緩和局勢，重返外交途徑。
+
+---
+
+### 2027-01-02 15:20:14  #MKT News #Commodities #Energy #Market Regions #Japan & APAC #WTI #Impact bearish #Brent
+
+【South Korea sees limited short-term impact from Iran conflict on energy supplies】South Korea’s Ministry of Trade, Industry and Energy expects the escalation of the Iran conflict to have a limited near-term impact on energy and raw material supplies, but is preparing for a prolonged crisis. The government may reinstate a nationwide fuel price cap if global oil prices rise sharply.
+
+---
+
+### 2027-01-02 15:20:11  #其他
+
+黎巴嫩總統奧恩發表宣告，敦促所有黎巴嫩人不要讓黎巴嫩捲入當前對抗的餘波，也不要讓黎巴嫩被拖入不符合其利益的衝突。
+
+---
+
+### 2027-01-02 15:19:17  #MKT News #Market Themes #The Trump Trade #WTI #Impact bullish #XAUUSD #S&P500 #Impact bearish
+
+【Trump approves military action against Iran after Hegseth briefing】Trump held several meetings with his national security team over the past week to discuss whether to resume the war with Iran. Some advisers argued renewed strikes would not fundamentally change the situation and could leave Trump back where he started; others said military action could break the deadlock in negotiations. Defense Secretary Pete Hegseth briefed Trump on the plans again Thursday, after which Trump approved the operation. Israeli officials said the start had been delayed by 24 hours to Jan. 1, mainly for operational reasons.
+
+---
+
+### 2027-01-02 15:16:36  #國際
+
+【白宮稱伊朗加緊策劃針對特朗普及政府官員的陰謀】白宮新聞秘書邁克·沃爾茨(Mike Waltz)在X上發文稱，伊朗革命衛隊已擴大暗殺陰謀的“範圍和規模“，目標包括美國總統特朗普及第一家庭，以及副總統JD·萬斯、國務卿馬可·魯比奧和國防部長皮特·赫格塞思。沃爾茨援引美國情報寫道，這些陰謀“涉及簡易爆炸裝置、武裝無人機和致命化學武器“。沃爾茨說，其他目標包括美國軍方高階領導人、美國大使和國會議員，以及美軍軍人及其家屬。
+
+---
+
+### 2027-01-02 15:16:27  #MKT News #WTI #Impact mixed #XAUUSD
+
+Axios reported, citing people familiar with the matter, that shortly after the operation began, the White House sent private messages to Iran directly or through intermediaries, urging it not to escalate.
+
+---
+
+### 2027-01-02 15:16:12  #MKT News #Brent #Impact bullish #XAUUSD #S&P500 #Impact bearish
+
+【Eisenkot backs strikes on Iran under pressure from Trump】Axios reported that Netanyahu, then Israel’s prime minister, urged Trump to resume military action against Iran, citing intelligence that Tehran was developing chemical weapons. Trump and some senior aides were skeptical, but the intelligence is now among the stated justifications for U.S. airstrikes. An Israeli official said Eisenkot had not planned to start a war soon after taking office but felt he had little choice after Trump asked him to join a new offensive, and quickly familiarized himself with the plans. Trump asked Eisenkot to visit Mar-a-Lago soon after taking office. At their meeting, Trump raised the possibility of launching the operation on Dec. 31 and asked whether Israel would participate; Eisenkot said it would. An Israeli senior official said Trump would set the timeline, with the Jan. 3 start of the new Democratic-controlled Congress among the factors.
+
+---
+
+### 2027-01-02 15:14:43  #國際
+
+當地時間週六凌晨，伊朗馬什哈德遭到襲擊，造成6人死亡，68人受傷。
+
+---
+
+### 2027-01-02 15:14:21  #MKT News #XAUUSD #Impact bullish #WTI #S&P500 #Impact bearish
+
+Al Jazeera reports multiple loud explosions in Jerusalem as Israeli forces intercept missiles launched from Iran.
+
+---
+
+### 2027-01-02 15:12:00  #MKT News #XAUUSD #Impact bullish #Brent
+
+Israel's Interior Ministry: Air-raid sirens sounded in 15 areas, including Jerusalem and central and southern Israel.
+
+---
+
+### 2027-01-02 15:11:54  #國際
+
+【伊朗總統：美以不會實現目標將予以沉重反擊】據伊朗伊斯蘭共和國廣播電視臺報道，伊朗總統佩澤希齊揚2日發表宣告說，美國和以色列再次對伊朗發動軍事襲擊，企圖迫使伊朗人民屈服，但其圖謀不會得逞，伊朗將對侵略者予以沉重打擊。佩澤希齊揚表示，伊朗軍人將一如既往地堅定捍衛國家，使敵人為其侵略行為“感到後悔”，“伊朗對侵略者的回應將是沉重的，伊朗人民的意志不可摧毀”。伊朗政府及各行政部門也將與軍事指揮官及武裝力量一道，履行各自職責。佩澤希齊揚說，歷史經驗證明，伊朗人民能夠經受住艱難複雜局勢的考驗。伊朗人民和政府將透過團結協作，共同抵禦外來侵略。（新華社）
+
+---
+
+### 2027-01-02 15:11:02  #國際
+
+韓國產業通商資源部：預計伊朗戰爭對能源和原料供應的直接影響有限，但正在為長期危機做準備。
+
+---
+
+### 2027-01-02 15:10:56  #MKT News #Commodities #Energy #Market Regions #Japan & APAC #WTI #Brent
+
+South Korea’s Ministry of Trade, Industry and Energy said it would consider reimposing a nationwide fuel price cap if oil prices rise sharply. The immediate impact of the Iran war on energy and raw material supplies is expected to be limited, but the ministry is preparing for a prolonged crisis.
+
+---
+
+### 2027-01-02 15:10:53  #市場 #國際
+
+韓國產業通商資源部：如果油價大幅上漲，將考慮重新在全國範圍內實施燃油價格上限。
+
+---
+
+### 2027-01-02 15:07:52  #其他
+
+伊拉克民航局宣佈，伊拉克領空對所有航班關閉24小時。
+
+---
+
+### 2027-01-02 15:05:23  #國際
+
+【俄羅斯伏爾加格勒州一民宅發生火災 致8人死亡】當地時間1月2日，俄羅斯緊急情況部通報稱，俄伏爾加格勒州卡拉奇區一棟民宅發生火災，造成8人死亡，其中包括7名兒童。目前，大火已被撲滅，相關調查人員和消防專家正在現場開展工作，起火原因正在調查中。
+
+---
+
+### 2027-01-02 15:03:13  #國際
+
+以色列國防軍表示，已識別到從伊朗向以色列發射的導彈。
+
+---
+
+### 2027-01-02 15:03:00  #國際
+
+敘利亞暫停往返大馬士革的航班24小時。
+
+---
+
+### 2027-01-02 14:59:43  #其他
+
+卡達內政部表示，針對瓦迪阿巴薩利爾物流區設施的無人機襲擊造成了物質損失，沒有人員傷亡報告。
+
+---
+
+### 2027-01-02 14:53:33  #國際
+
+【商業客機被目擊從以色列機場起飛】當地時間週六，在美國和以色列對伊朗發動新一輪空襲之際，有目擊者看到飛機從以色列本-古裡安機場起飛。在以往的戰爭期間，或是與伊朗的緊張局勢升級時，以色列都會將其航空機隊撤離該國。記者觀察到，每隔幾分鐘就有一架商用飛機從該機場起飛。目前尚不清楚這些飛機的目的地。以色列機場管理局發言人在一份宣告中表示：“專業團隊正在與當局全面協調，將以色列和外國航空公司的機隊——包括目前身處以色列的機組人員——撤離該國。”
+
+---
+
+### 2027-01-02 14:53:05  #其他
+
+一名伊拉克安全訊息人士透露，一架無人機在巴格達南部杜拉地區墜落在一棟房屋上。
+
+---
+
+### 2027-01-02 14:52:32  #國際
+
+巴林或美國均未立即證實伊朗伊斯蘭革命衛隊關於其摧毀美國第五艦隊在巴林基礎設施的說法。
+
+---
+
+### 2027-01-02 14:51:29  #焦點 #國際
+
+【伊朗打擊美軍第五艦隊設施】伊朗伊斯蘭革命衛隊海軍發表宣告說，在“明確勝利”行動新一波攻勢中，革命衛隊海軍對美國在中東地區的多處軍事設施實施猛烈打擊，其中包括位於巴林的美國海軍第五艦隊通訊和後勤保障基礎設施。宣告說，革命衛隊海軍還對位於阿曼馬爾傑山的雷達和衛星通訊設施以及蓋奈姆島上的“馬特洛”遠端雷達發動襲擊，上述目標均被摧毀。 宣告說，此次行動是對革命衛隊海軍此前針對卡達的烏代德空軍基地、阿聯酋的宰夫拉空軍基地以及科威特的阿里·薩利姆空軍基地內美軍基礎設施所採取軍事行動的補充。宣告說，過去數小時內，革命衛隊海軍使用導彈和無人機實施聯合打擊，對敵方用於發動對伊朗襲擊的基地予以重創。在此次行動中，革命衛隊海軍向地面目標發射大量彈道導彈，向敵方軍用碼頭髮射巡航導彈，並出動自殺式無人機襲擊協助敵方的船隻，給敵方設施、裝備和船隻造成重大損失。根據收到的初步報告，敵方在此次行動中損失極為慘重。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 14:50:03  #其他
+
+卡達內政部：民防部門正在處置有關瓦迪阿巴塞利勒物流區一處設施遭無人機襲擊的報告。
+
+---
+
+### 2027-01-02 14:49:57  #國際
+
+伊朗革命衛隊稱，已摧毀美國海軍第五艦隊在巴林的通訊和支援基礎設施。
+
+---
+
+### 2027-01-02 14:49:48  #其他
+
+沙烏地阿拉伯表示，布蓋格的險情已經過去。
+
+---
+
+### 2027-01-02 14:48:38  #其他
+
+阿聯酋：防空系統探測到針對我國的導彈威脅。
+
+---
+
+### 2027-01-02 14:47:14  #國際
+
+伊朗革命衛隊稱，他們摧毀了阿曼的雷達和衛星通訊設施。
+
+---
+
+### 2027-01-02 14:46:55  #其他
+
+卡達表示，此次襲擊造成物質損失，但無人員受傷。
+
+---
+
+### 2027-01-02 14:46:48  #其他
+
+【伊拉克西部一陸軍駐地遭三次空襲 致3死14傷】據伊拉克國防部宣告，自當地時間2日凌晨起，伊拉克西部安巴爾省魯特拜鎮附近的一處陸軍駐地遭到三次空襲，已致3名伊拉克士兵死亡，另有14人受傷。（央視新聞）
+
+---
+
+### 2027-01-02 14:46:34  #國際
+
+【伊朗稱美以走向衰弱和終結】伊朗武裝部隊哈塔姆安比亞中央總部發言人今天（1月2日）表示，美國和以色列再次發動侵略，開啟了自身走向衰落和終結的程序。該發言人說，伊朗方面第一時間起就展開了“迅速而有力”的回擊，接下來將“不給敵人任何機會，將其脆弱的巢穴付之一炬”。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 14:46:22  #國際
+
+【印度總理： 敦促各方保持克制】印度總理莫迪：深切關注中東近期局勢的發展。新一輪襲擊再次使整個地區的和平與穩定面臨風險，並可能對全球能源安全和貿易產生更廣泛的影響。 保障包括海員在內的我國公民在該地區的安全與保障，始終是我們的首要任務。 我敦促各方保持克制，防止局勢進一步升級，並將保護平民置於優先地位。
+
+---
+
+### 2027-01-02 14:45:06  #焦點 #國際
+
+伊朗伊斯蘭革命衛隊海軍：敵方設施、裝備及艦艇遭受重大損失。在過去數小時內發動導彈與無人機聯合行動，對敵人用於侵犯伊朗領土的基地實施沉重打擊。
+
+---
+
+### 2027-01-02 14:41:58  #其他 #國際
+
+【伊拉克埃爾比勒國際機場附近遭無人機襲擊】當地時間2日，伊拉克北部庫爾德自治區（庫區）首府埃爾比勒國際機場附近遭無人機襲擊。（央視新聞）
+
+---
+
+### 2027-01-02 14:41:39  #公司
+
+【奇瑞集團2026年全年銷售汽車3023728輛，同比增長7.7%】1月1日，奇瑞集團公佈2026年度銷量：集團全年銷售汽車3,023,728輛，同比增長7.7%。其中，出口汽車2,109,728輛，同比增長56.9%；新能源汽車銷量1,254,724輛，同比增長38.8%。截至2026年底，奇瑞集團全球累計汽車使用者突破2155萬，其中海外使用者超795萬。
+
+---
+
+### 2027-01-02 14:40:39  #其他 #國際
+
+【黎巴嫩總理呼籲黎各方保持冷靜 避免捲入地區衝突】黎巴嫩總理薩拉姆2日在社交媒體發文，呼籲黎各方保持理性與團結，避免國家捲入地區衝突，以保護民眾和維護國家安全。薩拉姆表示，黎巴嫩此前因被迫捲入戰爭付出了沉重代價。在地區局勢升級之際，黎各方應將國家及民眾利益置於其他一切考量之上。（新華社）
+
+---
+
+### 2027-01-02 14:40:06  #國際
+
+伊朗國家媒體報道，伊朗哈塔姆·安比亞中央總部發言人表示，美國和以色列再次襲擊伊朗，這是在自掘墳墓。
+
+---
+
+### 2027-01-02 14:37:10  #國際
+
+市場訊息：敵方導彈擊中伊朗迪茲富勒附近地區。
+
+---
+
+### 2027-01-02 14:36:51  #公司 #國際
+
+【中國駐科威特使館提醒在科中國公民加強安全防範】2027年1月2日凌晨，美國和以色列再次對伊朗發動大規模軍事行動，伊朗對美、以在地區的目標發動反擊。目前中東多國已受戰事波及，一些國家關閉領空。科多次拉響防空警報，防空系統進行了攔截。中國駐科威特使館提醒在科中國公民：一、密切關注當地安全形勢。密切關注科威特政府有關部門釋出的公告和警報，嚴格遵守當地安全指引，進一步增強安全防範意識，減少非必要外出，遠離軍事基地、能源設施、機場、港口等敏感區域。二、嚴格遵守當地法律法規和政府相關要求。切勿拍攝、傳播軍事衝突現場以及軍事設施、機場、港口等敏感區域的影片和照片。如遇空襲警報或爆炸聲，應保持冷靜，立即進入堅固建築物內避險，遠離門窗、陽臺及空曠地帶，不圍觀、不逗留，不在社交媒體傳播未經核實的資訊和涉及空襲的照片影片。三、謹慎安排出行計劃。有出行計劃的人員，請透過航空公司官網、購票平臺及機場官方渠道持續關注航班動態，審慎評估出行風險，根據實際情況合理調整行程，避免因航班取消或延誤造成滯留。如遇緊急情況，請在確保自身安全的前提下第一時間報警，並及時與中國駐科威特使館聯絡。
+
+---
+
+### 2027-01-02 14:35:02  #國際
+
+市場訊息：伊朗、伊拉克和敘利亞民用航空全面停運。
+
+---
+
+### 2027-01-02 14:34:01  #其他
+
+阿聯酋迪拜再次傳出爆炸聲。（央視新聞）
+
+---
+
+### 2027-01-02 14:31:54  #國際
+
+【伊朗總統：伊朗武裝力量將堅定捍衛國家】伊朗總統佩澤希齊揚發表講話：美國在以色列煽動和配合下，再次對伊朗發動侵略。美以這次野蠻侵略是此前兩場戰爭的延續，其險惡目的是打倒反抗壓迫的旗幟。伊朗英勇計程車兵將再次讓罪惡的敵人蒙受恥辱。伊朗政府與軍事指揮官和部隊並肩堅守在服務崗位上。伊朗對侵略者的回應將是毀滅性的，伊朗人民的意志不可戰勝。
+
+---
+
+### 2027-01-02 14:31:34  #其他
+
+【童學軍任中國駐中非大使】1月1日，新任駐中非大使童學軍抵達中非首都班吉履新。中非國家典禮局局長馬普卡及駐中非使館主要外交官赴機場迎接。童學軍是中國駐中非第十四任大使。
+
+---
+
+### 2027-01-02 14:30:40  #其他
+
+沙特航空暫停往返科威特、阿布扎比和多哈的航班。
+
+---
+
+### 2027-01-02 14:29:50  #焦點 #國際
+
+伊朗總統佩澤希齊揚發表講話：伊朗對侵略者的回應將是毀滅性的，伊朗人民的意志不可戰勝。
+
+---
+
+### 2027-01-02 14:27:21  #國際
+
+【以媒稱以美未來24小時將繼續打擊伊朗】據以色列媒體報道，以色列國防軍總參謀長扎米爾2日與美軍中央司令部司令庫珀舉行了對伊朗聯合作戰情況評估，雙方回顧了行動的啟動過程，並討論了未來24小時內兩軍針對伊朗的聯合行動。評估顯示，自行動開始以來，數十枚伊朗導彈射向以色列，以色列防空系統攔截了大部分威脅。（新華社）
+
+---
+
+### 2027-01-02 14:27:11  #其他
+
+【鍾薛高迴歸重談“燒不化”：會融化，只是融化後不一定像水一樣稀】近日，鍾薛高在社交平臺發文宣佈迴歸。鍾薛高稱：“這次，我們想從一支雪糕開始，重新和大家認識一下。新團隊，認真做產品；新價格，美味更輕鬆；新計劃，新品常見面。”隨後，鍾薛高再度發文，主動回應消費者關心的產品定價、原料配方等問題。針對雪糕“燒不化”的說法，鍾薛高解釋稱:“其實我們的雪糕會融化，只是融化後不一定像水一樣稀。這與雪糕中的乳脂、蛋白質以及固形物含量有關。”
+
+---
+
+### 2027-01-02 14:26:46  #國際
+
+【伊朗情報部稱已發現多個與美以有關聯的武裝團伙】伊朗情報部2日發表宣告說，過去幾周，伊朗情報部門透過預判和嚴密監控，已發現多個與美國和以色列有關聯的武裝團伙，並對相關人員實施逮捕或監控。宣告說，針對美以對伊朗境內多個目標發動的軍事襲擊，伊朗武裝力量已經並將繼續予以強有力的回擊，令其追悔莫及。維護國家內部安全則是伊朗各情報機構肩負的另一項重要任務。宣告說，目前伊朗情報部及其他情報機構已進入全面戒備狀態，以應對美以及其代理人的行動。（央視新聞）
+
+---
+
+### 2027-01-02 14:26:20  #國際
+
+亞茲德省省長政治安全事務副手錶示，幾分鐘前，以色列-美國政權襲擊了亞茲德市範圍內的一處地點。
+
+---
+
+### 2027-01-02 14:25:59  #公司 #國際
+
+伊朗石油公司發言人表示，目前正在實施一項應急預案，民眾可以放心，希望民眾節約使用燃料，無需擔憂。
+
+---
+
+### 2027-01-02 14:25:26  #其他
+
+特斯拉連續第六年成為挪威最暢銷汽車品牌，Model Y 以 24,621 輛的註冊量榮登挪威最暢銷車型榜首。
+
+---
+
+### 2027-01-02 14:23:43  #其他 #國際
+
+市場訊息：伊拉克首都巴格達綠區內啟動了防空系統。
+
+---
+
+### 2027-01-02 14:23:39  #其他 #國際
+
+新華社記者2日上午在伊拉克首都巴格達聽到爆炸聲。
+
+---
+
+### 2027-01-02 14:23:36  #焦點 #國際
+
+伊朗總統府公共關係總局局長表示，伊朗總統佩澤希齊揚稍後將向伊朗全國民眾發表講話。
+
+---
+
+### 2027-01-02 14:22:54  #其他 #國際
+
+伊拉克什葉派民兵武裝“人民動員組織”發表宣告稱，該武裝位於伊拉克多省的營地自今天（1月2日）凌晨起遭到空襲，已致10人死亡，另有10人受傷。
+
+---
+
+### 2027-01-02 14:22:33  #國際
+
+美國國家情報總監克萊頓與中央情報局局長拉特克利夫：相關行動包括追蹤美國總統、內閣成員、民選官員及軍事人員的作息規律。
+
+---
+
+### 2027-01-02 14:21:54  #國際
+
+【沙特呼籲美伊停止衝突重返外交軌道】沙烏地阿拉伯外交部2日發表宣告，對美國與伊朗衝突升級深表憂慮，呼籲停止衝突、重返外交軌道，併為恢復卡達和巴基斯坦開展的斡旋創造條件，避免當前局勢給地區帶來嚴重負面影響。（新華社）
+
+---
+
+### 2027-01-02 14:21:37  #國際
+
+美國國家情報總監克萊頓與中央情報局局長拉特克利夫：伊朗人投入了大量資源，以致命手段針對美國官員、其家屬以及美國軍事人員。
+
+---
+
+### 2027-01-02 14:20:38  #國際
+
+哈薩克外交部表示，對中東緊張局勢升級感到擔憂，並呼籲停止衝突、重返談判。
+
+---
+
+### 2027-01-02 14:17:30  #國際
+
+美國國家情報總監傑伊·克萊頓與中央情報局局長約翰·拉特克利夫在聯合宣告中表示，截至2026年11月，伊朗加快了含有化學武器的彈頭研發，用於投放化學戰劑，目標是在數月內將其裝配到導彈上。
+
+---
+
+### 2027-01-02 14:17:13  #其他 #國際
+
+阿聯酋航空已恢復迪拜出發航班的辦理登機手續。
+
+---
+
+### 2027-01-02 14:16:57  #焦點 #國際
+
+據以色列媒體：以色列國防軍總參謀長與美國中央司令部司令同意在未來24小時內繼續開展聯合行動。
+
+---
+
+### 2027-01-02 14:16:05  #國際
+
+以色列第12頻道：以軍總參謀長扎米爾今天與美軍中央司令部司令進行了局勢評估。
+
+---
+
+### 2027-01-02 14:15:22  #國際
+
+【國際原子能機構說正瞭解伊朗核設施遭襲情況】國際原子能機構2日在社交媒體上說，正密切關注中東局勢，並向伊朗有關部門索取有關核安全和安保方面的資訊。目前尚未收到任何回覆。國際原子能機構注意到伊朗原子能組織發表的公開宣告，該宣告報告稱福爾多核設施遭到襲擊，並表示附近居民沒有受到放射性汙染的風險。（新華社）
+
+---
+
+### 2027-01-02 14:13:23  #國際
+
+【美以對伊新一輪打擊已致至少14死25傷】據伊朗媒體報道，截至當地時間2日9時，美國和以色列對伊朗的襲擊已造成至少14人死亡、25人受傷。伊朗紅新月會2日稱，該國31個省份中有27個省遭到美以襲擊。據伊朗媒體當天報道，伊朗南部法爾斯省遭襲，至少13人死亡、20多人受傷。該省設拉子大學一科研中心遇襲，所幸無學生受傷。此外，伊朗媒體援引胡齊斯坦省安全官員的話報道，美以對該省的襲擊已造成1人死亡、5人受傷。（新華社）
+
+---
+
+### 2027-01-02 14:11:42  #國際
+
+以色列急救部門表示，未接到火箭彈墜落或攔截碎片造成人員傷亡的報告。
+
+---
+
+### 2027-01-02 14:11:23  #其他
+
+阿布扎比媒體辦公室表示，斯韋漢地區一棟行政大樓因碎片墜落造成重大損壞。
+
+---
+
+### 2027-01-02 14:10:45  #其他
+
+【習近平同烏茲別克總統米爾濟約耶夫就中烏建交35週年互致賀電】1月2日，國家主席習近平同烏茲別克總統米爾濟約耶夫互致賀電，慶祝兩國建交35週年。
+
+習近平指出，中國和烏茲別克是友好近鄰，傳統友誼源遠流長、歷久彌新。建交35年來，兩國始終秉持互尊、互信、互利、互助的理念推進雙邊關係，政治互信日益鞏固，全方位合作碩果累累，人文交流更加密切。近年來，中烏新時代全天候全面戰略伙伴關係穩步向前發展，雙方在推進各自現代化程序中攜手前行，給兩國人民帶來實實在在的福祉。
+
+習近平強調，我高度重視中烏關係發展，願同米爾濟約耶夫總統一道努力，以兩國建交35週年為新起點，弘揚“中國—中亞精神”，推動共建“一帶一路”，引領構建更加緊密的中烏命運共同體，為地區穩定和發展作出更大貢獻。
+
+米爾濟約耶夫表示，建交35年來，兩國共同走過偉大而光榮的道路，烏中新時代全天候全面戰略伙伴關係達到全新高度。在元首外交引領下，兩國各領域合作呈現前所未有的活躍態勢，雙方在聯合國、上海合作組織、中國—中亞機制等多邊框架內保持建設性協作，共同促進地區和平穩定與繁榮。我期待同習近平主席擘畫雙方合作新藍圖，為持續深化兩國關係注入強勁動力。（央視新聞）
+
+---
+
+### 2027-01-02 14:09:40  #宏觀 #國際
+
+【胡塞武裝強烈譴責美以襲擊伊朗】當地時間1月2日早晨，葉門胡塞武裝政治局發表宣告，強烈譴責美國和以色列對伊朗發動襲擊，稱此舉嚴重威脅地區安全與穩定，美國和以色列應對襲擊可能造成的後果承擔全部責任。宣告稱，美國和以色列對伊朗發動襲擊，與伊朗支援巴勒斯坦人民和抵抗運動、反對以色列在地區推行的戰略，以及拒絕屈從於美國要求有關。宣告表示，胡塞武裝政治局支援伊朗政府和人民，強調伊朗有權捍衛自身主權、獨立和安全，並表示相信伊朗有能力應對襲擊。宣告還稱，美國和以色列此前針對伊朗的侵略未能得逞，此次行動也將因伊朗人民、領導層以及軍事、安全和民事機構的團結與堅韌而失敗。宣告呼籲阿拉伯國家、伊斯蘭國家以及世界各國進步力量就此次襲擊明確表態，要求聯合國和國際組織履行法律責任，採取切實措施制止襲擊。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 14:09:21  #公司
+
+【我國最大新型元件鹽光互補專案在天津投產】據國家能源集團訊息，今天（2日），我國最大新型元件鹽光互補專案在天津正式投產。據介紹，作為服務京津冀能源安全保障和綠色低碳轉型的重要工程，該專案全面投運後，年平均發電量將達約16億千瓦時，每年可節約標煤約48萬噸，減少二氧化碳排放約115萬噸，並進一步減少二氧化硫、氮氧化物等的排放，助力實現“雙碳”目標。（央視新聞）
+
+---
+
+### 2027-01-02 14:07:17  #焦點 #國際
+
+據伊朗媒體，伊朗克爾曼的一座銅礦和一家鈦工廠遭到襲擊。
+
+---
+
+### 2027-01-02 14:06:46  #國際
+
+國際原子能機構注意到伊朗原子能組織公開宣告稱，福爾多核設施遭到襲擊。
+
+---
+
+### 2027-01-02 14:06:04  #國際
+
+國際原子能機構：正尋求從伊朗核監管機構獲取資訊。
+
+---
+
+### 2027-01-02 14:05:43  #國際
+
+國際原子能機構：正密切關注中東局勢。
+
+---
+
+### 2027-01-02 14:04:44  #其他
+
+阿曼通訊社稱，部分地點遭到墜落彈片襲擊。
+
+---
+
+### 2027-01-02 14:04:22  #焦點 #國際
+
+【分析人士：特朗普視重啟伊朗戰事為“最後一擊”】據美國有線電視新聞網2日報道，該臺分析人士過去數週與美國總統特朗普進行交流後認為，特朗普視重啟伊朗戰事為“最後一擊”，之後特朗普將宣佈勝利並撤軍回國。（新華社）
+
+---
+
+### 2027-01-02 14:03:45  #宏觀 #國際
+
+【美國：伊朗暗殺計劃範圍不斷擴大】據美國常駐聯合國大使沃爾茨，美國情報顯示，伊朗伊斯蘭革命衛隊正在進行的暗殺計劃在範圍和規模上不斷擴大，目標包括：美國總統、第一家庭成員、副總統、國務卿、財政部長、國防部長、參聯會主席、中央司令部司令、多名美國大使、多名國會議員、美國軍人及其家屬、前美國官員。具體而言，針對特朗普總統的持續暗殺計劃涉及簡易爆炸裝置、武器化無人機以及致命化學武器。
+
+---
+
+### 2027-01-02 14:01:53  #國際
+
+【以色列警告黎真主黨別下場】美以對伊朗發動新一輪打擊後，在黎巴嫩首都貝魯特、黎巴嫩山省以及南部城市賽達等多地，都可以用肉眼觀測到從伊朗方向飛往以色列北部的導彈穿越黎巴嫩上空。目前，外界高度關注黎巴嫩真主黨是否會介入此次軍事衝突。據以色列第12頻道報道，以色列已向黎巴嫩真主黨發出警告，要求其不要捲入當前衝突。以色列軍方還告知以色列北部社群的居民，目前軍事行動僅針對伊朗，但如果遭到來自黎巴嫩方面的攻擊，以色列將予以嚴厲報復。 值得關注的是，一名以色列軍方官員透露，一週前黎巴嫩真主黨軍事領導人穆罕默德•沙拉夫，又名阿布•伊薩，在襲擊中身亡，是以色列此次對伊朗發動軍事行動的準備工作之一。 黎巴嫩總理納瓦夫•薩拉姆當天也在社交媒體上發文，呼籲各方在地區軍事衝突升級之際，將黎巴嫩和黎巴嫩人民，特別是南部居民的利益置於一切其他考量之上。這番表態也被解讀為對黎巴嫩真主黨不要介入此次軍事衝突的警示。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 14:00:44  #國際
+
+一名伊拉克安全訊息人士表示，防空系統正在巴格達美國大使館附近攔截一架無人機。
+
+---
+
+### 2027-01-02 13:59:28  #其他
+
+習近平同烏茲別克總統米爾濟約耶夫就中烏建交35週年互致賀電。（新華社）
+
+---
+
+### 2027-01-02 13:59:12  #國際
+
+以色列後方司令部：以色列北部、中部和南部地區以及約旦河西岸的警報已解除。
+
+---
+
+### 2027-01-02 13:57:42  #國際
+
+德黑蘭市政府發言人表示，受災家庭已安置在酒店，地鐵和公交線路正常執行。
+
+---
+
+### 2027-01-02 13:57:05  #國際
+
+【美國駐伊拉克使館遭襲擊】當地時間2日，位於伊拉克首都巴格達“綠區”的美國駐伊拉克使館遭無人機襲擊，館區內升起濃煙。（央視新聞）
+
+---
+
+### 2027-01-02 13:56:48  #其他
+
+約旦皇家航空宣佈，鑑於該地區當前安全形勢的最新變化，調整航班時刻表。
+
+---
+
+### 2027-01-02 13:56:27  #國際
+
+伊朗外長：就賈利利遇襲身亡表示哀悼。
+
+---
+
+### 2027-01-02 13:56:01  #國際
+
+2026年泰國外國遊客人數下降3.9%。
+
+---
+
+### 2027-01-02 13:52:18  #國際
+
+英國航空取消倫敦與中東之間的部分航班。
+
+---
+
+### 2027-01-02 13:49:29  #其他
+
+據燈塔專業版實時資料，截至1月2日13時47分，影片《復仇者聯盟5》票房突破11億。
+
+---
+
+### 2027-01-02 13:48:32  #國際
+
+市場訊息：沙烏地阿拉伯攔截了兩枚針對海爾季的伊朗導彈。
+
+---
+
+### 2027-01-02 13:46:35  #公司 #其他
+
+Coinbase正在調查VARA傳送和接收延遲問題；買入、賣出及法幣交易不受影響。
+
+---
+
+### 2027-01-02 13:44:46  #市場
+
+【德黑蘭證券交易所綜合指數開盤下跌52.5萬點】德黑蘭證券交易所綜合指數開盤下跌52.5萬點，回落至1127.4萬點。等權重指數下跌14.4萬點，觸及350萬點通道底部。（注：綠漲紅跌）
+
+---
+
+### 2027-01-02 13:44:09  #國際
+
+伊朗當局宣佈了一系列緊急措施：全國學校已改為遠端授課，原定於週六舉行的所有考試均已取消。伊朗首都所在的德黑蘭省省長表示，政府機關、學校和大學將遠端辦公和授課，直至另行通知，僅基本服務和部分銀行網點繼續開放。
+
+---
+
+### 2027-01-02 13:42:19  #資料 #國際
+
+【日媒：韓國2026年出口總額大漲至1.1931萬億美元，將首次超過日本】據日本《每日新聞》報道，韓國政府1月1日釋出該國2026年出口總額資料，達1.1931萬億美元（1美元約合6.666元人民幣），較前一年增長68%，創下歷史新高。報道稱，韓國將首次在出口總額資料上超過日本，躋身全球排名第4位。（環球網）
+
+---
+
+### 2027-01-02 13:41:04  #國際
+
+伊朗農業部長表示，民眾不必擔心食品供應，在任何情況下都將保障民眾所需的食品供應。
+
+---
+
+### 2027-01-02 13:39:59  #國際
+
+【伊朗多地民眾集會 首都德黑蘭整體正常】伊朗首都德黑蘭目前城市情況整體正常。2日凌晨，德黑蘭上空連續傳出爆炸聲，多個地區啟動防空系統。當地時間2時07分許，德黑蘭傳出5聲爆炸聲。伊朗媒體稍早前報道，伊朗馬什哈德、伊斯法罕等多地傳出爆炸聲。德黑蘭多個地區啟動防空系統。凌晨3時，德黑蘭傳出連續爆炸聲。目前，記者在德黑蘭街頭看到，德黑蘭革命廣場、阿扎迪廣場、德黑蘭大學等多處有民眾集會。此外，伊朗馬什哈德、布什爾等多地民眾舉行集會，支援伊朗政府。（新華社）
+
+---
+
+### 2027-01-02 13:39:31  #國際
+
+以色列軍方：我們已開始對伊朗彈道導彈系統和防空系統發動新一輪空襲。
+
+---
+
+### 2027-01-02 13:39:03  #國際
+
+俄羅斯國防部：過去一夜，俄防空值班部隊在別爾哥羅德州、布良斯克州、沃羅涅日州、卡盧加州、庫爾斯克州、利佩茨克州、羅斯托夫州、梁贊州、圖拉州、克拉斯諾達爾邊疆區、克里米亞共和國上空以及黑海水域攔截並摧毀了91架烏克蘭固定翼無人機。
+
+---
+
+### 2027-01-02 13:38:46  #其他
+
+【一汽解放與山東臨工簽署重卡框架合作協議】近日，一汽解放與山東臨工重卡框架合作協議簽約儀式在山東臨沂舉行。簽約儀式後，雙方圍繞重卡總體戰略分步實施、工況場景調研、產品定義與定製、服務培訓與支援等議題深入交流，推動協議落地見效。
+
+---
+
+### 2027-01-02 13:37:17  #國際
+
+伊朗：德黑蘭國有及半國有銀行將以“值班”模式執行。
+
+---
+
+### 2027-01-02 13:37:02  #宏觀 #國際
+
+一位法國總統候選人勒龐回應：這場（伊朗）戰爭已淪為美國和以色列鞏固其國內政治局勢、並應對各自政治機構崩潰危機的工具。
+
+---
+
+### 2027-01-02 13:35:16  #國際
+
+以色列後方司令部：監測到來自伊朗的導彈發射後，以色列大片區域響起警報。
+
+---
+
+### 2027-01-02 13:34:37  #行業
+
+【崔東樹：2027年電池、智慧化成本會明顯下降，車企利潤和市值會改善】乘聯分會負責人崔東樹發文稱，政策支援下的中國重汽和宇通客車市值都接近三年高點。中國重汽靠的是盈利增長，宇通主要靠估值提高。回過頭看今年世界車企的表現，我認為自主車企最值得關注的，還是成本壓力，降價以後能不能保住單車利潤。銷量上了臺階，盈利也跟得上，企業市值的增長才更有基礎。他認為2027年電池、智慧化成本會明顯下降，車企利潤和市值會改善。
+
+---
+
+### 2027-01-02 13:32:45  #國際
+
+美國有線電視新聞網政治與全球事務分析師巴拉克·拉維德對傑克·塔珀表示，美國總統特朗普認為，他升級對伊朗戰爭的決定將成為這場衝突的“最後一擊”，之後他將宣佈勝利並撤軍回國。
+
+---
+
+### 2027-01-02 13:31:35  #國際
+
+伊朗伊斯蘭革命衛隊海軍司令部：從現在起，我們將不再需要追蹤違反規定的船隻並對其違規行為進行處置，而是直接打擊這些違規船隻的裝貨地點。
+
+---
+
+### 2027-01-02 13:31:22  #其他 #國際
+
+巴林釋出“解除警報”宣告，威脅結束。
+
+---
+
+### 2027-01-02 13:30:32  #國際
+
+伊朗：恰巴哈爾氣象部門所屬建築遭到敵方襲擊。
+
+---
+
+### 2027-01-02 13:30:00  #國際
+
+據以色列媒體，初步報告顯示，塞普勒斯阿克羅提裡的英國空軍基地響起了警報。
+
+---
+
+### 2027-01-02 13:29:50  #國際
+
+以色列國防軍確認，不久前有導彈從伊朗發射，飛向以色列境內。 收到警報後，請進入防護空間，並在其中停留，直至收到明確指示。請繼續按照後方司令部的指引行動。
+
+---
+
+### 2027-01-02 13:29:35  #國際
+
+【阿聯酋攔截導彈碎片致1死2傷】阿聯酋迪拜媒體辦公室2日表示，迪拜防空系統當日在攔截來襲導彈時，產生的碎片墜至一棟建築，致1名印度籍人員死亡、2人受傷。報道說，目前傷者已接受醫療救治。（新華社）
+
+---
+
+### 2027-01-02 13:28:23  #國際
+
+伊朗駐倫敦大使館：伊朗人民正堅定、團結地捍衛自身的獨立。
+
+---
+
+### 2027-01-02 13:26:46  #其他 #國際
+
+【英國海上貿易行動辦公室釋出霍爾木茲海峽航行安全警告】當地時間1月2日，英國海上貿易行動辦公室釋出安全通告稱，霍爾木茲海峽目前存在重大軍事活動，可能引發包括船舶自動識別系統在內的導航及通訊系統電子干擾（通告地圖以綠色區域標示出海峽周邊重點海域）。英國海上貿易行動辦公室提醒海員對該區域保持高度關注、謹慎通行，並報告任何可疑活動、軍事行動或電子干擾情況。（央視新聞）
+
+---
+
+### 2027-01-02 13:26:21  #國際
+
+伊朗軍方稱已對阿聯酋明哈德空軍基地的雷達和設施發動無人機襲擊。
+
+---
+
+### 2027-01-02 13:25:58  #國際
+
+【高市早苗就美以空襲伊朗發聲】伊朗當地時間1月2日凌晨，美以再度對伊朗發動大規模空襲，日本首相高市早苗做出回應。以下是她回應的宣告全文： 今天上午（日本時間1月2日），美國和以色列宣佈對伊朗發動大規模軍事行動。作為回應，伊朗對以色列及其鄰國發動了報復性襲擊。鑑於事態發展，我立即指示相關部門和機構全面收集和分析資訊，並採取一切可能的措施保護在中東的日本公民，包括確保與日本有關的船隻的安全。 外務省總部和駐外使領館已開始向該地區的日本公民發出警報。目前，我們尚未收到任何日本公民受傷的報告。 中東地區的和平與穩定，包括能源安全，對日本至關重要。日本政府將繼續高度關注事態發展，並採取適當措施，包括保護日本公民。最重要的是儘快控制局勢。為此，我們將與有關國家合作，並盡一切外交努力。 （北京日報）
+
+---
+
+### 2027-01-02 13:25:13  #國際
+
+【伊朗：擊落一架以色列“赫爾墨斯450”無人機】伊朗革命衛隊：伊朗航空航天防空部隊擊落一架以色列“赫爾墨斯450”無人機。革命衛隊提醒，此前的衝突已將霍爾木茲海峽變成了美國無人機的墳場，我們已做好充分準備，以應對那些不願吸取教訓的敵人，因此我們將把伊朗的實力強加於他們。
+
+---
+
+### 2027-01-02 13:21:51  #焦點 #國際
+
+【伊朗稱更新打擊目標清單】伊朗最高國家安全委員會秘書雷扎伊今天（1月2日）表示，伊朗武裝力量“已查明敵方所有弱點，並更新了打擊目標清單，將給敵人以前所未有的沉重打擊”。雷扎伊說，一些敵方意想不到的地點也在伊朗的打擊目標之列。雷扎伊強調，在當前形勢下，維護團結和凝聚力至關重要。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 13:20:33  #國際
+
+伊朗伊斯蘭革命衛隊：攻擊敵方基礎設施是我們的絕對權利。
+
+---
+
+### 2027-01-02 13:17:02  #焦點 #國際
+
+【伊朗領空航班清空】航班追蹤網站資訊顯示，當地時間1月2日零點20分（北京時間4點50分）至7點30分（北京時間12點），也就是從美國、以色列重啟對伊朗大規模空襲前到發動空襲後，原本航班稀疏的伊朗領空被進一步清空。此前伊朗已宣佈關閉領空。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 13:16:27  #其他 #國際
+
+阿聯酋迪拜傳出數聲爆炸聲。（央視新聞）
+
+---
+
+### 2027-01-02 13:16:11  #國際
+
+伊朗伊斯蘭革命衛隊2日發表宣告稱，美以襲擊目標包括科學界和政界多名人士，以及橋樑和發電站等民用基礎設施。 （新華社）
+
+---
+
+### 2027-01-02 13:14:08  #其他
+
+阿聯酋稱探測到針對該國的導彈威脅。
+
+---
+
+### 2027-01-02 13:12:49  #焦點 #國際
+
+伊朗最高國家安全委員會秘書雷扎伊：伊朗武裝部隊已識別敵方所有弱點，並更新了針對敵方的打擊目標清單。
+
+---
+
+### 2027-01-02 13:09:55  #其他
+
+伊拉克人民動員部隊稱，其網站遭到襲擊，造成10人死亡。
+
+---
+
+### 2027-01-02 13:08:39  #其他
+
+【新疆釋出大霧黃色預警訊號】新疆維吾爾自治區氣象臺2027年1月2日12時49分發布大霧黃色預警訊號：預計2日下午至3日夜間，伊犁河谷、博州、塔城地區南部、克拉瑪依市、石河子市、烏魯木齊市、昌吉州、喀什地區、克州、阿克蘇地區、巴州等地的部分割槽域將斷續出現能見度小於500米的霧，局地能見度小於200米，對交通出行有較大影響。請加強防範。
+
+---
+
+### 2027-01-02 13:08:06  #國際
+
+【馬來西亞總理譴責美以試圖暗殺伊朗最高領袖】馬來西亞總理安瓦爾2日在社交媒體發文，譴責美國和以色列針對伊朗最高領袖穆傑塔巴的暗殺企圖。安瓦爾說，與去年2月的襲擊一樣，美以此次襲擊侵犯伊朗主權，違反《聯合國憲章》。他還表示，有報道稱美以試圖暗殺伊朗最高領袖穆傑塔巴，這同樣令人憤慨。“襲擊必須立即停止，美國和伊朗必須重返談判桌。”（新華社）
+
+---
+
+### 2027-01-02 13:06:02  #國際
+
+伊朗媒體2日報道稱，伊朗南部法爾斯省遭襲，至少13人死亡、20多人受傷。此外，該省設拉子大學一科研中心遇襲，所幸無學生受傷。 （新華社）
+
+---
+
+### 2027-01-02 13:05:58  #國際
+
+【中國駐巴林大使館提醒在巴林中國公民加強安全防範】當前，中東地區安全形勢急劇變化，地區緊張局勢進一步升級。巴林當地時間1月2日，美國和以色列對伊朗境內多個目標發動軍事打擊，巴林內政部已多次釋出安全警報，地區局勢面臨進一步升級和外溢風險，安全形勢複雜嚴峻。鑑於當前地區安全域性勢，中國駐巴林大使館提醒在巴中國公民保持高度警惕，密切關注安全風險，減少不必要外出，遠離相關軍事基地及敏感設施，加強安全防範。要嚴格遵守當地法律法規，切勿出於好奇拍攝並傳播敏感地點和襲擊現場圖片。請在巴中國公民透過中國領事APP或小程式做好海外公民資訊登記，及時向家人告知自身安全狀況和聯絡方式。如遇緊急情況，請第一時間報警並與使館聯絡。
+
+---
+
+### 2027-01-02 13:05:37  #國際
+
+【伊朗議會稱對美以反擊將不受地理界限限制】伊朗伊斯蘭議會2日發表宣告說，伊朗武裝力量將對侵略者及所有參與和協助侵略的一方予以毀滅性回擊，令其追悔莫及。此次反擊將不受任何地理界限限制。宣告說，美國和以色列再次對伊朗部分城市和設施發動襲擊，並對部分伊朗官員實施暗殺。伊朗武裝力量早已預料到這一天的到來，併為此做好充分準備，各項防禦所需的資源、基礎設施和行動計劃均已就緒。宣告強調，伊朗人民絕不會向敵人低頭。伊朗將繼續戰鬥，直至敵人屈辱投降、此次侵略的策劃者被逐出政治和國際舞臺。宣告說，伊朗人民和官員無論持何種政治立場，在面對敵人時都團結一致。敵人曾寄希望於伊朗人民內部出現分裂，但此次將面對比以往更加團結的伊朗人民。宣告呼籲伊朗民眾在當前敏感時期團結在政府和武裝力量周圍，在最高領袖領導下保持團結一致，信任國家決策，對敵人的任何陰謀保持警惕。（央視新聞）
+
+---
+
+### 2027-01-02 13:05:24  #國際
+
+【伊朗稱摧毀美軍多套薩德和雷達】伊朗伊斯蘭革命衛隊最新發表宣告說，在代號“明確勝利”的軍事行動第一波攻勢中，革命衛隊航空航天部隊發射大量彈道導彈，摧毀地區美軍基地的多部戰略雷達和多套戰略反導系統。宣告列舉的部分被摧毀目標包括： - 部署在阿聯酋的“薩德”反導系統； - 部署在沙烏地阿拉伯的“薩德”反導系統； - 部署在約旦的“薩德”反導系統； - 部署在阿聯酋的美軍戰略預警雷達； - 部署在阿聯酋的美軍先進反導雷達； - 部署在卡達的美軍TPS-70型戰略雷達。 宣告說，其他遭打擊目標的情況將在後續宣告中公佈。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 13:04:30  #焦點 #國際
+
+伊朗伊斯蘭革命衛隊聖城旅司令、國家安全最高委員會秘書穆罕默德·雷扎伊釋出致伊朗人民的講話：將給敵人一記重拳，使其在歷史上前所未見，維護團結與凝聚力是當下最重要的事情。
+
+---
+
+### 2027-01-02 13:02:04  #焦點 #國際
+
+以色列國防軍：開始對伊朗導彈陣列和防空系統進行打擊。
+
+---
+
+### 2027-01-02 12:57:50  #其他
+
+【2026年西部陸海新通道班列傳送集裝箱貨物142.8萬標箱，創歷史新高】據廣西日報，1月1日，記者從國鐵南寧局獲悉，2026年西部陸海新通道班列傳送集裝箱貨物142.8萬標箱，創歷史新高。其中，傳送機電、化工、農產品等出海貨物74.7萬標箱，同比增長6.9%。
+
+---
+
+### 2027-01-02 12:57:21  #焦點 #國際
+
+【伊朗革命衛隊宣佈禁止油輪停靠波斯灣及阿曼灣石油碼頭，違規碼頭將成打擊目標】伊朗伊斯蘭革命衛隊發表宣告稱，自當天德黑蘭時間17時（北京時間21:30）起，禁止油輪停靠波斯灣和阿曼灣的石油碼頭，任何違反禁令的石油碼頭都將成為伊朗的“合法打擊目標”。宣告稱，美國和以色列在前一夜的襲擊中，將伊朗科學界和政界人士以及橋樑、變電站等民用基礎設施作為打擊目標。革命衛隊表示，伊朗有權依據對等反擊原則打擊基礎設施，並警告稱，如果針對民用基礎設施和非軍事人物的襲擊持續，伊朗下一步將把打擊目標擴大至基礎設施。
+
+---
+
+### 2027-01-02 12:57:00  #經濟數據 #中國
+
+【2026年西部陸海新通道班列傳送集裝箱貨物142.8萬標箱，創歷史新高】據廣西日報，1月1日，記者從國鐵南寧局獲悉，2026年西部陸海新通道班列傳送集裝箱貨物142.8萬標箱，創歷史新高。其中，傳送機電、化工、農產品等出海貨物74.7萬標箱，同比增長6.9%。
+
+---
+
+### 2027-01-02 12:53:12  #國際
+
+伊朗媒體2日援引伊朗西南部胡齊斯坦省安全與執法部門副主管的話報道，美國和以色列對該省發動的襲擊已造成1人死亡、5人受傷。（新華社）
+
+---
+
+### 2027-01-02 12:53:03  #國際
+
+俄羅斯航空表示，由於伊朗和伊拉克領空關閉，俄羅斯航空（Aeroflot）正在調整部分航班的時刻表。
+
+---
+
+### 2027-01-02 12:52:33  #焦點 #國際
+
+伊朗最高國家安全委員會秘書致伊朗人民的影片講話將於幾分鐘後釋出。
+
+---
+
+### 2027-01-02 12:52:09  #其他
+
+迪拜媒體辦公室稱，在迪拜Nad Al Sheba地區，防空攔截產生的碎片落在一棟建築上，造成1人死亡、2人受傷。
+
+---
+
+### 2027-01-02 12:46:09  #焦點 #國際
+
+【伊朗高層官員遭襲目標有哪些？】
+1. 最高領袖穆傑塔巴·哈梅內伊（以色列評估認為其已身亡）
+57歲，出生於馬什哈德，是阿里·哈梅內伊的次子。2026年3月，其父親遭擊殺後，他被任命為伊朗最高領袖。自出任最高領袖以來，他從未公開露面。以方評估認為，伊朗最高領袖穆傑塔巴·哈梅內伊在1月1日的空襲中遇襲身亡。
+2. 伊朗伊斯蘭革命衛隊司令艾哈邁德·瓦希迪
+68歲，出生於設拉子。1980年加入伊朗伊斯蘭革命衛隊，曾在卡西姆·蘇萊曼尼之前擔任聖城旅指揮官。2026年8月，在穆罕默德·帕克普爾遭擊殺後，他被任命為革命衛隊司令。
+3. 伊朗議會議長穆罕默德·巴蓋爾·卡利巴夫
+65歲，出生於馬什哈德附近的托爾卡貝。自2020年以來擔任伊朗議會議長，被視為保守派陣營中最具影響力的人物之一。他與伊朗政界和安全部門高層關係密切，並在戰爭期間伊朗與美國的接觸中發揮了重要作用。（其社交媒體在隨後更新了內容）
+4. 伊朗第一副總統穆罕默德·禮薩·阿雷夫
+75歲，出生於亞茲德。被視為改革派陣營成員，2024年7月由總統馬蘇德·佩澤希齊揚任命。
+5. 伊朗司法總監古拉姆·侯賽因·穆赫辛尼·埃傑伊
+約70歲，出生於伊斯法罕省阿杰耶。宗教人士，被視為伊朗政權強硬派成員。自2021年7月起擔任伊朗司法總監。去年7月，穆傑塔巴·哈梅內伊延長了他的任期。被視為伊朗鎮壓反對派機制中的核心人物之一。
+6. 伊朗內政部長埃斯坎達爾·莫梅尼
+約64歲，出生於伊朗北部的卡埃姆沙赫爾。曾在革命衛隊和伊朗國內安全機構任職。2024年8月，在佩澤希齊揚政府中出任內政部長，接替艾哈邁德·瓦希迪。作為內政部長，他負責伊朗執法機構和國內安全事務。
+7. 賽義德·賈利利（已被證實遇襲身亡）
+61歲，出生於伊朗東北部的馬什哈德。被視為極端保守派陣營中最強硬的人物之一。其親屬已證實，賈利利及其妻子和兒子在美以襲擊中遇難。
+8. 阿里·巴蓋裡（伊媒稱遇襲身亡）
+59歲，出生於伊朗德黑蘭卡納地區。是伊朗資深外交官、核談判代表，曾擔任伊朗代理外交部長，長期參與伊朗核問題談判及國家安全決策，曾多次代表伊朗參與核談判，其談判風格通常被外界視為立場較為強硬。根據伊朗媒體2025年8月的報道，他被任命為伊朗最高國家安全委員會國際事務副秘書。
+
+---
+
+### 2027-01-02 12:45:51  #國際
+
+【紐西蘭總理：中東衝突無法透過軍事行動解決】紐西蘭看守政府總理克里斯托弗·拉克森2日在社交媒體發文表示，中東衝突“無法透過軍事行動加以解決”，呼籲“緩和局勢並開展外交行動”。紐西蘭看守政府外長溫斯頓·彼得斯當天透過社交媒體發文表示，中東地區的進一步衝突可能會引發新一輪暴力升級。“我們敦促各方保持克制，優先透過外交途徑解決問題，避免陷入更具破壞性的軍事衝突及其所帶來的苦難。”（新華社）
+
+---
+
+### 2027-01-02 12:42:54  #其他
+
+【中國駐伊拉克大使館提醒在伊拉克中國公民加強安全防範】1月2日凌晨，首都巴格達等伊拉克多地遭襲擊，伊全國領空暫時關閉。中國駐伊拉克大使館提醒在伊中國公民密切關注當地安全形勢及航班動態，切實提高安全防範意識，避免前往或靠近軍事基地及其他敏感設施，確保人身和財產安全。如遇緊急情況，請第一時間報警並與中國使領館聯絡。
+
+---
+
+### 2027-01-02 12:42:29  #國際
+
+美國媒體訊息稱，伊朗將芬太尼武器化的行動始於美以2月襲擊之後。
+
+---
+
+### 2027-01-02 12:42:05  #公司 #國際
+
+【戰事還有可能進一步擴大，中國駐沙特大使館釋出安全提醒】2027年1月2日凌晨，美國和以色列再次對伊朗發動大規模軍事行動，伊朗誓言報復。目前中東多國已受戰事波及，一些國家關閉領空。沙特宣佈攔截了數枚伊朗導彈，多地釋出防空警報。美、英等國已對沙特、阿聯酋等國發布最高階別旅行警示(請勿前往)，戰事還有可能進一步擴大。中國駐沙特大使館再次提醒在沙中資機構和中國公民密切關注地區局勢發展，務必留意沙特有關部門公告、警報及中國駐沙使領館安全提醒，遠離軍事、能源交通等重要基礎設施以及地標建築。收到警報或遇緊急情況時保持冷靜，及時就地避險，確保人身安全。保管好重要證件，保持手機電量充足，與家人經常聯絡報安，儲存有關應急電話，適量儲備應急物資。切勿拍攝、釋出或傳播任何與沙政府機關、軍事單位、外國使領館、軍事活動或遭受襲擊相關的照片和影片。近日有計劃乘飛機旅行的中國公民請與有關航司保持密切聯絡，對可能突發的變化做好預案。鑑於地區多國受戰事影響，請謹慎考慮駕車赴第三國乘飛機。
+
+---
+
+### 2027-01-02 12:40:13  #國際
+
+據以色列媒體，以色列總理埃森科特政府決定於當地時間週六中午召開特別會議。
+
+---
+
+### 2027-01-02 12:38:53  #國際
+
+美國民主黨參議員約翰·費特曼公開支援美國加大對伊朗的軍事行動，稱這場戰爭並不違法。
+
+---
+
+### 2027-01-02 12:36:50  #國際
+
+在伊朗遭到新一輪襲擊後，支援政權的民眾聚集在伊朗首都德黑蘭的街頭，揮舞旗幟，高呼反以色列和反美口號。
+
+---
+
+### 2027-01-02 12:33:08  #公司 #國際
+
+伊朗證券交易組織宣佈：根據此前關於戰時市場關閉情況的公告，鑑於銀行值班分行正常營業，今日各證券交易所照常執行。
+
+---
+
+### 2027-01-02 12:31:02  #宏觀 #國際
+
+【美上調中東7國旅行建議 要求外交人員“就地避難”】據美國方面1日訊息，在美國和以色列恢復對伊朗的打擊行動後，美國駐中東地區的外交人員已接到“就地避難”指令。美國國務院還將該地區7個國家的旅行建議提升至最高階別。訊息稱，根據最新安全警示，美駐以色列、阿聯酋、巴林、科威特、卡達和約旦的外交人員已被要求“就地避難”。在巴林和卡達的美國公民也被建議採取同樣做法，“直至另行通知”。在阿聯酋的美國公民被要求“儘快並安全返回家中，待在室內直至另行通知”。美國務院還將巴林、約旦、科威特、阿曼、卡達、沙烏地阿拉伯和阿聯酋的旅行建議均提升至第4級，要求美國公民“切勿前往”。（央視新聞）
+
+---
+
+### 2027-01-02 12:27:45  #公司 #國際
+
+【中國駐阿聯酋使領館提醒在阿中國公民注意加強安全防範】2027年1月2日凌晨，美國和以色列對伊朗發動軍事打擊，阿聯酋防空系統監測到導彈威脅，阿內政部多次釋出安全警報。中國駐阿聯酋使領館提醒在阿中國公民：一、密切關注當地安全形勢及阿聯酋政府有關部門釋出的公告和警報，進一步強化安全防範意識，減少非必要外出，遠離軍事基地、機場、港口等易受波及的敏感設施。二、嚴格遵守當地法律法規和政府相關要求，切勿拍攝、傳播襲擊事件現場以及軍事設施、機場、港口等敏感區域的影片和照片。三、有出行計劃的人員，請透過航司官網、購票平臺或機場官方渠道持續關注航班動態，審慎評估風險，妥善安排或調整行程。如遇緊急情況，請在確保自身安全的前提下第一時間報警，並與中國駐阿聯酋使領館聯絡。
+
+---
+
+### 2027-01-02 12:26:50  #公司
+
+【比亞迪開年給經銷商發近10億紅包】2027年1月2日，比亞迪集團品牌及公關處總經理李雲飛發文稱，2027開年第一天，比亞迪舉辦了首場線上會議，比亞迪董事長王傳福現場向全國經銷商發了近10億元紅包，有近400名主要經銷商參會。
+
+---
+
+### 2027-01-02 12:25:35  #國際
+
+以色列國防軍：已確認伊朗向以色列發射導彈。
+
+---
+
+### 2027-01-02 12:25:18  #焦點 #國際
+
+【美軍炸彈之母空襲伊朗法爾斯島】美軍在社交媒體平臺釋出訊息證實，向被伊朗伊斯蘭革命衛隊使用的島嶼島投下了一枚GBU-43大型空爆炸彈，也就是俗稱的“炸彈之母”。美軍稱：“此次打擊針對的是革命衛隊在該島上的存在。”據美國媒體稱，打擊目標為位於波斯灣中部、面積約0.25平方公里的伊朗法爾斯島。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 12:24:28  #其他
+
+沙烏地阿拉伯稱，胡拜爾和達曼的危險已經過去。
+
+---
+
+### 2027-01-02 12:24:24  #其他
+
+【元旦假期首日濟南30家重點監測景區迎客超30萬人次】據濟南釋出，截至1月1日14時，全市納入監測的30家景區共接待遊客30.2萬人次，實現營業收入1308.05萬元。
+
+---
+
+### 2027-01-02 12:24:21  #公司
+
+【阿聯酋航空暫停迪拜始發航班的值機服務】阿聯酋航空公司2日釋出公告說，鑑於當前局勢，公司已暫停迪拜始發航班的值機服務。公告說，在另行通知前，請旅客暫勿前往機場，並定期透過公司航班狀態查詢頁面及旅行資訊更新頁面瞭解最新動態。當地時間2日凌晨4時10分左右，阿聯酋迪拜上空傳出爆炸聲。阿聯酋內政部透過手機緊急警報系統向居民釋出安全提示說，鑑於當前局勢及潛在導彈威脅，敦促公眾立即前往最近的安全建築物避險，遠離窗戶、門和空曠區域，並遵循有關部門釋出的指示。（新華社）
+
+---
+
+### 2027-01-02 12:23:33  #其他
+
+卡達國防部表示，攔截了多起針對該國的空襲。
+
+---
+
+### 2027-01-02 12:21:34  #焦點 #國際
+
+以色列第12頻道電視臺援引訊息人士的話報道稱，以方評估認為，伊朗最高領袖穆傑塔巴·哈梅內伊遇襲身亡。 （新華社）
+
+---
+
+### 2027-01-02 12:21:20  #國際
+
+據伊朗媒體：伊朗北霍拉桑省省長表示，美國和以色列襲擊了該省賈傑爾姆縣一家制造企業，造成25人受傷。襲擊導致兩座生產廠房遭到破壞，其中一座被完全摧毀，另一座受損程度達50%。
+
+---
+
+### 2027-01-02 12:20:28  #國際
+
+以色列交通部長：我們關閉了空域，並清空了以色列和外國的機場。
+
+---
+
+### 2027-01-02 12:19:46  #其他
+
+沙特民防部門釋出警報，稱胡拜爾省存在潛在危險。
+
+---
+
+### 2027-01-02 12:19:25  #其他
+
+沙特民防部門釋出達曼潛在危險警報。
+
+---
+
+### 2027-01-02 12:17:59  #公司
+
+【魔法原子無錫工廠尚未投產】記者實地探訪魔法原子蘇州公司辦公註冊地址，發現該辦公室幾乎搬空，展廳內只留下一些機器人。魔法原子無錫總部同樣空蕩蕩，此前規劃建設的產線還在等待投產。新年之際，這家人形機器人公司的發展蒙上了一層陰霾。在誕生之初，魔法原子多被視為追覓從清潔家電賽道拓展至智慧機器人領域的核心載體，其核心團隊也有知名的技術背景，還接連拿到了幾輪融資。即便追覓此前在進行戰略調整，具身智慧也是聚焦的主營業務方向之一。然而，前段時間魔法原子陷入變賣傳聞風波。該公司向媒體回應稱，公司按既定規劃推進融資工作，沒有“打包出售”或“變賣”公司的計劃，目前業務運營和團隊運轉正常。（第一財經）
+
+---
+
+### 2027-01-02 12:16:51  #國際
+
+【伊朗剩餘的導彈庫存仍對以色列構成威脅】據報道，在以色列國防軍最初發布警報、提醒民眾做好防範之後，伊朗連續發動導彈襲擊，整個夜間，海法、特拉維夫和耶路撒冷均面臨導彈威脅。從防空警報響起的地區可以看出伊朗襲擊的模式。以色列中部、耶路撒冷和北部地區均響起了警報。這表明，伊朗仍有能力威脅以色列多個地區，並對當地日常生活造成大範圍干擾。
+
+---
+
+### 2027-01-02 12:14:03  #國際
+
+特朗普談伊朗： 他們想殺死民主黨人。他們想殺死共和黨人。 他們想殺死參議員。他們想殺死眾議員。
+
+---
+
+### 2027-01-02 12:12:04  #市場 #國際
+
+【盈透證券：美國可能會像以往的模式一樣，在週一美國市場開盤前宣佈和談或達成協議】盈透證券首席策略師Steve Sosnick： 市場拋售的嚴重程度，很大程度上將取決於能源市場的反應有多負面。週四美國交易時段油價的漲幅，並未完全計入爆發大規模襲擊或全面重返敵對狀態的可能性。 美國可能會像以往的模式一樣，在週一美國市場開盤前宣佈和談或達成協議，但這樣的表態“對亞洲股市來說將來得太遲”，亞洲股市“可能首當其衝，承受全球緊張情緒帶來的衝擊”。 雖然在美國3月襲擊伊朗後市場迅速反彈，“但我不確定市場心理現在是否與當時相同。在那時，逢低買入的心態在投資者中已根深蒂固”，但這種情緒“這次不會那麼激進”。
+
+---
+
+### 2027-01-02 12:11:42  #國際
+
+【伊朗革命衛隊對美以發動第4波打擊】伊朗伊斯蘭革命衛隊今天（1月2日）上午發表宣告稱，革命衛隊航空航天部隊和地面部隊在代號“明確勝利”的軍事行動第四波打擊中，對美國和以色列的軍事力量實施了“沉重打擊”。 宣告稱，在此輪行動中，位於沙烏地阿拉伯海爾季基地的美軍軍事基礎設施、位於阿聯酋利瓦空軍基地的美軍電子戰基礎設施、以色列海法的國防工業設施、卡達烏代德空軍基地的衛星通訊站以及科威特阿里·薩利姆空軍基地的無人機控制中心均遭到打擊並被摧毀。  （CCTV國際時訊）
+
+---
+
+### 2027-01-02 12:10:29  #國際
+
+日本外務省表示，美國和以色列當天宣佈對伊朗發起大規模軍事行動，伊朗隨後對以色列及周邊國家實施報復性打擊。
+
+---
+
+### 2027-01-02 12:09:21  #市場 #焦點 #國際
+
+【分析師談伊朗戰事：亞洲股市將承壓，美元或走強】分析師表示，在美國和以色列對伊朗發動最新一輪襲擊後，亞洲股市週一開盤預計將面臨拋售，而此次襲擊對石油市場的影響，可能將決定這輪跌勢的持續時間和強度。衝突重燃推升避險需求，美元有望走高。
+
+---
+
+### 2027-01-02 12:08:22  #國際
+
+【經濟日報：外部圍堵擋不住中國晶片突破】1月2日，經濟日報發表題為《外部圍堵擋不住中國晶片突破》的文章，文中提到，美國眾議院近日透過《2026年出口管制現代化法案》，將晶片管制從“管住頂級晶片出口”，拓展至覆蓋先進AI晶片、製造裝備、遠端算力、備件維保等全鏈條協同管控，被稱為美國迄今最嚴苛的對華晶片管制。短期來看，這或將加大國內晶片產業鏈供應鏈配套壓力，增加技術引進難度；長遠而言，外部圍堵將持續凝聚產業合力，推動中國晶片自主創新、穩步突圍。 文章稱，歷史經驗表明，外部圍堵越升級，國產技術突破的內生動力就越強。在通訊賽道，面對長期技術壁壘，我國行動通訊走過2G跟隨、3G突破、4G並跑、5G領跑的歷程；在裝備領域，高壓輸電、軌道交通等產業，在外部制約下加速自主化步伐。近年來，在持續管控壓力之下，國產EDA、成熟製程裝置、半導體特種材料等領域加快攻關，不少長期“卡脖子”環節，逐步實現從無到有、從能用向好用的突破。經過多年積澱，我國已初步形成支撐國產算力的產業基礎，並與蓬勃發展的人工智慧產業雙向賦能、互促共進。
+
+---
+
+### 2027-01-02 12:06:47  #國際
+
+伊朗時間目前已是1月2日白天，據在德黑蘭的總檯記者李健南拍攝影片顯示，德黑蘭遭美以空襲地點仍在冒出滾滾濃煙。（CCTV國際時訊）
+
+---
+
+### 2027-01-02 12:04:54  #國際
+
+【伊朗阿瓦士市周邊多地再遭美以導彈襲擊】伊朗西南部胡齊斯坦省負責安全和執法事務的副省長瓦利奧拉·哈亞提2日表示，美國和以色列當天再次發動襲擊，該省首府阿瓦士市周邊多處地點被導彈擊中。伊朗東亞塞拜然省危機管理部門2日表示，該省首府大不里士市馬爾茲達蘭地區一棟居民樓和哈菲茲地區一處軍事區域遭到襲擊，造成3人死亡。（央視新聞）
+
+---
+
+### 2027-01-02 12:02:59  #國際
+
+紐約市市長佐赫蘭·馬姆達尼譴責美國和以色列最近對伊朗發動的軍事打擊，稱此次進攻是“災難性的升級”。 馬姆達尼認為，聯邦政府的首要任務應是降低生活成本，讓住房更負擔得起。
+
+---
+
+### 2027-01-02 12:02:12  #國際
+
+【美以空襲切斷伊朗關鍵交通幹線】伊朗有關部門表示，美以空襲切斷了該國與伊拉克和阿富汗相連的邊境地區公路和鐵路。據伊朗伊斯蘭共和國鐵路公司稱，服務於伊朗東北部靠近阿富汗邊境城市馬什哈德的鐵路線，因在襲擊中受損現已停運。
+
+---
+
+### 2027-01-02 11:59:28  #焦點 #國際
+
+【伊朗最高國家安全委員會副秘書阿里·巴蓋裡身亡】伊朗媒體稱，伊朗最高國家安全委員會副秘書阿里·巴蓋裡在襲擊中身亡。（新華社）
+
+---
+
+### 2027-01-02 11:58:42  #國際
+
+美軍中央司令部：隨著“史詩之怒”行動恢復，美國海軍“西奧多·羅斯福”號（CVN 71）和“喬治·H·W·布什”號（CVN 77）航母打擊群的部隊出動戰鬥機，併發射戰斧陸攻導彈。
+
+---
+
+### 2027-01-02 11:56:32  #其他
+
+【江蘇省：2027年對個人消費者報廢個人名下乘用車、皮卡車併購置新能源乘用車、新能源皮卡車，按車價12%給予補助 每輛補助不超過2萬元】江蘇省發展改革委、省財政廳釋出《關於2027年實施大規模裝置更新和消費品以舊換新政策的通知》。其中提到，支援乘用車新能源替代。對個人消費者報廢個人名下乘用車、皮卡車併購置新能源乘用車、新能源皮卡車，按車價12%給予補助，每輛補助不超過2萬元；對個人消費者置換個人名下乘用車、皮卡車併購置新能源乘用車、新能源皮卡車，按車價8%給予補助，每輛補助不超過1.5萬元；對個人消費者新購新能源乘用車、新能源皮卡車，按車價6%給予補助，每輛補助不超過1.3萬元。發揮我省新能源汽車產業優勢，鼓勵生產企業、經銷企業同步推出讓利措施。
+
+---
+
+### 2027-01-02 11:56:20  #國際
+
+【約旦稱攔截並摧毀7枚從伊朗發射的彈道導彈】當地時間1月2日，約旦武裝部隊發表宣告說，約旦防空系統已成功攔截並摧毀7枚從伊朗發射、以約旦領土為目標的彈道導彈。約旦武裝部隊表示，目前已處於最高階別戰備狀態，隨時準備應對任何威脅約旦國家安全和主權的行為。約方強調，不允許任何一方侵犯其領空或領土。約旦武裝部隊同時呼籲民眾不要靠近墜落的物體及其碎片，並透過官方渠道獲取資訊。（央視新聞）
+
+---
+
+### 2027-01-02 11:55:35  #國際
+
+【伊朗議長稱將對敵人及其盟友實施“毀滅性打擊”】伊朗伊斯蘭議會議長卡利巴夫2日在社交媒體上發文稱，伊朗將對“罪惡的敵人”及其在本地區和其他地區的盟友實施“不受限制且行之有效的毀滅性打擊”，並“為犧牲的兄弟們報仇”。卡利巴夫表示，伊朗人民團結一致、堅定不移，“必將埋葬敵人”。他說：“你們就等著看吧，看看什麼是誓死保衛祖國。”美方此前說，此次打擊的目標包括卡利巴夫。（央視新聞）
+
+---
+
+### 2027-01-02 11:54:56  #國際
+
+伊朗伊斯蘭共和國通訊社報道，伊朗大不里士遭襲，造成3人死亡。
+
+---
+
+### 2027-01-02 11:54:36  #國際
+
+伊朗設拉子大學研究大樓遭導彈襲擊。
 
 ---
 
@@ -8429,2130 +10869,5 @@ The Wall Street Journal reported that the FAA signed an agreement to take an equ
 ### 2027-01-01 02:53:57  #MKT News
 
 MSNBC reports that Trump said his administration is working to evacuate Americans stranded in Cuba.
-
----
-
-### 2027-01-01 02:51:55  #市場 #國際
-
-【美國國債在月末延續跌勢 期貨成交量巨大】在月末臨近提前收盤之際，各期限美國國債收益率進一步攀升，日內漲幅均達到至少10個基點，國債期貨成交量顯著放大。2027年3月到期的10年期美國國債期貨在紐約時間12:57至13:02期間成交約39.2萬份合約，相當於過去一個月日均成交量約165萬份的近四分之一。
-
----
-
-### 2027-01-01 02:46:25  #MKT News
-
-MSNBC reports that Trump said Cuban drones pose no danger if the U.S. is aware of them.
-
----
-
-### 2027-01-01 02:45:11  #國際
-
-美國總統特朗普表示，如果古巴無人機為美方所知，就不構成危險。
-
----
-
-### 2027-01-01 02:44:57  #國際
-
-據報道，特朗普已聽取有關古巴無人機能夠打擊海湖莊園的簡報。
-
----
-
-### 2027-01-01 02:44:35  #MKT News #Market Themes #AI Revolution #Magnificent 7 #Star Stocks #Meta Platforms #META.O
-
-【Meta chief AI officer apologizes to staff for controversial remarks】Meta Platforms Chief AI Officer Alexandr Wang apologized to employees in an internal letter for remarks at a private gathering disparaging human abilities, saying the wording was wholly inappropriate, especially from someone representing Meta. He said he does not believe humans are “stupid or replaceable” and would be more careful in future. The New York Times previously reported that Wang called humans “stupid” and said AI would eventually surpass them in entrepreneurship and wealth creation. Wang said Meta is increasing investment in AI safety, model alignment and cybersecurity.
-
----
-
-### 2027-01-01 02:43:38  #國際
-
-美國總統特朗普表示，正設法讓滯留在古巴的美國人離開古巴。
-
----
-
-### 2027-01-01 02:39:47  #其他
-
-資料顯示：委內瑞拉2026年石油出口達到94.3萬桶/日，創最近八年新高。
-
----
-
-### 2027-01-01 02:39:32  #MKT News #Important #Commodities #Precious Metals #XAUUSD #Impact bearish
-
-【Precious metals set for annual losses in 2026】Precious metals are broadly expected to end 2026 lower. Spot gold is poised to fall more than 16%, its biggest annual decline since 2013. Spot silver is set to drop more than 40%, its largest fall since LSEG records began in 1983. Spot palladium is also poised to lose more than 40%, its biggest annual decline since 2008, while spot platinum is set to fall about 29%, also its largest drop since 2008.
-
----
-
-### 2027-01-01 02:35:26  #其他
-
-【Meta AI 負責人因外洩言論向員工緻歉】在一份內部備忘錄中，亞歷山大·王會向員工表示，他並不認為人類 “愚笨、可以被取代”。據報道，Meta 平臺首席人工智慧官亞歷山大·王在一場私人人工智慧聚會上發表爭議言論。隨後，他在內部向員工表示，自己並不認為人類 “愚笨、可以被取代”。根據亞歷山大週三發給員工的內容。他寫道：“如果我不相信個人超級智慧會給世界帶來積極影響，我就不會在這裡參與它的研發。我不認為人類愚笨、可以被取代，這正是我們打造這一未來的初衷。”
-
----
-
-### 2027-01-01 02:34:50  #市場
-
-臨近收盤，現貨黃金2026年預計下跌超16%，為2013年以來最差年度表現。
-
----
-
-### 2027-01-01 02:32:56  #其他
-
-Meta人工智慧負責人就洩露言論向員工緻歉。
-
----
-
-### 2027-01-01 02:32:44  #MKT News #Commodities #Precious Metals #Market Regions #Greater China #XAUUSD #Impact bullish
-
-Shanghai Gold Exchange gold T+D rose 0.11% to 766.5 yuan per gram at the evening close on Dec. 31. Silver T+D gained 2.72% to 10,116 yuan per kg.
-
----
-
-### 2027-01-01 02:30:27  #其他
-
-【西昭高速通車 大涼山腹地再添川滇大通道】2027年1月1日0時，西昭高速通車，大涼山腹地新增一條連線川滇兩省的交通大動脈。記者瞭解到，西昭高速起於雲南昭通市牛欄江口，與G7611線雲南昭通段相接，途經金陽縣、布拖縣、昭覺縣、西昌市，在西昌市小廟鄉與G5京昆高速公路相接。線路全長182.622公里，其中新建里程166.405公里，採用雙向四車道標準建設。（新華社）
-
----
-
-### 2027-01-01 02:28:32  #MKT News #Market Regions
-
-【Zelenskiy dismisses Zaluzhnyi as Ukraine’s ambassador to UK】Ukrainian President Zelenskiy signed a decree on Dec. 31 dismissing Zaluzhnyi as Ukraine’s ambassador to the UK, according to the presidential website. He also dismissed State Bureau of Investigation chief Sukhachov.
-
----
-
-### 2027-01-01 02:27:57  #國際
-
-【以色列多地開放人防設施 防長稱民防指導方針尚未變】據以色列媒體12月31日報道，因對以色列與伊朗重燃戰火的擔憂加深，以中部多地已決定向公眾開放防空避難設施。以色列國防部長阿維格多·利伯曼同日稱，以方已做好相關準備，但以方民防指導方針尚未改變。（新華社）
-
----
-
-### 2027-01-01 02:27:23  #MKT News #Brent #Impact bullish #WTI #XAUUSD
-
-【Israel opens public shelters in several areas; defense minister says civil defense guidelines unchanged】Several areas in central Israel have decided to open public shelters amid growing fears of renewed hostilities between Israel and Iran, Israeli media reported on Dec. 31. Defense Minister Avigdor Lieberman said Israel was prepared but that civil defense guidelines had not changed.
-
----
-
-### 2027-01-01 02:26:05  #觀點
-
-【澤連斯基簽署總統令 解除扎盧日內烏克蘭駐英國大使職務】當地時間12月31日，烏克蘭總統澤連斯基簽署總統令，解除扎盧日內烏克蘭駐英國特命全權大使職務。總統令已於當天在烏總統府網站公佈。扎盧日內的媒體顧問奧克薩娜·託羅普12月18日表示，烏克蘭駐英國大使、烏克蘭武裝部隊前任總司令扎盧日內當天已提交辭職申請。（央視新聞）
-
----
-
-### 2027-01-01 02:25:15  #MKT News #Market Regions #Europe & UK
-
-【UN human rights chief urges Russia and Ukraine to fully observe New Year ceasefire】UN High Commissioner for Human Rights Volker Türk on Dec. 31 urged Russia and Ukraine to fully observe the New Year ceasefire, saying he hoped 2027 would bring a just and lasting peace in line with the UN Charter and international law, rather than a sixth year of death and destruction.
-
----
-
-### 2027-01-01 02:24:04  #國際
-
-【聯合國人權高專敦促俄烏充分尊重新年停火】聯合國人權事務高階專員沃爾克·圖爾克12月31日敦促俄羅斯和烏克蘭充分尊重已經生效的新年停火安排。圖爾克當天透過聯合國人權事務高階專員辦公室網站發表講話說，他希望2027年“不要成為死亡與持續破壞的第6個年頭，而是能迎來公正且持久的和平，這符合《聯合國憲章》和國際法的精神”。（央視新聞）
-
----
-
-### 2027-01-01 02:22:57  #MKT News #Market Themes #Chip Wars #MU.O #Impact bearish
-
-【Micron set for ninth straight decline as buyback boost fades】Micron shares fell 2.85% Thursday to $678.30, putting them on track for a ninth consecutive decline and a roughly 20% drop over the period—the longest losing streak since November 2015. Broadly bullish analyst ratings and an average PT near $1,330, more than 90% above the current price, have failed to ease concerns about memory-chip cyclicality and AI demand. Micron trades at about 6 times earnings, near a historical low. A major agreement between SK Hynix and ASML could further erode Micron’s pricing power, intensifying concerns about its competitiveness and earnings outlook. The boost from Micron’s previously announced buyback plan is fading. Shares are still up about 120% in 2026 but have fallen 40% over the past six months.
-
----
-
-### 2027-01-01 02:21:48  #MKT News #Macro & Rates #Treasury Yields #US10Y #Impact bullish #DXY #XAUUSD #Impact bearish
-
-The U.S. 10-year Treasury yield extended gains, rising 14.4 bps to 5.2%.
-
----
-
-### 2027-01-01 02:17:56  #MKT News #Macro & Rates #The Fed (FOMC)
-
-The Fed allotted $22.276 bln to 16 counterparties in its fixed-rate reverse repo operation.
-
----
-
-### 2027-01-01 02:15:54  #央行 #國際
-
-16 家交易對手在美聯儲逆回購操作中獲得 222.76 億美元。
-
----
-
-### 2027-01-01 02:12:19  #經濟數據 #美國
-
-據美國投資公司協會（ICI），美國貨幣市場基金資產升至8.088萬億美元。
-
----
-
-### 2027-01-01 02:12:02  #MKT News #Market Regions #Wall Street (US)
-
-ICI: U.S. money market fund assets rose to $8.088 trillion.
-
----
-
-### 2027-01-01 02:11:43  #MKT News
-
-Yemen’s Houthi movement said the Saudi air force carried out 206 airstrikes on civilian facilities in Sanaa and elsewhere over the past 24 hours. The total number of Saudi and U.S. airstrikes since the conflict escalated has reached 10,522, it said.
-
----
-
-### 2027-01-01 02:11:20  #公司 #國際
-
-美國投資公司協會資料顯示，美國貨幣市場基金資產升至8.088萬億美元。
-
----
-
-### 2027-01-01 02:03:15  #MKT News #Important #WTI #Impact bullish #XAUUSD #S&P500 #Impact bearish
-
-【Trump says no decision yet on resuming large-scale strikes on Iran】U.S. President Trump told Axios on Thursday that he had not decided whether to resume large-scale strikes on Iran. U.S. officials said he weighed military options at a Wednesday White House national security meeting but made no final decision; the talks also covered preparations for a possible resumption of military operations, the U.S. naval blockade and pressure campaign, and the risk Iran could strike first to break the impasse. A day earlier, U.S. and Israeli teams discussed a joint strategy on Iran. Iranian Foreign Minister Abbas Araghchi warned on Thursday that any renewed U.S. military action would prompt a swift, decisive response, potentially broader than previous retaliation.
-
----
-
-### 2027-01-01 02:02:51  #市場 #國際
-
-美國國債收益率在月末至少上漲10個基點。
-
----
-
-### 2027-01-01 02:02:40  #焦點 #國際
-
-【特朗普：尚未就對伊朗發動新打擊“做出決定”】美國總統特朗普週四在接受Axios簡短電話採訪時表示，他尚未決定是否重啟對伊朗的大規模軍事打擊。據美國官員透露，特朗普正在考慮未來幾天內對伊朗發起新的軍事行動。他週三與國家安全核心顧問舉行的一場會議，引發了外界關於新打擊是否迫在眉睫的猜測。當被問及他與團隊舉行的涉伊會議時，特朗普說：“我不能告訴你。我們還沒有做出決定，目前沒有任何決定。”兩名聽取了會議簡報的美國官員表示，總統權衡了各種方案，但尚未下定決心。其中一名官員說：“他正在考慮（在伊朗）再幹一場。會議討論了做好戰備的必要性，但總統沒有做出決定。”
-
----
-
-### 2027-01-01 01:58:46  #MKT News #Important #WTI #Impact bullish #XAUUSD #S&P500 #Impact bearish
-
-Axios reports that President Trump said Thursday he has not decided whether to launch another major strike on Iran.
-
----
-
-### 2027-01-01 01:56:34  #焦點 #國際
-
-特朗普稱尚未就伊朗空襲做出決定。
-
----
-
-### 2027-01-01 01:56:17  #MKT News #Commodities #Energy
-
-Sources: Exxon Mobil (XOM.N) has appointed oil industry veteran Matt Tucker to lead its gas and power trading business.
-
----
-
-### 2027-01-01 01:53:14  #市場
-
-倫敦金屬交易所三個月期鎳收漲146美元，報每噸14718美元。倫敦金屬交易所三個月期錫收漲1181美元，報每噸39705美元。倫敦金屬交易所三個月期鋅收漲64美元，報每噸3663美元。倫敦金屬交易所三個月期鈷收盤持平，報每噸49,585美元。
-
----
-
-### 2027-01-01 01:52:38  #市場
-
-倫敦金屬交易所三個月期鋁收跌10美元，報每噸2496美元。倫敦金屬交易所三個月期銅收漲476美元，報每噸12482美元。倫敦金屬交易所三個月期鉛收盤上漲8美元，報每噸1882美元。
-
----
-
-### 2027-01-01 01:47:17  #宏觀 #國際
-
-市場訊息：白宮解僱美國國務院政治任命官員，因其陪同批評伊朗戰爭的前特朗普政府官員出席活動。
-
----
-
-### 2027-01-01 01:46:53  #MKT News
-
-Politico reports the White House fired a State Department political appointee for accompanying a former Trump administration official who criticized the Iran war to an event.
-
----
-
-### 2027-01-01 01:42:24  #MKT News #DDOG.O #Impact bearish
-
-【Hackers breach Datadog systems, steal partner user data and API keys】Datadog (DDOG.O) was hit by a cyberattack this week, The Information reported. Hackers used application keys stored in its systems to gain unauthorized access to a partner company's organizational information and account settings, stealing user names, email addresses and API keys. Datadog revoked the attackers' access and blocked related IP addresses; there is no evidence any accounts were altered. The incident highlights cybersecurity risks as the use of AI tools accelerates attacks and prompts companies to boost security staffing and software spending.
-
----
-
-### 2027-01-01 01:40:39  #MKT News
-
-Ukrainian President Zelenskiy dismissed State Bureau of Investigation chief Sukhachev.
-
----
-
-### 2027-01-01 01:38:43  #公司
-
-【駭客入侵Datadog系統，獲取合作方資料】據一份安全通知，這家企業軟體公司週三發給一家合作網路企業的檔案顯示，本週早些時候，有未授權人員侵入Datadog系統並獲取敏感資訊。這家合作企業屬於Datadog生態，負責轉售或對接Datadog產品。通知告知對方，入侵者利用儲存在Datadog系統內的應用金鑰，獲取了該合作方的機構資料與配置、姓名和郵箱等使用者資訊，以及應用程式介面金鑰。通知稱，Datadog已經切斷入侵者在出事系統中的訪問許可權，並封鎖相關IP地址。Datadog暫未發現入侵者改動任何賬戶的證據。
-
----
-
-### 2027-01-01 01:37:54  #MKT News #DDOG.O #Impact bearish
-
-Datadog (DDOG.O) extends losses to 3.6%.
-
----
-
-### 2027-01-01 01:36:49  #公司
-
-企業軟體公司Datadog系統遭駭客入侵，合作伙伴組織資訊及API金鑰遭竊取。
-
----
-
-### 2027-01-01 01:36:45  #MKT News #EURUSD #Impact bearish
-
-EUR/USD is down 0.50% intraday at 1.0542.
-
----
-
-### 2027-01-01 01:36:41  #MKT News #DDOG.O #Impact bearish
-
-The Information reports that hackers breached enterprise software company Datadog’s systems, stealing partner organization information and API keys.
-
----
-
-### 2027-01-01 01:36:31  #國際
-
-烏克蘭總統澤連斯基解除蘇哈切夫的國家調查局局長職務。
-
----
-
-### 2027-01-01 01:34:48  #公司 #市場
-
-【美光科技股價陷入連跌第九日之中】美光科技股價下跌超2%，恐將連續第九個交易日收跌，若果真如此，那將創2015年11月以來最長連跌紀錄。該公司股價2026年上半年飆升逾325%，於6月25日按1213.56美元的歷史收盤高點，但下半年回吐大部分漲幅，較峰值下跌約42%。儘管近期走弱，截至12月30日收盤，該股年內仍上漲約145%，為標普500指數中表現第七佳的成分股。
-
----
-
-### 2027-01-01 01:34:42  #市場
-
-Datadog股價快速下跌，跌幅一度達3.6%。
-
----
-
-### 2027-01-01 01:27:20  #MKT News #Macro & Rates #Treasury Yields #The Fed (FOMC) #US Economy #Market Regions #US10Y #Impact bullish #DXY #S&P500 #Impact bearish
-
-【U.S. 30-year mortgage rate rises to six-week high of 7.25%】Freddie Mac said the average 30-year fixed mortgage rate rose to 7.25% from 7.21% a week earlier, its highest in six weeks and above 7% for 15 straight weeks, versus 6.15% a year ago. The 15-year fixed rate increased to 6.63% from 6.59%. The 10-year Bond yield climbed to 5.18% from 5.04%, adding to housing finance costs. High rates and elevated home prices further weighed on demand: U.S. existing-home sales fell in November to their lowest in more than 16 years, with full-year sales expected to come in below 2025. Housing economists expect the 30-year mortgage rate to remain around 7% in 2027. Previous consecutive Fed rate hikes and signals of possible further tightening next year are also adding upward pressure on mortgage rates.
-
----
-
-### 2027-01-01 01:26:33  #公司
-
-獨立電影製片公司A24收購洛杉磯Los Feliz 3影院。
-
----
-
-### 2027-01-01 01:20:16  #其他
-
-彭博美元現貨指數升至2025年3月以來最高水平。
-
----
-
-### 2027-01-01 01:19:44  #國際
-
-【特朗普政府阻止美國明尼蘇達州起訴石油巨頭的努力失敗】美國司法部（DOJ）試圖阻止明尼蘇達州針對埃克森美孚等石油巨頭提起的氣候欺騙訴訟的努力宣告失敗。明尼蘇達州聯邦地區法院法官尼爾森（Susan Richard Nelson）裁定，司法部未能證明存在“實際或迫在眉睫”的損害，且其關於該州訴訟可能導致化石燃料行業破產的理論過於“投機”。尼爾森法官批准了明尼蘇達州駁回起訴的動議，允許該州訴訟繼續進行。明尼蘇達州總檢察長埃裡森（Keith Ellison）表示，將繼續追究石油巨頭的責任。
-
----
-
-### 2027-01-01 01:18:18  #MKT News #Market Themes #Chip Wars #AMD.O #Impact bearish #MU.O
-
-The Philadelphia Semiconductor Index extends losses to 2%; AMD and Micron are both down more than 2%.
-
----
-
-### 2027-01-01 01:16:22  #市場
-
-【費城半導體指數日內跌2%】費城半導體指數日內跌2.00%，現報9301.36點。
-
----
-
-### 2027-01-01 01:15:00  #國際
-
-伊朗革命衛隊：從今天早晨開始至今，四艘涉嫌在霍爾木茲海峽進行船對船石油轉運和走私的油輪發生了爆炸和火災。
-
----
-
-### 2027-01-01 01:14:52  #MKT News #Commodities #Energy #Brent #Impact bullish #WTI
-
-Iran's Islamic Revolutionary Guard Corps said four oil tankers suspected of conducting ship-to-ship oil transfers and smuggling in the Strait of Hormuz have suffered explosions and fires since this morning.
-
----
-
-### 2027-01-01 01:14:25  #其他
-
-Kiniksa Pharmaceuticals跌幅擴大至8.6%。
-
----
-
-### 2027-01-01 01:12:34  #國際
-
-【訊息人士：美情報機構未發現古巴正在研發可打擊美國本土的導彈】央視記者當地時間12月31日獲悉，據三名熟悉美國情報評估結果的訊息人士稱，美國情報機構尚未發現證據表明古巴正在研發能夠打擊美國本土的導彈，相關情報評估並不支援美國總統特朗普此前的說法。（央視新聞）
-
----
-
-### 2027-01-01 01:11:18  #市場
-
-Kiniksa Pharmaceuticals股價快速下跌，跌幅一度達2.5%。
-
----
-
-### 2027-01-01 01:08:45  #MKT News #Market Regions #Emerging Markets
-
-【Drone attack on Colombian troops kills two, wounds two】Colombia’s military said a drone attack targeting troops in a rural area of Segovia, Antioquia department, in the country’s northwest killed two soldiers and wounded two on Dec. 31.
-
----
-
-### 2027-01-01 01:07:48  #其他
-
-【哥倫比亞軍隊遭無人機襲擊 致2死2傷】當地時間12月31日，哥倫比亞軍方通報說，該國西北部安蒂奧基亞省塞哥維亞市農村地區當天發生一起針對軍隊的無人機襲擊，造成2名軍人死亡、2名軍人受傷。（央視新聞）
-
----
-
-### 2027-01-01 01:06:07  #公司
-
-亞馬遜LEO：將於1月7日與SpaceX(SPCX.O)合作，利用“獵鷹9號”火箭發射24顆衛星。
-
----
-
-### 2027-01-01 01:05:35  #MKT News #Star Stocks #Amazon #Market Themes #Magnificent 7 #AMZN.O #Impact bullish
-
-Amazon LEO will partner with SpaceX on Jan. 7 to launch 24 satellites aboard a Falcon 9 rocket.
-
----
-
-### 2027-01-01 01:03:46  #公司 #國際
-
-印度國家支付公司（NPCI）將統一支付介面（UPI）第三方應用提供商遵守交易量上限規則的期限延長一年，至2027年12月31日。
-
----
-
-### 2027-01-01 01:03:37  #MKT News #Market Regions #Emerging Markets
-
-India’s National Payments Corporation of India (NPCI) extended the deadline for UPI third-party application providers to comply with transaction volume caps by one year, to Dec. 31, 2027.
-
----
-
-### 2027-01-01 01:02:51  #經濟數據 #美國
-
-據房地美，美國上週30年期按揭貸款/抵押貸款利率報7.25%，前值7.21%。
-
----
-
-### 2027-01-01 01:00:35  #國際
-
-房地美：截至12月31日當週，美國30年期固定利率抵押貸款平均利率為7.25%，而前一週為7.21%。
-
----
-
-### 2027-01-01 01:00:29  #MKT News #Macro & Rates #US Economy
-
-Freddie Mac: The average U.S. 30-year fixed mortgage rate was 7.25% in the week ended Dec. 31, up from 7.21% the previous week.
-
----
-
-### 2027-01-01 00:53:36  #MKT News #Market Themes #AI Revolution #ANT.O #Impact bearish
-
-Anthropic (ANT.O) fell to an intraday low and was last down 7.16%.
-
----
-
-### 2027-01-01 00:52:36  #市場 #焦點
-
-Anthropic股價下跌7.4%，觸及當日最低點。
-
----
-
-### 2027-01-01 00:52:17  #MKT News
-
-【Trump signs aviation safety bill】White House spokeswoman Allison Shuster said Trump signed the Rotorcraft Operations Transparency and Oversight Reform Act on Dec. 31, aimed at strengthening U.S. aviation safety following the 2025 Potomac River midair collision. The bill had passed both chambers of Congress.
-
----
-
-### 2027-01-01 00:51:55  #市場 #焦點
-
-比特幣跌破49000美元，日內跌2.10%。
-
----
-
-### 2027-01-01 00:50:26  #公司 #國際
-
-【美國總統特朗普簽署航空安全法案】當地時間12月31日，美國白宮發言人艾莉森·舒斯特表示，美國總統特朗普已簽署《旋翼航空器執行透明度與監督改革法案》，旨在吸取2025年波托馬克河空中撞機事故的教訓，加強美國航空安全。該法案此前在美國國會參議院及眾議院獲得透過。美東時間2025年1月29日晚，美國太平洋西南航空公司一架載有64人的龐巴迪噴氣式客機在華盛頓里根國家機場降落過程中，與一架載有3名軍人的“黑鷹”直升機相撞，兩機隨後墜入波托馬克河。此次事故中沒有倖存者。（央視新聞）
-
----
-
-### 2027-01-01 00:50:09  #其他
-
-沙烏地阿拉伯11月淨外國資產1.636萬億沙特里亞爾。
-
----
-
-### 2027-01-01 00:48:23  #MKT News #Star Stocks #Tesla #Market Themes #Magnificent 7 #TSLA.O #Impact bullish
-
-Tesla (TSLA.O) turned higher after falling nearly 1% earlier.
-
----
-
-### 2027-01-01 00:47:10  #MKT News
-
-【Hassett says cyber risks have eased, but NSA urges faster shift to post-quantum encryption】White House National Economic Council Director Kevin Hassett said cyber risks have eased since the NSA urged companies to adopt post-quantum cryptography, and the government has formed a dedicated team to strengthen defenses. But the NSA and four other federal agencies warned on Wednesday that AI is heightening cyber threats, urging companies to accelerate migration to post-quantum standards and immediately protect three especially vulnerable encryption algorithms. The NSA said its risk assessment is unchanged and companies should upgrade with greater urgency. Hassett said the government is improving cybersecurity coordination and pressing companies to increase investment.
-
----
-
-### 2027-01-01 00:45:40  #市場
-
-特斯拉股價在抹去1%的跌幅後轉為上漲。
-
----
-
-### 2027-01-01 00:41:43  #其他
-
-【歐股主要指數多數收漲】歐股主要指數多數收漲，英國富時100指數漲0.05%，法國CAC40指數跌0.32%，德國DAX30指數漲0.35%，富時義大利MIB指數漲0.19%。
-
----
-
-### 2027-01-01 00:40:00  #其他
-
-【古巴軍警在哈瓦那部署武裝軍用車輛 加強新年安保】當地時間12月31日，古巴軍警部門在首都哈瓦那革命廣場以及該市西部多個街區部署武裝軍用車輛。據執勤警察介紹，部署從30日晚開始，以加強新年期間的防衛安保力量。（央視新聞）
-
----
-
-### 2027-01-01 00:39:33  #MKT News
-
-【Cuban police and military deploy armed vehicles in Havana to bolster New Year security】Cuban police and military deployed armed vehicles at Revolution Square and in several western Havana neighborhoods on Dec. 31. The deployment began on the evening of Dec. 30 to strengthen security over the New Year period, police on duty said.
-
----
-
-### 2027-01-01 00:37:33  #市場 #焦點
-
-納斯達克100指數下跌1.6%，創盤中新低。
-
----
-
-### 2027-01-01 00:33:56  #國際
-
-歐洲STOXX 600指數初步收跌0.05%，報662.68點。歐元區STOXX 50指數收跌0.17%，報6300.81點。富時泛歐績優300指數初步收跌0.02%，報2639.30點。
-
----
-
-### 2027-01-01 00:33:42  #MKT News #Macro & Rates #Treasury Yields #US10Y #Impact bearish
-
-U.S. 8-week Treasury bill auction on Dec. 31: bid-cover ratio 2.73 vs. 3.07 previously.
-
----
-
-### 2027-01-01 00:33:36  #MKT News #Economic Calendar
-
-United States | 8-Week Bill Auction Bid/Cover Ratio (Dec.31) | actual 2.73 | previous 3.07
-
----
-
-### 2027-01-01 00:33:35  #MKT News #Macro & Rates #Treasury Yields #US10Y #Impact bearish
-
-U.S. 8-week Treasury bill auction: 38.06% allotted at the high rate, versus 0.1% previously.
-
----
-
-### 2027-01-01 00:33:28  #MKT News #Economic Calendar
-
-United States | 8-week Treasury bill auction allotment percentage at the high rate (Dec.31) | actual 38.06% | previous 0.1%
-
----
-
-### 2027-01-01 00:33:21  #MKT News #Macro & Rates #Treasury Yields
-
-U.S. 8-week Bond auction (Dec. 31): high rate 4.29%, vs. 4.30% previously.
-
----
-
-### 2027-01-01 00:33:14  #MKT News #Economic Calendar
-
-United States | 8-Week Bill Auction High Yield Rate (Dec.31) | actual 4.29% | previous 4.30%
-
----
-
-### 2027-01-01 00:33:12  #MKT News #Macro & Rates #Treasury Yields
-
-The U.S. 4-week Treasury bill auction bid-cover ratio was 2.99, up from 2.89 previously.
-
----
-
-### 2027-01-01 00:33:06  #MKT News #Economic Calendar
-
-United States | 4-Week Bill Auction Bid/Cover Ratio (Dec.31) | actual 2.99 | previous 2.89
-
----
-
-### 2027-01-01 00:32:58  #MKT News #Macro & Rates #Treasury Yields
-
-U.S. 4-week Treasury bill auction through Dec. 31: 99.23% allotted at the high rate, versus 81.32% previously.
-
----
-
-### 2027-01-01 00:32:51  #MKT News #Economic Calendar
-
-United States | 4-Week Bill Auction Accepted at High (Dec.31) | actual 99.23% | previous 81.32%
-
----
-
-### 2027-01-01 00:32:34  #MKT News #Macro & Rates #Treasury Yields
-
-The U.S. 4-week Treasury bill auction yield was 4.18% for the week ended Dec. 31, versus 4.17% previously.
-
----
-
-### 2027-01-01 00:32:28  #MKT News #Economic Calendar
-
-United States | 4-Week Bill Auction High Yield Rate (Dec.31) | actual 4.18% | previous 4.17%
-
----
-
-### 2027-01-01 00:32:20  #國際
-
-以色列總理辦公室：以色列總理埃森科特分別與荷蘭、立陶宛總理通話，商討深化雙邊及能源合作。
-
----
-
-### 2027-01-01 00:32:13  #MKT News
-
-Israeli Prime Minister Eisenkot spoke separately with his Dutch and Lithuanian counterparts about deepening bilateral and energy cooperation.
-
----
-
-### 2027-01-01 00:31:02  #其他
-
-牙買加第三季度GDP環比增長0.3%。
-
----
-
-### 2027-01-01 00:24:21  #MKT News #Market Regions #Europe & UK
-
-BT will make calls to UK numbers from phone boxes free.
-
----
-
-### 2027-01-01 00:23:01  #MKT News #Market Regions #Greater China
-
-【China's 2026 New Year film season box office tops 1.9 bln yuan】China's New Year film season box office exceeded 1.9 bln yuan as of Dec. 31, according to online platform data. More than 10 films opened that day.
-
----
-
-### 2027-01-01 00:21:17  #其他
-
-英國電信（BT）將允許使用者從英國電話亭免費撥打電話。
-
----
-
-### 2027-01-01 00:20:39  #其他
-
-【2026年賀歲檔電影票房超19億元】網路平臺資料顯示，截至12月31日，2026年賀歲檔電影票房超19億元。賀歲檔集結多部中外影片，其中10餘部影片31日上映，不少觀眾選擇在觀影中迎來新的一年。（新華社）
-
----
-
-### 2027-01-01 00:14:56  #其他
-
-維斯塔斯在拉丁美洲專案中新增618兆瓦訂單。
-
----
-
-### 2027-01-01 00:13:41  #MKT News
-
-The U.S. Federal Communications Commission approved a second batch of space data centers.
-
----
-
-### 2027-01-01 00:13:38  #其他
-
-【“百萬元”CAR-T抗癌藥首張醫保處方在上海瑞金醫院開出】1月1日，新版國家醫保目錄正式執行後，全國首張CAR-T抗癌藥瑞基奧侖賽注射液醫保處方已由上海交通大學醫學院附屬瑞金醫院開出。（介面新聞）
-
----
-
-### 2027-01-01 00:13:23  #國際
-
-美國聯邦通訊委員會授權Starcloud運營8.8萬個軌道資料中心。
-
----
-
-### 2027-01-01 00:13:13  #市場 #焦點
-
-【美股三大指數均跌超1%】道指跌1.01%，現報49459.129點；納指跌1.34%，現報24398.537點；標普500指數跌1.11%，現報7250.130點。
-
----
-
-### 2027-01-01 00:12:50  #國際
-
-美國聯邦通訊委員會批准第二批太空資料中心。
-
----
-
-### 2027-01-01 00:09:11  #MKT News
-
-Pakistan’s army said security forces were conducting sustained intelligence-led operations in multiple hotspots in Khyber Pakhtunkhwa province.
-
----
-
-### 2027-01-01 00:06:51  #MKT News #Market Regions #Wall Street (US) #S&P500 #Impact bearish #Dow #Nasdaq100
-
-The S&P 500 extends its decline to 1%; the Dow falls 0.94% and the Nasdaq drops 1.25%.
-
----
-
-### 2027-01-01 00:06:27  #MKT News
-
-Pakistan Army: Outpost defenders killed 13 militants, bringing the total killed to 23.
-
----
-
-### 2027-01-01 00:05:06  #市場 #焦點
-
-標普500指數跌1.01%，現報7257.510點；道指跌0.95%，現報49489.691點；納指跌1.24%，現報24422.847點。
-
----
-
-### 2027-01-01 00:04:42  #其他
-
-尚比亞將從1月1日起將柴油價格下調7.3%。
-
----
-
-### 2027-01-01 00:04:30  #國際
-
-香料航空繼續尋求最高550億印度盧比的融資。
-
----
-
-### 2027-01-01 00:03:28  #MKT News
-
-Pakistan Army: Militants attacked a security forces post in the Anai area, north of Nushki on the Pakistan-Afghanistan border.
-
----
-
-### 2027-01-01 00:02:42  #MKT News #Market Regions
-
-Pakistan's army said security forces killed 10 militants in intelligence-based operations in Nushki and surrounding areas.
-
----
-
-### 2027-01-01 00:01:16  #市場 #焦點
-
-美元指數突破107關口，日內漲0.24%。
-
----
-
-### 2026-12-31 23:59:18  #公司 #市場 #國際
-
-【機構：冬季需求激增，美國LNG出口12月有望打破月度紀錄】金融資料公司週四公佈的初步資料顯示，隨著歐洲和亞洲冬季需求走強，且出口設施滿負荷運轉，美國液化天然氣（LNG）出口量有望在12月打破月度紀錄，可能達到1260萬噸。預計的出貨量將超過11月創下的1206萬噸的前紀錄，標誌著這一超低溫燃料的全球最大供應國連續第二個月創下出口紀錄。12月的資料較11月增長約4.5%，最終出口量將在最後一批貨物週四離開美國終端後確定。
-
----
-
-### 2026-12-31 23:58:32  #市場 #焦點 #國際
-
-美國2年期國債收益率升至4.96%，為2024年5月以來最高。
-
----
-
-### 2026-12-31 23:57:01  #國際
-
-印度進一步將棉花進口關稅豁免期限延長至2027年6月30日。
-
----
-
-### 2026-12-31 23:56:59  #MKT News #Market Regions #Emerging Markets
-
-India further extends the exemption from cotton import duties through June 30, 2027.
-
----
-
-### 2026-12-31 23:47:47  #MKT News
-
-A Reuters survey found 11 of 12 economists expect the Bank of Israel to leave rates unchanged on Monday; one expects a 25-bp cut to 3%.
-
----
-
-### 2026-12-31 23:47:37  #MKT News #Important #Macro & Rates #Treasury Yields #US10Y #Impact bullish #DXY
-
-The U.S. 2-year Treasury yield is up 10 bps on the day at 4.95%.
-
----
-
-### 2026-12-31 23:47:35  #國際
-
-【普京新年感謝民眾團結一致】俄羅斯總統普京12月31日在致俄民眾的新年賀詞中感謝俄羅斯人民團結一致、從容應對時代挑戰、捍衛國家利益。據塔斯社報道，普京在克里姆林宮發表了2027年新年賀詞。他說：“愛國情懷、團結精神、對祖國和先輩的自豪感，無論過去和現在都是我們最重要的傳承、文化基因和國家主權的基礎。”普京還說，在新年之夜感受到的不僅是親友的關懷體貼，還有俄羅斯全體人民的團結一心。只有齊心協力，才能把規劃變為現實。（新華社）
-
----
-
-### 2026-12-31 23:46:23  #市場 #焦點 #國際
-
-美國2年期國債收益率當日上漲10個基點至4.95%。
-
----
-
-### 2026-12-31 23:44:12  #其他
-
-肯亞第三季度GDP同比增長4.9%。
-
----
-
-### 2026-12-31 23:41:07  #其他
-
-【西藏城鄉歷史文化遺產保護提升工程累計投入9.78億元】記者從西藏自治區人民政府新聞辦公室31日舉行的“西藏自治區城鄉歷史文化保護傳承情況新聞釋出會”上獲悉，“十四五”以來，西藏累計投入資金9.78億元，實施城鄉歷史文化遺產保護提升工程，歷史文化遺產保護取得積極成效。（新華社）
-
----
-
-### 2026-12-31 23:38:31  #MKT News #Macro & Rates #Treasury Yields #US10Y #Impact bullish
-
-U.S. 2- to 5-year Treasury yields extend gains, hitting session highs.
-
----
-
-### 2026-12-31 23:38:02  #其他
-
-摩洛哥1月至11月貿易逆差為4134億迪拉姆，同比增長26.4%。
-
----
-
-### 2026-12-31 23:37:52  #MKT News #Market Regions #Greater China
-
-【PBOC Law revision formalizes dual-pillar monetary and macroprudential framework】China's National People's Congress Standing Committee passed revisions to the PBOC Law on Dec. 31, 2026, formalizing the central bank's monetary and macroprudential policy roles under mandates to maintain price and financial stability. The revisions expand the monetary policy toolkit, authorize macro credit regulation to steer finance toward the real economy, and task the PBOC with leading the macroprudential framework to prevent and address systemic financial risks.
-
----
-
-### 2026-12-31 23:37:42  #MKT News #Market Regions #Wall Street (US) #Nasdaq100 #Impact bearish #S&P500
-
-The Nasdaq 100 fell 1.1%, hitting an intraday low, while the S&P 500 dropped 0.9%.
-
----
-
-### 2026-12-31 23:36:35  #市場 #國際
-
-2至5年期美國國債收益率延續攀升勢頭，觸及日內高點。
-
----
-
-### 2026-12-31 23:35:12  #央行 #中國央行
-
-【央行：本次中國人民銀行法修改健全了貨幣政策和宏觀審慎政策雙支柱調控框架】央行網站發文稱，本次中國人民銀行法修改，系統總結金融改革發展穩定實踐經驗，深刻把握新時代金融發展規律和中央銀行使命任務，主要從以下方面完善中央銀行制度：
-
----
-
-### 2026-12-31 23:34:45  #市場 #國際
-
-【伊朗戰事擔憂刺激國際油價大漲】由於市場擔憂美國對伊朗發動新一輪軍事打擊，國際原油期貨價格12月31日顯著走高，早盤一度大漲逾6%。截至當地時間12月31日9時，紐約商品交易所2月交貨的輕質原油期貨價格最高漲至每桶81.23美元，漲幅為6.38%；3月交貨的倫敦布倫特原油期貨價格一度升至每桶89.62美元，漲幅為6.29%。據美國媒體報道，美國總統特朗普12月30日晚在佛羅里達州海湖莊園召集國家安全團隊舉行內閣級會議，討論伊朗問題未來走向。報道稱，特朗普正在考慮對伊朗發動新一輪打擊，但尚未作出最終決定。分析人士表示，油價大幅上漲意味著地緣政治風險溢價重新反映在油價中，預計2027年國際油價將長時間維持寬幅波動。（新華社）
-
----
-
-### 2026-12-31 23:34:33  #市場 #焦點
-
-納指跌1.00%，現報24482.128點；道指跌0.74%，現報49592.750點；標普500指數跌0.77%，現報7275.000點。
-
----
-
-### 2026-12-31 23:31:22  #央行 #其他
-
-【央行：夯實中央銀行法律基礎 加快建設金融強國】2026年12月31日，第十四屆全國人民代表大會常務委員會第二十六次會議表決透過了《全國人民代表大會常務委員會關於修改 <中華人民共和國中國人民銀行法>  的決定》，新修改的《中華人民共和國中國人民銀行法》（以下簡稱新中國人民銀行法）將於2027年4月1日施行。新中國人民銀行法以習近平新時代中國特色社會主義思想為指導，堅持黨中央的集中統一領導，以建設金融強國為目標，以完善中央銀行制度為主線，夯實中國人民銀行履職法律基礎，為中國人民銀行依法行使中央銀行職能，支援我國經濟高質量發展、維護金融穩定和國家金融安全，提供了堅實的法治保障，具有十分重要而深遠的意義。中國人民銀行將認真貫徹落實新中國人民銀行法，加快制定、修改完善配套規章制度，依法全面履行好中央銀行職責，提升金融服務實體經濟水平，牢牢守住不發生系統性金融風險的底線，為加快金融強國建設、服務經濟高質量發展、助力中國式現代化提供有力支撐。
-
----
-
-### 2026-12-31 23:30:52  #經濟數據 #美國
-
-美國上週EIA天然氣庫存減少790億立方英尺，預期減少940億立方英尺，前值減少1010億立方英尺。
-
----
-
-### 2026-12-31 23:30:10  #焦點 #國際
-
-美國至12月25日當週EIA天然氣庫存 -790億立方英尺，預期-920億立方英尺，前值-1010億立方英尺。
-
----
-
-### 2026-12-31 23:26:22  #國際
-
-【古巴副外長：內政問題不應成為美古雙邊討論的議題】當地時間12月31日，古巴副外長德科西奧在社交媒體上發文表示，古巴和美國各自的政治制度、憲法及政府體制等內政問題，不應成為兩國雙邊討論的議題。此前，美國總統特朗普稱，美方正與古巴方面頻繁接觸。德科西奧30日在社交媒體上表示，美古雙方存在溝通，但目前並未開展談判，也沒有建立正式的對話機制。古方願透過對話解決兩國分歧。（央視新聞）
-
----
-
-### 2026-12-31 23:24:05  #其他
-
-加密貨幣恐懼與貪婪指數報19/100，處於極度恐懼區間。
-
----
-
-### 2026-12-31 23:20:19  #市場 #央行 #國際
-
-【墨西哥比索全年跌幅恐達11%】在2026年最後一個交易日，由於流動性低迷，墨西哥比索匯率基本持平。截至墨西哥城時間上午8:36，墨西哥比索匯率基本持平於20.0204；彭博美元現貨指數也基本持平。比索對美元的全年跌幅有望達到11.1%，創下自2024年以來最差年度表現。大部分跌幅發生在9月，當時被稱為Banxico的墨西哥央行採取了鴿派立場，逆美聯儲的加息週期而動。美元/墨西哥比索的一個月隱含波動率為10.722%，高於週三的10.62%。WTI原油期貨上漲5.5%，至每桶80.54美元。
-
----
-
-### 2026-12-31 23:16:18  #其他
-
-白宮國家經濟委員會主任哈塞特結束講話。
-
----
-
-### 2026-12-31 23:15:23  #公司
-
-白宮國家經濟委員會主任哈塞特表示，執行長們對網路安全的主要擔憂似乎是成本問題。
-
----
-
-### 2026-12-31 23:14:39  #其他
-
-白宮國家經濟委員會主任哈塞特：目前的風險似乎低於Mythos首次構成風險時。
-
----
-
-### 2026-12-31 23:13:38  #其他
-
-哈塞特表示，我們建議轉向後量子加密技術。
-
----
-
-### 2026-12-31 23:12:24  #國際
-
-【伊朗媒體：小學遇襲案所涉9名美軍指揮官身份公佈】據12月31日報道，伊朗方面公佈了米納卜小學遇襲案所涉9名美軍指揮官的身份，並已採取司法措施，擬將這9人納入案件審理。報道說，美軍襲擊米納卜小學後，遇難者家屬向德黑蘭一家法院提起民事訴訟，要求相關責任方承擔民事責任並賠償損失。伊朗司法部門律師中心負責人哈桑·阿卜杜利安普爾說，在該案庭審中，9名涉案美軍指揮官的姓名和職務已公佈。他在庭審中代表原告方請求法院追加這9人為訴訟當事人，並審查他們是否應承擔責任。
-
----
-
-### 2026-12-31 23:10:29  #央行 #美聯儲
-
-美國白宮經濟顧問哈塞特表示，特朗普相信凱文·沃什能夠在美聯儲內部協調各方、推動形成共識。
-
----
-
-### 2026-12-31 23:09:58  #央行 #國際
-
-白宮國家經濟委員會主任哈塞特表示，特朗普相信美聯儲主席沃什能夠管好美聯儲。
-
----
-
-### 2026-12-31 23:09:37  #市場 #焦點
-
-布倫特原油突破90美元/桶，日內漲6.74%。
-
----
-
-### 2026-12-31 23:08:43  #市場 #國際
-
-日本首相高市早苗：我們將繼續結合增長戰略，實施無縫化的措施以應對物價上漲問題，以確保實際到手工資的增長速度能夠跑贏物價上漲的速度。自2027財年起，我們將對食品和飲料消費稅進行下調。我們最高的優先事項必須是積極主動的外交。我們將主動出擊，積極開展外交工作。
-
----
-
-### 2026-12-31 23:07:18  #公司
-
-【三家商業航天企業同日恢復科創板IPO稽核 齊指2029年盈利】2026年12月31日，上交所官網顯示，藍箭航天、中科宇航、微納星空三家商業航天企業同日更新財務資料，稽核狀態由“中止”恢復為“已問詢”。記者注意到，三家公司均將財務資料更新至2026年6月末，上半年全部處於虧損狀態，但在招股書中一致將盈利時間錨定在2029年：藍箭航天預計最早2029年實現合併報表盈利，中科宇航與微納星空則在樂觀和中性假設下同樣指向2029年。兩家火箭企業藍箭航天、中科宇航分別擬募資75億元和41.8億元，衛星製造企業微納星空擬募資50億元，三家合計募資規模達166.8億元。
-
----
-
-### 2026-12-31 23:05:52  #市場
-
-紐約期金日內漲2%，現報3604.70美元/盎司。
-
----
-
-### 2026-12-31 23:05:46  #國際
-
-Evercore ISI分析師Sarah Bianchi點評特朗普銅關稅：鑑於我們此前已經看到市場為預期中的關稅進行了大量囤貨，因此政府在關稅生效前給出如此短暫的通知期也就不足為奇了。美國最初暫緩徵收關稅，是為了觀察國內精煉產能是否能夠替代進口。儘管幾乎沒有證據表明這種國內產能有所改善，但政府仍在推進這一措施。
-
----
-
-### 2026-12-31 23:04:39  #其他
-
-OPC Energy：CPV贏得約11年期合同，涉及2.1吉瓦Shay電廠。
-
----
-
-### 2026-12-31 23:03:58  #公司 #國際
-
-OPC Energy的美國子公司與一家超大規模雲服務商簽署容量協議。
-
----
-
-### 2026-12-31 23:03:53  #其他
-
-【國家智慧財產權局印發《智慧財產權代理業務網際網路營銷行為規範指引》】《指引》共六章二十四條，圍繞資質要求、行為規範、監測處置、稽核管理等方面，對智慧財產權代理業務網際網路營銷行為規範作出全面規定。（央視新聞）
-
----
-
-### 2026-12-31 23:02:31  #公司 #市場 #焦點
-
-【山鷹國際：收到上交所終止上市事先告知書，股票連續20個交易日收盤價低於1元】山鷹國際公告，公司於2026年12月31日收到上海證券交易所上市公司管理一部下發的《關於山鷹國際控股股份公司的終止上市事先告知書》。截至2026年12月31日，公司股票已連續20個交易日的每日股票收盤價均低於1元，根據《上海證券交易所股票上市規則（2026年4月修訂）》第9.2.1條等規定，公司股票已經觸及終止上市情形。上交所將根據《股票上市規則》第9.1.10條、9.2.7條等規定，對公司股票作出終止上市的決定。
-
----
-
-### 2026-12-31 23:02:17  #宏觀 #市場 #國際
-
-美國財政部拍賣四周期國債，得標利率4.18%，投標倍數2.99。拍賣八週期國債，得標利率4.29%，投標倍數2.73。
-
----
-
-### 2026-12-31 23:02:13  #公司
-
-【小鵬匯天回應裁員傳聞：網傳“大規模裁員”說法不屬實】針對網傳裁員訊息，小鵬匯天方面回應稱，目前公司基於研發和適航程序進行跨平臺、跨產品線的內部資源最佳化配置，並優先在公司內部進行人才流動，網傳“大規模裁員”說法不屬實，公司研發、適航等核心業務持續投入，主線持續推進。此前，有報道稱，小鵬匯天正在進行一輪人員大調整，計劃於2027年6月前分三批次裁員60%左右，涉及研發崗位。（每經網）
-
----
-
-### 2026-12-31 23:01:50  #其他
-
-市場訊息：古巴首都哈瓦那的革命廣場及哈瓦那西郊出現武裝軍用車輛。
-
----
-
-### 2026-12-31 23:01:24  #國際
-
-【國際原子能機構：扎波羅熱核電站附近遭襲 已致1死多傷】當地時間12月31日，國際原子能機構在釋出的有關烏克蘭局勢的最新通報中表示，該機構獲悉，30日發生在扎波羅熱核電站附近的一起無人機襲擊造成1名核電站員工死亡，另有數人受傷。國際原子能機構總幹事格羅西再次呼籲俄烏雙方確保軍事活動不會危及核安全與核安保。他警告稱，無論核設施是否成為蓄意攻擊目標，核設施附近的軍事活動都會增加因誤判或失誤引發核事故的風險。通報還稱，扎波羅熱核電站30日兩次失去外部供電，期間均依靠應急柴油發電機維持供電。自俄烏衝突升級以來，該核電站已累計31次失去外部供電，其中超過半數發生在今年。此外，通報中提到，切爾諾貝利核電站30日下午也出現了持續數小時的外部供電中斷。（央視新聞）
-
----
-
-### 2026-12-31 23:00:43  #宏觀 #公司 #國際
-
-【美國牽頭財團擬收購盧克石油100億美元海外資產，交易不向俄政府支付現金】12月31日，美國政府釋出情況說明稱，由美國控股公司埃爾德里奇（Eldridge）牽頭的財團已同意收購俄羅斯盧克石油公司旗下奧地利子公司盧克石油國際有限公司持有的俄羅斯境外資產，交易估值約100億美元，涉及26個國家。美國國際開發金融公司（DFC）將參與其中，獲得無需納稅人預先出資的股權，並參與公司治理。根據交易安排，財團將透過從美國和英國基金及美國存託銀行購買受限制的俄羅斯股票支付對價，相關股票將在阿聯酋受限制託管賬戶中鎖定，通常期限為五年，或直至盧克石油公司所受制裁解除。美方稱，交易不會向俄羅斯政府支付現金，盧克石油公司在交易完成後仍將受到美國製裁。交易尚需滿足或豁免所有適用的先決條件，美國財政部將審查交易條款。
-
----
-
-### 2026-12-31 22:59:15  #其他
-
-哥倫比亞11月城市失業率為8.2%；預估為8.2%。
-
----
-
-### 2026-12-31 22:59:02  #其他
-
-哥倫比亞11月全國失業率為8.2%。
-
----
-
-### 2026-12-31 22:57:03  #其他
-
-ICICI銀行稱數字訪問中斷系技術故障所致。
-
----
-
-### 2026-12-31 22:56:57  #公司 #市場 #國際
-
-【美國“七巨頭”股票恐現罕見年跌】美國“七大巨頭”預計將在2026年整體下跌——這將是自2012年它們開始一同交易以來，除2022年外僅有的一次根據倫敦證券交易所集團截至上一交易日收盤的資料，谷歌母公司Alphabet、亞馬遜、蘋果、Meta、微軟、英偉達和特斯拉今年市值總計料蒸發逾1,370億美元。晶片巨頭英偉達表現最為落後，今年迄今已下跌逾25%。蘋果領跑，年初至今漲幅超過25%。
-
----
-
-### 2026-12-31 22:55:23  #國際
-
-土耳其航空預計，收購歐洲航空股權的交易將於2027年完成。
-
----
-
-### 2026-12-31 22:54:36  #央行 #其他
-
-巴基斯坦央行外匯儲備增加1.44億美元，至227億美元。
-
----
-
-### 2026-12-31 22:54:28  #其他
-
-巴基斯坦國家銀行：截至2026年12月24日，巴基斯坦外匯流動性儲備總額為278億美元。
-
----
-
-### 2026-12-31 22:54:22  #其他
-
-截至2026年12月24日，巴基斯坦各銀行持有的外匯儲備淨額為50.8億美元。
-
----
-
-### 2026-12-31 22:52:59  #公司 #市場
-
-【山鷹國際：股票觸及終止上市情形 1月4日起停牌】山鷹國際公告稱，截至2026年12月31日，公司股票已連續20個交易日每日收盤價均低於1元，觸及終止上市情形。公司股票自2027年1月4日開市起停牌，上交所上市委員會將在相關期限屆滿或聽證程式結束後15個交易日內，審議是否終止公司股票上市。公司已收到上交所下發的終止上市相關事項監管工作函，需儘快聘請主辦券商，確保股票摘牌之日起45個交易日內可在全國中小企業股份轉讓系統掛牌轉讓。
-
----
-
-### 2026-12-31 22:52:52  #公司 #市場
-
-【山鷹國際：股票嚴重異常波動 或被終止上市】山鷹國際公告稱，公司股票2026年11月27日至12月31日連續25個交易日收盤價格跌幅偏離值累計超70%，屬嚴重異常波動。2026年12月31日公司股價0.34元/股，已連續20個交易日收盤價低於1元，觸及終止上市條件，可能被上交所終止上市。經自查及問詢控股股東、實控人，不存在應披露未披露的重大事項。收購人程俊發起的部分要約收購期限為2026年12月4日至2027年2月1日，截至2026年12月30日預受要約股份佔總股本22.38%，若公司終止上市，收購人將繼續完成要約收購。
-
----
-
-### 2026-12-31 22:51:05  #其他
-
-【中國駐剛果（金）使館緊急提醒：在南基伍省瓦倫古等地採金的中國公民立即撤離礦區】近期，剛果（金）東部安全形勢持續惡化，政府軍與反政府武裝在多地激烈交火，無人機襲擊、炮擊等事件頻發，部分礦區隨時可能受到戰火波及，在當地從事採金及相關活動的中國公民生命安全面臨嚴重的威脅。2025年11月21日，南基伍省圖賓比地區（Tubimbi）一金礦遭空襲，造成多人傷亡。為避免悲劇再次發生，中國駐剛果（金）使館緊急提醒，仍在剛東地區從事採金及相關活動的中國公民，特別是身處南基伍省卡拉（Kala）、卡倫布（Karembo）、洛梅拉（Lomera）等礦區及周邊地區的人員，務必立即停止作業，在確保安全的前提下迅速撤離！
-
----
-
-### 2026-12-31 22:49:55  #國際
-
-古巴外交部副部長：似乎存在一種誤解，認為古巴要求與美國政府討論美國的政治制度、憲法和治理方式，卻拒絕討論古巴的。事實並非如此。兩國的國內事務都不應列入雙邊討論。
-
----
-
-### 2026-12-31 22:48:31  #其他
-
-【2026年主動權益收益榜出爐，楊宗昌旗下易方達供給改革96.93%登頂】截至12月31日，楊宗昌管理的易方達供給改革以96.93%的年度收益位居2026年主動權益基金收益榜首位，同由其管理的易方達產業機遇以93.26%的收益位列第二。嘉實科技創新排名第三，2026年回報為62.81%，與冠軍收益相差34.12個百分點。匯安趨勢動力、華商改革創新、東方人工智慧主題、諾安創新驅動、易方達積極成長、華商領先企業、財通資管消費精選年度收益分別為57.39%、54.31%、53.56%、52.08%、50.58%、50.12%、49.06%，依次位列第四至第十。
-
----
-
-### 2026-12-31 22:47:41  #國際
-
-印度將原棉進口關稅豁免延長至6月底。
-
----
-
-### 2026-12-31 22:47:28  #國際
-
-【美國將對進口精煉銅徵收15%關稅，智利擬透過雙邊渠道向美方表達關切】智利外交部週四發表宣告稱，智利正評估美國自1月1日起對進口精煉銅徵收15%關稅的潛在影響。智利政府將透過雙邊渠道向美方表達關切，以維護本國出口商的利益，爭取在美國市場維持具有競爭力的准入條件。智利是全球最大的銅生產國，也是美國的主要銅供應國之一。美國則是智利的重要出口市場。智利外交部表示，美方此舉並非專門針對智利，也與智利國內政策決定無關。智利認為，加徵關稅不利於國際貿易發展，進一步加強貿易限制可能擾亂貿易流動、阻礙價值鏈整合，並影響各國間的經濟合作。
-
----
-
-### 2026-12-31 22:45:38  #市場
-
-【美股礦業及金屬股走高】美股礦業及金屬股走高，Freeport-McMoRan上漲12.7%，南方銅業上漲7.3%，泰克資源上漲5.5%，必和必拓上漲3.3%，力拓上漲2.9%。
-
----
-
-### 2026-12-31 22:45:22  #國際
-
-美國非競爭性投標認購八週期國庫券1295.8百萬美元。
-
----
-
-### 2026-12-31 22:45:10  #公司 #國際
-
-【蓋蒂圖片社重組計劃獲法院批准】12月31日，美國視覺內容服務商蓋蒂圖片社（Getty Images）釋出公告稱，特拉華州美國破產法院已批准其預先打包的重組計劃，為公司於2027年1月初退出《破產法》第11章程式鋪平道路。根據獲批計劃，蓋蒂家族（Getty Family）與科赫股權發展公司（Koch Equity Development）將提供最高5.33億美元的新股權投資，用於大幅削減蓋蒂圖片社未償債務，並解決非經營性法律責任。公司表示，此次重組旨在增強財務狀況，併為業務投資和長期增長提供更大靈活性。
-
----
-
-### 2026-12-31 22:45:01  #公司 #國際
-
-美國國際開發金融公司釋出關於美國主導的俄羅斯能源資產交易的情況說明書。
-
----
-
-### 2026-12-31 22:44:50  #其他
-
-土耳其將於3月從國內市場借款4207億里拉。
-
----
-
-### 2026-12-31 22:39:19  #市場
-
-標普1500航空指數下跌近4%。
-
----
-
-### 2026-12-31 22:39:13  #其他
-
-【北交所12月31日受理11家企業IPO】12月31日，11家企業公開發行並上市申請獲北交所受理，包括天華機器、海融醫藥、贏勝節能、天聖華、賽諾威盛、正恆動力、燎原裝備、八達光電、斯位元、華爾科技、陽東電瓷，覆蓋醫藥、高階裝備、新能源、電子元器件等多個細分賽道。
-
----
-
-### 2026-12-31 22:38:15  #市場
-
-Anthropic股價下跌超3%，報148.55美元/股，總市值報1.99萬億美元。
-
----
-
-### 2026-12-31 22:37:07  #公司
-
-深交所：瑞發科半導體（天津）股份有限公司創業板IPO狀態變更為已受理。
-
----
-
-### 2026-12-31 22:36:51  #公司
-
-深交所：浙江西子航空工業集團股份有限公司創業板IPO狀態變更為已受理。
-
----
-
-### 2026-12-31 22:32:38  #央行 #公司
-
-【因違規開立支付賬戶等，寶付支付被罰沒2602萬元】寶付支付領超2600萬元罰單。2026年12月31日，中國人民銀行上海市分行公佈的行政處罰資訊公示表（上海銀罰字〔2026〕 34號、35號）顯示，寶付支付（上海）有限公司因違規開立支付賬戶、未按規定開展特約商戶監測，被警告、通報批評，沒收違法所得人民幣5936822.97元，並處罰款人民幣20083517.10元，合計罰沒人民幣26020340.07元。央行上海市分行作出行政處罰決定日期為2026年12月25日。（澎湃）
-
----
-
-### 2026-12-31 22:32:29  #市場 #國際
-
-美國10年期國債收益率升至5.175%，為10月14日以來最高水平。
-
----
-
-### 2026-12-31 22:31:16  #市場
-
-自由港股價開盤大漲12%，南方銅業上漲6.3%。
-
----
-
-### 2026-12-31 22:31:04  #市場
-
-Global X銅礦商ETF開盤上漲8.5%。
-
----
-
-### 2026-12-31 22:30:53  #市場 #焦點
-
-【美股加密貨幣概念股盤初普漲】Strategy漲6.89%，Coinbase Global漲5.02%，羅賓漢漲2.33%，Circle Internet Group漲5.53%，BMNR漲6.77%。
-
----
-
-### 2026-12-31 22:30:50  #市場
-
-【美股光通訊股開盤普跌】Lumentum跌0.53%，康寧跌0.52%，Coherent漲0.08%，應用光電跌0.90%，Ciena漲0.32%，博通跌0.80%，邁威爾科技跌0.40%。
-
----
-
-### 2026-12-31 22:30:50  #市場
-
-【美股太空概念股盤初漲跌不一】SpaceX漲0.78%，Rocket Lab漲0.01%，Planet Labs跌0.43%，AST SpaceMobile漲0.04%，Intuitive Machines跌0.65%。
-
----
-
-### 2026-12-31 22:30:50  #市場
-
-【美股算力雲相關股票盤初漲跌不一】甲骨文跌0.11%，CoreWeave跌0.84%，Nebius漲0.15%，IREN漲0.08%，Applied Digital跌0.16%。
-
----
-
-### 2026-12-31 22:30:50  #市場
-
-【美股儲存板塊盤初漲跌不一】美光跌1.04%，閃迪持平，SK海力士漲0.16%，西部資料跌0.08%，希捷科技漲0.60%。
-
----
-
-### 2026-12-31 22:30:50  #市場
-
-【美股生物科技板塊盤初普跌】禮來跌0.06%，強生跌0.16%，Moderna漲0.80%，諾和諾德跌0.25%，艾伯維跌0.10%，默沙東漲0.04%。
-
----
-
-### 2026-12-31 22:30:48  #市場 #焦點
-
-【美股開盤：三大股指齊跌】道指跌0.27%，標普500指數跌0.14%，納指跌0.22%。聯合大陸航空跌3.15%，達美航空跌2.28%，挪威郵輪跌2.22%，嘉年華跌2.15%，西南航空跌2.03%，火神材料跌1.75%，J跌1.70%。“七姐妹”方面：特斯拉漲0.71%，微軟跌0.06%，亞馬遜跌0.20%，蘋果跌0.28%，谷歌跌0.36%，Meta Platforms跌0.37%，英偉達跌0.50%。
-
----
-
-### 2026-12-31 22:30:27  #市場
-
-紐約期銀日內漲7%，現報43.41美元/盎司。
-
----
-
-### 2026-12-31 22:30:26  #市場 #焦點
-
-納斯達克中國金龍指數漲超0.5%，金山雲漲9.32%，億航漲4.79%，禾賽科技漲4.38%，嗶哩嗶哩漲4.17%，理想汽車漲2.52%。
-
----
-
-### 2026-12-31 22:29:05  #國際
-
-12月31日，印度國內基金淨買入128億印度盧比印度股票。
-
----
-
-### 2026-12-31 22:28:30  #國際
-
-印度國家證券交易所資料顯示，12月31日全球基金淨買入149億印度盧比印度股票。
-
----
-
-### 2026-12-31 22:27:48  #市場 #國際
-
-美國5年期和7年期國債收益率當日上漲10個基點。
-
----
-
-### 2026-12-31 22:26:38  #國際
-
-烏克蘭總統澤連斯基：與愛沙尼亞總理進行了會談。雙方敲定了共同工作任務。我們詳細磋商了將於明年在愛沙尼亞舉辦的烏克蘭重建大會的籌備工作。
-
----
-
-### 2026-12-31 22:25:58  #宏觀 #公司
-
-【深圳市商務局釋出關於啟動實施2027年深圳市汽車以舊換新政策的公告】根據2026年12月29日釋出的《國家發展改革委 財政部關於2027年實施大規模裝置更新和消費品以舊換新政策的通知》‌（發改環資〔2026〕1897號）精神，落實消費品以舊換新政策，更好滿足人民群眾高品質生活需求，我市按照全省統一安排，啟動實施汽車以舊換新政策。現將有關事項公告如下： 一、政策實施時間 2027年深圳市汽車以舊換新工作自2027年1月1日起啟動實施，至12月31日結束。補貼資金按照年度專項資金總量控制，年度資金用完即止。 二、政策支援內容和補貼標準 支援個人消費者報廢個人名下乘用車、皮卡車，併購置新能源乘用車、新能源皮卡車，補助車價的12%，每輛補助不超過2萬元。 支援個人消費者置換個人名下乘用車、皮卡車，併購置新能源乘用車、新能源皮卡車，補助車價的8%，每輛補助不超過1.5萬元。 支援個人消費者新購新能源乘用車、新能源皮卡車，補助車價的6%，每輛補助不超過1.3萬元。 三、補貼申請 2027年1月1日至實施細則正式印發前，已經完成新能源乘用車購置、新能源皮卡車購置、舊車報廢或轉讓的個人消費者，如果提交的證明材料符合實施細則要求，可以追溯申領補貼資金。請個人消費者留存相關證明材料，待相關申報平臺開放後（開放時間另行通知），按規定提交補貼申請材料。 四、其他事項 （一）按照全省統一部署，市區商務部門組織相關商貿主體積極參與實施，做好政策的跨年銜接、宣傳培訓、諮詢服務等工作。 （二）相關部門建立協同監管機制，加強對補貼資金使用的監管，嚴厲打擊虛假申報、騙取補貼等違法違規行為，維護公平有序的市場環境。 （三）本公告未盡事宜，或內容與其他檔案規定不一致的，以國家檔案為準，我市具體實施細則另行印發。
-
----
-
-### 2026-12-31 22:25:14  #其他
-
-【廣州銀行資產規模邁入萬億銀行方陣】廣州銀行2027年新年獻詞透露，該行資產規模已攀上1萬億元，邁入萬億銀行方陣。據統計，這也是國內第15家萬億級城商行。廣州銀行同時透露，2026年該行透過增資擴股募資66億元。
-
----
-
-### 2026-12-31 22:24:29  #國際
-
-【印度東北部煤礦爆炸事故已造成13人死亡】總檯記者當地時間12月31日獲悉，截至目前，印度東北部梅加拉亞邦一處煤礦12月24日發生的爆炸事故已造成13人死亡。（央視新聞）
-
----
-
-### 2026-12-31 22:24:19  #市場
-
-鈀金期貨日內漲9%，現報973.00美元/盎司。
-
----
-
-### 2026-12-31 22:23:19  #國際
-
-印度將天然蜂蜜的最低出口價格有效期延長至3月底。
-
----
-
-### 2026-12-31 22:22:33  #市場 #焦點
-
-現貨白銀突破43美元/盎司，日內漲6.30%。
-
----
-
-### 2026-12-31 22:22:31  #國際
-
-印度延長天然蜂蜜最低出口價格的執行期限。
-
----
-
-### 2026-12-31 22:21:50  #其他
-
-【中國機械聯專家委召開2026年機械工業經濟執行形勢分析會商會】2026年12月29日，中國機械工業聯合會專家委員會（以下簡稱專家委）在京組織召開2026年機械工業經濟執行形勢分析會商會。專家委副主任陳斌主持會議。專家委副主任、中國機械聯黨委常委、副會長羅俊傑，專家委專務委員蔡惟慈，中國機械聯副會長宋志明、葉定達，黨委常委、總工程師李燕霞參加會議。會議通報了2026年1-11月機械工業主要經濟指標完成情況，與會專家交流分析了各行業2026年經濟執行情況，對2027年趨勢進行了預測研判，並圍繞擴大有效需求、規範市場競爭秩序、應對外部貿易風險等提出相關政策措施建議。
-
----
-
-### 2026-12-31 22:20:58  #國際
-
-印度2027財年第四季度小額儲蓄利率維持不變。
-
----
-
-### 2026-12-31 22:20:52  #市場 #焦點
-
-現貨黃金突破3590美元/盎司，日內漲1.82%。
-
----
-
-### 2026-12-31 22:20:46  #其他
-
-Getty Images將根據已批准的計劃獲得至多5.33億美元投資。
-
----
-
-### 2026-12-31 22:20:37  #市場
-
-現貨白銀日內漲6%，現報42.92美元/盎司。
-
----
-
-### 2026-12-31 22:20:16  #其他
-
-Getty Images預計將於2027年1月初走出第11章破產保護程式。
-
----
-
-### 2026-12-31 22:20:11  #其他
-
-Getty Images的重組計劃獲得法院批准。
-
----
-
-### 2026-12-31 22:19:36  #市場 #焦點
-
-紐約期金突破3600美元/盎司，日內漲1.89%。
-
----
-
-### 2026-12-31 22:17:23  #其他
-
-【針對中國公民的安全事件和經濟糾紛多發，中國駐索馬利亞使館釋出安全提醒】中國駐索馬利亞使館12月31日釋出安全提醒：當前，索馬利亞北部索馬利亞蘭（索蘭）地區安全風險等級為紅色（極高風險），近期多次發生針對中國公民的安全事件和經濟糾紛。中國駐索馬利亞使館提醒中國公民高度警惕各類安全風險，堅持安全第一，暫勿前往索蘭地區，以免發生不測事件。
-
----
-
-### 2026-12-31 22:17:07  #公司
-
-【蘇利南國家石油公司預計 2026 年營收達 10 億美元】蘇利南國有石油公司 Staatsolie 週三釋出宣告稱，預計 2026 年營收為 10 億美元，高於上年的 8.32 億美元。未經審計的資料同時顯示，該公司 2026 年淨利潤預估約 4 億美元，2025 年為 2.97 億美元。宣告表示，上述業績部分得益於原油、燃料及電力產量創紀錄，疊加國際油價與金價走高。原油產量預計為 645 萬桶薩拉馬卡原油，日均約 1.75 萬桶，2025 年為 635 萬桶。煉油廠 2026 年預計產出約 340 萬桶柴油與汽油，達成產量目標，創下該煉廠自 2015 年投產以來最高產量。宣告稱，煉廠產能利用率預計約 93%，2025 年為 89%。
-
----
-
-### 2026-12-31 22:16:53  #其他
-
-Xcel Energy已與一家未披露名稱的超大規模企業簽署為期20年的協議，為一座資料中心供電，該協議需要約80億美元的資本投資。
-
----
-
-### 2026-12-31 22:16:39  #國際
-
-Chartered Speed提交印度60億盧比IPO申請。
-
----
-
-### 2026-12-31 22:13:21  #公司
-
-【3.3萬投資者獲賠14.9億，美尚生態造假各方被追責】3.33萬餘名投資者獲賠約14.92億元，美尚生態特別代表人訴訟一審判決落地。此次案件是中證中小投資者服務中心有限責任公司代表原告陳衛福等投資者起訴20名被告。這20名被告分別為美尚生態及其實控人王迎燕、徐晶，美尚生態時任董監高，子公司重慶金點園林有限公司時任三名高管，中介機構廣發證券、東興證券、天衡會計師事務所、中天運會計師事務所、上海市錦天城律師事務所、北京金誠同達律師事務所及相關責任人陳曉龍、俞嘯軍、許中華。 根據一審判決，美尚生態及其實際控制人王迎燕、徐晶等3名被告，對因虛假陳述及操縱市場造成損失的3.3319萬名投資者賠償共計約14.92億元。同時，綜合考量職務職責、過錯性質、參與程度等原因，在扣減操縱市場造成的損失後，部分董監高、保薦機構、承銷機構、會計師事務所、律師事務所及其責任人員等17名其他被告，在13.7億元範圍內分別承擔過責相當的連帶賠償責任。其中，8名董監高分別承擔100%、60%、10%、3%的連帶責任；1家保薦機構承擔80%的連帶責任；2家會計師事務所及其責任人員分別承擔50%、30%的連帶責任；2家律師事務所及其責任人員分別承擔5%、2%的連帶責任；1家聯席主承銷商承擔1%的連帶責任。（一財）
-
----
-
-### 2026-12-31 22:12:09  #公司
-
-【中科宇航新增披露4項重大發射服務合同 合計2.27億元】中科宇航今日更新的招股說明書申報稿顯示，較今年6月時版本，公司新增披露4項正在履行的重大發射服務合同，客戶分別為微納星空、客戶J、遨天巡宇（無錫）航天工業有限公司及客戶T，合同金額合計2.2723億元。
-
----
-
-### 2026-12-31 22:10:55  #市場
-
-鈀金期貨日內漲8%，現報964.00美元/盎司。
-
----
-
-### 2026-12-31 22:09:29  #市場 #焦點
-
-現貨黃金突破3580美元/盎司，日內漲1.59%。
-
----
-
-### 2026-12-31 22:09:18  #市場
-
-紐約期銀日內漲6%，現報43.01美元/盎司。
-
----
-
-### 2026-12-31 22:09:18  #市場 #焦點
-
-紐約期銀突破43美元/盎司，日內漲6.00%。
-
----
-
-### 2026-12-31 22:09:16  #公司
-
-【中創新航：擬向合肥子公司增資13.02億元 持股比例將升至53.31%】12月31日，中創新航（03931.HK）公告稱，公司與合肥北城投資及中創新航科技（合肥）有限公司訂立增資協議，將出資約13.02億元認購合肥公司12億元新增註冊資本，資金來源為集團內部資源。增資完成後，中創新航對合肥公司的持股比例將由42.1082%升至53.3130%。本次增資所得款項將用於合肥基地專案三期建設。合肥公司主要從事動力電池和儲能系統產品的研發、生產及銷售，2026年前四個月實現稅後淨利潤約2.57億元。
-
----
-
-### 2026-12-31 22:08:29  #國際
-
-美國總統特朗普在社交媒體上釋出了其打高爾夫球的照片。
-
----
-
-### 2026-12-31 22:07:22  #公司
-
-【錦州港特別代表人訴訟案一審落槌：A股3萬餘名投資者獲判賠超0.9億元 B股投資者獲判賠210餘萬美元】記者獲悉，瀋陽市中級人民法院今日對中證中小投資者服務中心提起的錦州港證券虛假陳述責任糾紛特別代表人訴訟案作出一審判決：公司原董事長徐健、原副董事長兼總經理劉輝及公司，被判向A股3萬餘名投資者賠償人民幣超0.9億元，對B股近7000名投資者賠償210餘萬美元，其餘20名被告按過錯程度承擔部分連帶賠償責任。
-
----
-
-### 2026-12-31 22:05:08  #公司 #焦點
-
-【比亞迪電子：執行董事江向榮被刑事拘留】12月31日，比亞迪電子（00285.HK）公告稱，公司董事會於12月30日獲悉，執行董事江向榮已被公安機關刑事拘留，有關部門正在進行調查。董事會於12月31日決議暫停江向榮作為執行董事及相關董事委員會成員的所有行政及執行職務與權力，即時生效。根據目前掌握的資料，該事項不涉及公司或其任何附屬公司，亦與集團運營、業務活動或財務事務無關。董事會預計此事不會對集團運營或財務狀況產生重大不利影響。
-
----
-
-### 2026-12-31 22:05:04  #國際
-
-市場訊息：以色列總理艾森科特與阿根廷總統米萊通話，並邀請其訪問以色列。
-
----
-
-### 2026-12-31 22:04:38  #公司
-
-【海螺水泥：擬向關聯方採購SCR脫硝催化劑 年上限1.05億】海螺水泥公告稱，公司與關聯方海螺環境科技簽訂《SCR脫硝催化劑採購合同》，擬於2027年1月1日至2027年12月31日期間向其採購SCR脫硝催化劑，交易年度上限為1.05億元。海螺環境科技為公司控股股東海螺集團的聯絡人，本次交易構成持續關連交易，須遵守年度審閱及披露規定，獲豁免獨立股東批准。
-
----
-
-### 2026-12-31 22:04:35  #公司
-
-【豪爾賽：收到行政處罰決定書，公司及戴寶林各被罰100萬元】豪爾賽公告，公司於近日收到中國證券監督管理委員會北京監管局《行政處罰決定書》（[2026]24號）。經查明，2025年6月19日，公司控股股東、實際控制人戴寶林涉嫌犯罪被依法採取強制措施，豪爾賽於當日知悉但未按規定及時披露，直至2025年8月9日才釋出相關公告。北京證監局決定對公司給予警告並處以100萬元罰款，對戴寶林處以100萬元罰款，對戴聰棋給予警告並處以40萬元罰款，對侯春輝給予警告並處以30萬元罰款，對聞國平給予警告並處以20萬元罰款。
-
----
-
-### 2026-12-31 22:02:25  #公司
-
-納斯達克批准ClearOne與Cortigent合併後公司的上市申請。
-
----
-
-### 2026-12-31 22:00:33  #其他 #焦點
-
-沙特領導的聯軍稱，葉門胡塞武裝已開始在南紅海部署漂流水雷。
-
----
-
-### 2026-12-31 22:00:22  #其他
-
-小米汽車：小米SU7年度限定色“薰衣草紫” ， 1月1日0點，即將開售。
-
----
-
-### 2026-12-31 21:59:34  #其他
-
-12月30日聯邦基金有效利率為4.14%，與12月29日持平。
-
----
-
-### 2026-12-31 21:58:55  #國際
-
-【伊朗：霍爾木茲海峽東部又有兩艘違規油輪起火】伊朗海軍公共關係部門表示，自今日中午以來，又有兩艘違規油輪在未與伊朗武裝部隊進行必要協調的情況下進入霍爾木茲海峽東部禁航區，因觸碰水雷起火，已無法繼續航行。
-
----
-
-### 2026-12-31 21:58:35  #其他
-
-【成都市中小企業應急週轉機制落地，單筆最高3000萬元紓解續貸壓力】成都市中小企業應急週轉機制宣介會在成都市民營經濟發展促進中心金融綜合服務專區舉行。應急週轉服務中心在會上正式揭牌。據瞭解，應急週轉資金服務物件為註冊地、實際經營地均在成都市的中小微企業，重點支援國家、省、市認定的科技型中小企業、創新型中小企業、高新技術企業、專精特新中小企業、專精特新“小巨人”企業。資金堅持低成本執行，設定單筆業務上限3000萬元、單個企業存續餘額不超過5000萬元，原則上單筆使用期限不超過15個自然日，保障資金高效迴圈週轉。（每經網）
-
----
-
-### 2026-12-31 21:56:22  #市場
-
-現貨白銀日內漲5%，現報42.53美元/盎司。
-
----
-
-### 2026-12-31 21:56:07  #市場
-
-【引漢濟渭工程兩座水電站年度發電量創歷史新高】截至12月31日，引漢濟渭工程配套建設的黃金峽、三河口兩座水電站累計發電5.21億千瓦時，上網電量5.08億千瓦時，超額完成2800萬千瓦時，創歷史新高。引漢濟渭工程是破解陝西水資源總量不足、時空分佈不均難題的重大水資源配置工程，也是國家水網重要骨幹輸水通道。目前，工程已累計向西安供水超5億立方米，供水、發電、防洪、生態等綜合效益顯著發揮。
-
----
-
-### 2026-12-31 21:55:04  #公司 #國際
-
-印度Lupin公司將在獲得美國食品藥品監督管理局批准後，在美國推出伏硫西汀。
-
----
-
-### 2026-12-31 21:54:24  #國際
-
-【以色列召開安全內閣會議 與伊朗重燃戰火的憂慮升溫】以色列最高安全官員將於週四舉行會議，關於以色列與伊朗可能重燃戰火的擔憂升溫。知情的以色列官員表示，該國總理加迪·艾森科特將主持安全內閣會議，此前國家安全委員會負責人Nitzan Alon從美國返回。因形勢敏感，知情官員要求匿名。伊朗官員數月來一直表示，已為與美國和以色列的新一輪衝突升級做好充分準備，同時也堅稱致力於透過外交途徑結束衝突。
-
----
-
-### 2026-12-31 21:53:17  #市場
-
-【Dragonfly Energy美股延續昨日漲勢 盤前漲30.75%】Dragonfly Energy美股延續昨日漲勢，盤前股價再漲30.75%，現報5.23美元；該股昨日股價暴漲超173%。
-
----
-
-### 2026-12-31 21:53:01  #公司
-
-【蘋果高管詹妮弗·紐斯特德出售2480股公司股票，套現約85.4萬美元】當地時間12月30日，蘋果公司披露的檔案顯示，蘋果公司高階副總裁、總法律顧問兼政府事務負責人詹妮弗·紐斯特德（Jennifer Newstead）於12月29日出售2480股蘋果普通股，成交價格為每股344.24美元，交易金額約85.37萬美元。交易完成後，紐斯特德直接持有蘋果公司24,536股股票。
-
----
-
-### 2026-12-31 21:51:05  #其他
-
-【上海：探索建立“再貸款+批次貸+財政貼息”聯動機制】上海市人民政府辦公廳印發《關於推進上海市養老服務高質量發展的行動方案》的通知，其中提出，加強養老服務金融支援。探索建立“再貸款+批次貸+財政貼息”聯動機制。引導金融機構拓寬抵質押物範圍，探索養老床位收費權質押貸款模式。支援符合條件的養老服務企業發債融資。發展“意定監護+養老服務信託+養老服務”的全鏈條服務模式。支援金融機構開發具有養老屬性的金融產品。
-
----
-
-### 2026-12-31 21:50:49  #其他
-
-【上海：推動人工智慧、先進製造等在養老服務領域的協同應用，探索養老服務智慧體建設】上海市人民政府辦公廳印發《關於推進上海市養老服務高質量發展的行動方案》的通知，其中提出，加強養老服務科技賦能。推動人工智慧、先進製造等在養老服務領域的協同應用，探索養老服務智慧體建設。支援養老服務機構建設老年照護康復、風險監測、精神慰藉、適老宜居等實景實驗室和綜合應用場景，開展養老科技產品結對攻關、產品驗證、應用測試和成果轉化。依託上海市基本養老服務綜合平臺，完善老年人資訊庫和養老服務資源庫，實現標準統一、安全可控、跨部門共享的市級養老服務資訊互通。
-
----
-
-### 2026-12-31 21:50:25  #其他
-
-【上海：到2030年，養老護理員持證率達到92%以上，中級及以上養老護理員佔比達到35%以上】上海市人民政府辦公廳印發《關於推進上海市養老服務高質量發展的行動方案》的通知，其中提出，加強養老服務隊伍建設。推進養老服務機構員工制建設，落實養老護理員“新八級工”和養老服務師職業資格制度，健全養老服務從業人員入職查詢和從業禁止制度。加大養老護理員、康復輔助技術諮詢師、老年人能力評估師等職業培訓力度，到2030年，養老護理員持證率達到92%以上，中級及以上養老護理員佔比達到35%以上。鼓勵市場化人力資源機構參與養老服務隊伍建設，探索養老規劃師職業培養模式，強化養老顧問能力建設。支援將符合條件的養老服務人員納入保障性租賃住房保障範圍。
-
----
-
-### 2026-12-31 21:50:00  #其他
-
-【上海：到2030年，全市普惠支援型機構床位數佔床位總數比例達到50%以上】上海市人民政府辦公廳印發《關於推進上海市養老服務高質量發展的行動方案》的通知，其中提出，加快養老機構分類改革。完善養老機構分類管理措施。兜底保障型養老機構基本服務費實行政府指導價管理；普惠支援型養老機構中，公建公營、公建民營養老機構的基本服務費實行政府指導價管理，運營方有資金投入的，可按照相關規定計入成本，其他養老機構的基本服務費由所在區發展改革部門會同民政部門明確基本服務費標準參考區間；完全市場型養老機構實行充分競爭、優質優價。到2030年，全市普惠支援型機構床位數佔床位總數比例達到50%以上。
-
----
-
-### 2026-12-31 21:49:46  #其他
-
-【上海：到2030年，護理型床位佔比達到75%以上，認知障礙照護床位總量不低於2.5萬張】上海市人民政府辦公廳印發《關於推進上海市養老服務高質量發展的行動方案》的通知，其中提出，健全基本養老服務制度。聚焦失能失智老年人照護需求，每年動態調整我市基本養老服務清單。著力提升養老服務專業能力，到2030年，護理型床位佔比達到75%以上，認知障礙照護床位總量不低於2.5萬張，建成100家失能（失智）示範機構、100家以上專業型老年人日間照護機構。深化老年認知障礙友好社群建設，健全市級指導、區級賦能、街鎮支援三級網路，全面建立社群干預機制。最佳化居家環境適老化改造、康復輔具租賃、“為老服務一鍵通”等專項支援措施，持續推進特殊困難老年人探訪關愛服務、“老夥伴計劃”、“老吾老計劃”等。全面落實國家長期護理保險制度，完善養老服務政策與長期護理保險制度的銜接。
-
----
-
-### 2026-12-31 21:49:23  #其他
-
-【上海：支援社群長者食堂在非用餐時段開展“助餐+”活動，統籌好“一老一小”等服務功能，推動全齡友好型社群建設】上海市人民政府辦公廳印發《關於推進上海市養老服務高質量發展的行動方案》的通知，其中提出，增強養老服務設施複合利用。支援街鎮將社群綜合為老服務中心或優質養老機構等改擴建為區域養老服務中心，與家門口養老服務站等設施聯動，強化供需銜接。推進養老服務設施與社會公共服務設施共享共用，支援社群長者食堂在非用餐時段開展“助餐+”活動，統籌好“一老一小”等服務功能，推動全齡友好型社群建設。支援社會力量依託“公建”養老服務設施，以普惠價格開展專業照護、康復護理、老年教育、文體娛樂等服務，提升既有設施利用效能。
-
----
-
-### 2026-12-31 21:49:03  #其他
-
-【上海：到2030年，全市社群養老服務設施建築面積不低於每千人常住人口60平方米】上海市人民政府辦公廳印發《關於推進上海市養老服務高質量發展的行動方案》的通知，其中提出，均衡養老服務設施佈局。落實國家三級養老服務網路和市養老服務設施佈局專項規劃要求，確保全市養老床位和社群養老服務設施總量穩定。最佳化空間佈局，中心城區和城鎮化地區重點圍繞為老服務綜合體均衡發展，深化“15分鐘養老服務圈”建設；農村地區完善“院、所、室、點”的養老服務網路。到2030年，全市社群養老服務設施建築面積不低於每千人常住人口60平方米。
-
----
-
-### 2026-12-31 21:48:21  #其他
-
-【上海商圈煥新迎賓客 入境消費體驗再升級】這幾天，上海迎來大量境外旅客。元旦期間，上海重點商圈推出174項促消費活動，覆蓋16個區，近30場跨年夜主題活動輪番上演。不少商圈煥新亮相，升級離境退稅服務區，完善便利化配套。（央視新聞）
-
----
-
-### 2026-12-31 21:46:55  #其他
-
-上海市人民政府釋出關於本市公共租賃住房相關政策標準的通知。
-
----
-
-### 2026-12-31 21:46:08  #其他
-
-上海市人民政府辦公廳關於進一步加強上海市旅遊市場綜合監管工作的通知。
-
----
-
-### 2026-12-31 21:45:56  #其他
-
-【北交所修訂《北京證券交易所證券發行與承銷管理細則》等2件業務規則】為落實中國證監會關於促進北交所新三板一體化高質量發展的決策部署，進一步強化一二級市場聯動，北交所修訂了《北京證券交易所證券發行與承銷管理細則》，會同中國結算修訂了《北京證券交易所股票向不特定合格投資者公開發行與承銷業務實施細則》，自2026年12月31日起向社會公開徵求意見。（北交所）
-
----
-
-### 2026-12-31 21:44:25  #其他
-
-【上海市人民政府辦公廳釋出關於延長《上海市應急搶險救災工程建設管理辦法》有效期的通知】經評估，2021年12月市政府辦公廳印發的《上海市應急搶險救災工程建設管理辦法》（滬府辦規〔2021〕16號）需繼續實施，有效期延長至2031年12月31日。
-
----
-
-### 2026-12-31 21:44:10  #其他
-
-【上海市人民政府關於廢止《上海市強化危險廢物監管和利用處置能力改革實施方案》等5個檔案的通知】經研究，市政府決定，廢止2022年7月20日印發的《上海市強化危險廢物監管和利用處置能力改革實施方案》（滬府辦規〔2022〕8號）、2022年9月26日印發的《上海市助行業強主體穩增長的若干政策措施》（滬府規〔2022〕12號）、2022年9月29日印發的《上海市推進高階製造業發展的若干措施》（滬府辦規〔2022〕10號）、2023年1月13日印發的《上海市新汙染物治理行動工作方案》（滬府辦規〔2023〕3號）、2023年4月18日印發的《關於新時期強化投資促進 加快建設現代化產業體系的政策措施》（滬府辦規〔2023〕12號）。
-
----
-
-### 2026-12-31 21:43:49  #國際
-
-【美國聖誕節當週首次申請失業救濟人數為18.8萬人 仍接近歷史低位】美國申請失業救濟人數上週仍接近歷史低位，因為一些州失業保險系統在遭遇網路攻擊後繼續執行受擾，導致一些民眾無法提交申請。美國勞工部週四公佈的資料顯示，截至12月26日當週，首次申請失業救濟人數增加6,000人，至188,000人。彭博對經濟學家進行調查得到的預測中值為190,000人。作為領取救濟人數替代指標的持續申請失業救濟人數前一週基本持平於164萬人，為2023年以來最低。假日前後的申請資料可能出現較大波動，最新一週的統計期包含聖誕節。
-
----
-
-### 2026-12-31 21:38:24  #其他
-
-【上海再保險兩年跨越三個百億元，2026全年場內交易規模達230億元】記者今天（12月31日）從上海國際再保險登記交易中心（以下簡稱“再保交易中心”）獲悉，2026年，上海再保險市場交易規模和機構集聚度實現“雙提升”，全年場內交易保費達到230億元，同比增長125%，累計保費突破330億元。截至2026年12月底，再保交易中心累計進場機構195家，其中境內127家、境外68家，境外機構佔比35%；2026年新增45家。（上觀）
-
----
-
-### 2026-12-31 21:38:14  #市場
-
-鈀金期貨日內漲7%，現報955.00美元/盎司。
-
----
-
-### 2026-12-31 21:36:31  #國際
-
-【巴西總統盧拉：美國為襲擊古巴編造謊言】當地時間12月30日，巴西總統盧拉在一檔部落格節目中表示，“古巴會用無人機入侵美國”的說法是謊言，是在為美軍的襲擊找理由，這樣的謊言“令人難以置信”。盧拉表示，古巴清楚自己的規模和軍力，“他們知道不能和美國打仗”。（央視新聞）
-
----
-
-### 2026-12-31 21:35:29  #其他
-
-【成都航空口岸出入境人員流量創新高】根據四川邊檢總站統計，2026年這個數字可以達到707萬人次，創歷史新高。（四川線上）
-
----
-
-### 2026-12-31 21:35:14  #市場
-
-鈀金期貨日內漲6%，現報946.50美元/盎司。
-
----
-
-### 2026-12-31 21:35:12  #公司
-
-【國家電網迎峰度冬重點電網工程全部投運】 據國家電網訊息，截至12月31日，國家電網有限公司2026年54項迎峰度冬重點電網工程全部建成投運。工程涉及山東、江蘇、新疆等18個國家電網經營區省級電力公司，進一步補強冬季電網網架，提升新能源送出和跨區互濟能力，為經濟社會發展和人民群眾溫暖過冬提供堅實電力保障。
-
----
-
-### 2026-12-31 21:35:09  #其他
-
-【生態環境部：綜合運用人工智慧、大資料等技術手段，結合實際採取全面調查與抽樣調查相結合的方法採集資料】生態環境部負責人就開展第三次全國汙染源普查答記者問。問：做好全國汙染源普查主要有哪些要求？
-答：開展第三次全國汙染源普查，要堅持依法普查、科學普查，實事求是、守正創新，掌握各類汙染源的數量、行業和地區分佈情況，摸清各類汙染物的產生、排放和處理情況，為準確研判生態環境總體形勢、全面落實精準科學依法治汙、全面推進美麗中國建設提供堅實支撐。
-一是堅持依法普查。各地區、各部門要嚴格按照《中華人民共和國統計法》《全國汙染源普查條例》等法律法規做好普查各項工作。普查人員要如實蒐集、報送普查資料，不得偽造、篡改普查資料。普查物件要按時、如實填報普查表，不得遲報、虛報、瞞報、拒報普查資料。
-二是確保資料質量。始終堅守資料質量第一原則，加強普查指導培訓，規範普查工作流程，強化資料質量檢查核查，切實防範和懲治統計造假、弄虛作假，確保普查資料真實準確、完整可信。加強普查資料質量控制，強化普查資料質量追溯，堅決杜絕各種人為干預普查資料的行為。採用有效技術手段和管理措施，確保普查資料安全。
-三是創新方法手段。充分利用相關部門現有統計、監測和各專項調查等有關資料以及國家有關經濟普查、農業普查等成果，已有資料不再進行重複調查。綜合運用人工智慧、大資料等技術手段，結合實際採取全面調查與抽樣調查相結合的方法採集資料，減少入戶調查頻次，提高普查效率，切實減輕基層負擔。
-四是加強宣傳引導。認真做好普查宣傳工作，廣泛深入宣傳第三次全國汙染源普查的重要意義和要求，為普查工作順利實施營造良好社會氛圍。
-
----
-
-### 2026-12-31 21:33:37  #公司
-
-【長電科技：2027年度預計日常關聯交易2.31億元】長電科技公告稱，公司第九屆董事會第五次會議審議透過2027年度日常關聯交易預計事項，無需提交股東會審議。2027年度預計關聯交易合計2.31億元，其中關聯採購或接受勞務1.84億元、關聯銷售或提供勞務4375萬元、關聯租賃320萬元，關聯方包括受中國華潤同一控制下企業、奕瑞影像科技（太倉）有限公司、長鑫科技集團股份有限公司等。交易遵循公平自願原則，以市場價格為基礎協商定價，不會影響公司獨立性。2026年1-11月實際發生關聯交易合計5614萬元。
-
----
-
-### 2026-12-31 21:33:33  #公司
-
-【長電科技：全資子公司長電先進擬逐步恢復B2廠生產】長電科技公告稱，公司位於江陰城東廠區的全資子公司江陰長電先進封裝有限公司B2廠房屋頂此前發生火情，目前長電先進已收到江陰市應急管理局覆函，同意其在確保安全的前提下有序恢復生產經營活動，擬自2027年1月1日起逐步恢復B2廠生產經營。公司正統籌生產安排與產能排程，溝通訂單交付以降低影響。本次火情原因、具體損失及影響仍在核實評估中，經初步評估受損設施淨損失較小，相關資產已購買財產一切險，最終損失及理賠情況待核實確認。
-
----
-
-### 2026-12-31 21:33:26  #公司 #國際
-
-【我國首個海洋油氣裝備製造智慧工廠獲批口岸對外開放資質】據天津日報，今天（31日），記者從駐津央企海洋石油工程股份有限公司（簡稱“海油工程”）獲悉，該公司旗下天津智慧製造基地碼頭正式獲批口岸對外開放資質，標誌著我國首個海洋油氣裝備製造智慧工廠的大型裝備出海通道進一步打通。目前，海油工程天津智慧製造基地已透過多個國際業主驗廠，這意味著在建的泰國邦德萊德、加拿大LNG（液化天然氣）二期等專案將獲得更穩定的履約保障。
-
----
-
-### 2026-12-31 21:33:19  #其他
-
-【第三屆“一帶一路”老－中合作論壇在永珍舉行】第三屆“一帶一路”老－中合作論壇12月29日在寮國首都永珍舉行。寮國多個政府部門官員、企業和社會各界代表以及在老中資機構、企業代表200餘人出席論壇。（新華社）
-
----
-
-### 2026-12-31 21:32:20  #公司
-
-【四川2027年汽車以舊換新補貼明起實施】據成都日報，12月31日晚，四川省商務廳釋出關於2027年汽車以舊換新補貼政策的公告，明確自2027年1月1日起實施新一輪汽車以舊換新補貼政策。根據公告，補貼主要分報廢更新、置換更新和新能源汽車購新三類。報廢更新補貼。個人消費者報廢個人名下乘用車、皮卡車，併購置新能源乘用車、新能源皮卡車，補助車價的12%，每輛補助不超過2萬元；置換更新補貼。個人消費者置換個人名下乘用車、皮卡車，併購置新能源乘用車、新能源皮卡車，補助車價的8%，每輛補助不超過1.5萬元；新能源汽車購新補貼。個人消費者新購新能源乘用車、新能源皮卡車，補助車價的6%，每輛補助不超過1.3萬元。
-
----
-
-### 2026-12-31 21:32:02  #公司
-
-海關總署公告2026年第185號（關於執行調整消費稅徵收環節等有關事項的公告）。
-
----
-
-### 2026-12-31 21:31:10  #其他
-
-【四川新能源汽車產量45.2萬輛 佔比首次突破50%】四川省經濟和資訊化廳官微訊息，2026年1—11月，四川新能源汽車產量45.2萬輛，同比增長72.5%，新能源汽車在汽車總產量中的佔比達50.2%，首次突破50%大關。
-
----
-
-### 2026-12-31 21:31:07  #央行 #其他
-
-紐約聯儲在隔夜回購操作中接受205億美元投標，投標總額為205億美元。
-
----
-
-### 2026-12-31 21:31:00  #經濟數據 #中國
-
-【四川新能源汽車產量45.2萬輛 佔比首次突破50%】四川省經濟和資訊化廳官微訊息，2026年1—11月，四川新能源汽車產量45.2萬輛，同比增長72.5%，新能源汽車在汽車總產量中的佔比達50.2%，首次突破50%大關。
-
----
-
-### 2026-12-31 21:30:47  #經濟數據 #美國
-
-美國上週首次申領失業救濟人數為18.8萬人，預估為19萬人。
-
----
-
-### 2026-12-31 21:30:19  #國際
-
-美國首次申請失業救濟人數四周平均值為186,250人。
-
----
-
-### 2026-12-31 21:30:14  #國際
-
-美國截至12月19日當週的持續申領失業救濟人數為163.7萬人；預計為165.5萬人。
-
----
-
-### 2026-12-31 21:30:08  #焦點 #國際
-
-美國12月26日當週首次申請失業救濟人數為18.8萬人，預計為19萬人。
-
----
-
-### 2026-12-31 21:29:38  #國際
-
-伊朗外長阿拉格齊表示，伊朗已做好戰爭準備，並具備出其不意打擊敵人的能力。
-
----
-
-### 2026-12-31 21:28:53  #國際
-
-伊朗外長阿拉格齊在新年致辭中表示，任何國家都不能透過危及他國來實現自身安全。
-
----
-
-### 2026-12-31 21:28:29  #市場
-
-洲際交易所英國天然氣2月期貨結算價為每撒姆163.13便士。
-
----
-
-### 2026-12-31 21:28:19  #公司
-
-【南水北調海西都蘭400兆瓦風電專案順利併網】12月30日，由中國南水北調集團青海公司承建的南水北調海西都蘭400兆瓦風電專案順利併網發電。該專案位於海西州都蘭縣，總投資15.72億元，總裝機400兆瓦，配套建設330千伏升壓站及63.92公里送出線路。作為中國南水北調集團在青海以“水能融合”模式實施的首個大型新能源專案，也是國家水網重大工程——柴達木盆地水資源配置一期工程配套新能源專案。
-
----
-
-### 2026-12-31 21:28:06  #其他
-
-【杭州宅地出讓收官，全年收金966.6億元】杭州迎來2026年涉宅用地收官出讓。本場共推出兩宗涉宅用地，根據成交結果，兩宗地塊均順利成交，合計收金20.12億元。隨著兩宗地塊落槌，中指研究院監測資料顯示，2026年杭州十區涉宅用地出讓正式收官，全年合計成交總金額966.6億元，同比下降約32%，位居全國第三，僅次於上海、北京。（澎湃）
-
----
-
-### 2026-12-31 21:27:48  #其他
-
-【2026賀歲檔票房18.82億】據燈塔專業版，截至12月31日21時，2026年賀歲檔（2026.11.27-2026.12.31)檔期票房18.82億，影片《復仇者聯盟5》獲得2026年賀歲檔票房冠軍。
-
----
-
-### 2026-12-31 21:27:40  #其他
-
-【草原的風被中國變成了算力 你用的算力可能真是風吹來的】風大、天冷，過去是內蒙古烏蘭察布的兩個短板，如今卻讓烏蘭察布成了國家“東數西算”的重要節點。風在發電，冷在降溫。一座座機房在草原上立起，100多個資料中心專案集聚成勢。 過去，算力中心要挨著城市、追著使用者；現在，它們追著風、向著光，往有電的地方去。算力網與電網，第一次被放進同一張藍圖。遍佈全國的八大算力樞紐，搭起跨域協同的算力骨架，支撐大模型迭代、具身智慧落地，讓未來產業，從概念長成實實在在的增長極。（央視財經）
-
----
-
-### 2026-12-31 21:26:46  #觀點
-
-光大證券將2027年第一次臨時股東大會推遲至1月11日。
-
----
-
-### 2026-12-31 21:26:15  #其他
-
-【土耳其調整 2027 年進口關稅及附加海關稅】土耳其官方公報釋出兩項總統令，該國對 2027 年進口制度及附加海關稅進行調整。新規覆蓋品類廣泛，包括農產品、汽車、紡織品、化工品、機械及電子產品。關稅稅率按商品種類和原產國區分，部分肉製品稅率最高達 225%，部分穀物進口稅率最高為 130%。新規同時包含對自貿夥伴、發展中國家的優惠關稅安排，以及部分工業品的關稅暫緩徵收政策。需適用新增或上調關稅、附加稅費的進口商品，若在 1 月 31 日前完成海關申報，仍可沿用原有稅率。另外，土耳其對 800 萬平方米特定塗層織物免徵附加關稅，該政策有效期至 2027 年底。
-
----
-
-### 2026-12-31 21:25:48  #其他
-
-斯里蘭卡11月進口額同比增長25.8%，斯里蘭卡11月出口同比增長16.7%。
-
----
-
-### 2026-12-31 21:25:21  #其他
-
-【全國人民代表大會常務委員會任免名單】全國人民代表大會常務委員會任免名單（2026年12月31日第十四屆全國人民代表大會常務委員會第二十六次會議透過）一、任命張建忠為最高人民檢察院檢察委員會委員。二、免去線傑（女）的最高人民檢察院檢察員職務。三、任命馬劍勇、劉麗娜（女）、何江恆、谷佳佳（女）、張婧（女）、趙亮、胡樹新為最高人民檢察院檢察員。（新華社）
-
----
-
-### 2026-12-31 21:24:51  #其他
-
-斯里蘭卡11月貿易逆差10.02億美元。
-
----
-
-### 2026-12-31 21:24:20  #公司
-
-【南鋼與華為簽署數智化示範樣板點服務協議】12月31日，南京鋼鐵集團有限公司（簡稱“南鋼”）與華為技術有限公司（簡稱“華為”）在深圳簽署數智化示範樣板點服務協議。雙方將依託南鋼“元冶·鋼鐵大模型”的持續建設，共同長期運營數智化示範樣板點，面向鋼鐵行業分享可複用的智慧化轉型經驗。
-
----
-
-### 2026-12-31 21:23:19  #其他
-
-【全國人民代表大會常務委員會任免名單】全國人民代表大會常務委員會任免名單（2026年12月31日第十四屆全國人民代表大會常務委員會第二十六次會議透過）一、任命謝勇為最高人民法院民事審判第一庭副庭長。二、免去祝二軍的最高人民法院第一巡回法庭副庭長、審判員職務。三、免去馬永欣、李桂順（女）、高櫸的最高人民法院審判員職務。四、任命王穎鑫、劉斌、李慶偉、李駿、單立（女）、屈勇強、姜安安、黃彩麗（女）、曾鳳（女）為最高人民法院審判員。（新華社）
-
----
-
-### 2026-12-31 21:21:47  #公司 #市場
-
-【ST華誼：股價低於1元 存在終止上市風險】ST華誼公告稱，2026年12月31日公司股票收盤價為0.99元/股，為當日以來首個收盤價低於1元的交易日，若連續二十個交易日收盤價均低於1元，公司股票將被終止上市。公司及全資子公司華誼電影處於預重整階段，預重整案產業投資人為華人文化有限責任公司，已確定部分財務投資人，目前正推進重整申請受理前的報告審批程式，後續是否進入重整程式存在重大不確定性。若重整失敗，公司存在被宣告破產及股票終止上市風險。
-
----
-
-### 2026-12-31 21:21:29  #其他
-
-【全國人民代表大會常務委員會決定任命的名單】全國人民代表大會常務委員會決定任命的名單（2026年12月31日第十四屆全國人民代表大會常務委員會第二十六次會議透過）任命巴特爾為自然資源部部長。（新華社）
-
----
-
-### 2026-12-31 21:20:39  #其他
-
-【深圳公積金新增裝修提取、單列物業費提取】《深圳市住房公積金管理委員會關於支援裝修住房提取住房公積金等有關事項的通知》31日釋出，新增裝修住房提取、單列支付住房物業費提取等，進一步加大對職工住房消費的支援力度。通知新增裝修住房提取規定，職工家庭裝修其在深圳市範圍內擁有的住房，可申請提取公積金。每套住房每次提取，家庭合計可提取金額不超過25萬元。職工家庭擁有多套住房，同一時間段可選擇其中一套申請裝修住房提取；再次申請的，無論是否為同一套住房，前後兩次提取的時間應當間隔滿10年。辦理要同時滿足兩個條件：一是取得不動產權屬證書或購房合同網籤備案滿6個月；二是在裝修完工登出之日起3年內提交申請。職工家庭憑符合條件的增值稅發票辦理的提取，可提取金額不超過發票金額；無法提供符合條件的增值稅發票的，可按裝修實際支出提取，可提取金額不超過住房建築面積×1800元/平方米。通知將支付住房物業費單獨列為一項提取情形。職工家庭在深圳市範圍內擁有住房，憑物業費發票就能提取公積金。職工家庭有多套住房的，同一時間段可選擇其中一套申請提取，家庭合計可提取金額不超過550元/月。當年未提取的月份，可在後續提取中累計計算。通知自2027年1月11日起施行，有效期5年。（新華社）
-
----
-
-### 2026-12-31 21:20:06  #其他
-
-【全國人民代表大會常務委員會免職名單】
-全國人民代表大會常務委員會免職名單
-（2026年12月31日第十四屆全國人民代表大會常務委員會第二十六次會議透過）
-一、免去肖天亮的第十四屆全國人民代表大會教育科學文化衛生委員會委員職務。
-二、免去王小鳴的第十四屆全國人民代表大會農業與農村委員會委員職務。（新華社）
-
----
-
-### 2026-12-31 21:18:41  #公司
-
-【宇信科技旗下微通新成中標某頭部城商行密評密碼演算法元件服務專案】據宇信科技訊息，近日，宇信科技控股子公司北京微通新成網路科技有限公司（簡稱“微通新成”）成功中標某頭部城市商業銀行2026年密評密碼演算法元件服務採購專案。
-
----
-
-### 2026-12-31 21:18:07  #國際
-
-【印控克什米爾地區雪崩已致超65人死亡】據印度媒體12月31日報道，印度國務部長辛格當天表示，印控克什米爾北部本迪博拉地區發生的大規模雪崩已造成超過65人死亡。（新華社）
-
----
-
-### 2026-12-31 21:15:45  #市場 #國際
-
-【受厄爾尼諾相關惡劣天氣影響，糖價有望創 2021 年以來最佳年度表現】受厄爾尼諾引發的惡劣天氣衝擊主產區產量，原糖期貨有望錄得 2021 年以來最大年度漲幅。紐約原糖全年漲幅預計達 14%，倫敦白糖期貨漲幅有望超過 17%。頭號產糖國巴西在 10 月、11 月遭遇強降雨，干擾甘蔗收割與壓榨工作。儘管 12 月乾旱天氣讓糖廠加快加工進度，但市場人士預計總產量仍會下滑。券商 StoneX 近期研報顯示，印度本榨季糖產量預計回落至 2650 萬至 2750 萬噸，低於最高 2900 萬噸的國內預估消費量，2027 至 2028 榨季前景更為悲觀。歐洲甜菜主產區今夏遭遇乾旱，疊加種植面積縮減，預計甜菜糖產量將跌至十多年來最低。
-
----
-
-### 2026-12-31 21:14:19  #市場 #焦點 #國際
-
-【歐股2026年度收官：從恐慌拋售到屢創新高 多國股指年內改寫歷史】歐洲主要股市結束2026年最後一個交易日。歐洲斯托克50指數收漲0.35%，報6319.05點，全年累計上漲9.11%。英國富時100指數收漲0.05%，報10954.15點，全年累計上漲10.3%，年內首次突破11000點大關，連續第六年錄得上漲；法國CAC40指數收跌0.32%，報8377.92點，全年累計上漲2.8%；西班牙IBEX35指數收跌0.24%，報19516.10點，全年累計上漲12.76%。此前已於週三收官的德國DAX指數和義大利富時MIB指數分別收於26,585.06點和51,683.41點，全年分別累計上漲8.55%和14.99%。
-
----
-
-### 2026-12-31 21:10:37  #市場
-
-法國CAC40指數收跌0.32%，2026年全年上漲2.8%。
-
----
-
-### 2026-12-31 21:10:20  #公司
-
-【藍箭航天：朱雀三號獲垣信衛星“一箭18星”發射服務訂單】藍箭航天今晚更新的招股書顯示，公司在2026年11月與上海垣信衛星科技有限公司簽下一項“一箭18星”火箭發射服務合同，朱雀三號為擬執行任務火箭型號。公司稱，將以批次化、高頻次的發射服務滿足中國星網“GW星座”和垣信衛星“千帆星座”等重大戰略需求。
-
----
-
-### 2026-12-31 21:10:08  #兩會
-
-【全國人民代表大會常務委員會關於召開第十四屆全國人民代表大會第五次會議的決定】
-全國人民代表大會常務委員會關於召開第十四屆全國人民代表大會第五次會議的決定
-（2026年12月31日第十四屆全國人民代表大會常務委員會第二十六次會議透過）
-第十四屆全國人民代表大會常務委員會第二十六次會議決定：中華人民共和國第十四屆全國人民代表大會第五次會議於2027年3月5日在北京召開。建議會議的議程是：審議政府工作報告；審查2026年國民經濟和社會發展計劃執行情況與2027年國民經濟和社會發展計劃草案的報告、2027年國民經濟和社會發展計劃草案；審查2026年中央和地方預算執行情況與2027年中央和地方預算草案的報告、2027年中央和地方預算草案；審議全國人民代表大會常務委員會關於提請審議《中華人民共和國國有資產法（草案）》的議案；審議全國人民代表大會常務委員會關於提請審議《中華人民共和國刑事訴訟法（修正草案）》的議案；審議全國人民代表大會常務委員會關於提請審議《第十四屆全國人民代表大會第五次會議關於第十五屆全國人民代表大會代表名額和選舉問題的決定（草案）》的議案；審議全國人民代表大會常務委員會關於提請審議《中華人民共和國香港特別行政區選舉第十五屆全國人民代表大會代表的辦法（草案）》的議案；審議全國人民代表大會常務委員會關於提請審議《中華人民共和國澳門特別行政區選舉第十五屆全國人民代表大會代表的辦法（草案）》的議案；審議全國人民代表大會常務委員會工作報告；審議最高人民法院工作報告；審議最高人民檢察院工作報告。（新華社）
-
----
-
-### 2026-12-31 21:09:15  #公司
-
-【全國人民代表大會常務委員會公告〔十四屆〕第二十一號】
-河南省第十四屆人大常委會第二十八次會議補選王陸進為第十四屆全國人民代表大會代表。重慶市第六屆人大常委會第二十八次會議補選陳新武為第十四屆全國人民代表大會代表。第十四屆全國人民代表大會常務委員會第二十六次會議根據代表資格審查委員會提出的報告，確認王陸進、陳新武的代表資格有效。
-北京市人大常委會決定罷免夏林茂的第十四屆全國人民代表大會代表職務。上海市人大常委會決定罷免陳吉寧的第十四屆全國人民代表大會代表職務。湖北省人大常委會決定罷免王忠林的第十四屆全國人民代表大會代表職務。廣東省人大常委會決定罷免覃偉中的第十四屆全國人民代表大會代表職務。重慶市人大常委會決定罷免謝文輝的第十四屆全國人民代表大會代表職務。雲南省人大常委會決定罷免李先祥的第十四屆全國人民代表大會代表職務。依照《中華人民共和國全國人民代表大會和地方各級人民代表大會代表法》的有關規定，夏林茂、陳吉寧、王忠林、覃偉中、謝文輝、李先祥的代表資格終止。依照《中華人民共和國全國人民代表大會和地方各級人民代表大會選舉法》的有關規定，王忠林的第十四屆全國人民代表大會環境與資源保護委員會副主任委員職務相應撤銷。
-第十四屆全國人民代表大會代表郭大勇、黃蕾、徐鳳秋因病去世。全國人民代表大會常務委員會對郭大勇、黃蕾、徐鳳秋代表的去世表示哀悼。郭大勇、黃蕾、徐鳳秋的代表資格自然終止。
-截至目前，第十四屆全國人民代表大會實有代表2832人。（新華社）
-
----
-
-### 2026-12-31 21:07:29  #公司 #焦點
-
-【中國證監會有關部門負責人答記者問】問：2026年12月，南京中院、深圳中院、瀋陽中院先後就金通靈、美尚生態、錦州港三個證券虛假陳述責任糾紛特別代表人訴訟案件作出一審宣判。作為證券監管機構，如何評論？答：金通靈、美尚生態、錦州港等上市公司的證券虛假陳述行為，嚴重擾亂資本市場秩序，損害廣大投資者合法權益，汙染資本市場生態。中國證監會依法作出行政處罰，並將涉嫌犯罪主體及時移送公安機關追究刑事責任。前期，南京中院、深圳中院、瀋陽中院分別依法受理三家公司投資者提起的證券虛假陳述責任糾紛普通代表人訴訟。中證中小投資者服務中心依法接受投資者特別授權，作為代表人申請參加訴訟並轉換為特別代表人訴訟程式，所有適格投資者按“明示退出、默示加入”的訴訟規則，登記成為案件原告。近期，上述法院陸續對3起案件作出一審民事宣判，合計支援了超11萬名投資者、超23億元的賠償請求。這是人民法院依法推進證券群體性糾紛高效化解、切實保護投資者合法權益、加大財務造假立體追責的標誌性實踐和促進資本市場高質量發展的生動體現。人民法院在3起一審判決中，依法嚴肅認定相關資訊披露義務人的民事賠償責任及相關實控人等的全額連帶賠償責任，壓實有關會計師事務所、保薦機構、律師事務所等作為中介機構“看門人”的連帶賠償責任，對其他參與實施財務造假的責任人員也依法判決其承擔相應民事賠償責任，彰顯了讓人民群眾在每一個案件中感受到公平正義的價值取向。下一步，中國證監會將繼續配合人民法院開展證券代表人訴訟工作，維護資本市場公開、公平、公正的市場秩序，維護廣大投資者合法權益，促進資本市場高質量發展。
-
----
-
-### 2026-12-31 21:06:41  #其他
-
-2026年12月總票房17.49億 ，《復仇者聯盟5》成2026年12月票房冠軍，《悲慘世界》《王俊凱“當·潮汐漫溢”演唱會》分列二三位。
-
----
-
-### 2026-12-31 21:06:16  #公司 #焦點
-
-證監會：金通靈、美尚生態、錦州港等上市公司的證券虛假陳述行為，嚴重擾亂資本市場秩序，損害廣大投資者合法權益，汙染資本市場生態。證監會依法作出行政處罰，並將涉嫌犯罪主體及時移送公安機關追究刑事責任。
-
----
-
-### 2026-12-31 21:06:05  #其他
-
-【厄瓜多持續強降雨已致112人死亡】當地時間12月31日，據厄瓜多國家風險管理秘書處最新公佈的資料，自今年8月29日以來，持續強降雨及其引發的洪水、山體滑坡等災害已造成該國112人死亡、3人失蹤、93人受傷，近40萬人受到影響，498棟房屋被毀。厄瓜多政府已要求地方政府對全國13個省的65處高風險區域實施預防性強制疏散，涉及超過15.7萬名居民。（央視新聞）
-
----
-
-### 2026-12-31 21:05:52  #公司 #市場 #央行 #國際
-
-【美股盤前要聞速遞】
-①美股三大股指期貨齊跌，道指期貨跌0.55%，標普500指數期貨跌0.58%，納指期貨跌0.82%。
-②德國DAX指數漲0.35%，英國富時100指數漲0.05%，法國CAC40指數跌0.49%，歐洲斯托克50指數漲0.00%。
-③WTI原油跌5.75%，報80.72美元/桶。布倫特原油漲5.58%，報88.97美元/桶。
-④美國總統特朗普簽署公告，調整美國銅進口政策。美國將於2027年1月1日對精煉銅徵收15%的關稅，並將於2028年1月1日把精煉銅關稅上調至30%。
-⑤美聯儲於當地時間週三公佈的12月8日至9日貨幣政策會議紀要，進一步揭示了政策制定者對頑固通脹的擔憂。幾乎所有與會官員都認為，2027年仍有必要繼續加息，部分人甚至不排除採取比常規幅度更大的行動。
-⑥SemiAnalysis表示，明年AI領域最有可能需求爆發的環節是CPU，而AMD的下一代EPYC晶片將超越英偉達和英特爾的產品，成為“主導玩家”。
-⑦美股加密貨幣概念股盤前普漲，Strategy漲超7%，Coinbase漲超4%，Robinhood漲超2%，Circle漲近4%，BitMine漲超5%。訊息面上，比特幣價格有所回暖。
-⑧美股航空股盤前走低，聯合大陸航空、美國航空跌超2%，達美航空、美國西南航空跌超1%。
-⑨受美油布油大漲影響，埃克森美孚股價盤前上漲1.8%，雪佛龍股價上漲1.4%。
-
----
-
-### 2026-12-31 21:05:46  #市場
-
-【SK海力士美股盤前漲超2%】SK海力士美股盤前漲超2%，現報119.365美元。
-
----
-
-### 2026-12-31 21:05:26  #其他
-
-隨著外界對墨西哥可能被列入全球洗錢觀察名單的擔憂加劇，墨西哥官員緊急舉行了秘密會議。
-
----
-
-### 2026-12-31 21:03:41  #國際
-
-【土耳其對烏克蘭鋼材、農產品設定優惠進口配額】根據土耳其官方公報釋出的總統令，土耳其依照雙邊自由貿易協定，對烏克蘭鋼材與農產品實施優惠進口配額。鋼材年度進口配額合計 41.1 萬噸，其中包含 12 萬噸免稅熱軋鋼。 土耳其每年允許免稅進口 1.5 萬噸油菜籽、5000 噸洋蔥、3000 頭活牛以及 2000 噸牛肉。 其他納入優惠範圍的農產品包括禽肉、番茄、乳酪、黃油、小麥粉和蜂蜜。 相關規定將於 2027 年 1 月 1 日生效。
-
----
-
-### 2026-12-31 21:03:26  #公司
-
-澳大利亞最大零售商伍爾沃斯集團週四釋出公告稱，本月早些時候接連遭遇網路攻擊後，集團在23天內損失約10億澳元銷售額。
-
----
-
-### 2026-12-31 21:03:10  #國際
-
-【英偉達獲伺服器浸沒式液冷定向噴射技術專利】當地時間12月29日，英偉達獲得美國專利商標局授予的一項伺服器液冷技術專利，專利名稱為“資料中心基礎設施中的定向浸沒式流體分配”。該技術透過在浸沒於冷卻液中的伺服器內部設定帶噴嘴的管道，將冷卻液定向噴射至晶片等發熱部件，並透過調節閥門開度、流量及泵速控制冷卻效果。系統還可利用神經網路最佳化冷卻引數，以降低區域性過熱風險。
-
----
-
-### 2026-12-31 21:01:05  #其他
-
-據貓眼專業版資料，截至12月31日21時， 2026跨年檔總票房1.92億，《無名之輩：意義非凡》成2026年跨年檔票房冠軍！ 2026跨年檔票房TOP5: 1、《無名之輩：意義非凡》 2、《活久久》 3、《沙丘3》 4、《五月天5525大電影：昨日重現》 5、《復仇者聯盟5》。
-
----
-
-### 2026-12-31 20:59:34  #市場
-
-【最高補貼500元，2027深圳消費補貼1月1日開啟，無人機、黃金珠寶等納入補貼】記者從深圳市商務局獲悉，“深圳優品購”消費補貼2027年1月1日起開啟，將對個人消費者購買無人機、運動相機、電腦、3D印表機、智慧生活家電、智慧家居等科技優品進行補貼，補貼標準每件不超過銷售價格的10%、最高500元；有能效或水效標識的，限一級能效或水效產品。每位消費者每類產品可補貼1件。對個人消費者購買黃金珠寶、潮流服飾、皮革鞋包、鐘錶眼鏡、戶外運動、美妝、健康用品等進行補貼，補貼標準每件不超過銷售價格的10%、最高500元，各區結合實際確定每位消費者享受補貼次數。（21世紀經濟報道）
-
----
-
-### 2026-12-31 20:58:10  #公司
-
-【興源環境：關聯方擬不收取公司及子公司2026年度擔保費預計250.94萬元】興源環境公告，公司第六屆董事會第三十四次會議審議透過《關於關聯方不收取公司及子公司擔保費暨關聯交易的議案》，寧波興奉國業股權投資有限公司同意不收取公司及子公司杭州興源環保裝置有限公司2026年度擔保服務費預計151.77萬元，寧波市興奉投資控股集團有限公司同意不收取杭州興源環保裝置有限公司2026年度擔保服務費預計99.17萬元；會議同時審議透過《關於寧波財豐科技有限公司不收取公司借款利息的議案》，寧波財豐科技有限公司同意不收取公司2026年度借款利息預計2177.78萬元。
-
----
-
-### 2026-12-31 20:57:22  #其他
-
-微軟表示，Mac版Microsoft Office應用使用者需在1月31日前安裝AutoUpdate 4.87或更高版本，才能繼續接收包括安全修復在內的應用更新。
-
----
-
-### 2026-12-31 20:57:10  #其他
-
-【網路攻擊頻發引擔憂 瑞士人囤應急物資】據瑞士媒體報道，受近期網路攻擊頻發及全球局勢動盪等因素影響，瑞士民眾對耐儲存食品、應急物資和生存裝備的需求大幅增長。瑞士《20分鐘》日報12月30日報道，瑞士電商平臺Galaxus資料顯示，2026年10月1日至12月27日，該平臺耐儲存食品銷量同比增長121%，燃氣爐銷量增長157%，急救包銷量增長108%，發電機銷量增至去年同期的近3倍。（新華社）
-
----
-
-### 2026-12-31 20:56:43  #宏觀 #兩會
-
-【趙樂際主持十四屆全國人大常委會第二十六次會議閉幕會並作講話強調 貫徹黨中央決策部署 立足人大職能職責抓好落實】全國人大常委會委員長趙樂際31日下午主持十四屆全國人大常委會第二十六次會議閉幕會。在會議完成有關表決事項後，趙樂際作了講話。趙樂際說，本次會議共審議16件法律草案，透過其中4件。新制定的金融法，對全面加強金融監管、防範化解金融風險、推動金融高質量發展作出系統規範，是金融領域基礎性、綜合性、統領性法律。修改銀行業監督管理法，重點解決監管物件覆蓋不全、監管措施不足、風險處置機制不健全等突出問題。修改中國人民銀行法，充實完善中央銀行在基礎管理、制定和執行貨幣政策、實施宏觀審慎管理、維護金融穩定及檢查監督等方面的職責。這3部法律的制定修改，健全完善了我國金融法律制度，對於提高金融服務實體經濟質效、加快建設金融強國、堅持走好中國特色金融發展之路具有重要意義。制定國家消防救援人員法，有利於促進國家消防救援人員依法履職盡責，提高國家應急管理水平和防災減災救災能力。趙樂際指出，會議聽取審議國務院關於財政衛生健康資金分配和使用、促進公立醫院改革和發展工作、醫療保險工作、2025年度中央預算執行和其他財政收支審計查出問題整改情況等4個報告，聽取審議國家監察委員會關於加強監察干部隊伍建設工作情況的報告，聽取審議全國人大常委會執法檢查組關於檢查旅遊法、職業教育法、青藏高原生態保護法實施情況的3個報告。常委會組成人員充分肯定相關工作取得的成效，並提出改進完善的意見建議。會議聽取審議法工委關於2026年備案審查工作情況的報告，這是常委會連續第10年聽取審議相關報告，要認真總結經驗，堅持和完善備案審查工作情況報告制度，強化審查糾錯時效和剛性。會議聽取審議預算工委關於2026年財政預算事項備案審查工作情況的報告，要繼續抓好這項工作，進一步提升審查工作質效。（新華社）
-
----
-
-### 2026-12-31 20:56:10  #國際
-
-澤連斯基：今天，圖斯克和我討論了來年的優先事項，並就今年年底在歐洲和世界範圍內影響重大政治和外交事件協調了立場。
-
----
-
-### 2026-12-31 20:52:22  #觀點
-
-招商證券給予洛陽鉬業A股買進的初始評級。
-
----
-
-### 2026-12-31 20:51:17  #公司 #焦點 #國際
-
-【特斯拉汽車銷量料結束連續兩年下滑 全年交付量有望突破180萬輛】特斯拉的汽車銷量很大程度上依賴一款車型：廣受歡迎的跨界運動型多用途車(SUV) Model Y。分析師預估，華爾街預計這家總部位於奧斯汀的公司第四季度將在全球銷售481,925輛汽車。如果達到這一數字，這家電動汽車製造商將結束連續兩年的銷量下滑，全年交付量將超過180萬輛。特斯拉2023年售出181萬輛汽車，創下歷史紀錄。“歐洲正成為本季度的亮點，”Canaccord Genuity分析師George Gianarikas週二在致客戶的研究報告中寫道。“在所有動力型別的汽車中，Model Y是11月歐洲銷量最高的車型。”
-
----
-
-### 2026-12-31 20:50:52  #其他
-
-【塞爾維亞總統選舉部分投票站將重新投票】當地時間12月31日，塞爾維亞共和國選舉委員會宣佈，由於27日舉行的總統選舉中有11個投票站無法確定選舉結果，將於2027年1月10日在這些投票站重新進行投票，共涉及4617名登記選民。（央視新聞）
-
----
-
-### 2026-12-31 20:50:22  #市場 #國際
-
-【特朗普考慮重啟襲擊，伊朗外長：這片土地的存在，並不取決於任何外國的意願，我們心愛的伊朗在你們之前就已存在，也將在你們之後繼續存在】伊朗外交部長阿巴斯·阿拉格齊週四表示，美國對伊朗的任何新攻擊都將破壞結束戰爭的努力，並危及整個地區。此前《紐約時報》報道稱，美國總統唐納德·特朗普正在考慮對伊朗發動新一輪大規模襲擊。 該報道援引美國和以色列官員的話報道稱，特朗普正在認真考慮恢復對伊朗的大規模軍事打擊。總統尚未做出最終決定，但五角大樓已準備好一系列方案，這些計劃的規模和時間尚不清楚。 受該報道影響，週四油價上漲超過4%。 阿拉格齊在釋出會上說：“顯然，美國想要破壞和摧毀該地區各國之間目前正在進行對話的任何可能性。” 阿拉格齊表示，任何對伊朗的新襲擊不僅會威脅到伊朗，還會威脅到整個中東地區。 “整個地區都應該提高警惕。”他說。 “我們強大的武裝部隊已經整裝待發，隨時準備應對任何新的侵略。”阿拉格齊表示。 阿拉格齊召開記者會的地點，在伊朗南部城市米納卜（Minab）一所曾遭空襲的女子學校前。伊朗指控美軍襲擊這所學校，造成超過175名兒童及教師死亡。   “我們偉大而心愛的伊朗將如鳳凰般，從這些事件的灰燼中浴火重生。這片土地的存在，並不取決於任何外國的意願。我們心愛的伊朗在你們之前就已存在，也將在你們之後繼續存在。”  （國是直通車）
-
----
-
-### 2026-12-31 20:50:05  #國際
-
-烏克蘭11月經常賬戶盈餘63.07億美元。
-
----
-
-### 2026-12-31 20:49:23  #市場
-
-ICE柴油1月期貨結算價為每噸961.25美元。
-
----
-
-### 2026-12-31 20:49:09  #市場 #國際
-
-【韓國1月起取消汽油價格上限】韓國產業通商部12月31日宣佈，鑑於國際油價趨於穩定，韓國政府將從2027年1月1日起取消汽油價格上限，但維持柴油和煤油價格上限。伊朗戰事衝擊石油供應，導致韓國油價持續上漲，韓國政府今年3月中旬開始實施燃油價格上限措施，以穩定國內燃油價格。這是近30年來韓國政府首次實施該措施。（新華社）
-
----
-
-### 2026-12-31 19:55:59  #經濟數據 #中國
-
-【深交所2026年股票成交額增長26.21% IPO募資額同比翻倍】深交所資料顯示，截至2026年12月31日，深市上市公司2910家，全年股票成交金額30.50萬億元，同比增長26.21%；股票籌資額4120.09億元，同比增長88.97%，其中IPO募資額869.56億元，同比增長102.44%，全年新增IPO公司37家，同比減少11家。
-
----
-
-### 2026-12-31 19:52:51  #其他
-
-【“羊茅”明日開啟預售！“馬茅”將售至2027年2月5日，為生肖茅臺近年首次“延期”銷售】12月31日，“i茅臺”官方公眾號釋出預告，53%vol 500ml貴州茅臺酒（丁未羊年）生肖酒將於2027年1月5日正式亮相，並提前於2027年1月1日～5日在“i茅臺”APP開啟首發預售預約。根據“i茅臺”訊息，與“馬茅”一樣，“羊茅”依舊分為經典版、珍享版、禮盒版三個版本，但預約數量上有所調整，經典版上限從6瓶降到4瓶，禮盒裝從1 盒提到最多2盒；珍享版數量不變。目前，“羊茅”具體售價暫未公佈，而馬年三款產品發售價為1899元/瓶、2499元/瓶、3789 元/盒。
-
----
-
-### 2026-12-31 19:52:32  #MKT News #Market Themes #AI Revolution #Macro & Rates #US Economy #DXY #Impact mixed
-
-【Mitsubishi UFJ Financial Group: How long the dollar stays overvalued next year depends partly on whether the AI investment boom lasts】The AI investment boom is one of the key factors that will determine how long the dollar remains overvalued in 2027, Mitsubishi UFJ Financial Group analyst Lee Hardman said in a report. The boom, the U.S.-Iran conflict and the Federal Reserve’s tightening cycle have driven a sharp dollar rally this year. AI-related investment has helped push inflows into riskier U.S. assets, including equities and corporate bonds, to record levels. It also partly explains several stronger-than-expected U.S. economic readings in the fourth quarter.
-
----
-
-### 2026-12-31 19:52:14  #公司
-
-【利通電子：選舉史旭平為公司董事長】利通電子公告稱，公司2026年第六次臨時股東會審議透過補選史旭平為第四屆董事會非獨立董事；同日召開的第四屆董事會第十一次會議，審議透過選舉史旭平為公司董事長，同時調整董事會專門委員會委員，補選史旭平擔任戰略委員會主任委員、提名委員會委員，上述職務任期均至第四屆董事會任期屆滿之日止。公司法定代表人將變更為史旭平，董事會已授權相關部門辦理工商變更登記手續。
-
----
-
-### 2026-12-31 19:52:05  #其他
-
-【元旦假期交通出行以短途為主】元旦三天假期，跨年活動、探親訪友、短途旅遊疊加一起，公路自駕比例高，從今天的16時至22時，晚高峰與提前出行車流疊加，車流呈現明顯的潮汐式高峰。環京津冀、長三角、珠三角及各省會城市周邊車流量較大。（央視新聞）
-
----
-
-### 2026-12-31 19:51:29  #其他
-
-【銀行年末攬儲“靜悄悄”！元旦專屬產品難覓蹤跡，攬儲從“衝規模”向客戶留存傾斜】2027年元旦將至，銀行網點攬儲明顯“降溫”。12月30日，記者走訪上海多家銀行網點發現，元旦專屬產品難覓蹤跡。業內人士認為，長遠來看，銀行“攬儲大戰”或難再現，主要原因是銀行資金供給較為充足、淨息差承壓，同時負債考核機制有所調整。對於年末銀行攬儲的最新考核動向，一家國有大行網點的理財經理透露：“雖然拉存款仍然重要，但客戶留存的權重在上升，即穩住存量客戶。”“今年年底，銀行更傾向於推出大額存單、結構性存款、儲蓄型保險等產品。”艾亞文指出，銀行業考核邏輯也從“時點規模衝刺”轉向“日均質量與長期客戶價值”，多家銀行下調時點存款規模權重，相應提升日均負債、客戶留存率與綜合貢獻度的考核佔比。（中國基金報）
-
----
-
-### 2026-12-31 19:50:25  #市場 #央行 #國際
-
-【美國股指期貨小幅走低 明年美股恐面臨更復雜的投資環境】年內最後一天，美國股指期貨和美國國債下跌，原油價格飆升，一系列風險給2027年前景蒙上陰影，包括中東緊張局勢可能升級、美國將徵收新關稅以及美聯儲加息的前景。紐約時間6:30，美國三大股指期貨下跌約0.4%。標普500指數恐在2026年最後一天連續第四日收跌，不過今年以來仍上漲7.1%。隨著年末臨近，美聯儲進一步收緊政策的前景以及對科技板塊揮之不去的疑慮拖累了股市。12月美聯儲政策會議紀要顯示，官員們一致支援加息25個基點，多數官員預計此後還將繼續收緊。居高不下的油價加劇了市場對通脹高企的擔憂。
-
----
-
-### 2026-12-31 19:48:50  #其他
-
-禮來：Foundayo 2.5毫克和5.5毫克劑量在2027年3月31日前分別以每月149美元和199美元的價格提供。面向自費患者，Foundayo前兩劑每月收費149美元。
-
----
-
-### 2026-12-31 19:48:41  #其他
-
-禮來：Zepbound常規價格為2.5毫克299美元，5毫克399美元。
-
----
-
-### 2026-12-31 19:48:37  #MKT News #Commodities #Energy
-
-Indonesia’s Energy Ministry set the benchmark price for 4,100-kcal coal at $78.22/ton for the first half of January.
-
----
-
-### 2026-12-31 19:48:30  #MKT News #Commodities #Energy
-
-Indonesia's Energy Ministry set the benchmark price for 5,300 kcal coal at $112.32/ton for the first half of January.
-
----
-
-### 2026-12-31 19:48:17  #其他
-
-【受權釋出｜中華人民共和國主席令（第九十六號）】根據中華人民共和國第十四屆全國人民代表大會常務委員會第二十六次會議於2026年12月31日的決定：任命巴特爾為自然資源部部長。（新華社）
-
----
-
-### 2026-12-31 19:47:30  #公司
-
-【北汽製造被曝正進行人員及組織架構調整 知情人士：212品牌或是未來發展重點】近日，北汽製造被曝正在進行人員及組織架構調整，涉及人員、業務和管理層等多個方面。“最近北汽製造內部或正在進行人員及組織架構調整。”12月31日，一名接近北汽製造的知情人士向記者透露，從上週五開始，已有員工陸續收到相關通知。不過，該人士並不清楚此次調整涉及的具體部門、人數及比例，也無法確認相關通知具體涉及崗位調整還是勞動關係解除。上述知情人士告訴記者，據其瞭解，2026年年初以來，已有部分原212品牌員工開始在外尋找新的工作機會。此外，北汽製造此前在青島院士港租用了多棟辦公樓，近期有訊息稱，明年公司或退租其中一棟辦公樓，212品牌團隊也有搬遷至青島萊西的傳聞。（每經）
-
----
-
-### 2026-12-31 19:46:53  #MKT News #Star Stocks #NVIDIA #Market Themes #Magnificent 7 #GPUS.A #Impact bullish #NVDA.O
-
-Hyperscale Data’s Alliance Cloud Services said an existing NeoCloud customer has completed installation of its first batch of NVIDIA B300 servers at a data center in Michigan.
-
----
-
-### 2026-12-31 19:46:39  #國際
-
-【美銀：SpaceX技術優勢擴大，政府採購多元化或惠及競爭對手】當地時間12月28日，美國銀行釋出研報指出，SpaceX在火箭回收技術上取得重大突破，有望降低太空發射成本，推動商業航天市場擴容。不過，星鏈在烏克蘭的服務限制爭議也凸顯了過度依賴單一商業供應商的風險，或促使各國政府加快推進航天領域的供應商多元化，為SpaceX的競爭對手創造機會。
-
----
-
-### 2026-12-31 19:46:06  #公司
-
-【拉卡拉：未被列入2026年高新技術企業認定報備名單，預計2026年度不能享受15%優惠稅率】拉卡拉公告，公司2023年10月26日複審後取得《高新技術企業證書》，有效期三年，有效期內按15%的稅率繳納企業所得稅。公司於2026年進行了高新技術企業認定的資格申報工作，截至目前，公司未被列入已公示的北京市認定機構2026年認定報備的高新技術企業名單，預計公司2026年度不能享受高新技術企業的企業所得稅優惠政策，應按照25%的稅率繳納企業所得稅。公司2026年1-9月企業所得稅額預計增加1.76億元，佔最近一年經審計歸屬於上市公司股東的淨利潤（合併報表）比例為15.04%，其中非經常性損益應確認的企業所得稅額預計增加1.45億元，佔最近一年經審計歸屬於上市公司股東的淨利潤（合併報表）的比例為12.43%。
-
----
-
-### 2026-12-31 19:45:59  #其他
-
-【中華人民共和國主席令（第九十五號）】《中華人民共和國國家消防救援人員法》已由中華人民共和國第十四屆全國人民代表大會常務委員會第二十六次會議於2026年12月31日透過，現予公佈，自2027年1月1日起施行。（新華社）
-
----
-
-### 2026-12-31 19:45:44  #市場
-
-【“國家隊”2026年先賣後買 寬基下半年回補1.3萬億】2026年境內ETF總規模整體回落，資金從高波動的權益端撤出，向債券與貨幣端集中。截至12月30日，境內ETF總規模由2025年末的6.02萬億元回落至5.48萬億元。其中股票ETF規模3.26萬億元，較2025年末下降14.74%；債券ETF規模1.06萬億元，增長27.56%；貨幣ETF增速最快，達46.46%，總規模0.25萬億元。股票ETF的資金流向在上下半年方向相反。上半年A股科技板塊集中上漲，股票ETF淨值走高後遭到大量贖回；下半年市場轉跌，資金又以逆週期方式在低位買回。分品類看，承接這兩段劇烈切換的主要是寬基ETF。截至12月30日，寬基ETF規模回升至1.89萬億元，較6月底增長91.8%，佔股票型ETF的比重由6月底的37.4%升至58.0%。（財新網）
-
----
-
-### 2026-12-31 19:45:29  #公司
-
-【盧放上任後，東風本田要“變”了？官方回應：2027年會有新產品推出】近日，有訊息稱，盧放履新東風本田董事長後，公司正在推進內部改革，涉及新產品規劃、IPD整合產品開發體系調整、最佳化決策機制等一系列舉措。針對上述訊息，記者向東風本田方面進行求證，對方回應稱：“相關資訊建議以官方釋出內容為準，2027年東風本田會有新產品推出。”（每經）
-
----
-
-### 2026-12-31 19:45:04  #MKT News #Market Regions #Greater China #CSI300 #Impact bullish #SSE Composite #SZSE Component
-
-【China’s “national team” sells first, buys later in 2026; broad-market ETFs see 1.3 trillion yuan in H2 buying】China-listed ETF assets fell to 5.48 trillion yuan by Dec. 30 from 6.02 trillion yuan at end-2025, as funds shifted from equities to bonds and money-market products. Equity ETF assets dropped 14.74% to 3.26 trillion yuan, while bond ETF assets rose 27.56% to 1.06 trillion yuan and money-market ETF assets climbed 46.46% to 250 billion yuan. Equity ETF flows reversed direction between half-years: investors redeemed after a first-half rally in Chinese technology stocks, then bought amid the H2 market decline. Broad-market ETFs led the reversal, with assets rebounding 91.8% from end-June to 1.89 trillion yuan by Dec. 30; their share of equity ETF assets rose to 58% from 37.4%.
 
 ---
