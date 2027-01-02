@@ -1,7 +1,55 @@
 {
-  "updated": "2027-01-02 16:43:05",
-  "count": 8112,
+  "updated": "2027-01-02 16:46:45",
+  "count": 8117,
   "items": [
+    {
+      "id": "mkt:01a2d594-04af-7772-a658-17b38b38cce7",
+      "time": "2027-01-02 16:46:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Military means cannot resolve the issue, Oman’s foreign minister says."
+    },
+    {
+      "id": "5315951",
+      "time": "2027-01-02 16:45:16",
+      "tags": [
+        "其他"
+      ],
+      "text": "科威特取消、改道或推遲部分航班。"
+    },
+    {
+      "id": "5315950",
+      "time": "2027-01-02 16:44:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿曼外交部長：沒有軍事解決方案。"
+    },
+    {
+      "id": "5315949",
+      "time": "2027-01-02 16:43:48",
+      "tags": [
+        "公司"
+      ],
+      "text": "【廣州“高鐵進城”重點控制性工程全隧貫通】從中國鐵路廣州局集團有限公司獲悉，2027年1月1日下午，隨著中鐵十八局“眷誠號”盾構機在西塱豎井平穩破壁出洞，廣（廣州站）南（廣州南站）聯絡線重點控制性工程西塱隧道實現全隧貫通。（新華社）"
+    },
+    {
+      "id": "5315948",
+      "time": "2027-01-02 16:43:36",
+      "tags": [
+        "其他"
+      ],
+      "text": "上海市氣象臺2027年01月02日16時40分發布上海市低溫黃色預警訊號：預計明天早晨，本市大部郊區最低氣溫將降至零下3℃以下，請注意防寒保暖。"
+    },
+    {
+      "id": "mkt:01a2d591-539f-7772-a658-0d67e5940616",
+      "time": "2027-01-02 16:43:20",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Emirates: Several flights have been cancelled amid the current situation."
+    },
     {
       "id": "5315947",
       "time": "2027-01-02 16:42:23",
@@ -71335,14 +71383,6 @@
         "Japan & APAC"
       ],
       "text": "【Japan cucumber prices surge to 40-year high, retailer says】Cucumbers are selling for more than 300 yen each at supermarkets in Tokyo and other parts of Japan, with some stores charging over 400 yen. A Tokyo produce retailer said he had not seen prices this high in nearly 40 years. Unusual weather has hurt crop growth and reduced supply, while seasonal demand is also supporting prices. Japan’s agriculture ministry expects cucumber prices to remain high next month."
-    },
-    {
-      "id": "5303616",
-      "time": "2026-12-26 16:44:26",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗稱一艘油輪在霍爾木茲海峽以東海域起火】當地時間26日，伊朗軍隊海軍表示，當天清晨，一艘油輪在霍爾木茲海峽以東海域觸雷起火。該油輪此前曾無視警告及既定規則，擅自進入了霍爾木茲海峽以東的限制區域。伊朗軍隊海軍強調，油輪船東必須遵守霍爾木茲海峽的通行規則及相關規程，任何試圖破壞該航道安全的行為，都將導致無法挽回的後果。"
     }
   ]
 }
