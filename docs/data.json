@@ -1,7 +1,72 @@
 {
-  "updated": "2027-01-02 10:43:33",
-  "count": 7940,
+  "updated": "2027-01-02 10:47:13",
+  "count": 7947,
   "items": [
+    {
+      "id": "mkt:01a2d44a-9d85-7772-a650-6c5455c84358",
+      "time": "2027-01-02 10:46:29",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iran has issued a red cyber alert in response to possible cybersecurity incidents, Iranian media report."
+    },
+    {
+      "id": "5315555",
+      "time": "2027-01-02 10:46:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗媒體2日報道稱，伊朗當天釋出紅色網路警報，以應對可能發生的網路安全事件。 （新華社）"
+    },
+    {
+      "id": "5315550",
+      "time": "2027-01-02 10:45:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "1月1日，全球基金淨賣出68.4億印度盧比的印度股票。"
+    },
+    {
+      "id": "mkt:01a2d449-d3d9-7772-a650-60b835c6808f",
+      "time": "2027-01-02 10:45:37",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Iran will teach its enemies a historic, unforgettable lesson and make them pay a heavy price, Supreme National Security Council Secretary Rezaei says."
+    },
+    {
+      "id": "5315548",
+      "time": "2027-01-02 10:45:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普：美國未發現伊朗試圖獲取其庫存中約2萬磅核材料的證據】美國總統特朗普承認，美國未發現伊朗試圖獲取其庫存中約2萬磅核材料的證據，也未在鎬山發現多少活動。國際核查顯示，伊朗可能在該處存放先進離心機，但並未生產新的核燃料。談及這些燃料，他說：“它被埋起來了。”"
+    },
+    {
+      "id": "mkt:01a2d449-91a3-7772-a650-5d6ae0092df5",
+      "time": "2027-01-02 10:45:20",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Iranian armed forces will strike U.S., Israeli and other forces involved in military operations against Iran, targeting their interests across the Middle East and beyond, Supreme National Security Council Secretary Rezaei said."
+    },
+    {
+      "id": "5315544",
+      "time": "2027-01-02 10:43:31",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達呼籲民眾留在安全地點。"
+    },
     {
       "id": "5315540",
       "time": "2027-01-02 10:42:22",
