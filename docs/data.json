@@ -1,7 +1,113 @@
 {
-  "updated": "2027-01-02 10:10:50",
-  "count": 7886,
+  "updated": "2027-01-02 10:14:28",
+  "count": 7892,
   "items": [
+    {
+      "id": "mkt:01a2d42c-ffdf-7772-a64f-62ea3c521527",
+      "time": "2027-01-02 10:14:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. Embassy in Jerusalem said its consular sections in Jerusalem and Tel Aviv will be closed Monday, Jan. 4."
+    },
+    {
+      "id": "5315405",
+      "time": "2027-01-02 10:13:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "調解方正加緊行動，以阻止針對伊朗的新一輪襲擊。"
+    },
+    {
+      "id": "mkt:01a2d42b-b067-7772-a64f-598e2fbb5d05",
+      "time": "2027-01-02 10:12:42",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "The Israel Defense Forces issued an urgent warning to anyone at or near military-industrial facilities or nuclear sites in Iran to evacuate immediately and stay away until further notice."
+    },
+    {
+      "id": "5315403",
+      "time": "2027-01-02 10:12:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗譴責美以侵略】伊朗外交部在宣告中指出，美國和以色列針對伊朗的侵略行徑，正值地區各國因擔憂戰爭前景和持續動盪，準備派代表團在未來幾天前往德黑蘭，探討自主安全合作、開啟地區安全協作新篇章、擺脫破壞性外部干涉等議題之際發生。因此，美以對伊朗的侵略，本質上是對整個地區尋求自主合作新路徑的共同決心的衝擊。這進一步表明，美以對和平與外交懷有敵意，只求戰爭與流血。伊朗在強調依法捍衛國家主權的同時，也呼籲地區各國及周邊鄰國，根據其法律義務及睦鄰友好原則，切勿向美以侵略者提供任何形式的協助，並防止這些侵略者利用其領土或設施對伊朗採取敵對行動。 根據此前計劃，伊朗將於1月3日在首都德黑蘭舉辦多國外長會，土耳其、埃及、沙特、巴基斯坦、卡達等國外長將出席。（CCTV國際時訊）"
+    },
+    {
+      "id": "5315398",
+      "time": "2027-01-02 10:12:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列參謀長：我們將加大對伊朗核計劃的打擊力度。"
+    },
+    {
+      "id": "5315392",
+      "time": "2027-01-02 10:12:14",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列軍方電臺稱，以軍已徵召數萬名預備役軍人。"
+    },
+    {
+      "id": "mkt:01a2d42b-3881-7772-a64f-52aedef54852",
+      "time": "2027-01-02 10:12:11",
+      "tags": [
+        "MKT News",
+        "Important",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Israeli military chief: We will intensify strikes on Iran’s nuclear program."
+    },
+    {
+      "id": "mkt:01a2d42a-57b6-7772-a64f-4ea5b6dd7949",
+      "time": "2027-01-02 10:11:13",
+      "tags": [
+        "MKT News",
+        "Important",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Israeli military says it has detected missiles launched from Iran for the eighth time."
+    },
+    {
+      "id": "5315390",
+      "time": "2027-01-02 10:11:07",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗紅新月會主席表示，伊朗31個省中已有超過27個省份遭到空襲。"
+    },
+    {
+      "id": "5315389",
+      "time": "2027-01-02 10:10:47",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列軍方表示，其第八次識別到從伊朗發射的導彈。"
+    },
+    {
+      "id": "5315388",
+      "time": "2027-01-02 10:10:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍確認，不久前有導彈從伊朗發射，飛向以色列境內。以色列國防軍向伊朗境內所有位於或靠近軍工廠及核設施的人員釋出緊急警告，要求他們立即撤離，並在另行通知前遠離相關區域。"
+    },
     {
       "id": "5315387",
       "time": "2027-01-02 10:10:07",
@@ -69267,54 +69373,6 @@
         "其他"
       ],
       "text": "【國家資料局：2027年將深入實施城市數字更新行動】記者從25日舉行的全國資料工作會議上瞭解到，2027年將大力推進數字社會建設，包括深入實施城市數字更新行動。國家資料局負責人表示，國家資料局將會同相關部門深入實施城市數字更新行動，以超大特大城市為重點推進全域數字化轉型試點；強化人工智慧賦能，推動就業、教育、醫療、養老、文旅等領域，打造一批群眾獲得感強、可持續運營的數字社會標誌性應用場景；進一步擴大數智化服務供給，強化服務業數字消費和投資潛力釋放。（央視新聞）"
-    },
-    {
-      "id": "5303490",
-      "time": "2026-12-26 10:13:23",
-      "tags": [
-        "宏觀",
-        "行業",
-        "焦點"
-      ],
-      "text": "【國家資料局：研究出臺相關政策促進詞元生產供給】詞元是大模型處理資訊的最小資訊單元。國家資料局負責人表示，將2027年確定為“數智驅動 資料要素價值釋放提升年”，進一步開闢詞元作為資料要素價值釋放的新路徑。具體舉措包括：推進詞元高質量資料供給、高價值場景培育，加快構建詞元計量計費、質量評測等標準體系；在國家發展改革委指導下，研究出臺相關政策，促進詞元生產供給，拓展詞元服務消費，繁榮詞元流通服務市場，守牢安全合規底線。此外，引導詞元相關產業規範發展，堅決避免低質量重複建設。（央視新聞）"
-    },
-    {
-      "id": "5303489",
-      "time": "2026-12-26 10:13:14",
-      "tags": [
-        "公司"
-      ],
-      "text": "【計劃撤離中國市場？AI硬體公司Plaud回應：“已全面退出中國市場”訊息與事實不符】12月25日，有訊息稱，AI錄音裝置公司Plaud正計劃撤離中國市場，目前已啟動大規模組織架構調整與裁員，涉及演算法、產研、銷售、物流等多個與中國區業務直接相關的核心崗位。對此，Plaud回應記者稱，公司近期確實對中國內地市場的業務作出了一些戰略調整。但關於Plaud已全面退出中國市場、停止使用者服務的訊息，與目前事實不符。（南方都市報）"
-    },
-    {
-      "id": "mkt:01a2b01f-6f47-7dd3-b296-2d4e55414729",
-      "time": "2026-12-26 10:12:59",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Europe & UK",
-        "XAUUSD",
-        "Impact bullish"
-      ],
-      "text": "【Kyiv mayor says city hit by missiles after Christmas truce ends】Kyiv Mayor Vitali Klitschko said the Ukrainian capital came under missile attack just over an hour after a 48-hour Christmas truce ended at 2101 GMT on Friday, urging residents to remain in shelters. Russia’s TASS confirmed the truce had ended. Both sides reported clashes and drone attacks near the front lines during the truce."
-    },
-    {
-      "id": "5303488",
-      "time": "2026-12-26 10:11:34",
-      "tags": [
-        "其他"
-      ],
-      "text": "【山東：今年為超2萬個專案新增授信2.4萬億元】據大眾日報，山東省新聞辦12月25日召開釋出會，介紹做好金融“五篇大文章”，賦能山東“十五五”經濟高質量發展情況。山東省委金融辦副主任（省地方金融管理局副局長）、一級巡視員、新聞發言人李坤道介紹，山東省今年為超2萬個專案新增授信2.4萬億元；橫向“金融+百業”深化產融合作，創新建立“金融鏈主”機制，為產業鏈提供融資2895億元。"
-    },
-    {
-      "id": "mkt:01a2b01d-bb0e-7dd3-b296-2700e0a6140c",
-      "time": "2026-12-26 10:11:07",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【China's First Volume of Zidan Ku Silk Manuscript Returns After 80 Years Abroad】China's National Cultural Heritage Administration said the first volume of the Zidan Ku silk manuscript arrived safely in Beijing on Nov. 11, 2026. The second and third volumes returned to China in May last year. The three-volume manuscript contains more than 900 characters and is considered a key source for research into ancient Chinese writing, literature, intellectual history and scholarship."
     }
   ]
 }

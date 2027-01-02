@@ -1,7 +1,113 @@
 {
   "date": "2027-01-02",
-  "count": 422,
+  "count": 433,
   "items": [
+    {
+      "id": "mkt:01a2d42c-ffdf-7772-a64f-62ea3c521527",
+      "time": "2027-01-02 10:14:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. Embassy in Jerusalem said its consular sections in Jerusalem and Tel Aviv will be closed Monday, Jan. 4."
+    },
+    {
+      "id": "5315405",
+      "time": "2027-01-02 10:13:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "調解方正加緊行動，以阻止針對伊朗的新一輪襲擊。"
+    },
+    {
+      "id": "mkt:01a2d42b-b067-7772-a64f-598e2fbb5d05",
+      "time": "2027-01-02 10:12:42",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "The Israel Defense Forces issued an urgent warning to anyone at or near military-industrial facilities or nuclear sites in Iran to evacuate immediately and stay away until further notice."
+    },
+    {
+      "id": "5315403",
+      "time": "2027-01-02 10:12:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗譴責美以侵略】伊朗外交部在宣告中指出，美國和以色列針對伊朗的侵略行徑，正值地區各國因擔憂戰爭前景和持續動盪，準備派代表團在未來幾天前往德黑蘭，探討自主安全合作、開啟地區安全協作新篇章、擺脫破壞性外部干涉等議題之際發生。因此，美以對伊朗的侵略，本質上是對整個地區尋求自主合作新路徑的共同決心的衝擊。這進一步表明，美以對和平與外交懷有敵意，只求戰爭與流血。伊朗在強調依法捍衛國家主權的同時，也呼籲地區各國及周邊鄰國，根據其法律義務及睦鄰友好原則，切勿向美以侵略者提供任何形式的協助，並防止這些侵略者利用其領土或設施對伊朗採取敵對行動。 根據此前計劃，伊朗將於1月3日在首都德黑蘭舉辦多國外長會，土耳其、埃及、沙特、巴基斯坦、卡達等國外長將出席。（CCTV國際時訊）"
+    },
+    {
+      "id": "5315398",
+      "time": "2027-01-02 10:12:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列參謀長：我們將加大對伊朗核計劃的打擊力度。"
+    },
+    {
+      "id": "5315392",
+      "time": "2027-01-02 10:12:14",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列軍方電臺稱，以軍已徵召數萬名預備役軍人。"
+    },
+    {
+      "id": "mkt:01a2d42b-3881-7772-a64f-52aedef54852",
+      "time": "2027-01-02 10:12:11",
+      "tags": [
+        "MKT News",
+        "Important",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "Israeli military chief: We will intensify strikes on Iran’s nuclear program."
+    },
+    {
+      "id": "mkt:01a2d42a-57b6-7772-a64f-4ea5b6dd7949",
+      "time": "2027-01-02 10:11:13",
+      "tags": [
+        "MKT News",
+        "Important",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Israeli military says it has detected missiles launched from Iran for the eighth time."
+    },
+    {
+      "id": "5315390",
+      "time": "2027-01-02 10:11:07",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗紅新月會主席表示，伊朗31個省中已有超過27個省份遭到空襲。"
+    },
+    {
+      "id": "5315389",
+      "time": "2027-01-02 10:10:47",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列軍方表示，其第八次識別到從伊朗發射的導彈。"
+    },
+    {
+      "id": "5315388",
+      "time": "2027-01-02 10:10:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍確認，不久前有導彈從伊朗發射，飛向以色列境內。以色列國防軍向伊朗境內所有位於或靠近軍工廠及核設施的人員釋出緊急警告，要求他們立即撤離，並在另行通知前遠離相關區域。"
+    },
     {
       "id": "5315387",
       "time": "2027-01-02 10:10:07",
