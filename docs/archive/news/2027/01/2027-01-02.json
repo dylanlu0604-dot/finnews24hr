@@ -1,7 +1,76 @@
 {
   "date": "2027-01-02",
-  "count": 901,
+  "count": 909,
   "items": [
+    {
+      "id": "mkt:01a2d5c9-e20e-7772-a659-271bf059350c",
+      "time": "2027-01-02 17:45:06",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Qatar’s Interior Ministry said a drone struck a building in Education City. No injuries were reported."
+    },
+    {
+      "id": "mkt:01a2d5c9-d519-7772-a659-1e505ebb5a07",
+      "time": "2027-01-02 17:45:03",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Belgian Foreign Minister Maxime Prévot said Iran’s targeting of countries working to keep channels for dialogue open was unacceptable."
+    },
+    {
+      "id": "mkt:01a2d5c9-bbd5-7772-a659-13f04586cdb2",
+      "time": "2027-01-02 17:44:57",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Belgian Foreign Minister Maxime Prévot said restoring the conditions for dialogue with Tehran, once they no longer exist, is a collective responsibility."
+    },
+    {
+      "id": "mkt:01a2d5c9-af9f-7772-a659-0828a860ffaf",
+      "time": "2027-01-02 17:44:54",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Belgian Foreign Minister Prévot said he was deeply concerned by the renewed hostilities between the United States, Israel and Iran, and called for a coordinated international response."
+    },
+    {
+      "id": "5316005",
+      "time": "2027-01-02 17:44:54",
+      "tags": [
+        "其他"
+      ],
+      "text": "比利時外交大臣普雷沃表示，當與德黑蘭對話的條件不再存在時，恢復這些條件是集體責任。"
+    },
+    {
+      "id": "5316004",
+      "time": "2027-01-02 17:44:00",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達內政部：事件造成該建築受損，目前暫無人員傷亡報告。"
+    },
+    {
+      "id": "5316003",
+      "time": "2027-01-02 17:43:29",
+      "tags": [
+        "其他"
+      ],
+      "text": "卡達稱無人機襲擊了教育城的一棟建築。"
+    },
+    {
+      "id": "5316000",
+      "time": "2027-01-02 17:42:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗最高領袖穆傑塔巴社媒賬號釋出影片】伊朗最高領袖穆傑塔巴·哈梅內伊的社交媒體賬號最新更新一則帖文。帖文內容引用《古蘭經》經文，並配有一段影片。影片內容包括穆傑塔巴及其父親、遭美以襲擊身亡的伊朗前最高領袖阿里·哈梅內伊的影像資料，以及伊朗的導彈、無人機等軍事裝備，戰爭場景和美國總統特朗普迎接死亡美軍棺槨的影片資料等。"
+    },
     {
       "id": "mkt:01a2d5c4-3e5d-7772-a659-025f720f6d6c",
       "time": "2027-01-02 17:38:57",
