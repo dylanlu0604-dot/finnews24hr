@@ -1,6 +1,154 @@
 {
-  "updated": "2027-01-02 11:05:51",
+  "updated": "2027-01-02 12:00:48",
   "items": [
+    {
+      "id": "2027010212",
+      "date": "2027-01-02",
+      "run_hour": 12,
+      "started_at": "2027-01-02 12:00:39",
+      "finished_at": "2027-01-02 12:00:48",
+      "status": "FAILED",
+      "total_sources": 12,
+      "success_count": 0,
+      "failure_count": 12,
+      "success_sources": [],
+      "failed_sources": [
+        "cnyes",
+        "taishin",
+        "cathay",
+        "edwardjones",
+        "nomura",
+        "factset",
+        "jin10",
+        "fx678",
+        "investrade",
+        "westpac",
+        "uob",
+        "mizuho"
+      ],
+      "sources": [
+        {
+          "source": "cnyes",
+          "ok": false,
+          "status": "DATE_MISMATCH",
+          "reason": "cnyes 日期不符：頁面最新日期是 2027-01-01，預期日期是 2027-01-02",
+          "title": "",
+          "url": "",
+          "expected_date": "2027-01-02",
+          "actual_date": "2027-01-01"
+        },
+        {
+          "source": "taishin",
+          "ok": false,
+          "status": "DATE_MISMATCH",
+          "reason": "taishin 日期不符：頁面最新日期是 2026-12-31，預期日期是 2027-01-02",
+          "title": "",
+          "url": "",
+          "expected_date": "2027-01-02",
+          "actual_date": "2026-12-31"
+        },
+        {
+          "source": "cathay",
+          "ok": false,
+          "status": "NETWORK_ERROR",
+          "reason": "網路或 HTTP 請求失敗：403 Client Error: Forbidden for url: https://www.cathay-cube.com.tw/cathaybk/personal/product/wealth/market/report",
+          "title": "",
+          "url": "",
+          "expected_date": "2027-01-02",
+          "actual_date": ""
+        },
+        {
+          "source": "edwardjones",
+          "ok": false,
+          "status": "NO_DATA",
+          "reason": "找不到 Edward Jones 文章正文",
+          "title": "",
+          "url": "",
+          "expected_date": "2027-01-01",
+          "actual_date": ""
+        },
+        {
+          "source": "nomura",
+          "ok": false,
+          "status": "NO_DATA",
+          "reason": "找不到野村 market comment 列表",
+          "title": "",
+          "url": "",
+          "expected_date": "2027-01-02",
+          "actual_date": ""
+        },
+        {
+          "source": "factset",
+          "ok": false,
+          "status": "DATE_MISMATCH",
+          "reason": "factset 日期不符：頁面最新日期是 2026-12-23，預期日期是 2027-01-01",
+          "title": "",
+          "url": "",
+          "expected_date": "2027-01-01",
+          "actual_date": "2026-12-23"
+        },
+        {
+          "source": "jin10",
+          "ok": false,
+          "status": "DATE_MISMATCH",
+          "reason": "jin10 日期不符：頁面最新日期是 2027-01-01，預期日期是 2027-01-02",
+          "title": "",
+          "url": "",
+          "expected_date": "2027-01-02",
+          "actual_date": "2027-01-01"
+        },
+        {
+          "source": "fx678",
+          "ok": false,
+          "status": "DATE_MISMATCH",
+          "reason": "fx678 日期不符：頁面最新日期是 2027-01-01，預期日期是 2027-01-02",
+          "title": "",
+          "url": "",
+          "expected_date": "2027-01-02",
+          "actual_date": "2027-01-01"
+        },
+        {
+          "source": "investrade",
+          "ok": false,
+          "status": "DATE_MISMATCH",
+          "reason": "investrade 日期不符：頁面最新日期是 2026-12-31，預期日期是 2027-01-01",
+          "title": "",
+          "url": "",
+          "expected_date": "2027-01-01",
+          "actual_date": "2026-12-31"
+        },
+        {
+          "source": "westpac",
+          "ok": false,
+          "status": "DATE_MISMATCH",
+          "reason": "westpac 日期不符：頁面最新日期是 2026-12-18，預期日期是 2027-01-02",
+          "title": "",
+          "url": "",
+          "expected_date": "2027-01-02",
+          "actual_date": "2026-12-18"
+        },
+        {
+          "source": "uob",
+          "ok": false,
+          "status": "NETWORK_ERROR",
+          "reason": "網路或 HTTP 請求失敗：404 Client Error: Not Found for url: https://www.uobgroup.com/assets/web-resources/research/pdf/MO_270102.pdf",
+          "title": "",
+          "url": "",
+          "expected_date": "2027-01-02",
+          "actual_date": ""
+        },
+        {
+          "source": "mizuho",
+          "ok": false,
+          "status": "DATE_MISMATCH",
+          "reason": "mizuho 日期不符：頁面最新日期是 2026-12-24，預期日期是 2027-01-02",
+          "title": "",
+          "url": "",
+          "expected_date": "2027-01-02",
+          "actual_date": "2026-12-24"
+        }
+      ]
+    },
     {
       "id": "2027010211",
       "date": "2027-01-02",
@@ -40070,155 +40218,6 @@
           "url": "https://cdn.prod.website-files.com/67cb23eaf0c6c4d4080e059a/6a45b99658a52c888a95a6d9_MizuhoDaily_260702.pdf",
           "expected_date": "2026-07-02",
           "actual_date": "2026-07-02"
-        }
-      ]
-    },
-    {
-      "id": "2026070208",
-      "date": "2026-07-02",
-      "run_hour": 8,
-      "started_at": "2026-07-02 08:29:49",
-      "finished_at": "2026-07-02 08:30:38",
-      "status": "PARTIAL",
-      "total_sources": 12,
-      "success_count": 5,
-      "failure_count": 7,
-      "success_sources": [
-        "edwardjones",
-        "jin10",
-        "fx678",
-        "investrade",
-        "westpac"
-      ],
-      "failed_sources": [
-        "cnyes",
-        "taishin",
-        "cathay",
-        "nomura",
-        "factset",
-        "uob",
-        "mizuho"
-      ],
-      "sources": [
-        {
-          "source": "cnyes",
-          "ok": false,
-          "status": "DATE_MISMATCH",
-          "reason": "cnyes 日期不符：頁面最新日期是 2026-06-30，預期日期是 2026-07-02",
-          "title": "",
-          "url": "",
-          "expected_date": "2026-07-02",
-          "actual_date": "2026-06-30"
-        },
-        {
-          "source": "taishin",
-          "ok": false,
-          "status": "DATE_MISMATCH",
-          "reason": "taishin 日期不符：頁面最新日期是 2026-07-01，預期日期是 2026-07-02",
-          "title": "",
-          "url": "",
-          "expected_date": "2026-07-02",
-          "actual_date": "2026-07-01"
-        },
-        {
-          "source": "cathay",
-          "ok": false,
-          "status": "DATE_MISMATCH",
-          "reason": "cathay 日期不符：頁面最新日期是 2026-07-01，預期日期是 2026-07-02",
-          "title": "",
-          "url": "",
-          "expected_date": "2026-07-02",
-          "actual_date": "2026-07-01"
-        },
-        {
-          "source": "edwardjones",
-          "ok": true,
-          "status": "SUCCESS",
-          "reason": "",
-          "title": "",
-          "url": "https://www.edwardjones.com/us-en/market-news-insights/stock-market-news/daily-market-recap",
-          "expected_date": "2026-07-01",
-          "actual_date": "2026-07-01"
-        },
-        {
-          "source": "nomura",
-          "ok": false,
-          "status": "DATE_MISMATCH",
-          "reason": "nomura 日期不符：頁面最新日期是 2026-07-01，預期日期是 2026-07-02",
-          "title": "",
-          "url": "",
-          "expected_date": "2026-07-02",
-          "actual_date": "2026-07-01"
-        },
-        {
-          "source": "factset",
-          "ok": false,
-          "status": "TRANSCRIPT_ERROR",
-          "reason": "無法取得 FactSet 字幕：Could not retrieve a transcript for the video https://www.youtube.com/watch?v=UEqV60eJi0s! This is most likely caused by: YouTube is blocking requests from your IP. This usually is due to one of the following reasons: - You have done too many requests and your IP has been blocked by YouTube - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube. There are two things you can do to work around this: 1. Use proxies to hide your IP address, as explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception). 2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned! If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!",
-          "title": "",
-          "url": "",
-          "expected_date": "2026-07-01",
-          "actual_date": ""
-        },
-        {
-          "source": "jin10",
-          "ok": true,
-          "status": "SUCCESS",
-          "reason": "",
-          "title": "",
-          "url": "https://xnews.jin10.com/details/223254",
-          "expected_date": "2026-07-02",
-          "actual_date": "2026-07-02"
-        },
-        {
-          "source": "fx678",
-          "ok": true,
-          "status": "SUCCESS",
-          "reason": "",
-          "title": "",
-          "url": "https://news.fx678.com/202607020518532469.shtml",
-          "expected_date": "2026-07-02",
-          "actual_date": "2026-07-02"
-        },
-        {
-          "source": "investrade",
-          "ok": true,
-          "status": "SUCCESS",
-          "reason": "",
-          "title": "",
-          "url": "https://investrade.com/market-review-july-01-2026/",
-          "expected_date": "2026-07-01",
-          "actual_date": "2026-07-01"
-        },
-        {
-          "source": "westpac",
-          "ok": true,
-          "status": "SUCCESS",
-          "reason": "",
-          "title": "",
-          "url": "https://library.westpaciq.com.au/content/dam/public/westpaciq/secure/economics/documents/aus/2026/07/WBC_MorningReport02Jul2026.pdf",
-          "expected_date": "2026-07-02",
-          "actual_date": "2026-07-02"
-        },
-        {
-          "source": "uob",
-          "ok": false,
-          "status": "NETWORK_ERROR",
-          "reason": "網路或 HTTP 請求失敗：404 Client Error: Not Found for url: https://www.uobgroup.com/assets/web-resources/research/pdf/MO_260702.pdf",
-          "title": "",
-          "url": "",
-          "expected_date": "2026-07-02",
-          "actual_date": ""
-        },
-        {
-          "source": "mizuho",
-          "ok": false,
-          "status": "DATE_MISMATCH",
-          "reason": "mizuho 日期不符：頁面最新日期是 2026-07-01，預期日期是 2026-07-02",
-          "title": "",
-          "url": "",
-          "expected_date": "2026-07-02",
-          "actual_date": "2026-07-01"
         }
       ]
     }
