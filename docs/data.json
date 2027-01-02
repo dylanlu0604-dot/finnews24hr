@@ -1,7 +1,78 @@
 {
-  "updated": "2027-01-02 10:07:12",
-  "count": 7881,
+  "updated": "2027-01-02 10:10:50",
+  "count": 7886,
   "items": [
+    {
+      "id": "5315387",
+      "time": "2027-01-02 10:10:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門胡塞武裝控制的馬西拉電視臺1月1日報道稱，沙烏地阿拉伯當天對葉門北部阿姆蘭省發動空襲，造成10人死亡。（新華社）"
+    },
+    {
+      "id": "mkt:01a2d428-fe1d-7772-a64f-45379062ceb0",
+      "time": "2027-01-02 10:09:45",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "More than 27 provinces in Iran have been hit by airstrikes, the head of the Iranian Red Crescent said."
+    },
+    {
+      "id": "mkt:01a2d428-ebc4-7772-a64f-39ca8015f48b",
+      "time": "2027-01-02 10:09:41",
+      "tags": [
+        "MKT News",
+        "Important",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Saudi media outlet Alhadath, citing Israeli military radio, reports that the Israeli military has called up tens of thousands of reservists."
+    },
+    {
+      "id": "mkt:01a2d428-566a-7772-a64f-31265d9b68ac",
+      "time": "2027-01-02 10:09:02",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. Embassy in Jordan has instructed personnel to seek shelter immediately and shelter in place."
+    },
+    {
+      "id": "mkt:01a2d427-a6e9-7772-a64f-2b90190be0e0",
+      "time": "2027-01-02 10:08:17",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Market sources report explosions heard again in Jordan."
+    },
+    {
+      "id": "5315382",
+      "time": "2027-01-02 10:07:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：所有海灣國家都遭到了來自伊朗的導彈襲擊。"
+    },
+    {
+      "id": "mkt:01a2d426-e8c8-7772-a64f-216f82fa1c32",
+      "time": "2027-01-02 10:07:28",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "All Gulf states have been hit by Iranian missile attacks, Fox News reported."
+    },
     {
       "id": "mkt:01a2d426-37e2-7772-a64f-1ce2fcebace8",
       "time": "2027-01-02 10:06:43",
@@ -69244,22 +69315,6 @@
         "Greater China"
       ],
       "text": "【China's First Volume of Zidan Ku Silk Manuscript Returns After 80 Years Abroad】China's National Cultural Heritage Administration said the first volume of the Zidan Ku silk manuscript arrived safely in Beijing on Nov. 11, 2026. The second and third volumes returned to China in May last year. The three-volume manuscript contains more than 900 characters and is considered a key source for research into ancient Chinese writing, literature, intellectual history and scholarship."
-    },
-    {
-      "id": "5303487",
-      "time": "2026-12-26 10:10:47",
-      "tags": [
-        "其他"
-      ],
-      "text": "【國家資料局：2027年將深化全國一體化資料市場建設】記者從25日舉行的全國資料工作會議上瞭解到，2027年我國將深化全國一體化資料市場建設。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a2b01d-2cdc-7dd3-b296-1cc3e48d1961",
-      "time": "2026-12-26 10:10:31",
-      "tags": [
-        "MKT News"
-      ],
-      "text": "【China to deepen development of unified national data market in 2027】China will deepen development of a unified national data market in 2027, the National Data Administration said. It plans detailed guidance on data rights, revenue distribution and security; policies allowing lawfully obtained data to be used for AI training and inference; and accountability rules to expand access to public data. Authorities will also promote the recognition of corporate data assets on balance sheets cautiously and draft a national data infrastructure action plan to improve secure data transfers and use of the national integrated computing network, lowering barriers to AI development and deployment. Newly established National Data Group plans to expand cooperation on data resource development and infrastructure."
     }
   ]
 }

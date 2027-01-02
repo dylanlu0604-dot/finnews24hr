@@ -1,7 +1,78 @@
 {
   "date": "2027-01-02",
-  "count": 415,
+  "count": 422,
   "items": [
+    {
+      "id": "5315387",
+      "time": "2027-01-02 10:10:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "葉門胡塞武裝控制的馬西拉電視臺1月1日報道稱，沙烏地阿拉伯當天對葉門北部阿姆蘭省發動空襲，造成10人死亡。（新華社）"
+    },
+    {
+      "id": "mkt:01a2d428-fe1d-7772-a64f-45379062ceb0",
+      "time": "2027-01-02 10:09:45",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "More than 27 provinces in Iran have been hit by airstrikes, the head of the Iranian Red Crescent said."
+    },
+    {
+      "id": "mkt:01a2d428-ebc4-7772-a64f-39ca8015f48b",
+      "time": "2027-01-02 10:09:41",
+      "tags": [
+        "MKT News",
+        "Important",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Saudi media outlet Alhadath, citing Israeli military radio, reports that the Israeli military has called up tens of thousands of reservists."
+    },
+    {
+      "id": "mkt:01a2d428-566a-7772-a64f-31265d9b68ac",
+      "time": "2027-01-02 10:09:02",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. Embassy in Jordan has instructed personnel to seek shelter immediately and shelter in place."
+    },
+    {
+      "id": "mkt:01a2d427-a6e9-7772-a64f-2b90190be0e0",
+      "time": "2027-01-02 10:08:17",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Market sources report explosions heard again in Jordan."
+    },
+    {
+      "id": "5315382",
+      "time": "2027-01-02 10:07:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：所有海灣國家都遭到了來自伊朗的導彈襲擊。"
+    },
+    {
+      "id": "mkt:01a2d426-e8c8-7772-a64f-216f82fa1c32",
+      "time": "2027-01-02 10:07:28",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "All Gulf states have been hit by Iranian missile attacks, Fox News reported."
+    },
     {
       "id": "mkt:01a2d426-37e2-7772-a64f-1ce2fcebace8",
       "time": "2027-01-02 10:06:43",
