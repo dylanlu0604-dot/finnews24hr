@@ -1,7 +1,77 @@
 {
-  "updated": "2027-01-02 16:54:06",
-  "count": 8131,
+  "updated": "2027-01-02 16:57:54",
+  "count": 8136,
   "items": [
+    {
+      "id": "mkt:01a2d59e-338d-7772-a658-67b12eeb21f7",
+      "time": "2027-01-02 16:57:24",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Greater China"
+      ],
+      "text": "China's 2027 New Year's Day holiday box office, including presales, has topped 300 million yuan."
+    },
+    {
+      "id": "5315964",
+      "time": "2027-01-02 16:57:06",
+      "tags": [
+        "其他"
+      ],
+      "text": "【2027元旦檔票房破3億】截至目前，2027元旦檔電影總票房（含預售）已突破3億元。 (央視新聞)"
+    },
+    {
+      "id": "mkt:01a2d59d-6278-7772-a658-5ad71aa98d05",
+      "time": "2027-01-02 16:56:30",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【Former Iranian science minister killed in attack】Former Iranian science minister Kamran Daneshjoo and his family were killed in U.S.-Israeli attacks on Iran, Iran's Science Minister Hossein Simaei Saraf said in a condolence message on Jan. 2."
+    },
+    {
+      "id": "5315963",
+      "time": "2027-01-02 16:56:08",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【伊朗前科學部長遭襲身亡】伊朗科學部長侯賽因·西邁·薩拉夫今天（1月2日）發表唁電說，前科學部長卡姆蘭·達內什朱及其家人在美以對伊朗發動的襲擊中身亡。（CCTV國際時訊）"
+    },
+    {
+      "id": "mkt:01a2d59c-1432-7772-a658-56e3fb841824",
+      "time": "2027-01-02 16:55:05",
+      "tags": [
+        "MKT News",
+        "Commodities",
+        "Energy",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "QatarEnergy said all vessels, including oil and gas carriers, had been instructed to leave its ports at Ras Laffan and Mesaieed Industrial City immediately."
+    },
+    {
+      "id": "5315962",
+      "time": "2027-01-02 16:54:50",
+      "tags": [
+        "公司"
+      ],
+      "text": "卡達能源公司：已接到指令，撤離拉斯拉凡港及梅賽義德港。所有港口作業暫停，直至另行通知。"
+    },
+    {
+      "id": "mkt:01a2d59b-96a0-7772-a658-4b143d28e158",
+      "time": "2027-01-02 16:54:33",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Commodities",
+        "Energy"
+      ],
+      "text": "QatarEnergy said port operations have been suspended."
+    },
     {
       "id": "5315961",
       "time": "2027-01-02 16:53:22",
@@ -71502,23 +71572,6 @@
         "國際"
       ],
       "text": "俄羅斯國防部：俄軍重新開始實施特別軍事行動。"
-    },
-    {
-      "id": "5303619",
-      "time": "2026-12-26 16:56:01",
-      "tags": [
-        "公司"
-      ],
-      "text": "【總投資約5億元 兩個重點專案在廈門成功拿地】據海西晨報訊息，近日，海泛智慧製造有限公司、鏑爾智創（廈門）科技有限公司入駐廈門海洋高新技術產業園區，兩家公司分別競得臨空經濟片區海洋高新區2026XG03-G、2026XG06-G地塊，合計用地56.1畝，總投資約5億元。專案投用後，將進一步完善臨空經濟片區船用零部件及裝備產業鏈，助力廈門加快打造海洋高階裝備產業叢集。海泛智造專案總投資約3億元，規劃建設約70000平方米的智慧港口、自動化裝置研發和生產基地，由廈門海泛機械裝置有限公司全資子公司廈門海泛智慧製造有限公司投資建設。海泛機械專注於智慧港口自動化裝置及解決方案，自主研發生產港口搬運車、港口碼垛車等核心裝置，產品銷往全球80多個國家和地區，服務全球45個港口，是國內少數同時具備自主品牌與國際化佈局的智慧港口自動化裝置服務商。"
-    },
-    {
-      "id": "5303618",
-      "time": "2026-12-26 16:55:46",
-      "tags": [
-        "觀點",
-        "其他"
-      ],
-      "text": "【屠光紹：當前居民財富結構呈現由不動產向金融市場轉移的長期趨勢】12月25日，上海市原常務副市長、上海交通大學上海高階金融學院原理事長屠光紹在“三亞財經論壇暨第六屆三亞財富管理大會”上表示，財富管理的功能定位是直接服務於提高人民群眾生活水平、擴大內需、促進消費的戰略大局。當前居民財富結構正發生深刻調整，呈現由不動產逐步向金融市場轉移的長期趨勢，財富管理體系可以更好的匹配居民多元化資產配置需求。他建議將財富管理納入經濟發展戰略，密切監測居民家庭資產負債表變化。在推進數字化、智慧化賦能的同時，加強金融消費者、投資者保護，健全財富管理風險防控體系。（貝殼財經）"
     }
   ]
 }
