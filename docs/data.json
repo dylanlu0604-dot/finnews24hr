@@ -1,7 +1,85 @@
 {
-  "updated": "2027-01-02 09:52:40",
-  "count": 7863,
+  "updated": "2027-01-02 09:56:17",
+  "count": 7871,
   "items": [
+    {
+      "id": "5315338",
+      "time": "2027-01-02 09:55:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "【國家海洋預報臺根據《海洋災害應急預案》釋出海浪警報解除通報】受較強冷空氣影響，2026年12月31日至2027年1月2日早晨，黃海、東海、臺灣海峽出現了3到5.5米的大浪到巨浪區，渤海出現了2.5到3.5米的大浪區；山東東部、北部近岸海域出現了2.5到3.5米的大浪，遼東半島南部、江蘇南部、上海、浙江、福建近岸海域出現了2到3米的中浪到大浪。目前受影響海域的浪高已減小到警報釋出標準以下，海浪警報解除，特此通報。"
+    },
+    {
+      "id": "mkt:01a2d41a-d064-7772-a64e-cffe271b5577",
+      "time": "2027-01-02 09:54:16",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "U.S. Mission to the UAE: All personnel have been instructed to shelter in place."
+    },
+    {
+      "id": "5315337",
+      "time": "2027-01-02 09:54:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "【元旦假期首日，湖南接待遊客760.49萬人次】據湖南日報，1月1日晚，湖南省文旅廳公佈假期第一天全省文旅市場資料：全省當日接待遊客760.49萬人次，其中外省遊客84.11萬人次，佔比為11.06%;本省遊客676.38萬人次，佔比為88.94%。"
+    },
+    {
+      "id": "mkt:01a2d41a-5522-7772-a64e-c3eafeffe7f2",
+      "time": "2027-01-02 09:53:44",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "U.S. President Trump: The United States is highly likely to strike Pickaxe Mountain before the situation ends."
+    },
+    {
+      "id": "5315336",
+      "time": "2027-01-02 09:53:40",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，美國極有可能在事情結束前打擊鎬山。"
+    },
+    {
+      "id": "5315335",
+      "time": "2027-01-02 09:53:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國駐阿聯酋使館發帖，指示所有人員就地避險。"
+    },
+    {
+      "id": "mkt:01a2d419-d863-7772-a64e-bf24a154448c",
+      "time": "2027-01-02 09:53:13",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Fox News reported that Trump said the U.S. military deployed B-1 bombers to strike Iran tonight; B-2 bombers are also ready to deploy if needed."
+    },
+    {
+      "id": "5315334",
+      "time": "2027-01-02 09:52:56",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，B1轟炸機今晚已用於打擊伊朗，B2轟炸機已準備就緒，如有需要即可出動。"
+    },
     {
       "id": "mkt:01a2d418-80a2-7772-a64e-b20b045cf675",
       "time": "2027-01-02 09:51:44",
