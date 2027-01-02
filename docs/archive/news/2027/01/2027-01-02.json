@@ -1,7 +1,80 @@
 {
   "date": "2027-01-02",
-  "count": 401,
+  "count": 408,
   "items": [
+    {
+      "id": "5315357",
+      "time": "2027-01-02 10:02:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "兩名國防官員透露，以色列正在評估伊朗最高領袖穆傑塔巴·哈梅內伊是否在對伊朗馬什哈德的襲擊首輪打擊中身亡。以色列官員正在審查此次打擊的情報，以確定他以及據信與他一同藏身的其他伊朗高階官員是否被擊中。"
+    },
+    {
+      "id": "mkt:01a2d421-a27e-7772-a64e-f38e53e451c3",
+      "time": "2027-01-02 10:01:43",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israel's military chief says Israel is prepared for all scenarios."
+    },
+    {
+      "id": "5315353",
+      "time": "2027-01-02 10:01:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：只要有必要摧毀伊朗軍事設施，我們將繼續軍事行動。"
+    },
+    {
+      "id": "mkt:01a2d421-2d86-7772-a64e-ef08e02f5ca9",
+      "time": "2027-01-02 10:01:13",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Israel's chief of staff said the country has its best opportunity to strengthen national security and must seize the opportunity in Iran."
+    },
+    {
+      "id": "mkt:01a2d420-78ac-7772-a64e-e43fea2969e8",
+      "time": "2027-01-02 10:00:26",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "U.S. President Trump: We will continue military operations as long as necessary to destroy Iran’s military facilities."
+    },
+    {
+      "id": "mkt:01a2d420-3258-7772-a64e-dcdaeab2b280",
+      "time": "2027-01-02 10:00:08",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Kuwait’s state news agency reports that alarms sounded in Kuwait."
+    },
+    {
+      "id": "mkt:01a2d41f-ee0b-7772-a64e-d19efa772db9",
+      "time": "2027-01-02 09:59:51",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Iran's former chief nuclear negotiator Saeed Jalili was killed in U.S.-Israeli strikes, Iran News TV reported."
+    },
     {
       "id": "5315342",
       "time": "2027-01-02 09:59:08",
