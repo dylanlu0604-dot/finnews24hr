@@ -1,7 +1,2560 @@
 {
-  "updated": "2027-01-02 05:46:45",
-  "count": 7651,
+  "updated": "2027-01-02 09:45:24",
+  "count": 7848,
   "items": [
+    {
+      "id": "mkt:01a2d411-33f1-7772-a64e-7af47200700e",
+      "time": "2027-01-02 09:43:46",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "The Israeli military says it has detected missiles launched from Iran for the seventh time."
+    },
+    {
+      "id": "5315314",
+      "time": "2027-01-02 09:43:17",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列國防軍：第七次識別到從伊朗發射的導彈。"
+    },
+    {
+      "id": "mkt:01a2d40b-8615-7772-a64e-775210cb0ec8",
+      "time": "2027-01-02 09:37:34",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bearish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "The Wall Street Journal reports that Israeli officials say the operation in Iran is not aimed at regime change."
+    },
+    {
+      "id": "5315285",
+      "time": "2027-01-02 09:36:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗西部大不里士遭空襲，造成多人死亡。"
+    },
+    {
+      "id": "5315284",
+      "time": "2027-01-02 09:36:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特民防部門表示，哈費爾巴廷省的危險已經解除。"
+    },
+    {
+      "id": "mkt:01a2d40a-6c2b-7772-a64e-6a63cbb1d333",
+      "time": "2027-01-02 09:36:22",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Air defense sirens sounded in Kuwait, with residents reporting explosions in the distance."
+    },
+    {
+      "id": "5315283",
+      "time": "2027-01-02 09:36:02",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以色列官員：本次行動不以推翻伊朗政權為目標】一名以色列軍方官員表示，當前軍事行動的目標並非推翻伊朗政權，而是削弱伊朗核能力以及非常規武器研發程序。該官員對記者表示：“我們的目標不是改變其政權。”推翻伊朗政權是前以色列總理本雅明·內塔尼亞胡的核心目標，他在12月被加迪·艾森科特取代，這也反映出兩位領導人策略上的差異。不過知情人士透露，在美以聯合空襲伊朗的行動中，以色列確實將伊朗最高領袖穆傑塔巴·哈梅內伊列為打擊目標。"
+    },
+    {
+      "id": "mkt:01a2d409-f047-7772-a64e-67c12075da85",
+      "time": "2027-01-02 09:35:50",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Kuwait says it is responding to missile threats following an Iranian attack."
+    },
+    {
+      "id": "mkt:01a2d409-d8e6-7772-a64e-5ca3c59206a3",
+      "time": "2027-01-02 09:35:44",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraqi armed forces: A facility in the Abila area of Rutba district was hit by an airstrike."
+    },
+    {
+      "id": "mkt:01a2d409-b8a5-7772-a64e-52e9fa4b8502",
+      "time": "2027-01-02 09:35:36",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Israel’s Home Front Command said air raid sirens sounded in the northern cities of Haifa and Acre after detecting missile launches from Iran."
+    },
+    {
+      "id": "5315279",
+      "time": "2027-01-02 09:35:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "科威特表示，目前正在應對伊朗襲擊引發的導彈威脅。"
+    },
+    {
+      "id": "mkt:01a2d408-b929-7772-a64e-4d3304ae1fa9",
+      "time": "2027-01-02 09:34:30",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Israeli media report U.S. strike on Iran’s Pickaxe Mountain】Israeli media reported on the 2nd that U.S. forces struck Iran’s Pickaxe Mountain, near the Natanz nuclear facility in central Iran’s Isfahan province. The site is considered one of Iran’s most heavily fortified underground nuclear facilities. Trump has repeatedly threatened to strike it."
+    },
+    {
+      "id": "5315275",
+      "time": "2027-01-02 09:34:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙烏地阿拉伯釋出哈法爾巴廷地區危險警告。"
+    },
+    {
+      "id": "5315274",
+      "time": "2027-01-02 09:34:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美民主黨方面威脅以切斷經費來反制戰爭】美眾議院民主黨人原本就計劃，在下週掌控國會後的頭100小時內推動相關法案，叫停美國在古巴與伊朗的軍事行動。紐約州民主黨眾議員、候任外交事務委員會主席格雷戈裡·W·米克斯發表宣告稱，民主黨還考慮動用財政權，阻止特朗普在未經國會授權的情況下發動戰爭。"
+    },
+    {
+      "id": "5315271",
+      "time": "2027-01-02 09:33:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列媒體2日稱，美軍打擊了伊朗鎬山。鎬山位於伊朗中部伊斯法罕省納坦茲核設施附近，被認為是伊朗最堅固的地下核設施之一。特朗普此前已多次威脅要對鎬山地下核設施發動打擊。（新華社）"
+    },
+    {
+      "id": "mkt:01a2d407-7f8e-7772-a64e-45558c28fb2f",
+      "time": "2027-01-02 09:33:10",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "The U.S. Embassy in Qatar has urged all personnel in the country to shelter in place and advised U.S. citizens to do the same until further notice."
+    },
+    {
+      "id": "mkt:01a2d407-786a-7772-a64e-3c4c61d3b982",
+      "time": "2027-01-02 09:33:08",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Mehr News Agency, citing an East Azerbaijan provincial official, reported multiple casualties in an attack on Tabriz."
+    },
+    {
+      "id": "mkt:01a2d407-1b13-7772-a64e-302ba102f8c0",
+      "time": "2027-01-02 09:32:44",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Iranian Students’ News Agency: Local officials say U.S. and Israeli strikes targeted multiple sites in Isfahan."
+    },
+    {
+      "id": "5315265",
+      "time": "2027-01-02 09:32:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗梅赫爾通訊社援引東亞塞拜然省一名官員的話報道稱，大不里士遭襲，造成數人死傷。"
+    },
+    {
+      "id": "mkt:01a2d406-7ed3-7772-a64e-285c6b5920d2",
+      "time": "2027-01-02 09:32:04",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Israeli foreign minister: Iran's hardline regime caused diplomacy to fail】Israel's foreign minister said diplomatic efforts ultimately failed because of the Iranian regime's hardline stance, and that the objectives of the operation against Iran are clear and specific, Saudi media outlet Al Hadath reported."
+    },
+    {
+      "id": "5315261",
+      "time": "2027-01-02 09:32:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗學生通訊社援引當地官員的話稱，伊斯法罕的多個地點成為美國和以色列打擊的目標。"
+    },
+    {
+      "id": "5315260",
+      "time": "2027-01-02 09:31:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "圖為美國和以色列對伊朗的襲擊地點。"
+    },
+    {
+      "id": "5315257",
+      "time": "2027-01-02 09:30:42",
+      "tags": [
+        "其他"
+      ],
+      "text": "科威特響起警報。"
+    },
+    {
+      "id": "5315256",
+      "time": "2027-01-02 09:29:36",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【中國駐以色列使館：緊急提醒在以色列中國公民切實加強安全防範】2027年1月2日凌晨，美國和以色列對伊朗發動軍事打擊，伊朗隨後連續向以色列發射彈道導彈，以色列政府已釋出全國預警，領空已經關閉，當地安全形勢極為嚴峻。中國駐以色列使館特別提醒在以中國公民密切關注形勢發展變化，務必提高警惕，全面加強安全防範措施，做好防範導彈、火箭彈、無人機等各類襲擊的準備，聽到防空警報後立即進入避彈設施，切勿觀望、逗留甚至拍攝照片或影片，以免因彈片墜落危及生命或因洩露敏感資訊招致法律責任。堅決避免前往軍事單位、敏感機構等周邊區域，遠離政府機構和電廠電站、煉廠、通訊中心等基礎設施，切勿麻痺大意。如遇緊急情況，請及時報警並與中國駐以色列使館取得聯絡。"
+    },
+    {
+      "id": "5315251",
+      "time": "2027-01-02 09:28:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "據伊朗媒體2日凌晨報道，該國多處重要橋樑在美以襲擊中被毀，西北部主要高速公路被切斷。（新華社）"
+    },
+    {
+      "id": "mkt:01a2d402-b55d-7772-a64e-249fd276c028",
+      "time": "2027-01-02 09:27:56",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Trump to hold news conference at 10 p.m. Beijing time】Trump said he will hold a news conference at 9 a.m. local time tomorrow (10 p.m. Beijing time tonight) at Mar-a-Lago, joined by senior military and intelligence officials to brief on the U.S. operation against Iran. Trump said he will also attend."
+    },
+    {
+      "id": "mkt:01a2d402-8a18-7772-a64e-1be2007665bc",
+      "time": "2027-01-02 09:27:45",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "No intelligence related to U.S. and Israeli strikes on Iran has been declassified so far, sources say."
+    },
+    {
+      "id": "5315237",
+      "time": "2027-01-02 09:25:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "訊息人士：目前尚未解密任何與美以對伊朗打擊行動相關的情報。"
+    },
+    {
+      "id": "5315236",
+      "time": "2027-01-02 09:25:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗革命衛隊釋出反擊影片】當地時間1月2日凌晨，伊朗伊斯蘭革命衛隊釋出對美國在中東地區的軍事基地以及以色列發動猛烈而密集的導彈和無人機打擊的影片。（CCTV國際時訊）"
+    },
+    {
+      "id": "mkt:01a2d400-34ba-7772-a64e-1395fd912b25",
+      "time": "2027-01-02 09:25:12",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Trump: Joint Chiefs Chairman Gen. Caine, Defense Secretary Hegseth, CIA Director John Ratcliffe and Director of National Intelligence Jay Clayton will attend to brief on and document the strikes on Iran."
+    },
+    {
+      "id": "5315235",
+      "time": "2027-01-02 09:24:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普：今晚22時將舉行新聞釋出會】美國總統特朗普發文稱：（當地時間）明天上午9時（北京時間今晚22時），將在海湖莊園舉行新聞釋出會。參謀長聯席會議主席丹·凱恩將軍、戰爭部長皮特·赫格塞思、中央情報局局長約翰·拉特克利夫，以及國家情報總監傑伊·克萊頓將出席釋出會，介紹並記錄此次針對伊朗伊斯蘭共和國的軍事行動迄今取得的巨大成功。我也將出席。"
+    },
+    {
+      "id": "mkt:01a2d3ff-8d1f-7772-a64e-09fbded9a566",
+      "time": "2027-01-02 09:24:29",
+      "tags": [
+        "MKT News",
+        "Important"
+      ],
+      "text": "U.S. President Trump: A news conference will be held tomorrow at 9 a.m."
+    },
+    {
+      "id": "5315232",
+      "time": "2027-01-02 09:24:19",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國總統特朗普：明天上午9點（北京時間今晚22:00）將舉行新聞釋出會。"
+    },
+    {
+      "id": "5315222",
+      "time": "2027-01-02 09:21:48",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【美媒稱美軍對伊朗使用“炸彈之母”】美國媒體1日援引美軍官員的話報道，美軍在對伊朗軍事行動中使用了被稱為“炸彈之母”的GBU-43炸彈，這是美軍十年來首次使用該炸彈。上一次是2017年在阿富汗，針對極端組織“伊斯蘭國”的一處地下設施。炸彈是從一架美軍C-130飛機上投放到伊朗伊斯蘭革命衛隊基地的。（新華社）"
+    },
+    {
+      "id": "mkt:01a2d3fc-52da-7772-a64e-020e88e00bc7",
+      "time": "2027-01-02 09:20:58",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "UK Maritime Trade Operations: Military activity is frequent in the Strait of Hormuz."
+    },
+    {
+      "id": "mkt:01a2d3fb-cfe5-7772-a64d-fbdda09014b3",
+      "time": "2027-01-02 09:20:24",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Iranian TV reports that two bridges in northwestern Iran were destroyed in U.S.-Israeli airstrikes."
+    },
+    {
+      "id": "5315214",
+      "time": "2027-01-02 09:19:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以外長拉皮德稱美以打擊伊朗旨在阻止其擁核】當地時間2日凌晨，以色列外交部長拉皮德發表宣告說，美國和以色列當天對伊朗發動打擊，旨在阻止伊朗獲得核武器和非常規武器。拉皮德說，外交努力因伊朗政權拒絕妥協而失敗，此次行動目標集中且明確。拉皮德還表示，以色列不尋求將此次行動擴大到其他戰線，但將對任何挑釁作出有力回應。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d3fb-169b-7772-a64d-f7651477e2e6",
+      "time": "2027-01-02 09:19:37",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "Brent"
+      ],
+      "text": "Israeli military radio reports that Israeli security services are working to confirm the outcome of an assassination operation targeting senior Iranian figures."
+    },
+    {
+      "id": "5315206",
+      "time": "2027-01-02 09:19:31",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【報道：美以打擊目標鎖定擁有核與導彈設施的伊朗省份】據報道，美以實施的大規模空襲包含對伊朗伊斯法罕省的打擊。該省是伊朗彈道導彈生產與核專案的核心樞紐。這座位於伊朗中部的省份坐落著納坦茲與伊斯法罕核設施，二者在此前多輪襲擊中已遭受嚴重損毀；同時還有特朗普曾提及可作為打擊目標的“鎬山”地下設施。伊斯法罕還設有至少三處大型導彈基地與生產綜合體。"
+    },
+    {
+      "id": "mkt:01a2d3fa-abe8-7772-a64d-ea102bcf7367",
+      "time": "2027-01-02 09:19:09",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Yemen's Houthi movement says it firmly supports Iran and that U.S.-Israeli attacks are doomed to fail."
+    },
+    {
+      "id": "5315201",
+      "time": "2027-01-02 09:18:34",
+      "tags": [
+        "國際"
+      ],
+      "text": "【廈門港重新整理單航次最大批次新能源汽車海運出口紀錄】1月1日晚，滾裝船“安吉吉盛”輪裝載6663輛汽車從廈門港啟程出口歐洲，其中新能源汽車達6619輛，重新整理廈門口岸單航次最大批次新能源汽車海運出口紀錄，迎來新年“開門紅”。（央視新聞）"
+    },
+    {
+      "id": "5315199",
+      "time": "2027-01-02 09:17:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海事貿易行動辦公室表示，其已知悉霍爾木茲海峽存在重大軍事活動。船員應注意電子干擾可能加劇，包括AIS及其他導航或通訊系統受到干擾。建議船隻謹慎通行，並向英國海事貿易行動辦公室報告任何可疑活動、動能活動或電子干擾。"
+    },
+    {
+      "id": "mkt:01a2d3f7-85bd-7772-a64d-e7410bc35829",
+      "time": "2027-01-02 09:15:43",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Israeli media: Iran’s retaliation causes no direct casualties or major damage in Israel】Iran fired more than 30 ballistic missiles at Israel in quick succession, The Times of Israel reported on the 2nd. No direct casualties or major damage were reported. Seventeen people suffered minor injuries after falling while rushing to shelters and were taken to hospital, the report said, citing emergency services."
+    },
+    {
+      "id": "mkt:01a2d3f6-ef83-7772-a64d-dd3b25f92323",
+      "time": "2027-01-02 09:15:05",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish"
+      ],
+      "text": "The U.S. State Department said Americans should not travel to Saudi Arabia because of the risk of drone and missile attacks by Iran and the Houthis."
+    },
+    {
+      "id": "5315181",
+      "time": "2027-01-02 09:12:35",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列紅大衛盾會表示，截至目前，除前往防護區域途中受傷的人員和出現焦慮症狀的人員外，尚未收到其他傷情報告。"
+    },
+    {
+      "id": "5315180",
+      "time": "2027-01-02 09:12:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "【飛天茅臺零售均價大漲創30天新高 習酒君品五連陽 國窖1573、青花郎重挫五糧液雙品齊跌 白酒總價創近4天新低】新浪財經“酒價內參”過去24小時收集的資料顯示，1月2日中國白酒業12大單品的終端零售均價三漲九跌，下跌酒品量能明顯佔優，整體價盤承壓下行。上漲端，飛天茅臺上漲3元至1761元，延續近期穩步走升態勢，過去五天累計攀升9元，創下30天以來新高；習酒君品上漲4元至636元，五連陽累計攀升21元，再度重新整理月最高紀錄；水晶劍南春小漲1元至403元，昨日小幅回落後再度反彈。下跌端，國窖1573大跌7元至865元，為今日數值跌幅最大單品，前期三連陽積累的漲幅進一步回吐；青花郎下跌6元至664元，三連漲後持續回撥且幅度擴大；洋河夢之藍M6+下跌4元至587元，失守590元關口；五糧液普五八代下跌3元至781元，三連陰累計下挫11元，前期兩連長陽漲幅損失殆盡；五糧液1618下跌3元至812元，近期走勢反覆，今日繼續向下調整，逼近30天最低點；精品茅臺下跌2元至2378元，昨日短暫反彈後再度回落，仍較i茅臺平臺定價2359元高出19元；茅臺1935下跌2元至677元，近期平穩走勢鬆動；古井貢古20下跌2元至508元，昨日反彈後再度轉跌；青花汾20小跌1元至376元，連續兩日小幅回落。\n\n今日白酒業12大單品的終端零售總價連續第二日下跌，跌幅較昨日明顯擴大，創下近4天以來新低。如果12大單品各取一瓶整體打包售賣，今日總售價為10448元，較昨日下跌22元。"
+    },
+    {
+      "id": "5315179",
+      "time": "2027-01-02 09:11:53",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國海事貿易行動辦公室表示，已注意到霍爾木茲海峽出現重大軍事活動。"
+    },
+    {
+      "id": "5315176",
+      "time": "2027-01-02 09:11:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "【候任眾議院情報委員會主席：機密資訊不支援對伊朗的打擊行動】候任眾議院情報委員會主席稱，機密情報並不支援今晚的打擊行動眾議院情報委員會候任主席吉姆·海姆斯議員發表宣告表示：“我已經看過有關伊朗報復威脅的機密分析，對於局勢升級這一切實風險，我深感擔憂。”這位康涅狄格州議員補充道：“儘管總統的說法前後矛盾，但我並未看到任何能夠證明存在迫在眉睫威脅、足以支撐本次行動的依據。”海姆斯稱：“在我看來，我們顯然正進一步深陷特朗普當初承諾要避免的無休止戰爭。下週，面對這位無視法律、恣意妄為的總統，國會將收回憲法賦予我們的權力。”"
+    },
+    {
+      "id": "5315173",
+      "time": "2027-01-02 09:11:15",
+      "tags": [
+        "公司"
+      ],
+      "text": "【長三角鐵路今日預計傳送248萬人次，計劃增開旅客列車137列】從中國鐵路上海局集團有限公司（以下簡稱“上鐵集團”）獲悉，2027年元旦假期首日（1月1日），長三角鐵路傳送旅客367.9萬人次，整體平穩有序。2日，長三角鐵路預計傳送旅客248萬人次，在啟用高峰線執行圖的基礎上，精準靈活加大對重點時段和熱門方向的運力投放，計劃增開旅客列車137列，組織動車組列車重聯283列、加掛車輛29列，全力滿足旅客出行需要。"
+    },
+    {
+      "id": "5315166",
+      "time": "2027-01-02 09:10:08",
+      "tags": [
+        "其他"
+      ],
+      "text": "【青海海南州興海縣4.2級地震 暫未接到人員傷亡報告】據中國地震臺網正式測定，1月2日5時47分，青海省海南藏族自治州興海縣發生4.2級地震，震源深度10公里，震中位於北緯35.35度、東經99.51度。記者從興海縣減災委員會獲悉，地震發生後，當地應急、交通、通訊、電力、住建、教育等部門對學校、住房、道路、工貿、礦山等開展排查。目前，興海縣供水、供電、道路交通、通訊網路等執行正常，未接到人員傷亡報告，社會秩序平穩。（央視）"
+    },
+    {
+      "id": "mkt:01a2d3f0-787f-7772-a64d-d6bccd383d1e",
+      "time": "2027-01-02 09:08:01",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【CNN: U.S. used large bombs, including MOAB, in strikes on Iran】A U.S. official told CNN that B-1 bombers took part in strikes on Iranian targets as part of the ongoing joint U.S.-Israeli operation, carrying large bombs including the MOAB. CNN later clarified that a U.S. C-130 transport aircraft dropped the MOAB; B-1s also participated, dropping other large bombs. The targets hit by the B-1s are unclear. This was the first use of B-1 bombers by the U.S. military since the Iran conflict began and the second time President Donald Trump has ordered a MOAB strike; he authorized one during his first term."
+    },
+    {
+      "id": "5315159",
+      "time": "2027-01-02 09:07:54",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列外長表示，以色列不尋求將此次行動擴大到其他戰線，但將對任何挑釁作出強力回應。"
+    },
+    {
+      "id": "5315158",
+      "time": "2027-01-02 09:07:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國收集了有關伊朗化學武器專案的情報。"
+    },
+    {
+      "id": "5315153",
+      "time": "2027-01-02 09:05:54",
+      "tags": [
+        "行業"
+      ],
+      "text": "【兩部門督導車企規範賬期 助力供應商及時回款】針對汽車企業存在的賬期過長、變相拖欠供應商賬款等問題，最近，工業和資訊化部、市場監管總局聯合開展了汽車行業最佳化賬期督導調研行動，督促解決拖欠賬款問題，破解企業回款難題。日前，記者隨同兩部門的督導調研組，先後來到廣東深圳及上海兩地。在調研現場記者看到，調研組隨機抽取每家企業集團10家左右供應商，其中中小企業比例不少於50%。每家被抽供應商再抽取不少於10筆付款情況。所有資料抽取完畢後，調研組展開了合同、訂單、到貨驗收單、發票、付款憑證等核查工作，並逐筆計算起算日至實際付款日的天數。專家表示，這次督導調研將重點核實企業賬款支付制度是否建立並有效執行、賬期起算時間和結算方式是否規範、中小企業賬款是否按時支付。中關村聯創動力電池產業創新聯盟副秘書長尹豔萍表示，與去年同期情況相比較，應付賬款週轉天數逐步下降，現金支付比例也在提高，商票、供應鏈票據使用規模有所壓降，行業賬期整體呈向好改善態勢。下一步，兩部門還將持續督促汽車、動力電池企業規範供應商賬款支付行為，促進產業健康發展。（工信微報）"
+    },
+    {
+      "id": "5315145",
+      "time": "2027-01-02 09:05:01",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【美媒：特朗普新年前夜已決定襲擊伊朗，同日放出“煙霧彈”】據美國有線電視新聞網報道，三名知情人士稱，美國總統特朗普當地時間2026年12月31日晚已決定重啟對伊朗大規模軍事打擊，並於2027年1月1日向軍方下達了最終指令。值得注意的是，特朗普12月31日當晚在佛羅里達州海湖莊園參加跨年派對時還對媒體說：“如果我準備採取行動，我是不會提前告訴你們的……目前沒有什麼迫在眉睫的行動……”報道還提到，特朗普12月30日晚在佛羅里達州會見多位國家安全高階顧問，並在1月1日襲擊開始前幾個小時再次會見了他的團隊。（環球網）"
+    },
+    {
+      "id": "5315134",
+      "time": "2027-01-02 09:03:44",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【美提醒公民“切勿前往”沙特、卡達和阿聯酋】美國國務院1月1日在美國與以色列再次對伊朗發動打擊後升級旅行警告，建議美國公民不要前往沙烏地阿拉伯、卡達和阿聯酋。據美國媒體報道，針對這三個國家的旅行建議當天均被上調至最高的第4級，即“切勿前往”。（新華社）"
+    },
+    {
+      "id": "mkt:01a2d3ec-7459-7772-a64d-cf5fca7c28b7",
+      "time": "2027-01-02 09:03:38",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【U.S. warns citizens not to travel to Saudi Arabia, Qatar and UAE】The U.S. State Department raised travel advisories for Saudi Arabia, Qatar and the UAE to its highest Level 4, “Do Not Travel,” on Jan. 1 after renewed U.S.-Israeli strikes on Iran."
+    },
+    {
+      "id": "5315129",
+      "time": "2027-01-02 09:03:33",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國對巴林釋出“請勿前往”旅行警告。"
+    },
+    {
+      "id": "mkt:01a2d3ea-adbb-7772-a64d-c265449e1863",
+      "time": "2027-01-02 09:01:41",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bearish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Israel has no intention of expanding the military operation to other fronts but will respond forcefully to any provocation, the foreign minister said."
+    },
+    {
+      "id": "5315119",
+      "time": "2027-01-02 09:01:18",
+      "tags": [
+        "其他"
+      ],
+      "text": "特拉維夫警方表示，當地警察與拆彈小組正在轄區內多處彈藥殘骸墜落地點開展處置工作，並稱暫未接到人員傷亡報告。"
+    },
+    {
+      "id": "mkt:01a2d3ea-3c75-7772-a64d-b9cc565258a7",
+      "time": "2027-01-02 09:01:12",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "CNN, citing a U.S. official, reported that B-1 bombers took part in airstrikes on Iran, dropping several large bombs, including a Massive Ordnance Air Blast (MOAB)."
+    },
+    {
+      "id": "5315118",
+      "time": "2027-01-02 09:00:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "【我國中東部多地晴朗乾燥 氣溫將陸續回升】元旦假期後兩日（1月2日至3日），中東部大部地區多晴朗乾燥天氣，西南等地雨雪頻繁。隨著寒潮影響收尾，各地將陸續迎來升溫，但氣溫仍總體維持在較常年同期偏低的狀態，公眾需注意防寒。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d3e8-d9aa-7772-a64d-b152a8445ab7",
+      "time": "2027-01-02 08:59:42",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "The Israeli military says it has detected missiles launched from Iran toward Israeli territory for the fifth time."
+    },
+    {
+      "id": "mkt:01a2d3e8-bdd4-7772-a64d-ad2f7e1475ec",
+      "time": "2027-01-02 08:59:35",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Iran fires more than 30 ballistic missiles at Israel】Israel’s Home Front Command said early Jan. 2 that residents in areas under alert could leave shelters but should remain nearby, after air-raid sirens sounded for more than an hour following an Iranian missile launch. The Times of Israel, citing an Israeli military source, reported that Iran fired more than 30 ballistic missiles at Israel in quick succession. No direct casualties or significant damage have been reported."
+    },
+    {
+      "id": "5315117",
+      "time": "2027-01-02 08:59:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍表示，已發現伊朗發動新一輪彈道導彈襲擊，目標為以色列中部。"
+    },
+    {
+      "id": "5315110",
+      "time": "2027-01-02 08:58:12",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【伊朗向以色列發射超30枚彈道導彈】1月2日凌晨，以色列國防軍後方司令部表示，在伊朗發射彈道導彈導致防空警報連續響起一個多小時後，此前拉響警報地區的民眾現已獲准離開防空洞，但仍須留在防空洞附近。據《以色列時報》援引以軍方訊息報道，伊朗本輪以較短間隔向以色列發射了30枚以上彈道導彈。目前尚無導彈襲擊造成直接人員傷亡或重大損失的報告。 （央視）"
+    },
+    {
+      "id": "5315106",
+      "time": "2027-01-02 08:57:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "【義大利加入呼籲，反對伊朗局勢進一步升級】義大利副總理與沙特、英國一道，呼籲美國和以色列停止在伊朗的進一步升級行動。安東尼奧·塔亞尼在X平臺發文稱，義大利駐德黑蘭大使館聽到劇烈爆炸聲，但使館外交人員和工作人員均平安無事。塔亞尼表示，他將呼籲各方避免地區局勢繼續升級。"
+    },
+    {
+      "id": "5315100",
+      "time": "2027-01-02 08:57:11",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克人民動員組織稱，對其多處設施的襲擊造成人員死亡。"
+    },
+    {
+      "id": "5315098",
+      "time": "2027-01-02 08:56:57",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【報道：以色列依靠三層防禦體系攔截來襲導彈】據報道，以色列部署多套防空系統，用來攔截各類襲擊目標，包括飛出大氣層的彈道導彈、低空飛行的巡航導彈以及火箭彈。\n\n備受關注的“鐵穹”效能突出，是以色列導彈防禦體系的底層防線，主要用來攔截火箭彈、炮彈這類短程戰場武器。\n\n其上一層防禦系統為“大衛投石索”，用於應對短程與中程威脅。\n\n該系統由以色列拉斐爾先進防務系統公司與美國軍工巨頭雷神公司聯合研發。戰略與國際研究中心的導彈威脅專案資料顯示，它搭載“眩暈”和“天空攔截者”動能直接殺傷攔截彈，最遠可打擊186英里外的目標。\n\n“大衛投石索”之上，是以色列與美國聯合開發的“箭-2”和“箭-3”系統。\n\n戰略與國際研究中心資料稱，“箭-2”依靠破片戰鬥部，在來襲彈道導彈的末段、也就是其俯衝飛向目標時，於高層大氣中將其摧毀。\n\n導彈防禦倡導聯盟的資料顯示，“箭-2”射程56英里，最大攔截高度32英里；該機構稱，它是以色列原先承擔同類任務的美國“愛國者”防空系統的升級版本。\n\n而“箭-3”採用直接碰撞殺傷技術，可以在來襲彈道導彈重返大氣層、飛向目標之前，於太空實施攔截。\n\n在此前和伊朗的對抗中，包括“薩德”（末段高空區域防禦系統）以及部署在該地區宙斯盾導彈驅逐艦上的美國海軍SM-3攔截彈在內的美軍反導系統，據信曾參與對以色列的防禦支援。"
+    },
+    {
+      "id": "mkt:01a2d3e6-512e-7772-a64d-a789184ce4cc",
+      "time": "2027-01-02 08:56:55",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Iran's Fars news agency reports explosions heard again in the UAE."
+    },
+    {
+      "id": "mkt:01a2d3e4-ded6-7772-a64d-9931185ac201",
+      "time": "2027-01-02 08:55:21",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "Emerging Markets",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Market news: The UAE says it has detected a missile threat."
+    },
+    {
+      "id": "5315086",
+      "time": "2027-01-02 08:54:31",
+      "tags": [
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "阿聯酋防空系統探測到導彈威脅。"
+    },
+    {
+      "id": "5315085",
+      "time": "2027-01-02 08:54:22",
+      "tags": [
+        "其他"
+      ],
+      "text": "上海市氣象臺2027年01月02日08時50分解除上海市低溫黃色預警訊號：本市低溫黃色預警訊號解除。"
+    },
+    {
+      "id": "5315083",
+      "time": "2027-01-02 08:53:51",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【我駐伊朗大使館釋出特別提醒】當地時間1月2日，伊朗再次遭受軍事打擊，伊當地安全形勢極為嚴峻複雜。 中國駐伊朗使領館特別提醒在伊中國公民密切關注形勢發展，保持鎮定，提高警惕，加強安全防範，立即做好緊急避險，切勿前往敏感地點和人員密集場所。如遇緊急情況，請及時向當地警方報警，並與駐伊朗使領館聯絡。"
+    },
+    {
+      "id": "mkt:01a2d3e3-69a4-7772-a64d-923372a7ecd4",
+      "time": "2027-01-02 08:53:45",
+      "tags": [
+        "MKT News",
+        "Market Regions"
+      ],
+      "text": "Iraq’s Popular Mobilization Forces said four of its sites in the country were attacked on Saturday, with casualties reported."
+    },
+    {
+      "id": "5315080",
+      "time": "2027-01-02 08:53:27",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "伊拉克什葉派人民動員力量發表宣告稱，週六其位於伊拉克的四座設施遭到襲擊，有人員傷亡報告。"
+    },
+    {
+      "id": "5315065",
+      "time": "2027-01-02 08:51:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國防部長赫格塞思1日說，根據美國總統特朗普的命令，美軍對伊朗伊斯蘭革命衛隊實施精確導彈、空中及無人機打擊。 赫格塞思援引所謂“情報”指責伊朗從事“恐怖活動”，包括刺殺陰謀、在美國城市使用化學武器、襲擊霍爾木茲海峽、重新推進核計劃，以及協調恐怖襲擊以殺害美國人。（新華社）"
+    },
+    {
+      "id": "5315064",
+      "time": "2027-01-02 08:51:34",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【美國首次在伊朗衝突中使用B-1轟炸機】據報道，一名美國官員表示，美軍B-1轟炸機攜帶包括所謂的“炸彈之母”（MOAB）在內的大型炸彈，參與了針對伊朗目標的打擊行動。這是美國與以色列持續開展聯合軍事行動的一部分。不過，媒體表示，投下“炸彈之母”（MOAB）的是美軍C-130運輸機。B-1轟炸機也參與了此次打擊行動，並投放了其他“大型炸彈”。目前尚不清楚B-1轟炸機具體打擊了哪些目標，但這是本輪伊朗衝突爆發以來，美軍首次動用B-1轟炸機。這也是特朗普擔任總統期間第二次下令使用MOAB。此前，他在第一個總統任期內也曾下令動用這種炸彈。"
+    },
+    {
+      "id": "mkt:01a2d3e0-cf01-7772-a64d-8f702f2841bd",
+      "time": "2027-01-02 08:50:55",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Iran launches 'Operation Fateh al-Mobin,' says first wave of missile and drone strikes targets U.S. and Israel】Iran's Islamic Revolutionary Guard Corps said it had launched Operation Fateh al-Mobin, with a first wave of large-scale missile and drone strikes targeting U.S. and Israeli targets. The IRGC said earlier U.S. and Israeli attacks on multiple sites in Iran had failed to achieve their objectives, and that Iran would decide when and how the war ends. Further details of the counterattack will be released later."
+    },
+    {
+      "id": "5315060",
+      "time": "2027-01-02 08:50:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗宣佈啟動“明確勝利”行動，首輪對美以目標發動導彈和無人機打擊】伊朗伊斯蘭革命衛隊發表宣告稱，美以此前對伊朗發動大規模軍事襲擊，攻擊了伊朗境內多個地點，但未能實現其目標。革命衛隊表示，已啟動“明確勝利”行動（Operation Fateh al-Mobin），首輪行動中正對美以目標實施大規模導彈和無人機打擊，並稱將讓襲擊者付出沉重代價。宣告還表示，戰爭的結束時間和方式將由伊朗決定，後續將公佈此次反擊行動的更多細節。"
+    },
+    {
+      "id": "mkt:01a2d3de-9e30-7772-a64d-86fd2c609f5b",
+      "time": "2027-01-02 08:48:31",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "CENTCOM: Military operations are ongoing. The U.S. military urges Iranian civilians to take appropriate protective measures, stay indoors and keep away from the Islamic Revolutionary Guard Corps."
+    },
+    {
+      "id": "mkt:01a2d3de-9167-7772-a64d-783e657b146d",
+      "time": "2027-01-02 08:48:28",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "CENTCOM: U.S. Central Command has launched major combat operations against Iran’s Islamic Revolutionary Guard Corps."
+    },
+    {
+      "id": "5315055",
+      "time": "2027-01-02 08:48:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國中央司令部表示，在總司令的指示下，美國中央司令部已對伊朗伊斯蘭革命衛隊發起大規模作戰行動。行動仍在進行中。伊朗平民應留在室內並遠離伊斯蘭革命衛隊，採取適當防範措施。"
+    },
+    {
+      "id": "5315052",
+      "time": "2027-01-02 08:47:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "【世界首座超2000米雙層懸索橋獅子洋大橋正式開啟主纜架設】今天（1月2日），獅子洋通道的關鍵控制性工程獅子洋大橋開始進行主纜架設。獅子洋大橋是世界首座超2000米雙層懸索橋，主纜堪稱大橋的“空中脊樑”，單根直徑達1.5米，為世界最大直徑主纜，可承受25萬噸拉力，扛起整座大橋重量。專案選用2060兆帕鋅鋁合金鍍層超強鋼絲，抵禦珠江口高溫、高溼、高鹽霧及颱風的複雜海洋環境，主纜架設預計持續7個月。獅子洋通道建成後，將進一步完善粵港澳大灣區路網布局，拉近珠江東西兩岸時空距離，助力大灣區交通一體化，推動區域高質量融合發展。（央視新聞）"
+    },
+    {
+      "id": "5315048",
+      "time": "2027-01-02 08:47:27",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【以媒：特朗普與以色列新總理去年12月會晤時已商定對伊朗發動新一輪軍事行動】據《以色列時報》當地時間1月1日援引以色列訊息人士稱，當前正在進行的美以聯合對伊朗大規模軍事行動，是美國總統特朗普與以色列總理艾森科特在海湖莊園會晤時商定的。訊息人士還稱，有關此次軍事行動的討論，在新一屆以色列政府就職前的兩週內便已開始。報道說，特朗普與艾森科特於2026年12月22日在海湖莊園舉行會晤，雙方當時就發動此次軍事行動達成一致，並決定由以色列國家安全顧問尼贊·阿隆率領的團隊負責制定此次行動的戰略方案。（環球網）"
+    },
+    {
+      "id": "mkt:01a2d3dd-97c5-7772-a64d-75b76185eaa8",
+      "time": "2027-01-02 08:47:23",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bearish",
+        "Brent"
+      ],
+      "text": "【U.S. has not struck Iranian energy infrastructure to avoid further escalation, media report says】The U.S. avoided targeting Iranian energy infrastructure in airstrikes over concerns about further escalation, instead targeting sites linked to biological and chemical programs, CNN reported, citing a person familiar with the matter."
+    },
+    {
+      "id": "5315038",
+      "time": "2027-01-02 08:45:55",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【訊息人士：伊朗能源設施未被列為打擊目標】一名知情人士透露，美國在本次打擊伊朗的行動中沒有將能源基礎設施作為目標，美方擔憂此舉會造成衝突進一步升級。該訊息人士表示，美方的打擊目標轉向生物與化學相關設施。此前一名美國官員告訴媒體，目標包括疑似化學武器設施、核地點，以及和伊朗導彈、無人機專案相關的場所，其中包含發射設施和儲存區域。預計打擊行動將持續數日。"
+    },
+    {
+      "id": "mkt:01a2d3dc-04c6-7772-a64d-6d86147d013a",
+      "time": "2027-01-02 08:45:41",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "WTI"
+      ],
+      "text": "【Israeli military chief orders major troop buildup for potential multi-front conflict】The Israeli military said Chief of Staff Eyal Zamir ordered a major troop buildup early on the 2nd, preparing for potential multi-front scenarios involving both defensive and offensive operations as part of the joint military campaign against Iran, dubbed “True Alliance.” The military said it has plans to counter any threat and will continue reinforcing forces as needed. The air force and navy will also receive major reinforcements, with their firepower enhanced. കൂടുതല്"
+    },
+    {
+      "id": "5315029",
+      "time": "2027-01-02 08:44:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國將對阿曼的旅行警告級別提升至4級，理由是伊朗衝突。"
+    },
+    {
+      "id": "5315023",
+      "time": "2027-01-02 08:43:57",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【以軍大規模增兵】當地時間1月2日凌晨，以色列國防軍發表宣告說，作為對伊朗“真正同盟”聯合軍事行動的一部分，以軍總參謀長扎米爾已下令大規模增派兵力，為防禦和進攻兩方面的多種潛在多戰線局勢做好準備。宣告說，以軍已備有多項多戰線作戰方案，應對針對以色列的任何威脅，並將根據局勢繼續增兵。以色列空軍和以色列海軍也將獲得大規模增援，全部火力能力同步加強。 宣告表示，以軍將繼續開展持續局勢評估，必要時將部署更多增援力量。（央視新聞）"
+    },
+    {
+      "id": "mkt:01a2d3da-0edb-7772-a64d-630aa312f661",
+      "time": "2027-01-02 08:43:32",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "The U.S. Embassy in Muscat said Americans should not travel to Oman because of the risk of armed conflict and terrorism."
+    },
+    {
+      "id": "mkt:01a2d3d9-fe36-7772-a64d-5e41f351c1d2",
+      "time": "2027-01-02 08:43:28",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Iranian media report that the deputy governor of Isfahan province said the United States and Israel attacked multiple sites in the province."
+    },
+    {
+      "id": "mkt:01a2d3d9-7844-7772-a64d-519a44aee87d",
+      "time": "2027-01-02 08:42:54",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "Brent"
+      ],
+      "text": "An Israeli military official said this month's operation to assassinate Hezbollah's chief of staff was part of preparations for an attack on Iran."
+    },
+    {
+      "id": "5315017",
+      "time": "2027-01-02 08:42:50",
+      "tags": [
+        "國際"
+      ],
+      "text": "一名以色列軍方官員表示，本月針對真主黨參謀長的暗殺行動是為襲擊伊朗所做的準備的一部分。"
+    },
+    {
+      "id": "mkt:01a2d3d9-6351-7772-a64d-4b7f7e2eba67",
+      "time": "2027-01-02 08:42:48",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "An Israeli military official said Hezbollah would pay a heavy price if it attacks Israel, and that Israel is committed to upholding the ceasefire agreement with Lebanon."
+    },
+    {
+      "id": "mkt:01a2d3d9-4b6d-7772-a64d-411d6fa259a6",
+      "time": "2027-01-02 08:42:42",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Hegseth: U.S. forces strike Iran’s Revolutionary Guard on Trump’s orders, warn of forceful response to threats against U.S.】U.S. Defense Secretary Hegseth said U.S. forces carried out precision missile, air and drone strikes against Iran’s Islamic Revolutionary Guard Corps tonight on President Trump’s orders. Citing recent intelligence, he said Iran’s terrorist activities include assassination plots, attempts to use chemical weapons in U.S. cities, attacks on the Strait of Hormuz, efforts to revive its nuclear program and coordinated attacks intended to kill Americans. Any threat to Americans, he said, will be met with overwhelming force."
+    },
+    {
+      "id": "5315010",
+      "time": "2027-01-02 08:42:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "一名以色列軍方官員表示，如果真主黨襲擊以色列，將付出沉重代價，以色列致力於遵守與黎巴嫩的停火協議。"
+    },
+    {
+      "id": "5315008",
+      "time": "2027-01-02 08:40:49",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗對以色列發動了新一輪導彈襲擊。"
+    },
+    {
+      "id": "mkt:01a2d3d7-333d-7772-a64d-3f0130474cb8",
+      "time": "2027-01-02 08:40:25",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "Iran's National Security Council: Iran is not seeking war but is prepared for this moment."
+    },
+    {
+      "id": "mkt:01a2d3d6-e22f-7772-a64d-33e3f3278b46",
+      "time": "2027-01-02 08:40:04",
+      "tags": [
+        "MKT News",
+        "Important",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Iran’s National Security Council: We will wage a cross-border war against the enemy."
+    },
+    {
+      "id": "5315007",
+      "time": "2027-01-02 08:39:11",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "伊拉克稱，人民動員部隊位於綠區的總部遭到襲擊。"
+    },
+    {
+      "id": "5315006",
+      "time": "2027-01-02 08:39:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "【民主黨沃倫抨擊特朗普襲擊伊朗】美國參議員沃倫：2027年首日，特朗普再度對伊朗實施非法打擊。特朗普不斷在全球各地升級衝突，一次次背叛美國民眾，將我們置於危險之中，推高物價。美國民眾的態度十分明確：不再要無休止的戰爭。國會將採取行動，終結這些戰事。"
+    },
+    {
+      "id": "mkt:01a2d3d4-48ac-7772-a64d-2fd45151286d",
+      "time": "2027-01-02 08:37:14",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Israel Defense Forces Chief of General Staff Lt. Gen. Eyal Zamir ordered a large-scale troop buildup as part of preparations for a range of defensive and offensive scenarios across multiple theaters."
+    },
+    {
+      "id": "mkt:01a2d3d4-3008-7772-a64d-2509b98e8983",
+      "time": "2027-01-02 08:37:08",
+      "tags": [
+        "MKT News",
+        "Important",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent"
+      ],
+      "text": "The Israel Defense Forces said it is raising Northern Command readiness and deploying large numbers of additional troops to strengthen defenses."
+    },
+    {
+      "id": "5315005",
+      "time": "2027-01-02 08:37:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國防部長赫格塞思：根據總統命令，美軍對伊朗伊斯蘭革命衛隊實施了精確導彈、空中和無人機打擊。"
+    },
+    {
+      "id": "mkt:01a2d3d4-08fe-7772-a64d-1bcf9723ab4f",
+      "time": "2027-01-02 08:36:57",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Hegseth: At the president’s direction, U.S. forces carried out precision missile, air and drone strikes against Iran’s Islamic Revolutionary Guard Corps."
+    },
+    {
+      "id": "5315004",
+      "time": "2027-01-02 08:35:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍：已做好準備，制定了多種多戰區作戰計劃，以應對針對以色列國的任何威脅。以色列國防軍已做好應對多種多戰區防禦和進攻情景的準備，並將繼續據此增派部隊。"
+    },
+    {
+      "id": "mkt:01a2d3d2-ad2f-7772-a64d-165df9d9282a",
+      "time": "2027-01-02 08:35:28",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Jordan is responding to missiles entering its airspace, state TV reports."
+    },
+    {
+      "id": "5315003",
+      "time": "2027-01-02 08:35:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "約旦國家電視臺：約旦正在對進入其領空的導彈做出回應。"
+    },
+    {
+      "id": "5315002",
+      "time": "2027-01-02 08:35:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍：總參謀長艾亞勒·扎米爾上將下令大規模增兵，作為針對多種不同多戰區防禦和進攻情景進行部署和備戰的一部分。"
+    },
+    {
+      "id": "mkt:01a2d3d2-60ba-7772-a64d-080e1c7f3903",
+      "time": "2027-01-02 08:35:09",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD",
+        "DXY"
+      ],
+      "text": "【U.S.-Israeli strikes on Iran's Mashhad kill 2】U.S.-Israeli strikes on Mashhad killed two people and injured 20 early on the 2nd local time. Cleanup is underway, with people still trapped under rubble. Strikes hit multiple Iranian provinces, including areas around Mashhad and Tehran. Lorestan's deputy governor said two sites in Khorramabad and Borujerd were also hit."
+    },
+    {
+      "id": "5315001",
+      "time": "2027-01-02 08:35:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍：正在提高北部司令部的戰備水平，並增派大量部隊加強防禦。"
+    },
+    {
+      "id": "mkt:01a2d3d2-155b-7772-a64d-0100d491fc4a",
+      "time": "2027-01-02 08:34:49",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "【Israel orders nationwide school and workplace shutdown】Israel’s military said it would tighten Home Front Command restrictions nationwide from 1 a.m. on April 2 until 8 p.m. on April 3. Education and social activities will be suspended, gatherings banned and workplaces closed except in essential sectors."
+    },
+    {
+      "id": "5315000",
+      "time": "2027-01-02 08:34:19",
+      "tags": [
+        "其他"
+      ],
+      "text": "德黑蘭西部傳出爆炸聲。"
+    },
+    {
+      "id": "5314999",
+      "time": "2027-01-02 08:34:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "據以色列媒體，對伊朗的首輪打擊針對穆傑塔巴·哈梅內伊及40多名高階指揮官，實施了一系列暗殺行動。"
+    },
+    {
+      "id": "mkt:01a2d3d1-0e13-7772-a64c-fb1f48b5de81",
+      "time": "2027-01-02 08:33:42",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Iraq’s top military commander said four areas in the country were attacked on Saturday."
+    },
+    {
+      "id": "5314998",
+      "time": "2027-01-02 08:33:27",
+      "tags": [
+        "其他"
+      ],
+      "text": "伊拉克最高軍事指揮官表示，伊拉克四個地區週六遭到襲擊。"
+    },
+    {
+      "id": "mkt:01a2d3cf-f45a-7772-a64c-f4fe46f781ae",
+      "time": "2027-01-02 08:32:30",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "【CNN: Airstrikes hit homes of several senior Iranian officials and Supreme Leader’s underground bunker in Mashhad】Two senior Iranian officials and an Islamic Revolutionary Guard Corps member told CNN that airstrikes on Tehran hit residences belonging to First Vice President Mohammad Reza Aref, parliament speaker Mohammad Bagher Ghalibaf, Justice Minister Gholam-Hossein Mohseni-Ejei and Interior Minister Eskandar Momeni. The three sources also said the Supreme Leader’s underground bunker in Mashhad was struck while IRGC Commander-in-Chief Ahmad Vahidi was with him."
+    },
+    {
+      "id": "5314997",
+      "time": "2027-01-02 08:30:58",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【伊朗最高國家安全委員會：誓言對敵人（美以）發動跨境戰爭】據伊朗伊斯蘭共和國廣播電視臺2日報道，伊朗最高國家安全委員會秘書處當天發表宣告說，伊朗無意尋求戰爭，一直努力透過和平途徑維護伊朗人民的權利，但同時已為應對美以再次發動襲擊做好準備。宣告說，伊朗武裝力量將給美國、以色列及其支持者一個“歷史性的、難以忘記的教訓”，並將在抵抗力量的支援下對敵人展開跨境作戰。宣告指出，伊朗最高國家安全委員會此前已批准國家執行管理相關安排，並獲得最高領袖認可。伊朗政府及有關機構已做好準備，國家管理和公共服務不會受到影響。宣告還呼籲伊朗民眾保持團結，挫敗敵方圖謀。"
+    },
+    {
+      "id": "5314996",
+      "time": "2027-01-02 08:30:38",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "一名美國官員表示，美國在伊朗的行動仍處於非常早期的階段。"
+    },
+    {
+      "id": "5314995",
+      "time": "2027-01-02 08:30:20",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列軍方官員：以色列已做好應對長期、多線作戰的準備。"
+    },
+    {
+      "id": "5314994",
+      "time": "2027-01-02 08:30:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美以空襲伊朗致2死20傷】當地時間1月2日凌晨，美以襲擊伊朗第二大城市馬什哈德造成2人死亡，20人受傷。襲擊現場清理工作正在進行，仍然有人員被困在廢墟下。除馬什哈德、德黑蘭等地外，伊朗多個省份均遭到襲擊。（央視）"
+    },
+    {
+      "id": "5314993",
+      "time": "2027-01-02 08:28:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙特民防部門表示，阿爾哈吉的危險已經過去。"
+    },
+    {
+      "id": "5314992",
+      "time": "2027-01-02 08:28:25",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "訊息人士稱，伊朗最高領袖是伊朗遭襲事件中的目標之一，目前下落不明。"
+    },
+    {
+      "id": "5314991",
+      "time": "2027-01-02 08:27:35",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "伊拉克領空關閉。（新華社）"
+    },
+    {
+      "id": "5314990",
+      "time": "2027-01-02 08:25:38",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列軍方表示，第四次發現從伊朗向以色列領土發射的導彈。"
+    },
+    {
+      "id": "5314989",
+      "time": "2027-01-02 08:24:13",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【中國海誠南寧公司簽署日本沖繩YUGAFU糖廠EPS專案合同】中國海誠南寧公司與日本三井物產專案解決方案株式會社簽署沖繩YUGAFU糖廠EPS專案合同。該專案為日本沖繩YUGAFU糖廠新建工程，採用EPS合作模式，由南寧公司承擔專案的設計、採購供貨、技術服務及合同約定的其他相關工作。"
+    },
+    {
+      "id": "5314988",
+      "time": "2027-01-02 08:23:09",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【伊朗：美以針對德黑蘭的空襲目標為伊朗高層領導人】兩名伊朗高階官員以及一名伊斯蘭革命衛隊成員稱，美國針對德黑蘭空襲的目標是部分伊朗高層領導人的住所。遭打擊的住所分別屬於第一副總統穆罕默德·禮薩·阿雷夫、議會議長穆罕默德·巴蓋爾·卡利巴夫將軍、司法部長吳拉姆·侯賽因·穆赫辛尼·埃傑伊以及內政部長埃斯坎達爾·穆梅尼。三名訊息人士表示，位於馬什哈德的最高領袖掩體同樣遭到打擊，事發時伊斯蘭革命衛隊總司令艾哈邁德·瓦希迪將軍正和最高領袖在一起。"
+    },
+    {
+      "id": "5314987",
+      "time": "2027-01-02 08:21:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特：美國認為與伊朗的外交途徑已經用盡，此次行動可能是一場“持久戰”。"
+    },
+    {
+      "id": "5314986",
+      "time": "2027-01-02 08:21:17",
+      "tags": [
+        "其他"
+      ],
+      "text": "【中國援古85兆瓦光伏電站裝置專案全部電站併網發電】中國援古巴85兆瓦光伏電站裝置專案全部電站實現併網發電，專案竣工儀式1月1日在距離古巴首都哈瓦那約84公里的阿特米薩省坎德拉里亞市舉行。（新華社）"
+    },
+    {
+      "id": "5314985",
+      "time": "2027-01-02 08:20:44",
+      "tags": [
+        "國際"
+      ],
+      "text": "【埃森科特稱美以聯合打擊伊朗旨在長期削弱其核與軍事能力】當地時間2日凌晨，以色列總理埃森科特發表電視講話說，以色列與美國不久前對伊朗發起高強度、有針對性的聯合軍事行動，旨在對伊朗的核能力與軍事能力造成長期重大打擊。（央視新聞）"
+    },
+    {
+      "id": "5314984",
+      "time": "2027-01-02 08:20:15",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗伊斯蘭共和國廣播電視臺報道，伊朗對以色列發動新一輪襲擊。"
+    },
+    {
+      "id": "5314983",
+      "time": "2027-01-02 08:19:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列總理艾森科特：最近幾周曾多次與特朗普通話。"
+    },
+    {
+      "id": "5314982",
+      "time": "2027-01-02 08:19:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "據以色列媒體：以色列遭到一輪猛烈的導彈襲擊，約有30枚導彈射向以色列。"
+    },
+    {
+      "id": "5314981",
+      "time": "2027-01-02 08:19:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國駐巴林大使館表示，由於“恐怖主義和武裝衝突”，美國人不應前往巴林。"
+    },
+    {
+      "id": "5314980",
+      "time": "2027-01-02 08:18:52",
+      "tags": [
+        "其他"
+      ],
+      "text": "【迪拜傳出巨大聲響】當地時間1月2日凌晨，阿聯酋迪拜國際機場附近傳出巨大聲響，疑似爆炸。（央視新聞）"
+    },
+    {
+      "id": "5314979",
+      "time": "2027-01-02 08:18:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國首相府1月1日晚發表宣告說，首相伯納姆當晚同美國總統特朗普通電話，敦促美方考慮所有替代方案，不要對伊朗重啟軍事行動。 （新華社）"
+    },
+    {
+      "id": "5314978",
+      "time": "2027-01-02 08:18:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱2歲兒童死於美以空襲】當地時間1月2日凌晨，伊朗醫療委員會組織負責人拉伊斯扎德表示，在當晚美國與以色列對伊朗發動的襲擊中，多名兒童受傷。其中，一名2歲的兒童死亡。此外，另有四名兒童傷勢危急。拉伊斯扎德指出，這些兒童是今晚襲擊的首批受害者，他們在針對居民住宅的打擊中死傷。（CCTV國際時訊）"
+    },
+    {
+      "id": "5314977",
+      "time": "2027-01-02 08:16:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國眾議員康納1日在社交媒體發文說，正與眾議員安傑拉·岡薩雷斯-託雷斯合作，後者將於1月3日提交針對美國總統特朗普的彈劾條款。"
+    },
+    {
+      "id": "5314976",
+      "time": "2027-01-02 08:15:59",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以軍稱軍事行動將加深破壞伊朗能源與國家基礎設施】當地時間2日，以色列軍方表示，隨著針對伊朗的軍事行動不斷推進，以軍對伊朗能源和國家基礎設施造成的破壞將進一步加深。一名以軍高階軍官表示，目前所有選項均在考慮之中。據以色列方面訊息，以色列國防軍發言人稱，以色列和美國已發起聯合行動，目標是伊朗的核計劃和非常規武器研發。（央視新聞）"
+    },
+    {
+      "id": "5314975",
+      "time": "2027-01-02 08:13:25",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【美官員稱此次對伊打擊目標包括核設施等軍事設施】當地時間1月2日，美國官員表示，美軍此次對伊朗軍事行動的預定打擊目標包括核設施、涉嫌研發化學武器的設施、無人機及導彈儲存區和發射裝置，以及其他軍事設施。（央視新聞）"
+    },
+    {
+      "id": "5314974",
+      "time": "2027-01-02 08:13:02",
+      "tags": [
+        "其他"
+      ],
+      "text": "迪拜傳出爆炸聲。"
+    },
+    {
+      "id": "5314973",
+      "time": "2027-01-02 08:12:41",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國國會民主黨領袖稱將動用一切憲法工具制約特朗普。（新華社）"
+    },
+    {
+      "id": "5314972",
+      "time": "2027-01-02 08:11:05",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列軍方表示，第三次發現從伊朗向以色列發射的導彈。"
+    },
+    {
+      "id": "5314971",
+      "time": "2027-01-02 08:10:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙烏地阿拉伯呼籲美伊停止衝突升級。"
+    },
+    {
+      "id": "5314970",
+      "time": "2027-01-02 08:10:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍釋出空襲伊朗的首批畫面記錄。"
+    },
+    {
+      "id": "5314969",
+      "time": "2027-01-02 08:08:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗民航部門宣佈，伊瑪目霍梅尼國際機場所有航班暫停運營，直至另行通知。"
+    },
+    {
+      "id": "5314968",
+      "time": "2027-01-02 08:08:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "【機構：伊朗正遭遇近乎全面斷網】網路監測組織NetBlocks表示，伊朗正遭遇近乎全面的網際網路斷網。NetBlocks在X平臺發文稱：“這項措施大機率會讓民眾基本與外界隔絕。”戰時狀態下，伊朗總檢察署釋出警告。該機構威脅，若拍攝打擊現場、被炸地點、伊朗導彈發射陣地，或是向“敵對”媒體傳播相關資訊，將被追究刑事責任。同時禁止使用星鏈，也禁止參與反伊朗活動，即便在境外開展這類活動也不例外。"
+    },
+    {
+      "id": "5314967",
+      "time": "2027-01-02 08:07:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "【多名參議員稱並不瞭解特朗普提到的“專項情報”】兩名深度參與國家安全事務的資深參議員向媒體表示，他們並不知曉總統在“真相社交”帖文中援引的、有關伊朗的解密材料。特朗普在帖文中寫道：“我呼籲國會和全世界審閱我近期剛剛解密的專項情報。看過之後，所有人都會明白，我有絕對的責任採取行動。”"
+    },
+    {
+      "id": "5314966",
+      "time": "2027-01-02 08:06:48",
+      "tags": [
+        "其他"
+      ],
+      "text": "沙烏地阿拉伯就哈爾吉地區的潛在危險發出警告。"
+    },
+    {
+      "id": "5314965",
+      "time": "2027-01-02 08:05:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "白宮辦公廳主任米勒：總統剛剛解密了情報，顯示伊朗已展開大規模行動，企圖暗殺美國公職人員。"
+    },
+    {
+      "id": "5314964",
+      "time": "2027-01-02 08:05:01",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【以色列醫院將運營轉移至防護區域】伊朗導彈來襲之際，以色列多家醫院開始將工作人員、裝置以及病患轉移至防護區域。以色列最大醫療機構克拉利特醫療服務集團及其旗下14家醫院表示，正把診療工作轉移到地下設施。"
+    },
+    {
+      "id": "5314963",
+      "time": "2027-01-02 08:01:40",
+      "tags": [
+        "國際"
+      ],
+      "text": "【舒默抨擊特朗普襲擊伊朗】紐約州參議員、參議院民主黨領袖查克·舒默：特朗普花了十個月，把美國越拖越深地拖入這場災難性的戰爭。參議院新的民主黨多數派將動用我們掌握的一切憲法手段，遏制他。這是一場災難性的戰爭，必須立即結束。再次升級了一場他本就不該發動、至今仍不知如何結束的戰爭。他出於傲慢，把美國拖入了這場戰爭——沒有戰略，沒有收場方案，還肆無忌憚地罔顧美國軍人和納稅人的利益。十個月過去了，他仍以為自己能靠轟炸擺脫這場自己一手造成的災難。"
+    },
+    {
+      "id": "5314962",
+      "time": "2027-01-02 08:00:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列警告稱，隨著伊朗戰事重燃，軍事行動將曠日持久。"
+    },
+    {
+      "id": "5314961",
+      "time": "2027-01-02 08:00:23",
+      "tags": [
+        "國際"
+      ],
+      "text": "據一位知情人士透露，沙特王儲與特朗普討論了伊朗問題，沙烏地阿拉伯“更傾向於對話與外交”。"
+    },
+    {
+      "id": "5314960",
+      "time": "2027-01-02 07:59:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱展開毀滅性果斷回擊】伊朗哈塔姆·安比亞中央司令部發言人表示，美國與以色列敵對勢力延續其一貫的侵略行徑，對伊朗境內的多處目標發動了襲擊。他們曾因誤判形勢而採取行動，卻未能從過往的教訓中吸取經驗。伊朗武裝部隊已針對此次侵略行徑展開了毀滅性且果斷的回擊，侵略者必將承擔嚴重後果。（CCTV國際時訊）"
+    },
+    {
+      "id": "5314959",
+      "time": "2027-01-02 07:58:41",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【美以襲擊伊朗將持續3至7天】美國有線電視新聞網（CNN）援引五名知情人士的話報道稱，美國和以色列此次對伊朗發動的聯合軍事行動預計將持續數天。 其中一名知情人士稱，此次行動是“大規模”恢復軍事行動。一名熟悉行動計劃的以色列訊息人士稱，此次軍事行動預計將持續3至7天。（CCTV國際時訊）"
+    },
+    {
+      "id": "5314958",
+      "time": "2027-01-02 07:58:17",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【伊朗：美國誤判了形勢】伊朗方面表示：美國繼續其過去的侵略行徑，襲擊了我們心愛的祖國伊朗境內的多個地點。他們誤判了形勢，未能從過去的錯誤中吸取教訓。伊朗強大的武裝部隊已開始對這次侵略作出強有力且決定性的回應，蒙真主恩典，侵略者將為此付出沉重代價。”"
+    },
+    {
+      "id": "5314957",
+      "time": "2027-01-02 07:57:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國駐阿聯酋大使館表示，由於武裝衝突，美國人不應前往阿聯酋旅行。"
+    },
+    {
+      "id": "5314956",
+      "time": "2027-01-02 07:56:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗有報道稱，已向被佔領土發動第三波導彈襲擊。"
+    },
+    {
+      "id": "5314955",
+      "time": "2027-01-02 07:55:53",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【數十架美軍機空襲伊朗】美國《華盛頓郵報》援引一名匿名美國官員的話報道稱，數十架美軍軍機參與了此次對伊朗的軍事行動，其中包括B-1遠端轟炸機以及美國海軍和空軍的多種型號戰鬥機。（CCTV國際時訊）"
+    },
+    {
+      "id": "5314954",
+      "time": "2027-01-02 07:53:23",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國地震臺網正式測定：01月02日07時45分在四川瀘州市瀘縣（北緯29.05度，東經105.21度）發生4.2級地震，震源深度7千米。"
+    },
+    {
+      "id": "5314953",
+      "time": "2027-01-02 07:51:59",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "市場訊息：美國在約旦的基地響起了警報。"
+    },
+    {
+      "id": "5314952",
+      "time": "2027-01-02 07:50:38",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國駐伊拉克使館拉響防空警報。 (央視新聞)"
+    },
+    {
+      "id": "5314951",
+      "time": "2027-01-02 07:50:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗稱美以襲擊招致毀滅性回應】當地時間1月2日凌晨，伊朗議會國家安全與外交政策委員會主席阿齊茲表示，“是你們點燃了這場戰火，戰火無國界。什麼時候結束由伊朗說了算，而不是你們。任何威脅都將招致立即且毀滅性的回擊，且不受任何地理限制。美國和以色列的所有有形與無形資產，現已成為打擊目標。”（CCTV國際時訊）"
+    },
+    {
+      "id": "5314950",
+      "time": "2027-01-02 07:49:04",
+      "tags": [
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "【伊拉克首都巴格達市區傳出爆炸聲】當地時間2日凌晨2時44分，伊拉克首都巴格達市區傳出爆炸聲。（央視新聞）"
+    },
+    {
+      "id": "5314949",
+      "time": "2027-01-02 07:48:37",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "一名知情人士透露，美以聯合行動涉及伊朗多個城市的多處目標，可能持續數日。"
+    },
+    {
+      "id": "5314948",
+      "time": "2027-01-02 07:47:44",
+      "tags": [
+        "公司"
+      ],
+      "text": "【2026年A股上市公司分紅回購總額達2.71萬億元，連續2年超過2.7萬億元】作為穩市的重要抓手，上市公司對投資者回報（分紅、回購等）的重視程度持續提升。據Wind統計口徑，A股上市公司2026年分紅回購總額達到2.71萬億元，連續2年超過2.7萬億元。"
+    },
+    {
+      "id": "5314947",
+      "time": "2027-01-02 07:47:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "一名參議院民主黨助手稱，紐約州參議員、參議院民主黨領袖查克·舒默，以及弗吉尼亞州參議員、參議院情報委員會資深民主黨議員馬克·沃納，二人都屬於國會“八人幫”成員，已由政府官員就美國打擊行動進行通報。"
+    },
+    {
+      "id": "5314946",
+      "time": "2027-01-02 07:46:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國地震臺網自動測定：01月02日07時45分在四川瀘州市瀘縣附近（北緯29.06度，東經105.23度）發生4.2級左右地震，最終結果以正式速報為準。"
+    },
+    {
+      "id": "5314945",
+      "time": "2027-01-02 07:44:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "敘利亞民航局局長表示，敘利亞關閉南部領空，並暫停大馬士革機場航班24小時。"
+    },
+    {
+      "id": "5314944",
+      "time": "2027-01-02 07:44:28",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：美國對伊朗的打擊行動中使用了美國 B-1 轟炸機。"
+    },
+    {
+      "id": "5314943",
+      "time": "2027-01-02 07:43:17",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列特拉維夫響起防空警報，多處傳出爆炸聲。（CCTV國際時訊）"
+    },
+    {
+      "id": "5314942",
+      "time": "2027-01-02 07:42:53",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "英國外交發展部（FCDO）：建議不要前往葉門的所有旅行，包括索科特拉島。"
+    },
+    {
+      "id": "5314941",
+      "time": "2027-01-02 07:41:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗首都德黑蘭再次傳出爆炸聲。（央視）"
+    },
+    {
+      "id": "5314940",
+      "time": "2027-01-02 07:38:45",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "即將就任眾議院議長的眾議院民主黨領袖傑弗里斯表示，眾議院民主黨人將於下週初推進具有約束力的立法，以結束伊朗戰爭。"
+    },
+    {
+      "id": "5314939",
+      "time": "2027-01-02 07:37:25",
+      "tags": [
+        "其他"
+      ],
+      "text": "捷藍航空：從卡塔赫納飛往勞德代爾堡的1784號航班在報告前起落架出現機械故障後宣佈進入緊急狀態。"
+    },
+    {
+      "id": "5314938",
+      "time": "2027-01-02 07:37:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗當局否認有關薩南達季石化廠遭襲的報道。"
+    },
+    {
+      "id": "5314937",
+      "time": "2027-01-02 07:37:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "【訊息人士：美國“八人幫”成員已收到打擊行動通報】知情訊息人士表示，美以聯合打擊伊朗的行動啟動前後，“八人幫”成員接到相關通知。“八人幫”由國會領袖以及情報委員會資深議員組成，敏感情報事務通常會徵詢該小組意見。"
+    },
+    {
+      "id": "5314936",
+      "time": "2027-01-02 07:35:47",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗有報道稱，防空系統已啟動，德黑蘭傳出爆炸聲。"
+    },
+    {
+      "id": "5314935",
+      "time": "2027-01-02 07:35:24",
+      "tags": [
+        "國際"
+      ],
+      "text": "【魯比奧在打擊伊朗前致電參議院外交關係委員會候任主席】美國務卿馬爾科·魯比奧在對伊朗發起新一輪打擊之前，致電特拉華州民主黨參議員克里斯·庫恩斯，他是參議院外交關係委員會的候任主席。這次通話被定性為通報行動情況，並非就美方行動進行磋商。"
+    },
+    {
+      "id": "5314934",
+      "time": "2027-01-02 07:34:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "一名美國民主黨參議員表示，今晚（對伊朗的）打擊行動是個糟糕的主意。"
+    },
+    {
+      "id": "5314933",
+      "time": "2027-01-02 07:34:07",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以軍稱監測到伊朗向以色列發射導彈】當地時間2日凌晨，以色列國防軍發表宣告說，以軍不久前監測到有導彈從伊朗射向以色列境內，以色列防空系統正在實施攔截。（央視新聞）"
+    },
+    {
+      "id": "5314932",
+      "time": "2027-01-02 07:33:56",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【以色列機場管理局：以領空禁止航班降落】以色列機場管理局2日凌晨稱，以色列空域當天凌晨起禁止航班降落。以色列媒體報道稱，以航空公司正從特拉維夫附近的本-古裡安機場撤離飛機。（新華社）"
+    },
+    {
+      "id": "5314931",
+      "time": "2027-01-02 07:33:16",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "一位高階官員訊息人士透露，伊朗最高領袖穆傑塔巴·哈梅內伊在伊朗東北部遭遇暗殺未遂。"
+    },
+    {
+      "id": "5314930",
+      "time": "2027-01-02 07:32:57",
+      "tags": [
+        "其他"
+      ],
+      "text": "耶路撒冷附近傳出疑似導彈攔截的爆炸聲。（央視）"
+    },
+    {
+      "id": "5314929",
+      "time": "2027-01-02 07:32:21",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【美以首輪空襲伊朗各地軍事目標】今天（1月2日），以色列國防軍發表宣告說，以色列與美國正對伊朗開展代號為“真正同盟”的聯合軍事行動。宣告說，首輪打擊瞄準伊朗各地的軍事目標，包括伊朗中部和西部的軍事指揮官、導彈發射場及防空系統。以軍稱，此次行動旨在削弱伊朗核計劃，阻撓其重建核計劃的努力，並進一步削弱伊朗政權。宣告未披露具體打擊時間、動用兵力及戰果評估。（CCTV國際時訊）"
+    },
+    {
+      "id": "5314928",
+      "time": "2027-01-02 07:31:34",
+      "tags": [
+        "其他"
+      ],
+      "text": "【長安汽車2026年交付255.39萬輛】長安汽車2026年交付255.39萬輛，海外銷量102.29萬輛，同比增長60.5%；新能源汽車銷量116.27萬輛，同比增長4.8%。"
+    },
+    {
+      "id": "5314927",
+      "time": "2027-01-02 07:30:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍：真主黨的襲擊都將遭到堅決回擊。"
+    },
+    {
+      "id": "5314926",
+      "time": "2027-01-02 07:29:53",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍：與美國方面保持密切、定期的聯絡。"
+    },
+    {
+      "id": "5314925",
+      "time": "2027-01-02 07:29:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國外交、聯邦和發展辦公室繼續建議，除必要旅行外，不要前往沙烏地阿拉伯，並建議不要前往沙烏地阿拉伯部分地區。"
+    },
+    {
+      "id": "5314924",
+      "time": "2027-01-02 07:29:03",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【美以對伊朗發動 “真正同盟”軍事行動】1月2日，以色列國防軍發表宣告說，以色列與美國正對伊朗開展代號“真正同盟”的聯合軍事行動。（CCTV國際時訊）"
+    },
+    {
+      "id": "5314923",
+      "time": "2027-01-02 07:28:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍：將採取行動，破壞伊朗重建核計劃的努力。"
+    },
+    {
+      "id": "5314922",
+      "time": "2027-01-02 07:28:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：與核計劃有關聯的（伊朗）官員在今日的襲擊中成為打擊目標。"
+    },
+    {
+      "id": "5314921",
+      "time": "2027-01-02 07:27:40",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列國防軍：已發起行動，旨在削弱伊朗核計劃。"
+    },
+    {
+      "id": "5314920",
+      "time": "2027-01-02 07:26:42",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國外交、聯邦及發展事務部目前建議，除必要旅行外，不要前往巴勒斯坦，並繼續建議不要前往巴勒斯坦部分地區。"
+    },
+    {
+      "id": "5314919",
+      "time": "2027-01-02 07:26:36",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【美媒：伊朗拒絕了美國提出的直接談判提議】新一輪衝突爆發之前，伊朗回絕了副總統JD·萬斯在12月發起的外交嘗試，美方原本希望和德黑蘭啟動直接談判，結束波斯灣戰事。萬斯是對伊朗談判的核心人物，他先後在巴基斯坦、瑞士與伊朗官員舉行兩次會晤，目標是制止針對霍爾木茲海峽油輪的襲擊。萬斯與財政部長斯科特·貝森特的辦公室在12月5日聯合致函，希望重新調整談判方向。此前特朗普政府一直對伊朗的權力架構感到不滿。"
+    },
+    {
+      "id": "5314918",
+      "time": "2027-01-02 07:26:04",
+      "tags": [
+        "國際"
+      ],
+      "text": "耶路撒冷、以色列特拉維夫等多地再度響起防空警報。（央視新聞）"
+    },
+    {
+      "id": "5314917",
+      "time": "2027-01-02 07:25:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "英國外交、聯邦和發展事務部：現在建議除非必要，否則不要前往以色列，並繼續建議不要前往以色列部分地區。"
+    },
+    {
+      "id": "5314916",
+      "time": "2027-01-02 07:24:58",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：伊朗領空關閉至1月3日。"
+    },
+    {
+      "id": "5314915",
+      "time": "2027-01-02 07:24:37",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國外交、聯邦和發展辦公室目前建議除必要旅行外不要前往約旦，並繼續建議不要前往約旦部分地區。"
+    },
+    {
+      "id": "5314914",
+      "time": "2027-01-02 07:23:37",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【伊媒：伊朗武裝部隊“向目標開火”以回應美以襲擊】伊朗伊斯蘭共和國廣播電視臺2日凌晨報道，伊朗武裝部隊已“向目標開火”，作為對美國和以色列襲擊的回應。當天早些時候，美以對伊朗境內多個目標發動軍事打擊。伊朗首都德黑蘭以及馬什哈德、伊斯法罕等多地均傳出爆炸聲。(新華社)"
+    },
+    {
+      "id": "5314913",
+      "time": "2027-01-02 07:23:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍：防禦系統正在執行，以攔截導彈威脅。"
+    },
+    {
+      "id": "5314912",
+      "time": "2027-01-02 07:22:50",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國外交、聯邦和發展辦公室目前建議，除必要旅行外，不要前往卡達。"
+    },
+    {
+      "id": "5314911",
+      "time": "2027-01-02 07:22:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍： 在精準情報的引導下，以色列空軍戰機此刻仍在持續打擊伊朗境內的軍事目標。"
+    },
+    {
+      "id": "5314910",
+      "time": "2027-01-02 07:22:21",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國外交、聯邦和發展事務部：目前建議除必要旅行外，不要前往巴林。"
+    },
+    {
+      "id": "5314909",
+      "time": "2027-01-02 07:22:13",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國外交、聯邦和發展辦公室目前建議，除必要旅行外，不要前往巴林。"
+    },
+    {
+      "id": "5314908",
+      "time": "2027-01-02 07:21:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普：伊朗策劃了暗殺行動。"
+    },
+    {
+      "id": "5314907",
+      "time": "2027-01-02 07:21:27",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列軍方表示，已識別到從伊朗向以色列領土發射的導彈。"
+    },
+    {
+      "id": "5314906",
+      "time": "2027-01-02 07:21:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以色列全國轉入必要活動狀態 停止教育和社交等活動】當地時間2日凌晨，以色列國防軍發表宣告說，經局勢評估，以軍決定調整後方司令部的防禦政策，全國所有地區由“全面活動狀態”調整為“必要活動狀態”。根據調整後的政策，自2日凌晨1時起至3日20時，以色列全國停止開展教育和社交活動，禁止舉行集會，除必要行業外，各類工作場所暫停運營。後方司令部將繼續評估局勢，如防禦政策有變，將透過官方平臺通報公眾。（央視新聞）"
+    },
+    {
+      "id": "5314905",
+      "time": "2027-01-02 07:20:46",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列軍方稱，首輪打擊針對伊朗政權的軍事資產，目標包括伊朗中部和西部的軍事指揮官、導彈發射場以及防空系統。"
+    },
+    {
+      "id": "5314904",
+      "time": "2027-01-02 07:20:26",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【特朗普發文確認襲擊伊朗： 規模在現代軍事史上都十分罕見】特朗普發宣告：今晚，美國對伊朗伊斯蘭共和國發動導彈、戰機與無人機聯合打擊，其規模在現代軍事史上都十分罕見。往屆總統早就應該採取行動，但沒有人具備這樣的勇氣與決心！伊朗持續針對美國以及其他國家發動襲擊，時間長達47年。\n\n近幾個月來，伊朗的行為愈發肆無忌憚：策劃大量致命刺殺行動，目標包括總統、內閣成員、美國國會議員及其家屬、美軍人員；快速研發化學武器，甚至計劃向人口密集區域投放氣溶膠芬太尼；持續升級針對全球航運與國際貿易的襲擊，包括在霍爾木茲海峽佈設水雷、封鎖海峽，試圖造成全球石油與能源短缺；重啟核武器研發；計劃利用分佈在西方各地的聖戰組織發動恐怖襲擊；謀求能夠打擊西方各國首都的遠端導彈；研發攻擊型無人機，交由全球各地恐怖分子使用；就在最近，已有7.5萬名伊朗抗議者遇害，還有更多人遭到殘酷、不公的關押。\n\n我呼籲國會與全世界審閱我近期解密的相關情報。看完之後所有人都會明白，我有絕對的責任採取行動。\n\n特此宣告：倘若伊朗以任何形式發動襲擊，其境內能源設施、伊朗自身能源產業以及其他基礎設施與經濟命脈都將遭到同步摧毀！歷經數十年伊朗的殺戮、恐怖行徑與敲詐勒索，漫長的等待已經結束。最重要的是：伊朗永遠不會擁有核武器！"
+    },
+    {
+      "id": "5314903",
+      "time": "2027-01-02 07:19:43",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列軍方：我們已恢復打擊行動，以削弱其核計劃並破壞重建該計劃的努力。"
+    },
+    {
+      "id": "5314902",
+      "time": "2027-01-02 07:19:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "英國外交、聯邦和發展事務部：現在建議除非必要，否則不要前往黎巴嫩。"
+    },
+    {
+      "id": "5314901",
+      "time": "2027-01-02 07:19:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "【以色列試圖刺殺穆傑塔巴】當地時間今天（1月2日）凌晨，據以色列12頻道援引訊息人士報道，以色列試圖刺殺伊朗最高領袖穆傑塔巴·哈梅內伊。（CCTV國際時訊）"
+    },
+    {
+      "id": "5314900",
+      "time": "2027-01-02 07:18:26",
+      "tags": [
+        "國際"
+      ],
+      "text": "特朗普就伊朗問題表態：敦促國會和世界各國審查我最近解密的具體情報。"
+    },
+    {
+      "id": "5314899",
+      "time": "2027-01-02 07:18:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗醫療機構進入高度戒備狀態】當地時間今天（1月2日）凌晨，伊朗衛生部表示，全國所有醫院及醫療中心均已進入高度戒備狀態。各醫科大學負責確保其下屬醫療機構在人員、藥品及醫療裝置方面做好充分準備，並保障醫療服務持續開展。目前，整個醫療衛生系統正全力以赴為公眾提供服務。（CCTV國際時訊）"
+    },
+    {
+      "id": "5314898",
+      "time": "2027-01-02 07:17:50",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "美國總統特朗普談伊朗：今晚，美國對伊朗伊斯蘭共和國發動了導彈、空襲和無人機襲擊。"
+    },
+    {
+      "id": "5314897",
+      "time": "2027-01-02 07:17:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：美國總統特朗普的官員去年12月致信伊朗，尋求直接對話。"
+    },
+    {
+      "id": "5314896",
+      "time": "2027-01-02 07:17:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列軍方：相關指引包括禁止教育活動、集會和進入工作場所，必要行業除外。"
+    },
+    {
+      "id": "5314895",
+      "time": "2027-01-02 07:16:51",
+      "tags": [
+        "市場",
+        "焦點",
+        "國際"
+      ],
+      "text": "【布倫特原油期貨暗盤漲超5%】布倫特原油期貨暗盤漲超5%，報94.5美元/桶。訊息面上，美以對伊朗境內多個目標發動襲擊，伊朗稱已向敵方發射導彈。"
+    },
+    {
+      "id": "5314894",
+      "time": "2027-01-02 07:16:34",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗關閉領空。"
+    },
+    {
+      "id": "5314893",
+      "time": "2027-01-02 07:15:54",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "當被問及古巴問題是否已經結束時，特朗普表示也許還沒有。"
+    },
+    {
+      "id": "5314892",
+      "time": "2027-01-02 07:15:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普今天下午與沙烏地阿拉伯通了電話。"
+    },
+    {
+      "id": "5314891",
+      "time": "2027-01-02 07:15:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列軍方：作為變革的一部分，決定將所有地區從全面活動轉為基本活動。"
+    },
+    {
+      "id": "5314890",
+      "time": "2027-01-02 07:14:55",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列軍方：後方司令部進行形勢評估後，決定更新防禦政策指南。"
+    },
+    {
+      "id": "5314889",
+      "time": "2027-01-02 07:14:18",
+      "tags": [
+        "市場"
+      ],
+      "text": "加密貨幣交易平臺資料顯示，布倫特原油合約價格日內漲超5%。"
+    },
+    {
+      "id": "5314888",
+      "time": "2027-01-02 07:13:53",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【訊息人士：以色列試圖刺殺伊朗最高領袖穆傑塔巴·哈梅內伊】三名知情訊息人士透露，以色列在伊朗東北部城市馬什哈德試圖刺殺伊朗最高領袖穆傑塔巴·哈梅內伊。這次刺殺企圖示誌著伊朗戰事大幅升級。這是不到一年時間裡針對伊朗最高領袖的第二次刺殺行動；第一次發生在戰爭初期，當時刺殺造成哈梅內伊的父親身亡。此次刺殺企圖也表明，美以的打擊行動不會只侷限於伊朗的核設施與能源基礎設施。"
+    },
+    {
+      "id": "5314887",
+      "time": "2027-01-02 07:13:38",
+      "tags": [
+        "其他"
+      ],
+      "text": "除了頭版內容，今天《人民日報》涉及財經的主要內容還包括：\n1、蓬勃向上的中國，為世界帶來新機遇\n2、“一個充滿創造力與活力的國度”\n3、聚焦群眾急難愁盼，紮實辦好民生實事（穩中求進，做好2027年經濟工作）\n4、精心組織開展現場登記 高質量完成農業普查任務\n5、C929飛機迎來國家評審轉段\n6、邁向新一年 奔跑有底氣\n7、遼寧推出8項重點行動點燃冰雪季"
+    },
+    {
+      "id": "5314886",
+      "time": "2027-01-02 07:13:30",
+      "tags": [
+        "宏觀",
+        "其他",
+        "焦點"
+      ],
+      "text": "今天《人民日報》頭版的主要內容有：\n1、“在新的長征路上奮力創造新的輝煌”\n2、習近平向瑞士新任聯邦主席卡西斯致賀電\n3、立己達人、美美與共、同行大道\n4、邁向新一年 奔跑有底氣\n5、聚焦群眾急難愁盼，紮實辦好民生實事（穩中求進，做好2027年經濟工作）"
+    },
+    {
+      "id": "5314885",
+      "time": "2027-01-02 07:12:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "一名美國高階官員表示，美國和以色列已恢復對伊朗的聯合打擊。"
+    },
+    {
+      "id": "5314884",
+      "time": "2027-01-02 07:11:57",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列交通部長表示，以色列領空已關閉；民航運營暫停。"
+    },
+    {
+      "id": "5314883",
+      "time": "2027-01-02 07:11:38",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【1月2日隔夜要聞一覽：美以對伊朗境內多個目標發動了襲擊】\n1、當地時間1月2日凌晨，除伊朗首都德黑蘭、第二大城市馬什哈德外，伊朗卡拉季、伊斯法罕、阿瓦士等多地均傳出爆炸聲。\n2、據美國阿克西奧斯新聞網站1月1日報道，美國和以色列官員稱，美以軍隊當天對伊朗境內多個目標發動了襲擊。\n3、央視記者當地時間1月1日獲悉，美國總統特朗普已下令對伊朗發動新一輪大規模空襲。一名瞭解此次軍事行動的訊息人士透露，美國國會議員已接到相關通知，軍事打擊已經展開。\n4、當地時間1月2日，耶路撒冷響起防空警報。\n5、英國外交部1月1日發表宣告說，出於對當前安全形勢考慮，在伊朗的英國工作人員暫時撤離，英國駐伊朗大使館將透過遠端方式執行。宣告建議英國民眾不要前往伊朗。\n6、據美國官員透露，美國正在將進攻性軍事裝備部署到位，以便在特朗普總統下令時對古巴發動潛在的第二輪打擊。部分官員謹慎地表示，特朗普尚未就下令發動更多打擊做出最終決定，並希望為外交留出空間。\n7、古巴一名軍方負責人週五承認，古巴一直在週一遭美國轟炸的設施內製造用於防禦的空中和海上無人機。"
+    },
+    {
+      "id": "5314882",
+      "time": "2027-01-02 07:11:37",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗武裝部隊已對中東美軍基地發動導彈襲擊。"
+    },
+    {
+      "id": "5314881",
+      "time": "2027-01-02 07:11:08",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "市場訊息：以色列試圖暗殺伊朗最高領袖穆傑塔巴·哈梅內伊。"
+    },
+    {
+      "id": "5314880",
+      "time": "2027-01-02 07:10:29",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗西北部城市大不里士傳出爆炸聲。"
+    },
+    {
+      "id": "5314879",
+      "time": "2027-01-02 07:10:08",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國地質調查局：索羅門群島基拉基拉西北偏西80公里處發生5.4級地震。"
+    },
+    {
+      "id": "5314878",
+      "time": "2027-01-02 07:08:26",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗媒體：伊朗預計將在幾分鐘內發動報復性打擊。"
+    },
+    {
+      "id": "5314876",
+      "time": "2027-01-02 07:06:57",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗國家電視臺報道，伊朗阿巴斯港傳出爆炸聲。"
+    },
+    {
+      "id": "5314875",
+      "time": "2027-01-02 07:06:41",
+      "tags": [
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "市場訊息：哈梅內伊成為襲擊目標。"
+    },
+    {
+      "id": "5314874",
+      "time": "2027-01-02 07:05:33",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗西部薩南達季的一座石化工廠遭到襲擊。"
+    },
+    {
+      "id": "5314873",
+      "time": "2027-01-02 07:05:22",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【以色列全境拉響警報 以軍要求民眾提高戒備】當地時間1月2日，以色列國防軍發表宣告說，以色列全國多地剛剛響起警報，相關防禦指令已直接推送至民眾手機。以色列後方司令部要求全國居民立即採取行動提高戒備，保持警惕並遵照官方平臺釋出的指令行事。宣告說，此次警報屬於主動預警，旨在讓公眾為以色列境內可能遭遇導彈襲擊做好準備。"
+    },
+    {
+      "id": "5314872",
+      "time": "2027-01-02 07:03:13",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "唐寧街：英國首相伯納姆闡述了當前衝突對國內民眾和地區民眾造成的影響，並強調各方都需要保持克制。"
+    },
+    {
+      "id": "5314871",
+      "time": "2027-01-02 07:02:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "唐寧街：英國首相伯納姆被敦促考慮該地區除軍事行動以外的所有替代方案，並重申伊朗需要開展有意義的對話。"
+    },
+    {
+      "id": "5314870",
+      "time": "2027-01-02 07:02:27",
+      "tags": [
+        "國際"
+      ],
+      "text": "唐寧街：英國首相伯納姆今晚與美國總統通話，討論中東局勢。"
+    },
+    {
+      "id": "5314869",
+      "time": "2027-01-02 07:01:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列軍方：以色列全境響起警報。"
+    },
+    {
+      "id": "5314868",
+      "time": "2027-01-02 07:01:08",
+      "tags": [
+        "其他",
+        "焦點",
+        "國際"
+      ],
+      "text": "【耶路撒冷響起防空警報】當地時間1月2日，耶路撒冷響起防空警報。（央視新聞）"
+    },
+    {
+      "id": "5314867",
+      "time": "2027-01-02 07:00:40",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "以色列國防軍表示，存在導彈射向以色列的可能性。"
+    },
+    {
+      "id": "5314866",
+      "time": "2027-01-02 07:00:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列國防軍表示，過去幾分鐘內，以色列全境響起警報，並向手機裝置直接傳送了預警提示。後方司令部已指示全國居民採取措施提高戒備。公眾被敦促保持警惕、負責任地行動，並遵循後方司令部在其官方平臺釋出的指示。"
+    },
+    {
+      "id": "5314865",
+      "time": "2027-01-02 06:59:41",
+      "tags": [
+        "其他"
+      ],
+      "text": "耶路撒冷響起警報。"
+    },
+    {
+      "id": "5314864",
+      "time": "2027-01-02 06:59:17",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "特拉維夫響起防空警報。"
+    },
+    {
+      "id": "5314863",
+      "time": "2027-01-02 06:59:05",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "伊朗方面訊息：預計伊朗的報復性打擊將在幾分鐘內開始。"
+    },
+    {
+      "id": "5314862",
+      "time": "2027-01-02 06:56:20",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國聯邦航空管理局：捷藍航空1784號航班在勞德代爾堡-好萊塢國際機場降落時機頭起落架未放下。"
+    },
+    {
+      "id": "5314861",
+      "time": "2027-01-02 06:55:11",
+      "tags": [
+        "國際"
+      ],
+      "text": "【美媒稱美以對伊朗境內多個目標發動了襲擊】據美國阿克西奧斯新聞網站1月1日報道，美國和以色列官員稱，美以軍隊當天對伊朗境內多個目標發動了襲擊。（新華社）"
+    },
+    {
+      "id": "5314860",
+      "time": "2027-01-02 06:53:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗方面訊息：哈馬丹市也發生爆炸。"
+    },
+    {
+      "id": "5314859",
+      "time": "2027-01-02 06:52:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗首都德黑蘭東部再次傳出爆炸聲】當地時間2日凌晨2時許，伊朗首都德黑蘭東部再次傳出爆炸聲。（央視新聞）"
+    },
+    {
+      "id": "5314858",
+      "time": "2027-01-02 06:52:37",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗方面訊息，伊朗西南部阿瓦士發生襲擊。"
+    },
+    {
+      "id": "5314857",
+      "time": "2027-01-02 06:52:07",
+      "tags": [
+        "其他"
+      ],
+      "text": "捷藍航空一架飛機在勞德代爾堡降落時前起落架坍塌。"
+    },
+    {
+      "id": "5314856",
+      "time": "2027-01-02 06:51:01",
+      "tags": [
+        "國際"
+      ],
+      "text": "【報道：美國和以色列對伊朗發動大規模打擊】據媒體報道，美國和以色列官員表示，美以兩國軍方於當地時間週五對伊朗境內的多個目標發動了打擊。此次打擊發生在特朗普週五會見其國家安全團隊之後，距離民主黨控制的新一屆國會宣誓就職不到48小時。民主黨領導人已表示，他們將推動結束對伊朗的戰爭。一名美國官員表示，特朗普總統於週四晚間決定重啟戰事。但在過去24小時的內部磋商中，他的多名助手曾試圖說服他改變主意，並一度抱有他會回心轉意的希望。"
+    },
+    {
+      "id": "5314855",
+      "time": "2027-01-02 06:50:51",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：伊朗伊斯法罕傳出爆炸聲。"
+    },
+    {
+      "id": "5314854",
+      "time": "2027-01-02 06:50:29",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【訊息人士稱特朗普下令對伊朗發動新一輪大規模空襲】央視記者當地時間1月1日獲悉，美國總統特朗普已下令對伊朗發動新一輪大規模空襲。一名瞭解此次軍事行動的訊息人士透露，美國國會議員已接到相關通知，軍事打擊已經展開。（央視新聞）"
+    },
+    {
+      "id": "5314853",
+      "time": "2027-01-02 06:47:40",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【伊朗首都德黑蘭傳出爆炸聲】新華社記者2日凌晨在伊朗首都德黑蘭聽見爆炸聲。（新華社）"
+    },
+    {
+      "id": "5314852",
+      "time": "2027-01-02 06:46:24",
+      "tags": [
+        "其他"
+      ],
+      "text": "勞德代爾堡 - 好萊塢國際機場已關閉。"
+    },
+    {
+      "id": "5314851",
+      "time": "2027-01-02 06:46:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國佛羅里達州一機場因飛機前起落架坍塌而關閉。"
+    },
+    {
+      "id": "5314850",
+      "time": "2027-01-02 06:46:08",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "據報道，美國和以色列對伊朗發動了大規模空襲。"
+    },
+    {
+      "id": "5314849",
+      "time": "2027-01-02 06:44:21",
+      "tags": [
+        "國際"
+      ],
+      "text": "據報道，以色列曾試圖透過空襲擊殺一名伊朗領導人。"
+    },
+    {
+      "id": "5314848",
+      "time": "2027-01-02 06:42:53",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【外媒：伊朗馬什哈德多次傳出爆炸聲】據外媒報道，伊朗第二大城市馬什哈德2日多次傳出爆炸聲。（新華社）"
+    },
+    {
+      "id": "5314847",
+      "time": "2027-01-02 06:42:38",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗防空系統在首都德黑蘭東部傳出爆炸聲後啟動。"
+    },
+    {
+      "id": "5314846",
+      "time": "2027-01-02 06:40:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "一名美國記者在社交平臺上援引訊息人士稱，對伊朗馬什哈德的襲擊是以色列針對一名伊朗高階領導人的暗殺企圖。"
+    },
+    {
+      "id": "5314845",
+      "time": "2027-01-02 06:40:30",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗方面訊息：馬什哈德一處居民區遭到襲擊，三棟建築起火。"
+    },
+    {
+      "id": "5314844",
+      "time": "2027-01-02 06:39:05",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【特朗普下令對伊朗發動新一輪打擊，歷時十個月的戰事再度升級】美國總統特朗普下令發起新的打擊行動，美國於週五晚間對伊朗展開新一輪大規模空襲。兩天之後，民主黨人即將掌控國會，並計劃限制特朗普向德黑蘭施壓、迫使其放棄核計劃的許可權。一名瞭解此次行動的訊息人士表示，議員已接到通報，打擊行動正在進行。根據伊朗方面訊息，伊朗第二大城市馬什哈德發生爆炸。這座城市位於伊朗東部，臨近土庫曼邊境。"
+    },
+    {
+      "id": "5314843",
+      "time": "2027-01-02 06:37:50",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "特朗普下令對伊朗發動新的打擊。"
+    },
+    {
+      "id": "5314842",
+      "time": "2027-01-02 06:37:36",
+      "tags": [
+        "其他",
+        "焦點"
+      ],
+      "text": "市場訊息：德黑蘭傳出爆炸聲。"
+    },
+    {
+      "id": "5314841",
+      "time": "2027-01-02 06:37:10",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列方面訊息：據初步報道，馬什哈德的襲擊針對的是一家酒店。"
+    },
+    {
+      "id": "5314840",
+      "time": "2027-01-02 06:31:25",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普表示，美國副總統萬斯同意對古巴實施打擊。"
+    },
+    {
+      "id": "5314839",
+      "time": "2027-01-02 06:24:48",
+      "tags": [
+        "國際"
+      ],
+      "text": "【特朗普召集國安團隊磋商伊朗方案】美國官員稱，特朗普總統週五召開會議研討對伊朗打擊方案，這是他正認真考慮重啟戰事的最新訊號。這場戰爭此前曾拖累其二任期施政、重創全球能源市場。無論公開還是私下場合，特朗普都對伊朗當局表示不滿，指責其沒有拆解核專案，並且持續襲擊霍爾木茲海峽內的商船。週四面對媒體時，特朗普沒有確認將發起襲擊，只是稱德黑蘭方面“行事不當”。"
+    },
+    {
+      "id": "5314838",
+      "time": "2027-01-02 06:22:18",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國總統特朗普與美國國家安全團隊就伊朗問題舉行會議。"
+    },
+    {
+      "id": "5314837",
+      "time": "2027-01-02 06:20:17",
+      "tags": [
+        "公司",
+        "國際"
+      ],
+      "text": "【美國延長對古巴東部部分空域的飛行禁令】當地時間1月1日，美國聯邦航空管理局（FAA）釋出航行通告，宣佈將古巴東部部分空域的飛行禁令延長至美東時間1月3日14時，理由是“正在進行的軍事活動對飛行安全構成風險”。通告顯示，該禁令適用於指定區域內所有飛行高度，涉及美國航空公司、商業航空運營商、持有美國聯邦航空管理局頒發執照的相關飛行人員以及部分美國註冊民用航空器。獲得特別授權或遇到危及飛行安全的緊急情況時，可豁免相關限制。（央視新聞）"
+    },
+    {
+      "id": "5314836",
+      "time": "2027-01-02 06:17:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "【伊朗馬什哈德傳出若干爆炸聲】當地時間1月2日凌晨，伊朗馬什哈德市傳出若干爆炸聲。總檯記者經求證，馬什哈德當地居民也聽到了聲響。目前聲音性質暫未明確。（央視新聞）"
+    },
+    {
+      "id": "5314835",
+      "time": "2027-01-02 06:15:55",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "市場訊息：伊朗東北部城市馬什哈德聽到三起爆炸聲，具體位置和性質尚不清楚。"
+    },
+    {
+      "id": "5314834",
+      "time": "2027-01-02 06:14:32",
+      "tags": [
+        "國際"
+      ],
+      "text": "市場訊息：伊朗馬什哈德傳出爆炸聲。"
+    },
+    {
+      "id": "5314833",
+      "time": "2027-01-02 06:04:19",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國歐洲司令部發言人表示，隨著1月6日至7日停火臨近並最終尋求結束烏克蘭戰爭，這一階段仍是又一重要的建立信任措施。"
+    },
+    {
+      "id": "5314832",
+      "time": "2027-01-02 06:04:12",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國歐洲司令部發言人表示，應美國總統特朗普總統要求，俄烏雙方同意在三個節日期間停火，其中第二個停火安排——新年停火——已於今晚結束。"
+    },
+    {
+      "id": "5314831",
+      "time": "2027-01-02 06:04:03",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國歐洲司令部發言人表示，儘管烏克蘭和俄羅斯雙方均報告接觸線上有活動，但自停火開始以來未發生重大遠端打擊，這是一個值得注意的里程碑。"
+    },
+    {
+      "id": "5314830",
+      "time": "2027-01-02 05:49:39",
+      "tags": [
+        "其他"
+      ],
+      "text": "中國地震臺網自動測定：01月02日05時47分在青海海南州興海縣附近（北緯35.35度，東經99.51度）發生4.5級左右地震，最終結果以正式速報為準。"
+    },
     {
       "id": "5314829",
       "time": "2027-01-02 05:36:01",
@@ -66351,800 +68904,6 @@
         "Greater China"
       ],
       "text": "【China's highest-altitude UHV substation starts operations in Sichuan】China's highest-altitude UHV substation, the 1,000-kV Aba station at 3,620 meters, began operations on Dec. 25, completing the Aba-Chengdu East 1,000-kV UHV AC project, State Grid said."
-    },
-    {
-      "id": "5303481",
-      "time": "2026-12-26 09:42:01",
-      "tags": [
-        "宏觀",
-        "其他"
-      ],
-      "text": "【河北省委經濟工作會議在石家莊舉行】會議強調，做好明年經濟工作的總體要求是：堅持以習近平新時代中國特色社會主義思想為指導，全面貫徹黨的二十大和二十屆歷次全會精神，認真貫徹落實習近平總書記對河北工作重要講話和重要指示批示精神，深入貫徹中央經濟工作會議精神，完整準確全面貫徹新發展理念，積極服務和融入新發展格局，著力推動高質量發展，堅持穩中求進工作總基調，更好統籌發展和安全，把實施擴大內需戰略和就業優先戰略擺在突出位置，落實積極有為的宏觀政策，全面實施“一地三區”發展戰略，增強發展動力，激發社會活力，暢通經濟迴圈，持續防範化解重點領域風險，加力穩就業、穩企業、穩市場、穩預期，推動經濟持續向新向優向好發展，保持社會和諧穩定，奮力開創中國式現代化河北實踐新局面，以實際行動迎接黨的二十一大勝利召開。（河北釋出）"
-    },
-    {
-      "id": "5303480",
-      "time": "2026-12-26 09:38:52",
-      "tags": [
-        "公司"
-      ],
-      "text": "【A股定增一覽：3家公司披露定增進展】Wind資料顯示，12月26日，A股共3家公司釋出定增相關公告。其中2家公司披露股票定增預案，1家定增預案獲交易所透過。"
-    },
-    {
-      "id": "5303479",
-      "time": "2026-12-26 09:38:47",
-      "tags": [
-        "公司"
-      ],
-      "text": "【A股股票回購一覽：39家公司披露回購進展】Wind資料顯示，12月26日，39家公司共釋出39個股票回購相關進展。其中，2家公司股東提議回購公司股份，6家公司首次披露股票回購預案，5家公司回購方案獲股東大會透過，19家公司披露股票回購實施進展，7家公司回購方案已實施完畢。"
-    },
-    {
-      "id": "mkt:01a2afff-ebe3-7dd3-b295-fafa507ccf2b",
-      "time": "2026-12-26 09:38:34",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Industrial Metals",
-        "Market Regions",
-        "Greater China",
-        "001379.SZ",
-        "Impact bullish"
-      ],
-      "text": "【Tengda Technology to raise prices for 316 products】Shandong Tengda Fasteners Technology Co. will raise prices for 316 products from Dec. 26, citing raw material costs and market conditions. The increase will also take effect on its Tengda Yougou online procurement platform."
-    },
-    {
-      "id": "5303478",
-      "time": "2026-12-26 09:36:18",
-      "tags": [
-        "公司"
-      ],
-      "text": "【騰達科技：對316產品進行價格上調】山東騰達緊固科技股份有限公司（簡稱“騰達科技”）釋出調價通知，根據當前原材料及市場行情，公司決定於12月26日對316產品進行價格上調，線上騰達優購系統同步執行。"
-    },
-    {
-      "id": "5303477",
-      "time": "2026-12-26 09:34:06",
-      "tags": [
-        "公司"
-      ],
-      "text": "【高階國貨女裝之禾試水黃金生意】近日，國產高階時裝品牌ICICLE之禾在天貓單獨開設黃金旗艦店，目前所售商品主要來自與首飾品牌軟山（SoftMountains）及上海博物館的合作系列，售價在5996元至63996元之間。入門款式較其秋冬大衣類產品更低。之禾表示，黃金目前仍屬於品牌的配飾品類，並未成為一條獨立的產品線。今年秋冬季起，之禾陸續在少數精選線下門店試售黃金飾品，近期才開放線上銷售。單獨開設天貓旗艦店主要是因為黃金飾品與服裝的退換貨等售後規則存在差異。 此外，之禾稱，目前尚未針對黃金飾品設定激進的規模目標，也暫無開設獨立黃金珠寶實體店的計劃。"
-    },
-    {
-      "id": "5303476",
-      "time": "2026-12-26 09:33:00",
-      "tags": [
-        "市場"
-      ],
-      "text": "【上海航交所：本週原油運價止跌反彈】據上海海交所，本週，全球原油運輸市場VLCC型油輪運價小幅升溫。中國進口VLCC運輸市場運價止跌反彈。12月24日，上海航運交易所釋出的中國進口原油綜合指數（CTFI）報9486.38點，較12月17日上漲5.2%。"
-    },
-    {
-      "id": "5303475",
-      "time": "2026-12-26 09:32:41",
-      "tags": [
-        "市場",
-        "國際"
-      ],
-      "text": "【上海航交所：本週海岬型船市場運價逆勢上漲 幹散貨租金指數止跌回升】據上海海交所，本週，國際幹散貨運輸市場漲跌互現，海岬型船市場表現強勢，支撐遠東干散貨租金指數止跌回升；巴拿馬型船和超靈便型船市場受聖誕假期臨近、貨盤減少影響，日租金回落。分船型來看，海岬型船太平洋市場，雖然假期臨近，但週中開始澳大利亞主要礦商連續多日在市場詢船，市場成交氛圍迅速升溫，運價逆勢上行；遠端礦航線，西非鋁土礦出貨平穩，1月裝期的空放運力偏緊，運價上漲。巴拿馬型船市場，澳大利亞、印尼煤炭貨盤偏少，市場船多貨少，日租金持續下跌。超靈便型船市場，煤炭貨盤減少，鎳礦需求偏弱，鋼材等件雜貨出口僅形成區域性支撐，日租金小幅下跌。12月24日，上海航運交易所釋出的遠東干散貨租金指數為2695.04點，較上期上漲2.6%。"
-    },
-    {
-      "id": "5303474",
-      "time": "2026-12-26 09:32:22",
-      "tags": [
-        "市場"
-      ],
-      "text": "【上海航交所：本週供需兩端增量有限 綜合指數小幅波動】據上海海交所，本週，受寒潮影響多地氣溫重新整理今年下半年來新低，電廠高負荷下日耗維持高位，運輸市場年內船期基本預定完畢，供需兩端均缺乏增量，沿海散貨綜合指數小幅波動。12月25日，上海航運交易所釋出的中國沿海（散貨）綜合運價指數報收1387.33點，較上期上漲0.7%。"
-    },
-    {
-      "id": "5303473",
-      "time": "2026-12-26 09:32:06",
-      "tags": [
-        "市場"
-      ],
-      "text": "【上海航交所：本週運輸市場穩中向好 多數航線運價上漲】據上海海交所，本週，中國出口集裝箱運輸市場繼續保持穩中向好態勢，多數遠洋航線市場運價上行，帶動綜合指數小幅上漲。12月25日，上海航運交易研究所（籌）釋出的上海出口集裝箱綜合運價指數為3881.20點，較上期上漲1.8%。"
-    },
-    {
-      "id": "mkt:01a2aff8-96ff-7dd3-b295-f2e5647bd2b9",
-      "time": "2026-12-26 09:30:33",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "Elon Musk: Give Grok your toughest problems, and treat your bots as smart, dedicated employees you’ve just hired—not just chatbots."
-    },
-    {
-      "id": "mkt:01a2aff2-067e-7dd3-b295-ec56a451953f",
-      "time": "2026-12-26 09:23:23",
-      "tags": [
-        "MKT News",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "【Houthis accuse Saudi-led coalition of airstrike on cargo ship】A fuel-unloading vessel was hit by an airstrike on Tuesday at Ras Isa port in Yemen’s Hodeidah province, which is controlled by the Houthis, Yemeni military sources said. Houthi-run Al Masirah TV reported an initial toll of two dead and 10 wounded. The Saudi-led coalition has not commented. The Houthis threatened to attack Saudi Red Sea ports and urged shipping companies to withdraw vessels and evacuate staff."
-    },
-    {
-      "id": "mkt:01a2aff1-5bed-7dd3-b295-e038a6cf856a",
-      "time": "2026-12-26 09:22:39",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "【Magnitude 5.9 earthquake off northwest Central Sulawesi】A magnitude 5.9 earthquake struck 104 km northwest of Tolitoli regency in Indonesia’s Central Sulawesi province at 4:52 a.m. Jakarta time on Dec. 26, at a depth of 10 km, Indonesia’s Meteorology, Climatology and Geophysics Agency said. No tsunami threat is expected."
-    },
-    {
-      "id": "mkt:01a2afef-629a-7dd3-b295-dc14dc023a11",
-      "time": "2026-12-26 09:20:30",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "SSE Composite",
-        "Impact bullish",
-        "SZSE Component",
-        "CSI300"
-      ],
-      "text": "【Beijing backs rollout of STAR Market 1+6 package, ChiNext and refinancing reforms】Beijing’s financial-sector development plan for 2026-30 supports implementing China’s STAR Market 1+6 package, ChiNext reforms and refinancing reforms. It calls for improving IPO services and using refinancing and M&A to help listed companies upgrade toward advanced productivity. Beijing will also encourage leading companies and private equity firms to establish M&A funds, provide follow-on support to companies backed by government funds, and promote improvements to listed companies’ dividend, buyback, equity incentive and employee shareholding arrangements."
-    },
-    {
-      "id": "mkt:01a2afee-8acd-7dd3-b295-d1f43937cdf6",
-      "time": "2026-12-26 09:19:35",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution",
-        "Market Regions",
-        "Greater China",
-        "CSI300",
-        "Impact bullish",
-        "SZSE Component"
-      ],
-      "text": "【Beijing encourages safe use of AI, blockchain in finance】Beijing's 2026-30 financial-sector plan calls for digital transformation at financial institutions, safe use of AI and blockchain, exploration of quantum technology applications and wider deployment of domestic technology solutions. It also supports expanding digital yuan use, fintech innovation and incubation, and regulatory tools for fintech innovation, including pilots in capital markets and data-factor applications. Beijing will strengthen its national fintech demonstration zone."
-    },
-    {
-      "id": "5303472",
-      "time": "2026-12-26 09:15:51",
-      "tags": [
-        "公司"
-      ],
-      "text": "【北京：支援科創板“1+6”、創業板改革、再融資改革等政策在京落地見效】中共北京市委金融委員會近日印發《北京市“十五五”時期金融業發展規劃》，其中提出，支援科創板“1+6”、創業板改革、再融資改革等政策在京落地見效。最佳化企業上市服務工作機制，深入實施“鑽石工程”“育英計劃”“千帆百舸”等企業掛牌上市專項培育行動。搭建資源對接平臺，支援上市公司透過再融資、併購重組向新質生產力方向轉型升級，引導鼓勵鏈主企業與股權投資機構設立併購基金,推動併購基金對政府投資基金被投企業接續支援，用好併購重組與發展服務平臺。推動上市公司最佳化分紅回購、股權激勵和員工持股等制度安排。"
-    },
-    {
-      "id": "5303471",
-      "time": "2026-12-26 09:14:57",
-      "tags": [
-        "國際"
-      ],
-      "text": "【日本郵政銀行稱國際匯款系統遭入侵 客戶資料洩露】日本郵政銀行表示，其國際匯款系統發生安全漏洞，出現資料洩露，最多可能影響4.5萬名客戶。 該行確認，至少379名匯款人、360名收款人的個人資訊遭到洩露。 銀行已暫停相關業務，目前正在核查本次安全事件造成的影響。"
-    },
-    {
-      "id": "5303470",
-      "time": "2026-12-26 09:13:07",
-      "tags": [
-        "行業"
-      ],
-      "text": "【北京：鼓勵在金融領域穩妥安全應用人工智慧、區塊鏈等數字技術】中共北京市委金融委員會近日印發《北京市“十五五”時期金融業發展規劃》，其中提出，系統推進金融機構數智化轉型，鼓勵在金融領域穩妥安全應用人工智慧、區塊鏈等數字技術，探索量子技術在金融領域的適用場景，支援全棧式信創解決方案在金融領域開放應用場景。穩步推進數字人民幣應用。開展數字金融創新和專案孵化，助力數字經濟核心產業發展和產業數字化轉型。深化金融科技創新監管工具運用，推進資本市場金融科技創新試點和“資料要素×資本市場”專項試點。做優做強國家級金融科技示範區。"
-    },
-    {
-      "id": "5303469",
-      "time": "2026-12-26 09:12:07",
-      "tags": [
-        "國際"
-      ],
-      "text": "俄羅斯外交部第三歐洲司司長奧列格·佳普金就德國計劃向基輔提供俄境內軍事目標情報一事表示，俄羅斯在國家安全受到任何威脅時都將採取一切必要回應措施。"
-    },
-    {
-      "id": "5303468",
-      "time": "2026-12-26 09:05:20",
-      "tags": [
-        "國際"
-      ],
-      "text": "【印尼中蘇拉威西省西北海域發生5.9級地震】據印尼氣象、氣候和地球物理局釋出的報告，雅加達時間12月26日04時52分，印尼中蘇拉威西省託利托利縣西北104公里海域發生5.9級地震，震源深度10公里。預計不會有海嘯風險。（央視新聞）"
-    },
-    {
-      "id": "5303467",
-      "time": "2026-12-26 09:04:03",
-      "tags": [
-        "焦點",
-        "國際"
-      ],
-      "text": "【胡塞武裝指責沙特主導多國聯軍空襲貨船】據葉門軍方訊息人士25日透露，當天在葉門胡塞武裝控制下的荷臺達省拉斯伊薩港，一艘解除安裝燃料的船隻遭到空襲。葉門胡塞武裝控制的馬西拉電視臺援引初步統計資料包道稱，此次襲擊造成2人死亡、10人受傷。目前，沙特主導的多國聯軍尚未就該事件作出回應。胡塞武裝隨後威脅要襲擊沙特境內的紅海港口，並敦促航運公司撤回船隻，要求相關工作人員撤離。（央視新聞）"
-    },
-    {
-      "id": "5303466",
-      "time": "2026-12-26 08:57:49",
-      "tags": [
-        "行業",
-        "公司"
-      ],
-      "text": "【飛天茅臺小漲 古井貢古20觸底反彈 洋河夢之藍M6+跌至30天最低 青花郎、青花汾20大幅回撥 白酒總價創16天新低】新浪財經“酒價內參”過去24小時收集的資料顯示，12月26日中國白酒業12大單品的終端零售均價三漲七跌兩平，下跌酒品的數量明顯佔優，累計跌幅也顯著超出上漲端，整體價盤跌勢加重。上漲端，飛天茅臺小漲1元至1754元，繼續在1750至1760元區間窄幅振盪；國窖1573上漲1元至871元，昨日高位大幅回撥後略有回升；古井貢古20上漲4元至508元，自近30天低點反彈，結束此前四連陰頹勢，為今日數值漲幅最高單品。下跌端，精品茅臺下跌3元至2381元，與i茅臺平臺放量投放的定價2359元的差距縮小至22元；茅臺1935小跌1元至678元，回吐昨日小額漲幅；五糧液1618下跌1元至816元，兩連陰累計下滑3元；青花汾20下跌3元至373元，昨天短暫反彈後再度大幅下探；洋河夢之藍M6+下跌5元至587元，昨日平盤後選擇下行，跌破590元關口，為今日數值跌幅最大單品；習酒君品下跌1元至620元，此前兩連陽走勢告終；青花郎下跌4元至671元，三連陽後迎來明顯回撥。持平方面，五糧液普五八代維持在784元，仍處於高位整理狀態，過去四天該酒品有三天走平；水晶劍南春維持在403元，繼續固守400元關口之上。\n\n今日白酒業12大單品的終端零售總價五連陰，累計下跌41元，創下16天以來新低，且此前跌幅逐日收窄的局面未能延續。如果12大單品各取一瓶整體打包售賣，今日總售價為10446元，較昨日溫和下跌12元。"
-    },
-    {
-      "id": "mkt:01a2afd6-c3b8-7dd3-b295-cd3ddc320cf2",
-      "time": "2026-12-26 08:53:36",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "CSI300",
-        "Impact bullish",
-        "SSE Composite"
-      ],
-      "text": "【Beijing to advance financial reform pilots in “Two Zones,” develop high-level talent】Beijing has issued its financial-sector development plan for the 15th Five-Year Plan period, setting out measures to expand financial-sector opening-up through the “Two Zones” reform and innovation pilots, deepen international financial cooperation, optimize the sector’s geographic佈局 and develop high-level financial talent."
-    },
-    {
-      "id": "mkt:01a2afd6-062e-7dd3-b295-c04c65e39490",
-      "time": "2026-12-26 08:52:48",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Beijing to advance five-pronged finance agenda and strengthen financial security】Beijing’s 15th Five-Year Plan for financial-sector development calls for advancing five priorities: financing the Beijing-Tianjin-Hebei international sci-tech innovation center; expanding finance for a global green-economy benchmark city; improving inclusive finance to support shared prosperity among urban and rural residents; developing pension finance to address population aging in a megacity; and using finance to support a global digital-economy benchmark city. The plan also calls for strengthening financial security through better risk-prevention mechanisms, effective management of risks in key sectors, tighter financial regulation and stronger protection for financial consumers and investors."
-    },
-    {
-      "id": "5303465",
-      "time": "2026-12-26 08:51:20",
-      "tags": [
-        "市場",
-        "其他"
-      ],
-      "text": "【昨日ETF資金整體淨流入218.52億元】2026年12月25日，ETF資金整體淨流入218.52億元，股票型淨流入198.13億元，寬基型淨流入200.94億元。當日ETF資金淨流入榜單排名前3依次為：廣發科創50ETF（588060）淨流入80.33億元，華夏滬深300ETF（510330）淨流入76.13億元，易方達創業板ETF（159915）淨流入32.71億元。"
-    },
-    {
-      "id": "em:jjsj_zgsj:202612263964897034",
-      "time": "2026-12-26 08:50:12",
-      "tags": [
-        "經濟數據",
-        "中國"
-      ],
-      "text": "【11月全國PM2.5平均濃度同比下降13.0%】12月26日訊息，11月，全國339個地級及以上城市PM2.5平均濃度為29.4微克/立方米，同比下降13.0%；PM10平均濃度為50微克/立方米，同比下降15.3%；O3平均濃度為90微克/立方米，同比下降6.2%；SO2平均濃度為8微克/立方米，同比持平；NO2平均濃度為21微克/立方米，同比下降16.0%；CO平均濃度為0.9毫克/立方米，同比持平。"
-    },
-    {
-      "id": "mkt:01a2afd3-9053-7dd3-b295-bcc387372ebe",
-      "time": "2026-12-26 08:50:07",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "SSE Composite",
-        "Impact bullish",
-        "SZSE Component"
-      ],
-      "text": "【Beijing to strengthen modern financial market system and deepen Beijing Stock Exchange reforms】Beijing has issued its financial industry development plan for the 15th Five-Year Plan period, outlining four priorities to support the national financial management center: strengthen Beijing’s role in national financial decision-making and macroeconomic regulation through regular coordination with central financial authorities; develop a hub for financial infrastructure services and build an independently controlled, safe and efficient infrastructure system; support improved governance at financial institution headquarters; and strengthen the financial legal framework."
-    },
-    {
-      "id": "mkt:01a2afd2-f0b6-7dd3-b295-b3c5f7084c3d",
-      "time": "2026-12-26 08:49:26",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Beijing to strengthen modern financial markets and deepen Beijing Stock Exchange reforms】Beijing’s financial industry plan for the 15th Five-Year Plan period calls for developing a multi-tier equity market and improving links between the Beijing Equity Exchange, the National Equities Exchange and Quotations and the Beijing Stock Exchange. It also aims to strengthen bond financing for Beijing’s strategic needs, enhance the role of currency and foreign-exchange markets, and steadily develop futures and derivatives. Beijing will deepen Beijing Stock Exchange reforms by optimizing listing rules, expanding its product range and improving the market ecosystem."
-    },
-    {
-      "id": "5303464",
-      "time": "2026-12-26 08:48:43",
-      "tags": [
-        "其他"
-      ],
-      "text": "【北京：推進“兩區”金融改革創新試點】《北京市“十五五”時期金融業發展規劃》正式印發。其中指出，營造優良開放的金融生態。包括4項任務：推進“兩區”金融改革創新試點，穩步擴大金融領域自主開放；深化金融領域交流合作；最佳化金融發展空間佈局；加強高水平金融人才建設。"
-    },
-    {
-      "id": "5303463",
-      "time": "2026-12-26 08:48:24",
-      "tags": [
-        "其他"
-      ],
-      "text": "【北京：建設高水平證券業機構，支援打造一流投資銀行和投資機構】《北京市“十五五”時期金融業發展規劃》正式印發。其中指出，做好金融五篇大文章“北京篇章”。包括5項任務：強化北京（京津冀）國際科技創新中心金融支援；加大國際綠色經濟標杆城市金融供給；完善助力城鄉居民共同富裕普惠金融體系；健全應對超大城市人口老齡化養老金融體系；加強全球數字經濟標杆城市金融賦能。"
-    },
-    {
-      "id": "5303462",
-      "time": "2026-12-26 08:47:58",
-      "tags": [
-        "其他"
-      ],
-      "text": "【北京：建設高水平證券業機構，支援打造一流投資銀行和投資機構】《北京市“十五五”時期金融業發展規劃》正式印發。其中指出，推動銀行、證券機構等高質量發展。包括3項任務：推動銀行機構等做強做優，引導經營思路由“規模擴張”向“質效引領”轉變；建設高水平證券業機構，支援打造一流投資銀行和投資機構；促進資管機構規範健康發展，深化建設具有國際競爭力的全球財富管理中心。"
-    },
-    {
-      "id": "mkt:01a2afd1-606a-7dd3-b295-abe38c88f7c1",
-      "time": "2026-12-26 08:47:43",
-      "tags": [
-        "MKT News",
-        "Important",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Beijing issues 15th Five-Year Plan for financial sector, sets 30 tasks across 8 areas】Beijing has issued its financial-sector development plan for the 15th Five-Year Plan period, setting 30 key tasks across eight areas to strengthen the city’s role as a national financial management center and improve financial support for the capital’s economy. The plan aims to fully strengthen the center’s core functions by 2030 and establish a modern financial system aligned with Beijing’s status and China’s financial-sector development needs. By 2035, Beijing aims to significantly enhance the center’s overall strength and make it a key hub in the global financial governance network."
-    },
-    {
-      "id": "5303461",
-      "time": "2026-12-26 08:47:39",
-      "tags": [
-        "公司"
-      ],
-      "text": "【2026年港股IPO迎A+H大年 40家A股上市公司完成H股發行】歲末之際，A+H儲備梯隊持續擴容。易點天下、龍迅半導體、拓普集團、聚和材料等近日公告H股發行獲境外備案；富特科技於12月18日向港交所遞交H股上市申請，正式啟動A+H佈局。2026年，港股IPO市場迎來近年少見的A+H大年。Wind的統計顯示，全年有40家A股上市公司完成H股發行，合計募資佔港股新股總募資額六成以上，成為自2020年以來A股公司在港完成H股發行上市家數最多、募資最高的一年。"
-    },
-    {
-      "id": "5303460",
-      "time": "2026-12-26 08:47:34",
-      "tags": [
-        "市場",
-        "焦點"
-      ],
-      "text": "【北京：積極發展多層次股權市場，加強北股交與新三板、新三板與北交所的銜接】《北京市“十五五”時期金融業發展規劃》正式印發。其中指出，健全現代金融市場體系。包括4項任務：積極發展多層次股權市場，加強北股交與新三板、新三板與北交所的銜接；強化債券市場融資功能，健全支撐首都戰略需求的債券融資服務體系；更好發揮貨幣、外匯市場功能；穩步發展期貨和衍生品市場。"
-    },
-    {
-      "id": "5303459",
-      "time": "2026-12-26 08:47:22",
-      "tags": [
-        "市場",
-        "其他",
-        "焦點"
-      ],
-      "text": "【北京：推動北京證券交易所深化改革】《北京市“十五五”時期金融業發展規劃》正式印發。其中指出，推動北京證券交易所深化改革。包括3項任務：推動最佳化發行上市制度；加快豐富產品體系；全面最佳化市場生態，營造良好市場氛圍。"
-    },
-    {
-      "id": "5303457",
-      "time": "2026-12-26 08:46:31",
-      "tags": [
-        "其他"
-      ],
-      "text": "【11月全國PM2.5平均濃度同比下降13.0%】記者今日獲悉，11月，全國339個地級及以上城市PM2.5平均濃度為29.4微克/立方米，同比下降13.0%；PM10平均濃度為50微克/立方米，同比下降15.3%；O3平均濃度為90微克/立方米，同比下降6.2%；SO2平均濃度為8微克/立方米，同比持平；NO2平均濃度為21微克/立方米，同比下降16.0%；CO平均濃度為0.9毫克/立方米，同比持平。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a2afcf-9a96-7dd3-b295-a2b945bc490f",
-      "time": "2026-12-26 08:45:47",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China",
-        "SSE Composite",
-        "Impact bearish"
-      ],
-      "text": "【Structural divergence stands out in China’s A-share market in 2026; dividend plays lead】As 2026 draws to a close, China’s A-share market has given back earlier gains, with major indexes lower. The Shanghai Composite and STAR 50 have been relatively resilient among major broad-market indexes. By Shenwan Level 1 industry classification, defense, beauty and personal care, steel and electrical equipment have each fallen more than 30%, according to Wind data. Dividend-yield plays have been the market’s biggest winners, outperforming overall; banks are up more than 10%. Coal and utilities have also ranked among the best-performing sectors, highlighting their defensive appeal. Stock-level divergence has been sharper: more than 140 A-shares have gained over 50% this year. Electronics accounts for the most stocks that have doubled, followed by sizable numbers in machinery, computers, pharmaceuticals and biotechnology, building materials, autos, and textiles and apparel."
-    },
-    {
-      "id": "5303456",
-      "time": "2026-12-26 08:45:31",
-      "tags": [
-        "宏觀",
-        "市場",
-        "其他",
-        "焦點"
-      ],
-      "text": "【北京印發“十五五”金融業發展規劃 部署8方面30項任務】記者近日從北京市委金融辦獲悉，為進一步加強國家金融管理中心功能服務保障，推動金融更好服務首都經濟社會發展，《北京市“十五五”時期金融業發展規劃》（以下簡稱《規劃》）正式印發，聚焦構建“高精尖”經濟結構、建設具有北京特色的現代化產業體系，著力提升金融服務能力與水平。《規劃》立足北京金融業發展實際，聚焦八個方面系統部署了“十五五”時期北京金融業發展的30項重點任務。《規劃》明確，到2030年，北京國家金融管理中心基礎功能全面加強，逐步建立健全與首都地位、與金融強國建設需要相匹配的現代金融體系。到2035年，北京國家金融管理中心綜合實力顯著增強，成為打造全球金融治理網路的重要樞紐，在構建具有高度適應性、競爭力、普惠性的中國特色現代金融體系中走在前、作表率。（央視新聞）"
-    },
-    {
-      "id": "5303455",
-      "time": "2026-12-26 08:45:03",
-      "tags": [
-        "公司"
-      ],
-      "text": "【四季度以來16家潛力績優滬市公司獲機構扎堆調研】據統計，2025年全年實現盈利，且機構一致預測2026年淨利潤增幅高於今年三季度末的一致預測淨利潤增幅的滬市公司約有270家，主要分佈於電子、機械裝置、醫藥生物等行業。具體來看，上述約270家公司中，60家公司獲機構一致預測淨利潤增幅較三季度末預測值高出30個百分點以上，20餘家獲高出100個百分點以上，居前的有聯訊儀器、南亞新材、長鑫科技、宏昌電子等。進一步來看，上述60家公司中，四季度以來獲得60家以上機構調研的公司有16家，其中9家獲得百餘家機構調研。源傑科技四季度以來獲得300餘家機構調研，公司獲機構一致預測2026年淨利潤增幅較三季度末增加超189個百分點。"
-    },
-    {
-      "id": "mkt:01a2afcd-e80c-7dd3-b295-9f74fba729de",
-      "time": "2026-12-26 08:43:56",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "Musk: SpaceX has significantly improved the power efficiency of its training compute with each successive training run."
-    },
-    {
-      "id": "mkt:01a2afcc-8691-7dd3-b295-95cc6c863c28",
-      "time": "2026-12-26 08:42:26",
-      "tags": [
-        "MKT News",
-        "Market Themes",
-        "AI Revolution"
-      ],
-      "text": "OpenAI core product and platform lead Tibo said the first quota reset has largely rolled out. The second reset is expected before 4 p.m. Pacific time tomorrow (before 8 a.m. Beijing time on the 27th)."
-    },
-    {
-      "id": "5303454",
-      "time": "2026-12-26 08:38:30",
-      "tags": [
-        "其他"
-      ],
-      "text": "【供需缺口擴大 中國變壓器企業訂單火爆】中國變壓器出海，正在經歷難得的視窗期。新能源產業發展、算力中心建設、海外老舊裝置更新，多重因素將全球變壓器需求推到高點。據中國電力企業聯合會披露的資料，我國面向算力中心的特種變壓器訂單排期緊張，不少訂單已經排到一兩年後。面對接踵而至的訂單，中國變壓器企業一邊開足馬力忙交付，一邊加快把產能往前推——國內新增產線接連落地，海外工廠相繼投產，一張排到2027年的產能時間表正在成形。"
-    },
-    {
-      "id": "5303453",
-      "time": "2026-12-26 08:32:18",
-      "tags": [
-        "市場"
-      ],
-      "text": "【2026年A股結構性特徵凸顯 紅利賽道成最大贏家】2026年接近尾聲，A股市場年內先揚後抑，整體出現調整，主要指數不同程度下跌，上證指數、科創50指數在主要寬基指數中相對抗跌。從主要行業板塊表現來看，據Wind統計口徑，若按照申萬一級行業劃分，年內多個板塊出現不同程度調整，其中國防軍工、美容護理、鋼鐵、電力裝置等板塊跌幅超過三成。紅利賽道成為年內A股市場最大贏家，整體跑贏市場，其中銀行板塊整體漲幅超過10%。煤炭、公用事業等板塊年內表現亦居於前列，相關板塊防禦性凸顯。個股方面的分化更為明顯。資料顯示，年內A股市場合計有超過140只股票累計漲幅逾50%。從年內翻倍股所屬行業來看，電子行業數量最多，機械裝置、計算機、醫藥生物、建築材料、汽車、紡織服飾等行業也較多。"
-    },
-    {
-      "id": "5303452",
-      "time": "2026-12-26 08:30:24",
-      "tags": [
-        "公司"
-      ],
-      "text": "【本週125家A股上市公司接受機構調研 中際旭創最受青睞】本週（12月21日—25日）共有125家A股上市公司接受機構投資者調研。從賺錢效應看，超三成機構調研公司周內實現正收益，其中，恆鋒工具漲39.59%；天融信8天4板，本週累計漲23.47%；麥加芯彩漲11.9%。熱門調研標的方面，中際旭創接受百家以上機構投資者調研，華銳精密接受70家機構調研，TCL中環、威勝資訊、中航重機、百利天恆等接受40家以上機構調研。"
-    },
-    {
-      "id": "5303451",
-      "time": "2026-12-26 08:27:50",
-      "tags": [
-        "其他"
-      ],
-      "text": "馬斯克：把最棘手的問題交給 GrokBot，把你的Bots想象成你剛剛僱來的超級聰明、盡職盡責的員工，而不是聊天機器人。"
-    },
-    {
-      "id": "mkt:01a2afbe-8002-7dd3-b295-8cffab27aa2b",
-      "time": "2026-12-26 08:27:06",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Navigation warning: Rocket debris to fall in East China Sea】Zhoushan Maritime Safety Administration issued a navigation warning barring entry to part of the East China Sea from 7:40 p.m. to 8:17 p.m. on Dec. 26 due to falling rocket debris, according to the China Maritime Safety Administration website."
-    },
-    {
-      "id": "5303450",
-      "time": "2026-12-26 08:26:57",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國聯邦航空管理局因特殊行動要求邁阿密航班改道。"
-    },
-    {
-      "id": "5303449",
-      "time": "2026-12-26 08:24:27",
-      "tags": [
-        "其他"
-      ],
-      "text": "【南方氣溫將降至低點 新疆西藏局地有強降雪】今天（12月26日），隨著寒潮南下影響，南方氣溫將降至本次過程的低點，長江中下游地區最高氣溫只有5℃上下，多地將重新整理今年下半年來新低。明天，寒潮影響將趨於結束，南北方氣溫陸續回升。同時，今起三天我國大部地區雨雪稀少，新疆、西藏局地將有強降雪。（央視新聞）"
-    },
-    {
-      "id": "5303448",
-      "time": "2026-12-26 08:21:45",
-      "tags": [
-        "國際"
-      ],
-      "text": "【自衛隊霸凌事件發酵 日防衛大臣承認內部資訊報告存在問題】當地時間25日，日本防衛大臣小泉進次郎表示對今年9月一名自衛隊員疑遭其他自衛隊員多次霸凌、施暴後死亡事件的資訊上報問題承擔最終責任。他承認防衛省及自衛隊內部報告存在缺陷，本人也未主動掌握情況；他還宣佈一系列臨時整改措施。目前，已有4名現役自衛隊成員和1名前成員因此事件被捕。（央視新聞）"
-    },
-    {
-      "id": "mkt:01a2afb6-38a3-7dd3-b295-833647d669d7",
-      "time": "2026-12-26 08:18:04",
-      "tags": [
-        "MKT News",
-        "XAUUSD",
-        "Impact bullish",
-        "DAX",
-        "Impact bearish"
-      ],
-      "text": "The Financial Times reports that Kyiv was hit by a ballistic missile attack. The mayor said explosions were heard in the Ukrainian capital and urged residents to seek shelter."
-    },
-    {
-      "id": "5303447",
-      "time": "2026-12-26 08:16:25",
-      "tags": [
-        "公司"
-      ],
-      "text": "【從展臺演示走向實景作業 機器人產業商業化程序提速】從汽車零部件產線到物流分揀中心，從變電站到連鎖藥房，越來越多的機器人走上一線工作崗位。幾年前，此類場景大多出現在展臺和演示影片裡，而2026年，它成為中國機器人產業最直觀的變化之一。工業和資訊化部公佈的資料顯示，2026年上半年，我國機器人產業規模以上企業營業收入達1655億元，同比增長24.5%。TrendForce集邦諮詢顧問（深圳）有限公司預計2026年中國人形機器人產量同比增長94%。業內普遍將今年視為人形機器人、具身智慧規模化商用的節點，資本市場的關注點開始轉向企業訂單、產能與現金流。亮眼資料之下，產業圖景加快鋪開。工廠、物流、電力、酒店等場景持續落地機器人應用，整機與零部件企業加速擴產，量產提速和商業化攻堅同步推進，產業鏈協同持續深化。（證券日報）"
-    },
-    {
-      "id": "mkt:01a2afb4-978a-7dd3-b295-7b059e76ec89",
-      "time": "2026-12-26 08:16:17",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Greater China"
-      ],
-      "text": "【Magnitude 3.9 earthquake hits Luxian County in Sichuan, at 7 km depth】CENC recorded a magnitude 3.9 earthquake in Luxian County, Luzhou, Sichuan, at 06:55 on Dec. 26. The quake struck at a depth of 7 km."
-    },
-    {
-      "id": "5303446",
-      "time": "2026-12-26 08:15:17",
-      "tags": [
-        "其他"
-      ],
-      "text": "【航行警告 東海海域有火箭殘骸掉落】據中國海事局網站訊息，舟山海事局釋出航行警告，12月26日19時40分至20時17分，東海部分海域有火箭殘骸掉落，禁止駛入。"
-    },
-    {
-      "id": "mkt:01a2afb3-64b0-7dd3-b295-704ceef50d60",
-      "time": "2026-12-26 08:14:58",
-      "tags": [
-        "MKT News",
-        "Market Regions",
-        "Emerging Markets"
-      ],
-      "text": "【Peru highway mudslide death toll rises to 73】A mudslide that struck a highway in San Gabán district, Puno region, southern Peru, on the evening of the 21st killed 73 people and injured 71, Peruvian media reported on the 25th."
-    },
-    {
-      "id": "mkt:01a2afb2-5d37-7dd3-b295-6db0bc54ec60",
-      "time": "2026-12-26 08:13:51",
-      "tags": [
-        "MKT News",
-        "Commodities",
-        "Energy",
-        "Brent",
-        "Impact bullish",
-        "WTI"
-      ],
-      "text": "【Iran says several tankers struck mines, caught fire in one day near Strait of Hormuz】Iran’s Navy said two tankers caught fire in waters east of the Strait of Hormuz between 9:40 p.m. and 10:45 p.m. local time on the 25th. The IRGC Navy said two other tankers struck mines, exploded and caught fire west of the strait that evening. Earlier, it said two tankers — one east of the strait and another north of Qeshm Island — struck mines and caught fire. Iran’s military urged vessels to avoid restricted areas and coordinate routes with the armed forces."
-    },
-    {
-      "id": "5303445",
-      "time": "2026-12-26 08:13:49",
-      "tags": [
-        "其他"
-      ],
-      "text": "【傳統零食企業扎堆加碼新鮮零食賽道】12月24日，溜溜梅旗下零售品牌“愛開食·美食工場”首家門店在安徽蕪湖銀泰inPARK開業。這是繼有友食品、絕味食品、三隻松鼠、來伊份、良品鋪子之後，又一家傳統零食品牌落地新鮮零食業態。2026年以來，現制、短保質期的“新鮮零食”成為休閒食品行業頗為活躍的方向，傳統零食企業紛紛以新品牌、新店型、店中店等形式入場，試圖在存量競爭中找到新的增長入口。（證券日報）"
-    },
-    {
-      "id": "5303444",
-      "time": "2026-12-26 08:10:47",
-      "tags": [
-        "公司"
-      ],
-      "text": "【新模式浮動費率基金規模接近1300億元】臨近年末，新模式浮動費率基金擴容提速。12月25日，匯添富週期優選混合型發起式證券投資基金髮布合同生效公告，該基金採取新模式浮動費率機制，至此，新模式浮動費率基金數量擴容至215只。萬得資料顯示，截至2026年12月25日，該類產品規模已接近1300億元，僅12月份新成立的產品就有14只。總體來看，新模式浮動費率基金已從試點探索走向常態化運作，但要成為行業主流，仍需時間檢驗和機制磨合。（證券日報）"
-    },
-    {
-      "id": "5303443",
-      "time": "2026-12-26 08:06:05",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "【年末債券型ETF資金面分化 萬億元“關口”反覆拉鋸】12月以來，在債市弱修復、機構年末止盈、流動性管理、跨年配置需求等多空因素交織下，債券型ETF在資金迴流與撤離間快速切換，總規模在萬億元關口來回拉鋸。同期，可轉債、公司債、長久期國債等ETF資金流出較多，科創債ETF獲得淨申購，市場分化進一步顯現。對於近期債券型ETF規模變化，晨星（中國）基金研究中心高階分析師吳粵寧在接受記者採訪時表示，這主要是受到債市行情及機構資金配置需求變化的影響。12月初，隨著債市企穩、贖回壓力緩解，資金有所迴流。但臨近年末，在機構資金考核、流動性管理、去槓桿及獲利了結等因素影響下，存在一定的贖回壓力。（上海證券報）"
-    },
-    {
-      "id": "5303442",
-      "time": "2026-12-26 08:00:41",
-      "tags": [
-        "其他"
-      ],
-      "text": "【居民自主更新可申請入庫 江蘇南京擬為城市更新立法】2026年12月24日，江蘇省南京市十七屆人大常委會第三十一次會議聽取和審議了《南京市城市更新條例（草案）》”。這也意味著，南京市城市更新即將迎來法治化新階段。記者注意到，《條例（草案）》明確了“自上而下”和“自下而上”兩種城市更新專案入庫途徑。除了片區策劃方案確定的專案應當納入專案庫外，物業權利人有更新意願且具備實施條件的零星專案，也可向區城鄉建設部門提出申請，經評估後按程式入庫。這為居民自主更新開啟了制度通道。（中國經營報）"
-    },
-    {
-      "id": "5303441",
-      "time": "2026-12-26 08:00:26",
-      "tags": [
-        "其他"
-      ],
-      "text": "【保險“開門紅”激戰正酣：大單頻現 銀保發力】保險業2027年“開門紅”激戰正酣。近日，記者自保險業內瞭解到，分紅險是險企主推產品，保險代理人忙著跟進大額保單，銀行渠道也在加緊對接高淨值客戶，競爭熱度持續攀升。分析人士表示，存款利率持續走低，部分風險偏好較低的客戶開始重視保險的長期儲蓄、養老規劃和財富傳承功能。但隨著銀保渠道費用約束趨嚴，險企的服務、權益、長期價值等能力也受到了考驗。（上海證券報）"
-    },
-    {
-      "id": "5303440",
-      "time": "2026-12-26 07:58:34",
-      "tags": [
-        "市場"
-      ],
-      "text": "【期貨及期權品種擴容 全產業鏈避險網越織越密】焦煤、焦炭的價格風險多了新解法，葵花籽油、氫氧化鋰、瓦楞原紙……接連進入期貨市場。2026年，國內期貨、期權市場繼續上新，年內新增13個品種，上市品種總數達到177個，期權佔據新增品種的多數。在業內人士看來，期貨、期權不斷擴容，不只是“多幾個交易程式碼”。從原料到成品，一張覆蓋全產業鏈的避險網正越織越密；而要從“有工具可用”到“會用、用好”，仍有不少問題需要解決。（中國證券報）"
-    },
-    {
-      "id": "5303439",
-      "time": "2026-12-26 07:58:06",
-      "tags": [
-        "公司",
-        "市場"
-      ],
-      "text": "【擴內需政策持續加碼 機構開始重新定價消費板塊】近期，“擴內需”成為系列重要會議中的高頻詞，隨著相關政策逐漸加碼，其也越來越成為機構看好的後市投資主線之一。從近期機構調研上市公司情況看，Wind資料顯示，截至12月25日記者發稿時，周大生、飛亞達、學大教育、張家界、絕味食品等多家內需消費方向標的獲得機構調研，關注度相對較高，如何應對行業變化、主營業務進展、在新興行業的佈局等話題被關注。就投資而言，業內人士認為，A股市場2027年的超額收益來自對市場大類風格的把握，具備估值低、預期低、倉位低特徵的內需板塊將成為全年最重要的勝負手，家電、食品飲料、黃金珠寶等行業的投資機遇值得重視。（中國證券報）"
-    },
-    {
-      "id": "5303438",
-      "time": "2026-12-26 07:57:27",
-      "tags": [
-        "行業",
-        "資料",
-        "其他"
-      ],
-      "text": "【前11月全國新序號產生器器人相關經營主體突破22.6萬家】記者從全國組織機構統一社會信用程式碼資料服務中心獲悉，今年前11個月，全國新序號產生器器人相關經營主體突破22.6萬家，同比增長7.8%，產業發展基本面持續夯實。（經濟日報）"
-    },
-    {
-      "id": "5303437",
-      "time": "2026-12-26 07:55:07",
-      "tags": [
-        "市場"
-      ],
-      "text": "【旺季拐點博弈升溫 集運歐線期貨顯著回落】12月25日，集運指數（歐線）期貨主力合約完成換月，新主力2703合約跌超6%，原主力2701合約同步走弱。市場交易邏輯正由前期的旺季漲價逐步轉向對春節後淡季需求與運價拐點的博弈。業內人士認為，本輪集運指數（歐線）期貨下跌，是主力合約換月、遠月估值偏高以及市場提前交易現貨運價見頂預期共同作用的結果。不過，當前現貨市場仍有韌性，個別船公司降價並不意味著運價全面轉弱。後續行情走向仍取決於船公司漲價兌現情況及運力投放節奏、貨量恢復節奏、地緣局勢演變等多重因素。（中國證券報）"
-    },
-    {
-      "id": "5303436",
-      "time": "2026-12-26 07:54:34",
-      "tags": [
-        "其他",
-        "國際"
-      ],
-      "text": "【厄瓜多沿海省份強降雨造成至少8人死亡】據當地媒體25日報道，厄瓜多北部沿海省份埃斯梅拉達斯聖誕節期間出現強降雨及山體滑坡等災害，造成至少8人死亡、多人受傷。（新華社）"
-    },
-    {
-      "id": "5303435",
-      "time": "2026-12-26 07:51:48",
-      "tags": [
-        "公司",
-        "其他"
-      ],
-      "text": "馬斯克：SpaceX 團隊在每一次訓練執行中，都大幅提高了訓練算力的能源利用效率。"
-    },
-    {
-      "id": "5303433",
-      "time": "2026-12-26 07:49:26",
-      "tags": [
-        "其他"
-      ],
-      "text": "OpenAI核心產品與平臺負責人Tibo：將於明日完成第二次額度重製。"
-    },
-    {
-      "id": "5303432",
-      "time": "2026-12-26 07:48:00",
-      "tags": [
-        "觀點",
-        "其他"
-      ],
-      "text": "【張雪機車近10億元投資落地重慶，經濟日報：營商環境是最好的“風水”】《經濟日報》刊文指出，前不久，張雪機車研發生產基地在重慶兩江新區開工，專案計劃投資9.5億元，達產後預計年產值100億元。開工現場，張雪一句“對企業而言，最好的‘風水’就是營商環境”，樸素真切，引發共鳴。企業圖好彩頭擇吉日開工本屬常情，但比良辰吉日更重要的，是一地的營商環境。過去，企業反映突出的問題是門難進、臉難看、事難辦。如今，“門好進、臉好看”已經成為服務常態，真正打動企業、促使其紮根的，是產業土壤能否支撐企業成長、帶動產業鏈協同演進。許多地方也意識到了這一點，營商環境的競爭，正從比拼短期政策優惠，轉向比拼成熟產業生態。"
-    },
-    {
-      "id": "5303431",
-      "time": "2026-12-26 07:45:54",
-      "tags": [
-        "公司",
-        "其他"
-      ],
-      "text": "【斯坦福大學博士生：Claude擅自刪除蛋白質資料】12月25日，斯坦福大學電腦科學博士生Fang Wu發帖稱，他們在開發蛋白質推理基礎模型Proteo-R2時，發現Claude Opus未經告知，擅自刪除了訓練資料中部分完整蛋白質序列。研究團隊推測，模型此舉可能出於生物安全考慮。由於事先毫不知情，他們直到人工檢查單條資料樣本時，才發現序列缺失。將這些序列恢復後，Proteo-R2在同源蛋白上的泛化能力明顯提升。Fang Wu表示，模型可以拒絕有風險的請求，但絕不能在不告知研究人員的情況下修改科研資料。他還提醒同行，務必審查Opus生成的每一行程式碼和每一次資料轉換。"
-    },
-    {
-      "id": "5303430",
-      "time": "2026-12-26 07:42:35",
-      "tags": [
-        "其他",
-        "國際"
-      ],
-      "text": "【葉門政府軍與胡塞武裝激戰致數十人死亡】葉門政府官員25日說，葉門政府軍與葉門胡塞武裝當天在該國西南部塔伊茲市外圍地區持續激戰，已造成雙方數十人死亡。這名不願公開姓名的當地政府官員告訴新華社記者，政府軍與胡塞武裝當天在塔伊茲省首府塔伊茲市東南部山區的多個地點爆發激烈戰鬥，目前交火仍在持續，自當天早晨以來已造成雙方數十人死亡。該官員說，雙方在部分地區使用輕武器展開近距離交火。此外，胡塞武裝還對一些居民區和村莊實施了猛烈炮擊。（新華社）"
-    },
-    {
-      "id": "5303429",
-      "time": "2026-12-26 07:39:54",
-      "tags": [
-        "其他"
-      ],
-      "text": "【今天寒潮攜大風降溫影響北京 全天將維持冰凍模式】今天（12月26日），北京以晴到多雲為主，有大風、降溫天氣，寒潮預警訊號仍在生效中，全天氣溫將處於冰點以下，山區陣風可達6至7級。明天，北京氣溫將有所上升，寒意略有緩和。（央視新聞）"
-    },
-    {
-      "id": "5303428",
-      "time": "2026-12-26 07:27:33",
-      "tags": [
-        "國際"
-      ],
-      "text": "【拉夫羅夫：G7多數經濟指標均已落後金磚國家】近日，俄羅斯外交部長拉夫羅夫在接受媒體採訪時表示，西方正試圖透過制裁、關稅限制和其他不公平競爭手段“懲罰”強勁競爭者，不讓競爭者以自然方式在全球市場、世界經濟中佔據領先地位。這是試圖阻擋歷史的自然程序——走向多極化。拉夫羅夫指出，如今七國集團（G7）在絕大多數指標上——無論是絕對數值、經濟效率，都大幅落後於金磚國家，包括 GDP 總量。但西方仍在抗拒。（中新社）"
-    },
-    {
-      "id": "5303427",
-      "time": "2026-12-26 07:17:53",
-      "tags": [
-        "其他",
-        "國際"
-      ],
-      "text": "【秘魯泥石流衝擊公路死亡人數升至73人】據秘魯方面25日訊息，秘魯南部普諾省聖加班區21日晚發生的泥石流衝擊公路事故已造成73人死亡、71人受傷。（央視新聞）"
-    },
-    {
-      "id": "5303426",
-      "time": "2026-12-26 07:07:56",
-      "tags": [
-        "宏觀"
-      ],
-      "text": "除了頭版內容，今天《人民日報》涉及財經的主要內容還包括：\n1、諶貽琴在湖北調研時強調 強化就業優先政策加力穩就業 促進家政服務業提質擴容\n2、持續用力、突出提效 更加積極有效的財政政策如何落地\n3、中央企業資產總額首超百萬億元\n4、世界人工智慧合作組織正式投入實體化執行——攜手促進人工智慧向上向善發展\n5、以冰雪為媒，展現中國消費新活力\n6、“從充裕供給角度理解中國製造業發展”——訪瑞典“一帶一路”研究所副所長阿斯卡里\n7、安徽多方位滿足群眾“住有宜居”需求 對標高品質 建設“好房子”（深閱讀）\n8、國務院安委辦、應急管理部影片排程歲末年初安全防範工作"
-    },
-    {
-      "id": "5303425",
-      "time": "2026-12-26 07:07:51",
-      "tags": [
-        "宏觀",
-        "焦點"
-      ],
-      "text": "今天《人民日報》頭版的主要內容有：\n1、中共中央政治局召開民主生活會強調 持之以恆推進全面從嚴治黨 以實際行動迎接黨的二十一大勝利召開 中共中央總書記習近平主持會議並發表重要講話\n2、推動經濟持續向新向優向好發展（穩中求進，做好2027年經濟工作）\n3、修好“心學”強黨性（今日談）\n4、前11月 我國高技術產業吸收外資同比增26.5%\n5、水資源節約集約利用水平不斷提升 我國節水產業產值規模超8600億元"
-    },
-    {
-      "id": "5303424",
-      "time": "2026-12-26 06:58:36",
-      "tags": [
-        "其他"
-      ],
-      "text": "中國地震臺網自動測定：12月26日06時55分在四川瀘州市瀘縣附近（北緯29.08度，東經105.46度）發生3.6級左右地震，最終結果以正式速報為準。"
-    },
-    {
-      "id": "5303423",
-      "time": "2026-12-26 06:50:25",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：伊朗方面聲稱又有兩艘油輪觸雷，當日觸雷油輪總數達到六艘。"
-    },
-    {
-      "id": "5303422",
-      "time": "2026-12-26 06:49:52",
-      "tags": [
-        "市場"
-      ],
-      "text": "【烏茲別克總統：將繼續致力於同上合組織密切合作】烏茲別克總統米爾濟約耶夫25日在發表年度國情諮文時表示，烏方將繼續致力於同上海合作組織密切合作。米爾濟約耶夫向議會兩院和全國人民發表這一講話時說，烏方將繼續本著睦鄰友好、兄弟情誼、開放和互信的原則發展同中亞國家的關係，並將繼續拓展同全球各地區主要國家的關係，同時繼續致力於同聯合國、上海合作組織、伊斯蘭合作組織以及其他國際組織發展密切合作。米爾濟約耶夫指出，烏茲別克明年將出任不結盟運動主席國，任期內將重點推動全球層面建設性對話，維護全球南方國家的利益。他還指出，“經濟外交”仍然是烏外交政策和駐外使團工作的重要方向。有關烏國內發展，米爾濟約耶夫提出未來10年將國內生產總值提高至4600億美元、人均國內生產總值提高至1萬美元的發展目標。他宣佈2027年為烏茲別克“優質教育和先進科學年”。他還說，烏方將推動成立塔什干國際黃金交易所，使烏茲別克發展成為貴金屬交易和金融服務中心。（央視新聞）"
-    },
-    {
-      "id": "5303421",
-      "time": "2026-12-26 06:44:07",
-      "tags": [
-        "國際"
-      ],
-      "text": "市場訊息：基輔市長表示烏克蘭首都響起爆炸聲，並呼籲居民前往避難場所。"
-    },
-    {
-      "id": "5303420",
-      "time": "2026-12-26 06:42:07",
-      "tags": [
-        "國際"
-      ],
-      "text": "《金融時報》記者表示，基輔目前正遭到彈道導彈襲擊。"
-    },
-    {
-      "id": "5303419",
-      "time": "2026-12-26 06:33:03",
-      "tags": [
-        "國際"
-      ],
-      "text": "【唐志文公使出席2026年全美中文教師座談會】12月22日，中國駐美國大使館舉辦主題為“中文教育的核心實踐與創新發展”的全美中文教師座談會。唐志文公使出席開幕式並致辭。來自美國12個州和哥倫比亞特區的100多位教師參加。負責教育事務的沈雪松公參做總結髮言。唐公使表示，2026年是中美關係歷史性、標誌性的一年。中美關係穩步前行，為中文教育注入持久動力。他向中文教師提出三點希望：一是積極開展創新實踐，加強教學能力建設；二是積極闡釋中華文化，築牢文明互鑑根基；三是積極搭建交流橋樑，厚植中美人民友誼。歡迎更多美青少年積極響應“5年10萬”倡議，親身體驗一個友好、真實的中國。與會教師表示，座談會為中文教師提供了了解業界最新發展、交流經驗、匯聚力量、共同成長的寶貴機會，期待參加更多類似交流活動。（中國駐美國大使館）"
-    },
-    {
-      "id": "5303418",
-      "time": "2026-12-26 06:32:00",
-      "tags": [
-        "國際"
-      ],
-      "text": "【美國想動歐洲的乳酪？義大利農民協會譴責美國“竊取農產品身份”】美國總統特朗普12月23日簽署一項近千頁的法案，其中有條款責令美國農業部協助貿易代表透過雙邊、多邊談判等方式，爭取美國相關農產品或食品能在海外使用義大利火腿、法國卡蒙貝爾乳酪和布里乳酪、德國黑森林火腿和十月節啤酒等歐洲知名產品名稱。歐洲食品生產商24日譴責這項法案。義大利農民協會譴責美國將“竊取義大利和歐洲農產品身份”的行為合法化。（環球時報）"
-    },
-    {
-      "id": "5303417",
-      "time": "2026-12-26 06:22:20",
-      "tags": [
-        "國際"
-      ],
-      "text": "【12月26日隔夜要聞一覽】\n1、馬斯克表示SpaceX現在僅需約20天，就能在22萬塊GB300上訓練一個3.6萬億引數、迴圈層數k=2、訓練資料量約130萬億token的模型。\n2、Meta新聞授權合同曝光，僅一家媒體的年費就超1億元。\n3、伊朗稱一天內數艘油輪在霍爾木茲海峽觸雷起火。\n4、以防長要求調查內塔尼亞胡卸任前下令打擊伊朗一事。"
-    },
-    {
-      "id": "5303416",
-      "time": "2026-12-26 06:15:54",
-      "tags": [
-        "公司"
-      ],
-      "text": "【四季度已有9只消費主題基金淨值漲幅超過10%，消費主題基金也在加快成立】根據Choice資訊，四季度至12月24日，有9只消費主題基金淨值漲幅超過10%，其中，滙豐晉信消費紅利股票基金淨值漲幅接近15%。根據基金定期報告，截至三季度末，前十大重倉股主要是白酒、家電、乳業、服裝等行業龍頭公司股票。過去幾個月來，這些公司的股價震盪上行。消費板塊回暖，消費主題基金也在加快成立。四季度以來，截至12月25日，共成立了7只消費主題基金，其中4只於12月成立。從這些新成立的消費主題基金型別來看，主動權益類基金佔據大頭，包括中郵消費趨勢精選混合基金、民生加銀港股通消費股票基金、長信港股消費混合基金等。（上證報）"
-    },
-    {
-      "id": "5303415",
-      "time": "2026-12-26 06:15:46",
-      "tags": [
-        "國際"
-      ],
-      "text": "【伊朗稱一天內數艘油輪在霍爾木茲海峽觸雷起火】當地時間25日晚，伊朗軍隊海軍稱當天21時40分至22時45分之間，兩艘油輪在霍爾木茲海峽以東海域起火。伊朗海軍強調，維護霍爾木茲海峽的海上安全、遵守既定法規與指令，是一項不可推卸的責任。伊朗軍方敦促各船隻避免進入禁航區，並確保其航線與武裝部隊保持協調，同時符合相關法規要求。伊朗伊斯蘭革命衛隊海軍表示，25日晚還有兩艘油輪在霍爾木茲海峽以西海域觸雷爆炸並起火。而據革命衛隊海軍稍早前訊息，25日清晨，兩艘油輪，一艘位於霍爾木茲海峽以東，另一艘位於蓋奈姆島以北海域，發生觸雷爆炸並起火。（央視新聞）"
-    },
-    {
-      "id": "5303414",
-      "time": "2026-12-26 06:13:00",
-      "tags": [
-        "國際"
-      ],
-      "text": "【烏克蘭基輔響起爆炸聲】當地時間26日，烏克蘭基輔響起爆炸聲。（央視）"
-    },
-    {
-      "id": "5303413",
-      "time": "2026-12-26 06:11:32",
-      "tags": [
-        "市場"
-      ],
-      "text": "週五（12月25日）紐約尾盤（週六北京時間05:59），離岸人民幣（CNH）兌美元報6.6849元，較週四紐約尾盤跌39點，日內整體交投於6.6809-6.6887元區間。"
-    },
-    {
-      "id": "5303412",
-      "time": "2026-12-26 06:05:30",
-      "tags": [
-        "國際"
-      ],
-      "text": "美國地質調查局：印度尼西亞帕盧以北199公里處發生5.5級地震。"
     }
   ]
 }
