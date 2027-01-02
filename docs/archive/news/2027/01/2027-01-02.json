@@ -1,7 +1,103 @@
 {
   "date": "2027-01-02",
-  "count": 829,
+  "count": 839,
   "items": [
+    {
+      "id": "5315961",
+      "time": "2027-01-02 16:53:22",
+      "tags": [
+        "公司"
+      ],
+      "text": "卡達能源公司所有港口作業暫停。"
+    },
+    {
+      "id": "5315960",
+      "time": "2027-01-02 16:53:14",
+      "tags": [
+        "國際"
+      ],
+      "text": "以色列：部分天然氣儲氣庫的作業已暫停。"
+    },
+    {
+      "id": "mkt:01a2d59a-044e-7772-a658-439962137b50",
+      "time": "2027-01-02 16:52:50",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets",
+        "Brent",
+        "Impact bullish",
+        "WTI",
+        "XAUUSD"
+      ],
+      "text": "A UAE official said Iran made a mistake by attacking the UAE and the Gulf region."
+    },
+    {
+      "id": "5315959",
+      "time": "2027-01-02 16:52:39",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗最高領袖的社媒賬號釋出了《古蘭經》中《勝利章》的經文。"
+    },
+    {
+      "id": "5315958",
+      "time": "2027-01-02 16:52:06",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿聯酋官員表示，伊朗正在加深地區危機。"
+    },
+    {
+      "id": "mkt:01a2d598-ab00-7772-a658-3cdae65bf70f",
+      "time": "2027-01-02 16:51:21",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "A fire broke out at the U.S. Embassy in Riyadh after it was attacked, officials said, AP reported."
+    },
+    {
+      "id": "5315957",
+      "time": "2027-01-02 16:51:15",
+      "tags": [
+        "國際"
+      ],
+      "text": "阿聯酋：伊朗攻擊阿聯酋和海灣地區是錯誤的。"
+    },
+    {
+      "id": "mkt:01a2d598-15be-7772-a658-336a09ac4d40",
+      "time": "2027-01-02 16:50:43",
+      "tags": [
+        "MKT News",
+        "Important",
+        "Market Regions",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "【Iranian supreme leader's social media account posts update】Iranian Supreme Leader Mojtaba Khamenei's official social media account posted a religious message on the 2nd, without mentioning a resumption of U.S.-Israeli strikes on Iran. An Israeli military spokesman earlier confirmed Mojtaba was among the targets and said Israel was closely monitoring the outcome of the strikes."
+    },
+    {
+      "id": "5315956",
+      "time": "2027-01-02 16:50:07",
+      "tags": [
+        "焦點",
+        "國際"
+      ],
+      "text": "【伊朗最高領袖社媒賬號更新動態】伊朗最高領袖穆傑塔巴·哈梅內伊的社交媒體官方賬號2日更新動態，釋出一條帖文。帖文內容關於宗教，未提及美以重啟對伊朗軍事打擊。 稍早前，以色列國防軍發言人證實，穆傑塔巴是襲擊目標之一，以方正在密切關注襲擊結果。（新華社）"
+    },
+    {
+      "id": "5315955",
+      "time": "2027-01-02 16:49:58",
+      "tags": [
+        "宏觀",
+        "國際"
+      ],
+      "text": "【高市早苗：日本將加強中東撤僑準備，密切監測油價並適時出臺能源補貼】日本首相高市早苗表示，關於伊朗局勢，日本政府正全力開展資訊收集與分析，並確保日本相關船舶的安全，同時全力保障中東地區日本公民的安全。目前，日本已對包括伊朗在內的部分國家釋出了“撤離建議”，預計很快還將對海灣國家等周邊國家釋出“停止前往建議”。截至目前，尚未收到日本公民受害的相關報告，但日本政府將繼續採取一切必要措施，全力保障日本公民安全。此外，能源穩定供應是保障國民生活和經濟活動的基礎。日本政府將密切關注並分析未來國際原油價格走勢，同時靈活採取必要措施，包括實施燃油補貼、電費和燃氣費補助，以及落實在臨時國會上透過的《原油等採購多元化法》等。"
+    },
     {
       "id": "mkt:01a2d597-5f2d-7772-a658-282b3acb6598",
       "time": "2027-01-02 16:49:56",
