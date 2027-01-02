@@ -1,7 +1,119 @@
 {
   "date": "2027-01-02",
-  "count": 453,
+  "count": 465,
   "items": [
+    {
+      "id": "mkt:01a2d439-d40e-7772-a64f-e042c569bfa1",
+      "time": "2027-01-02 10:28:09",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "Saudi Defense Ministry: Iran’s ballistic missile attack seriously violates international law and is entirely unjustified."
+    },
+    {
+      "id": "mkt:01a2d439-78ef-7772-a64f-dc556329488b",
+      "time": "2027-01-02 10:27:45",
+      "tags": [
+        "MKT News",
+        "Brent",
+        "Impact bullish",
+        "WTI"
+      ],
+      "text": "Saudi Arabia reserves the right to respond at a time and place of its choosing after what its Defense Ministry called a “brutal attack.”"
+    },
+    {
+      "id": "mkt:01a2d439-451e-7772-a64f-d14edc0c6587",
+      "time": "2027-01-02 10:27:32",
+      "tags": [
+        "MKT News",
+        "Market Regions",
+        "Emerging Markets",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "Iranian Health Ministry spokesperson: A missile hit a hotel and several residential buildings in Mashhad, one of Iran’s largest cities. No casualties have been confirmed so far."
+    },
+    {
+      "id": "mkt:01a2d438-fbc5-7772-a64f-cdc0e7440ba2",
+      "time": "2027-01-02 10:27:13",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "XAUUSD"
+      ],
+      "text": "Iran’s Mehr News Agency reported that U.S. and Israeli strikes on Bandar Abbas in southern Iran killed four people."
+    },
+    {
+      "id": "5315470",
+      "time": "2027-01-02 10:27:07",
+      "tags": [
+        "其他",
+        "國際"
+      ],
+      "text": "沙烏地阿拉伯國防部表示，在遭受“野蠻襲擊”後，沙特保留在適當時間和地點作出回應的權利。"
+    },
+    {
+      "id": "5315467",
+      "time": "2027-01-02 10:27:00",
+      "tags": [
+        "國際"
+      ],
+      "text": "伊朗梅赫爾通訊社稱，美國和以色列對伊朗南部阿巴斯港的襲擊造成4人死亡。"
+    },
+    {
+      "id": "mkt:01a2d438-aea9-7772-a64f-c2ee53b181e9",
+      "time": "2027-01-02 10:26:53",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "【Vance posts for first time since strikes on Iran】U.S. Vice President Vance praised U.S. troops in his first post since the strikes on Iran, without explicitly mentioning the airstrikes. He has also not commented on U.S. airstrikes on Cuba earlier this week, a Hill reporter noted."
+    },
+    {
+      "id": "5315466",
+      "time": "2027-01-02 10:26:44",
+      "tags": [
+        "其他"
+      ],
+      "text": "萬斯：願上帝保佑我們的軍人。他們在各自的崗位上是世界上最出色的，他們的奉獻精神激勵著我們所有人。願上帝保護並指引他們。"
+    },
+    {
+      "id": "mkt:01a2d438-81ff-7772-a64f-becc41741c74",
+      "time": "2027-01-02 10:26:42",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi Arabia’s Defense Ministry says it reserves the right to self-defense under international law."
+    },
+    {
+      "id": "mkt:01a2d438-396a-7772-a64f-b5b378e5f41e",
+      "time": "2027-01-02 10:26:24",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Saudi Defense Ministry: The attack on Al-Haj was entirely unjustified."
+    },
+    {
+      "id": "5315459",
+      "time": "2027-01-02 10:25:56",
+      "tags": [
+        "國際"
+      ],
+      "text": "沙特方面表示，伊朗對沙烏地阿拉伯的襲擊不可辯解。"
+    },
+    {
+      "id": "5315458",
+      "time": "2027-01-02 10:25:45",
+      "tags": [
+        "國際"
+      ],
+      "text": "美軍中央司令部發布的影片顯示，美國海軍驅逐艦在“史詩之怒”行動恢復後的最初時刻發射“戰斧”對陸攻擊導彈。"
+    },
     {
       "id": "5315457",
       "time": "2027-01-02 10:24:31",
