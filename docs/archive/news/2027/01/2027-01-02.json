@@ -1,7 +1,84 @@
 {
   "date": "2027-01-02",
-  "count": 433,
+  "count": 441,
   "items": [
+    {
+      "id": "5315424",
+      "time": "2027-01-02 10:17:31",
+      "tags": [
+        "國際"
+      ],
+      "text": "據兩名美國官員透露，美國與以色列1日對伊朗展開的聯合軍事行動預計至少持續兩至三天。（央視）"
+    },
+    {
+      "id": "mkt:01a2d42f-dea0-7772-a64f-8089a42d63cd",
+      "time": "2027-01-02 10:17:16",
+      "tags": [
+        "MKT News",
+        "WTI",
+        "Impact bullish",
+        "Brent",
+        "XAUUSD"
+      ],
+      "text": "【U.S. Senator Roger Wicker backs Trump】Senator Roger Wicker said President Donald Trump was right to launch the necessary military operation against Iran's terrorist regime, arguing it should have been carried out six months ago to ensure Iran can never again threaten the United States and its allies. Tehran has shown no sincere willingness to negotiate, and further talks would only give Iran more time to rebuild its military capabilities."
+    },
+    {
+      "id": "5315422",
+      "time": "2027-01-02 10:17:16",
+      "tags": [
+        "國際"
+      ],
+      "text": "【知情人士：美國在伊朗境內擁有可打擊數日的目標】兩名知情人士透露，美國已準備好在此次重啟的軍事行動中實施持續數日的打擊。美國於週五與以色列聯合對伊朗境內目標發動打擊。其中一名人士稱，美國在伊朗境內擁有可打擊數日的目標。"
+    },
+    {
+      "id": "mkt:01a2d42f-cd8e-7772-a64f-7c366273b789",
+      "time": "2027-01-02 10:17:12",
+      "tags": [
+        "MKT News"
+      ],
+      "text": "Israel's Interior Ministry: Alert systems fully activated in northern and central Israel."
+    },
+    {
+      "id": "mkt:01a2d42e-c22a-7772-a64f-721eee2630d3",
+      "time": "2027-01-02 10:16:03",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "Brent",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "Iranian missiles launched toward the greater Tel Aviv area, Israeli media report."
+    },
+    {
+      "id": "5315411",
+      "time": "2027-01-02 10:14:52",
+      "tags": [
+        "國際"
+      ],
+      "text": "【外交人員緊急斡旋，阻止針對伊朗的新一輪襲擊】瞭解相關情況的地區官員稱，中東斡旋方正加緊重啟與伊朗的談判，敦促德黑蘭在核專案上作出讓步，並警示新一輪襲擊有可能演變為長期地區戰爭。這些官員表示，斡旋人員同時向伊朗發出警告：如果伊朗對海灣國家發動報復打擊，將會遭到強力回擊。部分斡旋人士透露，卡達、埃及、巴基斯坦等國的高階代表此前提出過方案，包括解凍部分被海外凍結的伊朗資產並計付利息，換取伊朗在核問題上讓步，例如允許國際核查人員開展核查；其他提議還包括將伊朗濃縮鈾庫存轉移至俄羅斯。當地時間週六的打擊行動發生之際，原本計劃在德黑蘭舉行沙特、卡達、巴基斯坦與埃及的會談，這場會談原本被視為緩和中東持續升級緊張局勢的途徑。"
+    },
+    {
+      "id": "mkt:01a2d42d-87a0-7772-a64f-6a5dd641662e",
+      "time": "2027-01-02 10:14:43",
+      "tags": [
+        "MKT News",
+        "XAUUSD",
+        "Impact bullish",
+        "S&P500",
+        "Impact bearish"
+      ],
+      "text": "The U.S. Embassy in Jerusalem has instructed all U.S. government employees and their family members to shelter in place."
+    },
+    {
+      "id": "5315409",
+      "time": "2027-01-02 10:14:13",
+      "tags": [
+        "國際"
+      ],
+      "text": "美國駐耶路撒冷大使館表示，其耶路撒冷和特拉維夫領事部門將於1月4日（週一）關閉。"
+    },
     {
       "id": "mkt:01a2d42c-ffdf-7772-a64f-62ea3c521527",
       "time": "2027-01-02 10:14:08",
